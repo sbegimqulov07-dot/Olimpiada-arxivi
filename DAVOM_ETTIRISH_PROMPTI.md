@@ -1,26 +1,20 @@
 # Davom ettirish prompti (yangi Claude sessiyasiga bering)
 
-Quyidagi matnni yangi Claude sessiyasiga to'liq nusxalab bering. Barcha fayllar yopiq GitHub repo `sbegimqulov07-dot/olimpiada-arxivi` ning `arxiv-v1` Release'ida turibdi.
+Quyidagi matnni yangi Claude sessiyasiga to'liq nusxalab bering. Barcha fayllar yopiq GitHub repo `sbegimqulov07-dot/olimpiada-arxivi` da turibdi (https://github.com/sbegimqulov07-dot/olimpiada-arxivi).
 
 ## Fayllarni yuklab olish (birinchi qadam)
 
 Sessiyaga `sbegimqulov07-dot/olimpiada-arxivi` reposini ulang (repo yopiq, shu GitHub hisobi kerak). Keyin:
 
 ```bash
-ROOT=~/olimpiada && mkdir -p "$ROOT" && cd "$ROOT"
-gh release download arxiv-v1 -R sbegimqulov07-dot/olimpiada-arxivi
-# gh ishlamasa (masalan, faqat REST API): har asset uchun
-#   gh api repos/sbegimqulov07-dot/olimpiada-arxivi/releases/tags/arxiv-v1 -q '.assets[]|.id,.name'
-#   gh api -H 'Accept: application/octet-stream' repos/sbegimqulov07-dot/olimpiada-arxivi/releases/assets/<id> > <name>
-unzip -q Olimpiada_arxivi_IChO.zip && unzip -q Olimpiada_arxivi_IMChO.zip && unzip -q Olimpiada_arxivi_UZ.zip
+git clone --depth 1 https://github.com/sbegimqulov07-dot/olimpiada-arxivi ~/olimpiada
+ROOT=~/olimpiada
 ```
 
-Release ichidagi fayllar:
-- `Olimpiada_arxivi_IChO.zip` (421 MB): asl IChO 1968–2026 PDF'lari → `Olimpiada_arxivi/IChO/`.
-- `Olimpiada_arxivi_IMChO.zip` (30 MB): asl IMChO 1997–2019 PDF'lari, README va TOPILMAGANLAR → `Olimpiada_arxivi/`.
-- `Olimpiada_arxivi_UZ.zip` (257 MB): tarjimalar, lug'at, muammolar va `_ish/` ish papkasi → `Olimpiada_arxivi_UZ/`.
-- `IChO_2010-2026_UZ.zip` (104 MB): IChO 2010–2026 tayyor docx'lari (UZ zip ichida ham bor, faqat qulaylik uchun).
-- `IChO2026_chiroyli.zip` (10 MB): IChO 2026 masalalarining chiroyli docx/pdf tarjimasi.
+Repo ichida (~740 MB):
+- `Olimpiada_arxivi/`: asl IChO 1968–2026 va IMChO 1997–2019 PDF'lari, README va TOPILMAGANLAR.
+- `Olimpiada_arxivi_UZ/`: tarjimalar (docx/md), lug'at, muammolar va `_ish/` ish papkasi.
+- `IChO2026_chiroyli/`: IChO 2026 masalalarining chiroyli docx/pdf tarjimasi.
 - `DAVOM_ETTIRISH_PROMPTI.md`: shu fayl.
 
 Natijada `$ROOT/Olimpiada_arxivi` va `$ROOT/Olimpiada_arxivi_UZ` yonma-yon turadi; pastdagi "Yo'llarni moslash" qadamini shu `$ROOT` bilan bajaring.
