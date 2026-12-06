@@ -1,0 +1,44 @@
+4. a) m = 3,
+  b) m(Si) = 4, m(S) = 2 according to the assumption.
+
+
+5. a) Since the bonds between M and P are missing, the following equality is to be fulfilled:
+CNO·b = (a+1)·4, therefore CNO = (a+1)·4/b.
+
+
+The M to P ratio in an oxygen surrounding, n(M) : n(P), is a : 1, then, the number of atoms
+of M and P in the coordination sphere of O is:
+               n(M) = a/(a+1)·CNO = a/(a+1)·(a+1)·4/b = 4a/b,         n(P) = 4/b,
+                 Q(O) = (5/4)·(4/b) + (Z/4)·(4a/b) + (–2) = (–2·b + 5 + Z·a)/b
+where Z is the oxidation number of M.
+
+
+The condition of the charge balance for MaPOb requires that –2·b + 5 + Z·a = 0. Therefore,
+Q(O) = 0.
+
+
+b) According to the result above, n(P) = 4/b. Therefore, the number of phosphorus atoms
+in the oxygen coordination sphere, n(P), can be 1, 2 or 4 since b is an integer. Note that
+stoichiometry «MaPO» and «MaPO2», b =1 and 2 respectively, is not possible for a phos-
+phorus atom in the oxidation state +5. Hence, b = 4.
+
+
+From the condition of the charge balance, –8 + 5 + Z·a = 0. Solving this equation in inte-
+gers gives Z = +3 (a = 1) or Z = +1 (a = 3). Indeed, the empirical formulas MPO4 and
+M3PO4 correspond to known compounds such as AlPO4 and Li3PO4. Note that the condi-
+tion of oxygen atom equivalence is fulfilled here.
+
+
+6. a) Since Ca2+ ions when combined with either NaF or Na2HPO4 solutions give precipi-
+tates, it is advisable to separate solutions containing calcium cations and phos-
+phate/fluoride anions with the membrane.
+
+
+            Ca(NO3)2    NaF    Na2HPO4                     Ca(NO3)2     NaF      Na2HPO4
+Soln. 1          v                          or   Soln. 1                  v         v
+Soln. 2                   v        v             Soln. 2        v
+
+
+b) 10Ca(NO3)2 + 2NaF + 6 Na2HPO4 +6NaOH → Ca10(PO4)6F2 ↓+ 20 NaNO3 + 6H2O,
+
+                                             122

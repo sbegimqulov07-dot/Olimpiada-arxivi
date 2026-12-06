@@ -1,0 +1,33 @@
+                      The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Polycondensation reactions typically have an overall reaction order of 2. However, this can be
+different in particular cases. Thus, aryl halide–bisphenol A polycondensation systems are unusual
+because they show different kinetic behaviours depending on whether the halide is chlorine or
+fluorine. The following mechanism of polycondensation kinetics was found for DCDPS
+(dichlorodiphenylsulfone, 2-body pathway) and for DFDPS (difluorodiphenylsulfone,
+3-body pathway):
+
+
+
+
+     Figure 1. Substrate-dependent mechanisms of reaction for DFDPS (ArF) and DCDPS (ArCl)
+
+6.     Based on the above mechanisms, find the expressions for the equilibrium constants KF and
+       KCl of the formation of intermediates [ArF…2B] and [ArCl…B], respectively.
+7.     Assuming that equilibrium is established very quickly in the first step, find the overall reaction
+       rate law r = kobs[ArHal]m[B]n for both halides, using KF and KCl, respectively.
+Polymerisation of DFDPS can be schematically shown as follows:
+
+
+
+
+Assume that [ArF]0 = [B]0 and [ArF] = [B] at any time.
+
+8.     Deduce the relationship between the degree of polymerisation and time for DFDPS
+       polymerisation. Calculate the average degree of polymerisation after 1 hour, if the initial
+       concentration [ArF]0 = [B]0 = 0.1633 M and kobs = 7023 L2·mol−2·h−1.
+
+
+
+                                                    31

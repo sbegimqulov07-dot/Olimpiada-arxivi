@@ -1,0 +1,55 @@
+                                                                              Q6-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+
+Nuclear fuel is material used in nuclear power stations to produce heat to power turbines. Most nuclear
+fuels contain heavy fissile actinide elements that can undergo nuclear fission and sustain the chain re-
+action. The three most relevant fissile isotopes are uranium-233, uranium-235 and plutonium-239. The
+plutonium isotope 239 is inevitably produced in nuclear power plants operating with 238 U-rich isotope
+mixtures, due to neutron capture.
+
+
+
+
+    6.3     Find the isotopes A and B.
+
+A complex enrichment process is required for U-235-based nuclear fuel. U-233, on the other hand, can
+be produced in a reactor by neutron capture from a naturally occurring stable element. The production
+follows an analogous reaction path as for Pu-239 production.
+
+    6.4     State what naturally occurring element must be added to a nuclear reactor to produce
+            U-233. Write out all nuclear reactions and decays that are part of U-233 production.
+
+Geochronology is the science of determining the age of rocks, fossils, and sediments using signatures in
+the rocks themselves. Absolute geochronology can be accomplished through radioactive isotopes such
+as the Rb-Sr and the Sm-Nd system. In such “chronometer” systems the amount of daughter nuclide as
+a function of the amount of mother nuclide and time is given by:
+
+
+                                           𝑁𝐷 = 𝑁𝑀 ⋅ (𝑒𝜆⋅𝑡 − 1)                                         (1)
+
+and can be derived from the law of radioactive decay.
+
+    6.5     Derive equation (1) from above.
+
+An interesting chronometer system is based on the decay of K-40. In addition, K-40 (natural abundance
+0.012%) has a favorable half-life (1.25×109 years) for radiometric dating, which corresponds to 1/4 of the
+age of the earth. K-40 has a nuclide with an odd proton and neutron number, which leads to special decay
+properties. K-40 decays by 𝛽 − decay (89.14%, 𝜆𝑏 = 4.962×10−10 ⋅a−1 (=per year)) to Ca-40 (decay energy
+1.32 MeV) and by electron capture (0.2%) to Ar-40 (ground state, decay energy 1.51 MeV). Furthermore,
+the electron capture yields Ar-40 in an excited state (10.66%, decay energy 0.05MeV). By 𝛾-emission (𝛾-
+energy 1.461 MeV) the excited state of Ar-40 relaxes to the ground state. The decay constant for the
+overall electron capture process has been determined as 𝜆𝑒 = 0.581×10−10 ⋅a−1
+
+    6.6     Draw the generic decay scheme of K-40.
+
+The isotopic composition of Ar in rocks is not constant, but a function of their K content, age and thermal
+history. Provided that at time t = 0 (magmatic or metamorphic age), the sample contained no Ar-40 and
+from t = 0 to the present, the sample was a closed system for K and Ar, the ratio of K-40 / Ar-40 can
+indicate the age of the rock.
+The analysis of 1 kg volcanic rock showed a total potassium content of 0.14 kg. The amount of Ar-40 has
+been determined as 7.638×10−4 mg.

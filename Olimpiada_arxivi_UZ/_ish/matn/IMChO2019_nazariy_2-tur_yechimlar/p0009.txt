@@ -1,0 +1,47 @@
+53rd International Mendeleev Olympiad, 2019                                                     Saint Petersburg
+2nd theoretical tour                                                                                   Solutions
+of thiobutyrolactone. As stated in the task, the ring opening is nucleophilic, ε-amino groups of
+lysine acting as the nucleophile:
+                                                                              SH
+                                 SH                                   O                O
+                        O                O                                      H
+                                   H               S          H2N               N
+                H2N                N                      O               N                OH
+                            N                 OH                          H
+                            H                                                 O
+                                 O
+
+
+                                                                 HN
+                      NH2                                                         SH
+                                                                      O
+It is incorrect to determine the ratio of the amino acid units by simply dividing the values obtained
+in i. 1 and 2 ((3.95·10–3 – 1.08·10–3)/1.08·10–3 = 2.66), since the lysine and cysteine content is
+expressed reduced to 1 g of the peptide, and the molar masses of P and P1 are different. Thus, the
+above determined (specific) contents of the thiol groups should be expressed using the molar
+masses of the amino acid residues and amounts of the latter in the peptides. If a, b, and c are the
+amounts of valine, lysine, and cysteine units in the molecule of P, respectively, then (the molar
+masses of the amino acids calculated with due account for the loss of water upon condensation):
+                            1.08·10–3 = c / (99.13a + 128.17b + 103.13c + 18.02)
+                       3.95·10–3 = (b + c) / (99.13a + 230.32b + 103.13c + 18.02)
+Expressing a from both equations:
+                                       a = –0.181 – 1.290b + 8.308c
+                                       a = –0.181 + 0.230b + 1.513c
+and equating: –0.181 – 1.290b + 8.308c = –0.181 + 0.230b + 1.513c one gets: 1.52b = 6.80c → b/c =
+4.47≈ 4.5 (1 point for the reaction, 2 points for the calculation of the ratio, 3 points in total).
+4.    Adenosine triphosphate enters the S1→S2 reaction in the form of tetraanion, whereas the
+products are inorganic phosphate (charge −2) and pyrophosphate (charge −3). The S2 charge should
+be +1 to balance the overall charge.
+      It is convenient to start deciphering the scheme from the best described transformation,
+S1→S2. Gross formulae of the starting compounds (besides S1) are C10H12N5O13P3 (ATP4−) and
+H2O (with due account for the hydrolysis of triphosphate into phosphate and pyrophosphate). Gross
+formulas of the products are HPO4 (phosphate), HP2O7 (pyrophosphate), and C15H23N6O5S (S2).
+Thus, S1 has the gross formula of C5H11NO2S. Since S1 should contain a labile methyl group, be a
+natural compound, and exist in the zwitter ion form at рН 7, it is the amino acid methionine. S2 is
+S-adenosyl methionine, the product of the adenosyl fragment addition (note that the reaction is
+catalyzed by a transferase). S3 is S–adenosylhomocysteine, the product of S2 demethylation
+(consider Y transformation into Y–CH3). Hence, S4 is homocysteine, the compound formed
+
+
+
+                                                    -9-

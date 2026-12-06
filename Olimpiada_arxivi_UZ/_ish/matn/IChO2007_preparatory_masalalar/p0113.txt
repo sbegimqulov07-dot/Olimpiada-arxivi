@@ -1,0 +1,57 @@
+               H3C        CH3                                                H3C       CH3
+
+                      S                CH3                                         R              CH3
+          N               O       Zn                                N                  O     Zn
+                                       CH3                                                        CH3
+              N                                                          N
+                       X1                                                               X2
+
+
+                              H3C          CH3                           H3C           CH3
+
+                                       S                                           R
+                      N                    OH                    N                     OH
+
+
+                              N                                          N
+
+                            Y1                                           Y2
+
+
+
+3. After the (n – 1)th addition the system will contain n mmol of mixture of alcohols. Let the
+fraction of (S)-isomer be an, and that of (R)-isomer – bn. Let us add one more mmol of re-
+
+                                                                                       an2
+agents. The yield of each alcohol is proportional to its fraction, hence additionaly 2
+                                                                                    an + bn2
+
+                   bn2
+mmol of (S)- and 2       mmol of (R)-isomer are formed. The new fraction of (S)-isomer
+                an + bn2
+is:
+
+                                          an2                 an2
+                                  nan + 2          nan + 2
+                                                        an + (1 - an )
+                                                                       2
+                                        an + bn2
+                          an +1 =                =
+                                      n +1               n +1
+
+Now we need to solve the inequalities an+1 > 0.7; 0.9; 0.99 with the initial condition a1 =
+0.55. It is easily done numerically. The iteration program can be written in any language.
+For example, the procedure in MathCad package has the form:
+                                                 n := 436
+                                  r := a ¬ 0.55
+                                           for x Î 1 .. n
+                                                                     2
+                                                                 a
+                                                  a× x +
+                                                             2                2
+                                                            a + ( 1 - a)
+                                            a¬
+                                                             x+ 1
+                                                 r = 0.99001
+
+                                                     113

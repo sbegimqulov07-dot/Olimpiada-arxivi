@@ -1,0 +1,41 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+      one electron from an electron pair in a bonding orbital, so IE(CN) and IE(N2)
+      should be similar. We would expect that IE(N2) should be somewhat higher than
+      IE(CN), however, because the overlap between atomic orbitals on two N atoms
+      will be better than that between atomic orbitals on C and on N, so N2 should have
+      the highest ionization energy. Literature values for these quantities (IE(CN) =
+      1359 kJ mol-1, IE(N2) = 1503 kJ mol-1, IE(NO) = 894 kJ mol-1) support these
+      expectations. Note that IE(NO) is much lower than the other two ionization
+      energies, indicating the greater ease of removing an electron from an antibonding
+      orbital rather than a bonding one.
+c).    Formation of N2– or NO– involves addition of an electron to an antibonding
+      orbital in each case. In contrast, formation of CN– involves placing the additional
+      electron in the π bonding orbital (which also achieves an electronic structure
+      isoelectronic with that of N2). Thus we would expect CN to have the highest
+      electron affinity, and this is borne out by the literature values (EA(CN) = 369 kJ
+      mol-1, EA(N2) ~ 0 kJ mol-1, EA(NO) ~ 9 kJ mol-1).
+
+d).   There are two competing effects here. Firstly, overlap will generally be strongest
+      between atomic orbitals of identical nuclei; thus we would expect N2 to have the
+      highest bond strength. However, the comparison is more complex because NO+
+      and CN– are charged species: the dissociation processes are, respectively,
+                                    CN–      →      C– + N
+
+      (since C turns out to have a higher electron affinity than N),
+                                    N2       →       N + N
+
+                             and NO+         →      N + O+
+
+      (since O happens to have a lower ionization energy than N).
+      Bond formation tends to stabilize a charge, whether positive or negative, and so
+      despite the inherently better overlap in N2, it will not necessarily be N2 which has
+      the highest bond strength of the three isoelectronic species. In the absence of
+      further information, the question can't be answered with confidence.
+      (For the record, current literature values yield D[(C–N)–] = 994 kJ mol-1; D(N–N)
+      = 946 kJ mol-1; and D[(N–O)+] = 1051 kJ mol-1. So charge delocalization wins
+      out over better N–N overlap in both cases.)
+
+
+
+
+Melbourne, Australia, July 1998                                                        49

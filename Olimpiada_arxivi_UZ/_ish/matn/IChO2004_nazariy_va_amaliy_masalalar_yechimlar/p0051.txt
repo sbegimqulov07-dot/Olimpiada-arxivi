@@ -1,0 +1,121 @@
+   P1             2
+                          Grading scheme for mentors only
+                                                                                                                                P1                           2
+
+
+1.4   Step 1, yield [%] of the product measured by the organizer:                                                                           (30.0 points)
+                                                                                  35
+                                                                                                                                 91; 30          95; 30
+
+      f(x) = 0                x < 61                                              30
+
+                                                                                  25
+      f(x) = x – 61          61 ≤ x ≤ 91                                          20
+
+
+
+
+                                                                        points
+      f(x) = 30              91 < x ≤ 95         master value                     15
+
+
+      f(x) = –3 x + 315      95 < x ≤ 105                                         10
+
+                                                                                  5
+      f(x) = 0                x > 105                                             0
+                                                                                           0; 0                     61; 0                           105; 0
+
+
+      m2 · M1 · m1–1 · M2–1 · 100 = x
+                                                                                       0                            50                       100                 150
+                                           [%]                                                                                yield [%]
+
+
+
+
+1.5   Step 1, melting point [°C] of the product measured by the organizer:                                                                  (10.0 points)
+
+      f(x) = 0                    x < 146.0                                       12
+                                                                                                                     155,7; 10          156,2; 10
+
+      f(x) = +1.03093 x + 150.51546                                               10
+
+
+                              146.0 ≤ x < 155.7                                    8
+
+
+
+
+                                                                        points
+      f(x) = 10                  155.7 ≤ x ≤ 156.2                                 6
+
+                                 master value                                      4
+
+
+      f(x) = –5.55556 x + 877.77778                                                2
+                                                                                                  146; 0                                    158; 0
+                              156.2 < x ≤ 158.0                                    0
+                                                                                    140                             150                      160                 170
+      f(x) = 0                    x > 158.0                                                                              melting point [°C]
+
+
+
+
+1.6   Step 2, yield [%] of the product measured by the organizer:                                                                           (30.0 points)
+                                                                                  35
+                                                                                                                     70; 30             80; 30
+                                                                                  30
+      f(x) = 0                x < 30
+                                                                                  25
+
+      f(x) = 0.75 x – 22.5 30 ≤ x ≤ 70                                            20
+                                                                        points
+
+
+
+
+      f(x) = 30              70 < x ≤ 80         master value                     15
+
+                                                                                  10
+      f(x) = –1.5 x + 150 80 < x ≤ 100
+                                                                                  5
+
+      f(x) = 0                x > 100                                             0
+                                                                                           0; 0     30; 0                                         100; 0
+
+                                                                                       0                            50                       100                 150
+      m3 · M2 · m2–1 · M3–1 · 100 = x      [%]                                                                                yield [%]
+
+
+
+
+1.7   Step 2, melting point [°C] of the product measured by the organizer:                                                                  (20.0 points)
+
+                                                                                  25
+
+      f(x) = 0                  x < 162                                                                                       172; 20      174; 20
+                                                                                  20
+
+      f(x) = 2 x – 324         162 ≤ x ≤ 172
+                                                                                  15
+                                                                         points
+
+
+
+
+      f(x) = 20                172 < x ≤ 174        master value
+                                                                                  10
+
+      f(x) = – 10 x + 1760     174 < x ≤ 176
+                                                                                   5
+      f(x) = 0                  x > 176                                                                    162; 0                                176; 0
+                                                                                   0
+                                                                                    150                      160                 170                 180         190
+                                                                                                                          melting point [°C]
+
+
+
+A penalty of 10 points will be given if melting point tubes are not filled by the student.
+Accuracy of points for 1.4 – 1.7: rounding value is one digit after the decimal point.
+
+                                                                                                                                                   Mentor 1

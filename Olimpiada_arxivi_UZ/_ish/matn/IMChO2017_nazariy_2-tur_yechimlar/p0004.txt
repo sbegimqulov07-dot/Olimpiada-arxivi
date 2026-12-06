@@ -1,0 +1,46 @@
+51th International Mendeleev Olympiad, 2017                                                        Astana
+2nd theoretical tour                                                                             Solutions
+      However, during the production process, the secondary carbocation C6H11+ is isomerized to a
+more stable tertiary and a salt is formed in which the cation is a tertiary methylcyclopentyl
+carbocation (for the equation 0.5 points, the structure 0.5 points, 1 point in total):
+
+
+
+      The sharp increase in acidity when replacing B–H bonds on B–Cl bonds can be attributed to
+the greater electronegativity of chlorine. Then the replacement of chlorine atoms by fluorine atoms
+should lead to an even stronger effect. Indeed, in 2013, the superacid H [CHB11F11] was
+synthesized, which at the moment is the strongest superacid. The mass fraction of boron in it is
+equal to 34.78% (the formula is 0.5 points, the mass fraction is 0.5 points, 1 point in total)
+
+
+Problem 3 (author Kandaskalov D.V.)
+1.    The main unknown compounds are the binary ones А-I. The analysis of the scheme shows us
+that one of the elements is the Hydrogen (X or Y) as the compound L which forms from F and
+oxygen is the acid.
+      We can calculate the molecular weight of Н, using the fact that H·HCl contains only one
+chlorine atom:
+                                          Ar (Cl)         35.5
+                          M(H + HCl) =            ×100% =      ×100% = 83.5g/mol
+                                           w Cl           42.5
+
+      The molar weight of Н is 47 g/mol. We could say for sure that this compound does not
+contain the non-metals of third period: Si, P, S, as H could have no more than one of these atoms,
+but the number of hydrogen atoms would be more than 10 which is unrealistic. The atoms of Cl and
+Ar are excluded automatically. Thus remains only second period of elements. Н could not be a
+hydrocarbon as it molar mass is uneven. We have only two variants, B or N: N3H5 or B4H4.
+      Then, we can proceed with triangle: К–А–В.
+      The molar weight of W: М=ρ·VM=1.964·22.4 = 44 g/mol permits us to conclude that this gas
+is CO2 or N2O. Knowing, that there no many ways for N2O synthesis we exclude this variant, thus
+the gas is CO2.
+      Let’s write the reaction К→В with known compounds:
+                                      К + NaOCl → B + CO2 + NaCl
+      From conservation mass law, we conclude that molecules K and B differs by СО fragment i.e. by
+28 g/mol. Now, we can calculate the molar masses of both compounds (x - the molar weight of B):
+                                              0.72 0.384
+                                                     =   Þ x =32
+                                              x + 28   x
+
+
+
+
+                                                     -4-

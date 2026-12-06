@@ -1,0 +1,53 @@
+                                     TH
+                            THE 28        INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+     For a more accurate computation of Avogadro’s number the half-life of radon
+     T1/2(Rn) = 3.83 days cannot be neglected as it is comparable with the duration of
+     experiment t and not all of radon atoms decayed to the end of experiment.
+3.4 Choose which of the plots given below displays the time dependence of the number
+     NRn of radon atoms in the course of the experiment.
+       A                        B                         C                         D
+          NRn                      NRn                        NRn                     NRn
+
+
+
+
+       0 10 20 30 40 t, days     0 10 20 30 40 t, days    0 10 20 30 40 t, days     0 10 20 30 40 t, days
+
+
+
+3.5 Choose which of the plots given below shows the time dependence of the volume of
+     helium in the course of the experiment.
+           E                          F                        G                        H
+             VHe                          VHe                      V He                  VHe
+
+
+
+
+           0 10 20 30 40 t, days      0 10 20 30 40 t, days    0    10 20 30 40   t, days 0 10 20 30 40 t, days
+
+3.6 Choose the relation between the decay rate k of any given nuclide and its half-life
+     T1/2.
+3.7 a)         Using a short kinetic scheme
+             Ra  → Rn →
+                      k              k
+                 1       2
+                            RaA
+             (where k1 and k2 are the rate constants of the corresponding reactions) and the
+                          plot which you have selected in question 4, write a relation between
+             the number of radon atoms at the end of experiment N’Rn and the number of
+             radium atoms NRa.
+                Calculate N’Rn using the rate of radium decay given above (x = 3.42×10
+                                                                                                                  10
+     b)
+                α-particles per gram of radium per second).
+3.8 How many helium atoms could be formed from radon atoms remaining at the end of
+     experiment N’Rn, if all these atoms had decayed to RaD?
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,                                602
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

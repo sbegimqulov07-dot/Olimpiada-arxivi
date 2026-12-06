@@ -1,0 +1,47 @@
+i)   Only one of the non-radioactive Group IIA metals can form a peroxide when heated
+     in air at atmospheric pressure. Which one? Estimate a limit for the size of its cation
+     on the basis of our model.
+
+j)   In conclusion, you can see that the extremely strong reducing ability of the alkali
+     metals and the fact that some do not completely reduce oxygen when they burn in air
+     have a common underlying reason. What is this?
+
+
+Problem 24
+Let us examine three galvanic cells:
+     Pt(s) | H2(g) | HCl(aq) | Cl2(g) | Pt(s)
+     Pb(s) | PbCl2(s) | HCl(aq) | H2(g) | Pt(s)
+     Pb(s) | PbSO4(s) | K2SO4(aq) || KNO3(aq) || KCl(aq) | PbCl2(s) | Pb(s)
+
+a)   Write down the equation for the cell reactions.
+
+b)   Estimate the standard cell reaction potential of the galvanic cells at 25 °C based on
+     thermochemical data.
+
+c)   Write down the cathode and the anode reactions in the galvanic cells if the measured
+     electromotive force equals the standard cell reaction potential.
+
+d)   Calculate the equilibrium constant for the cell reactions.
+
+e)   How do the electromotive forces change with temperature?
+Let us define a ‘thermal efficiency’ parameter as the theoretical maximum of the ratio
+between the electrical work and the enthalpy change in the cell.
+
+f)   What are the values of this parameter for these cells? What can we conclude from
+     these numbers?
+Thermochemical data at 25 °C:
+
+               ∆fHº /kJ mol–1 Sº/J mol–1 K–1
+     Cl2(g)              0.0         223.1
+     H2(g)               0.0         130.7
+     HCl(aq)          –167.2           56.5
+     K2SO4(aq)       –1414.0         225.1
+     KCl(aq)          –419.5         159.0
+     Pb(s)               0.0           26.4
+     PbCl2(s)         –359.4         136.0
+     PbSO4(s)         –920.0         148.5
+
+
+
+
+34

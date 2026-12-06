@@ -1,0 +1,24 @@
+Name:                                                                 Code:
+c.   The allowed electronic energies of H atom are given by the expression
+
+           RH
+     E      , n  1, 2,      where RH = 13.5984 eV, 1 eV = 1.602×10-19 J
+           n2
+     i.    The total energy of H2 molecule in its ground state is -31.675 eV, relative to the same
+           reference as that of hydrogen atom. Calculate the dissociation energy in eV of a hydrogen
+           molecule in its ground state such that both H atoms are produced in their ground states.
+
+     H2  2H
+     For n = 1, E =2(-13.5984) – (-31.675) = 4.478 eV                             (2 pt)
+
+
+
+     ii.   A H2 molecule in the ground state dissociates into its atoms after absorbing a photon of
+           wavelength 77.0 nm. Determine all possibilities for the electronic states of H atoms
+           produced. In each case, what is the total kinetic energy in eV of the dissociated hydrogen
+           atoms?
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                          10

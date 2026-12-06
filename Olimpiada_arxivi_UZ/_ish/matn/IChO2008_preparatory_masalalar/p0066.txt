@@ -1,0 +1,53 @@
+     A very rough estimate:
+               [FeCl2+ ]    0.911
+     K st =            −
+                         =             = 115
+              [Fe ][Cl ] 0.089 ⋅ 0.089
+                 3+
+
+
+
+c)   Eº4 = 0.356 V
+                        [Fe(CN) 36 − ]
+     β 6 (FeIII) =
+                     [Fe 3 + ] ⋅ [CN − ] 6
+
+                       [Fe(CN) 64 − ]
+     β 6 (FeII) =
+                     [Fe 2+ ] ⋅ [CN − ] 6
+     Eº4 = Eº3 + 0.059 lg(β6(FeII)/β6(FeIII))
+     β6(FeII)/ β6(FeIII) = 10–7.05 = 8.90·10–8
+
+        n5E5o′ + n6E6o
+d)   E=
+          n5 + n6
+     H3AsO4 + 2H+ + 2e– = H3AsO3 + H2O
+     Eº5´ = Eº5 + (0.059/2) lg [H3O+]2 = Eº5 – 0.059 pH = 0.442 V
+     E = (2·0.442 + 0.356)/3 = 0.413 V
+     0.413 = 0.442 + 0.059/2 lg([H3AsO4]/[H3AsO3])
+     [H3AsO4]/[H3AsO3] = 0.107
+
+e)   E6 = Eº6 + 0.059/2 lg([I3–]/ [I–]3) = 0.540 + (0.059/2)·2 = 0.599 V
+     E5 = 0.599 V = 0.560 – 0.059 pH
+     pH = – 0.66
+
+
+Problem 13
+a)   T1 = 282.85 K and L1 = 2.10·10–11. Therefore ∆rGº1 = –RT1lnL1 = 57.8 kJ/mol.
+     T2 = 298.15 K and L2 = 1.56·10–10. Therefore ∆rGº2 = –RT2lnL2 = 56.0 kJ/mol.
+
+     Using ∆G = ∆H – T∆S gives ∆rSº = 119 J mol–1 K–1 and ∆rHº= 91.3 kJ mol–1, if we
+     assume that ∆rHº and ∆rSº are independent of temperature in this limited range.
+
+     Extrapolating to 50 °C ∆rGº3 is 53.0 kJ/mol, thus L3 = exp(–∆rGº/RT) =
+     2.71·10–9. The solubility is c = L3 = 5.2·10–5 mol/dm3, that is 7.5 mg/dm3.
+
+b)   Let us suppose that the concentration of Cl– ions is relatively high at equilibrium. This
+     means that [Ag+] is relatively low and it can be neglected in comparison with [AgCl2–].
+     [AgCl]total = 5.2·10–5 mol/dm3 = [AgCl2–] + [Ag+] ≈ [AgCl2–]
+          [AgCl2− ]    [AgCl]total
+     β=     +    − 2
+                     =
+        [Ag ][Cl ]       L[Cl− ]
+
+66

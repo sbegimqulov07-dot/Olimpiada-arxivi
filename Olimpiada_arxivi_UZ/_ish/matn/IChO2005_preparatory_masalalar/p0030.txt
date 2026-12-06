@@ -1,0 +1,53 @@
+Problem 13: Carbocations and Aromaticity
+
+Carbocations are reactive intermediates having a charge of +1 on the central carbon atom, with
+three groups attached. The carbocation center is electron deficient and lies in the same plane of
+the three attached atoms. Proton NMR is one of the primary instrumental methods applied to
+determine the structure and properties of carbocations.               In a superacid media, such as SbF5,
+stable carbocations can be generated and directly observed by NMR.                   SbF5 is a strong Lewis
+                                                      -                 -
+acid that complexes with a weak base such as F to form SbF6 .
+
+
+13-1   What is the product A in the following reaction?
+
+                                          F
+                                                          SbF5
+                                    H3C                                  A
+                                              CH3
+                                      H3 C
+
+13-2   Two proton NMR spectra of (CH3)3CF were obtained using neat (CH3)3CF and (CH3)3CF
+       in SbF5, respectively.     One spectrum, denoted as spectrum I, showed a singlet at δ 4.35,
+       and the other, spectrum II, revealed a doublet at δ 1.30 with a coupling constant J = 20 Hz.
+       Which spectrum was obtained from (CH3)3CF in SbF5?
+
+
+13-3   Tropylium ion B is one of the most stable carbocations.               How many π electrons are there
+       in the tropylium ion?
+
+                                                  H        H
+
+                                              H                H
+                                                      +
+                                              H                H
+                                                      H
+                                                      B
+
+13-4   Is tropylium ion B an aromatic structure?           Explain.
+
+
+13-5   The chemical shift of benzene in the 1H NMR spectrum is δ 7.27.                What does the proton
+       NMR spectrum of B look like?
+
+       (a) A singlet at δ 9.17.
+
+       (b) A singlet at δ 5.37
+
+       (c) A triplet at δ 9.17.
+
+       (d) A Triplet at δ 5.37.
+
+
+
+                                                      18

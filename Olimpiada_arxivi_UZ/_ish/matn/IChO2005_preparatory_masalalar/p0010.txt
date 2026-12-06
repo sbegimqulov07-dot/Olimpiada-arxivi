@@ -1,0 +1,43 @@
+Nature of Special Risks (R)
+R1        Explosive when dry.
+R2        Risk of explosion by shock, friction, fire or other sources of ignition.
+R3        Extreme risk of explosion by shock, friction, fire or other sources of ignition.
+R4        Forms very sensitive explosive metallic compounds.
+R5        Heating may cause an explosion.
+R6        Explosive with or without contact with air.
+R7        May cause fire.
+R8        Contact with combustible material may cause fire.
+R9        Explosive when mixed with combustible material.
+R 10      Flammable.
+R 11      Highly flammable.
+R 12      Extremely flammable.
+R 13      Extremely flammable liquefied gas.
+R 14      Reacts violently with water.
+R 15      Contact with water liberates highly flammable gases.
+R 16      Explosive when mixed with oxidizing substances.
+R 17      Spontaneously flammable in air.
+R 18      In use, may form flammable/explosive vapour-air mixture.
+R 19       May form explosive peroxides.
+R 20      Harmful by inhalation.
+R 21      Harmful in contact with skin.
+R 22      Harmful if swallowed.
+R 23      Toxic by inhalation.
+R 24      Toxic in contact with skin.
+R 25      Toxic if swallowed.
+R 26      Very toxic by inhalation.
+R 27      Very toxic in contact with skin.
+R 28      Very toxic if swallowed.
+R 29      Contact with water liberates toxic gas.
+R 30      Can become highly flammable in use.
+R 31      Contact with acids liberates toxic gas.
+R 32      Contact with acids liberates very toxic gas.
+R 33      Danger of cumulative effects.
+R 34      Causes burns.
+R 35      Causes severe burns.
+R 36      Irritating to eyes.
+R 37      Irritating to respiratory system.
+R 38      Irritating to skin.
+
+
+
+                                                    44

@@ -1,0 +1,42 @@
+50th International Mendeleev Olympiad, 2016                                               Moscow
+2nd theoretical tour                                                                     Solutions
+                                  cHCl × Vsolution = cKOH × V1 Þ
+                                             cKOH × V1 0.600 × 3.5
+                                  cHCl =                =          = 0.014 M
+                                              Vsolution   100
+                                  cH n B × Vsolution = cKOH × V2 Þ
+                                             сKOH × V2 0.600 × 2.5
+                                  cH n B =              =          = 0.010 M
+                                              Vsolution   100
+
+As the initial solution was diluted 5-fold, the initial concentrations of HCl and НnВ are five
+times larger: 0.070 and 0.050 М, respectively (1 point for each concentration, 4 points
+total).
+
+
+Problem 2 (authors A.S. Dubenskiy, M.K. Beklemishev)
+    1. а) Formation of potassium hexanitritocobaltate(III) (1 point):
+    CoCl2 + 7KNO2 + 2CH3COOH = K3[Co(NO2)6]↓ + 2KCl + NO + 2CH3COOK + H2O
+        б) Reaction between permanganate and nitrite ions in acidic medium (1 point):
+    2MnO4– + 5NO2– + 6H+ = 2Mn2+ + 5NO3– + 3H2O
+        в) Reaction between permanganate and hexanitritocobaltate(III) (2 points):
+    5K3[Co(NO2)6] + 11MnO4– + 28H+ = 5Co2+ + 11Mn2+ + 30NO3– + 14H2O
+    2. Calculation of the amount of cobalt salt in analyte solution using titration results:
+        nCo = 5/11× c(MnO4–) × V(MnO4–) = 5/11 × 0.0500 × 13.75 / 1000 = 3.125·10–4 mol
+        in the 10.00-mL aliquote. In a 100-mL flask this amount is 10 times higher. Thus ,
+        the concentration of cobalt salt in initial solution:
+        с(Co(II)) = 3.125·10–4 mol × 10 / 0.1L = 0.03125 М (2 points).
+    3. All mentioned factors are right (a, b, c, d, e) (0.4 points for each right answer, total 2
+        points).
+    4. Calculation of salt solubility in the stock solution:
+        а) concentration of added potassium salt:
+        с(K+) = 5.0 mL × 0.20 М / (100 + 2 + 5)mL = 9.35·10–3 М (0.5 points);
+        б) concentration of the complex ion calculated using the solubility product value
+        given:
+        [Co(NO2)6]3– = KS / [K+]3 = 4.3·10–10/ (9.35·10–3)3 = 5.3·10–4 М (1 point);
+        в) solubility, g/L:
+        S = [Co(NO2)6]3– × M(K3[Co(NO2)6]) = 5.3·10–4 М × 374 g/mol = 0.20 g/L (0.5
+        point, total 2 points).
+
+
+                                                       -3-

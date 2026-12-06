@@ -1,0 +1,47 @@
+                                 38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Procedure A
+
+
+1.   Record the ambient temperature (T) and atmospheric pressure (p).
+2.   Weigh a flask. Record W1.
+         W1 = W(flask) + W(air)            (1)
+3.   Place crushed dry ice at the bottom of the flask and allow time for sublimation to
+     occur. After a while, make sure that there is no solid dry ice remaining and
+     measure the temperature inside the flask. Wait until temperature is equalized with
+     the openings loosely covered with aluminum foil to let carbon dioxide at room
+     temperature and atmospheric pressure fill the flask, wipe out condensed water on
+     the outer surface of the flask, and weigh. Record W2.
+         W2 = W(flask) + W(CO2)            (2)
+4.   Seal the opening of the side arm with a rubber stopper. Fill the flask to the rim with
+     water and measure volume of the water with a graduated cylinder. This is the
+     volume of carbon dioxide in the flask (V). Calculate the weight of air, W(air),
+     occupying this volume under the experimental conditions. Assume that 78% of air
+     is nitrogen, 21% oxygen, and 1% argon. A mole of air weighs 29.0 g. Calculate
+     W(flask) from (1) and W(air). Then calculate W(CO2) from (2) and W(flask).
+5.   Determine the molecular weight of carbon dioxide from W(CO2) and W(air).
+         MW(CO2) = (29.0)[W(CO2)/W(air)]
+6.   Also determine the molecular weight of carbon dioxide using the ideal gas law.
+         pV = [W(CO2)/MW(CO2)]RT
+
+
+Procedure B
+
+
+1.   Connect two flasks through their side arm with one piece of rubber tube. Elevate
+     one flask and place a sufficient amount of crushed dry ice at the bottom of this
+     flask. Seal the opening of this elevated flask with a rubber stopper and let carbon
+     dioxide gas overflow through its side arm, and fill the receiving (lower) flask.
+2.   Once a sufficient amount of carbon dioxide has overflowed, weigh the receiving
+     flask filled with carbon dioxide after covering its openings with aluminum foil. The
+     advantage of this procedure is that carbon dioxide in the receiving flask is at room
+     temperature and atmospheric pressure.
+3.   Determine the volume, V, and weight of the flask as in Procedure A.
+4.   Repeat until consistent weight of carbon dioxide in the flask is obtained.
+5.   Determine the molecular weight of carbon dioxide as above.
+
+
+
+                                             56

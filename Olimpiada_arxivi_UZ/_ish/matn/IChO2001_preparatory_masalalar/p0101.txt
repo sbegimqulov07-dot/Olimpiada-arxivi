@@ -1,0 +1,43 @@
+                              33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+            3Na+ ions per unit cell and one at body center. Thus, a total of 3 + 1 = 4
+            Na+ ions per unit cell.
+
+            Number of Cl- ions is: six at the center of the faces shared equally by
+            two unit cells, thereby effectively contributing 6 × 1/2 = 3 Cl− ions per
+            unit cell and eight at the corners of the unit cell shared equally by eight
+            unit cells thereby effectively contributing 8 × 1/8 = 1 Cl- ion per unit cell.
+            Thus, a total of 3+ 1 = 4 Cl- ions per unit cell.
+
+            Hence, the number of formula units of NaCl per unit cell = 4Na+ + 4Cl−
+            = 4NaCl
+
+     iv.    The face diagonal of the cube is equal to √2 times 'a' the lattice
+            constant for NaCl. The anions/anions touch each other along the face
+            diagonal. The anion/cations touch each other along the cell edge.
+
+            Thus, a = 2 (rNa+ + rCl-)                       ……………..(1)
+
+            Face diagonal √2 a = 4 rCl-                     ……………..(2)
+
+            Substituting for 'a' from (1) into (2) we get :
+
+            √2 × 2 (rNa+ + rCl-) = 4 rCl- from which,
+
+            the limiting radius ratio rNa+ / rCl- = 0.414
+
+     v.     The chloride ion array is expanded to make the octahedral holes large
+            enough to accommodate the sodium ions since, the rNa+/ rCl- ratio of
+            0.564 is larger than the ideal limiting value of 0.414 for octahedral six
+            coordination number.
+
+     vi.    As the cation radius is progressively increased, the anions will no
+            longer touch each other and the structure becomes progressively less
+            stable. There is insufficient room for more anions till the cation / anion
+            radius ratio equals 0.732 when, eight anions can just be grouped
+            around the cation resulting in a cubic eight coordination number as in
+            CsCl.
+
+
+Mumbai, India, July 2001                                                               81
+                                                                                        81

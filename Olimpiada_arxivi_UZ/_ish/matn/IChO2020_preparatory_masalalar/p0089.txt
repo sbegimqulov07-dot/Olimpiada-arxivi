@@ -1,0 +1,46 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY         Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 23. Reaction Kinetics with Absorbance Measurement
+
+It is often experimentally convenient to use an analytical method that provides an instrumental
+signal that is proportional to concentration, rather than providing an absolute concentration.
+Absorbance, fluorescence intensity, and conductance are examples of this type of instrument
+response. The requirements are that the reactants and products both give a signal that is directly
+proportional to their concentrations and there is an experimentally usable change in the observed
+property as the reactants are transformed into the products. In this experiment, absorption
+spectroscopy and Beer’s law can be used.
+
+A is the reactant and B is the only product (A → B) and both give an absorbance at selected
+wavelength that is directly proportional to their concentrations. In this experiment, ƐA≠ƐB, where
+Ɛ is the molar absorptivity.
+
+For the hydrolysis of A to B in aqueous solution, the absorbance-time data are given in the Table
+below. The experimental conditions: pH of the medium is 7.0 and temperature is 25 °C. The
+initial A concentration is 4.0 × 10–6 M and measurements are recorded at 400 nm in a 5-cm cell.
+
+                                    t/s                        At
+                                     0                       0.0840
+                                    20                       0.1090
+                                    60                       0.1515
+                                   120                       0.2010
+                                   160                       0.2255
+                                   200                       0.2440
+                                    ∞                        0.3170
+
+23.1. Calculate the molar absorptivities of A and B under these conditions.
+
+23.2. Find the rate constant.
+
+23.3. Find the half-life (t1/2).
+
+23.4. After how many seconds [A] is equal to 1.0 × 10–6 M?
+
+23.5. If k is equal to 0.01029 s–1 at 30 °C, calculate Ea.
+
+
+
+
+                                                                                               87

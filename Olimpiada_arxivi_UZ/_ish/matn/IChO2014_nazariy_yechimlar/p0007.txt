@@ -1,0 +1,40 @@
+                                                                                 1 point
+
+
+                                                                                 1 point
+
+
+
+
+5.2 Levels with the same energy are said to be degenerate. Draw a sketch showing all
+the energy levels, including any degenerate levels, that correspond to quantum
+numbers having values of 1 or 2 for a cubic box.
+ E111: only a single state.
+ E112: triple degenerate, either nx, ny or nz can equal to 2.
+ E122: triple degenerate, either nx, ny or nz can equal to 1.
+ E222: single state.
+                              Energy diagram:
+            Cubic box
+E222
+                                                                     Energy
+
+
+E122                                            These are no longer degenerate
+                                                                                 4 pts
+
+
+
+
+E112                                            These are no longer degenerate
+
+
+
+
+E111
+
+
+
+
+                                                                                           7
+       th
+The 46 IChO – Theoretical Examination. Official English Version

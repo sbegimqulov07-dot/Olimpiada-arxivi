@@ -1,0 +1,48 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY     Preparatory problems: THEORETICAL
+
+
+24.9.
+
+ ☒ The band observed at 496 nm is attributed to the monomeric form.
+ ☒ If there were only the monomeric form, the ratio of absorbance peaks (A475/A496)
+   would remain constant.
+ ☒ To reduce dimerization, the concentration of AO should be reduced.
+
+24.10. The equilibrium constant for dimerization, KD, can be expressed as
+
+        [D2 ] 𝑘𝑓 1.27 × 108 mol−1 dm3 s−1
+𝐾𝐷 =         =  =                         = 3.03 × 103 mol−1 dm3
+        [D]2 𝑘𝑑       4.18 × 104 s−1
+
+                                              2𝐷 ⇌ 𝐷2
+ Initially:
+                                        1.0 × 10–5 ---
+
+ Reaction:                                            𝑥
+                                                –x +
+                                                      2
+                                                      𝑥
+ At equilibrium:                   (1.0 × 10–5 – x) +
+                                                      2
+
+                  𝑥
+     [D2 ]        2
+𝐾𝐷 =       =                = 3.03 × 103 mol−1 dm3
+     [D]2 (1.0 × 10−5 − 𝑥)2
+
+𝑥 = 5.42 × 10−7 mol dm−3
+
+          𝑥
+[D2 ] =     = 2.71 × 10−7 mol dm−3
+          2
+
+The fraction of the dimeric form at equilibrium can be determined as:
+
+2.71 × 10−7
+            × 100% = 2.8%
+9.73 × 10−6
+
+
+
+
+                                                                                         159

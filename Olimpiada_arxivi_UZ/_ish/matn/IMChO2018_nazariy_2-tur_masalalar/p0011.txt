@@ -1,0 +1,40 @@
+52nd International Mendeleev Olympiad, 2018                                                       Minsk
+2nd theoretical tour                                                                           Problems
+1.    The electrode potential was measured in two buffer solutions with pH 4.00 and 7.00,
+obtaining the potential differences of 0.2094 V and 0.0352 V, respectively. Calculate the pH of the
+inner electrode solution and parameter S.
+      Under real-world conditions, the alkali metals cations can interfere with the measurement of
+the proton concentration, since the electrode glass is partially selective to these cations. This
+selectivity is determined by the selectivity constant kH/M, and the potential difference is determined
+by formula (2):
+                                                   [H+]test + kH/M∙[M+]
+                                         ΔE = S∙log      [H+]inner                       (2)
+2.    Determine the selectivity constant kH/Na of the electrode, knowing that the error in measuring
+the concentration of H+ ions for 0.2018 M solution of NaOH is 2018%.
+      Below is given a distribution diagram of all forms of inorganic acid HnA. This electrode was
+used to measure the pH value of two solutions: 0.100 M NanA and an acid salt 0.100 M NamHn–mA.
+The obtained potential values are –0.2376 and 0.1803 V respectively.
+
+
+
+
+           1                                      2                             3                4
+
+
+
+
+3.    According to the diagram, what is the basicity of the acid?
+4.    What forms of acid does correspond to each of four curves?
+5.    Find all acidity constants for НnA acid.
+      Quantitatively, the A ions were determined by precipitation of a silver salt: 20.0 mL of a
+solution prepared by dissolving 1.53 g of HnА∙0.5H2O in a 100 mL flask was titrated with 0.500 M
+AgNO3 solution in the presence of chromate and sodium acetate. The volumes spent in the titration
+were as follows: 12.15; 12.20; 12.75 mL.
+6.    What is the role of chromate and acetate during the titration? Write the corresponding
+chemical reactions.
+7.    Find the molecular mass of НnA and it formula, if А consists of two elements.
+
+
+
+
+                                                      - 11 -

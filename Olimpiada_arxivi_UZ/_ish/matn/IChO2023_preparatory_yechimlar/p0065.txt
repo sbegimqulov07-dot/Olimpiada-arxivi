@@ -1,0 +1,57 @@
+                         Solution – A Sweet Introduction to Peptides
+
+23.1
+
+         O
+
+    HO                   O
+                  H
+                  N
+       H2N                   O
+              O
+
+
+
+
+23.2
+
+
+             O
+    H2N
+                 O
+
+                                            O
+
+                                        O                   O
+                                                        H
+    H-Phe-OCH3                                          N
+                                         HN                     O
+                                                    O
+                                        O       O
+
+
+                                                    B
+
+
+Code for compound A using the three-letter amino acid notation:
+
+☐         Boc-Asp(tBu)-CO2H
+
+☐         Boc-Asp(tBu)-OH
+
+☐         Boc-Asp(tBu)-H
+
+☐         Cbz-Asp(Bn)-CO2H
+
+☒         Cbz-Asp(Bn)-OH
+
+☐         Cbz-Asp(Bn)-H
+
+
+Reagent C:
+
+☐         1% CF3CO2H in CH2Cl2
+
+☒         H2 (g), Pd/C
+
+☐         4M aqueous HCl

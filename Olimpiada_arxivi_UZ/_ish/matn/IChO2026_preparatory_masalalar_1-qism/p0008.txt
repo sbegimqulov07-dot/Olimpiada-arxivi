@@ -1,0 +1,59 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+
+Formulae
+
+
+    Ideal gas law                                                   𝑃𝑉 = 𝑛𝑅𝑇
+
+    Dalton law                                                       𝑃𝑖 = 𝑥𝑖 𝑃
+
+                                                                                 𝐼𝑡
+    Faraday law                                                     𝑛(𝑒 − ) =
+                                                                                 𝐹
+
+                                                                            𝐼0
+    Lambert–Beer law                                            𝐴 = log10      = 𝜀𝑐𝑙
+                                                                             𝐼
+
+                                                                                 ℎ𝑐
+    Energy of a photon                                             𝐸 = ℎ𝜈 =
+                                                                                 𝜆
+
+    Heat and temperature change                                    𝑄 = 𝑛𝐶m ∆𝑇
+
+    Gibbs energy definition                                        𝐺 = 𝐻 − 𝑇𝑆
+
+    Gibbs energy and equilibrium constant                        ∆𝑟 𝐺° = −𝑅𝑇 ln 𝐾
+
+    Enthalpy change dependence on temperature
+                                                         ∆𝑟 𝐻𝑇2 = ∆𝑟 𝐻𝑇1 + ∆𝑟 𝐶𝑝 (𝑇2 − 𝑇1 )
+    (at ∆𝐶𝑝 = const)
+
+    Entropy change dependence on temperature                                              𝑇2
+                                                            ∆𝑟 𝑆𝑇2 = ∆𝑟 𝑆𝑇1 + ∆𝑟 𝐶𝑝 ln
+    (at ∆𝐶𝑝 = const)                                                                      𝑇1
+
+                                                                                      [A− ]
+    Henderson–Hasselbalch equation                            pH = p𝐾𝑎 + log10
+                                                                                      [HA]
+
+                                                                            ∆𝑐
+    Average reaction rate                                             𝑟=
+                                                                            ∆𝑡
+
+    The rate law                                                  𝑟 = 𝑘[A]𝑥 [B]𝑦
+
+                                                                                  𝐸𝑎
+    Arrhenius law                                               𝑘 = 𝐴 exp (−         )
+                                                                                  𝑅𝑇
+
+                                                                    𝑐 = 𝑐0 𝑒 −𝑘𝑡
+                               st
+    Integrated rate law for a 1 order reaction                                 𝑐0
+                                                                     𝑘𝑡 = ln
+                                                                               𝑐
+
+
+                                                 8

@@ -1,0 +1,49 @@
+                47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.    ABC-1
+
+2. Diagnosis of diseases
+The derivative of glucose, 2-deoxy-2-(18F)fluoro-D-glucose (FDG), is the most common
+radiopharmaceuticals for diagnosis of cancer using positron emission tomography. The first step of
+FDG preparation is to produce a radionuclide fluoro-18 by nuclear reaction in a cyclotron. The next
+step is the radiochemical synthesis. Fluorine-18 is introduced into D-glucose molecule by
+nucleophilic substitution. 2-deoxy-2-(18F)fluoro-D-glucose once injected into the patient actively
+accumulates in cells of malignant tumors; this process is accompanied by decomposition of
+fluorine-18. This radionuclide is a β+ emitter – nucleus emits a positron (anti-electron). Positron
+interacts with an electron and after that annihilation occurs, which can be detected. This allows
+determining precisely the tumor sizes and type.
+
+
+2.1. Complete the nuclear reactions leading to various fluorine isotopes.
+                   18
+          a)            O+        → …+ 18F
+          b)       … + 12 D → 18F + α
+                   19
+          c)            F + 12 D → 20F + …
+                   16
+          d)            O + … → 18F +        +n
+
+
+2.2. The decay mode of unstable light nuclei depends on the ratio between the number of neutrons
+and protons in them. If this ratio is greater than that for a stable isotope then the nucleus decays in a
+β–-mode, if it is smaller – in a β+-mode.
+Determine the type of decay for the nuclei in the table:
+
+
+                             11              20            17           14
+      Nucleus                 С                   F             F        C
+Decay mode
+
+
+
+
+When nuclear reaction (a) is used for fluorine-18 preparation, the target material is presented as
+water enriched with H218O. The presence of usual water H216O leads to a side nuclear reaction with
+16
+     O, leading to the formation of isotope 17F.
+
+
+2.3. It is known that within five minutes after completion of irradiation of the target the ratio of
+radioactivities of 18F and 17F is 105. Assuming that irradiation time is short and the radioactivity of
+each isotope is proportional to the nuclear reaction yield and the mole fraction of a component in
+
+
+                                                      27

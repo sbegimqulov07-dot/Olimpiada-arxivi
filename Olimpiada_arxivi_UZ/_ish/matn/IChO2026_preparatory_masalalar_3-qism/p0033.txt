@@ -1,0 +1,51 @@
+                The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Q2. Write the corresponding ionic reaction equations.
+The solubility of silver halides AgHal (Hal = Cl−, Br−, I−) in an aqueous ammonia solution
+depends, in addition to other factors, on the solubility product (Ksp) of AgHal in water and
+the stability constant β of [Ag(NH3)2]+:
+
+         Ksp(AgCl)               Ksp(AgBr)                  Ksp(AgI)                  β(Ag(NH3)2+)
+     1.77 × 10−10               5.35 × 10−13             8.52 × 10−17                   2.5 × 107
+
+Q3. Calculate the solubility (M) of AgHal for each halogen anion (Cl−, Br−, I−) in 1.00 L of
+10% NH3 solution (ρ = 0.958 g·cm−3). Note: Assume that the activity of the species equals its
+concentration.
+Q4. Mix solution 1 with the provided reagents in the microplate according to the table
+below. If AgHal precipitate forms in reaction 2, add 70 µL of NH3 to the reaction mixture.
+Record your observations.
+                                                                    Solubility of        Colour of the
+ Reaction            Reaction      Precipitate     Colour of the
+                                                                   the precipitate         resulting
+ number              mixture        formed          precipitate
+                                                                       in NH3              solution
+
+              70 μL solution 1      □        □
+     1                                                                       -
+               + 70 μL BaCl2       Yes       No
+
+
+              70 μL solution 1      □        □                          □        □
+     2
+              + 70 μL AgNO3        Yes       No                        Yes       No
+
+              70 μL solution 1
+     3          + 70 μL HCl              –              –                    –
+              + 70 μL NaNO2
+
+Q5. Determine the anion An−. Assume that out of AgHal, only AgCl dissolves in ammonia
+solution at the given conditions.
+
+Part B: Quantitative analysis
+In this part of the problem, you need to determine the number of acidic protons and the
+molecular mass of Salt X by potentiometric titration.
+   1. Transfer 50.0 mL of solution 1 into a 250 mL plastic beaker using a volumetric
+      pipette.
+   2. Perform potentiometric titration of the resulting mixture with 0.2000 M NaOH
+      solution using a pH meter by adding 0.5 mL portions of NaOH until pH reaches 11.
+
+
+
+
+                                                  140

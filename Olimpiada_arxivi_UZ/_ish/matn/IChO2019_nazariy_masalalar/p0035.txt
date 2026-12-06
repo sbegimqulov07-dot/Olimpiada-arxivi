@@ -1,0 +1,34 @@
+                                                                                    Candidate: AAA-1
+
+
+
+
+                       γ =                               and             δ=
+
+
+8.   Choose in which condition(s) the half-life t1/2 corresponding to kobs can be expressed as
+             ln2
+     𝑡1/2 = 𝛾 (1 + 𝐾c [𝐂]0 ) given that [C]0 >> [Mcis]0. Mathematically justify your answer.
+
+       Very slow isomerization of Mcis within cyclodextrin
+       Very slow isomerization of free Mcis
+       CMcis very stable
+       CMtrans very stable
+
+Demonstration:
+
+
+
+
+9.   Assuming the condition(s) in task 8 satisfied, determine Kc by a linear regression using the data
+     below. You may use a calculator or plot a graph.
+      [C]0 (mol L−1)               t1/2 (s)             [C]0 (mol L−1)                t1/2 (s)
+            0                        3.0                  3.0·10−3                      5.9
+        1.0·10−4                     3.2                  5.0·10−3                      7.7
+        5.0·10−4                     3.6                  7.5·10−3                      9.9
+        1.0·10−3                     4.1                  1.0·10−2                     12.6
+
+
+
+
+51st IChO – Theoretical Exam                                                                       35

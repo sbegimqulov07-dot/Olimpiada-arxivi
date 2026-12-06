@@ -1,0 +1,42 @@
+                                 38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 36: Enzyme kinetics by catalase
+
+Introduction
+
+
+Catalysis is a central concept in chemistry and biology, essential in life and industrial
+processes. Enzymes are catalysts for biochemical reactions. In this experiment, the
+Michaelis-Menten kinetics of hydrogen peroxide decomposition (2H2O2 → 2H2O + O2)
+by catalase in potato juice will be investigated. Catalase is well known for its extremely
+high reaction rate. One catalase molecule can decompose 40 million hydrogen
+peroxide molecules in one second. Such a high rate is needed to scavenge reactive
+oxygen species and protect cellular components in the oxidative environment. The
+figure below shows a 3-dimensional structure of catalase from E. coli determined by X-
+ray crystallography.
+
+
+
+
+The number of moles of the evolved oxygen gas can be determined from its volume
+measured using a buret or from the pressure change in an enclosed reaction vessel.
+Reaction rate can be expressed as the number of moles of oxygen per unit time.
+An enzyme (E) combines with a substrate (S) and produces an enzyme-substrate
+complex (ES) with a rate constant k1. ES could be decomposed back to E and S with a
+rate constant k2 or concerted to a product (P) with a rate constant k3. The steady state
+condition for ES can be determined by equating the following rate equations.
+
+
+        d[ES]/dt = k1([E]tot - [ES])[S] ,   where [E]tot = [E] + [ES]
+        -d[ES]/dt = k2 [ES] + k3[ES]
+        [S]([E]tot - [ES])/[ES] = (k2 + k3)/k1
+
+
+        (k2 + k3)/k1 is defined as the Michaelis-Menten constant, KM.
+        Solving the last equation for [ES], one gets [ES] = [E]tot [S]/(KM +[S]).
+
+
+
+                                                 73

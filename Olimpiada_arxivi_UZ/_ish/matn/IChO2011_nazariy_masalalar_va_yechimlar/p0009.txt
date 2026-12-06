@@ -1,0 +1,55 @@
+Name:                                                                     Code:
+b.     To determine the amount of NH3 gas dissolved in water, produced during the combustion
+       process, a 10.00 mL sample of the aqueous solution was withdrawn from the reaction vessel
+       and added to 15.0 mL of 0.0100 M H2SO4 solution. The resulting solution was titrated with
+       0.0200 M standard NaOH solution and the equivalence point was reached at 10.64 mL.
+       (Kb(NH3) = 1.8 10-5; Ka(HSO4-) = 1.1 10-2)
+
+     i. Calculate pH of the solution in the container after combustion.
+
+
+
+
+     Total mmol H2SO4 = (15.00 mL)(0.0100 molL-1) = 0.150 mmol H2SO4
+
+     H2SO4 + 2NaOH  Na2SO4 + 2H2O
+
+     After back titration with NaOH,
+
+     mmol H2SO4 reacted = ½(mmol a H reacted)= ½ ( 0.64 mL 0.0200 molL-1)
+
+     mmol H2SO4 reacted = 0.1064 mmol H2SO4
+
+     Total mmol H2SO4 = 0.1064 mmol + mmol H2SO4 reacted with NH3 = 0.150 mmol H2SO4
+
+     mmol H2SO4 reacted with NH3 = 0.0436 mmol H2SO4
+
+     2NH3 + H2SO4  (NH4)2SO4
+
+     mmol NH3 = 2(mmol H2SO4 reacted with NH3) = 2(0.0436 mmol NH3) = 0.0872 mmol NH3
+
+
+ [NH3] =                     = 8.72×10-3 M
+
+ NH3(aq) + H2O(l)            NH4+(aq) + OH- (aq)
+     [NH3]o - x                    x        x
+
+
+     Kb = 1.8 10-5 =
+
+
+     -1.57 10-7 + 1.8 10-5 x + x2 = 0
+
+                       √
+     x=
+
+     x = [OH -] = 3.96 10-4 mol·L-1
+
+     pOH = - log[OH -] = 3.41
+
+     pH = 14.00 - 3.41 = 10.59                                                 (9 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                      6

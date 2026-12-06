@@ -1,0 +1,48 @@
+32nd International Chemistry Olympiad  Preparatory Problems
+
+
+Sets of related values of nt(238U), nt(206Pb) and n(204Pb) for different pieces of mineral
+originating from the same rock may be determined by mass spectrometry. Each such set
+would represent a separate point in a diagram with abcissa nt(238U)/n(204Pb) and ordinate
+nt(206Pb)/n(204Pb). Taken together, the points of several such sets ideally describe a straight
+line, denoted an isochron, and the age of the rock may be derived from the slope.
+The following sets of isotopic ratios were recently obtained for minerals of an Isua rock:
+
+
+               n(238U)/n(204Pb)                        n(206Pb)/n(204Pb)
+
+                     1.106                                     12.098
+
+                     1.883                                     12.733
+
+                     2.632                                     13.305
+
+                     2.859                                     13.567
+
+                     2.896                                     13.488
+
+                     3.390                                     13.815
+
+
+
+b.    Calculate the age of the Isua rock.
+c.    What is the significance of the y-axis intercept in the above-mentioned diagram?
+
+Problem 11 Lead Poisoning
+Environmental exposure to lead remains a major problem. In humans, toxic levels of
+lead in blood may be reduced through chelation therapy by administering ligands that
+potentially form stable Pb2+ complexes which are excretable through the kidneys. The
+edta4 ligand is used for this purpose owing to formation of the very stable [Pb(edta)]2
+complex (stability constant, K(Pb) = 1018.0 M1). The ligand is administered by infusion
+of a solution of Na2[Ca(edta)], the sodium salt of the comparatively less stable calcium
+complex [Ca(edta)]2 (stability constant, K(Ca) = 1010.7 M1). In the bloodstream,
+exchange of calcium for lead in the complex takes place, essentially.
+a.    The level of lead in a patients blood was found to be 83 mg/dL. Calculate the
+      molar concentration of lead in the patients blood.
+b.    In a model experiment an aqueous solution was prepared by dissolving amounts of
+      Ca(NO3)2·4H2O and Na2[Ca(edta)] resulting in formula concentrations of each
+      substance of 2.5 mM and 1.0 mM, respectively. Solid Pb(NO3)2 was added to the
+      solution so as to yield a total lead concentration corresponding to that in the
+
+
+8                                                              Copenhagen, Denmark, July 2000

@@ -1,0 +1,44 @@
+                                                                                       Candidate: AAA-1
+
+
+
+
+               Fig. 4 – Kinetic scheme for the isomerization of Mcis in the presence of C.
+
+The rate of disappearance r for the total amount of Mcis (free and complexed) is defined as
+                                         r = k1[Mcis] + k2[CMcis]
+
+Experimentally, r follows an apparent first order kinetic law with an apparent rate constant kobs:
+                                       r = kobs([Mcis] + [CMcis])
+
+                                𝛾+𝛿∙𝑘 [𝐂]
+7.   Demonstrate that 𝑘obs = 1+𝐾 2[𝐂] and express γ and δ in terms of known constant(s).
+                                    c
+
+
+Demonstration:
+kobs([Mcis]+ [CMcis]) = k1[Mcis] + k2 [CMcis]                             (0.5 point)
+          [𝐂𝐌𝐜𝐢𝐬]
+and Kc= [𝐌𝐜𝐢𝐬].[𝐂]                                                        (1.5 point: Kc)
+so [CMcis] = Kc [C] [Mcis]
+
+So kobs([Mcis]+ Kc [C] [Mcis]) = k1[Mcis] + k2 Kc [C] [Mcis],
+Which can be written as:
+                                             𝑘1 + 𝐾c ∙ 𝑘2 [𝐂]
+                                    𝑘obs =
+                                                1 + 𝐾c [𝐂]
+             γ = k1      (1 point)                  and                 δ = 𝐾c (1 point)
+Total: 4 points
+
+8.   Choose in which condition(s) the half-life t1/2 corresponding to kobs can be expressed as
+              ln2
+     𝑡1/2 =       (1 + 𝐾c [𝐂]0 ) given that [C]0 >> [Mcis]0. Mathematically justify your answer.
+               𝛾
+
+ Very slow isomerization of Mcis within cyclodextrin                     (2 points)
+ Very slow isomerization of free Mcis
+ CMcis very stable
+ CMtrans very stable
+
+
+51st IChO – Theoretical Exam                                                                         33

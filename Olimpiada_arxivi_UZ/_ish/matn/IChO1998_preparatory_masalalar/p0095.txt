@@ -1,0 +1,39 @@
+                            30th International Chemistry Olympiad Preparatory Problems
+      the highest P(N2O4) : P(NO2) ratio and thus the least uncertainty in KP.] At V =
+      10 mL, we now obtain
+            P(N2O4) = 7.5 × 10-2 atm
+            P(NO2) = 0.103 atm
+            KP = P(N2O4)/(P(NO2)2) = 7.07.
+      Using this revised value of KP, for the V = 1000 mL data, yields in turn P(N2O4) =
+      4.24 × 10-5 atm at 1000 mL. While this is somewhat higher than the value
+      determined on the first iteration, it does not make any significant difference to the
+      quantity 2P(N2O4) + P(NO2): consequently we have arrived at a self-consistent
+      solution, within the accuracy of the quoted measurements, of KP = 7.07.
+f).   The process responsible is the condensation of N2O4 at sufficiently high pressure:
+            N2O4 (g)             N2O4 (l).
+      The pressure stabilizes because gaseous N2O4 is in equilibrium with its liquid
+      form, and so P(N2O4) cannot exceed the N2O4 vapour pressure; equilibrium also
+      continues to exist between N2O4 and NO2, as governed by KP, and since P(N2O4)
+      is constrained, P(NO2) is also fixed. The pressure will remain constant with
+      continued compression [until the liquid itself begins to become compressed].
+      We can determine P(N2O4) and P(NO2) from KP and Ptot:
+            2NO2 (g)              N2O4 (g).
+            P(NO2) = x atm
+            P(N2O4) = (1.215 - x) atm
+            KP = 7.07 = (1.215 – x) / x2
+
+      ⇒     7.07x2 +x – 1.215 = 0.
+      Solution of this quadratic yields P(NO2) = x = 0.350 atm and P(N2O4) = 0.865
+      atm at V = 1 mL.
+      The equilibrium constant for N2O4 condensation is, by definition, KP = P(N2O4)-1.
+      [The activity of pure N2O4 (l) is unity, and so does not appear in the equilibrium
+      constant.] From P(N2O4) = 0.865 atm in equilibrium with the liquid, we find:
+            KP = 1.156.
+
+
+PROBLEM 21.
+a).   The following values are obtained:
+
+                       pH                     αY4–             [Y4–] / mol L-1
+
+Melbourne, Australia, July 1998                                                         81

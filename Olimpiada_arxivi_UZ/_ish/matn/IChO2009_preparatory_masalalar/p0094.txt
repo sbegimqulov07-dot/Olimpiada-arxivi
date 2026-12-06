@@ -1,0 +1,66 @@
+                                                                      Preparatory Problems
+
+
+                                (                         )
+                   hence − ln [ RBr]init − [ Br ] = k app t − ln([ RBr]init )
+                                                      -
+
+
+
+which can be written
+
+                        [Br - ] = [RBr]init (1 − exp[− k appt ])         [4]
+
+When the reaction has gone to completion, at time infinity, the concentration of
+bromide is equal to the initial concentration of RBr so Eqn. [4] can be written
+
+                            [Br - ] = [Br - ]∞ (1 − exp[−k appt ]) [5]
+           -
+where [ Br ]∞ is the concentration of Br– at time infinity. Equation [5] says that the
+                                                          -
+concentration of Br– approaches a limiting value of [ Br ]∞ with an exponential law.
+A similar relationship can be written for the other product, the quaternary ammonium
+                                                 +
+ion, whose concentration will be written [ R 4 Br ] .
+
+                            [R 4 Br + ] = [R 4 Br + ]∞ (1 − exp[−k app t ]) [6]
+
+We will assume that the conductance of the reaction mixture, G, is proportional to the
+concentration of the charged species present:
+
+                              G = λBr- [Br - ] + λR N + [R 4 N + ]
+                                                          4
+
+
+where λ are simply the constants of proportionality.
+
+
+
+Using Eqns. [5] and [6] to substitute for the concentration of Br– and R4N+ we find
+
+                                                              {                         }
+       G = λBr- {[Br −]∞ (1 − exp[− k appt ])} + λR N + [R 4 Br + ]∞ (1 − exp[−k app t ])
+
+               (                                  )
+                                                          4
+
+          = λBr - [Br −]∞ + λR N + [R 4 Br + ]∞ (1 − exp[− k appt ])
+                                 4
+
+          = G∞ (1 − exp[−k app t ])                                               [7]
+
+                                      (                              +
+                                                                          )
+where we have recognised that λBr - [Br −]∞ + λR N + [R 4 Br ]∞ is the conductance at
+                                                4
+time infinity, G∞.
+
+      Equation [7] can be rearranged to give a straight line plot:
+
+                                          G
+                                     1−      = exp[−k app t ]
+                                          G∞
+
+
+
+                                               P14

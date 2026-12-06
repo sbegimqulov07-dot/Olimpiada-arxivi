@@ -1,0 +1,65 @@
+         so,    Vo Ao = Vx Ax (V = volume,                         A = Activity,       x for pool water)
+                                                              10
+               2.0 x 1.0 = Vx (12.4 / (3.7 x 10 )
+
+                                                          9                        6
+         and     Vx(pool water) = 5.97 x 10 mL = 5.97 x 10 L
+
+
+
+
+Answer 3: Ion Exchangers
+
+                       2+                             +
+3-1-1    2 RNa + Ca         = (R)2Ca + 2 Na
+
+         or     2 RNa + CaCl2 = (R)2Ca + 2NaCl
+
+                                                                                                   2+                              -   +
+3-1-2(a) The tap water contains trace HCl after the adsorption of Ca                                    by the ion exchanger R H
+         and the chemical equation of the adsorption is:
+
+                        2+                        +
+           2 RH + Ca         = (R)2Ca + 2H
+
+           or    2 RH + CaCl2 = (R)2Ca + 2HCl
+
+3-1-2(b) RNa is suitable for drinking purpose. Because the product of the adsorption of Ca2+ by
+                   +                             +                                 2+
+         RNa is Na or NaCl while the product is H or HCl after the adsorption of Ca by RH.
+
+                                  +                                                                                    +   -
+3-2-1    The removal of H can be achieved by using the anionic ion exchanger R OH with the
+         equation:
+
+                               +      -
+           ROH + HCl = R Cl + H2O
+
+                                                                      +        -                                  2-
+3-2-2    Firstly, the anionic ion exchanger R OH is used to adsorb the SO4                                             ion with the
+         equation :
+
+                          2-         2-     -
+               2 ROH + SO4 = (R+)2SO4 + 2 OH
+
+                                                                                                                               -
+         Secondly, a standard solution of HCl can be used for the titration of the OH in the
+                                         2-                                -
+         solution after adsorption of SO4 by the anionic ion exchanger R+OH .
+
+                 +      -
+               H + OH = H2O                (Acid-Base Titration)
+
+                 +            +                           +          +
+3-3     RH + M = RM + H , Kc = [RM][H ] / ([M ][RH])                                                    (3-3-1)
+
+                        +
+        Kd = [RM] / [M ]                                                                                (3-3-2)
+
+                                      -3
+        S = ([RM] + [RH]) × 10                                                                          (3-3-3)
+
+        We substitute Equations (3-3-1) and (3-3-2) into Equation (3-3-3) and obtain:
+
+
+                                                                          65

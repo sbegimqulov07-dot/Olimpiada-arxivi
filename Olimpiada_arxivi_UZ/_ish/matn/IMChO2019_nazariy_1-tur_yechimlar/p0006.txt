@@ -1,0 +1,48 @@
+53rd International Mendeleev Olympiad, 2019                                                        Saint Petersburg
+1st theoretical tour                                                                                      Solutions
+Similar arguments can be found in the case of high pH. At low pH amine addition is limiting. At
+high pH H2O elimination is limiting (0.5 point for every correct indication of rate-determining
+step).
+6.       One should find the dependence of k3 and k4 on the acidity:
+                                                             Ka
+                                    k3 = k1[RNH2] = k1Ka + [H+]C(RNH2)
+                                         k4([T] + [TH+]) = k2[TH+]
+                                                  [TH+]           K2[H+]
+                                       k4 = k2 [T] + [TH+] = k2 1 + K2[H+]
+
+         The assumption k3 = k4 leads to the following quadratic equation:
+                                              k                     k
+                         K2[H+]2 + KaK2(1 – k21C(RNH2))[H+] – k2KaC(RNH2) = 0,
+                                                               1
+
+
+
+Solving the equation we obtain [H+]max = 8.7∙10–5 M, pHmax = 4.1 (2 points).
+
+
+Problem 5 (author Garifullin B.N.)
+1.       The spectrum of biogenic elements is limited. Upon combustion, most of these either afford
+substance absorbed by alkali (S, Se, halogens) or those having different aggregation state at STP (H,
+Se, elements of electrolyte ground like Na, К, Ca, Mg). Thus, only nitrogen is left under
+consideration disclosing the gaseous elementary compound X as N2 (0.75 points).
+         Examples include reactions of glycine and urea combustion:
+                    2 NH2–CH2–COOH + 4.5O2 → 4CO2 + N2 + 5H2O                        (0.5 point)
+                       CO(NH2)2 + 1.5O2 → CO2 + N2 + 2H2O                  (0.5 point, 1.75 points in total)
+2.       Let us calculate the amount of substance for carbon n(C) and nitrogen n(N), molar С:N ratio,
+and the residual mass m(res), available for the rest of the elements in B – E.
+                Compound          n(C), mmol         n(N), mmol            n(C) : n(N)     m(res), g
+                   В                 49.4               19.7                  5:2           0.131
+                   C                 50.2               18.8                  8:3           0.134
+                   D                 45.4               22.6                  2:1           0.138
+                   E                 40.4               27.0                  3:2           0.137
+Taking into account that the residual masses are quite small and close to each other, one can
+suppose that these correspond to hydrogen in B – E. If so, the simplest chemically consistent
+formulae are: B – С10H26N4, C – С8H21N3, D – С4H12N2, E – С3H10N2 (0.5point for each formula, 2
+points in total).
+3.       It is clearly seen that the compounds are saturated polyamines (free of multiple bonds and
+cycles) with the general formula of СnNmH2n+m+2 (1 point).
+4.       The net formulae of polyamines are determined unambiguously. Multiplying of element
+indexes by factor k in the general formula СnNmH2n+m+2 results in (2n + m + 2)∙k hydrogen atoms.
+Still, the number of hydrogen atoms equals (2n + m)∙k + 2 to meet the general formula, which is
+possible only if k equals 1 (1 point, 0 point if no calculation shown).
+                                                      -6-

@@ -1,0 +1,51 @@
+                              THE FOURTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Moscow 1972, Soviet Union
+
+
+
+
+PROBLEM 2
+     A mixture of metallic iron with freshly prepared iron (II) and iron (III) oxides was heated
+     in a closed vessel in the atmosphere of hydrogen. An amount of 4.72 g of the mixture
+     when reacted, yields 3.92 g of iron and 0.90 g of water.
+
+     When the same amount of the mixture was allowed to react with an excess of a
+     copper(II) sulphate solution, 4.96 g of a solid mixture were obtained.
+
+
+Problems:
+1. Calculate the amount of 7.3 % hydrochloric acid (ρ = 1.03 g cm ) which is needed for a
+                                                                          -3
+
+
+      total dissolution of 4.72 g of the starting mixture.
+2. What volume of a gas at STP is released?
+Relative atomic masses:
+Ar(O) = 16; Ar(S) = 32; Ar(Cl) = 35.5; Ar(Fe) = 56; Ar(Cu) = 64
+
+
+SOLUTION
+
+1.     a)    Reduction by hydrogen:
+             FeO + H2 → Fe + H2O
+             n(Fe) = n(FeO);       n(H2O) = n(FeO)
+
+
+             Fe2O3 + 3 H2 → 2 Fe + 3 H2O
+             n(Fe) = 2 n(Fe2O3);     n(H2O) = 3 n(Fe2O3)
+             The mass of iron after reduction: 3.92 g
+             The total amount of substance of iron after reduction:
+                                                   3.92 g
+             n(Fe) + n(FeO) + 2 n(Fe 2 O 3 ) =               = 0.07 mol            (1)
+                                                 56 g mol −1
+       b)    Reaction with copper(II) sulphate:
+             Fe + CuSO4 → Cu + FeSO4
+             Increase of the mass: 4.96 g – 4.72 g = 0.24 g
+             After reaction of 1 mol Fe, an increase of the molar mass would be:
+                                         -1           -1          -1
+             M(Cu) – M(Fe) = 64 g mol – 56 g mol = 8 g mol
+             Amount of substance of iron in the mixture:
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                   38
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

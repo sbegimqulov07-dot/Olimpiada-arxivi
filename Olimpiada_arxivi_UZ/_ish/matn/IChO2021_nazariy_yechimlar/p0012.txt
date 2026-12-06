@@ -1,0 +1,32 @@
+                                                                              Q1-5
+IChO
+
+
+
+                                                                                         English (Official)
+
+
+
+   B.2      Calculate the amount of H atoms in moles absorbed per unit area of the surface       3pt
+            per unit time, 𝐴 [mol s−1 m−2 ].
+
+
+ The change in the amount of hydrogen atoms per unit time in the gas phase is 𝐴 × 𝑆. Thus,
+          2𝑣𝑉
+ 𝐴×𝑆 =         (1')
+           𝑅𝑇
+                    1.0 × 10−3
+ = 2 × 4.0 × 10−4 ×            = 2.4 × 10−10 mol s−1
+                    8.31 × 400
+ Therefore,
+ 𝐴 = 2.4 × 10−7 mol s−1 m−2
+
+ 3 points in total:
+ 2 points for (1'), and 1 point for the final answer.
+                      𝑣𝑉
+ -1 point if 𝐴 × 𝑆 =      (missing the factor 2).
+                      𝑅𝑇
+
+
+   B.3      At 𝑇 = 400 K, 𝐶 equals 1.0 × 102 Pa−1 . Calculate the value of 𝑘3 at 400 K. If you   3pt
+            did not obtain the answer to B.2, use 𝐴 = 3.6 × 10−7 mol s−1 m−2 .

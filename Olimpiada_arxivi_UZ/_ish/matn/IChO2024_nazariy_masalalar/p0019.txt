@@ -1,0 +1,62 @@
+                                                                                 Q3-2
+Theory
+
+
+
+                                                                                          English (Official)
+
+     time          catechol concentration      oxygen concentration         o-quinone concentration
+                             −3
+     (min)         (mmol dm )                           −3
+                                               (mmol dm )
+                                                                                     −3
+                                                                            (μmol dm )
+     0             2.00                        0.200                        0
+     20.0          1.97                        0.170                        30
+     40.0          1.94                        0.140                        60
+     60.0          1.91                        0.111                        89
+     80.0          1.88                        0.083                        117
+     100.0         1.85                        0.054                        146
+
+
+
+    3.1      Identify the only by-product (which is not one of the molecules shown in the         5.0 pt
+             table above) and write the balanced equation of the process with molecular
+             formulas based on the kinetic data.
+
+
+
+    3.2      Calculate the initial rate (𝘳𝟢 ) of o-quinone formation in this experiment with an   2.0 pt
+             appropriate unit.
+
+
+
+The rate law of the process was determined by varying the initial concentrations of the reactants. Chang-
+ing the oxygen concentration did not influence the initial rate of the process. Using different catechol
+concentrations gave the following initial rates for o-quinone formation:
+
+
+
+                    catechol concentration       initial rate of o-quinone formation
+                              −3
+                    (mmol dm )                               −3
+                                                 (μmol dm min )
+                                                                    −1
+
+
+                    1.0                          0.75
+                    4.0                          3.0
+                    6.0                          4.5
+                    8.0                          6.0
+                    10.0                         7.5
+
+
+
+    3.3      Determine the rate law of the reaction between catechol and oxygen produc-           5.0 pt
+             ing o-quinone. Calculate the rate constant of this process (kcatechol ) with an
+             appropriate unit.
+
+
+
+In separate experiments, it was confirmed that neither o-quinone, nor the by-product inactivates the
+enzyme alone, nor even in combination.

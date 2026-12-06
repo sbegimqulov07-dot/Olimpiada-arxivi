@@ -1,0 +1,40 @@
+                                                                                  ΔHA 1      1
+4.   Defining the integral form of the Schroeder equation, we obtain: ln xA = R (TA – T)
+
+     Then find the eutectic temperature from the resulting equation:
+ТE = ∆Нm.A / (∆Нm.A / ТA – Rln xAg) = 11950 / (11950 / 1235 – 8.314 ∙ ln(0.264)) =
+= 576 K (0.3 points).
+     The mole fraction of xPb = 1 – 0.264 = 0.736 (0.2 points, 0.5 points in total)
+5.   a)    In the triple point the vapor pressure of the liquid and solid gallium are the same:
+Рliq = Рs. Equating the expressions, we obtain the equation for the temperature of the triple
+point: –32254 / T + 14.97 = –31582 / T + 12.75, from where Тtr = 672 / 2.22 = 302.7 K »
+303 K (1.75 points).
+     b)    If we take the derivative by temperature from the equation
+                                        lnP = -A / T + B,                                   (3)
+dlnP / dT = A / T2, then from comparison with the Clausius – Clapeyron it is seen that the
+parameter A in the empirical dependence is the enthalpy of the phase transition, divided by
+the gas constant. ∆Hsub = 32254 ∙ 8.314 = 268.2 kJ/mol, ∆Hvap = 31582 ∙ 8.314 = 262.6 kJ/mol.
+From the Hess law ∆Hm = ∆Hsub – ∆Hvap = 268.2 – 262.6 = 5.6 kJ/mol (1 point for each
+∆Hsub and ∆Hvap, 1.5 points for ∆Hm).
+     c)    The saturated vapor pressure over liquid gallium can be treated as the
+equilibrium constant for the "reaction" Ga(l) = Ga(g). Using the basic formula of chemical
+thermodynamics lnKP = -DrG0 / RT, we can write:
+                                             ΔH0vap      0
+                                                       ΔSvap,T
+                                     lnP = – RT +        R                                  (4)
+
+Icon of standard state of enthalpy doesn’t matter, because the enthalpy of evaporation
+depends on temperature, and hence pressure. For the entropy this icon and the icon of
+temperature are important. Comparing expressions (4) and (5), we conclude that the free
+                     0
+term in (4) is the DSvap / R; T = Tboil, because at this temperature the pressure P = 1 atm, i.e.,
+                      0
+the standard value. DSvap = 12.75 ∙ 8.314 = 106.0 J/mol∙K. The entropy of melting must be
+found at the melting temperature, so ∆Hm = ∆Hm / Tm = 5600 / 303 = 18.48 J/mol∙K
+                        0
+(1.25 points for each DSvap and ∆Sm, 7.75 points in total)
+
+
+
+
+                                              - 14 -

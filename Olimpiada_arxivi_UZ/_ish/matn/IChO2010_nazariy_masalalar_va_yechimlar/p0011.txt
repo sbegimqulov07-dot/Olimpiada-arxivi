@@ -1,0 +1,56 @@
+           42nd International Chemistry Olympiad
+                  Tokyo, July 19-28, 2010
+
+
+
+
+Born-Haber cycle and lattice enthalpy
+In ionic inorganic compounds such as sodium chloride, the heat of lattice formation from
+gaseous ions is very high, and the contribution of the change in entropy is small. Therefore,
+the lattice formation enthalpy is estimated from enthalpy data by using a Born-Haber cycle.
+
+c)      The figure below shows the Born-Haber cycle of NaCl. The labels “g” and “s”
+        represent “gas” and “solid” states respectively. Show chemical equations in the A and
+        F steps.
+                              Na+ (g) + Cl (g) + e-
+
+                      D: Dissociation of Cl2 (g)
+                                                          E: Electron gain by Cl (g)
+
+
+                      C: Ionization of Na (g)
+
+
+
+                      B: Sublimation of Na (s)            F: Dissociation of NaCl (s)
+
+
+
+                      A: Formation of NaCl (s)
+                      from elemental substances.
+
+                                     NaCl (s)
+
+     A: Na (s) + 1/2Cl2 (g) → NaCl (s) [2 pt]
+
+     F: NaCl (s) → Na+ (g) + Cl- (g)         [2 pt]
+
+
+d)      Calculate the enthalpy of the lattice formation of NaCl [kJ mol-1] by using the following
+        enthalpy data of the respective steps in the above Born-Haber cycle.
+
+         Formation of       Sublimation       Ionization of   Dissociation    Electron gain
+           NaCl (s)          of Na (s)           Na (g)        of Cl2 (g)       by Cl (g)
+         –411 kJ mol-1     109 kJ mol-1       496 kJ mol-1     242 kJ mol-1   –349 kJ mol-1
+
+ [Total 3 pts]
+ Enthalpy conservation condition: –A + B + C + D/2 = F – E [1 pt]
+ From the above equation, –(–411) + 109 + 496 + (242/2) = F + 349,
+ thus, F=788 [1 pt]
+ The lattice formation enthalpy of NaCl is –F, thus, –788 kJ mol-1 [1 pt]
+ Lattice formation enthalpy of NaCl (kJ mol-1): –788 kJ mol-1
+
+
+
+
+Theoretical Problems                                                                    10/32

@@ -1,0 +1,44 @@
+Problem 2. Does water boil or evaporate?
+
+When an ideal gas is isothermally expanded from pressure 𝑝 [bar] to 𝑝′ [bar] (𝑝 > 𝑝′), the entropy
+change DS of the gas is
+                                                        56
+                            ∆𝑆 [J K .4 mol.4 ] = −𝑅 ln r s   5
+                                                                (1).
+The enthalpy change when liquid water evaporates to water vapor at 𝑝( [bar] is ∆𝐻#○ [J mol.4 ], and
+the entropy change is ∆𝑆#○ [J K .4 mol.4 ]. Let us suppose these values do not depend on temperature,
+and the gas is an ideal gas. In this case, when liquid water evaporates to water vapor at 𝑝4 [bar], the
+enthalpy change is ∆𝐻# [J mol.4 ] = ∆𝐻#○ , and the entropy change is ∆𝑆# [J K .4 mol.4 ] = (a) .
+
+1.   Write the appropriate formula for blank (a).
+
+For the following questions, assume that ∆𝐻#○ = 4.070 × 108 J mol.4 and that, ∆𝑆#○ = 1.091 ×
+10/ J K .4 mol.4 at 𝑝( = 1 bar.
+
+2.   Calculate the boiling point of water at 1 bar.
+
+3.   Calculate the saturated vapor pressure of water at 87 °C.
+
+4.   Calculate the Gibbs energy change per mole when water evaporates at 87 °C at a humidity of
+     50%. The humidity represents the ratio of the actual partial pressure of water vapor relative to the
+     saturated vapor pressure of water.
+
+A container with a piston like that shown in Figure 1 is filled with 0.10 mol of Ar and 1.00 mol of
+water (liquid and vapor). The temperature of the entire container is 87 °C and the total pressure is 1 bar.
+It is assumed that the volume of the liquid or cup is negligible with respect to that of the gas, and that
+the temperature of water and Ar is always maintained at 87 °C. In this initial situation, the partial
+pressure of Ar is (b) bar, the partial pressure of water vapor is (c) bar, the volume of the gas
+is (d) L, and the number of moles of liquid water is (e) mol.
+
+
+
+
+     Figure 1. A container with a piston containing Ar gas, water vapor and liquid water in a cup.
+
+The piston is then pulled back quickly to fix the gas volume to 15.8 L. At the moment when the piston
+is pulled, the partial pressure of Ar decreases to    (f)   bar and the partial pressure of water vapor
+decreases to (g) bar. In this situation, the water will boil, because the total pressure of the gas is
+lower than the saturated vapor pressure of water at 87 °C. The partial pressure of water vapor increases
+due to the boiling until the boiling eventually stops. When the boiling stops, the number of moles of
+
+                                                    13

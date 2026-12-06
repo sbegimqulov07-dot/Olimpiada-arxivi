@@ -1,0 +1,53 @@
+Anionic polymerization initiated by metal alkyls can be described by the following kinetic
+scheme, which includes stages of initiation, chain propagation and chain termination. The
+latter occurs as a result of carbanion reaction with a terminating agent, acid HA.
+
+
+                          -    +
+C4H9Li               C4H9 Li
+
+                                                          +
+                                                              H2C         H9C4                                  +
+                                             H9C4    Li                                                    Li
+     -    +                                                           R                                -
+                                                     -                                             CH
+C4H9 Li       + H2C                                 CH
+                                                                                             n
+                                       kin                       kp                                R
+                                   R                 R                                       R
+                                                                               HA
+                                                                                        kt
+
+                                                              H9C4
+                                                                                        +    LiA
+                                                                           n
+                                                                                    R
+                                                                          R
+
+
+2.       a) Write down the rate equation for monomer consumption, expressing concentra-
+         tions of monomer and active chains (macroanions) as [M] and [M–], respectively.
+
+
+         b) Anionic polymerization allows synthesis of nearly monodisperse polymer. Based
+         on this fact, compare qualitatively rate constants of initiation and chain propagation.
+
+
+         c) Calculate molecular mass of the polymer obtained as a result of polymerization of
+         100 g of styrene in 600 ml of 1,4-dioxane in the presence of 0.234 g of naphthalene
+         and 0.042 g of metallic sodium, if 58.9% of the monomer was consumed during po-
+         lymerization.
+
+
+Polymerization is a perspective approach towards design of chain molecules of various
+shape and size. Still chain termination can be regarded as a drawback of the method,
+since it leads to species not capable of attaching new monomer units.
+
+
+3.       a) What chain termination processes are probable for radical and anionic polymeriza-
+         tion? Fill in the table.
+
+
+
+
+                                                    56

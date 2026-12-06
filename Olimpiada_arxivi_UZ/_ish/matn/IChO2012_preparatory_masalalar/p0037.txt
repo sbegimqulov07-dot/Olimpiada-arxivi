@@ -1,0 +1,54 @@
+                                             Preparatory Problems IChO 2012
+       A bio-analytical chemist considered the use of ESI mass spectrometry to measure the
+relative abundance of myoglobin in two protein mixtures. Realizing the challenges of whole
+protein analysis, this chemist decided to reduce the problem to the peptide level. The relative
+concentrations of a peptide in two samples can be measured by isotope tagging. Consider the
+analysis scheme described below.
+      First, the proteins in two samples were digested using trypsin, and the digested samples
+were lyophilized (the solvent was evaporated, leaving behind the peptides). For isotope tagging
+of the peptides two methanolic solutions were prepared by dropwise addition of 160 µL of acetyl
+chloride to methanol cooled in an ice bath using 1 cm3 of CH3OH in one case and 1 cm3 CD3OH
+in the second case.
+a) Write equation(s) for the chemical reaction(s) involved in the preparation of methanolic
+  solutions of acetyl chloride.
+       The CH3OH solution was added to the digested lyophilized peptide sample 1. The
+CD3OH solution was combined with digested lyophilized peptide sample 2. After 2 hours both
+methanolic solutions were evaporated to dryness. 10 µL of 0.1% acetic acid in water was used to
+dissolve each of the residues and the resulting solutions were mixed. The mixture was then
+injected into a high-performance liquid chromatography-ESI mass spectrometer where the
+tagged peptides were separated and detected by a mass spectrometer.
+       The summary of the workflow is shown below:
+
+                                  Sample 1                             Sample 2
+
+
+                                                1) Tryptic digestion
+                                                2) Lyophilization
+
+
+                                  Digest 1                             Digest 2
+
+
+
+                      CH3OH solution                  2 hours                CD3OH solution
+
+
+
+                                   Tag 1                                Tag 2
+
+
+                                               1) Lyophilization
+                                               2) 0.1% AcOH in water
+
+
+                                   Mix 1                                 Mix 2
+
+
+
+
+                                              HPLC-ESI-MS analysis
+
+
+
+
+                                                        37

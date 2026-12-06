@@ -1,0 +1,40 @@
+30th International Chemistry Olympiad Preparatory Problems
+      'loopholes' exist is the often-stated requirement for optical isomerism in organic
+      compounds: these compounds must contain an sp3 hybridized, asymmetric carbon
+      atom which is bonded to four different atoms or groups. It is now known that
+      some of the larger fullerenes, for example some of the C76 isomers, are optically
+      active: these are molecules which formally contain only sp2 hybridized C atoms,
+      and in which each carbon atom is therefore directly bonded to only three other
+      atoms. Here the chirality arises from the fullerene lattice's curvature, and from the
+      asymmetrical pattern of 5- and 6-membered rings which comprise it.
+      Much simpler organic molecules can also provide unexpected instances of
+      stereoisomerism:
+a).   How many different isomers exist of dichloroethylene? Identify any pairs of
+      stereoisomers. Which category of stereoisomerism is exhibited here?
+b).   How many different dichloropropadiene (dichloroallene) isomers exist? Identify
+      any pairs of stereoisomers. Which category of stereoisomerism is exhibited here?
+c).   For compounds of the general formula ClHC=(C=)nCHCl, formulate a rule which
+      indicates the dependence of isomerism upon n.             What is the underlying
+      geometrical basis behind this rule?
+
+PROBLEM 8.
+      A sample of dichloropropadiene is analyzed in a mass spectrometer. A strong
+      signal is observed in the mass spectrum at a mass-to-charge (m/z) ratio of 75, and
+      another at m/z 77. Under certain operating conditions, these are the only two
+      signals seen in the mass spectrum. Under different conditions, the same sample
+      gives rise to a number of different signals, including m/z 82 (but not 83) and m/z
+      28 (but not 27). Regardless of the operating conditions, it is found that the signal
+      at m/z 77 is always 60% of the intensity of the peak at m/z 75.
+      You can assume the following:
+•     Observed ions are all singly-charged positive ions and arise directly by
+      dissociative ionization of the dichloropropadiene, without any rearrangement
+      occurring during fragmentation.
+•     The dichloropropadiene has been prepared from elemental carbon, hydrogen, and
+      chlorine in some unspecified fashion: the elemental feedstocks used are known to
+      contain isotopic abundance ratios different from those conventionally observed
+      for hydrogen, carbon, and chlorine, but contain only stable isotopes. Furthermore,
+      no effort has been made to label specific atoms within the molecule with any
+      particular isotope.
+
+
+8                                                        Melbourne, Australia, July 1998

@@ -1,0 +1,62 @@
+51th International Mendeleev Olympiad, 2017                                                                Astana
+2nd theoretical tour                                                                                     Solutions
+
+
+                      SECTION I. INORGANIC CHEMISTRY
+Problem 1 (authors Rozantsev G.M., Shvartsman V.E.)
+                    mA E                            mA E
+1.    EmOn+o2–               = 0.572; EmOn+52–                  = 0.334. By solving set of equations
+                  mA E + 16n                   mA E + (n + 5)16
+one obtains АЕ = 64.2/m (1 point).
+When m = 2 AE = 32.1 g/mol and Е – S (0.5 points). n = 3 (0.25 points). EOn2– – SO32–; HEOn– –
+HSO3–; HEOn+1– – HSO4–; EOn+12– – SO42–; EOn+2– – HSO5–; I – S2O32–; II – S2O42–; III – S2O52–;
+IV – S2O62–; V – S2O72-; VI – S2O82– (0.25 points for each of I – VI and HSO5–, 3.5 points in total).
+2.    (0.25 points for each structure, 1.75 points in total)
+             S                                         O                O O              O   O
+                                                                                           O
+             S O             S S                     S S O              S S O            S   S O
+            O O            O     O                 O     O            O     O          O       O
+                             O O                     O                  O                O
+
+                          O                   O                   O
+                                 O     O                              O H
+                          S                   S O                 S O
+                        O                                       O
+                                                O                  O H
+                          O
+3.    (0.25 points for each reaction, 2.5 points in total)
+      SO32– + S = S2O32–                                                   4HSO3– + 2HS– = 3S2O32– + 3H2O
+      2HSO3– + Zn + SO2 = ZnSO3 + S2O42– + H2O                                     2HSO3– = S2O52– + H2O
+      3HSO3– + 2MnO2 + 3H+ = SO42– + S2O62– + 2Mn2+ + 3H2O                          2HSO4– = S2O72– + H2O
+      HSO3– + 2Fe3+ + H2O = HSO4– + 2Fe2+ + 2H+                              2HSO4– ¾electrolys
+                                                                                     ¾ ¾¾      is
+                                                                                                  ® S2O82– + H2
+      HSO5– + OH– = SO42– + H2O2                                             S2O82– + H2O = HSO5– + HSO4–
+4.    OH-groups of mononuclear acids bind with single Sulfur atom and the difference of constants
+                                O
+                            S
+is 5 – 6 orders       H O       O H.       In case of H2S2O4 OH-groups are by different Sulfur atoms:
+O
+ S S
+ OO O H
+  H           and constants have little difference (0.25 points in total).
+5.    Second Н binds with peroxide group (0.25 points in total).
+                                                                       O
+                                H           O O           H          O S      H
+                                    O S             S O
+                                                                    H O O O
+                                      OO          O O
+                                                                                                         2-
+                                            [H + ][HSO 3 ]
+                                                          -
+                                                                                               [H + ][SO 3 ]
+6.    H2SO3 = H+ + HSO3–             K1 =                           HSO3- = H+ + SO32– K 2 =             -
+                                              [H 2 SO 3 ]                                        [HSO 3 ]
+                                             2-
+2HSO3– = S2O52– + H2O K = [S 2 O 5 - ]2             C = [H2SO3] + [HSO3–] + [SO32–] + 2[S2O52–] =
+                                     [HSO 3 ]
+
+
+
+
+                                                              -1-

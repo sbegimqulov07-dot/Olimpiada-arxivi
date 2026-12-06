@@ -1,0 +1,36 @@
+                   Solution - Enzymes that have Everything “in Order”
+14.1
+                                                                   [ E ][ A]           K
+         a) Rapid equilibrium for the formation of EA: K1 =                   [ E ] = 1 [ EA]
+                                                                     [ EA]            [ A]
+Steady state for complex EAB:
+                            d [ EAB]
+                                      = 0 = k2 [ EA][ B] − (k−2 + k3 )[ EAB]
+                                dt
+                      k [ EA][ B]            k +k                        K (k + k )
+              [ EAB] = 2           [ EA] = −2 3 [ EAB]  [ E ] = 1 −2 3 [ EAB]
+                       k−2 + k3               k2 [ B ]                    k2 [ A][ B]
+    b) Using mass balance for enzyme:
+
+                                                       K (k + k ) k + k           
+                   [ E ]0 = [ E ] + [ EA] + [ EAB] =  1 −2 3 + −2 3 + 1 [ EAB]
+                                                       k2 [ A][ B ]      k2 [ B]  
+                                          [ EAB]                   1
+                                  EAB =           =
+                                            [ E ]0   K1 (k−2 + k3 ) k−2 + k3
+                                                                    +           +1
+                                                      k2 [ A][ B]     k2 [ B]
+
+    c) Initial rate of products formation:
+                                                                     k3 [ E ]0
+                       v = k3 [ EAB] = k3 EAB [ E ]0 =
+                                                          K1 (k−2 + k3 ) k−2 + k3
+                                                                          +            +1
+                                                           k2 [ A][ B]         k2 [ B]
+14.2
+The statements:
+    a) If the concentration of A is kept constant (c0), the initial rate increases with increasing
+[B] and has a minimum value vmin = 0 M·s–1 and a maximum value (vmax), which doesn’t depend
+on c0.
+    b) If the concentration of B is kept constant (c0), the initial rate increases with increasing
+[A] and has a minimum value vmin = 0 M·s–1 and a maximum value (vmax), which depends on c0.

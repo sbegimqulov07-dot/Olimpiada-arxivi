@@ -1,0 +1,51 @@
+48th International Chemistry Olympiad                             Preparatory Problems
+
+
+
+Problem 25
+You lead an interstellar expedition to a remote planet, inhabited by aliens. Unfortunately,
+the arrival of your spaceship initiates a reaction causing the atmosphere to decompose by
+a first-order rate law with a half-life of 13 hours. Everyone will have to leave by the time
+when only 13 % of the original atmosphere remains.
+
+a)   How much time do you have until then?
+Ethyl-propionate hydrolyzes in aqueous alkaline solution:
+     C2H5COOC2H5(aq) + OH–(aq) = C2H5COO–(aq) + C2H5OH(aq)
+Initial rate data were collected for different concentrations, as shown in the Table:
+
+     [C2H5COOC2H5]       [OH–] Initial rate (mmol dm–3 s–1)
+          0.045          0.300               1.09
+          0.090          0.300               2.15
+          0.090          0.150               1.11
+
+b)   Determine the partial orders of reaction, its kinetic equation and rate coefficient.
+The initial rate of the reaction above doubles when the temperature is raised from 25 °C to
+42 °C, with the same initial concentrations.
+
+c)   What is the Arrhenius activation energy?
+The reaction
+     2 NO(g) + O2(g) = 2 NO2(g)
+obeys the following kinetic equation:
+     r = k [NO]2 [O2]
+
+d)   Explain how the rate of the reaction changes when the following concentration
+     changes are made:
+        i.   [O2] is quadrupled
+       ii.   [NO] is quadrupled
+      iii.   [NO] is halved
+      iv.    [O2] is halved and [NO] is quadrupled
+       v.    [NO] is halved and [O2] is quadrupled
+
+The initial rate of the above reaction remains the same when the temperature is raised
+from 460 °C to 600 °C, with all the initial concentrations halved.
+
+e)   What is the Arrhenius activation energy?
+The first-order decay of a compound was followed spectrophotometrically. After loading a
+solution with an initial concentration 0.015 mol/dm3 into a cuvette with a path-length of
+0.99 cm, its absorbance (at a wavelength where only this species absorbs light) was
+recorded as a function of time.
+
+
+
+
+Tbilisi, Georgia, 23 July – 1 August, 2016                                              35

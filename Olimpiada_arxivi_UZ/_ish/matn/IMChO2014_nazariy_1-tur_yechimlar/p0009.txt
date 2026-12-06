@@ -1,0 +1,56 @@
+      For example let’s take t = 10000 years:
+     n(143Nd) n0(143Nd) nt(147Sm) kt          n0(143Nd) nt(147Sm) 6.52∙10–12 ∙ 104        n0(143Nd)
+     n(144Nd) = n(144Nd) + n(144Nd) (e – 1) = n(144Nd) + n(144Nd) (e               – 1) ≈ n(144Nd)
+
+The final ratio 143Nd / 144Nd is very close to initial one (2 points).
+
+
+Problem 8 (authors Yu.S. Golovko, B.N. Garifullin)
+      226
+1.          Ra → 222Rn + 4He (0.5 points)
+2.    The same number of atoms of both samples undergoes the radioactive decay per time
+unit. Thus: λ(226      226
+               86 Ra)N( 86 Ra) = λ(X)N(X), where N is the number of atoms of respective
+
+isotope in the sample. Then the formula for M(X) calculation would be:
+                m( X) × T½ ( 226
+                              86 Ra) × M( 86 Ra)
+                                         226
+                                                   0.001 g ∙ 1601 ∙ 365.25 days ∙ 226 g/mol
+      M( X) =                                    =            138.4 days ∙ 4.55 g           = 210 g/mol
+                     T½ ( X) × m( 86 Ra)
+                                   226
+
+
+      The calculated molar mass can be attributed to many nuclides of different elements. It
+is impossible to unambiguously decide about the isotope (1.5 point).
+3.    α-Activity is an additive value summarized of activities of individual isotopes. α-
+Radioactivity observed in norm (natural radioactive families) is constant. The tissue analysis
+is reasonable if X isotope activity is not less than 0.3 – 0.2 = 0.1 Bq/kg.
+                                A
+      From the equation lnA0 = –λ(X)T (where λ(X) = 5.80∙10–8 sec–1) one gets the formula
+
+for calculating the time elapsed since the poison was applied:
+            1 M(X)A             1            210 g/mol ∙ 0.1 kg–1sec–1 ∙ 70 kg
+      T = – λlnλm(X)N = – 5.80∙10–8 sec–1 ln5.80∙10–8 sec–1 ∙ 1∙10–6 g ∙ 6.02∙1023 = 2.93∙108 sec,
+                     A
+
+
+or about nine years and three months. The suddenness of the politician death allows
+concluding that the dates of poisoning and fatality coincide. Exhumation of Y. Arafat’s
+body would have become meaningless at the end of 2014 (2 points).
+4.    From mass number of the nuclide (210) and neutrons to protons ratio (1.5) one gets:
+2.50 ∙ Z = 210. Then the atomic number of the element is 84 – polonium. The most wide-
+spread isotope 210Po is considered in the task (1 point).
+5.    (1 point for each reaction, 2 points in total)
+                        209      1   210       0              209      1   210
+                         83 Bi + 0n → 84 Po + –1 n             83 Bi + 1p → 84 Po
+
+6.    The sample of Х has the mass of 9.2 g (9.2 g/cm3 ∙ 1 cm3) and contains 210Po atoms in
+                       m(X)           9.2 g
+the amount of N = M(X)NA = 210 g/mol ∙ 6.0∙1023 = 2.6∙1022. From these, N(dec.) = λ(X)N =
+
+5.8∙10–8 ∙ 2.6∙1022 = 1.5∙1015 atoms undergo the decay every second, and the same number
+
+
+                                                    -9-

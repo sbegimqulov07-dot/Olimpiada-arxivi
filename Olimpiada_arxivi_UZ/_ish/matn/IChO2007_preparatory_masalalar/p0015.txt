@@ -1,0 +1,42 @@
+3. The boiling point of benzene at the standard atmospheric pressure is Tb = 353.3 K. The
+temperature dependence of the saturated vapor pressure of benzene near the boiling point
+is given by the equation
+                                           DH vap
+                           ln p (T ) = -            + const       (4)
+                                            RT
+where DHvap = 30720 J/mol is the enthalpy of vaporization of benzene. Estimate the boiling
+point (T*) of the finely dispersed liquid benzene at the standard atmospheric pressure if the
+sample consists of droplets with the radius r = 50 nm. The surface tension of benzene
+near the boiling point is 0.021 J/m2 and its density is 0.814 g/cm3.
+
+
+4. In general, properties of the bulk and nano-sized material composed by one and the
+same substance A are different. Which of the following thermodynamic constants will de-
+crease when passing from the bulk to the nano-scaled material?
+       1) Solubility of A in any solvent;
+       2) the boiling temperature at atmospheric pressure;
+       3) the saturated vapor pressure over solid substance A;
+       4) the equilibrium constant of a chemical reaction, where A is a reagent;
+       5) the equilibrium constant of a chemical reaction, where A is a product.
+
+
+
+
+Problem 6. IN WHICH DIRECTION DOES A CHEMICAL REACTION PROCEED?
+
+
+The natural tendency of any chemical reaction to proceed in a certain direction at constant
+temperature and pressure is determined by the sign of the Gibbs energy of the reaction,
+DG. This is the universal principle. If DG < 0, the reaction can proceed predominantly in the
+forward direction (a product-favored reaction). If DG > 0 the reaction can proceed pre-
+dominantly in the reverse direction (a reactant-favored reaction). When DG = 0 the reac-
+tion is at equilibrium.
+
+
+The standard reaction Gibbs energy, DG°, can be calculated from the tabulated Gibbs en-
+ergies of formation of the reactants and products (see the Table).
+
+
+
+
+                                                     15

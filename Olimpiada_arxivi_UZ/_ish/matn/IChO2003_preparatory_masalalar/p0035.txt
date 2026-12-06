@@ -1,0 +1,53 @@
+Problem 40: EDTA titration of magensium and calcium in water samples
+The term “hardness” of water refers to salts, mainly of Ca2+ and Mg2+ with the ions Cl-, SO42-
+and HCO3-.
+By boiling water, the soluble salts of HCO3- are transformed to insoluble salts of CO32-:
+                          2HCO3- <=> H2O + CO2 (g) + CO32-
+
+                           Ca2+ + CO32-:     <=> CaCO3 (insoluble)
+
+The hardness that is due to such salts disappears by boiling the water, hence the term non-
+permanent hardness.
+The hardness which is due to Cl- and SO42- is permanent because it does not disappear by
+boiling the water.
+Total hardness is the sum of permanent and non-permanent hardness.
+The hardness of water is expressed in mg CaO / 100 cm3 H2O (Deutch degrees, Do), in mg
+CaCO3 / 100 cm3 H2O (French degrees, Fo) and in mg CaCO3 / 1000 cm3 H2O (American way
+of expressing hardness).
+
+Procedure:
+Determination of the total hardness of water. Titration with EDTA.
+1. 50 cm3 of H2O are measured accurately. Instead of “hard water” a solution containing a
+quantity of Mg2+ and Ca2+ ions may be used.
+2-3 cm3 of buffer solution NH3 – NH4Cl having pH=10 are added and 3-4 drops of a solution
+(in alcohol) of melan eriochrome T, 0.5% (indicator). The solution turns red-violet because of
+the formation of a complex between Mg2+ and the indicator.
+2. A solution of the dissodium salt of EDTA of known concentration 0.01 F which is
+equivalent to 1mg CaCO3 / cm3 EDTA (question 1) is added with stirring.
+The ions Ca2+ and Mg2+ form 1:1 complexes with EDTA. EDTA will form complexes with all
+the free Ca2+ and Mg2+ ions and finally it will also bind with the ions Mg2+ which are to the
+indicator, replacing it. At this point, which is the titration end point, the colour of the solution
+turns from red to blue because of the liberation of the indicator. At pH=10, the colour change
+is clear and the determination of the equivalence point more accurate.
+If V is the volume of the EDTA solution consumed and C its concentration in mg CaCO3
+equivalent to 1 cm3 of EDTA solution and the volume of the water sample used is 50 cm3, the
+hardness of water in mg CaCO3 / 100 cm3 H2O is given by: Fo=2VC.
+If C=0.01F ~ 1mg CaCO3 / 1 cm3 EDTA then Fo=2V.
+
+Questions
+  1. Prove that an EDTA concentration of 0.01F is equivalent to 1mg CaCO3 per 1 cm3
+      EDTA.
+  2. If the volume of water sample is 25 cm3, how will the hardness in Fo be calculated?
+  3. Express the experimentally determined hardness in Do and in mg CaCO3 / dm3 H2O.
+  4. If the water contains Ca2+ but no Mg2+, is it possible to use the above method for the
+      determination of the concentration of Ca2+ ? Which modification of the method is
+      necessary?
+  5. Fluoride ions are added to the water supply of many cities for the protection of teeth.
+      If the water non-permanent hardness is 1.0x10-3 M, is it possible for the fluoride
+      concentration to reach the desired value of one part per million before it starts to form
+      insoluble CaF2? For the solubility product of CaF2 use the value 1.7x10-10.
+
+
+
+
+                                                41

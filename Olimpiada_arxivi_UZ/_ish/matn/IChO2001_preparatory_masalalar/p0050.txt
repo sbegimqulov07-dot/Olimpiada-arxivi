@@ -1,0 +1,55 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+        2. Enhanced positive charge
+
+        3. Enhanced polarity
+
+        4. Diminished polarity
+
+Organic model reactions have helped to understand many features of enzyme
+catalytic mechanisms. When a reaction is made intramolecular (like the enzyme
+catalysts do!), rate acceleration takes place as if the apparent reactant concentration
+felt at the site is enormously raised. The carboxylate group assisted hydrolysis of
+three phenylacetates and their rate constants (k) are shown below.
+
+
+                    O
+(1)                                                        -1
+           H3C      C     O                 k1 = 0.002 s
+                                                            -
+                                              (when [ CH3COO ] =1 M )
+                    +
+                                  -
+             H3 C       COO                  (pseudo first order)
+
+
+
+(2)                 O
+                                               k2 = 0.4 s -1
+                    C         O
+
+                              -
+                    COO                       (first order)
+
+
+
+                    O
+(3)
+                    C     O                        -1
+                                          k3 = 20 s
+
+                          -                (first order)
+                    COO
+
+
+
+
+g.     Calculate the effective local concentration of the COO- group felt in (2) and (3)
+       above.
+
+h.     Why do you see a higher rate in (3) than in (2) ?
+
+
+
+
+  30                                                                Mumbai, India, July 2001
+30

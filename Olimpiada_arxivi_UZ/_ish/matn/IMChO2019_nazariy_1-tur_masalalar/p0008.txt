@@ -1,0 +1,58 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+1st theoretical tour                                                                             Problems
+#                     Reaction                             Comments about reaction products
+
+                             cat.                    The product F (M+ = 58). 1H NMR: 9.80 (d, 1H),
+5                     OH                  F
+                            ∆, THF                           2.39–2.56 (m, 2H), 1.11 (t, 3H).
+
+                                                      The main product G (M+ = 114) gives positive
+                              cat.                      reaction with 2,4-dinitrophenylhydrazine
+6             M + CO + H2                 G              and takes part in silver mirror reaction,
+                               t, p
+                                                               it has unbranched structure.
+
+          O                                                   The product H (M+ = 122) gives
+                            1) cat., THF
+7              (EtO)3SiH                        H         a positive Lucas test with ZnCl2 in HCl.
+     Ph                  2) NaOH, MeOH
+
+                                                     By the reaction the low-boiling-point (b.p. 27°С)
+                                                      liquid I, having 1 signal in 1Н NMR spectrum,
+                            cat.                           and the compound J with M+ = 300,
+8                                         I+J
+                         ∆, PhMe                         having 3-fold symmetry axis, are formed.
+
+                                                    The reaction product K (all the double bonds have
+                                                       E-configuration) is a low-melting compound
+                              cat.                    (m.p. 35°С), it gives only succinic dialdehyde
+9                                         K
+                           ∆, PhMe                    upon reductive ozonolysis. The reaction of K
+                                                          with BH3·NEt3 gives a compound L,
+                                                             which has 3-fold symmetry axis.
+                        cat.                        The reaction product M (liquid with a b.p. 63°С) is
+10                     ∆, PhCl
+                                      M
+                                                      used as a starting compound in the reaction 6.
+
+
+
+
+Problem 8
+      Reverse titration is a technique often used in titrimetry. It involves introducing an excess of
+titrant and titrating the unreacted titrant upon the completion of the reaction. This technique was
+used to determine the concentration of CO2 absorbed from the air by an excess of ammonia
+solution. With that purpose, 5.00 mL of the resulting solution were mixed with 20 mL of BaCl2
+solution (5 wt.%), 10.00 mL of 0.5000 M NaOH solution, an indicator and an excess of
+formaldehyde forming hexamethylene tetramine (CH2)6N4 with ammonia. The obtained solution was
+titrated with 0.5000 M solution HCl, which required V1 mL of the acid.
+1.    Write down the equations: a) of the reaction occurring during CO2 binding with the NH3
+solution; formaldehyde reactions: b) with ammonia; c) with the resulting ammonium salt.
+2.    What form of CO2 prevails in an aqueous solution at pH 8.0? Justify the answer. The acidity
+constants of carbonic acid: K1 = 4.3·10–7, K2 = 4.7·10–11.
+3.    a) What is the added alkali spent for? Write down the reaction equation. What is the role of
+the added barium salt? Write in ionic form the equation of the barium ion reaction. What is HCl
+spent for when titrating in the presence of BaCl2 and using phenolphthalein as indicator (color
+
+
+                                                    -8-

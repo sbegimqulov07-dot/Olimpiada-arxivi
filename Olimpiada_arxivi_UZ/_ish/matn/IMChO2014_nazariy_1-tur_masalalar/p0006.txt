@@ -1,0 +1,37 @@
+of moles). The quantity of 144Nd does not change in time, permitting determination of the
+sample age, measuring the ratios 143Nd/144Nd and 147Sm/144Nd by mass spectrometry.
+     In 1940, in Australia, there was found a meteorite, named Moama. It is believed that
+the age of this meteorite is comparable to the age of Solar system. In 1978 two minerals
+were extracted from Moama - plagioclase and pyroxene, which were analyzed:
+                     Mineral      n(143Nd) / n(144Nd)    n(147Sm) / n(144Nd)
+                   Plagioclase          0.510                  0.111
+                    Pyroxene            0.515                  0.280
+1.   a) Write down the decay reaction for 147Sm;        b) Determine the decay constant.
+2.   Determine the initial ratio n0(143Nd) / n0(144Nd) at the moment of meteorite formation
+using table data. Remember that n0(143Nd) / n(144Nd) is the same for both minerals.
+3.   Calculate the age of Moama.
+4.   Is it possible, using Langmar’s method, to determine the age of rocks, which were
+formed in 3 - 5 millennium B.C.? Confirm the answer by a numerical example.
+
+
+
+Problem 8
+     The President of the Palestinian National Authority, Nobel Peace Prize laureate
+Y. Arafat died suddenly under strange circumstances in November 2004. In 2012 the
+Y. Arafat’s body was exhumed as insisted by his widow, and the tissue samples were
+subjected to analysis. The results demonstrated the probability of Y. Arafat’s death because
+of the fatal poisoning with the substance containing an isotope of X.
+     The numbers of α-particles emitted in a unit of time by 1.00 mg sample of
+(T½ = 138.4 days) and 4.55 g sample of 226Ra (T½ = 1601 year) are identical.
+1.   Write down the equation of radioactive decay of 226Ra isotope.
+2.   Calculate the molar mass of X.
+3.   When the exhumation of Y. Arafat’s body (70 kg) would have become meaningless
+due to decreasing of the total α-radioactivity of the organism tissues up to 0.3 Bq/kg, if:
+     a)    the minimal lethal dose of X is 1 μg;
+     b)    in norm, the α-activity (Aα) of human body (70 kg) is 0.2 Bq/kg, this value
+staying unchanged for many years;
+     с)    a non-radioactive isotope is formed from X in the process of its α-decay.
+     The ratio of the number of neutrons to protons (N/Z) in X equals 1.50.
+4.   Determine X.
+
+                                              -6-

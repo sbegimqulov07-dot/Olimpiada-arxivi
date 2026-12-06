@@ -1,0 +1,51 @@
+33rd IChO  Problem 6                                      Student code:
+The data obtained from the 1H NMR spectrum of Zingerone are shown in Table 1.
+Some other relevant information is given in Table 2.
+                 1
+Table 1 :        H NMR spectral data* on Zingerone
+
+Chemical shifts       Multiplicity                                Relative intensity      ()
+
+2.04                  singlet                                            3
+2.69,271              two (closely spaced) triplets of equal intensity 4
+3.81                  singlet                                            3
+5.90                  broad singlet (D2O exchangeable)                   1
+6.4 – 6.8             two doublets with similar chemical shifts          3
+                      and one singlet
+
+
+(* For clarity, some of the data have been altered slightly.)
+                                  1
+Table 2 :        Approximate       H chemical shifts () and spin–spin coupling
+                 constants (J) of some protons.
+1
+ H Chemical shifts ()
+                                                       O        O
+        alkyl -H                0.9 - 1.5              C   CH   C            3.4 - 3.6
+
+         O
+                                                                H
+         C      CH               2.0 - 2.7             C   C                 4.0 - 7.0
+
+
+                                2.3 - 2.9             Ph   H                 6.0 - 8.0
+       Ph       CH
+
+
+            O   CH               3.3 - 3.9           Ar    OH                4.0 - 11.0
+Spin–spin coupling constants (J)
+
+
+    Alkenes             cis              5 – 14 Hz (commonly around 6 – 8 Hz)
+                         trans           11 19 Hz (commonly around 14 – 16 Hz)
+
+
+
+
+Zingerone on bromination with bromine water gives only one nuclear mono
+brominated product. The IR spectrum of Zingerone indicates the presence of a weak
+
+
+
+
+Official version                                                             Page 27 of 58

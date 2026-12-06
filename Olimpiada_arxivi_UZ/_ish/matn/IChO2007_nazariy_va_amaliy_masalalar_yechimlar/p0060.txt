@@ -1,0 +1,71 @@
+Scoring:
+m < min macc OR m > max macc                                                                0 marks
+                                                                                                    (m  min macc )
+min macc < m < min mexp                                                                     Pmax                        marks
+                                                                                                 (min mexp  min macc )
+min mexp < m < max macc                                                                     Pmax marks
+
+Amino acid         Min                                            Min                              Max                                         Max                            Pmax
+                   macc/mexact                                    mexp/mexact                      mexp/mexact                                 macc/mexact
+                   ·100%                                          ·100%                            ·100%                                       ·100%
+Cys                70%                                            85%                              110%                                        115%                           22
+His                60%                                            85%                              110%                                        115%                           22
+Arg                25%                                            45%                              65%                                         85%                            22
+
+72 marks maximum
+
+1.4 As it is given in the task text, mixed disulfide and 2-thio-5-nitrobenzoic acid are formed in
+the reaction.
+                                                                      NO2
+
+
+                                                                                                                                           -
+                                                                                                                                                              O
+                                                                                                                                 O     O
+                                                  O                                                                                                      S-              O-
+                                 +
+               O-              NH3                                                                 +
+                                                                                               H3N                           S
+                                          +           -
+                                                          O
+                                                              -
+                                                                      S     OH
+                                                                                        -
+                                                                                                                         S                           +
+               O                     SH
+                                                  O               S
+                                                                            -H 2O                  O
+                                                                                                       -
+                                                                                                             O                                 NO2
+                                          O                                                                                                                       NO2
+
+
+                                                                                                                                 (I)                          (II)
+                                                                  NO2
+
+
+Under slightly alkaline conditions, thiol group of (II) dissociates, and thiophenolate-anion is
+formed. Resonance structures can be realized for this compound:
+                                              -
+                                          O                                                                      -                                                   -
+                                                              -                                            COO                                                COO
+                                                          O                                                                                -
+                       -                                                    O                                                          O
+                   O                                                                +                                -                          +
+                           +                                                        N                        S                                 N                   S
+                           N                              S                     -                                                          -
+                                                                            O                                                          O
+                   O                                                            ,
+The electronic structure of asymmetrical disulfide (I) does not differ considerably from that of
+the original Ellmann reagent. Therefore, it can be concluded that the compound responsible for
+coloration is thiophenolate-anion (a form containing C=S bond).
+
+2 marks for three correct ionized structures, one of which contains C=S bond
+1 mark for three other structures, all without C=S bond
+1 mark for less than three structures, one of which contains C=S bond.
+2 marks maximum.
+
+
+
+
+                                                                                                                                                         Official English version

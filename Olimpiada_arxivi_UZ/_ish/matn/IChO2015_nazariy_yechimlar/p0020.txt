@@ -1,0 +1,33 @@
+ 2.4. What would be the equilibrium composition of the solution if: a) β = 0; b) β is very large (β →
+ ∞). The constants Ka and Kb as well as the initial concentrations of H and G are the same as in
+ question 2.1.
+
+
+
+       β=0
+Calculations:
+       In this case, no HG2 is formed.
+Material balance with respect to H: [H] + [HGa] + [HGb] = 1 M, or
+                                           [H] + 3[HGa] = 1 M
+Material balance with respect to G: [G] + [HGa] + [HGb] = 2 M, or
+                                           [G] + 3[HGa] = 2 M
+                                                  [ HGa ]
+Equilibrium constant:                       Ka =           =2
+                                                 [ H ][G ]
+Solving the system of three equations, we get:
+       [H] = 0.129 M         [G] = 1.129 M           [HGa] = 0.290 M        [HGb] = 0.580 M
+       [HG2] = 0
+                 1 pt for each concentration except HGb, maximum – 4 pts
+        β→∞
+Calculations (or arguments):
+In this case, formation of HG2 is practically irreversible, so only HG2 is present in the solution.
+        [H] = 0              [G] = 0                  [HGa] = 0             [HGb] = 0
+        [HG2] = 1 M
+                                                     2 pts
+(any calculation which gives similar result – full mark)
+                                            Total 6 pts
+
+
+
+
+                                                    20

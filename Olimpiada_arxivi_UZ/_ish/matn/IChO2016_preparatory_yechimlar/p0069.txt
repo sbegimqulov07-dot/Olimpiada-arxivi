@@ -1,0 +1,53 @@
+40th International Chemistry Olympiad                               Preparatory Problems
+
+
+Problem 14
+a)
+                                                           Br        Br
+
+
+
+HOOC                   O                       -      Br                  Br
+              N                  N            N                 N               N
+              H                  H             +                H               H
+                                              K
+
+           A                     B            C                 D               E
+
+
+
+b)   The pyrrole anion is aromatic; the pyrrole cation has two conjugated double bonds,
+     and is non aromatic, thus less stable.
+
+c)   E is a stronger base having a localized lone pair on the N.
+
+d)   Polymerization occurs by reaction at the conjugated double bonds. The resulting
+     polymeric compounds have several conjugated π systems.
+
+
+Problem 15
+a)
+          R
+
+                  +
+     R             R
+         n=0               n=1          n=2
+
+b)   Fusion of an aromatic ring with 6 π electrons to a linear, aromatic chain, which has
+     4n+2 π electrons implies that we will lose two aromatic carbon atoms, hence the total
+     number of π electrons is: 4n + 2 + 6 – 2 = 4(n + 1) + 2, i.e., the Hückel condition is
+     satisfied.
+
+c)   Fusion of two linear chains of fused aromatics via 2 carbon atoms means that the
+     total number of π electrons is 4n1 + 2 + 4n2 + 2 – 2 = 4(n1 + n2) + 2, consequently the
+     structure is aromatic according to Hückel.
+
+d)   A possible criterion can be that the fusion should involve 4n+2 aromatic carbon
+     atoms, where n is a nonnegative integer.
+
+e)   For example coronene.
+
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                   69

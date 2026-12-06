@@ -1,0 +1,71 @@
+Problem P6: Equilibrium constant determination
+7. Solutions SA,BPB and SB,BPB are both prepared by the same dilution of S0,BPB (dilution factor
+   of 50). Therefore, the analytical concentration of BPB in SA,BPB and in SB,BPB are the same.
+   Each tube is prepared by mixing only SA,BPB and SB,BPB. Therefore, the analytical
+   concentration of BPB in each tube is the same as its value in SA,BPB and SB,BPB: 𝑐BPB .
+
+8. The results are presented in the following table.
+                 Tube #              1          2        3              4              5             6            7
+                  SA,BPB          0.0 mL     5.0 mL   6.0 mL         7.0 mL         8.0 mL        8.5 mL       10.0 mL
+                  SB,BPB         10.0 mL     5.0 mL   4.0 mL         3.0 mL         2.0 mL        1.5 mL       0.0 mL
+                    pH             8.48       4.43     4.21           4.00           3.63          3.39          1.44
+              Absorbance A
+                                  2.33        1.92        1.72           1.40        0.89          0.59         0.01
+               (at 590 nm)
+    The data are presented in the following graphs.
+
+9. In tube 1, the mixture is basic enough to exhibit only the absorption of Ind–:
+   [Ind− ] ≈ 𝑐BPB and [HInd] is negligible.
+   Therefore: 𝐴1 ≈ 𝜀Ind − 𝑙 𝑐BPB .
+   In tube 7, the mixture is acidic enough to exhibit only the absorption of HInd:
+   [HInd] ≈ 𝑐BPB and [Ind− ] is negligible.
+   Therefore: 𝐴7 ≈ 𝜀HInd 𝑙 𝑐BPB .
+
+    At the end of the problem, one should compare the pKa value to the pH value in tube 1 and
+    tube 7 to check these hypotheses.
+        2.5                                                    2.5
+
+
+        2.0                                                    2.0
+
+
+        1.5                                                    1.5
+    A
+
+
+
+
+                                                           A
+
+
+
+
+        1.0                                                    1.0
+
+
+        0.5                                                    0.5
+
+
+        0.0                                                    0.0
+
+               1   2   3     4     5     6   7   8    9              1      2   3      4     5      6      7    8   9
+
+                                  pH                                                         pH
+
+
+Left: Data obtained from tube 1 to 7. Right: with extra points using different ratio of SA,BPB and SB,BPB
+
+10. At any pH:
+                                   𝐴 = 𝜀HInd 𝑙 [HInd] + 𝜀Ind− 𝑙 [Ind− ]
+                                                [HInd]                  [Ind− ]
+                             𝐴 = 𝜀HInd 𝑙 𝑐BPB ×        + 𝜀Ind− 𝑙 𝑐BPB ×
+                                                 𝑐BPB                    𝑐BPB
+                                                [HInd]             −
+                                                               [Ind ]
+                                     𝐴 = 𝐴7 ×          + 𝐴1 ×
+                                                 𝑐BPB           𝑐BPB
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                                            60

@@ -1,0 +1,48 @@
+                                                                                               52
+                                       𝑛             10
+                             𝑀 𝑪 ∙          +𝑀 𝑫 ∙        = 21.1
+                                     𝑛 + 10        𝑛 + 10
+                                                 211 − 10 ∙ 𝑚(𝑫)
+                                            𝑛=
+                                                   𝑀 𝑪 − 21.1
+
+                        C                         D                  Coefficient n
+                       H2                        CO2                     12.0
+                       CO2                       H2                       8.3
+                       H2                        CO                       9.6
+                       CO                        H2                      27.7
+
+Since n is integer in only one case, C and D are attributed to H2 and CO2, respectively.
+
+Note that bacterial cultures exist in specific, sometimes solid, nutritious media. Thus,
+conventional data of gases (in particular, of CO2) solubility in water may be inapplicable.
+
+2.     With respect to the results in i. 1, the updated reaction (1) is rewritten as:
+                         5С6H12O6 + kH2O → lA + mB + 12H2 + 10CO2
+a)     In the case when each of A and B is a saturated monocarboxylic acids, the equation
+transforms into:
+                   5С6H12O6 + kH2O → lСxH2xO2 + mСyH2yO2 + 12H2 + 10CO2,
+where x and y are the numbers of carbon and hydrogen atoms in C and D, respectively.
+
+With account of the balance of the elements numbers, one gets the hereunder system of
+equations:
+
+                                   Element Balance equation
+                                      C      l·x + m·y = 20
+                                      H    18 + k = l·x + m·y
+                                      O     k = 2l + 2m – 10
+
+It is seen from the first two equations that k = 2. Thus, the equation for oxygen can be rewritten
+as l + m = 6
+
+b)     In the case when A is a saturated monocarboxylic and B a saturated dicarboxylic acids
+(reverse variant is equivalent), the equation transforms into:
+                   5С6H12O6 + kH2O → lСxH2xO2 + mСyH2y-2O4 + 12H2 + 10CO2,
+where x and y are the numbers of carbon and hydrogen atoms in C and D, respectively.
+
+Further analysis provides an analogous system of equations:
+
+                                 Element   Balance equation
+                                    C        l·x + m·y = 20
+                                    H    18 + k = l·x + m·y – m
+                                    O       k = 2l + 4m – 10

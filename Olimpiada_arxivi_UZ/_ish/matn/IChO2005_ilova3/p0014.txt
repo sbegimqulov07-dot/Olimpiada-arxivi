@@ -1,0 +1,56 @@
+Code:                                                            Name:
+
+
+
+                        6-1        6-2                6-3             6-4             6-5   6-6           6-7       6-8        ∑
+Total Points            4              4                6                 6           4      6              6         4        40
+  Received
+
+
+6-1 (4 Points)
+
+  +                -7
+[H ] = 1.00x10 mol/L
+               -    +                                 -4              -                          3
+Ka1 = [HCO3 ][H ] / [H2CO3] = 2.23x10 , [HCO3 ]/ [H2CO3] = 2.23x10
+          2-       +          -                   -11            2-               -         -4
+Ka2 = [CO3 ][H ] / [HCO3 ] = 4.69x10 , [CO3 ]/ [HCO3 ] = 4.69x10
+                        -         2-                        -4                        -4
+   [H2CO3] : [HCO3 ] : [CO3 ] = 4.48x10 : 1.00 : 4.69x10                                              (4 points, 2 points for each)
+
+                                                (a)                             (b)
+
+
+
+
+6-2 (4 Points)
+
+
+                                           -4
+PCO2 = (1.01x105 Pa) x 3.60x10 = 36.36 Pa
+
+
+                                                                                                 -5
+[CO2(aq)] = KCO2 x PCO2 = 0.0344 x (36.36 Pa/1.01x105 Pa) = 1.24x10 mol/L                                                 (4 points)
+
+
+
+(If you are unable to solve this problem, assume that [CO2(aq)] = 1.11x10-5 M for further
+calculations.)
+
+
+6-3(a) (6 Points)
+
+                                                           -              2-
+Solubility = [CO2(aq)] + [H2CO3] + [HCO3 ] + [CO3 ]
+
+                                       -
+          ≈ [CO2(aq)] + [HCO3 ]                                                                                           (3 points)
+
+
+                                                           -8                         2-                        -
+([H2CO3] = [CO2(aq)] x KH2CO3 = 2.48x10 mol/L and [CO3 ] = Ka2 / ([H+]/[HCO3 ]) = Ka2 = 4.69x10-11
+
+
+
+                                                                           14

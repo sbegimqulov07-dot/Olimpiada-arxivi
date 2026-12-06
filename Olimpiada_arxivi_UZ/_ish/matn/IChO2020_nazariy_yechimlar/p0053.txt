@@ -1,0 +1,35 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                           Problems & Solutions
+
+
+
+                       Question       6.1     6.2      6.3    6.4    6.5   6.6   6.7    6.8     Total
+   Problem 6            Points         5      12        6      3      6     6     5      3       80
+ 12% of the total      Question       6.9    6.10     6.11   6.12   6.13
+                        Points         8       6        6      8      6
+
+
+ Problem 6. Thermodynamics through an Interstellar Journey
+
+Part 1
+In a hypothetical universe, an unknown amount of diborane participates in the following
+reaction:
+
+                            B2H6(g) + 6 H2O(l) → 2 H3BO3(s) + 6 H2(g)
+
+
+Assume that in this hypothetical universe, H3BO3(s) obtained from this reaction was completely
+sublimed at 300 K. The necessary energy for sublimation was obtained through work released
+by one cycle of an ideal heat engine in which one mole of monoatomic perfect gas flows through
+the cycle described in the pressure (p) – volume (V) diagram below:
+
+    •   A→B; isothermal reversible expansion receiving 250 J by heat transfer (qH) at a
+        temperature of 1000 K (TH) from a hot source.
+    •   B→D; reversible adiabatic expansion.
+    •   D→C; isothermal reversible compression at a temperature of 300 K (TC) releasing some
+        amount of heat (qC) to a cold sink.
+    •   C→A; reversible adiabatic compression.
+
+
+
+
+                                                                                                      51

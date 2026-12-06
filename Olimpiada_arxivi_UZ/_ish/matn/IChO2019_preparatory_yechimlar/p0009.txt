@@ -1,0 +1,70 @@
+6. ∆combG°298K(H2(g)) = ∆combH°298K(H2(g)) ‒ T∆combS°298K(H2(g)) with T = 298 K
+                                     ∆         𝐻°       (H (g))−∆    𝐺°298K (H2 (g))       −286+237
+    ∆combS°298K(H2(g)) = comb 298K 2 𝑇 comb                                            =      298
+    ∆combS°298K(H2(g)) = ‒164 J mol‒1 K‒1
+
+7. The difference between the stoichiometric coefficients of the gaseous compounds in the
+   balanced chemical equation for the reaction is:
+   0 – (1 + 1/2) = ‒3/2 < 0
+   This is consistent with a decrease of the disorder.
+
+8. in methanol:                OS(C) = ‒II
+    in CO2:                    OS(C) = +IV
+
+9. At the anode:    CH3OH(l) + H2O(l) = CO2(g) + 6 H+(aq) + 6 e−
+   At the cathode: 3/2 O2(g) + 6 H+(aq) + 6 e− = 3 H2O(l)
+   Global reaction: CH3OH(l) + 3/2 O2(g) = CO2(g) + 2 H2O(l)
+
+10. ∆combG°298K(CH3OH(l)) = ‒ nF [E°(O2(g)/H2O(l)) ‒ E°(CH3OH(l)/CO2(g))]
+    ∆combG°298K(CH3OH(l)) = ‒6 × 96485 × (1.23 ‒ 0.03)
+    ∆combG°298K(CH3OH(l)) = ‒695 kJ mol–1
+
+    ∆combH°298K(CH3OH(l)) = ‒ ∆fH°298K(CH3OH(l)) + ∆fH°298K(CO2(g)) + 2∆fH°298K(H2O(l))
+    ∆fH°298K(H2O(l)) = ∆combH°298K(H2(g)) = ‒286 kJ mol‒1 (question 5). Hence:
+    ∆combH°298K(CH3OH(l)) = ‒ (‒239) + (‒394) + 2 × (‒286)
+    ∆combH°298K(CH3OH(l)) = ‒727 kJ mol–1
+              −695
+    𝛾thermo = −727 = 0.96
+
+                                         𝐸                  −20 × 3600
+11. 𝑛CH3 OH(l) = ∆                           (CH OH(l))
+                                                        =                = 1.04·102 mol
+                      comb 𝐺°298K               3             −695
+         𝑛CH3 OH(l) × 𝑀           104 × 32
+    V=                        =                     = 4.2·103 mL < V(gaseous dihydrogen)
+            µCH3 OH(l)                0.79
+
+
+
+12. E being the energy to be produced:
+                      𝐸            −20 × 3600
+    𝑛H2 (g) = ∆          (H (g))
+                                 =            = 3.04·102 mol
+                   𝐺°
+                 comb         298K   −2372
+         𝑛H2 (g) 𝑅𝑇       3.04·102 × 8.31 × 298
+    P=                =                                  = 1.8·108 Pa
+             𝑉                       4.2·10−3
+
+
+
+
+Problem 5. Hydrogen storage
+                          𝑃       𝜌
+1. 𝑃𝑉 = 𝑛𝑅𝑇 ⇔ 𝑅𝑇 = 𝑀
+          𝑀𝑃      2.0·10−3 × 500·105
+    𝜌 = 𝑅𝑇 =                                        = 41.1 kg m–3
+                      8.314 × 293
+
+2. Correct statements:
+   16 K, 25 K
+
+3. Using the Clausius-Clapeyron relation and the boiling point under a pressure of 1 atm:
+                      𝑃           ∆vap 𝐻°           1   1                                  ∆vap 𝐻°    1        1
+                 ln (𝑃2 ) =                    (𝑇 − 𝑇 ), so: 𝑃27.15K = 𝑃atm exp [                    (𝑇 − 𝑇            )]
+                      1               𝑅             1   2                                    𝑅        𝑣       27.15𝐾
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                                                9

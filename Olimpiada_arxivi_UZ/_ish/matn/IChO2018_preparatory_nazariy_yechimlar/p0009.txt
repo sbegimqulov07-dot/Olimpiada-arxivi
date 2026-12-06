@@ -1,0 +1,60 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 4. Enantioselective hydrogenation
+4.1   Structure:
+
+
+
+
+                          𝑅−𝑆   𝑘   𝑅 95                             𝑘𝑅
+4.2   90% 𝑒𝑒 =                => 𝑅 = = = 19 =>                𝑘𝑆 =      = 1.3 × 10–6 s–1
+                          𝑅+𝑆   𝑘𝑆  𝑆 5                              19
+
+4.3   From the previous question; at −40 °C 𝑘𝑅 = 19 × 𝑘𝑆 . Substitute from the Arrhenius equation:
+                −𝐸a (𝑅)                     −𝐸a (𝑆)
+      𝐴 × 𝑒 𝑅×𝑇 = 19 × 𝐴 × 𝑒 𝑅×𝑇                      Therefore:
+      𝐸a (𝑅) = 𝐸a (𝑆) − 𝑅 × 𝑇 × ln(19) = 74 kJ mol–1
+                          𝑅−𝑆       𝑘       𝑅     99.5
+4.4   99% 𝑒𝑒 = 𝑅 + 𝑆 => 𝑘𝑅 = 𝑆 = 0.5 = 199
+                                        𝑆
+
+      At any given temperature T:
+                          −𝐸a (𝑅)
+       𝑘      𝐴×𝑒 𝑅×𝑇
+      ( 𝑘𝑅) =    −𝐸a (𝑆)                              (‡)    Therefore:
+         𝑆 𝑇
+              𝐴×𝑒 𝑅×𝑇
+
+               𝐸a (𝑆) − 𝐸a (𝑅)
+      𝑇=                       = 130 K
+                        𝑘
+                𝑅 × ln ( 𝑅 )
+                        𝑘𝑆 𝑇
+
+      At this temperature, the reaction is likely to be really slow which would prevent its actual use.
+4.5   The main difference is that (S)-CAT will provide the (S)-product. We will do all the calculations
+      for (R)-CAT and just invert the sign at the end. It should be noted that the amount of catalyst
+      does not influence the enantiomeric excess; it only accelerates the reaction.
+      From equation (‡):
+                      𝐸a(𝑆)−𝐸a(𝑅)
+       𝑘
+      ( 𝑘𝑅) = 𝑒           𝑅×𝑇       = 12.35           => ee = 85%
+           𝑆   𝑇
+
+      For 90% ee: [α]D20 (c 1.00, EtOH) = +45°,
+      which means [α]D20 (c 1.00, EtOH) = +42.5° for 85% ee
+      The same conditions are used for the measurement of the specific rotation, namely, the
+      temperature, solvent, concentration and wavelength of the light used. Therefore, we can
+      just invert the sign to obtain the result for the (S)-product:
+      [α]D20 (c 1.00, EtOH) = −42.5° = −43°
+      Note: The specific rotation should be formally stated in ° dm−1 cm3 g−1, but in most of the
+      current scientific literature this is simplified to ° only.
+4.6   Since the product is crystalline, the easiest method would be recrystallization. Different
+      chiral resolution methods can also be used, for example crystallization with a chiral agent
+      or separation by HPLC with a chiral stationary phase.
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                                 www.50icho.eu   8

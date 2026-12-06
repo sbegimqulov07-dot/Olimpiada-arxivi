@@ -1,0 +1,57 @@
+ Name:                                         Student code: 
+
+ Laboratory Task I
+          B-4.         Calculation for the kinetic orders x, y and z
+
+                                  d [I ]
+                       rate = -       2 = k[CH COCH ]x [I ]y [H+]z
+                                    dt        3    3     2
+
+          Calculation for x                              Calculation for y                            Calculation for z
+
+                                      -6                                           -6                                         -6
+   Rate (III)   3.95 x 10                            Rate (II)         1.98 x 10                   Rate (IV)   3.81 x 10
+              =                                                    =                                         =
+   Rate (I)     2.05 x 10
+                          -6                         Rate (I)          2.05 x 10 -6                Rate (I)    2.05 x 10 -6
+               x                                              y                                             z
+           2       =      1.93                            2        =     0.965                          2        =     1.86
+
+           x       =      0.95                             y       =    -0.051                          z        =     0.90
+
+           x = 1 (integer)                                 y = 0 (integer)                              z = 1 (integer)
+                                                                        max 1 mark for each correct calculation
+ Write rate equation or rate law
+
+
+                                            Rate =        k[CH3COCH3][H+]
+
+                                                                          2 marks
+
+    B-5. Calculation for the rate constant, k, for Flasks I to IV with proper unit.
+
+  Flask No.                       I                         II                          III                       IV
+                                       -6                         -6                          -6                       -6
+ Calculation              2.05 x 10                    1.98 x 10               3.95 x 10                  3.81 x 10
+                        (1.69)(0.0250)               (1.69)(0.0250)          (3.39)(0.0250)             (1.69)(0.0500)
+
+Rate Constant              4.85 x 10-5                 4.68 x 10-5               4.66 x 10-5                4.51 x 10-5
+     k=
+
+    Unit                      M-1 s-1                    M-1 s-1                    M-1 s-1                     M-1 s-1
+                                                                                 Max 0.5 mark for each correct
+                                                                        calculation.
+                                                                         1 mark for correct unit.
+
+    B-6. Mean value of rate constant =                    4.68 x 10 -5
+                                                                                                                 22 marks
+
+ Accuracy: (max 22 marks)-recalculated using student’s data.
+ Sliding scale 22 marks for 0 to 6% deviation.
+           0 mark for greater than 18% deviation.
+           0 mark for greater than 10% deviation.
+
+
+
+
+ Task I                                                                                              Page 21 of 69

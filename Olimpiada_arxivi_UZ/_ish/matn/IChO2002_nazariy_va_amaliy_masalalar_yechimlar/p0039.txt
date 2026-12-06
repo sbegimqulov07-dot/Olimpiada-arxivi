@@ -1,0 +1,53 @@
+Name:                                                         Student Code:
+
+Relevant data: O2 pressure in lungs is 15 kPa; in the muscles it is 2 kPa. The maximum flow of blood
+through heart and lungs is 4 × 10-4 m3 s-1. The red cells in blood occupy 40% of the blood volume;
+inside the cells the concentration of Hb is 340 kg m-3; Hb has a molar mass of 64 kg mol-1. R = 8.314 J
+mol-1 K-1. T = 298 K.
+
+
+
+I-1-1 Using the relation between K and the standard Gibbs energy G0 for a reaction, calculate the
+difference between the G0 values for the heme reactions (1) and (2).
+
+Answer: 23 kJ mol-1
+
+Calculation:
+K1 = exp(-G01/(RT))            G01 = -RT ln(K1)
+K2 = exp(-G02/(RT))            G02 = -RT ln(K2)                                        10
+
+G02 - G01 = RT ln(K1/K2) = (2477 J mol-1) × ln (104) = 23 kJ mol-1                     10 + 5
+
+
+
+
+I-1-2   Estimate from Figure 1 (to 2 significant figures) how many moles of O2 are deposited in
+        muscle tissue when one mole of Hb travels from the lungs to the muscles and back again for
+        the three different types of Hb.
+
+Hb type 1: (0.98 - 0.17) × 4 = 3.2 mol           Factor 4 correct 10 points
+                                                 Hb-type correct fraction 5 points
+
+
+
+
+Hb type 2: (1.00 - 0.60) × 4 = 1.6 mol           Hb-type correct fraction 5 points
+
+
+
+
+Hb type 3: (0.73 - 0.01) × 4 = 2.9 mol           Hb-type correct fraction 5 points
+
+
+
+
+I-1-3   The special S-shaped uptake curve 1 is the result of subtle structural features of Hb. The
+        deficient Hb shown in curve 2 is not optimal because:
+         The binding with O2 is too weak.
+         The binding with O2 is too strong.
+         The maximum oxygen capacity is too low.
+         The deficiency is caused by carbon monoxide poisoning.
+
+
+
+Unofficial Version - Answers and grading                                                           2

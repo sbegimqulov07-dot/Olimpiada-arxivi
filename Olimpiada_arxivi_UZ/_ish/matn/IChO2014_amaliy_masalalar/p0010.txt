@@ -1,0 +1,41 @@
+             NTT                                                  VN-123
+
+The initial reaction rate can then be approximated by:
+
+                                                                      (6)
+
+with Δ[Fe3+] being the change in the concentration of iron(III) ions in the initial period
+of the reaction. If Δt is the time measured, then Δ[Fe 3+] is the change in iron(III) ion
+concentration from the moment of mixing to the moment of complete thiosulfate
+consumption (assume that the reaction rate does not depend on thiosulfate
+concentration). Therefore, from the reactions' stoichiometry it follows:
+
+                                                                      (7)
+and consequently:
+
+                                                                      (8)
+
+
+The initial thiosulfate concentration is constant and significantly lower than that of
+iron(III) and iodide ions. The above expression enables us to determine the initial
+reaction rate by measuring the time required for the sudden color change to take place,
+Δt.
+The rate of reaction is first order with respect to [Fe 3+], and you will determine the
+order with respect to [I–]. This means the initial reaction rate of reaction can be
+expressed as:
+
+
+                                                                      (9)
+
+
+where k is the rate constant and y is the order with respect to [I–].
+
+We assume that the reaction rate does not depend on the thiosulfate concentration, and
+that the reaction between Fe3+ and S2O32- is negligible. You have to observe carefully
+the color changes during the clock reaction and to determine the reaction order with
+respect to [I–], and the rate constant of clock reaction.
+
+
+
+
+The 46th IChO – Practical Examination. Official English version                      10/30

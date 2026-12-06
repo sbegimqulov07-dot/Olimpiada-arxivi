@@ -1,0 +1,46 @@
+Using KIE to study reaction mechanism
+      The oxidation of nondeuterated and deuterated diphenylmethanol using an excess of
+chromic acid was studied.
+
+
+
+
+2-A6) Let C0 be the initial concentration of either nondeuterated diphenylmethanol or
+deuterated diphenylmethanol and Ct its concentration at time t. The experiment led to two plots
+(Figure 2a and Figure 2b), from which the first-order rate constant can be determined.
+
+              1.00                                                      1.00
+              0.90                                                      0.90
+              0.80                                                      0.80
+              0.70                                                      0.70
+ ln (C0/Ct)
+
+
+
+
+                                                           ln (C0/Ct)
+
+              0.60                                                      0.60
+              0.50                                                      0.50
+              0.40                                                      0.40
+              0.30                                                      0.30
+              0.20                                                      0.20
+              0.10                                                      0.10
+              0.00                                                      0.00
+                     0   100   200       300   400   500                       0   15   30        45      60   75   90
+                                 Time / min                                                  Time / min
+
+
+                                 Figure 2a                                               Figure 2b
+Which plot should be for the oxidation of nondeuterated diphenylmethanol and which one is
+for the oxidation of deuterated diphenylmethanol?
+Select your answer by marking “” in one of the open circles.
+
+
+The oxidation of nondeuterated diphenylmethanol: ⃝ Figure 2a ⃝ Figure 2b
+The oxidation of deuterated diphenylmethanol:                             ⃝ Figure 2a ⃝ Figure 2b
+
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand                                            13

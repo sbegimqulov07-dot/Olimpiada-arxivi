@@ -1,0 +1,40 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+   5. To prolong the catalytic activity, we must reduce Fe3+ to Fe2+ :
+NaIO4 is incorrect, because it is an oxidant;
+Sodium citrate is not a correct option as it forms a chelate complex with Fe2+ hindering the
+activity;
+As Na3PO4 can interfere with Fe3+ ions, forming the insoluble FePO4 salt, which has a reported
+solubility product constant around 1 × 10−22 , the catalytic performance is consequently reduced
+due to slower reduction of Fe3+ to Fe2+;
+NaBH4 is the only correct option without negative effects on the system. It reduces back
+oxidised Fe2O3 NPs to Fe3O4 NPs.
+
+                                                 𝑚𝑎𝑥     3   3×𝑉
+   6. Firstly from the volume we can get 𝑟 = √ 4𝜋𝑁   = 0.355 nm. Using that value, the
+                                                                   A
+
+       surface for one mole of Yp is 𝑆 = 4π𝑟 𝑁A = 9.532 × 105 m2 mol−1. We can calculate
+                                                    2
+
+       the molar mass of Yp:
+                              9.532 × 105 m2 mol−1
+                        𝑀𝐘𝑝 =            6 2   −1
+                                                   = 0.720 kg mol−1
+                               1.324 × 10 m kg
+The only logical solution is C60. So, Y is C, “p” is 60.
+                  0.001×10−6      3.73×10−9 [S]
+   7. We have,                 = 1.03×10−3 +[S], that gives [S] = 4.62 µM.
+                      60
+                                              3.73×10−9 ⋅0.025×10−3
+   8. First, we need to calculate: 𝑟 =                                 = 8.84 × 10−11 M ∙ s −1 , and from
+                                              1.03×10−3 +0.025×10−3
+                                ∆[P]     0.025×10−6
+       here we calculate 𝑡 =           = 8.84×10−11 = 283 s = 4.72 min
+                                 𝑟
+
+
+
+
+                                                    14

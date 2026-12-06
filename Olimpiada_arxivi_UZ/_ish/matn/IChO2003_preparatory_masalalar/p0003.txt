@@ -1,0 +1,45 @@
+Show the distribution of metal ion valence electrons and ligand electrons in the 3d, 4s
+and 4p subshells for both complexes.
+Problem 18: Copper enzyme
+Life on our planet is based on the conversion of solar to chemical energy during
+photosynthesis. Plastocyanin (PC), is a Cu-containing protein that mediates electron
+transfer in the photosynthetic electron transfer chain. The active site of PC consists of
+a Cu ion coordinated by the N atoms of the side chains of two histidines and the sulfur
+atoms of one cysteine and one methionine residue. Electron transfer by PC involves
+interconversion of the Cu ion between the Cu(I) and Cu(II) oxidation states. The
+three-dimensional structure of PC can be found at http://www.rcsb.org/, Protein Data
+Bank file for poplar PC: 1PNC.
+
+
+
+
+1. What is the full electron configuration of Cu, Cu(I), Cu(II) ?
+2. Which oxidation state of PC is EPR active ?
+3. Based on the amino-acid sequence of PC (the “primary structure” of the protein),
+   the molar mass of PC is 10500. An aqueous solution of oxidized PC has an intense
+   blue color (PC belongs to the family of “Blue Copper Proteins”), since it absorbs
+   strongly at 597 nm (molar absorption coefficient 4500 mol−1dm3 cm−1). A sample
+   of oxidized PC in a 1cm UV-Vis cell has an absorption of 0,700. Calculate the
+   amount (mg) of PC and the number of Cu(II) ions that are present in 5 cm3 of this
+   PC solution.
+4. The Cu ions of certain Blue Copper proteins can be removed to give the
+   corresponding metal-free proteins, known as apo-proteins. These forms can bind
+   various metal ions such as Co(II), Ni(II), Zn(II) and Cd(II), and the metal sites
+   adopt similar structures with the “native” Cu protein. Which reconstituted Blue
+   Copper Proteins are expected to be redox inactive?
+Problem 19: Palladium nanoclusters
+Nanoclusters -near monodispersed metal particles that are generally less than 10 nm
+(100Å) in diameter- have attracted intense interest over the past decade. One reason
+for this is the belief that nanoclusters will have unique properties, derived in part from
+the fact that these particles and their properties lie somewhere between those of the
+bulk and single-particle species. These strange “morsels of matter” have fascinating
+potential uses; nanoclusters have significant potential especially for catalysis as new
+types of higher activity and selectivity catalysts.
+There are four general synthetic methods for transition metal nanoclusters. These four
+methods are: (i) transition metal salts reduction (ii) thermal decomposition and
+photochemical methods (iii) ligand reduction and displacement from organometallics,
+and (iv) metal vapor synthesis. Furthermore, nanoclusters must be stabilized against
+aggregation into larger particles. Stabilization can be achieved by electrostatic (charge
+
+
+                                            9

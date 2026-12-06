@@ -1,0 +1,40 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+remain unreacted.          To shift the equilibrium rightward, the quantity of water should be
+diminished from ｐ mol to a negligibly small amount, ｎw mol.
+                                                         Ｋ
+-COOH of dicarboxylic acid ＋ -OH of diol ⇆                    -CO-O- of polyester ＋ water                   (7)
+      1－ｐ                                1－ｐ                     ｐ                        ｐ (→ｎw)
+
+
+b) Represent Ｋ by using ｐ and ｎw.
+
+
+c) From the eq. derived in b) and the Carothers eq., represent Ｘ as a function of β
+   （＝ Ｋ/ｎw）.         If logically permitted, the equation should be simplified as far as
+   possible, considering ｐ ≦ １ and β ≫ １.
+
+
+d) Calculate the upper limit of ｎw in order to accomplish Ｘ ≧ 100, supposing
+   [-COOH]0 ＝ [-OH]0 ＝ 1.00 mol and Ｋ ＝ 4.00.                             The answer should be given as
+   three significant figures.
+
+
+Footnotes
+------------------------------------------------------------------------------------------------------------------------
+*1) It is usually represented as “the number-average degree of polymerization” and
+    abbreviated by Ｘn.
+*2) In the case of polymers derived from bifunctional monomers carrying different
+    kinds of functionalities such as H2N-R-COOH or HO-R-COOH, because the
+    repeating unit in such a polymer structure, H-[HN-R-CO]n-OH or H-[O-R-CO]n-OH,
+    is monomeric, the value of n directly corresponds to Ｘ.
+*3) It is usually represented as “the number-average molecular weight (molecular
+    mass)” and abbreviated by Ｍn.                  Definition : Ｍn = (∑ＭiＮi /∑Ｎi), where Ｍi and Ｎi
+    are the molecular weight and the number of the i-th macromolecular thread,
+    respectively.
+
+
+
+
+Preparatory Problems                                                                                                 36

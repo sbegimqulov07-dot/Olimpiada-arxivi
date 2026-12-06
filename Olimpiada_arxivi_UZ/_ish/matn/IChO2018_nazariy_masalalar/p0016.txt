@@ -1,0 +1,47 @@
+                                                                          XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+        de =           %
+
+
+Amino acids with a single chiral centre undergo racemization, e.g. L-arginine racemizes:
+
+
+
+The time evolution of concentrations is governed by
+                                                [D]
+                                            1+
+                                                [L]
+                                          ln        = 2k1 t + C
+                                                [D]
+                                             1–
+                                                [L]
+Here [D] and [L] are concentrations of D- and L-arginine at time t, k1 is the rate constant, and the term
+C is set according to the initial concentrations.
+
+Holy Roman Emperor Lothar III passed away during his journey to Sicily in 1137. To facilitate the
+repatriation of the remains, his body was immediately after his death boiled in water (373 K) for a
+certain time. Let us try to estimate the boiling time with the help of chemical kinetics. We know that
+the rate constant k1 of arginine racemization within the protein at 373 K and pH = 7 has the value of
+5.10 × 10−3 h−1.
+In order to analyse the isomeric composition of arginine in Lothar’s bones, we need to start with
+transferring arginine into solution. Lothar’s bones were hydrolyzed in a highly acidic environment for
+                                                          [D]
+4 hours at 383 K. The ratio of the optical isomers was        = 0.090. Lothar’s wife Richenza was not
+                                                          [L]
+boiled after her death. Her bones were hydrolyzed using the same procedure and in this case the
+          [D]
+ratio was [L] = 0.059. (Note that the racemization also takes place during the hydrolysis, with the rate
+constant k'1 , different from k1).
+
+
+2.8   How long was the Holy Roman Emperor Lothar III boiled in water in 1137?
+      Note: The racemization of arginine is an extremely slow process at temperatures typically
+      encountered in graves. As both bodies are only some 880 years old, we can neglect the natural
+      racemization during this time.
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                15

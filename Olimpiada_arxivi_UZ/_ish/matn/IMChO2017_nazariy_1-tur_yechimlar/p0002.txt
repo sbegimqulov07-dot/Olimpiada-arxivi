@@ -1,0 +1,50 @@
+51th International Mendeleev Olympiad, 2017                                                     Astana
+1st theoretical tour                                                                          Solutions
+                                           COOH                COOH
+
+
+
+                                               OH                     OH
+                                    HOOC OH      A1            OH       A2
+Another theoretically possible metabolic pathway is in disagreement with the final product:
+                      COOH             COOH
+                                                           COOH              COOH
+                                          OH
+                                                              OH
+
+                          A               OH                                   COOH
+                                                                OH           COOH
+                      COOH             COOH A1                       A2            A3
+5.    Ideonella sakaiensis uses molecular oxygen at least at two steps of terephthalic acid
+metabolism, which demonstrates it aerobic character. Penetration of C inside the cell from the
+extracellular space suggests the initial PET hydrolysis catalyzed by an enzyme secreted by
+Ideonella sakaiensis outside the cell (0.75 point).
+6.    The area of an individual PET granule surface is S=4·π·r2 =3.14 cm2. The Ideonella
+sakaiensis colony decreases the granule mass by 3.14 cm-2·0.13 mg·cm-2·day-1·1 day = 0.41 mg.
+The initial mass of the PET granule is = 754 mg, and 1% of it is 7.54 mg. Neglecting the change of
+the granule surface area as a result of 1% mass decrease (i.e. considering the process rate constant),
+one gets that the colony needs 7.54 / 0.41 ≈ 18 days (1 point).
+7.    The net formula of D is:
+                                                  70.54 11.84 17.62
+                          n(C) : n(H) : n(O) = 12.01 : 1.008 : 16.00 = 16 : 32 : 3,
+which turns out to be the empirical one (C16H32O3) with due respect to the molar mass limit.
+Cutinase hydrolyses the ester bonds in PET. Thus, one can suppose that cutin also contains ester
+bonds. Since D affords cutin if used as the only monomer, it should contain both carboxylic and
+hydroxyl groups. With due account of other information about D, the only possible structure is
+(0.5 point for the calculations, 0.75 point for the structure, 1.25 points in total):
+                         HO                                               COOH     D
+8.    The monomer unit of the 16-hydroxypalmatic acid polymer (0.75 point):
+                            *                                                  *
+                                O
+                                                                             O n
+
+
+Problem 2 (authors Shved A.M., Gladilin A.K.)
+1.    Glycine (aminoacetic acid) is the only optically inactive canonical a-amino acid. Other amino
+acids like alanine (2-aminoprpanoic acid) are optically active containing at least one chiral center.
+Proteins are synthesized only from L-amino acids, which corresponds to S-configuration of the a-
+carbon atom, except for L-cysteine with R-configuration of the a-carbon atom and glycine as an
+achiral compound (0.5 point for each example, 0.25 point for each of the configuration indication
+and Fischer projection, 1.5 points in total)
+
+                                                     -2-

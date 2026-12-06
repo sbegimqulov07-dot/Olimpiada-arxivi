@@ -1,0 +1,52 @@
+Problem 3. Molecules meet water and metals
+
+I. Dissolution of gases in water
+For gases that are slightly soluble in water, there is a proportional relationship between the partial
+pressure, P, and the mole fraction, x, of the gas molecules dissolved in water (Henry's law):
+                                                𝑃 = 𝑘9 𝑥
+Here, kH is the Henry coefficient. The Henry coefficients of nitrogen, oxygen, and argon at 25 ∘ C for
+water are 8.57×104, 4.42×104, and 4.02×104 bar, respectively. In the following questions, the
+compression of the water by the pressurized gas can be ignored.
+
+Part 1. Decompression sickness
+When a diver spends prolonged time at high depths, the high water pressure causes nitrogen molecules
+in the body to dissolve in the blood. If the diver rises too quickly to the surface, this dissolved nitrogen
+will form bubbles that damage the blood vessels and tissues. With the decompression sickness
+phenomenon in mind, answer the following questions regarding the dissolution of gas in water in a
+closed container.
+
+1-1. Calculate the pressure [bar] underwater at a depth of 20.0 m. Here, the density of water is 1.00 g
+     cm-3, the specific gravity of seawater is 1.02, the gravity acting on a mass of 1 kg is 9.81 N, and
+     the atmospheric pressure is 1.01 bar.
+
+1-2. At a temperature of 25 ∘ C, 5.00 L of water, which is approximately equivalent to the blood volume
+     of an adult, is added to a container with a piston, and the container is filled with nitrogen. Then,
+     the pressure of the nitrogen is adjusted to the value calculated in Q1-1 by pushing down the piston,
+     and sufficient time is allowed to pass for the gas–liquid equilibrium to be established. Calculate
+     the amount of nitrogen [mol] dissolved in water.
+
+1-3. The piston is then moved to lower the pressure to 0.800 bar, which is approximately equal to the
+     partial pressure of nitrogen in the atmosphere, and sufficient time is allowed for the vapor–liquid
+     equilibrium to be established. Calculate the volume [L] of nitrogen at 25 ∘ C that is released into
+     the gas phase from the nitrogen dissolved in water in Q1-2.
+
+Part 2. Sparkling beverages
+The dissolution of high-pressure gas in water in a closed container is also relevant to sparkling
+beverages.
+
+2-1. A container (V = 570 mL) is filled with water (𝑉; = 500 mL) and pressurized with CO2 gas (𝑃( =
+     50 atm), before it is allowed to stand at 10 ∘ C until the vapor–liquid equilibrium is established.
+     Calculate the pressure of CO2 [atm] in the container and the amount of CO2 [mol] dissolved in
+     the water. The Henry coefficient of CO2 for water at 10 ∘ C is 𝑘9 = 0.104 × 104 atm, and we will
+     consider that the reaction of CO2 in water can be ignored.
+
+2-2. Carbon dioxide (N L) dissolved in water (1 L) is called N GV (Gas Volume), where N is the
+     volume of this gas at 0 °C and 1 atm. Calculate how many GV the aqueous solution obtained in
+     Q2-1 corresponds to.
+
+2-3. When this container is heated to 50 ∘ C, calculate the pressure of the gas [atm] in the container and
+     the amount of CO2 [mol] dissolved in water. Here, the Henry constant of CO2 at 50 ∘ C is 0.283 ×
+     104 atm.
+
+
+                                                    15

@@ -1,0 +1,48 @@
+                                                                              Q3-2
+IChO
+
+
+
+                                                                                         English (Official)
+
+
+
+   A.1      The absorbance of X was 𝐴1 at a wavelength of 𝜆1 . Then, solution X was diluted      10pt
+            to twice its initial volume using hydrochloric acid with pH = 2.500. After the
+            dilution, the absorbance was still 𝐴1 at 𝜆1 . Determine the ratio 𝜀HA /𝜀A− , where
+            𝜀HA and 𝜀A− represent the absorption coefficients of HA and of A− , respectively,
+            at 𝜆1 .
+
+
+       [A− ][H+ ]   (1.00 × 10−2 )(1.00 × 10−4 )
+ 𝐾=               =                              = 1.00 × 10−3 mol L−1
+         [HA]              1.00 × 10−3
+ Concentration before the dilution:
+ [HA] = 1.00 × 10−3 mol L−1
+ [A− ] = 1.00 × 10−2 mol L−1
+ [H+ ] = 1.00 × 10−4 mol L−1
+
+ Concentrations just after the dilution (nominal initial concentrations before the equilibrium):
+ [HA] = 5.00 × 10−4 mol L−1
+ [A− ] = 5.00 × 10−3 mol L−1
+         1.00 × 10−4 + 3.16 × 10−3
+ [H+ ] =                           = 1.63 × 10−3 mol L−1
+                     2
+ (pH = 2.500 → [H+ ] = 3.16 × 10−3 mol L−1 )
+
+ Equilibrium after the dilution:
+ [A− ][H+ ]   (5.00 × 10−3 − 𝑥)(1.63 × 10−3 − 𝑥)
+            =                                     = 1.00 × 10−3 mol L−1
+   [HA]                 5.00 × 10−4 + 𝑥
+ Solve the equation for 𝑥: 𝑥 = 1.19 × 10−3 mol L−1
+ → [A− ] = 3.81 × 10−3 mol L−1 , [HA] = 1.69 × 10−3 mol L−1 .
+ Therefore,
+ 1.00 × 10−2 𝜀A− + 1.00 × 10−3 𝜀HA = 3.81 × 10−3 𝜀A− + 1.69 × 10−3 𝜀HA
+ By solving this equation: 𝜀HA /𝜀A− = 9.0
+
+ 10 points in total:
+ 2 points for the correct 𝐾 value,
+ 2 points for the formulation to give the correct [A− ] and [HA] values after dilution,
+ 2 points for the correct [A− ] and [HA] values after dilution (1 point for each),
+ 2 points for the formulation to give the correct relationship between 𝜀A− and 𝜀HA using [A− ] and [HA],
+ and 2 points for the correct relationship between 𝜀A− and 𝜀HA .

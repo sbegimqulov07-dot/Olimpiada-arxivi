@@ -1,0 +1,50 @@
+                         THE FOURTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Stockholm 1984, Sweden
+
+
+d)   Elimination of the concentrations of oxalate species using equations (1), (3), and (4)
+     yields the following expressions for (5) and (6). (The concentration of hydroxide ions
+     can be neglected.)
+                                      2
+                 H+  K s   H+  K s
+      s2 = K s +             +                                                                       (8)
+                    Ka2          K a1 K a 2
+                                          2
+                   H+  K s   2 H+  K s
+      C = H  +
+             +
+                               +                                                                     (9)
+                     s Ka2       s K a1 K a 2
+                                                             th
+     Elimination of s from (8) and (9) results in 4               order equation. For this reason, an
+     iterative method is to be preferred. The first approximation is H+  = C . This value of
+
+      H+  can be used to calculate:
+
+     i)    solubility s from (8),
+     ii)   the last two terms in (9), which are corrections. Now a new value for
+           H+  obtained from (9) may be used as a starting value for the next
+
+           approximation. Two repeated operations give the following value for s:
+           s = 6.6 × 10 mol dm = 9.6 × 10 g dm
+                         -4          -3            -2   -3
+
+
+           H+  = 9.3 × 10 mol dm
+                               -3             -3
+
+
+
+
+e)    Ca2+  = 6.6 ×10-4 mol dm-3                              C2O24−  = 3.2 ×10-6 mol dm-3
+
+      Cl-  = 0.010 mol dm-3                                   HC2O4−  = 5.7 ×10-4 mol dm-3
+
+      OH-  = 1.1×10-12 mol dm-3                               [H2C2O4 ] = 9.0 ×10-5 mol dm-3
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                           259
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

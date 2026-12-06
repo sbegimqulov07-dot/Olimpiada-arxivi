@@ -1,0 +1,47 @@
+Arrhenius equation:                                       𝐸&
+                                          𝑘 = 𝐴 exp Q−        R
+                                                          𝑅𝑇
+                                          , where k is the rate constant, A is the pre-
+                                          exponential factor, Ea is the activation
+                                          energy.
+                                          exp (x) = e x
+
+Lambert–Beer equation:                    A = εlc
+                                          , where A is the absorbance, ε is the molar
+                                          absorption coefficient, l is the optical path
+                                          length, c is the concentration of the
+                                          solution.
+
+Henderson−Hasselbalch equation:           For an equilibrium
+                                          HA ⇌ H+ + A–
+                                          , where equilibrium constant is Ka,
+                                                             [A. ]
+                                          pH = p𝐾& + log ^         _
+                                                            [HA]
+
+Energy of a photon:                                     𝑐
+                                          𝐸 = ℎ𝜈 = ℎ
+                                                        𝜆
+                                          , where ν is the frequency, λ is the
+                                          wavelength of the light.
+
+The sum of a geometric series:            When x ≠ 1,
+                                                                     0
+                                                     /         0
+                                                                      1 − 𝑥 034
+                                                                          1
+                                          1 + 𝑥 + 𝑥 +. . . +𝑥 = j 𝑥 =
+                                                                        1−𝑥
+                                                                    12(
+
+
+
+Approximation equation that can be used   When 𝑥 ≪ 1,
+to solve problems:                         1
+                                              ~1+𝑥
+                                          1−𝑥
+
+
+
+
+                                             6

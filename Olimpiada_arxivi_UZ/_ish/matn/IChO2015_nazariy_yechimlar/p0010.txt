@@ -1,0 +1,38 @@
+At the next step corresponding to the line 2-3 in diagram, the compressed refrigerant is cooled in a
+condenser at constant pressure. Then it returns to the initial state through adiabatic expansion with
+zero work (line 3-0).
+
+
+4.3. Determine the temperature T3 at point 3 to which the refrigerant is cooled in a condenser.
+
+
+Calculations:
+
+
+The internal energies of the refrigerant are equal in points 0 and 3. Thus,
+x·(∆Hvap – RTvap + (CV(gas) – CV(liq))(T0– Tvap)) + CV(liq) (T0– T3) = 0,
+T3 = 298 К.
+                                               6p
+                      (3p for a correct equation and 3p for correct value)
+T3 = 298 K
+
+
+In the production of refrigeration units it is necessary to consider climatic factors. If a condenser is
+cooled by atmospheric air, the temperature T3 increases as the air temperature increases.
+
+4.4. How will the COP change if T3 increases while T0, T1, T2 remain the same?
+       a) Increase
+       b) Remain the same
+       c) Decrease
+
+
+                                                  c
+                                                                                              1p
+
+Comment: It will decrease because the length of 0-1 line decreases or because x (see 4.3) increases
+and less liquid is in the equilibrium mixture at T0, so less heat Q is necessary to evaporate it!
+
+
+
+
+                                                  10

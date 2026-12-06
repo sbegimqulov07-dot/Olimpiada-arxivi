@@ -1,0 +1,43 @@
+     nd
+52 International Mendeleev Olympiad, 2018                                                           Minsk
+ st
+1 theoretical tour                                                                               Problems
+Problem 7
+          Some irreversible chemical conversion of a substance X to a substance W that takes place in a
+solution and includes only successive steps was studied by means of UV-vis spectroscopy at the
+wavelength λ1 = 320 nm in a cuvette with optical path length 0.5 cm. Before all, solution 0.00131 M
+of pure substance X was taken. Obtained dependence of absorbance (A) on time is in the table
+below.
+          t, min     0        2        4          6        10        20      50        100      ∞
+             A     0.982    2.073    2.538      2.727     2.883     2.713   2.369     1.919   0.681
+1.        What is minimum number of the successive stages in the conversion of X to W?
+2.        Calculate molar extinction coefficient (indicate its dimension) of substance X at the
+mentioned wavelength.
+3.        A series of standard solutions of final product (W) was investigated by means of UV-vis
+spectroscopy at 320 nm in a cuvette with optical path length 1 cm. Calculate the molar extinction
+coefficient for W using the data below.
+                           c(W), M    0.00100     0.00200         0.00300   0.00500
+                              A         0.56        1.08            1.60      2.64
+4.        Accept the number of stages that you suggested (1st order) and write down a scheme of the
+conversion of X (use the results of point 3).
+5.        Estimate molar extinction coefficient at 320 nm for every intermediate in the scheme you
+proposed.
+6.        Estimate every rate constant in the scheme you proposed.
+7.        Initial and final substances have an isosbestic point at the wavelength λ2 = 710 nm, and none
+of the intermediate substances absorbs light. Schematically depict the dependence of the optical
+density on time if the solution is monitored at this wavelength (include point t = ∞). Indicate
+characteristic properties of the dependence if any.
+          Additional information: Beer – Lambert – Bouguer law: A = εlc, for a 1st order reaction:
+c(t) = c0×exp(-kt). Isosbestic point of a couple of substances is the wavelength where molar
+extinction coefficients of both substances are equal.
+
+
+Problem 8
+          Synthons for Vermiculin. The term “synthon” was coined in 1967 by E.J. Corey. Its term
+means a real or idealized structural unit of a molecule that can be introduced into chemical synthesis
+by known techniques. Synthon does not exist as a specific reagent; it is a formal particle (ion,
+radical or carbene). Each synthon can be associated with one or more real reagents, and conversely,
+one reagent could be a synthetic equivalent for a few synthons. The prominent example of such dual
+
+
+                                                    -7-

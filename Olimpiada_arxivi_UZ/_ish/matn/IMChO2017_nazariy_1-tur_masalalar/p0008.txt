@@ -1,0 +1,41 @@
+51th International Mendeleev Olympiad, 2017                                                       Astana
+1st theoretical tour                                                                            Problems
+Problem 7
+      There are many types of cement, but the most widespread one is Portland cement. It is mostly
+(more than 90%) composed of ground clinker, whose approximate composition is given in the table
+below. The properties of Portland cement are commonly defined by two calcium silicates, X and Y,
+in the clinker. The mass fractions of calcium in X and Y are 52.66% and 46.54% respectively. The
+first row of the table below contains the international designations (in cement chemistry) of various
+components of the clinker. In reality, clinker comprises approximately 2–3% mass. of minor
+components (oxides of potassium, sodium, phosphorus, manganese, sulfur, hydrogen, etc. in bound
+states, which come from the source materials), but we will not consider them in this problem.
+        Designation                                   C4AF                C3A             M
+        Composition          X            Y        Ca4Al2Fe2O10         Ca3Al2O6         MgO
+           ω,%              62.0         16.0          8.50               12.0           1.50
+      The raw materials used in making the clinker are various natural minerals: limestone (calcite),
+clay (kaolinite Al2O3×2SiO2×2H2O), periclase (MgO), iron ore (Fe2O3) and quartz sand. All the
+aforementioned minerals contain SiO2 as an impurity, which is 8.50% of the minerals by mass. In
+addition to SiO2, iron ore also contains 4.10% of Al2O3, and clay contains 4.60% of Fe2O3. All the
+starting materials are mixed together in required proportions and calcined (heated when exposed to
+air) at 1500 °С in special rotating furnaces to obtain clinker. After cooling and grinding, the clinker
+is mixed with gypsum (under these conditions, it partially dehydrates to form gypsum plaster, also
+known as plaster of Paris) to produce Portland cement. The amount of gypsum added must be so
+that the mass fraction of sulfur oxide (VI) in the final product is 3.00%.
+      Because the compositions of natural raw materials used in the process are not constant in a
+real industrial process, the ratios of the components used in making clinker must constantly be
+adjusted. The properties of Portland cement are most affected by the ratio of X and Y, which
+depends on the ratio of SiO2, Al2O3 and Fe2O3 in the clinker. In order to control this ratio, the Lime
+Saturation Factor (LSF) is used, which is computed by using the mass fractions of the
+aforementioned oxides in the clinker. The Lime Saturation Factor is computed as follows:
+                                                   ω(CaO)
+                       LSF =
+                          2.80 × ω(SiO 2 ) + 1.18 × ω(Al2O3 ) + 0.650 × ω(Fe 2 O3 )
+      The LSF characterizes the ratio between quantities of X and Y, as well as the degree of
+binding of CaO in the clinker. If LSF = 1, then only X is present and there is no Y, and if LSF>1,
+then X and unbound CaO are present. The magnitude of LSF is used to confirm that the
+composition of cement is standardized, and will behave in a predictable manner.
+1.    Determine the chemical formulas of X and Y and give their international designations.
+2.    Calculate the masses of all components needed to produce 100 tons of Portland cement.
+3.    Calculate the mass fractions of all oxides in Portland cement.
+
+                                                 -8-

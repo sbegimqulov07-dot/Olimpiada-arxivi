@@ -1,0 +1,43 @@
+                                                                                    Candidate: AAA-1
+
+
+       Problem        Question          1     2       3   4      5      6   7   8      9   Total
+         T6             Points          4     4       5   3     10      2   9   6      5    48
+         8%             Score
+
+
+Problem T6: Characterization of a block-copolymer
+Block-copolymers, obtained by linking different polymers (blocks), have unique properties, such as
+the ability to self-assemble. In this problem, the synthesis and characterization of such a
+macromolecule are studied.
+
+
+Study of the first block
+
+
+
+
+In this first part, we will study the water soluble homopolymer 1 (α-methoxy-ω-
+aminopolyethyleneglycol).
+The 1H NMR spectrum of 1 (DMSO-d6, 60 °C, 500 MHz) includes the following signals:
+
+                                Index       δ (ppm)           Peak Area
+                                  a          2.7*                0.6
+                                 b            3.3                0.9
+                                  c           3.4                0.6
+                                 d           ~ 3.5              133.7
+
+                 Table 1, *in the presence of D2O, the signal at 2.7 ppm disappears.
+
+1. Match the 1H NMR signals (a, b, c, d) from Table 1 with each of the corresponding protons.
+
+
+
+
+2.   Express the average degree of polymerization n as a function of the area AOC2H4 of the NMR peak
+     of the repeating unit and the area AOCH3 of the NMR peak of the methyl end group. Calculate n.
+
+
+
+
+51st IChO – Theoretical Exam                                                                       39

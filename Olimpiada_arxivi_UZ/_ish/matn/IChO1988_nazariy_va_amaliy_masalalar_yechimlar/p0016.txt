@@ -1,0 +1,55 @@
+                               THE TWENTIETH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                               Espoo 1988, Finland
+
+
+                        0.02 × K (HA)
+           [A] =
+                         [H+] + K (HA)
+                        0.01 × K (HL)
+               [L] =
+                         [H+] + K (HL)
+
+                        0.02 × K (HA) 0.01× K (HL) K w
+               [H+] =                +             +
+                        [H+] + K (HA) [H+] + K (HL) [H+]
+
+
+     The equation above can only be solved by numerical approximation methods. The
+result is pH = 2.865. We see that it is not necessary to consider all equations.
+Simplifications can be made here without loss of accuracy. Obviously it is quite difficult to
+see the effects of a simplification - but being aware of the fact that already the so-called
+exact solution is not really an exact one (e.g. activities are not being considered), simple
+assumption often lead to a very accurate result.
+
+d)
+                              [ML]                             K 1 [L]
+      K 1′ =                                     =
+                [M] ([L] + [HL] + [NHL] + [H2L])   ([L] + [HL] + [NHL] + [H2L])
+
+
+                 [H L]
+      [HL] = K a1 2
+                [H]
+
+                [L] [H]
+     [HL] =
+                  K a2
+
+                [HL] K a1 K a2 [H2L]
+     [L] = K a2     =         2
+              [H]         [H]
+
+      [NHL] = K NHL [N] [L] [H]
+
+                             K1
+      K 1′ =
+                  [H]    [H]2                  
+               1+     +           + KNHL [N][H]
+                  K a1 K a1 K a 2              
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              397
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

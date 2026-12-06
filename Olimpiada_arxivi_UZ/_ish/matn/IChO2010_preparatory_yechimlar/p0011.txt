@@ -1,0 +1,44 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+
+
+Problem 14
+a)
+        Cations: 4          Anions: 8
+b)
+     0.8(CeO2) + 0.1(Y2O3) = Ce0.8Y0.2O1.9
+     0.1/2.0 = 0.05       5％
+
+
+c)
+     1/(1.36x10-22)x 8 x 0.05 = 2.94 x 1021
+
+
+Problem 15
+a) Cathode : O2 + 4e- → 2 O2-
+       Anode : 2 O2-→ O2 + 4e
+
+
+b) 1/4 mol O2 moves when 1 mol electron flows.
+       Moved O2 : n = (1.93x500／96485)x(1/4) = 2.5 x 10-3 mol
+       V = nRT/P = 2.5 x 10-3 x 8.314 x1073 / 1.01 x 105      = 2.208 x 10-4 (m3)
+         = 2.208 x 102   (cm3)            Ans. 2.2 x 102 mL
+
+
+c) In an oxygen concentration cell,       Gº and Eº are 0 and z = 4.
+
+       E = －(RT/4F) ln (Pox/ Pred) = (RT/4F) ln (Pcathode/ Panode)
+
+         = (2.303RT/4F) log(P1/ P2)
+
+         = {(2.303 x 8,314 x 1073／(4 x 96485)) x 2 = 0.1064
+
+                                                           Ans. 1.1 x 10-1 V
+
+
+
+
+Preparatory Problems                                                                10
+Solutions

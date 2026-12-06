@@ -1,0 +1,49 @@
+IChO-2015                                                Solutions to Preparatory Problems
+
+
+Problem 2. Liquefied natural gas
+
+
+1.     T = 0.49 + 443 / (3.99 – log p) = 111.5 K
+
+
+2.    Under      300    bar     pressure     at    298     K,    40000      m3     have     the    mass
+     pVM 300  105  40000  0.016                                              16800
+m                                 7.75  106 kg, or 7750 tons. Thus, LNG has        2.17
+      RT        8.314  298                                                      7750
+times larger energy density.
+
+
+3. The pressure inside the tank is the saturated vapor pressure of methane at the given temperature:
+log p = 3.99 – 443 / (273.15–159–0.49) = 0.0924, p = 1.24 bar. Using the diagram, one can
+calculate the distance between two black points at log p =0.1 to be about U  7.2 kJ  mol 1 . Thus,
+H  U  RT  8.1 kJ  mol 1 .
+
+
+4. Total heat obtained by methane is Q  50000  3600  24  15  6.48  1010 J. It will lead to
+                  Q
+evaporation of       M  1.28  105 kg, or 128 tons, or 0.76 % of methane.
+                 H
+
+
+5. Total heat obtained by methane is Q  50000  3600  24  9  30.5  1.19  1012 J. It will lead to an
+
+                                                           Q       1.19  1012
+increase of the internal energy per mole of methane by U   M                0.016  3.39
+                                                           m      16800000 / 3
+kJ·mol–1. From the diagram, the initial internal energy at –159 °C is 0.1 kJ·mol–1. The abscise of the
+point corresponding to the final state on the diagram will thus be approximately 0.1 + 3.4 = 3.5
+kJ·mol–1. The ordinate is log p = 1.2. The ratio of the lengths of the line segments from this point to
+the borders of the phase coexistence curve (blue and red line segments in the figure below) is equal
+to the ratio of the number of moles of methane in vapor and liquid phases. One can find that about
+6/51 = 12% of methane is in the gas phase.
+
+
+6. The maximum possible temperature is the critical temperature of methane, corresponding to the
+maximum of log p vs U curve. From the diagram we find log pc = 1.65, then pc= 44.7 bar and Tc =
+0.49 + 443 / (3.99 – log p) = 190 K.
+
+
+
+
+                                                   5

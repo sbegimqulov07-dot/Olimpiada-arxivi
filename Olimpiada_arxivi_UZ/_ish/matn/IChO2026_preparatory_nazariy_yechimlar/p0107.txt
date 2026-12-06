@@ -1,0 +1,47 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+3. a) Let's note several key features of the sequences presented in the problem statement:
+
+      there are branching points (X2, X5, and X6) present, where a monomer forms covalent
+       bonds with three other ones;
+      the sequence composition is quite diverse (8 monomer types at 28 positions), with the
+       primary structure at several positions coinciding between A and B;
+      there is an indication of the key importance of short oligomeric fragments, which
+       apparently repeat multiple times, forming a fairly large polymer (note the estimation of
+       the molecular weights).
+
+Most of the criteria are met by non-ribosomal peptides (without the participation of ribosomes,
+as the translation process implies the formation of a linear polymer) or proteins subjected to post-
+translational modification. Polysaccharides do not typically exhibit a wide variety of monomer
+units, although the structure of monosaccharides implies ample branch points. Therefore, the
+condition does not exclude heteropolysaccharides.
+
+b) Since the number of monomers is greater than that of molecular formulae describing them,
+some monomers in fragments A and B are isomers of each other. This can occur for amino acids
+(recall the leucine-isoleucine pair) and, to an even greater extent, for monosaccharides (for
+example, the isomerism of aldohexoses).
+
+с) Some amino acids may be present in proteins in a phosphorylated form (such as
+phosphoserine), which is quite common in both proteins and glycoproteins. Thus, this option is
+possible.
+
+d) Aldohexoses and ketohexoses, which can be present in the long main chains of A and B can
+be considered as an example of interclass isomerism of monomers forming biopolymers.
+
+e) Since the biopolymers can contain peptide fragments, theoretically, four homologous amino
+acids (glycine, alanine, valine, and leucine) can be present in the sequences.
+
+Thus, theoretically, none of the five options can be excluded from consideration.
+
+4. Based on the structures of polymers A and B, we can assume that these are heteropolymers
+containing heteropolysaccharides (alternation of two monosaccharide residues within long
+chains) and short peptides linkers. Such structural format is impossible for any other biological
+homopolymers: even fibrillar proteins with a poor amino acid composition form their 3D
+structures mostly through regular system of non-covalent bonds rather than regular bridges
+between chains.
+
+
+
+
+                                                107

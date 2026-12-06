@@ -1,0 +1,63 @@
+53rd International Mendeleev Olympiad, 2019                                                                       Saint Petersburg
+1st theoretical tour                                                                                                     Problems
+                             1)        2X → Z (k1 = 6.1∙10–1 M–1min–1)
+                             2)          X → Y (k2 = 8.2∙10–2 min–1)
+                             3) Y + X → Z (k3 = 1.0∙10–4 M–1min–1)
+       If the rate of a complex reaction is determined by single step, the temperature dependence of
+the rate is governed by the same step. The plot below shows lnkobs vs 1/T where kobs (measured in
+hours−1) is the observed rate constant of competitive first-order decomposition of acetic acid vapors
+to methane (reaction 1) and to methanol (reaction 2). The visible fracture implies the switch of rate-
+determining step with the temperature changing.
+
+                                                         Slope:
+                                   ln kobs
+
+
+                                                         -17000
+
+
+
+                                    5.4
+                                                                              Slope:
+                                                                              -5300
+
+                                                         6.25*10-4          1/T, K
+                                                                                    -1
+
+
+2.     Write the equations of reactions 1 and 2.
+3.     Calculate from the plot data activation energies (Ea) and pre-exponent factors (A) for both
+reactions. Additionally, it is known that A1 > A2.
+       The figure at the right demonstrate show the rate of
+cyclopentanone and cyclopentylamine condensation depends on
+solution pH. The plot is followed by the mechanism of
+                                                                                              r
+
+
+
+
+condensation.
+
+
+                                                                                                            pH
+
+
+       O       NH2                                 H                                              HN+               N
+                      k1        K1 >> 1 HO         N              K2, +H+                k2             K3 >> 1
+                            S                                                   +
+           +                                                                TH
+                                                                    -H+
+4.     Depict the structures of the intermediates S and TH+.
+5.     Which step is rate determining at low pH, high pH? Write the equation of corresponding steps.
+       For convenience of kinetic analysis we replace the scheme above with a formal equivalent
+one:
+
+
+                                   O                                           N
+                                             k3 ([H+])          k4 ([H+])
+                                                           T0
+
+
+
+
+                                                            -4-

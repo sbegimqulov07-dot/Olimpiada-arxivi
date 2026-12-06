@@ -1,0 +1,67 @@
+                                         33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+      For a methyl ester: CH3 will be a part of the ester moiety. This leaves CH5 to
+      be attached.
+      For an ethyl ester: CH2CH3 will be a part of the ester group. Therefore H3 unit
+      needs to be accounted for.
+      Therefore, possible structures of the keto esters are:
+
+                      O       O                                                         O               O
+
+      H3C    CH2      C       C       OCH3                                   H3C        C       CH2     C       OCH3
+
+             Structure I                                                               Structure II
+
+
+                                             O        O
+
+                                   H3C        C       C           O    CH2     CH3
+                                             Structure III
+
+
+b. Reaction sequence for keto esters
+
+
+                                  O     O                                                        O    O
+                                                              NaOCH3
+                          CH2     C             O CH3                        H3C        CH       C    C     OCH3
+      *        H3C                      C
+                                                            PhCH2Br
+                                                                                        CH2Ph
+                                  Structure I
+                                                                                        Keto acid ( C12H14O3 )
+
+
+
+                                                  CH3 O           O                                         CH3 O      O
+                                                                                   +
+                   LDA ( 1equiv. )                                             H / H2O
+                                       H3C        C       C       C    O CH3                      H3C       C    C     C     OH
+                      CH3 I
+                                                  CH2Ph                                                     CH2Ph
+
+                                                                                                        Keto acid ( C12H14O3 )
+
+
+                      O    O                                                                O    O
+                                                                  NaOCH3
+            H3C      C        C    O     CH2          CH3                      H2C          C    C      O       CH2    CH3
+      *                                                           PhCH2Br
+                   Structure Ill                                                   CH2Ph
+
+
+
+                                      CH3 O       O                                                               CH3 O      O
+                                                                                            +
+            LDA ( 1equiv. )                                                              H / H2O
+                                   HC       C     C           O       CH2    CH3                                 HC    C     C    OH
+               CH3I
+                                      CH2Ph                                                                       CH2Ph
+
+                                                                                                             Keto acid ( C11H12O3 )
+
+
+
+
+ Mumbai, India, July 2001                                                                                                           97
+                                                                                                                                   97

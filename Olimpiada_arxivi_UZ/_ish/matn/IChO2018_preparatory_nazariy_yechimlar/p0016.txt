@@ -1,0 +1,57 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+                         1,0
+
+                                                                                                      ED
+                         0,8
+                                                                                                      EE
+
+
+
+                         0,6                                                 pH = 7.7, breakpoint
+                 E [V]
+
+
+
+
+                                   pH = 2.31, dE = 0.28 V
+
+
+                         0,4
+
+
+
+                         0,2
+                                                                    D will oxidize E at pH 7.7 - 13
+
+
+                         0,0
+                               0    1    2     3     4      5   6        7    8     9    10    11     12   13
+                                                                    pH
+
+
+7.5   Using the formula for electrolysis:
+                                   𝑚   𝑄   𝐼𝑡     𝑚𝑧𝐹 0.005 × 3 × 96 485
+             𝑄 = 𝑛𝑧𝐹 ⟹               =   =    ⟹𝑡=    =                   s ≅ 294 s
+                                   𝑀 𝑧𝐹 𝑧𝐹        𝑀𝐼     197 × 0.025
+
+7.6   Only materials G and I can be used to catalyze the given reaction, because their HOMOs
+      lie below Eox and their LUMOs are higher than Ered. While material G can be irradiated only
+      by UV light with a wavelength lower than 388 nm, material I can be irradiated by either
+      visible or UV light, because the maximal wavelength that can be used to overcome the
+      energy difference of 2 eV is equal to 620 nm.
+                            ℎ𝑐      6.626 × 10−34 × 3 × 108
+             𝜆 (𝐆) =              =                         ≅ 388 × 10−9 m = 388 nm
+                         𝑞𝑒 𝐸[eV]     1.602 × 10−19 × 3.2
+
+                            ℎ𝑐      6.626 × 10−34 × 3 × 108
+              𝜆 (𝐈) =             =                         ≅ 620 × 10−9 m = 620 nm
+                         𝑞𝑒 𝐸[eV]      1.602 × 10−19 × 2
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                                             www.50icho.eu     15

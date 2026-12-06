@@ -1,0 +1,41 @@
+                                      Preparatory Problems IChO 2012
+instance is the determination of pH in seawater. Because of the high concentration of dissolved
+salts, electrode-based pH determinations in seawater suffer from systematic errors that are too
+large for some applications. An example is determination of PCO2-driven pH changes in the
+ocean. Anthropogenic CO2 releases cause an annual pH shift in North Pacific surface waters of
+only about –0.0017.
+   Thymol blue (molar mass 466.59 g·mol–1) is a dye that is a diprotic acid. The concentration of
+the non-ionized form, H2In0, is negligible near seawater pH and can be neglected. At 298K, the
+second ionization constant of thymol blue, corrected for the salinity of seawater, is Ka2 = 10–8.090.
+Molar absorption coefficients (ελ) of HIn– and In2– at two wavelengths (λ) are as follows:
+
+
+                         Species     ε436 nm (L·mol–1·cm–1)     ε596 nm (L·mol–1·cm–1)
+                           HIn–              13900                       44.2
+                           In2–               1930                      33800
+
+
+Measurements were made on a sample of seawater contained in a 10.00 cm optical cell:
+                                                      Absorbance 436 nm         Absorbance 596 nm
+      Sample alone                                            0.052                   0.023
+      Sample plus thymol blue indicator solution              0.651                   0.882
+
+
+Calculate the pH and the molar concentration of thymol blue in the sample. Because the value of
+Ka2 has been salinity corrected, activity coefficients should be neglected (i.e., considered to equal
+1.000).
+
+
+Problem 11. Solution Equilibria
+
+
+Lead chromate has been widely used as a paint pigment, although this usage has been curtailed
+by environmental concerns in recent decades. Both components of this compound are hazardous
+to human health. Chromate is of particular concern because it is extremely mobile in
+groundwater. Therefore, humans can be exposed when they drink water from wells that are
+located at great distances from industrial sources of chromium.
+a) Suppose that PbCrO4(s) in a landfill dissolves to equilibrium in a groundwater that has
+   pH = 6.000. Using the following equilibrium constants, calculate the equilibrium
+   concentrations of Pb2+, CrO42–, HCrO4– and Cr2O72–.
+
+                                                 18

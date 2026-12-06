@@ -1,0 +1,46 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY        Preparatory problems: PRACTICAL
+
+
+Procedure
+
+1. Prepare the following solutions in two separate test tubes:
+
+Solution I: 5 mL of 0.01 M phenol, 5 mL of KBr–KBrO3 solution (dissolve 50 mg of KBr and
+14 mg of KBrO3 in 5 mL of deionized water), a few drops of methyl red indicator
+
+Solution II: 2.5 mL of 0.5 M H2SO4
+
+
+2. Place them into a thermostated circulating water bath.
+
+3. When the temperature reaches 25 °C, mix the two solutions together, start your timer, and
+stop the timer when the red color completely disappears. Record the time.
+
+4. Repeat steps 1–3 for 35 °C, 45 °C, 55 °C, 65 °C.
+
+If you do not have a thermostat, instead of different temperatures, perform the experiment in an
+ice bath (or cold water) and at room temperature, then measure the temperature, redesign the
+tables in step 8.2 and 8.3 accordingly.
+
+Calculations & Analysis
+
+P8.1. Calculate final concentrations of H2SO4, KBr, and KBrO3.
+
+P8.2. Fill in the following table.
+
+       T (°C)          25             35              45            55             65
+       t (seconds)
+
+P8.3. Calculate 𝑙𝑛 𝑡 and 1/𝑇 for each step and fill in the table below.
+
+       ln t
+       1/T (K–1)
+
+P8.4. Plot 𝑙𝑛 𝑡 vs. 1/𝑇 and determine the slope of the plot.
+
+P8.5. Calculate Ea.
+
+
+
+
+                                                                                            131

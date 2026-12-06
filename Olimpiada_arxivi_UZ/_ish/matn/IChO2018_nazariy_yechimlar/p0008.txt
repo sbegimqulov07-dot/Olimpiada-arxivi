@@ -1,0 +1,64 @@
+                                                                              XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+       which yields
+                         1/2 cinit
+                             c0           c0             1.00 {mol dm−3 }
+            Knp m =
+               (T )                    =         =                              = 2.00 × 106
+                    1/2 cinit 1/2 cinit 1/2 cinit 1/2 × 1.00 × 10−6 {mol dm−3 }
+                      c0     × c
+                                   0
+
+       K=
+
+       Palindromic dsDNA
+       Calculation:
+       The association reaction of a palindromic dsDNA reads
+                                              2 ssDNA ⇌ dsDNA
+       and the equilibrium constant of association is
+                                                       [dsDNA]
+                                                          c0
+                                                Kp =
+                                                      [ssDNA] 2
+                                                     ( c       )
+                                                           0
+       where c0 is the standard concentration, and the lower index p stands for “palindromic”.
+       At Tm, one half of the initial dsDNA concentration has melted into two ssDNAs with identical
+       sequences, so
+                                               [dsDNA] = 1/2 cinit
+                                          [ssDNA] = 2 × [dsDNA] = cinit
+       which yields
+                                1/2 cinit
+                                    c0      1/2 c0 1/2 × 1 × 1.00 mol dm−3
+                    Kp (Tm ) =            =        =                         = 5.0 × 105
+                                  cinit 2    cinit    1.00 × 10−6
+                                                                   mol dm −3
+                                (c )
+                                     0
+       K=
+       2 points for the association reactions (1 point each)
+       10 points for the calculation of the association constant with cinit (5 points each)
+       Some of the steps may be condensed or performed implicitly, and the association reactions may not
+       be presented explicitly. As long as the derivation is correct, full marks are scored for all of the
+       elementary steps.
+       K is considered correct if given as unitless number or with the unit of mol−1 dm3. Thus, failure to
+       introduce unitless concentrations explicitly does not lead to any deduction provided the result is
+       numerically correct.
+       Examples of grading partially correct solutions:
+       Dissociation is considered rather than association, and the calculation is otherwise correct
+                                                         deduction of 3 points
+       Wrong numeric value of K(Tm) in spite of the correct symbolic result, due to, e.g., an improper use of
+       a calculator                                      deduction of 2 points each
+       A correct expression for K is written initially, but there is an error in the derivation
+                                                         deduction of 2 pts per each K affected, max. 2 points
+       K is correct numerically, but the unit is wrong (e.g., mol dm−3)
+                                                         deduction of 2 points, enforced max. once
+       The score for any sub-task may not be negative.
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                     7

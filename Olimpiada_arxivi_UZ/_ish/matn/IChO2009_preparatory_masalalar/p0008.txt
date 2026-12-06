@@ -1,0 +1,48 @@
+                                                              Preparatory Problems
+
+
+
+Problem 4          Coal gasification
+In the process of coal gasification coal is converted into a combustible mixture of
+carbon monoxide and hydrogen, called coal gas
+
+             H2O (g) + C (s) → CO (g) + H2 (g)
+
+   a) Calculate the standard enthalpy change for this reaction from the following
+      chemical equations and standard enthalpy changes
+
+             2C (s) + O2 (g) → 2 CO (g)                 ΔrH° = –221.0 kJ mol–1
+             2H2 (g) + O2 (g) → 2 H2O (g)               ΔrH° = –483.6 kJ mol–1
+
+The coal gas can be used as a fuel :
+
+             CO (g) + H2 (g) + O2 (g) → CO2 (g) + H2O (g)
+
+   b) Given the additional information, calculate the enthalpy change for this
+      combustion
+
+             C (s) + O2 (g) → CO2 (g)             ΔrH° = –393.5 kJ mol–1
+
+Coal gas can also undergo the process of methanation.
+
+             3H2 (g) + CO (g) → CH4 (g) + H2O (g)
+
+   c) Determine the standard enthalpy change for the methanation reaction using
+      the additional data.
+
+             CH4 (g) + 2O2 (g) → CO2 (g) + 2 H2O (g)          ΔrH° = –802.7 kJ mol–1
+
+
+Problem 5          The industrial preparation of hydrogen
+Hydrogen gas may be prepared industrially by heating hydrocarbons, such as a
+methane, with steam:
+
+            CH4 (g) + H2O (g)                   3H2 (g) + CO (g)           A
+
+   a) Given the following thermodynamic data, calculate the ΔrG° for reaction A at
+      298 K and hence a value for the equilibrium constant, Kp.
+
+
+
+
+                                            7

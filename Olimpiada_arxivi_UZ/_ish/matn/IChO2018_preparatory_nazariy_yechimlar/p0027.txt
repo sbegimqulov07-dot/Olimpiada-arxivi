@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+     Masses of the elements in the sample (m1 = 1 g)
+                                            𝐴(Pb)
+     𝑚(Pb) = 𝑐std (Mg) × 𝑉std (Mg) ×                × 𝑚1
+                                          𝑚(sample)
+                                       207.20
+     𝑚(Pb) = 0.01087 × 0.0128 ×               × 1 = 34.03 mg
+                                       0.8472
+     𝑛(Mg) = 𝑛1 (𝐸𝐷𝑇𝐴) − 𝑛std (Mg)
+                                                                          𝐴(Mg)
+     𝑚(Mg) = (𝑐(EDTA) × 𝑉1 (EDTA) − 𝑐std (Mg) × 𝑉std (Mg)) ×                       × 𝑚1
+                                                                         𝑚(sample)
+                                                                 24.305
+     𝑚(Mg) = (0.01983 × 0.0359 − 0.01087 × 0.0128) ×                    × 1 = 16.43 mg
+                                                                 0.8472
+                                             𝐴(Zn)
+     𝑚(Zn) = 𝑐(EDTA) × 𝑉2 (EDTA) ×                   × 𝑚1
+                                           𝑚(sample)
+                                       65.38
+     𝑚(Zn) = 0.01983 × 0.0241 ×               × 1 = 36.88 mg
+                                       0.8472
+14.7 Complexation equation: Ca2+ + Y4− → CaY2−
+     Final analytical concentrations after dilution are:
+                   10                                                   50
+     𝑐(Ca2+ ) = 100 × 0.05 = 5.0 × 10−3 mol dm–3           𝑐(Y 4– ) = 100 × 0.04 = 2.0 × 10−2 mol dm–3
+
+     The coefficient for EDTA side reactions
+     α(EDTA) = (1 + β1 [H+] + β2 [H+]2 + β3 [H+]3+ β4 [H+]4)
+     (definitions of βi are in 14.2); for pH = 6
+     α(EDTA) = (1 + 1.82 × 1010 × 10−6 + 2.63 × 1016 × 10−12 + 1.23 × 1019 × 10−18+ 1.23 × 1021 × 10−24) =
+     = 4.45 × 104
+     The final concentration of free Ca2+ ions in the solution is:
+             β(Ca−EDTA)     1010.61
+      β𝐼 =     α(EDTA)
+                        = 4.45 × 104 = 105.96
+
+     Based on the mass balances
+                  𝑐(Ca2+ )
+     [Ca2+ ] =
+                 1 + β𝐼 [Y4– ]
+
+     [Y 4– ] = 𝑐(Y 4– ) − [CaY 2– ] = 𝑐(Y 4– ) − (𝑐(Ca2+ ) − [Ca2+ ])
+     we get a quadratic equation with the following solution
+     β𝐼 [Ca2+ ]2 + (1 + β𝐼 𝑐(Y 4– ) − β𝐼 𝑐(Ca2+ ))[Ca2+ ] − 𝑐(Ca2+ ) = 0
+     [Ca2+ ] = 3.642 × 10–7 mol dm–3
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                            www.50icho.eu        26

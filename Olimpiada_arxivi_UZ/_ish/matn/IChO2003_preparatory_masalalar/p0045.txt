@@ -1,0 +1,55 @@
+Problem 17: Tetrahedral and square complexes
+             3d                     4s                 4p
+↑↓ ↑↓ ↑↓ ↑             ↑            ↑↓           ↑↓    ↑↓    ↑↓
+sp3: tetrahedral/paramagnetic
+
+            3d                      4s                 4p
+↑↓ ↑↓ ↑↓ ↑↓ ↑↓                      ↑↓           ↑↓     ↑↓
+dsp2: square planar/diamagnetic
+Problem 18: Copper enzyme
+1. Cu: 1s2 2s2 2p6 3s2 3p6 3d10 4s1, Cu(I): 1s2 2s2 2p6 3s2 3p6 3d10,
+           a. Cu(II): 1s2 2s2 2p6 3s2 3p6 3d9
+2. Oxidised PC
+3. A=ε.c.l ⇒ c = 0.700 / (4500 x 1) = 1.56 x 10-4 mol dm-3. 5 cm3 of the solution
+   contain 1.56 x 10-4 x 5 x 10-3 x 10500 x 1000 = 8.2 mg PC. #Cu atoms = 1.56 x
+   10 –4 x 5 x 10-3 x 6.0221 x 1023 = 4.7 x 1017
+4. Electronic configurations :
+   Zn(II): 1s2 2s2 2p6 3s2 3p6 3d10, Cd(II): 1s2 2s2 2p6 3s2 3p6 3d10 4s2 4p6 4d10,
+   Co(II): 1s2 2s2 2p6 3s2 3p6 3d7, Ni(II): 1s2 2s2 2p6 3s2 3p6 3d8. Redox inactive are
+   the Zn(II) and Cd(II) reconstituted Blue Copper Proteins.
+Problem 19: Palladium nanoclusters
+           N o ⋅ ρ ⋅V
+1. N =                = 307 Pd(0) atoms per nanocluster
+         AtomicWeight
+                                             3
+                                   4 D
+V = the volume of a nanocluster = π  
+                                   3 2
+                                  2
+According to the equation y=10n +2, the number of Pd(0) atoms in a 4 full-shells
+nanocluster is N = 1+12+42+92+162 = 309, hence it is a full shell cluster.
+2. From Fig. 4 the H2 uptake is ∆PH 2 = 4.15 − 2.05 = 2.10 atm in 184 min.
+∆PH 2 V = ∆n H 2 RT , hence ∆n H 2 = 0.029 mol where V = 400-55=345 cm3
+                   Vρ              5 cm 3 x 0.81 g cm -3
+Initially n C6H12 =     =                                       = 0.048 mol
+                   M (6 x12.0107 + 12 x1.00794 )g mol −1
+                   reacted moles 0.029
+(i) Conversion =                    =         = 0.60 = 60%
+                    initial moles 0.048
+                                                    162
+(ii) The catalytically active Pd(0) atoms are            = 0.524 = 52.4% of the total Pd(0)
+                                                    309
+                       nH           0.029mol
+amount. So: TON = 2 =                                 = 1106 and
+                       n Pd 0.524x 50x10 − 6 mol
+        TOF       1106
+TOF =         =            = 6.0 min −1
+           t    184 min
+3. The spectral regions (δ / ppm) and the respective relative integrals in the 1H-NMR
+spectrum of hex-1-ene (Fig. 5a and Table) are assigned as follows:
+     1   2    3 4         5           1            2            3          4           5
+   CH3(CH2)2CH2CH CH2            0.88-0.96 1.15-1.32 1.99-2.08 5.65-5.79 4.85-4.98
+                                    (3)           (4)          (2)        (1)         (2)
+
+
+                                           51

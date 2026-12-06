@@ -1,0 +1,48 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+      iii). Is the (visible) wavelength of maximum absorbance likely to be closest to
+           400, 500, or 600 nm?
+
+e).   If the brown gas obtained in this reaction is isolated in an apparatus whose
+      volume can be modified by a piston, the following results are obtained:
+
+                                V (mL)                  Ptot (atm)
+                                 1000                  2.49 × 10-3
+                                  500                  4.90 × 10-3
+                                 200                   1.18 × 10-2
+                                 100                   2.25 × 10-2
+                                  50                   4.23 × 10-2
+                                  20                   9.60 × 10-2
+                                  10                   1.78 × 10-1
+
+      The temperature of the apparatus is maintained at 25 °C for all of the above
+      measurements. Provide a reaction equation which accounts for the dependence of
+      pressure upon volume, and determine the appropriate equilibrium constant.
+f).   If the system detailed in e) is subjected to yet greater compression, the following
+      data are obtained:
+
+                                V (mL)                  Ptot (atm)
+                                  10                      0.178
+                                   5                      0.331
+                                   2                      0.765
+                                   1                      1.215
+                                  0.5                     1.215
+                                  0.2                     1.215
+
+      Why does the pressure not continue to increase at volumes of 1 mL and less?
+      Provide equations for any chemical reactions occurring, and calculate the partial
+      pressures of any gas-phase species at V = 1 mL. What is the equilibrium constant
+      for the process responsible for the "pressure cap" of 1.215 atm?
+
+PROBLEM 21.
+      Investigation of the complexation reactions of transition metal ions
+           Mn+ + mL–                    MLm(n-m)+
+
+      is often complicated by the existence of competing equilibrium processes: for
+      example, very often the ligand L– is the conjugate base of a weak acid, and so its
+      concentration in solution is highly pH dependent. In such circumstances it is
+      common to reframe the transition metal complex's formation constant, βm:
+
+
+
+
+Melbourne, Australia, July 1998                                                       23

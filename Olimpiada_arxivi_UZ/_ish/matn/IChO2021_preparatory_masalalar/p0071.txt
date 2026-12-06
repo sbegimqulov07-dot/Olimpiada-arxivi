@@ -1,0 +1,48 @@
+Problem 20. Semiconductors
+
+In molecules that exist as gases or liquids, the molecular orbitals are formed by the overlap between
+the atomic orbitals of individual atoms. In contrast, in the electronic state of a solid composed of an
+infinite number of atoms, many atomic orbitals are overlapping; therefore, many molecular orbitals
+with close energy levels are formed. As the gap between their energy levels is very narrow, these
+orbitals are for practical reasons represented as an energy band. Insulators have a wide energy gap
+between the valence band (VB), which is completely filled with electrons, and the conduction band
+(CB), which does not contain electrons (Figure 1).
+
+                                Insulator                 Semiconductor
+
+                               Conduction
+                                 band
+                                                                    –
+
+
+                                                                    Thermal energy
+
+
+
+                                 Valence
+                                  band
+          Figure 1. Schematic view of the electronic band structure in solid-state materials.
+
+In insulators, the electrons are bound within the VB. On the other hand, in semiconductors, some
+electrons (e‒) in the VB can be transferred to the CB by thermal energy, as the energy gap between the
+VB and CB is relatively small. An electron transition in a semiconductor creates a hole in the VB; this
+hole behaves like a positively charged particle. The hole is commonly referred to as h+. The electrons
+and holes formed in the semiconductor can move, which results in electrical conductivity.
+
+1.   With reference to Figure 1, illustrate the band structure of a metallic conductor, which shows
+     electrical conductivity even when the temperature is lowered.
+
+Semiconductors are classified as either intrinsic or extrinsic semiconductors. An intrinsic
+semiconductor is composed of a pure material, and the same number of electrons and holes are
+produced by thermal energy and other factors. The electrical conductivity is not very high. On the
+other hand, there are two types of extrinsic semiconductors, n-type and p-type, whose electrical
+conductivity is generally higher than that of intrinsic semiconductors. In n-type semiconductors, small
+amounts of electrons are added to a pure material (electron doping), while in p-type semiconductors,
+small amounts of holes are added to a pure material (hole doping). For example, adding a small amount
+of P to pure Si, a typical intrinsic semiconductor, results in the doping of an extra electron (Figure 2).
+Accordingly, P-doped Si exhibits n-type semiconductor properties.
+
+
+
+
+                                                   68

@@ -1,0 +1,43 @@
+2. Hard vegetables such as potatoes or cabbage heads can be packed in containers. Con-
+sider several types of packing:
+     (1) The first layer is of the type A (see Fig. 2). The second layer is an exact copy of
+     the first, a vegetable in the second layer is above another one in the first layer (such
+     a packing is termed usually as simple cubic packing , or s.c.).
+     (2) The first layer is of the type A. In the second layer each vegetable is above a void
+     space in the first layer (body centered cubic packing, or b.c.c.).
+     (3) The first layer is of the type B. The second layer is an exact copy of the first, a
+     vegetable in the second layer is above another one in the first layer (hexagonal pack-
+     ing, or h.p.).
+     (4) The first layer is of the type B. In the second layer each vegetable is above a void
+     space in the first layer (hexagonal close packing, or h.c.p.).
+
+
+     a) Calculate the densities of packing for the cases (1) – (4).
+
+
+     b) Which type of packing is more efficient in the sense of van filling?
+
+
+     c) There are two alternatives to arrange the third layer in the case B: i) by placing
+     vegetables right above the vegetables of the first layer (that is to place them into the
+     voids of the second layer) or ii) by arranging vegetables right above the voids of the
+     first layer (see the case B in Fig. 2). Calculate the density of packing φ for the second
+     alternative which is called the face centered cubic packing – f.c.c.
+
+
+     d) A farmer filled the third layer in the way of f.c.c. and now can not figure out where
+     the voids and vegetables of the first layer are. How does the value of φ vary due to
+     the faults in regular sequence of closed packed layers?
+
+
+3. Assume now that the enterprising farmer decided to place peaches into the van with wa-
+termelons. His bright idea was to place peaches into the voids of watermelon packing.
+
+
+     a) Estimate the maximal value of the Rpeach / Rwatermelon peach/watermelon radii ratio
+     that allows to avoid peach smashing in cases of:
+          (1) cubic void within s.c.
+          (2) octahedral void within b.c.c.
+          (3) octahedral void within f.c.c.
+
+                                              32

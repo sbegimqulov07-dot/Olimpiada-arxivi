@@ -1,0 +1,58 @@
+                         Name: ______________________
+        4   3
+                         Student code:                       ___________                                           4   3
+
+
+
+4.3 The force constants of a C-H bond:                                                                              (1 point)
+
+                                                 1   3M ( C ) ⋅ M ( H )
+                k(C-H) = [2π·c·ν~ (C-H)]2·         ⋅
+                                                N A 3M ( C ) + 4M ( H )
+                                                                           1                    3 ⋅ 12.01⋅ 1.01
+                         = [2π·3·1010 cm·s-1·3030 cm-1]2·                            −1
+                                                                                          ⋅                        gmol −1
+                                                                 6.022 ⋅ 10 mol23             3 ⋅ 12.01 + 4 ⋅ 1.01
+
+
+
+                k(C-H) = 491.94 N m-1
+
+ The force constants of a Z-H bond:                                                                                 (1 point)
+
+                                       ∆ b H( Z − H )
+                k(Z-H) = k(C-H) ·
+                                       ∆ b H( C − H )
+                         = 491.94 N m-1·450.2 kJ mol-1·[438.4 kJ mol-1]-1
+
+
+
+                k(Z-H) = 505.18 N m-1
+
+ The atomic mass and symbol of Z:                                                                                  (2 points)
+
+                      3M ( Z ) ⋅ M ( H )           k( Z − H ) ⋅ N A
+                                            =
+                     3M ( Z ) + 4M ( H )        [ 2π ⋅ c ⋅ν~( Z − H )] 2
+                                                                                           −1
+                                                4  [ 2π ⋅ c ⋅ν~( Z − H )] 2     1 
+                                  M(Z)      =    ⋅                           −
+                                                3  k( Z − H ) ⋅ N A            M ( H ) 
+
+                                                                                                    −1
+                                                4  [ 2π ⋅ 3 ⋅ 10 10 ⋅ 2938.45 ] 2    1 
+                                  M(Z)      =    ⋅                                  −                    g mol-1
+                                                3  505180 ⋅ 6.022 ⋅ 10 23           1.01 
+
+
+ atomic mass of Z                 M(Z)      = 72.68 g mol-1
+
+ chemical symbol of Z             Ge
+
+Note: Even if the students find different values (± 2) due to different ways of rounding, they will be able
+to find Ge as Z has to be an analogue of carbon.
+
+
+
+
+Final                                                                                                                        10

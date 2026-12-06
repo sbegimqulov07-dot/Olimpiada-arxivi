@@ -1,0 +1,51 @@
+6. Complete this scheme by calculating the standard enthalpy of hydrogenation of benzene
+   into cyclohexa-1,3-diene.
+
+The sign of the standard enthalpy of this reaction differs from the sign of the other standard
+enthalpies of hydrogenation in scheme 1.
+7. What is the main reason for such a difference?
+              All the double bounds are not equivalent in benzene: one is stronger than
+                  the others.
+              The breaking of benzene aromaticity.
+              The formation of a reaction intermediate (cyclohexa-1,3-diene) with a
+                  constrained geometry.
+8. Using only the values given in scheme 1, calculate the resonance energy of cyclohexa-1,3-
+   diene and the resonance energy of benzene.
+
+Data:
+
+Standard combustion enthalpies ∆combH° at 298 K in kJ mol‒1
+         Compound          C(graphite)            H2(g)                            C6H6(l)
+          ∆combH°            ‒393.5              ‒285.6                            ‒3268
+
+Standard enthalpy of formation of cyclohexane at 298 K
+∆fH°(C6H12(l)) = ‒156.4 kJ mol‒1
+
+Standard bond enthalpies ∆dH° at 298 K in kJ mol‒1
+           Bond               C—H                C—C                                C=C
+           ∆dH°               414.8              346.9                              614.5
+
+Standard enthalpies of dissociation D° at 298 K in kJ mol‒1
+                      Bond                 O=O              H—H
+                       D°                 498.3             436.0
+
+Standard latent heat at 298 K in kJ mol‒1
+∆subH°(C(graphite)) = 716.70 kJ mol‒1
+∆vapH°(C6H6) = 33.90 kJ mol‒1
+
+
+
+Problem 4. Use of dihydrogen: fuel cells
+    In order to generate electricity, the heat produced by fuel combustion (dihydrogen, methanol, etc.)
+can be used to evaporate liquid water. The produced steam turns a turbine, which drives a generator. In
+such a process, the chemical energy is first converted into thermal energy, then into mechanical energy
+and finally into electrical energy. Leaks occur at each conversion step (mainly by heat dissipation),
+which decreases the yield of the global process. On the contrary, fuel cells directly convert the chemical
+energy into electrical energy.
+
+The balanced chemical equation for the combustion of one equivalent of fuel A is:
+                      A + x O2(g) = y CO2(g) + z H2O(l)          (1)
+
+
+
+51st IChO – Preparatory problems                                                                       16

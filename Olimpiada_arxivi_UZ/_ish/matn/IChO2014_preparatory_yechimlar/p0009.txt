@@ -1,0 +1,50 @@
+         46th International Chemistry Olympiad                            Preparatory Problem
+              Hanoi, Vietnam – 2014                                       Solutions
+
+
+
+
+             BD:         L = 1.21×10−10 m × 5 = 6.05×10−10 m = 6.05 Å
+                                                                          d
+     Similarly, the box length for HT has 7 lengths of                      :
+                                                                          2
+
+             HT:         L = 1.21×10−10 m × 7 = 8.47×10−10 m = 8.47 Å
+                                                           d
+     The box length for OT has 9 lengths of                  :
+                                                           2
+
+             OT:         L = 1.21×10−10 m × 9 = 10.89×10−10 m = 10.89 Å
+
+
+4.
+                                        8mc      L2
+ 4.1 From equation (3), λ =                 ×          , and therefore:
+                                         h    ( N + 1)
+                                             λ × h × ( N + 1)
+                                       L=
+                                                   8mc
+
+             For BD:
+            λ × h × ( N + 1)       (328.5 × 10 −9 )(6.626 × 10 −34 )5
+       L=                      =                    −31
+                                                                      = 7.06 × 10 −10 = 7.06 ?
+                  8mc                 8(9.11× 10 )(3 × 10 )  8
+
+
+
+             For HT:
+            λ × h × ( N + 1)       (350.95 × 10 −9 )(6.626 × 10 −34 )7
+       L=                      =                                       = 8.63 × 10 −10 = 8.63 ?
+                 8mc                   8(9.11 × 10 −31 )(3 × 108 )
+
+             For OT:
+            λ × h × ( N + 1)       (586.1× 10 −9 )(6.626 × 10 −34 )9
+       L=                      =                                     = 12.64 × 10 −10 = 12.64 ?
+                  8mc                 8(9.11 × 10 −31 )(3 × 108 )
+
+
+
+     4.2 The following table shows the values of the box length for the
+
+Chemistry: The flavor of life                                                                     100

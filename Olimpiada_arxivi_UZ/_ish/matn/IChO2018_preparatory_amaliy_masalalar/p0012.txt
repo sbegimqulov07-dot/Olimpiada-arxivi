@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P3. Determination and identification of organic acids
+Acid concentrations can be determined by iodometry by reaction with a mixture of iodate/iodide
+(IO3−/I−). The reaction yields a proportional amount of iodine that can be determined by titration
+with thiosulfate. The rate of the reaction depends on the H+ concentration, and is decreased as
+the reaction proceeds. Reliable results are obtained with strong acids when the reaction mixture
+is left to stand for about 15 minutes. For weak acids, the completeness of the reaction can be
+reached in hours (or, possibly, more quickly at elevated temperatures) but risks inaccuracies
+due to the volatility of the produced iodine. In special cases, the strength of an acid can be
+modified. For example, weak oxalic acid can be converted by CaCl2 to an equivalent amount of
+the strong acid, HCl, and calcium oxalate which precipitates out, thus driving this reaction in the
+forward direction. Similarly, an increased acidity is observed for hydroxy substituted carboxylic
+acids due to the formation of calcium complexes.
+
+       Chemicals and Reagents
+         Sample solutions of unknown acids labelled A and B, 150 cm3. Each solution contains just one
+          acid from the following:
+          o 0.1 M acetic acid solution
+          o 0.1 M hydrochloric acid solution
+          o Hydroxy carboxylic acid (R(OH)x(COOH)y) solution, i.e.:
+             - 0.1 M lactic acid solution
+             - 0.05 M tartaric acid solution or 0.05 M malic acid solution
+             - 0.0333 M citric acid solution
+         0.05 M standard iodine solution in ca 0.1 M potassium iodide solution, 200 cm3
+         0.1 M standard sodium hydroxide solution, 25 cm3
+         0.1 M sodium thiosulfate solution, 500 cm3
+         1 M potassium iodide solution, 50 cm3
+         3% potassium iodate solution (w/w), 50 cm3
+         Calcium chloride, 20 g
+         Starch indicator solution
+
+     Substance             Name                  State               GHS Hazard Statement
+HCl               Hydrochloric acid      Aqueous solution     H314, H318
+CH3COOH           Acetic acid            Aqueous solution     H226, H314
+NaOH              Sodium hydroxide       Aqueous solution     H314
+Na2S2O3           Sodium thiosulfate     Aqueous solution     H315, H319, H335
+I2                Iodine                 Aqueous solution     H312, H332, H400
+KI                Potassium iodide       Aqueous solution     H302, H315, H317, H319, H334, H335
+KIO3              Potassium iodate       Aqueous solution     H272, H302, H315, H317, H319, H335
+CaCl2             Calcium chloride       Solid                H312, H319
+C6H8O7            Citric acid            Aqueous solution     H315, H319, H335
+C3H6O3            Lactic acid            Aqueous solution     H315, H318
+C4H6O5            Malic acid             Aqueous solution     H302, H315, H318, H319, H335
+C4H6O6            Tartaric acid          Aqueous solution     H315, H318, H319, H335
+
+
+
+
+PREPARATORY PROBLEMS: PRACTICAL                                      www.50icho.eu            11

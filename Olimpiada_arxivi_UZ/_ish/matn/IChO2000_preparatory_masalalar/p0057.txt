@@ -1,0 +1,58 @@
+                                      32nd International Chemistry Olympiad  Preparatory Problems
+
+
+8    Electrochemistry
+a.   Cell diagram:           Zn(s) | Zn2+(aq) || Ag+(aq) | Ag(s)
+
+     This cell diagram implies a cell reaction with oxidation (electron production) on the left-hand side
+     (IUPAC convention):
+
+     left, oxidation:        Zn(s) ® Zn2+ (aq) + 2e
+     right, reduction:       Ag+(aq) + e ® Ag(s) (to be multiplied by 2)
+
+     Cell reaction:         Zn(s) + 2 Ag+(aq) ® Zn2+ (aq) + 2 Ag(s)
+
+b.   E,(cell) = E,(right)  E,(left) = 0.80 V  ( 0.76 V) = 1.56 V
+
+     The Nernst equation corresponding to cell reaction above:
+
+     (Some may prefer to focus on half-cells and half-reactions)
+
+     The activity a of a solute is approximated by its concentration (divided by the standard
+     concentration).
+
+     The activity of a solid substance is equal to 1.
+                         0.05916 V       a(Zn2+) a(Ag)2
+     E(cell) = E,(cell)            log
+                              n          a(Zn) a(Ag+)2
+                        0.05916 V       0.200
+             = 1.56 V             log           = 1.52 V
+                             2          0.1002
+     The positive sign of E(cell) implies that the cell reaction as written above is the spontaneous
+     reaction which takes place during discharge of the cell.
+
+     Spontaneous reaction:         Zn(s) + 2 Ag+(aq) ® Zn2+ (aq) + 2 Ag(s)
+
+c.   At complete discharge E(cell) = 0 and the cell reaction has reached chemical equilibrium.
+                         0.05916 V
+     0 = 1.56 V                   log K
+                             2
+     K = 5.5 ´ 1052, i.e. the cell reaction has an equilibrium position to the far right with practically no
+     Ag+ ions left in solution. The amount of transported Ag+ and electrons:
+     n(Ag+) = [Ag+] V(solution) = 0.100 M ´ 1.00 L = 0.100 mol
+     n(e) = n(Ag+) = 0.100 mol
+     The Faraday constant F is the (numeric) electric charge of 1 mole of electrons.
+     Q = n(e) F = 0.100 mol ´ 96485 C mol1 = 9649 C
+
+d.   x designates the resultant [Ag+]
+
+     the left-hand electrode is unchanged, i.e. [Zn2+] remains 0.200 M
+                            0.05916 V     0.200
+     1.04 V = 1.56 V                 log
+                                2           x2
+     x = 7.3 ´ 1010 M
+
+
+
+
+Copenhagen, Denmark, July 2000                                                                            43

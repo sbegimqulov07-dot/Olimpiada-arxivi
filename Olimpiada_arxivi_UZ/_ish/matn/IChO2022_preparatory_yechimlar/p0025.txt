@@ -1,0 +1,48 @@
+Assume the initial amounts of substances of H2(g), CO(g), O2(g) and N2(g) 1 mol，1mol, 2 mol, and
+  n mol, respectively.
+n  79 / 21 2  7.524 mol
+Under constant pressure and adiabatic conditions:
+
+       Δ r H =Qp =0=ΔH1 +ΔH 2
+
+       ΔH1 =Δ r H m (298K)=  vΔ f H m
+       =Δ f H m (H 2 O(g))+Δ f H m (CO2 (g))  Δ f H m (H 2 (g))  Δ f H m (CO(g))  Δ f H m (O2 (g))
+       =  241.83  393.51  0+110.52  0=  524.82 kJ mol 1 =  ΔH 2
+
+       ΔH 2 = (T  298) Cp =(T -298)  (33.58+37.13+29.36+29.12  7.524)/1000 = 524.82
+       T =1942 K
+23-2 Only consider the combustion of CO:
+       Δ r H m (298K)=  393.51  (  110.52)  0=  282.99 kJ mol1
+       Δ r Gm (298K)=  394.38  (  137.27)  0=  257.11 kJ mol1
+
+       Δ r Gm (298)=Δ r H m (298)  TΔ r Sm (298)
+       Δ r Sm (298)=(  282.99+257.11)/298*1000=  86.8 J mol1 K 1
+       ΔC p =  vC p =37.13  0.5  29.36  29.14=  6.69 J mol1 K 1
+       Δ r Sm (310)=Δ r Sm (298)+ΔC p ln(310/298)=  0.0871 kJ mol1 K 1
+       Δ r H m (310)=Δ r H m (298)+ΔC p (310-298)=  283.07 kJ mol1
+       Δ r Gm (310)=Δ r H m (310)  310Δ r Sm (310)=  256.08 kJ mol1
+
+
+
+Problem 24. The thermodynamics of decomposition reactions
+24-1 Design the following processes for the decomposition of Ag2CO3(s):
+
+       Ag 2 CO3 (s,383K)     
+                              Δ r Gm (383K)
+                                             Ag 2 O(s,383K) + CO2 (g,383K)
+                                                                   
+       Ag 2 CO3 (s,298K)     
+                              Δ r Gm (298K)
+                                             Ag 2 O(s,298K) + CO2 (g,298K)
+
+Then:
+
+       Δ r H m  298K  =  30.58-393.51+501.66=77.57 kJ mol1
+       Δ r Sm  298K  =121.8+213.8  167.4=168.2 J K 1 mol1
+       Δ r Gm  298K  =Δ r H m  298K   298* Δ r Sm  298K  =27.45 kJ mol1
+       K p  298K  =exp(  Δ r Gm  298K  / RT )  1.54  105
+
+24-2     Further:
+
+
+                                                                                                        24

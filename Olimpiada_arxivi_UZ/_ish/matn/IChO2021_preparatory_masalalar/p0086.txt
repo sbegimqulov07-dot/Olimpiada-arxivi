@@ -1,0 +1,70 @@
+Problem 25. Fischer indole synthesis
+
+The reaction of phenylhydrazone 1 and carbonyl compound 2 under acid catalysis to give indole 3 via
+4–8 is known as the Fischer indole synthesis.
+
+                                           R1                                                                  R1
+                                                                         H+ catalyst
+                         NH2       +                R2
+                     N                                                                                              R2
+                     H                          O                                                              N
+                                                                                                               H
+                    1                           2                                                             3
+
+
+
+          R1                            R1                               R1                     R1                           R1
+                   R2                            R2                              R2                     R2
+               N                             NH                                                         NH2                       R2
+         N                             N                                   NH                   N
+                                                                         NH2                    H                        N
+         H                             H
+         4                             5                                 6                     7                         8
+
+When bicyclic ketone 2a is used as the carbonyl compound, indole 9 is obtained selectively via
+intermediate 5a, wherein a carbon–carbon double bond is formed between C2 and C3 in order to avoid
+the formation of a highly strained carbon–carbon double bond between bridge-head C1 and C2.
+
+
+                                                                             H+ catalyst
+                                                 +       3
+                                       NH2
+                                N
+                                H                             2 1                                   N
+                                                         O
+                                                                                                    H
+                               1                              2a
+                                                                                                    9
+
+
+
+                                                                                        NH
+                                                                                    N
+                                                                                    H
+                                                                                  5a
+
+1.   Draw the structure of compound 10 in the following reaction.
+
+
+                                                                10               MeCO2H
+                                             +                                                                Ph
+                                   NH2                       (C8H8O)
+                               N                                                                        N
+                               H                                                                        H
+
+
+2.   In the following reaction, tricyclic 12 is produced instead of an indole due to the substituent at the
+     3-position of 11. Draw the structure of 12.
+
+                                                         Me    3
+                                                                              MeCO2H             12
+                                       NH2        +
+                                   N                                                         (C11H13NO)
+                                                         HO         O
+                                   H
+                                                              11
+
+
+
+
+                                                                        83

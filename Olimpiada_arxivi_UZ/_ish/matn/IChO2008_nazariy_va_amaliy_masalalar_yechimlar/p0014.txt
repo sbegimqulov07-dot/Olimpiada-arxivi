@@ -1,0 +1,56 @@
+Name:                                                                                     Code: XXX-
+reaction pathway producing mainly 1,4-dioxane derivatives (six-membered saturated rings
+with two oxygen atoms in positions 1,4).
+
+c)   Draw the structure(s) of the most probable 1,4-dioxane derivative(s) when the
+     starting compound is (S)-2-methyloxirane ((S)-1,2-epoxypropane). Give the structure
+     of the reactant as well.
+
+                 O                                                       H3C                                   O
+                                                                                                   H3C
+                                                                   O
+                                                                                     or
+                                                 H3C                      O                                           CH3
+                                                                                                               O
+        H3C           H
+                                                                              reactant 2 pts, product 2 pts,
+                                                                              product stereochemistry 2 pts
+         (S)-2-methyloxirane                              product
+
+d)   Draw the structure(s) of the substituted 1,4-dioxane(s) when the epoxide reacting is
+     (R)-1,2-epoxy-2-methylbutane ((R)-2-ethyl-2-methyloxirane). Give the structure of the
+     reactant as well.
+(R)-1,2-epoxy-2-methylbutane:                            O
+
+
+                                            H3 C              C2 H 5
+
+
+
+ H3C          O                        H5C2              O                           H3C            O
+ H5C2                                  H3C                                           H5C2
+                       CH3                                        C2H5                                      C2H5
+              O      C2H5                                O      CH 3                                O     CH 3
+            or                                           or                                         or
+                  H5C2                                         H3C                                       H3C
+        O                 CH3                        O                 C2H5                   O                C2H5
+H5C2              O                   H3C                      O                H5C2                     O
+    CH3                                         C2H5                                      CH3         Each stereoisomer 2 pts
+                                                                                                      If two structures given for the
+        R,R                                      S,S                                              R,S
+                                                                                                      R,S (meso) product: 1 pt
+
+e)   Give the structure(s) of the substituted 1,4-dioxane(s) when this reaction is carried
+     out with racemic 1,2-epoxy-2-methylbutane (2-ethyl-2-methyloxirane).
+ H3C          O                  H5C2            O                              H3C            O
+ H5C2                            H3C                                            H5C2
+                        CH3                                 C2H5                                          C2H5
+              O       C2H5                       O        CH 3                                 O        CH 3
+            or                                  or                                        or
+                  H5C2                                   H3C                                        H3C
+        O                 CH3               O                      C2H5                   O                  C2H5
+H5C2              O             H3C                      O                    H5C2                  O
+    CH3                                C2H5                                          CH3                 Each stereoisomer 2 pts
+     R,R                                S,S                                                   R,S        If two structures given for the
+                                                                                                         R,S (meso) product: 1 pt
+40th IChO Theoretical Problems, Official English version                                                                    14

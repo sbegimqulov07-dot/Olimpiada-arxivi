@@ -1,0 +1,46 @@
+Let us start with a Kekulé structure K1, holding a double bond between C1 and C2 atoms. A
+simple model to describe the  bond between C1 and C2 consists of characterizing the
+delocalization of a single electron by an energy t < 0.
+4.   Give the energy Eπ of the -system of this bond as a function of t.
+5. In K1, double bonds are supposed to be fixed. For this structure K1, calculate the energy
+   of the π-system EK1 as a function of t.
+6. Write an analog to K1. It will be called K2.
+7. Express the energy EK2 of this structure K2.
+
+Mathematically, the benzene molecule is expressed as a mix between K1 and K2,
+K = c1 K1 + c2 K2, where c1 and c2 are real numbers with c12 + c22 = 1 and c1 > 0 and c2 > 0.
+This expression stresses that a proper description of benzene cannot be restricted to K1 or K2.
+8. On a scheme, show the displacement of the double bond localized between C1 and C2 and
+   the movement of the other double bonds. These formulae are the resonance structures of
+   benzene.
+
+Starting from a localized view K1 or K2, the electronic delocalization over all the carbon atoms
+can be accounted for by the introduction of a supplementary energetic term. The energy EK of
+K is thus defined as:
+                              EK = c12 EK1 + c22 EK2 + 2 c1 c2 H12
+where H12 varies between t and 0, with t < 0. Therefore, EK is a function of c1 and c2.
+9.   Express EK as a function of c1 only.
+
+It can be shown that EK is minimal for c1 = 1 / √2. From now on, we assume that c1 = 1 / √2.
+10. If H12 = 0, what is the expression of EK? The resonance energy is defined as the difference
+    E1 = EK(H12 = t) – EK(H12 = 0). Evaluate E1 as a function of t.
+11. Specify the sign of E1. Choose the correct statement between:
+               electronic delocalization contributes to stabilize the benzene molecule.
+               electronic delocalization contributes to destabilize the benzene molecule.
+
+Alternatively, the  energy of a n carbon atom-system can be evaluated from the occupations
+of the molecular orbitals (MOs). C. A. Coulson (C. A. Coulson, Proc. Roy Soc., 1939) showed
+that the MOs energies k of a cyclic n carbon atom-system, not necessarily in energy order,
+read:
+                                       2𝑘π
+                           𝜀k = 2𝑡 cos      ; 𝑘 ∈ ℕ, 𝑘 ∈ [0 ; 𝑛 – 1]
+                                        𝑛
+12. Draw the MOs diagram of the -system of benzene (n = 6) and calculate the corresponding
+    energies for each MO.
+13. Fill the MOs diagram.
+14. Evaluate the -system energy of benzene, EMO, from the filling of the MOs in ascending
+    order. Then, calculate the resonance energy E2 = EMO –EK(H12 = 0).
+
+
+
+51st IChO – Preparatory problems                                                             14

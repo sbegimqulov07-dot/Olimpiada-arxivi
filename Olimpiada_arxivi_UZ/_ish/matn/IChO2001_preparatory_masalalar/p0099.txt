@@ -1,0 +1,45 @@
+                               33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+     4.76    = 5.0 + log
+                             [HOAc ]
+                              [OAc - ]
+      [HOAc]
+                  =   0.5715
+       [OAc - ]
+      [HOAc] + [OAc - ] = 0.500
+      [OAc − ] = 0.3182
+     [HOAc] = 0.5 − 0.3182           = 0.1818
+
+
+     mmoles of acetate (OAc−) present initially in 300 mL
+
+     = 0.3182 x 300 = 95.45
+
+     mmoles of acetic acid (HOAc ) present initially in 300 mL
+
+      = 0.1818 x 300 = 54.55
+
+     mmoles of RNO2 reduced
+
+     = 300 x 0.0100 = 3
+
+     From the stoichiometry of the equation, 3 mmoles of RNO2 will consume 12
+     moles of H+ for reduction. The H+ is obtained from dissociation of HOAc.
+
+     On complete electrolytic reduction of RNO2,
+
+     mmoles of HOAc = 54.55 − 12.00              =      42.55
+
+     mmoles of OAc− = 95.45 + 12.00              =      107.45
+
+                            42.55
+     4.76 = pH + log
+                           107.45
+      pH = 5.16
+
+
+
+
+Mumbai, India, July 2001                                                              79
+                                                                                       79

@@ -1,0 +1,56 @@
+Problem 30. Synthesis and structural analysis of polymers
+
+Polymers that contain carbon-carbon based main chains are often synthesized by chain polymerization
+of vinyl monomers (Eq. 1).
+
+                                  R1                                               R1
+
+                    H 2C          C                                    CH2         C                   (Eq. 1)
+
+                                  R2                                               R2     n
+
+When the main chain of a polymer adopts a zigzag shape, polymers in which all substituents R1 (or
+R2) are located on the same side are called ‘isotactic’, while those in which the substituents are located
+on alternating sides of the main chain are called ’syndiotactic’. Polymers that contain R1 = -CH3 and
+R2 = -COOCH3 are called poly methyl methacrylate (PMMA). Isotactic PMMA is obtained under
+conditions A in the scheme below, while syndiotactic PMMA is obtained under conditions B.
+
+                                                                 CH3
+                                                         CH2     C
+
+                                                                 C     O
+                                                                 OCH3
+                                                                           n
+                                           Poly(methyl methacrylate) (PMMA)
+
+                                                                           Isotactic PMMA
+
+
+                                     Conditions A               R1   R2 R1         R2 R1        R2 R1       R2
+
+                         CH3
+                                                                               R1 : -CH3
+            n CH2        C                                                     R2 : -COOCH3
+                         C       O
+                         OCH3                                              Syndiotactic PMMA
+
+                                  Conditions B
+                                                                R1     R2 R2       R1 R1         R2 R2       R1
+
+
+                                            Conditions A                                                Conditions B
+                             CH3                                               CH3
+                                                                                              H 3C
+                H 3C         C                      CH3                H 3C    C                       CH2
+
+                             C       OLi + H3C      Si    OLi                  C        OLi +
+                                                                                                       Al
+                                                                               O                H 2C        CH2 CH3
+                             O                      CH3
+                                                                               CH                 CH3
+                             CH
+                  H 3C               CH3                               H 3C            CH3
+
+
+
+                                                                96

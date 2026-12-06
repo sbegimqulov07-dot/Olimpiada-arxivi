@@ -1,0 +1,50 @@
+                                                                                                   22
+4.     From the Clapeyron equation it follows that the slope of the p(T) dependencies for the
+melting points of ice III to ice VII is determined by H, T, and V. The first quantity is assumed
+to be the same for all transitions, the temperature is comparable in all cases, hence the main
+contribution to the slope comes from V. For ice VII, the slope is the smallest, hence, the V =
+V(water) – V(ice) is the largest, whereas V(ice) is the smallest. It means that ice VII is the densest
+form of ice (among those forms that are shown on the phase diagram).
+       From the phase diagram we see that the melting point of ice VII at a pressure of 10 GPa
+is about 630 K. This is, indeed, a very “hot” ice.
+
+5.     Determine the molar volume of ice VII. One mole contains NA/2 cubic unit cells:
+
+                             NA 3
+                     Vm =      d = 3.01  1023  (0.335  107 )3 = 11.3 cm3/mol.
+                             2
+
+The density of ice VII is:
+                                 = M / Vm = 18 / 11.3 = 1.59 g/cm3.
+
+6.     Knowing the density of ice VII, we use the Clapeyron equation to estimate its enthalpy of
+fusion. Comparing the triple point “water – ice VI – ice VII” and the melting point of ice VII at
+pressure 10 GPa we estimate the slope: p / T = (104 – 2200) / (630 – 355) = 28 MPa / K. The
+volume change during melting is: V = (18/1.00) – 11.3 = 6.7 cm3/mol. Substituting these data
+into the Clapeyron equation, we get:
+
+                       p
+          H = T V       = 355 K  (6.7  106 m3 /mol)  (28  106 Pa/K) = 66000 J/mol.
+                       T
+
+This value is by an order of magnitude larger than the exact value 6400 J/mol. The reason is
+probably due to a low resolution of the phase diagram at high pressures, which leads to a rough
+estimate of the slope. This result also shows that the approximations used are not valid at high
+pressures and temperatures.
+
+
+
+
+Problem 14. Redox reactions in photosynthesis
+
+
+1.     Applying the Nernst equation for a half-reaction
+                                        Ox + mH+ + ne  R
+and putting [H+] = 10–7, we get a standard biochemical redox potential:
+
+                                               lg 107  = E  0.414
+                                        0.0591                         m
+                             E = E 
+                                                         m
+
+                                           n                           n

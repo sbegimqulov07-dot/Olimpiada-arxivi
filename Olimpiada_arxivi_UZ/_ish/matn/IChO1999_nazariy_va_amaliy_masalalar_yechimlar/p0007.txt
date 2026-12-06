@@ -1,0 +1,52 @@
+Problem 5
+Glycoside A (C20H27NO11), found in seeds of Rosaceae gives a negative test with Benedicts’
+or Fehling’s solutions. Enzymatic hydrolysis of A yields (-) B, C8H7NO and C, C12H22O11,
+but complete acid hydrolysis gives as organic products, (+) D, C6H12O6 and (-) E, C8H8O3.
+
+C has a -glycosidic linkage and gives positive test with Benedicts’ or Fehling’s solution.
+Methylation of C with MeI/Ag2O gives C20H38O11, which upon acidic hydrolysis gives 2,3,4-
+tri-O-methyl-D-glucopyranose and 2,3,4,6-tetra-O-methyl-D-glucopyranose.
+
+() B can be prepared from benzaldehyde and NaHSO3 followed by NaCN.                 Acidic
+hydrolysis of () B gives () E, C8H8O3.
+
+       5-1.     Write structures of A - D with appropriate stereochemistry in Haworth
+                projection, except for B.
+
+Glycoside A is found to be toxic and believed to be due to extremely toxic compound F,
+liberated under the hydrolytic conditions. Detoxification of compound F in plant may be
+accompanied by the reactions (stereochemistry not shown).
+                                          a synthase
+Compound F + HSCH2 CH COOH                                 Compound G + Compound H
+                                          enzyme
+                           NH2                                                 C4H6N2O2
+                      L-cysteine
+                                                                       enzymatic
+                                     NH2COCH2 CH COOH                  hydrolysis
+                                                NH2
+                                         L-asparagine
+
+
+A small amount of compound F in human being is believed to be detoxified by a direct
+reaction with cystine giving L-cysteine and compound I, C4H6N2O2S which is excreted in
+urine (stereochemistry not shown).
+                            NH2
+                                                                 NH2
+                    S CH2 CH COOH
+  Compound F +                                           HS CH2 CH COOH + C4H6N2O2S
+                    S CH2 CH COOH                                              Compound I
+                                                              L-cysteine
+                            NH2
+                           cystine
+
+Compound I shows no absorption at 2150-2250 cm-1 in its IR spectrum but a band at 1640
+cm-1 and the bands of carboxyl group are observed.
+
+       5-2.     Write molecular formula for compounds F and G, and structural formula for
+                compounds H and I and indicate stereochemistry of H. (Table 5.1 may be
+                useful for structure identification.)
+
+
+
+
+Version 19.45                                                                  Page 7 of 9

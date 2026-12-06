@@ -1,0 +1,36 @@
+                                                                                     S5-5
+Theory - SOLUTIONS
+
+
+                                                                                             English (Official)
+
+
+
+
+     Figure 3. A) Schematic representation of the diffusion of sulfur isotopes from the surface to
+     the bulk in MoS2 particle. Sulfur atoms on the surface are shown in red, sulfur atoms in the
+     bulk are shown in blue. Molybdenum atoms are not shown. B) The fraction of 34 S atoms in
+     the bulk as function of time and distance from center of the particle. redge corresponds to the
+     radius of MoS2 particle.
+
+
+
+At the end of the experiment, the surface atoms are completely exchanged, and additionally a fraction of
+the bulk is exchanged due to the diffusion. The fraction F of the exchanged bulk atoms (𝑛(𝑆)𝑒𝑥    𝑏𝑢𝑙𝑘 ) and the
+                                                                                                     𝐷⋅𝑡
+total bulk atoms of sulfur (𝑛(𝑆)𝑏𝑢𝑙𝑘 ) can be calculated as follows: 𝐹 = 𝑛(𝑆)𝑏𝑢𝑙𝑘 /𝑛(𝑆)𝑏𝑢𝑙𝑘 = 1 − 𝑒− 𝑅2 , where
+                                𝑡𝑜𝑡𝑎𝑙                                        𝑒𝑥        𝑡𝑜𝑡𝑎𝑙
+
+𝑡 is the time of exchange experiment (described above), 𝑅 is the particle size (radius for a spherical shape
+particle) and 𝐷 is the diffusion coefficient. The catalyst described above was independently studied by
+means of electron microscopy, which showed that the MoS2 particles are uniformly distributed spheres
+with a radius of 35.0 nm.
+
+     5.6     Using R = 35.0 nm as the radius and the data of the exchange experiment de-             12.5pt
+             scribed above, calculate the diffusion coefficient D for the diffusion of sulfur
+             atoms in MoS2 , give your answer in 𝑚𝑠 . In your calculations, use the following
+                                                   2
+
+
+             approximation: 𝑒 ≈ 1 + 𝑥 for 𝑥 ≪ 1.
+                              𝑥

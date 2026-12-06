@@ -1,0 +1,75 @@
+                                           TH
+                               THE 27           INTERNATIONAL CHEMISTRY OLYMPIAD, 1995
+
+
+                                                                                      -3
+     where the units of the concentrations are in mol dm which is the best to reduce the
+                                –
+     interference of Cl to NO3- determination, so as to control the error in the NO3-
+
+     concentration within 1 %, when there are 1.40×10 mol dm NO3- and 1.60×10 mol
+                                                                                 -3                   -3           -2
+
+
+         -3   –
+     dm Cl in serum:
+              (a) AgNO3                          (b) Ag2SO4                  (c) AgClO4
+                                                                                                               3
+     Calculate the amount of the salt that should be added to 1 dm of the sample
+     solution to be measured.
+                                                                                                                             3
+2.3 The NO3- ion concentration was determined by this method at 298 K. For 25.00 cm
+
+     sample solution the electronic potential, E, is measured to be –160 mV. After adding
+     1.00 cm 1.00×10 mol dm NO3- standard solution to the above solution, E changes
+                  3             -3                -3
+
+
+     to –130 mV. Find the pNO3 of the serum.
+2.4 The selective coefficient of CH3COO versus NO3- K (NO3− / CH3COO− ) = 2.7×10 . If
+                                                                 -                                                      -3
+
+
+     AgCH3COO instead of Ag2SO4 is added to the sample solution of question 2.2, find
+     the upper limit of the pH value below which the same requirement in question 2.2
+     can be met.
+     Ksp(AgCl) = 3.2×10                Ksp(Ag2SO4) = 8.0×10
+                                 -10                                   -5
+
+
+     Ksp(AgCH3COO) = 8.0×10                             Ka(CH3COOH) = 2.2×10
+                                                 -3                                              -5
+
+
+     Ar(N) = 14.00
+_______________
+
+
+SOLUTION
+2.1 Yes
+2.2 B
+     (1.4×10 × 0.01) / [Cl ] = 4.9×10
+               -3                      –               -4             -3
+                                                             mol dm
+     [CI ] = 2.9×10
+         –                -4                -3
+                               mol dm
+     Excess [CI ] = 1.6×10 – 2.9×10                              ≅ 1.6×10 mol dm
+                      –                    -2               -3              -2              -3
+
+
+     To reduce the interference of CI at least 1.6×10                                       mol Ag ion or 8.0×10
+                                                             –                         -2                  +       -3
+                                                                                                                        mol
+                                                        3
+     Ag2SO4 has to be added to 1 dm sample solution.
+
+
+2.3 ∆E = E2 – E1 = 0.059 log {(cXVX + cSVS)(cX [Vx + Vs])}
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                           574
+Edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

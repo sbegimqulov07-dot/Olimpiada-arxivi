@@ -1,0 +1,52 @@
+     Problem 26        Chemical Structure and Absolute Stereochemistry of Coniine
+
+                       1. CH3I (Excess)
+                                                                     H                ∆
+                                                  H                                               H
+       H               2. Ag2O, H2O                      +               -                CH3CH2CH2
+CH3CH2CH2       N                         CH3CH2CH2      N OH                                            N(CH3)2
+                                                      CH3 CH3
+                H                                                                                           A
+
+
+
+
+                                                                                                     CH2CH2CH3
+  1. CH3I                                                    H
+A                               H               ∆                                                 1,4 -
+  2. Ag2O, H2O                  + Me                                                              octadiene
+                    CH3CH2CH2   N                                +
+                                     OH-                 H
+                              Me Me                               CHCH2CH3
+                                                                  H
+                                                                                                         CHCH2CH3
+                                                                                                      1,5-octadiene
+
+
+
+
+            H         C6H5CH2OCOCl (Z-Cl)                                     KMnO4
+                                                                                            ZHN
+                                    0               H                                                       COOH
+CH3CH2CH2               NaOH, 0 C                                                     CH3CH2CH2
+                N
+                                            CH3CH2CH2            N              ∆                 H
+                H
+                                                                 Z
+
+
+
+
+                     H2, Pd/C                    H2N
+                                                                             COOH
+                                           CH3CH2CH2
+                                                         H
+
+                                                 (S)- 5-aminooctanoic acid
+     The KMnO4 oxidation reaction step is based on A. M. Castano, J.M. Cuerva, A. M.
+     Echavarren, Tetrahedron Letters, 35, 7435-7438 (1994)
+
+
+
+
+                                                    60

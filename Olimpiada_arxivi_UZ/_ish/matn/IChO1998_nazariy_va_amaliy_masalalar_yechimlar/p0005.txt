@@ -1,0 +1,47 @@
+Problem 2                                                                   20 points
+Part A: Dating historical events using Pb-210
+Nathan Thompson, one of the first inhabitants of Lord Howe Island, decided to plant
+some European deciduous trees in his garden. Unfortunately the exact timing of
+planting the seeds is not known. Over the years, pollen produced by the European oak
+and elm accumulated at the bottom of the lake near Nathan‟s house. Very small
+quantities of radioactive Pb-210 (half-life = 22.3 years) were deposited at the same
+time. Note that the European oak and elm trees pollinate in their first year of growth.
+In 1995, a team of researchers sampled a sediment core from the bottom of the lake.
+The sediment core was cut into 1 cm slices and examined for pollen and radioactive Pb-
+210.
+The examination of the sediment core found that:
+   Pollen of European oak and elm first occur at a depth of 50 cm.
+   The activity of Pb-210 at the top of the sediment core is 356 Bq/kg and at 50 cm
+     depth 1.40 Bq/kg.
+
+2-1. In what year did Nathan Thompson plant the seeds?
+Radioactive Pb-210 is one of the daughters of U-238. U-238 is present in the earth‟s
+crust and for some reason a certain amount of Pb-210 rains out of the atmosphere and
+attaches itself to sediment particles that accumulate at the bottom of lakes.
+    The U-238 decay chain is:
+    U-238 – U-234 – Th-230 – Ra-226 – Rn-222 – (Po-218 – Bi-214)* – Pb-210 –
+     Pb-206 (stable)
+    * Very short half-lives: minutes and days
+
+2-2. Which step in the decay scheme explains how Pb-210 ends up in rainwater while
+     its parent U-238 is only present in the earth‟s crust?
+
+Part B: Separation of Radionuclides for Nuclear Medicine Applications.
+The Ga-67 is used to image lymphoma. It is preferentially produced by bombarding a
+target enriched in Zn-68 (> 98%) with high energy protons for 11 hrs. Zinc-68 has a
+natural abundance of 18.8%. Due to the target design other radionuclides may be
+produced (see Table 1). Twelve hours after the end of bombardment, Ga-67 is bound on
+a cation exchange. Then the other radionuclides and the Zn-68 are eluted in the wash
+solution leaving Ga-67 bound to the column.
+Table 1
+
+                 Radionuclide                      Half-life
+                     Co-55                          18.2 hr
+                     Ni-57                          36.0 hr
+              Co-57(daughter of Ni-                270 days
+                      57)
+                     Cu-64                          12.7 hr
+                     Cu-67                          61.7 hr
+
+
+Official Version                                                                4 of 19

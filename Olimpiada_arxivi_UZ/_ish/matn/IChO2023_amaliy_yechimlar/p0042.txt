@@ -1,0 +1,60 @@
+                                                                                 S2-7
+Practical - SOLUTIONS
+
+
+                                                                                          English (Official)
+
+
+
+  2.2   Calculate the mass percentage of iron(III) chloride (without water of crystalliza-        4pt
+        tion), in wt%, of the provided sample. The molar mass of FeCl3 is 162.2 g/mol.
+                                     (𝐹 𝑒3+ ) 𝑐(𝐸𝐷𝑇 𝐴) = 29.6𝑚𝑀 1pt
+                                 𝑉1
+        𝑐𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒3+ ) = 𝑉
+                            𝑠𝑎𝑚𝑝𝑙𝑒,𝑎𝑙𝑖𝑞𝑢𝑜𝑡
+
+        𝑛𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒3+ ) = 𝑐𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒3+ )𝑉𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒3+ ) = 2.96 mmol1pt
+        𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒𝐶𝑙3 ) = 𝑛𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒3+ )𝑀 𝑊 (𝐹 𝑒𝐶𝑙3 ) = 480𝑚𝑔1pt
+                        𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒𝐶𝑙3 )
+        wt%(FeCl3 ) =      𝑚𝑠𝑎𝑚𝑝𝑙𝑒        ⋅ 100% = 40.9% 1 pt
+
+
+  2.3   Calculate the mass percentage of calcium chloride (without water of crystalliza-          4pt
+        tion), in wt%, of the provided sample. The molar mass of CaCl2 is 111.0 g/mol.
+                               1
+        𝑐𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎2+ ) = 𝑉          [𝑐(𝐸𝐷𝑇 𝐴)𝑉𝑒𝑥 (𝐸𝐷𝑇 𝐴)−𝑐𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒3+ )𝑉𝑠𝑎𝑚𝑝𝑙𝑒,𝑎𝑙𝑖𝑞𝑢𝑜𝑡 −
+                            𝑠𝑎𝑚𝑝𝑙𝑒,𝑎𝑙𝑖𝑞𝑢𝑜𝑡
+
+        𝑐𝑠𝑡𝑑 (𝐶𝑎2+ )𝑉2 ] = 25.5 mM
+        OR
+                                    1
+        𝑐𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎2+ ) = 𝑉                   [𝑐(𝐸𝐷𝑇 𝐴)[𝑉𝑒𝑥 (𝐸𝐷𝑇 𝐴) − 𝑉1 ] − 𝑐𝑠𝑡𝑑 (𝐶𝑎2+ )𝑉2 ] =
+                               𝑠𝑎𝑚𝑝𝑙𝑒,𝑎𝑙𝑖𝑞𝑢𝑜𝑡
+        25.5 mM2pt
+         𝑛𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎2+ ) = 𝑐𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎2+ )𝑉𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎2+ ) = 2.55 mmol0.5pt
+         𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎𝐶𝑙2 ) = 𝑛𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎2+ )𝑀 𝑊 (𝐶𝑎𝐶𝑙2 ) = 283 mg0.5pt
+                        𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎𝐶𝑙2 )
+        wt%(CaCl2 ) =      𝑚𝑠𝑎𝑚𝑝𝑙𝑒       ⋅ 100% = 24.1% 1 pt
+
+
+  2.4   Calculate the mass percentage of water of crystallization, wt%, of the provided           2pt
+        sample.
+        𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐻2 𝑂) = 𝑚(𝑠𝑎𝑚𝑝𝑙𝑒) − 𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐹 𝑒𝐶𝑙3 ) − 𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐶𝑎𝐶𝑙2 ) = 412 mg1pt
+                    𝑚𝑠𝑎𝑚𝑝𝑙𝑒 (𝐻2 𝑂)
+        wt%H2 O =    𝑚(𝑠𝑎𝑚𝑝𝑙𝑒)     ⋅ 100% = 35.1%        1 pt
+
+        OR:
+
+        wt%H2 O = 100% − 𝑤𝑡%(𝐹 𝑒𝐶𝑙3 ) − 𝑤𝑡%(𝐶𝑎𝐶𝑙2 ) = 35.1%             2 pt
+
+
+  2.5   Why is it necessary to keep the sample solution A at pH < 2?                              1pt
+
+        Identify the correct answer among the four choices below and fill in the cor-
+        responding checkbox in your Answer Sheet.
+            □ To chemically stabilize Ca2+ in solution
+            □ To chemically stabilize Fe3+ in solution
+            □ To reduce Ca2+ in solution
+            □ To reduce Fe3+ in solution
+        [Fe(OH2 )6 ]3+ is a weak acid which give off a proton yielding [Fe(OH2 )5 (OH)]2+ . The
+        new complex is unstable and eventually results in the precipitation of FeOOH.

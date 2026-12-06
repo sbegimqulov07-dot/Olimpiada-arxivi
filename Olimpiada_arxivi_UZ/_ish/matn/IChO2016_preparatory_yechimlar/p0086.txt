@@ -1,0 +1,49 @@
+Problem 25
+a)   Plugging the data into the integrated rate law gives the equation:
+                    t
+            ⎛ 1 ⎞13
+     0.13 = ⎜ ⎟
+            ⎝2⎠
+     t = –13 hr·ln(0.13)/ln(2) = 38.3 hours.
+
+b)   Inspection of the data shows a doubling of the rate upon doubling either of the
+     concentrations. Therefore both partial orders are unity, i.e., the kinetic equation is:
+     r = k [C2H5COOC2H5] [OH–]
+     The rate coefficient can then be calculated from any row of the table, e.g.:
+     k = 0.00109 mol·dm–3·s–1 / (0.045 mol·dm–3·0.300 mol·dm–3) = 0.081 dm3·mol–1·s–1
+
+c)   Taking the logarithm of the ratio for two Arrhenius expressions gives the equation:
+        ⎛k ⎞     E ⎛ 1 1⎞
+     ln ⎜ 2 ⎟ = − A ⎜ − ⎟
+        ⎝ k1 ⎠   R ⎝ T2 T1 ⎠
+     Rearranging and plugging in the data yields EA = 32 kJ mol–1.
+
+d)   i. The rate will increase by a factor of 4.
+     ii. The rate will increase by a factor of 42 = 16.
+     iii- The rate will decrease by a factor of 22 = 4.
+     iv. The rate will increase by a factor of 42/2 = 8.
+     v. The rate will not change, because (1/2)2·4 = 1.
+
+e)   Since the overall reaction order is 3, halving all concentrations makes the product of
+     the concentration terms in the kinetic equation smaller by a factor of 23=8; in order to
+     keep the rate unchanged, k must be increased by the same factor.
+            ln ( k2 k1 )
+     EA =                R = 79 kJ·mol–1
+              1 1
+                  −
+             T1 T2
+
+f)   i. From the absorbance at t = 0: ε = 0.138/ (0.015 mol·dm–3·0.99 cm) =
+     = 9.29 dm3 mol–1 cm–1
+     ii. Using, e.g., the change from 0 to 25 s:
+          0.138 − 0.102 0.015mol ⋅ dm−3
+     r=                ⋅                = 1.57 ⋅ 10−4 mol ⋅ dm−3 ⋅ s−1
+              0.138          25 s
+     k = ln(0.138/0.102)/25 s = 1.2·10–2 s–1
+     iii. t½ = ln(2)/k = 57 s
+     iv. The estimated half-life is consistent with the plot, from which it can be seen that
+     the absorbance (and concentration) drops roughly by half for each half-life interval.
+     v. t(99 %) = ln(1 – 0.99)/k = 381 s
+     t(99.99 %) = ln(1 – 0.9999)/k = 762 s
+
+86

@@ -1,0 +1,44 @@
+  5. A sample containing tin(II) was added to flask С, and the medium was adjusted to
+  weak alkaline. Tin(II) was quantitatively oxidized to Sn(OH)62–, whereas a precipitate
+  formed as a result of permanganate reduction. The precipitate was isolated, washed off,
+  dried at 250С, weighed (the mass of the water-free precipitate (mprec), representing a
+  binary compound, was of 28.6 mg), and dissolved in H2SO4 in the presence of an excess
+  of potassium iodide. The evolved iodine was titrated with 0.1000 М thiosulfate solution.
+  2.5 mL (VS2) of the latter was consumed to attain the endpoint.
+
+         a) Write down the reaction of precipitation. Confirm it wih calculations.
+   Tin(II) reduction with permanganate in weak alkaline medium led to an insoluble
+   binary manganese compound. Drying conditions suggest it is either one of
+   manganese oxides or their mixture.
+   The amount of equivalent is just the same for thiosulfate, iodine and the precipitate.    1p
+   neq = Vs2 cS = 0.1000×2.5 = 0.25 mmol
+   Meq = 28.6 mg / 0.25 mmol = 114.4 g/mol. This is the so called molar mass of the          1p
+   equivalent of the precipitate.
+
+  Let us consider possible cases.
+        If MnO2 was formed ( scheme: 2MnO4– + 3Sn(II)  2MnO2 + 3Sn(IV),
+  MnO2 + 4H++2I–  I2 + Mn2+ +2H2O, I2 + 2S2O32– 2I– + S4O62–), the molar mass
+  of    its    equivalent     in    the    reaction    with    iodide    would    be:
+  86.94 / 2 = 43.47 g/mol.                                                                   1p
+        If Mn2O3 was formed (Mn2O3 + 2I– +6H+ I2 + 2Mn2+ +3H2O), the molar
+  mass of its equivalent in the reaction with iodide would be: 157.88/4 = 78.9 g/mol.        1p
+        In the experiment, the molar mass of the equivalent is even higher, thus
+  manganese compounds, not oxidizing iodide, can be present in the precipitate (i.e.
+  manganese (II). The only possible variant is manganese(II, III) oxide (Mn3O4 + 2I–
+  +8H+ I2 + 3Mn2+ + 4H2O). The molar mass of the latter: 228.9/2 = 114.4 g/mol.             2p
+
+   Reaction:
+   6MnO4– + 13Sn(OH)42– + 16H2O = 2Mn3O4 + 13Sn(OH)62– + 6OH–                               1p
+
+                                                                            Total for 5a     7p
+
+
+        b) Calculate the mass of tin in the sample (in mg) referred to the metal.
+  Tin amount equals 13/2 of that of Mn3O4, or
+  nSn =28.6 / 228.9  13/2 = 0.812 mmol                                                     1p
+  mSn = 96.4 mg.
+
+
+
+
+                                              31

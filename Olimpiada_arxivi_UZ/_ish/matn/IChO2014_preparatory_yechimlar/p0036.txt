@@ -1,0 +1,52 @@
+         46th International Chemistry Olympiad                    Preparatory Problem
+              Hanoi, Vietnam – 2014                               Solutions
+
+Problem 13. Kinetics of the decomposition of hydrogen peroxide
+
+1. Chemical reaction: 2 H2O2                    2 H2O + O2
+The reaction rate is proportional to the volume of oxygen gas released in a unit of
+time.
+In experiments #1, #2, and #3 when the volume of H2O2 solution doubles while
+keeping the same volume of KI solution, the reaction rate also doubles. Therefore,
+the rate is directly proportional to the concentration of H2O2. Hence, the reaction is
+the first-order with the respect to H2O2.
+Similarly, from experiments #2, #4, and #5 the rate is directly proportional to the
+concentration of I-. Hence, the reaction is the first-order with the respect to I−.
+
+
+2. Chemical reaction: 2 H2O2                   2 H2O + O2
+The rate law: v = kCH O CI
+                         2   2
+                                 −
+
+
+
+3. In the experiment #4, the solution of H2O2 is diluted three times; therefore, the
+concentration of H2O2 was reduced three times.
+        C0 = 10 g H2O2/ 1 L = 10/34 = 0.294 M.
+Because the reaction proceeds slowly, the reaction rate (or the rate of releasing
+oxygen gas) is considered to be unchanged after of short period of time (4 min).
+The volume of oxygen released after 4 min is equal to 4.25 × 4 = 17 (mL O2).
+               PV (1)(17 × 10−3 )
+Hence, nO =      =                = 0.695 × 10− 3 (mol)
+           2
+               RT (0.082)(298)
+
+At the beginning, n H O = (0.294)(0.15) = 44.1×10-3 (mol)
+                         2   2
+
+
+
+After 4 min, n H O = 44.1×10-3 – 2(0.695×10-3) = 42.71×10-3 (mol)
+                 2   2
+
+
+
+                                             0.04271
+Therefore, after 4 min C H O =                       = 0.285 M.
+                                     2   2
+                                               0.15
+4. The overall reaction: 2 H2O2                  2 H2O + O2        (*)
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                    127

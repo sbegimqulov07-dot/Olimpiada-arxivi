@@ -1,0 +1,60 @@
+Problem 21: Br2 + CH4 reaction mechanism
+The reaction of bromine with methane is represented by the following chemical
+equation:
+                               Br2 + CH4 → CH3Br + HBr
+The proposed mechanism for this reaction is as follows:
+           Br2 + M         k1
+                         →       2Br + M                    (1) initiation
+           Br + CH4 →    k2
+                                   CH3 + HBr                  (2) propagation
+           Br2 + CH3 →   k3
+                                   CH3Br + Br                 (3) propagation
+           HBr + CH3 →   k4
+                                   CH4 + Br                   (4) propagation
+           2Br + M         k5
+                         →       Br2                        (5) termination
+M stands for some molecular species. k3 and k4 are of the same order of magnitude.
+1. In the proposed mechanism of this reaction some very unstable species are
+involved, such as the radicals CH3 and Br. These very active species react as soon as
+they are formed, so their concentrations are very small compared to the other species.
+Shortly after the beginning of the reaction their concentrations remain approximately
+              d[CH 3 ]             d[Br ]
+constant, so:          = 0 and            = 0 . This is called the “steady state” condition or
+                 dt                   dt
+approximation for the CH3 and Br radicals. Find the expression for the rate of
+formation of CH3Br as a function of the concentration of the stable species that are
+involved in the reaction and the reaction rate constants, k1, k2, k3, k4, and k5.
+2. The rate law you found may be simplified when we consider the reaction progress.
+The three expressions below refer to the form of the rate law at the start, the steady
+state condition of the CH3 and Br radicals and near the end of the reaction:
+                              k 1 / 2 k [Br ] [CH 4 ]
+                                                1/ 2
+
+                         v = 1 1/ 2 2 ⋅ 2
+                               k5          k 4 [HBr ]                   (I)
+                                                      +1
+                                           k 3 [Br2 ]
+                                 k 11 / 2 k 2
+                                              ⋅ [Br2 ] [CH 4 ]
+                                                      1/ 2
+                          v' =         1/ 2                          (II)
+                                  k5
+                           k 11 / 2 k 2 k 3 [Br2 ] [CH 4 ]
+                                                   3/ 2
+
+                     v = 1/ 2
+                         ''
+                                           ⋅
+                            k5 k4                [HBr ]    (III)
+Enter a numeral (I, II, III) next to each stage of the reaction to indicate which
+expression corresponds to which stage.
+                     Start of the reaction
+                     Steady state condition
+               Near the end of the reaction
+3. State the assumptions you need to make at each stage in order to simplify the rate
+law.
+
+
+
+
+                                                 13

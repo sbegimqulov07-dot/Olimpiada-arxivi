@@ -1,0 +1,38 @@
+                   SECTION I. ANALYTICAL CHEMISTRY
+Problem 1
+      Young chemistry fan Vasya weighed out 1.5 g of iron drawing pins HO              O
+                                                                                       OH
+and heated them in a 100 mL portion of citric acid (H3Cit, see the scheme)                      OH
+
+                                                                                            O
+solution. As soon as rust disappeared from the surface of the pins (but before    HO    O
+
+the dissolution of iron started), he poured the liquid away and repeated heating with a fresh
+portion of citric acid solution. When the reaction finished, he filtered the solution (the
+weight of non-dissolved pins was 0.1 g) and evaporated it to dryness. Then Vasya placed
+the remaining dry salt (a neutral citrate monohydrate) into a weighed tube, sealed it with
+glass wool and ignited it in a ventilated room to prevent intoxication with the evolving gas.
+The solid product (its total weight was 1.0 g) was attracted by a magnet. When Vasya
+poured out the substance from the tube, he observed beautiful sparks appearing due to its
+spontaneous burning in air. Some soot was left on the tube walls after the experiment.
+1.    Write down the reactions of the dissolution of pins and rust (Fe(OH)3), the simplest
+equation of citrate decomposition and the reaction of product combustion. Calculate the
+weight of the dissolved rust.
+2.    a)    Calculate the minimal amount of sulfuric acid that should be diluted with water
+to yield 100 mL of solution that could completely dissolve 0.4 g of rust.
+      b)    Estimate whether Vasya could completely dissolve such portion of rust using the
+same volume of lemon juice (67 g/L of citric acid). To do that, calculate the concentration of
+free Fe3+ in such a system.
+3.    Find the ratio of the dissolution rates in lemon juice and in 0.005 М sulfuric acid for
+а) rust and b) iron. In order to give the answer, you should calculate pH of the acid, write
+the reaction schemes and equations for their rates.
+      Solubility product of Fe(OH)3: Ks = [Fe3+][OH–]3 = 4∙10–38. Acidity constants:
+Kа(H3Cit) 8.4∙10–4, 1.7∙10–5, 4∙10–7, Kа(СH3COOH) 1.74∙10–5. Stability constant of iron
+citrate complex: b(FeCit) = [FeCit] / [Fe3+][Cit3–] = 1011.2. Molar fraction of citrate ion
+a = [Cit3–] / cCit at different pH:
+               рН           1.0          1.4           1.8         2.2        2.6
+             a(Cit3–)    5.6∙10–12    8.9∙10–11      1.4∙10–9   2.01∙10–8   2.7∙10–7
+                     рН            3.0         3.4           3.8         4.2
+                   a(Cit3–)     3.08∙10–6   2.83∙10–5     2.09∙10–4   1.27∙10–3
+
+                                               -1-

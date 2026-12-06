@@ -1,0 +1,39 @@
+synthetic route of which is shown below, draw the structures of 1 and 2. Known that 2 contains two
+five-membered cycles.
+
+
+
+
+22-2 To investigate the exact reaction site,PE is represented as                      , and the light
+alkane added is represented as                          (assume m1 > m2 >> n1 > n2 > 0) ,then the
+process can be simplified as follow (the symbol ‘>>’ means ‘far more than’):
+
+
+
+
+Assuming that in the first step, there are 3 different kinds of A, the dehydrogenation product of PE
+(the possible dehydrogenation site:                        ). Similarly, there are 4 different kind of B,
+the dehydrogenation product of light alkane (regardless of geometric isomerism, assuming that n1 and
+n2 are too small for being regarded as polymers).
+
+After one cycle of reactions, there are at most ______ possible kinds of polymers in mixture C.
+
+22-3 In question 1.2, if in the real reaction m1 = 40 and m2 = 38 (also with 3 possible dehydrogenation
+site), the light alkane added is n-hexane (CH3-CH2-CH2-CH2-CH2-CH3), and the hexane may
+dehydrogenate anywhere to form C=C double bond, then after one cycle of reactions, there are at
+most ______ possible kinds of polymers in mixture D.
+
+22-4 Actually most of the polymer materials contain side chain or heteroatoms, which are not that
+‘stubborn’ as PE and more suitable for other degradation methods. Choose the polymer material from
+below that is the most suitable for degradation by alkene metathesis.
+
+    (a) Polypropylene      (b) Phenolic Resin    (c) Polyamide     (d) Polyurethane
+
+22-5 The early polymer degradation mainly relies on thermolysis. At certain temperature, firstly the
+C-C bond in the polymer main chain breaks into free radicals, and then comes to other reactions.
+Think about why thermolysis of PMMA (polymethyl methacrylate) mainly produces monomers
+(MMA, methyl methacrylate), while thermolysis of PE produces only 1% of monomer and a lot of
+fragments with large molecular weight? According to the following polymer structure, choose the
+most appropriate reason.
+
+   54th IChO – Preparatory Problems                                                                62

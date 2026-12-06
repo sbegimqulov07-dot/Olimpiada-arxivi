@@ -1,0 +1,48 @@
+50th International Mendeleev Olympiad, 2016                                                                     Moscow
+2nd theoretical tour                                                                                           Solutions
+                            s = å li × ci = l Li + × c Li + + lCl- × cCl- + lOH - × cOH - =
+                                    c LiOH × V         c ×V             c LiOH × (V - Veq )
+                       = l Li + ×              + lCl- × HA HA + lOH - ×                     =
+                                    VHA + V            VHA + V               VHA + V
+                                    0.500 × 10 3 × 6 × 10 -6              - 3 0.0275 × 10 × 50 × 10
+                                                                                         3          -6
+                 = 3.86 × 10 -3 ×                            + 7 .63 × 10    ×                         +
+                                       (50 + 6) × 10 -6                           (50 + 6) × 10 - 6
+                                         0.500 × 10 3 × (6 - 2.75) × 10 -6
+                                            -3
+                          + 19.98 × 10 ×                                   = 0.974 S/m
+                                                 (50 + 6) × 10 - 6
+The concentration is given in mol/m3, volume in m3 and molar conductivity in S·m2/mol
+(2.5 points).
+5. Instead of drawing the graph σ = f(V) we can calculate ∆σ/∆V:
+      σ      0.600     0.489         0.377       0.267   0.233      0.278      0.324      0.489      0.655     0.985
+  ∆σ/∆V       0.111     0.112        0.110       0.034   –0.045     –0.046     –0.165     –0.166     –0.165    –0.164
+   V, mL        0         1             2          3        4          5          6           7            8    10
+
+We observe that the curve consists of 3 linear segments. First segment finishes between 3
+and 4 mL (if the equivalence point would be exactly at 3 or 4 mL, we would not have the
+intermediate value ∆σ/∆V = –0.034). The second segment finishes and the third one starts at
+6.0 mL.
+The first segment corresponds to the titration of strong acid (HCl), and at that time the
+dissociation of weak acid can be neglected. The second segment corresponds to the titration
+of the weak acid. The equivalence point Veq = 6.0 mL is related to the titration end-point. As
+the curve has only two inflection points and the first one corresponds to HCl, thus, only one
+proton of the weak acid is titrated (1 point).
+It is interesting to notice that one of the advantages of the conductometry titration,
+compared to other titration methods, is the possibility to calculate the concentration of a
+strong and a weak acid from one titration. This method also permits titrating very weak
+acids.
+6. Let us calculate the concentrations of both acids. The first equivalence point is between 3
+and 4 mL. To find the precise value for this point, we have to find the equation of two lines,
+and their intersection will give us this equivalence volume. For the first line: y = kx + b, k =
+∆σ/∆V=-0.111, and y = b = 0.600 when х = 0. Thus, the equation of line is y = –0.111x +
+0.600. We can find the equation of the second line using values for V = 4 mL and 5 mL: k =
+0.0455, thus, 0,233 = 0,0455 × 4 + b Þ b = 0,051 . The equation of the second line is: y =
+0.0455x + 0.051. If we set equal the equations of both lines, we will obtain x which
+corresponds to the first equivalence point: –0.111x + 0.600 = 0.0455х + 0.051, thus х = 3.50
+mL (1 point).
+So the volume of the alkali solution used for the titration of the strong acid is V1 = 3.5 mL,
+then the volume used for the titration of the weak acid is V2 = 6.0 – 3.5 = 2.5 mL (1 point).
+The concentrations of acids are:
+
+                                                           -2-

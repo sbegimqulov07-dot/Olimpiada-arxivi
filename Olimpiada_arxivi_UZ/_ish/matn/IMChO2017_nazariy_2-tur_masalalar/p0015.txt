@@ -1,0 +1,47 @@
+51th International Mendeleev Olympiad, 2017                                                                                          Astana
+2nd theoretical tour                                                                                                               Problems
+Problem 2
+      Vasya’s hobby is keeping an aquarium (рН 7.2, dissolved oxygen concentration 3.12·10-4 M).
+He read in a book that his aquatic plants demand some soluble form of iron and its optimal
+concentration is c(Fe) = 2 µM.
+      For reference: solubility product of Fe(OH)3 Ks = [Fe3+][OH–]3 = 4∙10–38; at рН 7.2 the molar
+fraction of complex-forming ion of EDTA (Y4-) equals 8∙10–4; equilibrium constant of the reaction
+Fe2+ + ¼O2 + ½H2O = Fe3+ + OH– in aqueous solution is K = 105; the parameters of the complexes
+formed by iron ions are as follows:
+ Complex              Fe2+Y                         Fe3+Y               Fe(OH)2+                     Fe(OH)2+                Fe(OH)3
+                                  2-                        -                        2+                         +
+ Stability             [FeY ]                        [FeY ]                  [FeOH        ]           [Fe(OH) 2 ]              [Fe(OH) 3 ]
+               bII=                         bIII=                    β1 =                     β2 =                    β3 =
+ constant             [Fe   2+
+                                 ][Y ] 4-             3+
+                                                    [Fe ][Y ]   4-             3+
+                                                                            [Fe ][OH ]    -             3+
+                                                                                                     [Fe ][OH ] - 2          [Fe 3+ ][OH - ]3
+ Constant
+  value
+                       1014                         1025                     1012                      1022                     1030
+1.    а)         Calculate the fraction α of free Fe3+ cation in the solution at this рН.
+b)    Which process limits iron concentration in the solution at this pH?
+c)    Can one provide the required concentration of dissolved iron by adding, for example, iron(III)
+sulfate as fertilizer? Calculate the maximal total concertation of dissolved iron c(Fe) in the
+aquarium.
+2.    Vasya was told that the plants consume iron more efficiently if its oxidation state is +2.
+a)    Which processes will start after the addition of iron(II) sulfate into this aquarium? Write the
+total reaction equation.
+b)    What percentage of dissolved iron will be present in the 2+ form, if 2 μM of iron(II) sulfate
+have been added at pH 7.2 and the equilibrium is reached?
+3.    There is a popular advice to increase the solubility of iron and its stability as iron(II) by
+adding iron as a chelate that can be prepared by mixing iron sulfate and EDTA.
+а)    Calculate the molar fraction of free Fe3+ α(Fe3+) in the solution at this pH, if Vasya added
+simultaneously the iron salt (2 µM) and a 1.5-fold molar excess of EDTA. What is the dominating
+form of iron(III) under these conditions? Calculate its molar fraction.
+b)    Will iron(III) precipitate, if Vasya has added 2 µM of Fe3+ along with a 1.5-fold molar excess
+of EDTA? Confirm your answer by calculation.
+c)    Estimate which percent of dissolved iron is present as iron(II), if iron(II) is added
+simultaneously with a 1.5-molar excess of EDTA. Is it possible to preserve some noticeable amount
+of iron(II)?
+
+
+
+
+                                                                      - 15 -

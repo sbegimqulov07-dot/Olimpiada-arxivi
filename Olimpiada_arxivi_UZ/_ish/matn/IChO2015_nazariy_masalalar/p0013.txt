@@ -1,0 +1,40 @@
+               47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.    ABC-1
+
+                             k (3a )
+        (a )     αA + β In       →R
+                     k (3b)
+        (b)      R      → P2               (3)
+                         k (3c )
+        (c )     R + Ас      → P1
+
+
+α and β are stoichiometric coefficients. Other stoichiometric coefficients and reaction order with
+respect to all reactants in all three reactions are unity.
+
+                                                                                     ∆n Ас
+In the Shilov’s experiments the ratio of the consumed amounts of Аc and In, I =            increased up
+                                                                                     ∆n In
+to the constant value with the increasing initial concentration [Ac]0 at [In]0 = const.
+
+1.1. What was this limiting constant value of I at [Ac]0 → ∞, [In]0 = const?
+
+
+Brief explanation
+
+
+
+
+       I∞ =
+
+
+
+1.2. Derive an expression for I using the steady-state approximation if necessary. Plot the graph of
+I vs [In]0 at [Ac]0 = const. Assume that In was completely consumed and Аc was in excess..
+
+
+Calculations
+
+
+
+
+                                                     13

@@ -1,0 +1,53 @@
+40th International Chemistry Olympiad                                Preparatory Problems
+
+     The concentrations of the stock solution are five times greater.
+     c(Cu) = 0.3709 mol/dm3       c(Ni) = 0.1338 mol/dm3
+     For the total volume of the stock solution (100.0 cm3):
+     n(Cu) = 0.03709 mol          n(Ni) = 0.01338 mol
+     This composition is in agreement with the titration results.
+
+i)   The expected absorbance value at 720 nm:
+     A (720 nm) = (ε(720 nm,Cu)·c(Cu) + ε(720 nm,Ni)·c(Ni))·1.000 cm = 0.7404
+     This is in agreement with the measured value.
+
+j)   The expected absorbance value at 260 nm:
+     A (260 nm) = (ε(260 nm,Cu)·c(Cu) + ε(260 nm,Ni)·c(Ni))·1.000 cm = 0.5093
+     This does not agree with experimental observations.
+
+k)   The spectrophotometer reading of 6.000 means that practically no light goes through
+     the sample. This is unchanged in a shorter cell.
+     The molar absorbances of Cu2+ and Ni2+ were measured using CuCl2 and NiCl2
+     solutions. Nitric acid was used to dissolve the coin, so the concentration of the nitrate
+     ion is high in the stock solution. The observations can be explained if the nitrate ion
+     absorbed at 260 nm. This can be confirmed by recording the UV-VIS spectrum of a
+     sample of dilute nitric acid.
+
+
+Problem 11
+a)   The electrode gives a Nernstian response with a slope of 59.1 mV/decade at all three
+     pH values used for the calibration. The electrode potential in millivolts is:
+     E = E ° − 59.1⋅ lg[CN− ]
+     The equilibrium concentration of CN– can be given as a function of the analytical
+     concentration and pH:
+                [CN− ]total
+     [CN− ] =
+                    [H+ ]
+                 1+
+                     Ka
+     Applying these two equations for a pair of points with identical analytical
+     concentration of cyanide gives:
+                                                   E pH 1 − E pH 2
+            [H+ ]pH1 − X [H+ ]pH2
+     Ka =                           where   X = 10 59.1 mV
+                    X −1
+
+     Applying this equation for pH1 = 12 and pH2 = 7.5 gives (at all three NaCN
+     concentrations EpH1 – EpH2 = –101.6 mV):
+     Ka = 6.15·10–10
+
+b)   4 Fe2+ + O2 + 10 H2O → 4 Fe(OH)3 + 8 H+
+
+c)   Fe2+ + 6 CN– → [Fe(CN)6]4–
+
+
+Budapest, Hungary, 12-21 July 2008                                                    63

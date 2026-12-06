@@ -1,0 +1,66 @@
+                                                                                     Q5-3
+Theory
+
+
+                                             NLD-1 T-5 Q-3
+                                                                                          English (Official)
+
+
+
+                                                             kS+1
+                                        O2 (g) + 2 Site −
+                                                        ↽−− 2 O-Site
+                                                         −⇀                                             (S1)
+                                                             kS−1
+
+
+
+
+                                   𝑟S+1 = 𝑘S+1 [O2 ] 𝜃𝑣2                         2
+                                                                    𝑟S−1 = 𝑘S−1 𝜃O
+
+
+
+                                                             kS+2
+                                        NO (g) + Site −
+                                                      ↽−− NO-Site
+                                                       −⇀                                               (S2)
+                                                             kS−2
+
+
+
+
+                                   𝑟S+2 = 𝑘S+2 [NO]𝜃𝑣           𝑟S−2 = 𝑘s−2 𝜃NO
+
+
+
+                                                             kS+3
+                                      NO (g) + O-Site −−→ NO2 -Site                                     (S3)
+
+
+
+                                          𝑟S+3 = 𝑘S+3 [NO]𝜃O
+
+
+
+                                                     kS+4
+                                       NO2 -Site −
+                                                 ↽−− NO2 (g) + Site
+                                                  −⇀                                                    (S4)
+                                                     kS−4
+
+
+
+
+                                  𝑟S+4 = 𝑘S+4 𝜃NO2          𝑟S−4 = 𝑘S−4 [NO2 ] 𝜃𝑣
+
+
+Assume that the adsorptions of NO, NO2 and O (from the dissociation of O2 ) cannot proceed beyond a
+monolayer coverage, and these species are adsorbed by the same kind of surface sites. Their fractional
+coverages (𝜃, defined as the ratio of the number of adsorption sites occupied to the number of total ad-
+sorption sites) are denoted as 𝜃NO , 𝜃NO2 and 𝜃O , respectively. Thus, the fraction of unoccupied adsorption
+sites (𝜃v ) is 𝜃v = 1 − 𝜃NO − 𝜃NO2 − 𝜃O . Assume that all the adsorption and desorption processes are much
+faster than reaction (S3).
+
+    5.8     Deduce the expression for 𝜃v as a function of [NO], [O2 ], [NO2 ] and the rate        6.0 pt
+            constants involved in reactions (S1)−(S4).

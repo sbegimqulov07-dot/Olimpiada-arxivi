@@ -1,0 +1,27 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+     Note: Reaction conditions were chosen deliberately in this range with increased sensitivity
+     to the acid concentration. Above 0.50 M H2SO4, the expected value of a ≈ 0.5 would be
+     obtained.
+P5.4 Based on (2) and (3), we can calculate the rate constant in the following way:
+                                            v2                     v2
+                                k=                      ≈
+                                      4D[BrO–3 ]�H+ �       4D[BrO–3 ][H2 SO4 ]
+
+     Converting the values of v to cm s–1 and evaluating the formula above, we find:
+                              Set #1             Set #2               Set #3            Set #4
+             −2      −1        8.02               4.67                 9.02              6.48
+       v / 10     cm s
+       k / M−2 s−1             16.1               7.78                 15.6              15.0
+
+     The values of k found from concentration sets #1, #3 and #4 are in relatively good
+     agreement with the reference value of 20 M−2 s−1. The value from concentration set #2 is
+     considerably smaller and confirms a different mode in the kinetics of the reaction under
+     these conditions.
+
+
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                        www.50icho.eu            12

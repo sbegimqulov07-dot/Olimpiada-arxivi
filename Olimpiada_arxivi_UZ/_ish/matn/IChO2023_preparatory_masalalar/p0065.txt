@@ -1,0 +1,56 @@
+                                                                           Q17-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+A Cheaper Storage Battery
+Currently, Mg-ion batteries are gaining attention as potentially less toxic and more economical alterna-
+tives to Li-ion batteries. In Mg-ion batteries, Mg foil can be used as an anode in combination with the
+Chevrel phase (Mo6 S8 ) cathode. The half-reactions at the anode and cathode side of the battery are as
+follows:
+
+                                                        2+
+                                            Mg ↔ Mg          + 2𝑒−                                      (1)
+
+
+                                                 2+
+                                   Mo6 𝑆8 + 2Mg       + 4𝑒− ↔ Mg2 Mo6 𝑆8                                (2)
+
+    17.1    Write the total reaction equation of the battery and calculate its standard electromotive
+            force (voltage) of the battery and the value of the standard Gibbs energy of the reaction.
+            The standard reduction potentials of the cathode and the anode half-reactions are -1.3 V
+            and -2.4 V, respectively.
+
+Powerwall is a home battery designed to store energy so you can use it any time you want. Assume you
+would like to replace your powerwall Li-ion battery in your basement with a commercial Mg-ion battery,
+that can store the same amount of energy. Assume that:
+  1. The specific energy density of the powerwall Li-ion battery is 200 Wh⋅kg−1 .
+  2. The mass of the Mg foil and Mo6 S8 combined is 50% of the total mass of the battery.
+  3. The Mg foil and Mo6 S8 are present in the appropriate stoichiometric amounts according to the total
+     reaction equation of the battery.
+The specific energy density of the battery (in Wh⋅kg−1 ) is the amount of energy (in Wh) that a battery can
+deliver during its discharge over the total mass of the battery (in kg).
+
+    17.2    Calculate how much heavier the commercial Mg-ion battery would be compared to a
+            Li-ion battery.
+
+Assume that the Mg-ion battery is composed of a Mg anode based on a 10 µm-thin Mg foil and the
+Chevrel cathode consists of 2.5 g of Mo6 S8 . Both electrodes have a surface area of 100 cm2 .
+
+    17.3    Calculate the thickness of the Mg foil after the complete discharge of the battery. The
+            density of magnesium is 𝜌(Mg) = 1.738 g ⋅ cm−3 .
+
+
+    17.4    The specific capacity is the amount of charge of the electrons that a material can ac-
+            cept/release per given mass of the material. Calculate the gravimetric specific capacity
+            (in mAh⋅g−1 ) of Mo6 S8 and Mg in accordance with the given half-reactions.
+
+
+Assume that there is a commercial Mg-ion battery with a total capacity of 500 mAh.
+
+    17.5    Calculate the total mass of this battery assuming that:
+              1. The battery was assembled with 10 wt.% of excess of Mg foil over the amount needed
+                 to charge-balance Mo6 S8 cathode and
+              2. The mass of the Mg foil and Mo6 S8 is 50% of the total mass of the battery.

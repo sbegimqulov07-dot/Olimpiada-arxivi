@@ -1,0 +1,49 @@
+                           THE FIFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Sofia 1973, Bulgaria
+
+
+
+
+THE FIFTH
+INTERNATIONAL CHEMISTRY OLYMPIAD
+
+SOFIA 1973
+BULGARIA
+_______________________________________________________________________
+
+
+THEORETICAL PROBLEMS
+
+
+PROBLEM 1
+      In nitrating a hydroxy derivative of benzene a compound is formed which contains 49.0
+% by mass of oxygen. A charge of 4350 C is required for a total electroreduction of 0.458 g
+of the compound, efficiency being 80 %.
+
+
+Problem:
+1. Determine the stoichiometric as well as structural formulas of the compound if the
+     product of the electrochemical reduction is an aromatic hydroxy amino derivative.
+                                            -1
+     F (Faraday's charge) = 96 500 C mol
+
+
+
+
+SOLUTION
+a)    Formula of the compound: C6HxOyNz
+      The compound is a hydroxy nitroderivative of benzene:
+      C6H6-(y-2z)-z(OH)y-2z(NO2)z
+b)    Equation of the reduction:
+      R-NO2 + 6 H → R-NH2 + 2 H2O
+      Combining mass of the compound:
+            Mr (compound)
+      E =                                                                     (1)
+                  6z
+      An amount of charge which is required for the electrochemical reduction:
+      Q = 4350 C × 0.8 = 3480 C
+      Combining mass of the compound:
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              49
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

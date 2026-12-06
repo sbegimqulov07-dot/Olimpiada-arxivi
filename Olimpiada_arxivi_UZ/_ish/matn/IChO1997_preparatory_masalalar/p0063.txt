@@ -1,0 +1,51 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 4
+       The respective half-reactions and corresponding reduction potentials are:
+
+          Ni2 + + 2 e → Ni                              E oNi2 + / Ni = − 0. 257 V
+          Cu2 + + 2 e → Cu                              E oCu2 + / Cu = 0.342 V
+
+
+          Thus the above cell may be represented by the following scheme:
+
+          Ni | Ni2 + ( c Ni2 + ) || (c Cu2 + ) Cu 2 + | Cu where || represents the salt bridge.
+
+
+          The standard potential of the cells is E o = 0.599 V .
+
+
+          The cell potential, E, prior to addition of CuCl2 is expressed by the Nernst equation:
+
+                       R T c Ni2 +
+          E = Eo −        ln
+                       2F    cCu2 +
+
+
+          After the CuCl2 addition, the new potential of the cell, E' , is expressed by the following
+          formula:
+
+                       R T c Ni2 +
+          E' = Eo −       ln '
+                       2F   cCu 2+
+
+
+          where c'Cu 2+ is the new concentration of Cu2 + . The potential increase, ∆ E = E' − E ,
+          associated with the CuCl2 addition may be determined on the basis of the above
+          relations:
+
+                            R T c'Cu2 +
+          ∆E = E ' − E =       ln
+                            2F    cCu2 +
+
+
+          Thus, it is not necessary to know the Ni2 + concentration in order to relate the change of
+          the cell potential with the addition of CuCl2 .
+
+
+          The above relation allows one to determine the new concentration of Cu2 + :
+
+
+
+
+   Montréal Canada, July 1997                                                                           41

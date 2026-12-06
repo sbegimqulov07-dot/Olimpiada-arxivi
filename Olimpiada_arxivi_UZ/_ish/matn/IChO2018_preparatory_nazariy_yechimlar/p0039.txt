@@ -1,0 +1,38 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+Sand
+18.13 The situation corresponds to the theoretical maximum possible space filling by spheres
+                                                                                 𝜋
+      known as “close-packing of equal spheres”. The limiting fraction is          = 0.7405,
+                                                                                      3√2
+       i.e. 74.05 %. There are many ways to derive this ratio. The derivation from a face centered
+       cubic (fcc) elementary cell is shown.
+
+
+
+
+       The lattice constant 𝑎 is 2 × 𝑟 × √2 . Then the volume of the elementary cell is:
+
+       𝑉cell = 𝑎3 = 16√2 × 𝑟 3
+       The number of spheres belonging to the elementary cell is:
+               1                            1
+       𝑛 =8×     (spheres in vertices) + 6 × (speheres in the centers of faces) = 4
+               8                            2
+       Thus the fraction volume occupied by the spheres is:
+                4        16
+       𝑉 =4×      𝜋𝑟 3 =    𝜋𝑟 3
+                3        3
+             4
+               𝜋𝑟 3 )
+            (4 ×         𝜋
+       𝑓=    3        =     = 0.7405, i. e. 74.05%
+          16√2 × 𝑟 3    3√2
+
+18.14 The free volume: Vfree = 3 927 × (1 − 0.7405) = 1 019 cm3
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu          38

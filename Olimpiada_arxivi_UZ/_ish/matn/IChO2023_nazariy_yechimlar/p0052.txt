@@ -1,0 +1,78 @@
+                                                                               S7-4
+Theory - SOLUTIONS
+
+
+                                                                                        English (Official)
+
+
+
+  7.4   Propose a kinetic scheme for the Enzymatic System I consistent with equation            8pt
+        (3), showing all the intermediates and products. Indicate the reaction with a
+        rate constant 𝑘.
+
+        One-substrate enzymatic reaction:
+                                              𝑘1       𝑘3
+                                         E + S ⇄ ES → E + P
+                                              𝑘2
+
+
+        In the case of pre-equilibrium (𝑘3 ≪ 𝑘2 ), the equilibrium constant for the disso-
+        ciation of a substrate from a catalyst active site is: 𝐾 = 𝑘𝑘2 = [𝐸][𝑆]
+                                                                          [𝐸𝑆] . The initial
+                                                                      1
+
+        rate for this enzymatic reaction is 𝑣0 = 𝑘3 [𝐸𝑆] = 𝑘3 𝛼𝐸𝑆 [𝐸]0 , where 𝛼𝐸𝑆 = [𝐸𝑆]
+                                                                                     [𝐸] =
+                                                                                         0
+            [𝐸𝑆]
+        𝐾[𝐸𝑆]/[𝑆]+[𝐸𝑆]
+                           [𝑆]
+                      = 𝐾+[𝑆]  is a fraction of catalyst in the form of enzyme–substrate
+        complex ES. As the substrate concentration at the beginning of a reaction is
+        much higher than the enzyme concentration, it can be considered equal to the
+        initial concentration, thus 𝛼𝐸𝑆 = 𝐾+[𝑆][𝑆]0
+                                                    . This is how the initial rate equation
+                                                   0
+
+        takes the Michaelis–Menten form: 𝑣0 = 𝑘3 𝛼𝐸𝑆 [𝐸]0 = 𝑘3𝐾+[𝑆]
+                                                                [𝐸]0 [𝑆]0   𝑣𝑚𝑎𝑥 [𝑆]0
+                                                                          = 𝐾         with
+                                                                      0       𝑀 +[𝑆]0
+        𝑣𝑚𝑎𝑥 = 𝑘3 [𝐸]0 and 𝐾𝑀 = 𝐾, which can be expected from the original expres-
+        sion 𝐾𝑀 = 𝑘2𝑘+𝑘3 with the pre-equilibrium condition 𝑘3 ≪ 𝑘2 .
+                          1
+
+        Based on this analogy, the expression from the question 𝑣0 = (𝐾+[𝐴]
+                                                                       𝑘[𝐸]0 [𝐴]0 [𝐵]0
+                                                                                         lets
+                                                                            0 )(𝐾+[𝐵]0 )
+        assuming that 𝑘 corresponds to the rate constant for the step of formation of
+        the products from that form of the enzyme, with a fraction 𝛼 = (𝐾+[𝐴]
+                                                                            [𝐴]0 [𝐵]0
+                                                                                )(𝐾+[𝐵] ) =
+                                                                                 0      0
+
+        𝐾 2 +𝐾[𝐴]0 +𝐾[𝐵]0 +[𝐴]0 [𝐵]0 .
+                              This expression corresponds to the case when four en-
+                 [𝐴]0 [𝐵]0
+
+        zyme forms are present: free enzyme E and enzyme bound to one or two sub-
+        strates EA, EB, and EAB. This mole fraction corresponds to EAB, meaning that
+        the products are formed from this form, e.g., 𝛼 = [𝐸𝐴𝐵]
+                                                           [𝐸]0 .
+        The mechanism is a random sequential reaction:
+
+
+
+
+        Case 1. Equilibria between E, EAB, EA, EB; product formation reaction is shown:
+        8pt. –2pt if PA and PB are formed not from EAB, but from EA and EB. –0.5pt
+        each if 𝑘/E/PA /PB are missing in the products formation reaction.
+        Case 2. Equilibria between E, EAB and EA or EB; product formation reaction
+        from EAB is shown: 4pt. –0.5pt each if 𝑘/E/PA /PB are missing in the products
+        formation reaction.
+        Case 3. Equilibrium between E and EAB; neither EA, nor EB are present; product
+        formation reaction from EAB is shown: 3pt. –0.5pt each if 𝑘/E/PA /PB are missing
+        in the products formation reaction.
+        Case 4. Equilibria between E, EAB, EA, EB; no product formation reaction: 2pt.
+        All other cases: 0pt.

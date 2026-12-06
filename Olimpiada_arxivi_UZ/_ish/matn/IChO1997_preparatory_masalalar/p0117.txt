@@ -1,0 +1,50 @@
+                    29th International Chemistry Olympiad Preparatory Problems
+
+  SOME SPECIFIC COMMENTS ON THE EXPERIMENTAL PROBLEMS
+
+
+PROBLEM 45 - EXPERIMENTAL
+  Determination of Lead Ions by Back Titration with EDTA
+
+  1)       The pH 10 buffer must be an ammonium buffer.
+  2)       Sufficient buffer must be added to ensure that the pH does not fall during the titration.
+
+
+
+
+  Sample Calculations:
+
+  i)       10.00 mL Mg2+ standard solution required 17.00 mL EDTA solution:
+
+  1.00 mg Mg 2+   10.00 mL Mg 2+   1000 mL EDTA       1 mole Mg2+      1 mole EDTA
+             2+
+                x                x              x           3     2+
+                                                                     x
+  1.00 mL Mg      17.00 mL EDTA      1 L EDTA     24.31 x 10 mg Mg     1 mole Mg2+
+       = 2.42 x 10-2 M EDTA
+
+
+
+  ii)      10.00 mL Pb2+ solution and 25.00 mL EDTA solution required 11.00 mL Mg2+ standard
+           solution:
+
+
+           moles EDTA = moles Mg2+ + moles Pb2+
+                            2.42 x 10-2 mol EDTA
+           25.00 mL EDTA x                       = 6.05 x 10-4 mol EDTA
+                                   1000 mL
+                               1.00 mg Mg2+          mol Mg 2+
+           11.00 mL Mg2+ x                   x                              = 4.52 x 10-4 mol Mg 2+
+                               1.00 mL Mg 2+   24.31 x 10 3 mg Mg2+
+
+
+           moles Pb2+ = moles EDTA - moles Mg2+ = 1.53 x 10-4 mol Pb2+
+
+            1.53 x 10-4 mol Pb 2+            -2   2+
+                                  = 1.53 x 10 M Pb
+             0.010 L Pb 2+ sol' n
+
+
+
+
+  Montréal Canada, July 1997                                                                           95

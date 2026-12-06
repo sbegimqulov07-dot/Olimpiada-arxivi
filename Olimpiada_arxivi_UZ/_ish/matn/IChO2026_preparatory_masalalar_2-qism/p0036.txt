@@ -1,0 +1,36 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 12. Photoacids
+
+Photoacids form a unique class of molecules that undergo a major change in their pKa values
+between their ground and excited states. The loss of a proton is facilitated by light excitation. This
+phenomenon is also called excited state proton transfer (ESPT).
+
+
+
+
+Once, Khoja Nasreddin, who was bored with his usual routine, decided to investigate 2-naphthol,
+a simple molecule that exhibits the ESPT phenomenon. He prepared five 2-naphthol solutions
+(each of 25 mL) in different pH media, using a 2.1 mM 2-naphthol solution (solution Z) and
+measured light absorbance (l = 1.0 cm) at 344 nm:
+
+     Solution          1                  2                3               4                 5
+                                     5 mL Z +          5 mL Z +       5 mL Z +           5 mL Z +
+                   5 mL Z +
+                                      20 mL              20 mL          20 mL              20 mL
+ Composition         20 mL
+                                      0.02 M          NH4Cl/NH3      NH4Cl/NH3          NH4Cl/NH3
+                  0.02 M HCl
+                                       NaOH           (3:1 buffer)   (2:1 buffer)       (1:1 buffer)
+ Absorbance          0.219               0.440           0.256           0.273             0.300
+
+1.   Find the final concentration (mol·L−1) of 2-naphthol in solutions 1–5.
+2.   Calculate the molar extinction coefficients, εArO⁻ and εArOH at this wavelength.
+                               [ArO− ]
+3.   Plot the graph pH vs log [ArOH]. Estimate the pKa of 2-naphthol if pKb(NH3) = 4.75.
+
+
+
+
+                                                 47

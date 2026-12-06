@@ -1,0 +1,69 @@
+Name:                                                                                   Code: XXX-
+           0.20
+
+
+           0.18
+
+
+           0.16
+
+
+           0.14
+
+
+           0.12
+                                                465 nm
+           0.10
+       A
+
+
+
+
+           0.08
+
+
+           0.06
+
+
+           0.04
+
+
+           0.02
+                                                         350 nm
+           0.00
+                  0    200    400   600   800   1000   1200       1400   1600   1800   2000   2200   2400
+                                                       time (s)
+
+
+
+h)    Write balanced chemical equations for the reactions that occur in the region where
+     the absorbance increases at 465 nm, and in the region where the absorbance
+     decreases at 465 nm.
+Increase:                    2 H4IO6 + 7 S2O62 + 2 H2O + 2 H+  14 HSO4 + I2                                2 pts
+
+                             I2 + S2O62 + 2 H2O  2 HSO4 + 2 I + 2 H+                               2 pts
+Decrease:
+
+Calculate the expected time for the maximum absorbance of the kinetic curve measured at
+465 nm.
+
+                        7     [H4IO6  ]0                      7  5.3  104 M
+              tmax                                                                         1900 s
+                        2 k [S2O6 2 ]0 [H ]0 2  2.56  10 5 M1s1  0.0519 M  0.728 M
+              5 pts
+
+
+
+
+tmax:
+Estimate the expected ratio of the slopes of the increasing and decreasing regions in the
+kinetic curve measured at 465 nm
+
+
+                  slope ratio: 1: –7 (it reflects the stoichiometry)
+                  3 pts
+
+
+Slope ratio:
+
+40th IChO Theoretical Problems, Official English version                                                               24

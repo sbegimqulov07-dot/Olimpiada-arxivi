@@ -1,0 +1,51 @@
+                                                                             Preparatory Problems
+
+Problem 12                 Chlorine electrochemistry
+   a) State the Nernst equation.
+
+   b) You are given the following set of standard electrode potentials and half cell
+      reactions for chlorine.
+
+   Alkaline                                E°/ V      Acidic                              E°/ V
+
+    ClO −4 + H 2O / ClO3− + 2OH −           0.37          ClO 4− + 2H + / ClO3− + H 2 O   1.20
+
+    ClO3− + H 2O / ClO 2− + 2OH −           0.30          ClO3− + 3H + / HClO 2 + H 2 O   1.19
+
+    ClO −2 + H 2O / ClO − + 2OH −           0.68          HClO 2 + 2H + / HOCl + H 2 O    1.67
+
+    ClO − + H 2 O / 12 Cl2 + 2OH −          0.42          HOCl + H + / 12 Cl2 + H 2 O     1.63
+
+    1
+    2
+        Cl 2 / Cl −                         1.36
+                                                          1
+                                                          2
+                                                              Cl 2 / Cl −                 1.36
+
+
+Calculate the following quantities
+
+                      i) The ionic product of water, Kw.
+
+                      ii) The equilibrium constants for the disproportionation reaction of
+                          chlorine to oxidation states +1 and –1 under both acidic and alkaline
+                          conditions.
+
+                      iii) The pKa value for HOCl.
+
+                      iv) The concentrations at pH 7.5 of HOCl and ClO– in a solution where
+                          the total concentration of hypochlorite (chlorate (I)) is
+                          0.20 mmol dm–3, and the electrode potential for the reduction of this
+                          system to chlorine at this pH with unit activity of chlorine. These
+                          conditions are typical of a swimming pool.
+
+
+Problem 13                 The solubility of CuBr
+The EMF of the cell
+
+                      Pt | H2 (g) (p =1.0 bar) | HBr (aq) (1.0×10−4 M) | CuBr | Cu
+
+
+
+                                                     15

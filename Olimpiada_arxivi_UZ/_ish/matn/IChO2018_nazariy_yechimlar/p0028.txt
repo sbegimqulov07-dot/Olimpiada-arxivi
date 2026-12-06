@@ -1,0 +1,61 @@
+                                                                               XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+Due to the toxicity, odour and its environmental impact, it is extremely unfavourable to produce
+ammonia in fuel cells.
+3.8   Write down the net reaction for the decomposition of hydrazine under basic conditions to
+      (i) ammonia and nitrogen and (ii) nitrogen and hydrogen and calculate the corresponding
+      equilibrium constants at T = 298.15 K.
+
+       Equations for hydrazine decomposition:
+
+                                           N2H4(aq) → N2(g) + 2 H2(g)
+                                         3 N2H4(aq) → 4 NH3(aq) + N2(g)
+       Calculations:
+                                                                 |z|FE°
+                                Δr G° = – RT ln K = – |z|FE° → K = exp ()
+                                                                   RT
+       Hydrazine decomposition to NH3 and N2 in a basic environment:
+
+                     E° = E°(N2 H4 ⁄NH3 ) + (– E°(N2 ⁄N2 H4 )) = (0.10 + 1.16) V = 1.26 V
+
+                               |z|FE°           4 × 96 485 C mol–1 × 1.26 V
+                     K = exp (        ) = exp (          –1   –1
+                                                                            ) = 1.6 × 1085
+                                 RT            8.314 J K mol × 298.15 K
+
+       K=
+
+       Hydrazine decomposition to H2 and N2 in a basic environment:
+
+                       E° = E°(H2 O⁄H2 ) + (– E°(N2 ⁄N2 H4 )) = (– 0.83 + 1.16) V = 0.33 V
+
+                                |z|FE°           4 × 96 485 C mol–1 × 0.33 V
+                    K = exp (          ) = exp (          –1   –1
+                                                                             ) = 2.1 × 1022
+                                  RT            8.314 J K mol × 298.15 K
+
+       K=
+       10 points in total
+       2 points for each correctly balanced reaction (4 points in subtotal)
+       4 points for the correct way of calculation of the equilibrium constant (2 points will be scored if the
+       correct formula for the related standard reaction Gibbs energy is given)
+       1 point for each numerically correct value of equilibrium constant (2 points in subtotal), no points will
+       be scored if a wrong value of z is used in the calculation
+
+
+Rechargeable lithium-based batteries are an alternative to fuel cells. Lithium-ion batteries
+commonly use graphite for one of the electrodes, in which lithium clusters intercalate in betwe en
+the graphite sheets. The other electrode is made of lithium cobalt oxide, which can reversibly
+absorb lithium ions moving from one electrode to the other during the charge and discharge
+processes. The half-reactions relevant for the system can be formally written as:
+
+                       (C)n + Li+ + e– → Li(C)n                           E° = – 3.05 V,
+                       CoO2 + Li+ + e– → LiCoO2                           E° = +0.19 V.
+3.9   Using the formalism given above, write down the overall chemical reaction occurring in the
+      battery during the discharge process. Give the oxidation states of the cobalt atom.
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                       27

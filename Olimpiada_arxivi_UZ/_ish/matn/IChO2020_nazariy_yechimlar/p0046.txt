@@ -1,0 +1,50 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                       Problems & Solutions
+
+
+
+To a crude approximation, the electrons in the C-2pz orbitals, which are perpendicular to the
+molecular plane, are assumed to move along the entire molecule, without interacting with each
+other. They are like independent particles confined in a molecule moving along the x-axis in
+one dimension. These characteristics of π-electrons make them eligible for being treated by the
+simplest model called the particle in one-dimensional box model.
+
+The wave function and the energies of the quantized levels for an electron moving in a one-
+dimensional box with infinite potential walls are given as follows:
+                 2    𝑛𝜋𝑥
+𝛹𝑛 (𝑥) = √ sin                                                                               Eq.1
+                 𝐿      𝐿
+where n is the quantum number, n=1,2,3,4,…. ∞, and L is the box length.
+        𝑛2 ℎ 2
+𝐸𝑛 =                                                                                         Eq.2
+        8𝑚𝑒 𝐿2
+
+
+In two dimension, within the framework of independent particle approximation, the
+wavefunction is expressed as a product of one-dimensional wavefunctions, and the energy is
+expressed as a sum of one-dimensional energies. The energy levels of the two dimensional
+rectangular box is given as follows:
+              𝑛 2     𝑛𝑦 2     ℎ2
+𝐸𝑛𝑥,𝑛𝑦 = [ 𝑥2 +          ]{ }                                                                Eq. 3
+              𝐿𝑥      𝐿 2 8𝑚
+                       𝑦         𝑒
+where nx, ny are the quantum numbers and they are positive integers. Lx, Ly are the dimensions
+of the box in the 2D model. They are positive numbers.
+
+5.1. Which two of the sentences given below are correct? Tick only one answer which includes
+correct sentences in your answer sheet.
+
+The β-carotene molecule is orange in color because
+
+i)     it absorbs in the visible region of the electromagnetic spectrum.
+ii)    HOMO →LUMO transition occurs by absorption of IR photon.
+iii)   the spacing between the 22nd and the 23rd energy levels is equal to the energy of the IR
+       photon at the orange wavelength.
+iv)    it absorbs green/blue light and it transmits red/yellow color.
+v)     it absorbs in the UV-Vis region since the molecule has no net dipole moment.
+
+
+
+Although it is highly unrealistic, let us assume that the conjugated segment of the molecule is
+linear and treated with the particle in a one-dimensional box model as shown in figure 2. In
+
+                                                                                                  44

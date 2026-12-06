@@ -1,0 +1,61 @@
+                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+       Because E°lower > E°upper, the upper reaction occurs spontaneously in the opposite direction.
+       Therefore, the discharge of the battery occurs when lithium leaves the graphite structure
+       and its ions intercalate in the cobalt oxide:
+
+                                       Li(C)n + CoIV O2 → LiCoIII O2 + (C)n
+       5 points in total
+       1 point for each oxidation state of cobalt atom
+       3 points for the overall reaction
+       No points will be scored for the reaction written in the opposite direction.
+
+
+3.10 Tick the boxes to get the correct statements which are valid for the discharge of the lithium-based
+     battery described in 3.9:
+
+                                     cathode               because lithium ions are reduced here.
+          Li(C)n electrode is
+                                    ✓ anode               ✓ because lithium atoms are oxidized here.
+
+                                    ✓ cathode             ✓ because cobalt ions are reduced here.
+         LiCoO2 electrode is
+                                      anode                 because cobalt ions are oxidized here.
+      2 points in total
+      1 point for each correct pair of boxes marked
+
+3.11 Assume that a C6 unit, a CoO2 unit and Li atom form the active battery mass required to transfer
+     one electron between the electrodes. Using the corresponding standard EMF, calculate the
+     theoretical specific reversible charge capacity (in mAh g−1) and the energy density (in kWh
+     kg−1) of such a model lithium ion battery related to the whole active battery mass.
+
+       Calculations:
+       The transfer of 1 mol of electrons requires at least the molar mass of the active ingredients
+       Mtotal = 169.94 g mol−1, meaning that the specific charge capacity is:
+
+                     F   96 485 C mol–1
+              cq,s =   =                = 567.76 C g–1 ≈ 567.76 A s g–1 ≈ 157.71 mAh g–1
+                     M   169.94 g mol–1
+
+       Charge capacity (cq,s ) =                        mAh g−1
+
+       Calculations:
+
+       Assuming the standard EMF (voltage) of the battery is:
+
+                     U = E°(Lix1 CoO2 /Lix2 CoO2 ) – E°(Li+ /Li0 ) = 0.19 + 3.05 V = 3.24 V,
+
+       the energy density of the battery can be calculated as:
+
+                 ρel = U × cq,s = 3.24 V × 567.76 C g–1 = 1 839.6 W s g–1 ≈ 0.511 kWh kg–1
+
+       Energy density (ρel )=                           kWh kg−1
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                 28

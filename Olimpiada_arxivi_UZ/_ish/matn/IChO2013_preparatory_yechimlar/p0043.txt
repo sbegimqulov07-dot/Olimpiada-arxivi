@@ -1,0 +1,33 @@
+                                                                                                   43
+9.     Anticodon has no influence on the CCA3’ terminus. Thus, the mutant tRNA will add
+tyrosine to the positions where serine was initially expected with respect to mRNA sequence.
+This may lead to improper folding of the protein and total or partial loss of its functional activity.
+
+10.    Glu is encoded by GAA and GAG, and His by CAU and CAC. Two substitutions (of the
+1st and 3rd residues) are needed to make this mutation true, which is quite improbable. Single
+residue mutations occur much more frequently, and Glu to Gln mutation can serve as an example
+(together with many other mutations of this type).
+
+
+
+
+Problem 23. Intriguing translation
+
+
+1.     If X is an acyclic dipeptide, A and B should be composed of 28 atoms in total (25+3 for
+H2O). In the case of an acyclic tripeptide similar calculations lead to 31 atoms in total (25+6 for
+2H2O), this being true for any of two combinations of residues in the tripeptide (A+2B or
+2A+B). Analysis of the structures of all proteinogenic amino acids given in Wikipedia suggests
+glycine as one with the minimal number of atoms (10) followed by alanine formed by 13 atoms.
+Thus, the tripeptide with the minimal number of atoms is composed of 2 glycines and 1 alanine.
+The total number of atoms (33) in the amino acids forming this tripeptide exceeds 31, which
+makes any tripeptide as well as large peptides impossible. Therefore, X is a dipeptide.
+
+2.     Both α-carboxylic and α-amino groups exist mostly in the ionic forms at pH 4.7.
+Ionization state of the side groups at the given pH value should be determined individually based
+on their pKa values as reported in Wikipedia. One should leave into consideration only amino
+acids with the number of atoms less than 19 (28-10=18; this is maximal possible value in case
+one of two amino acids is glycine). Surprisingly, the data found on different Wikipedia pages
+lead     to      contradictory      results.     According       to     the      former      weblink
+(http://en.wikipedia.org/wiki/Proteinogenic_amino_acid), only ten amino acids can be further
+considered. These are:

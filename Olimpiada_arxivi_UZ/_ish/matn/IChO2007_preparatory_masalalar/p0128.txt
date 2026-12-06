@@ -1,0 +1,42 @@
+                               3/5 D o
+                                                            Do    2/5 D t                      Dt
+                              - 2/5 D o                          - 3/5 D t
+          Cr3+ (d3)
+
+
+
+
+          Co2+ (d7)
+
+                                              octahedron                         tetrahedron
+
+
+a) CFSE ([Cr(H2O)6]3+) = –6/5 Δo = –1.2Δo;
+CFSE([Cr(H2O)4]3+) = –4/5 Δt ≈ –16/45 Δo = – 0.36 Δo (assuming that Δt ≈ 4/9 Δo);
+
+
+b) CFSE ([Co(H2O)6]2+) = –4/5 Δo = –0.8 Δo;
+CFSE ([Co(H2O)4]2+) = –6/5 Δt ≈ –24/45 Δo = –0.53 Δo (assuming that Δt ≈ 4/9 Δo);
+
+
+The value |CFSE(tetrahedron) – CFSE(octahedron)| becomes minimal just for the configu-
+ration d7 (i.e. for Co2+). The Crystal Field Theory assumes ionic bonding of ligand-central
+ion. That is true for the case of hard acid (a central ion) – hard base (a ligand) in terms of
+HSAB (see below). In the case of Co2+ ion (which is close to a soft acid) covalent contribu-
+tion to chemical bonding of the central ion with a large polarizable ligand is an additional
+factor that stabilizes a tetrahedral complex.
+
+
+                                                                             o
+3. a) We may expect that the entropy change for the reaction (1) D r S 298 > 0, since the re-
+
+action is accompanied by an increase of the number of species. At the same time D r G298
+                                                                                               o
+
+is slightly above zero (otherwise the reaction (1) would proceed from left to right com-
+                          o               o
+pletely). Therefore, D r H 298 > T D r S 298 > 0. This conclusion agrees well with CFSE calcula-
+
+tions (see above).
+
+                                                 128

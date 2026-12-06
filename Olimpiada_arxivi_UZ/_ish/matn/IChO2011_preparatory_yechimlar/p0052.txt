@@ -1,0 +1,41 @@
+                                                            Preparatory Problems, Theoretical
+
+The allowed energy levels for the electron in a hydrogen atom are given (in SI units) by
+
+          RH
+En           ,     n  1, 2, 3, 
+          n2
+where RH = 2.1787×10-18 J is a constant; i.e. RH is same for all values of the “n” quantum
+number. Assume that initially all of the hydrogen atoms in the sample are in their ground
+electronic states. Conservation of total energy is the only requirement for absorption of a
+photon by a H atom; i.e. there are no extra selection rules regarding the “n” quantum
+number.
+
+
+  For the H-atom, the allowed E values from the ground state (n=1) are:
+  E=En-E1=RH(1-1/n2), n=2,3, ...
+      n                   2                  3              4            5        6
+      E (10-18 J)        1.6340             1.9366         2.0425       2.0916   2.1182
+       (nm)              121.57             102.57         97.255       94.972   93.780
+  RH=2.1787x10-18 J, h=6.6261x10-34 J.s, and c=2.9979x108            s
+  For light of frequency  to be absorbed, the fundamental condition is:
+  h=E              or        =hc/E
+   values corresponding to some of the allowed E values are shown in the last row of the
+  table above. Comparison of these  values with those in the experiments shows that in
+  Experiments 2, 4, and 5 light will be absorbed by H-atoms in n=1 level.
+
+
+
+
+Problem 21                Rotational and vibrational energy levels of a
+                          diatomic molecule
+Part A: Rotational Energies
+Within the rigid-rotor approximation, the list of allowed rotational energies of a diatomic
+molecule, AB(g) in the gas phase, are given by:
+
+Erotation = B J(J+1),                 J = 0, 1, 2, 
+
+
+
+
+                                                       52

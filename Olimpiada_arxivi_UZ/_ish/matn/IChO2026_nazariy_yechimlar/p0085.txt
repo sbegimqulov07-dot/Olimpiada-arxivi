@@ -1,0 +1,21 @@
+                                                                  Q9-11
+Theory
+
+
+
+                                                                                    English (Official)
+
+
+  9.9    Determine the number of all possible arrangements of the functional groups         4.0 pt
+         on a hexadifferentiated α-CD (assume only the CH2 OH groups have been mod-
+         ified).
+         SOLUTION:
+         If we have 6 linear positions for 6 coloured balls, the total number of arrange-
+         ments will be 6! = 720. But in α-CD, positions are in a circle, which makes all
+         arrangements below equal. The correct answer 6!/6 = 120.
+
+
+
+
+         Correct answer 4 points; if the answer 720 or 60– 2 points, if answer 320 - 1
+         point. All other answers - 0.

@@ -1,0 +1,33 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 30. Pilaf ingredients
+1.
+
+
+
+
+2.
+
+
+
+
+3.   a) Note that the total number of atoms in the F2 molecule can be represented as 2ε.
+However, from the condition that 𝑁 = 2𝑘, where 𝑘 ∈ ℕ, we can write the following expression:
+                                        α + β + γ + 2ε = 2𝑘
+From this equation, it follows that the sum of the atoms in compound F1 is an even number.
+       From the valences of the elements that form F1 and F2, it follows that the coefficients β and
+ε, corresponding to the hydrogen atoms, are always even.
+      Let's look at the arithmetic progression formed by α, β, and γ (the order of the terms is
+naturally unknown). Since the sum of these coefficients, as we just found out, is an even number,
+two options are possible:
+a) α and γ are both odd numbers;
+b) α and γ are both even numbers.
+     If option a) is correct, then there must exist a geometric progression containing two odd
+numbers and one even number. However, this is impossible, since there are geometric
+progressions constructed entirely from odd numbers, and geometric progressions constructed
+from one odd number and the rest even.
+
+
+
+                                                111

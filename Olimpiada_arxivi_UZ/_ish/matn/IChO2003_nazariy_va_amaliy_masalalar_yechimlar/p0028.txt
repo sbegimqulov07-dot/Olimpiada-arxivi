@@ -1,0 +1,37 @@
+                                                              Student Code:
+
+QUESTION 35: Kinetics (10 points)
+The acid-catalyzed reaction CH3COCH3 + I2 → CH3COCH2I + HI was found to be
+first order with respect to hydrogen ions. At constant hydrogen ion concentration the
+time needed for the concentration of iodine to be reduced by 0.010 mol L-1 was
+measured under various concentrations of the reactants.
+
+i) Based on the information provided in the table, fill in the blanks.
+
+                    [CH3COCH3]               [I2]             Time
+                      (mol L1)           (mol L1)           (min)
+                        0.25                0.050               7.2
+                        0.50                0.050               3.6
+                        1.00                0.050               1.8
+                        0.50                0.100               3.6
+                        0.25                0.100               …
+                        1.50                  …                 …
+                         …                    …                0.36
+
+ii) Derive the rate law for the reaction and calculate the rate constant.
+
+
+
+
+iii) Calculate the time needed for 75% of CH3COCH3 to react in excess I2.
+
+
+
+
+iv) Show graphically the dependence of the rate on [CH3COCH3] and on [I2], for
+ fixed initial concentration of the other reagents.
+
+
+
+
+                                           27

@@ -1,0 +1,45 @@
+                                         SOLUTION 5
+
+i)   a) Atomic radius of Fe:           1.241 x 10-8     cm (4 marks; see breakdown)
+     b) Density of Fe (1250 K):             8.572        g cm-3          (4 marks; see breakdown)
+               See the detailed solution for the definition of various symbols.
+
+a)   1.000 cm3 of iron weighs 7.874 g at 293 K (bcc).
+     1 mole of iron weighs 55.847 g (MFe).
+     So 0.1410 mol (7.874 g/55.847 g mol-1) of iron occupy a volume of 1.000 cm3 or
+     1 mol of iron will occupy a volume of 7.093 cm3                                        1 mark
+     1 mole corresponds to 6.02214 x 1023 atoms
+     V1 = (7.093 cm3 mol-1) x (2 atoms/unit cell) / (6.02214 x 1023 atoms mol-1)
+     V1 = 2.356 x 10-23 cm3 per unit cell                                                   1 mark
+     d1 = (V1)1/3 = (2.356 x 10-23 cm3)1/3
+     d1 = 2.867 x 10-8 cm                                                                   1 mark
+     For a bcc structure, the value of d1 can be expressed as: d1 = [(16r2)/3]1/2
+     so the value of “r” will be: r = (3d12/16)1/2
+     r = [3 (2.867 x 10-8 cm)2/16]1/2
+     r = 1.241 x 10-8 cm                                                                    1 mark
+b)   At 1250 K, in the fcc structure, the value of “d2” is given by: d2 = (16r2/2)1/2
+     d2 = [16 (1.241 x 10-8 cm)2/2]1/2
+     d2 = 3.511 x 10-8 cm                                                                   1 mark
+     V2 = d23 = (3.511 x 10-8 cm)3
+     V2 = 4.327 x 10-23 cm3                                                                 1 mark
+     The mass “m” of the 4 iron atoms in the fcc unit cell will be:
+     m = (55.847 g mol-1) x (4 atoms/unit cell) / (6.02214 x 1023 atoms mol-1)
+     m = 3.709 x 10-22 g per unit cell                                                      1 mark
+     fcc = m/V2 = (3.709 x 10-22 g) / (4.327 x 10-23 cm3)
+     fcc = 8.572 g/cm3                                                                     1 mark
+
+                                 ALTERNATIVE SOLUTION
+i)   a) Atomic radius of Fe:             1.241 x 10-8      cm        (4 marks; see breakdown above)
+     b) Density of Fe (1250 K):                8.572        g cm-3         (4 marks; see breakdown)
+                See the detailed solution for the definition of various symbols.
+a)   Radius of an iron atom calculated as above.                                             4 marks
+b)   Alternative calculation of the density of iron at 1250 K:
+     R1 = [(Va1) / (V1)] x 100% = [(2 Va) / (V1)] x 100%
+     R1 = ([2 x (4/3)  r3] / [(16r2/3)1/2]3) x 100%
+     R1 = ([(8/3)  r3] / [(16/3)3/2 r3]) x 100%
+     R1 = ([(8/3) ] / [(16/3)3/2]) x 100%
+     R1 = [(8.378) / (12.32)] x 100%
+
+
+
+                                               -7-

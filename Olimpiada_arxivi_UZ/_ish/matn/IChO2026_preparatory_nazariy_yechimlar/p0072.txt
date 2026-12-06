@@ -1,0 +1,55 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 21. Catalyst C
+
+1. Carbon and hydrogen in B indicate that it might be an organic compound. The threefold
+symmetry suggests that it has formulae PR3, in which R is an organic radical. Hence, M(R)
+equals:
+                                  30.97
+                          𝑀(𝑅) = (      − 30.97) ÷ 3 = 77 g/mol
+                                  0.118
+This corresponds to a phenyl group C6H5, hence B = PPh3, a well-known ligand for large
+transition metals.
+
+The overall reaction equation of compound A can be written like:
+
+                                    nA + mPPh3 → C + ...
+
+By varying the values of m and n (which are less than 5), one can determine the molar mass of
+compound A, as well as the metal M contained in it:
+
+                   2.0 ∙ (77 ∙ 3 + 31) ∙ 𝑚            2.0 ∙ (77 ∙ 3 + 31) ∙ 𝑚
+          𝑀(𝐀) =                           → 𝐴r (𝐌) =                         ∙ 0.3909
+                           7.96 ∙ 𝑛                           7.96 ∙ 𝑛
+                                                       𝑚
+                                      𝐴r (𝐌) =           ∙ 25.73
+                                                       𝑛
+For metals in the 5th period, Ar is more than 85(Rb) and less than 120(Sn) (85-120).
+
+   (m:n)=(1:1)        (m:n)=(2:1)        (m:n)=(3:1)               (m:n)=(4:1)   (m:n)=(5:1)
+
+   25.73(<85)         51.46(<85)          77.2(<85)                102.93 (Rh)   128.66(>120)
+
+       (as we can see trying numbers more than 1 for n would lead to values less than 85)
+
+From the table, when (m:n) = (4:1), the mass corresponds to the molar mass of Rh, which fits the
+conditions in the task. Other values of Ar(M) don’t fit any metal from the 5th period.
+Furthermore, the molar mass of A is 263.3 g/mol. By subtracting the mass of the metal M and
+three H2O molecules, we get the mass of 106.4, which corresponds to three Cl atoms.
+
+Hence, A = RhCl3⋅3H2O.
+
+There are many ways to find C. One of them is with the molar mass of C, considering that C
+contains rhodium:
+                                          6.18
+                              𝑀(𝐂) =            2.00   = 924.54 g/mol
+                                       0.88×
+                                               263.3
+
+
+By subtracting the molar mass of Rh and xPPh3 molecules, we can find other species in
+compound C.
+
+
+                                                  72

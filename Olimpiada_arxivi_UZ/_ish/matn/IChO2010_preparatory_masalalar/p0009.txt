@@ -1,0 +1,41 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 3: Structures of nanomaterials
+Fullerenes are a group of well-known novel
+nanomaterials      with   hollow    spherical
+structures; these nanomaterials are novel
+allotropes of carbon. Fullerenes with n
+carbon atoms have 12 pentagons and
+(n/2-10) hexagons, where n is an even
+number and 20 or more.
+ Answer    the     following   questions       by
+assuming    that    the    length   of       each
+carbon-carbon bond in fullerene is 0.14 nm
+and that the carbon atoms are point
+masses.
+
+
+a) Calculate the surface area of fullerenes         Fig. 1 Structure of a large C1500 fullerene
+                                         2
+  with n carbon atoms in terms of nm
+  (1 nm2 ≡ 10-18 m2).
+
+
+b) Calculate the radius of fullerenes (in nm) as a function of n by considering the fullerene
+  molecule as a perfect sphere.
+
+
+c) Figure 1 shows a large fullerene with C1500. One of hypothetical applications of these
+  large fullerenes is as a “molecular balloon” that can float in air. At 300 K and 101325 Pa,
+  the density of these hollow spherical molecules can be smaller than that of air (80% N2
+  and 20% O2). Calculate the minimum number of carbon atoms and the minimum radius
+  of the fullerene (in nm) required to satisfy this condition. Here, the fullerene molecule is
+  rigid enough to retain its structure under air pressure and is considered to be a perfect
+  hollow sphere.
+
+
+
+
+Preparatory Problems                                                                              8

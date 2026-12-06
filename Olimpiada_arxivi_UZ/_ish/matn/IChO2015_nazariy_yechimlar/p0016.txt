@@ -1,0 +1,55 @@
+(III) ”Second law of thermodynamics restricts coupling”
+
+According to the Second Law of thermodynamics, two simultaneously occurring chemical reactions
+                                                 ∆GSyst
+should decrease the system’s Gibbs energy GSyst,        < 0.
+                                                  ∆t
+
+
+One of these reactions may have positive Gibbs energy and still proceed in the forward direction
+due to the coupling with the second reaction. This second reaction must have negative Gibbs energy
+and the requirements of the Second law must be fulfilled! Consider the example.
+
+
+The synthesis of urea under specific conditions
+              2NH3 + CO2 → (NH2)2CO + H2O                                (7)
+                       –1
+∆G(7) = 46.0 kJ⋅mol
+
+
+is supposed to be coupled with the complete oxidation of glucose (under the same conditions)
+
+
+               1/6 C6H12O6 + O2 → CO2 + H2O                              (8)
+∆G(8) = –481.2 kJ⋅mol–1,
+r(8) = 6.0⋅10–8 M⋅min–1.
+
+
+Both reactions are presented schematically. No other reactions are considered.
+
+
+3. What is the maximum rate of the reaction (7) permitted by the Second Law if this reaction is
+coupled to reaction (8)?
+
+
+Calculations
+According to the Second law the following condition has to be met:
+        ∆GSyst
+               = ∆G (7) × r7 + ∆G (8) × r8 ≤ 0
+          ∆t
+therefore
+
+              −∆G (8)      481.2
+       r7 ≤           r8 =       ⋅ 6.0 ⋅ 10−8 = 6.3 ⋅ 10−7 M ⋅ min −1
+              ∆G (7)        46.0
+
+
+This is the maximum possible rate of the coupled reaction.
+
+
+       r7(max) = 6.3⋅10–7 M⋅min–1                          2 points
+
+
+
+
+                                                      16

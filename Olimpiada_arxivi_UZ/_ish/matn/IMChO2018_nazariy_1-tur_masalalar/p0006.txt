@@ -1,0 +1,47 @@
+     nd
+52 International Mendeleev Olympiad, 2018                                                                      Minsk
+ st
+1 theoretical tour                                                                                          Problems
+Problem 6
+          In 1984, the research group led by John McMurry (an American chemist, the author of the
+well-known textbook "Organic Chemistry", which has already undergone the 9th edition)
+synthesized interesting bridged polycyclic compounds I and II according to the scheme:
+          O                                                                              CrO3, Py, CH2Cl2
+                  BnOH, HCl          1. RMgCl, C6H6                    H2, Pd/C
+                                A                            B                       C                         D
+                            C17H24O2 2.TsOH, C6H6, t     C28H38O2                 C14H28O2
+          OH                                                                                      TiCl3, Zn/Cu
+
+                                                         O
+                                          H3C            S                               H              ?
+     Bn =            CH2           Ts =                                                         H
+                                                                                                                II
+                                                         O                                I
+
+1.        In the synthesis of I, the conversion of D into II is so-called McMurry reaction. If C3H6O
+(III) is used in this reaction (instead of D), then a compound C6H12 (IV) will be obtained.
+Determine the structures of III and IV if IR spectrum of III exhibits an intense absorption band at
+1715 cm-1, and only one singlet is detected in the 1H NMR spectrum of IV.
+          Compounds I and II are characterized by an unusual type of stereoisomerism – the so-called
+in/out-isomerism.
+2.        Draw the structural formulas of Ia and Ib (in,in- and out,out-stereoisomers of I, respectively).
+3.        Determine the structures of A – D, RMgCl, II and suggest the reagents for the stage II → I if
+the 1H NMR spectrum of the Grignard reagent RMgCl (wC = 59.24%, wMg = 10.90%) includes a
+singlet, triplet, triplet, quintet, quintet and multiplet (δ = 7.5 ppm) with an integral intensity ratio of
+2:2:2:2:2:5, and B contains an endocyclic double bond. Specify the B configuration (Z/E).
+          When II is treated with CF3COOH at 40°С, it is quantitatively converted to [V], which has an
+increased stability for this class of intermediates. Alternatively, [V] can be synthesized from I by
+the action of trifluoromethanesulfonic acid, which is accompanied by the release of gas X. The
+structure of [V] contains a bridged two-electron three-center bond and is more symmetric in
+comparison with I, as evidenced by the 1H NMR spectrum (in particular, the molecule of [V] has
+one more symmetry plane than I). The described regularities and increased stability of [V] are due
+to the fact that two resonance structures can be represented for it:
+                                             [V] = [Va           Vb]
+
+4.        Write the structural formulas of [V], Va, Vb, X. Suppose which of the in/out-stereoisomers of
+I (Ia or Ib) can exhibit similar reactivity.
+
+
+
+
+                                                     -6-

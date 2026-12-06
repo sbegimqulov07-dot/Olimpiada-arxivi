@@ -1,0 +1,37 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 28. Nucleic acids
+28.1
+
+
+
+
+28.2
+
+
+
+
+28.3
+       Unknown sample (1) transmittance: T1 = 0.11
+       Known sample (2) transmittance: T2 = 1 − 0.57 = 0.43
+       Using Lambert–Beer law: −log10 T = ε l c
+       (−log10 T2) / c2 = (−log10 T1) / c1
+       c1 = c2 × (−log10 T1) / (−log10 T2) = 27 [μmol dm−3] (−log10 0.11) / (−log10 0.43) = 106 μmol dm−3
+
+
+28.4
+       a) True. According to the Lambert–Beer law, absorbance is directly proportional to
+          concentration (as long as the cuvette length and the molar absorption coefficients are
+          assumed equal). The higher absorbance of DNA1 actually means that the concentration
+          of dsDNA1, which absorbs less radiation than ssDNA1, is lower.
+       b) False. Thermodynamic stability is described in terms of Tm, which can be read as the
+          inflexion point of the sigmoidal curve; here Tm(DNA1) ~ 315 K and Tm(DNA2) ~ 340 K.
+       c) False. Since Tm(DNA1) ~ 315 K and Tm(DNA2) ~ 340 K, dsDNA2 is more stable than
+          dsDNA1 with respect to their single-stranded forms.
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                     www.50icho.eu             54

@@ -1,0 +1,50 @@
+                                                                                 Code: XXX-01
+
+
+Task 2                                              14% of the total
+   2.1.1 2.1.2 2.2.1 2.2.2 2.2.3 2.2.4 2.3.1 2.3.2 2.3.3 2.3.4 2.3.5 Sum
+   2     15    30    2     2     2     30    2     4     2     4     95
+
+
+
+
+2.1.1.    Report the fluoride volumes used in your dilutions.
+           F− content (mg/dm3)        0.0   1.0   2.0    3.5       5.0   6.5   8.0
+           Calculated volume of
+           F− solution (cm3)
+                                                      2p
+2.1.2.    Circle the concentration of the standard that is closest to the fluoride
+          concentration of the water sample.      15p, 5p for adjacent values.
+           F− content (mg/dm3)        0.0   1.0   2.0    3.5       5.0   6.5   8.0
+
+
+2.2.1.    Report your titration volumes.
+
+                      Titration no.                 1          2
+           Initial burette reading, cm3
+
+           Final burette reading, cm3
+
+           Volume spent, cm3
+
+Your accepted volume, V1:             cm3               30p on a sliding scale
+
+2.2.2.    Write a balanced chemical equation for the titration of NaCl with AgNO3 and
+          that for the end-point indication reaction.
+
+Titration reaction:
+          Cl– + Ag+ ⟶ AgCl↓
+          CrO42–+ 2 Ag+ ⟶ Ag2CrO4↓
+Indication reaction:
+          2p
+
+2.2.3.    Calculate the concentration of the AgNO3 solution from your measurement.
+
+Your work:
+        c(Ag+) = c(Cl–)10.0 cm3 / V1
+           2p
+c(Ag+):
+
+
+
+48th IChO Practical Tasks, Official English version                                        2

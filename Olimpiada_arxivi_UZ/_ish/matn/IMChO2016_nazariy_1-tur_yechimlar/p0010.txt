@@ -1,0 +1,40 @@
+50th International Mendeleev Olympiad, 2016                                                    Moscow
+1st theoretical tour                                                                          Solutions
+Problem 7 (author Е.А. Карпушкин)
+1.    Hydroquinone are the derivatives of 1,4-dihydroxybenzene, the latter containing 29.06 wt.%
+of oxygen. Hence, BH2 contains additional substituent(s) in the benzene ring. Since the oxygen
+fraction given in the task is lower than that in the unsubstituted hydroquinone, it is reasonable to
+assume that the additional substituents do not contain oxygen. The molar mass is then
+M(BH2) = 2 ∙ 16.00 / 0.2578 = 124.1 g/mol. The mass of the C6(OH)2 moiety is of 106.1 g/mol, the
+residue of 18 g/mol corresponds to three hydrogen atoms and a methyl group. Hence, BH2 is 2-
+methylbenzene-1,4-diol (1 point).
+2.    BH2 + H2O2 = B + 2H2O + Q (1 point)
+3.    By definition, standard enthalpy of reaction (3) equals standard enthalpy of water formation
+(–285.83 kJ/mol). Standard enthalpy of reaction (2) equals the difference between the enthalpies of
+formation of the products (–285.83 + 0 kJ/mol) and the starting compounds (–187.78 kJ/mol), and
+is equal to –98.05 kJ/mol (2 points).
+4.    ΔG = –nFE = ΔH – TΔS → ΔH = –nF ∙ d(E/T)/d(1/T) (n = 2 – is the number of electrons
+involved in the electrode reaction, F is the Faraday constant). Replacing with the numerical values
+given in the task, one gets ΔH = +177.5 kJ/mol (2 points). The resultant reaction mentioned in
+question 2 is a sum of the reactions (1) – (3). The enthalpy of the resultant process is the sum of
+enthalpies of these reactions (Hess’s law). Finally –285.83 – 98.05 + 177.5 = –206.4 kJ/mol (1 point).
+5.    Let us determine the composition of 1 g of the reaction mixture: 0.1 g (0.8 mmol) of BH2,
+0.25 g (7.3 mmol) of H2O2 and 0.65 g of water. Hence, the resultant reaction (see question 2) will
+consume the stoichiometric amount of hydrogen peroxide (0.8 mmol), and the residual peroxide
+(6.5 mmol) will decompose via reaction (2). The total heat emission by 1 g of the system is
+206.4 ∙ 0.8 + (98.05 ∙ 6.5) = 802 J. Heating of 1 g of the system from 25 to 100°C will consume
+4.2 ∙ 75 = 315 J, and the complete evaporation of the mixture would require 2256 J. Hence, the
+mixture will be heated up to boiling, and (802 – 315) / 2256 ≈ 1/5 of the mixture will be evaporated.
+The excreted stream can be therefore regarded as liquid aerosol (small droplets of the solution
+heated to boiling in the gas mixture as the continuous phase) (3 балла).
+
+
+Problem 8 (author S.G. Bahtin)
+1.    According to the problem condition, compounds А and В can be decribed as products of 1,2-
+and 1,4-addition of dichlorocarbene to cyclic hydrocarbon Х. This shows directly that Х is 1,3-
+diene. The formation of 2 mol of СН2О during the reductive ozonoloysis of 1 mol Х demobnstrates
+that X has two С=СН2 fragments. From the given formula of X it is possible to conclude that this is
+1,2-bis(methylene)cycloalkane. Product of its ozonolysis F – cycloalkane-1,2-dione – contains three
+types of hydrogen atoms in a ratio of 2:2:1. This information allows for concluding that F is
+
+                                                - 10 -

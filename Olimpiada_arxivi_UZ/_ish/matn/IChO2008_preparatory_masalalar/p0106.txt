@@ -1,0 +1,46 @@
+Problem 20
+The R/S designations in question c) were swapped.
+We thank Yury Halauko of Belarus for pointing this out.
+
+Problem 25
+The solution of question f) v. had incorrect numerical values and a sign was
+missing from the formula.
+t(99%) = – ln(1-0.99)/k = 384 s
+t(99.99%) = – ln(1-0.9999)/k = 768 s.
+We thank Professor Alexander Korobov of Ukraine for pointing this out.
+
+Problem 17 (additional information)
+b)   What is the most likely product of the following reactions following work up?
+     How many other stereoisomers might be formed?
+
+
+           OH             O
+
+                              OOH
+                +
+
+
+                    Cl
+
+
+Official answer for the Preparatory Problems: The epoxidation of the double
+bond by meta-chloroperbenzoic acid is directed by steric factors. The
+predominant site of attack is the sterically less hindered side of the double bond
+giving the „threo” compound as the major product. Attack from the other face of
+the molecule is less facile and the „erythro” product is formed only in minor
+quantities.
+
+           OH            O                        OH             OH
+                              OOH
+                +
+                                            O              O
+
+                    Cl                          major           minor
+
+
+Author’s comment:
+
+To answer the above question in detail, one has to understand several issues
+that are not part of the Curriculum. Although we present a more detailed
+explanation below, we would like to point out that in this problem students were
+only expected to realize that there are 2 possible products that can be formed

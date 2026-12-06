@@ -1,0 +1,61 @@
+                                                                                               Q1-2
+Theory
+
+
+
+                                                                                                                   English (Official)
+
+
+    1.1    Find the molar nitrogen conversion (in percent) to ammonia under the produc-                                    7 pt
+           tion conditions from a stoichiometric mixture of nitrogen and hydrogen. Show
+           your calculations for partial credit. If you cannot find a result, use 66% in subse-
+           quent calculations.
+           SOLUTION:
+           A balanced equation for the ammonia synthesis reaction: N2 (g) + 3 H2 (g) −     ↽−
+                                                                                            −⇀
+                                                                                             −
+           2 NH3 (g)
+           Standard reaction enthalpy:
+
+                             Δ𝘏 ∘ = 𝟤Δ𝘧 𝘏 ∘ (NH𝟥 ) − 𝟥Δ𝘧 𝘏 ∘ (H𝟤 ) − Δ𝘧 𝘏 ∘ (N𝟤 )
+
+                                                             −𝟣                         −𝟣
+                               Δ𝘏 ∘ = 𝟤(−𝟦𝟧.𝟫 kJ mol ) = −𝟫𝟣.𝟪 kJ mol
+           Standard reaction entropy:
+
+                                     Δ𝘚 ∘ = 𝟤𝘚 ∘ (NH𝟥 ) − 𝟥𝘚 ∘ (H𝟤 ) − 𝘚 ∘ (N𝟤 )
+
+                                                                       −𝟣       −𝟣                   −𝟣       −𝟣
+                Δ𝘚 ∘ = [𝟤(𝟣𝟫𝟤.𝟪) − 𝟥(𝟣𝟥𝟢.𝟩) − (𝟣𝟫𝟣.𝟨)]( J mol               K ) = −𝟣𝟫𝟪.𝟣 J mol            K
+                                                             ∘
+           The change in Gibbs free energy at 400 C
+
+                                                                 −𝟣                                   −𝟣       −𝟣
+              Δ𝘎𝟦𝟢𝟢∘ 𝘊 = Δ𝘏 ∘ − 𝘛 Δ𝘚 ∘ = (−𝟫𝟣.𝟪 kJ mol ) − (𝟨𝟩𝟥.𝟣𝟧 K)(−𝟣𝟫𝟪.𝟣 J mol                         K )
+
+
+                                             Δ𝘎𝟦𝟢𝟢∘ 𝘊 = +𝟦𝟣.𝟨 kJ/mol
+                                                   ∘
+           The equilibrium constant at 400 C:
+
+                                            Δ𝘎              −𝟦𝟣, 𝟨𝟢𝟢
+                      𝘒𝟦𝟢𝟢∘ 𝘊 = exp (−         ) = exp (                ) = 𝟧.𝟫𝟤 ⋅ 𝟣𝟢−𝟦
+                                            𝘙𝘛           𝟪.𝟥𝟣𝟦𝟧(𝟨𝟩𝟥.𝟣𝟧)
+           For a stoichiometric mixture ( N2 ∶ H2 = 1 ∶ 3), at equilibrium, the governing
+           equation is:
+                                                       𝟤
+                                        𝟤                                   𝟤
+                                𝘱∘            (𝘺NH𝟥 )                 𝘱∘         (𝟤𝘹 )𝟤 (𝟦 − 𝟤𝘹 )𝟤
+                        𝘒 =(            )                   𝟥
+                                                              =(            )
+                               𝘱𝘵𝘰𝘵𝘢𝘭       (𝘺N𝟤 ) (𝘺H𝟤 )          𝘱𝘵𝘰𝘵𝘢𝘭       (𝟣 − 𝘹 )(𝟥 − 𝟥𝘹 )𝟥
+
+                                 √𝟤𝟩𝘒 (𝘱𝘵𝘰𝘵𝘢𝘭 /𝘱 ∘ )𝟤 (𝟣 − 𝘹 )𝟤 = (𝟤𝘹 )(𝟦 − 𝟤𝘹 )
+
+           Solving for 𝘱𝘵𝘰𝘵𝘢𝘭 = 𝟣𝟢𝟢 bar and 𝘒 = 𝟧.𝟫𝟤 ⋅ 𝟣𝟢−𝟦 gives 𝘹 = 𝟢.𝟧𝟣 (51%N2 conversion)
+
+
+
+One of the reactants in the Haber–Bosch process is hydrogen, mainly produced by steam reforming of
+methane. The two-step process starts with CH4 reacting with water to produce H2 and CO. In a subse-
+quent step, CO reacts with water to form CO2 and additional hydrogen.

@@ -1,0 +1,59 @@
+Task 4. Vibrational Frequency of a Diatomic Molecule
+
+4.1) To find the reduced mass of CX, μCX:
+          1
+E 0   0  h  1 h
+          2      2
+       1
+E1  1  h  3 h
+       2         2
+                3 1
+E  E1  E 2    h  h
+                2 2
+       1      1          k           1    k
+E  hc   h                 ; 
+            2                    2    
+
+ 1 1           k
+c  
+    2        
+                      2
+              1
+k  4 c   
+         2   2
+
+              
+           k
+                2
+             1
+    4 2 c 2  
+              
+                      1.903  10 3
+
+    4(3.14) 2 (2.9979  1010 cm  s 1 ) 2 2170.0 cm-1 
+                                                         2
+
+
+
+μ  1.140  10 -26 kg  6.866 amu
+  6.866 amu
+
+
+4.2) To find mass of the atom X, mx:
+
+       mC mX
+CX 
+      mC  mX
+ CX (mC  m X )  mC m X
+ CX mC   CX m X  mC m X
+mC m X   CX m X   CX mC
+         CX mC
+mX 
+        mC  CX
+       6.866  12.011 82.47 =16.03
+mX                  
+       12.011  6.866 5.145
+Thus, atom X should be oxygen.
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017   6

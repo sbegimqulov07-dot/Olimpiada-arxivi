@@ -1,0 +1,46 @@
+Theory IChO 2020
+
+
+
+
+                                                                  G0-7             English (Oﬃcial)
+
+1
+    H-NMR Chemical Shifts
+
+
+
+
+Typical Coupling Constants
+
+
+
+
+              geminal                         geminal                          vicinal
+              2
+                J = 0 Hz                   2
+                                             J = 2–15 Hz                  3
+                                                                              J = 6–8 Hz
+        (homotopic hydrogens)       (diastereotopic hydrogens)
+
+
+
+
+                vicinal                            cis                        trans
+             3
+              J = 2–12 Hz                  3
+                                               J = 7–12 Hz            3
+                                                                          J = 12–18 Hz
+      (depends on dihedral angle)
+
+
+
+
+                  geminal                      allylic            3
+                                                                   J = 6–9 Hz (ortho)
+             2
+                 J = 0.5–3 Hz              3
+                                            J = 3–11 Hz           4
+                                                                   J = 1–3 Hz (meta)
+                                    (depends on dihedral angle)   5
+                                                                    J = 0–1 Hz (para)

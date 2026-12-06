@@ -1,0 +1,69 @@
+IChO-2015                                                                             Solutions to Preparatory Problems
+
+                                                   1/2
+                                           
+                                                                                1/2
+                                                           2  106 
+                                                                                        4  1015 
+                                   pPtF2                                                               1/2
+                      pFDes                                                                               6.3  108 bar
+                               K (eq. 2c)                      8 
+                                                           5 10 
+                               p           
+
+
+2.4. For the gasification of platinum, the following mechanism could be proposed:
+                                                 
+                                         F(Inс)                    
+                                                                      PtF2 , PtF4
+                                                    F(Des)  Pt (s) 
+                                                                     
+Here the rate-limiting step is “equilibration” of atomic fluorine on the surface. It precedes the quasi-
+equilibrium steps. “Equilibrated” fluorine takes part in the quasi-equilibrium gasification of Pt.
+Interaction products do not accumulate on Pt surface. Hence
+                                                  FInс   FDes  2 PtF2  4 PtF4 ,
+
+or
+                                         pFInс             pFDes                 pPtF2                 pPtF4
+                                            1/2
+                                                              1/2
+                                                                     2                  1/2
+                                                                                               4                 .
+                                        (mF )            (mF )                 (mPtF2 )             (mPtF4 )1/2
+
+
+Under the experimental conditions (see the Table and question 2.2)
+
+
+                                                             pFInс                    pPtF2
+                                                                  1/2
+                                                                         2
+                                                           (mF )                 (mPtF2 )1/2
+
+The rate of gasification is
+                                                 dnPt                             
+                                         rPt           PtF2   PtF4   PtF2   FInс
+                                                  dt                              2
+
+
+2.5. As it was shown in 2.4,
+                                                             pFInс        pPtF2
+                                                                    2
+                                                           (mF )1/2     (mPtF2 )1/2
+
+                                         pFInс  105 bar, pPtF2  2  106 bar,
+                                                       pPtF2 (mF )1/2                      4.35
+                                           2                           1/2
+                                                                                0.4            0.1
+                                                    pFInс (mPtF2 )                        15.26
+
+
+                dnPt                             
+2.6.    rPt           PtF2   PtF4   PtF2   FInс
+                 dt                              2
+                                0.1         0.1    pFIn           0.1
+                rPt  PtF2        F,In                  NA       2  1018  1017 atoms/cm2 /s
+                                 2           2 (2mF RT )1/2
+                                                                   2
+
+                                                                          8

@@ -1,0 +1,42 @@
+        46th International Chemistry Olympiad                                 Preparatory Problems
+             Hanoi, Vietnam - 2014
+
+
+
+        (I)                    (II)                       (III)                          None
+
+
+3. Pb(NO3)2 solution is slowly added into 20.00 mL of a mixture consisting of
+0.020 M Na2SO4; 5.0×10−3 M Na2C2O4; 9.7×10−3 M KI; 0.05 M KCl and 0.0010 M
+KIO3. When the bright yellow precipitate of PbI2 begins to form, 21.60 mL of
+Pb(NO3)2 solution is consumed.
+3.1 Determine the order of precipitation?
+3.2 Calculate the concentration of Pb(NO3)2 solution?
+Given     that:       pK s(PbSO ) =       7.66;       pK s(Pb(IO ) ) =         12.61;       pK s(PbI ) =        7.86;
+                                 4                                  3 2                                2
+pKs(PbC O ) = 10.05; pK s ( PbCl ) = 4.77 . (Other processes of the ions are ignored).
+                                      2
+         2    4
+
+4. One of the common reagents to detect Pb2+ species is K2CrO4, giving yellow
+precipitate PbCrO4, which is soluble in excess of NaOH. The solubility of PbCrO4
+depends not only on pH but also on the presence of coordinating species... Given
+that the solubility of PbCrO4 in 1 M acetic acid solution is s = 2.9×10−5 M,
+calculate the solubility product Ksp of PbCrO4.
+     pK a ( CH 3COOH ) = 4.76; lg β Pb (CH COO ) + = 2.68; lg β Pb (CH 3COO ) 2 = 4.08; pK a ( HCrO − ) = 6.5
+                                          3                                                        4
+
+
+
+                  Pb2+ + H2O          PbOH+ + H+            *
+                                                             β = 10-7.8
+              Cr2O72- + H2O           2CrO42- + 2H+             K = 10-14,64
+
+5. Lead-acid battery, commonly known as lead battery consists of two lead plates a
+positive electrode covered with a paste of lead dioxide and a negative electrode
+made of sponge lead. The electrodes are submersed in an electrolyte consisting of
+water and sulfuric acid H2SO4. Write the chemical equations for processes on each
+electrode, overall reaction as the battery discharges and the cell diagram.
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                                                        25

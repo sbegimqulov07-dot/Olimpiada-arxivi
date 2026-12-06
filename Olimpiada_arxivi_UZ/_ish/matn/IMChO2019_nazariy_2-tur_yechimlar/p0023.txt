@@ -1,0 +1,52 @@
+53rd International Mendeleev Olympiad, 2019                                                              Saint Petersburg
+2nd theoretical tour                                                                                            Solutions
+The obtained substance E (C9H14O3) undergoes the Wittig reaction, in which the oxygen of the
+ketone group is replaced by the methylene group turning into F (C10H16O2). At the last stage, the
+carboxyl group is reduced to alcohol under the action of LiAlH4.
+
+     OH       1. OsO4                OH
+              2. NaIO4     HO                                      Ph3P=CH2                       LiAlH4
+                                                HO O
+                                                                               HO
+                           HO                    O
+                                                                                  O                      HO
+D    C10H16O                                        E      C9H14O3                            C10H16O2
+                                                                                      F                          X
+      Let’s begin with the second synthesis. The intermediate compound I is a ketone based on the
+IR spectrum. The NMR spectrum of I indicates the presence of three methyl groups and one
+diastereotopic methylene group, which has no spin-spin interaction with other protons of the
+molecule. Taking into account the fact that substance I also has a cyclobutane fragment, we
+unambiguously determine the structure of this compound (see diagram below). The first reaction is
+a classic reaction of the interaction of carbonyl compound with organomagnesium with the formation
+in this case of a secondary alcohol G. Based on the formula of substance I, it is clear that the
+organomagnesium reagent has the formula C3H5MgBr (if there is no loss of carbon atoms later) and
+must contain a methylene fragment. But, such a substance will not contain an unbranched carbon
+skeleton, which means that at least 4 carbon atoms are necessary to observe the branching of the
+carbon skeleton, this substance could be C4H7MgBr this substance has a uniquely defined structure
+СН2=С(СН3)СН2MgBr. The second stage of the reaction is an internal [2+2]-addition with the
+formation of the bicyclic compound Н (С11Н20О), in which the tertiary alcohol group must be oxidized
+with the loss of the methyl group and form a ketone. To achieve the above mentioned transformation
+the sequence water elimination – oxidation of the methylene fragment needed. There are literature
+precedents for the preparative using of the sequence avoiding intermediate alkene isolation.
+                                     OH                                1. SOCl2, Et3N; 2. RuCl3, NaIO4
+          1. BrMg
+                                                 hv                  CH3
+          O
+                2. H3O+                    OH                                                                        O
+                                                                     OH
+
+                                                          H      C10H18O                                      I C10H16O
+                            G    C11H20O                                      1. HMPT; 2. O3
+      The following stages are the formation of oxime, Beckmann rearrangement with alkaline
+hydrolysis of cyclic amide, which leads to the additional elimination of ammonia (1 point for each
+right structure A – J and RMgBr. 11 points at all):
+
+                         NH2OH                          PCl5                   O                                O
+                                                                                      KOH
+                  O                           NOH                                                               OH
+                                                                             NH
+                                                                                              +
+                                                                                          H
+      I   C10H16O                  J C10H17NO                              C10H17NO                 F    C10H16O2
+
+                                                        - 23 -

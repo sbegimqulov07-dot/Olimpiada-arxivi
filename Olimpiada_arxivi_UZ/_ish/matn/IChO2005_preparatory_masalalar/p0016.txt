@@ -1,0 +1,57 @@
+as shown in Scheme 1:
+
+
+C C                  C           C                                           C        C        C        C                               C     C        C    C
+                                             N a2S 2O 8                                                             H 2 SO 4
+        +                                                                                                                                                                SO 3 - H +
+
+                     C           C                                           C        C        C        C                               C     C        C    C
+
+
+                                                                                 [ p o lym er ]                                     [ c a tio n ic e x c h a n g e r ]
+                                                                                                                                                   R -H +
+
+                                                                                          [Scheme 1]
+
+                                                                                      -    +                                                                         +
+Cationic ion exchanger (denoted as R H ) can be employed to adsorb the cations, M ,the
+chemical reaction and the equilibrium constant Kc as well as the distribution coefficient Kd can be
+expressed as follows:
+                 -       +           +                   +                                      +           +
+             R H + M = RM + H ,                                          Kc = [RM][H ] / ([M ][RH])                                 (1)
+                                             +
+             Kd = [RM] / [M ]                                                                                                       (2)
+                                                         -       +                                                                             -   +        -   z+
+The cationic ion exchanger R H can be transformed into the ion exchanger R M or R M by the
+             - +
+reaction of R H with a metal hydroxide (M(OH)z). The approximate equations are:
+                 -       +                       -   +
+             R H + MOH = R M + H2O                                                                                                  (3)
+                     -       +                               -           +
+ and         z R H + M(OH)z = (R )zM + z HCl                                                                                        (4)
+
+                                                                     -       +
+3-1     A cationic ion exchanger R Na was employed to remove CaCl2 in tap water,
+
+                                                                                                                          2+
+3-1-1       Give the chemical equation for the adsorption of Ca                                                                by the cationic ion exchanger
+             -       +
+            R Na .
+
+                                                                             -    +                                             -   +
+3-1-2       If another ion exchanger R H is employed instead of R Na .                                                                      (a) Give the chemical
+                                                                                          2+                                        -   +
+            equation for the adsorption of Ca                                                  by the ion exchanger R H and (b) tell which ion
+                                         -   +       -           +
+            exchanger, R H or R Na , is suitable for drinking purpose and give the reason.
+
+                                                                                                                +     -
+3-2     An organic, anionic ion exchanger (denoted as R Cl ) can also be synthesized by the
+        polymerization of styrene / divinyl benzene followed by the reaction of the resulting polymer,
+        poly (styrene / divinyl benzene), with the Lewis acid AlCl3 and tertiary amine NR′3, as shown
+        in Scheme 2:
+
+
+
+
+                                                                                                    4

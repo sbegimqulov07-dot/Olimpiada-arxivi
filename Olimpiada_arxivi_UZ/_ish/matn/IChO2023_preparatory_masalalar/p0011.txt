@@ -1,0 +1,17 @@
+Preparatory Problems (Theory)
+
+
+                                                                       G0-10             English (Official)
+
+
+1
+    H NMR Coupling Constants
+
+
+                  Type of hydrogen                        |J6 | (Hz)
+                      R2 CH𝑎 H𝑏                             4-20
+                    R2 CH𝑎 -CR2 H𝑏                          2-12
+                  R2 CH𝑎 -CR2 -CR2 H𝑏   If rotation free: < 0.1 Otherwise (fixed): 1-8
+                    RH𝑎 C=CRH𝑏                     cis: 7-12 trans: 12-18
+                     R2 C=CH𝑎 H𝑏                            0.5-3
+                   RH𝑎 C=CR-CR2 H𝑏                         0.5-2.5

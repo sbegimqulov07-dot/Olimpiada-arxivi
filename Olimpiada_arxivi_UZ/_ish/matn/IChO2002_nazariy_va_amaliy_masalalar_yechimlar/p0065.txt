@@ -1,0 +1,51 @@
+Name:                                                          Student Code:
+
+IV-2-2 Calculate how many Cr3+ ions are in this laser rod.
+
+Answer: 3.68 × 1020 Cr3+ ions.
+
+Calculation:
+The volume of the rod is  r2 l =  × 0.5752 × 15.2 = 15.79 cm3.                                     5
+The total weight is 15.79 × 4.05 = 63.94 g.                                                          5
+The amount of Cr is then 0.05% × 63.94 = 0.0319 g.                                                   5
+0.0319 g of Cr corresponds to (0.0319 × 10-3 kg) / (52 × 1.67 × 10-27 kg) = 3.68 × 1020 Cr3+ ions.   5
+
+
+
+
+In rubies the Cr3+ ions are coordinated by an octahedron of 6 oxygen ions. The shape of the five 3d
+orbitals is shown below. The box below shows the splitting of the five 3d orbitals into a group of three
+orbitals at lower energy (t2g) and a group of two at higher energy (eg)..
+
+IV-2-3 Indicate in the boxes below which of the 3d orbitals (dz2, dxy, dyz, dx2-y2, dxz) belong to the t2g
+       group and which belong to the eg group.
+
+
+
+
+       eg                   t2g                    eg                     t2g                 t2g
+
+
+        20 or 0
+
+IV-2-4 Indicate with arrows the distribution and the direction of the magnetic spin moment of the
+       three 3d electrons of Cr3+ over the five d orbitals in the lowest energy state of Cr3+.
+
+
+
+
+                                                                     eg
+
+                                    5×
+                              3d
+
+
+                                                                          t2g
+
+
+                         10 for correct state, 10 for correct spin
+
+
+
+
+Unofficial Version - Answers and grading                                                             28

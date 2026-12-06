@@ -1,0 +1,27 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 15. Microscopy in chemistry
+   1.
+
+
+
+
+   2. Because of its similarity to the Olympic flag, it was called Olympicene.
+
+   3. Let’s find F first. It’s similar to olympicene X and contains 2 bromine atoms. Moreover,
+      we are given it’s 𝑚/𝑧 = 411.89 ≈ 412 in the mass spectrum. Considering that 2
+      hydrogen atoms of the original olympicene are substituted with bromine and subtracting
+      M(X) and 2M(Br) we get:
+
+        Δ𝑀 = 412 − 𝑀(X) − 2𝑀(Br) + 2𝑀(H) = 412 − 240 − 160 + 2 = 14 g/mol
+
+As we know that the central carbon atom of olympicene is fully substituted (because there are
+only 4 types of protons according to problem), we thus can add 2 missing H to get:
+
+                      Δ𝑀 = 𝑀(🤔) = 14 + 2 = 16 g/mol ⇒ C = O group
+
+
+
+
+                                               55

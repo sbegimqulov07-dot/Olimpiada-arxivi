@@ -1,0 +1,32 @@
+                                                                                       Q2-3
+Theory
+
+
+
+                                                                                                   English (Official)
+
+During the BZ reaction, the concentrations of HBrO2 and Br− oscillate strictly in relation to each other,
+and this is sketched in the phase portrait of [HBrO2 ] vs [Br− ]:
+
+
+
+
+Here [Br− ]max is the maximum concentration and [Br− ]critical is the critical concentration of Br− at which
+there is a switch over in processes from A to B or from B to A. To switch Process A to Process B, the
+reaction rate of the elementary step (4) must exceed that of the elementary step (1) and vice versa.
+
+     2.3      Calculate [Br− ]critical .                                                                      4.0 pt
+
+
+If you could not calculate [Br− ]critical , use [Br− ]critical = 1 × 10−7 M for the following calculations.
+
+     2.4      In which direction in the phase portrait of [HBrO2 ] vs [Br− ] will the concentra-              2.0 pt
+              tions of [HBrO2 ] and [Br− ] change over time? Tick the correct box.
+
+
+The system does not traverse the phase portrait of [HBrO2 ] vs [Br− ] at a constant velocity, that is the
+concentration of [Br− ] slowly decreases from [Br− ]max = 7.0 × 10−4 M to [Br− ]critical , and then almost
+immediately reaches [Br− ]max again.
+
+     2.5      Calculate based on the data the period of oscillations, 𝜏, of the BZ reaction, in               9.0 pt
+              seconds.

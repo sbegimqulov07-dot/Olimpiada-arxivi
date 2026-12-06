@@ -1,0 +1,50 @@
+50th International Mendeleev Olympiad, 2016                                                                             Moscow
+2nd theoretical tour                                                                                                   Problems
+Problem 2
+      The efficient method for the synthesis of cyclic compounds is the cycloaddition reaction
+wherein two or more bonds are formed during a single reaction act.                                 According to IUPAC
+recommendations, cycloaddition reactions can be classified by the number of participating atoms as
+(m+n+…)-cycloadditions.
+                                 C/4500C                   Ni(CN)2                      Ni(CN)2
+                      HC CH                        A                          HC CH                   B
+                                                           PPh3
+1.    Determine structures of А and В, if М(А) / М(В) = 0.75.
+2.    Write down types of the cycloaddition reaction for the formation of А and В.
+      Use of transition metal complexes for catalysis of cycloadditions provides high efficiency of
+these processes. Mechanism for the formation of the compound A and its homologues in the
+presence of complex MLn can be represented as:
+                                                                                                     excess
+                          MLn                          R          R             R        R           of RBr
+         R           R            R            R                          D                  E                     A
+                                                                                                      AlBr3
+                                       MLn-1
+3.    Write down structural formulae of D and E for the reaction catalyzed by (С5Н5)Со(СО)2, if:
+a) Е (1Н NMR spectrum of which has doublet and multiplet with the relative intensity of 6:1) is
+homologue of А; b) intermediate D, which can be considered as the product of formal (2+2+1)-
+cycloaddition, contains 15.86% of cobalt.
+4.    Write down the major product of the reaction between А and 2 equivalents of RBr in the
+presence of AlBr3 under kinetic control.
+      Cycloadditions in the presence of transition metal complexes allow: a) to synthesize
+polycyclic structures from acyclic starting compounds; b) to prepare a ring simultaneously with the
+introduction of a functional group:
+                      1. 2BuLi             Me3Si                 SiMe3          CF3COOH                   Pd
+ a) 2 HC CH                            F                                  G                  C10H12
+                2.                Cl           (C5H5)Co(CO)2
+                     Cl
+
+               b) HC C CH3 Co (CO)                           MgBr                                 Me3SiCl
+                                   2       8
+                                                   H                                    OMgBr                  K
+                 CH2=CH2                                   CuI
+5.    Write down structural formulae of F, G, C10H12, H, K.
+      The unique set of cycloaddition reactions provides a possibility to synthesize diverse
+polycyclic structures with the formation of several rings in one synthetic step. Thus, in the synthesis
+of estrone three rings were formed in a one step:
+                                         1. 3BuLi                             1. TsCl
+                                                                      L                 I (wC 41.38%)
+                                       2.          ; 3. H3O+                  2. NaI
+                                               O
+
+
+
+                                                           - 19 -

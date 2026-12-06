@@ -1,0 +1,36 @@
+          46th International Chemistry Olympiad                             Preparatory Problem
+               Hanoi, Vietnam – 2014                                        Solutions
+given mechanism agrees with the rate law and in this case the step 2 is rate-
+determining step of the reaction.
+The obtained rate laws clearly show the rate is dependent on the NaOH
+concentration. For a given concentration of NaOH, we may write
+         Rate of reaction = kobs [asp]
+                  k k [OH − ]
+Where kobs = 1 2               or k2K[OH-] (when k-1             k2)
+                    k −1 + k 2
+
+Constant kobs is proportional to [OH-] and is known as catalytic coefficient for the
+catalyst.
+
+
+
+
+Problem 36. Complex formation of ferric ion and salicylic acid
+
+1. n = 1, thus the empirical formula is Fe3+(H2Sal)
+2.
+2.1 The chemical equation:
+         H2Sal + Fe3+                           [Fe(Sal)]+ + 2 H+                        (1)
+                                 [ Fe( Sal )] × [ H + ]2               K eq × [ H + ]2
+2.2 K (1) = K f × K a1 × K a 2 =                           or   Kf =
+                                  [ H 2 Sal ] × [ Fe3+ ]                K a1 × K a 2
+
+[H+] need be calculated from initial concentration 0.0025 M and dissociation
+concentration during complex formation:
+                       [H+]eq = 0.0025 + 2 × [Fe(Sal)]+
+2.3 The average value is about 1.4 × 1016
+
+
+
+
+Chemistry: The flavor of life                                                                  172

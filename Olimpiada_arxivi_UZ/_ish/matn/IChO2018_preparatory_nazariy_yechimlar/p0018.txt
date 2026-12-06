@@ -1,0 +1,73 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+8.4   Cathode:                O2 + 4 e− + 4 H+ → 2 H2O
+      Anode:                  C4H10 + 8 H2O → 4 CO2 + 26 H+ + 26 e−
+8.5   The overall reaction is:
+      2 C4H10 + 13 O2 → 8 CO2 + 10 H2O
+      The reaction as accompanied by the transfer of 52 electrons. Hence, at standard
+      temperature:
+      Δ𝑓 𝐺°(H2 O(l)) = −237.3 kJ mol−1
+
+      Δ𝑓 𝐺°(CO2 (g)) = −393 − 298 × ((214 − (6 + 205)) × 10−3 ) = −393.9 kJ mol−1
+
+      Δ𝑓 𝐺°(C4 H10 (g)) = −17 kJ mol−1
+
+      Δ𝑓 𝐺°(O2 (g)) = 0
+
+      Δ𝑟 𝐺° = (8Δ𝑓 𝐺°(CO2 (g)) + 10Δ𝑓 𝐺°(H2 O(l))) − (2Δ𝑓 𝐺°(C4 H10 (g)) + 13Δ𝑓 𝐺°(O2 (g))) =
+      = (8 × (−393.9) + 10 × (−237.3)) − (2 × (−17) + 13 × 0) = −5 490 kJ mol−1
+
+                 Δ𝑟 𝐺°    −5 490 × 103
+      𝐸° = −           =−              = 1.09 V
+                 |𝑧|𝐹     52 × 96 485
+8.6   The ideal thermodynamic efficiency is determined as:
+             Δ𝑟 𝐺°                      −5 490.2
+      𝜂𝑡 =         =                                                  = 0.954
+             Δ𝑟 𝐻° (8 × (−393) + 10 × (−286)) − (2 × (−126) + 13 × 0)
+
+8.7   It is the same as in the previous answer. The overall reaction is the same.
+8.8   Anode:                  CH3OH + H2O → 6 H+ + 6 e− + CO2
+      Cathode:                O2 + 4 H+ + 4 e− → 2 H2O
+      Overall:                2 CH3OH + 3 O2 → 2 CO2 + 4 H2O
+8.9   Nernst equation
+                               𝑐H O 4 𝑝CO 2
+               𝑅𝑇             ( 𝑐°2 ) ( 𝑝° 2 )
+      𝐸 = 𝐸° −     ln
+               12𝐹     𝑐CH OH 2 𝑝O 3
+                      ( 𝑐°3 ) ( 𝑝°2 )
+      Any answer with correctly expressed activities (e.g. using molar fractions) is assumed to be
+      correct.
+8.10 We use van ’t Hoff equation, in which we substitute EMFs for equilibrium constants. We
+     obtain reaction enthalpy and Gibbs free energy changes, which we use to calculate the
+     entropy change:
+        𝐾(𝑇 )       Δ𝑟 𝐻° 1   1                            |𝑧|𝐹𝐸°        |𝑧|𝐹𝐸°(𝑇2 )        |𝑧|𝐹𝐸°(𝑇1 )       Δ𝑟 𝐻° 1   1
+      ln 𝐾(𝑇2 ) =    𝑅
+                         (𝑇 − 𝑇 ) ;       ln 𝐾(𝑇) =          𝑅𝑇
+                                                                    →        𝑅𝑇2
+                                                                                        −      𝑅𝑇1
+                                                                                                          =    𝑅
+                                                                                                                   (𝑇 − 𝑇 )
+             1             1   2                                                                                     1   2
+
+                       |𝑧|𝐹𝐸°(𝑇2 ) |𝑧|𝐹𝐸°(𝑇1 )                𝐸°(𝑇2 ) 𝐸°(𝑇1 )                       1.20 1.21
+                 𝑅×(              −            )       |𝑧|𝐹 × (       −       )       12 × 96 485 × (   −     )
+                           𝑅𝑇2         𝑅𝑇1                      𝑇2      𝑇1
+      Δ𝑟 𝐻° =                 1   1                =           1     1            =             1
+                                                                                                    373
+                                                                                                    1
+                                                                                                          298
+                                                                                                                    = −1 447 kJ mol−1
+                                −                                −                                −
+                             𝑇1 𝑇2                            𝑇1 𝑇2                            298 373
+
+
+      Δ𝑟 𝐺° = −|𝑧|𝐹𝐸°(𝑇1 ) = −12 × 96 485 × 1.21 = −1 401 kJ mol−1
+                 Δ𝑟 𝐻° − Δ𝑟 𝐺°   −1 447 × 103 − (−1 401 × 103 )
+      Δ𝑟 𝑆° =         𝑇1
+                               =              298
+                                                                = −154.4 J K −1 mol−1
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                                                www.50icho.eu                17

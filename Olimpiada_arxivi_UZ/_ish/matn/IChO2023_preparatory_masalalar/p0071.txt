@@ -1,0 +1,45 @@
+                                                                          Q20-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                              English (Official)
+
+Breaking Alkanes Apart
+In the 1960s in Switzerland, Prof. Tino Gäumann has studied how alkanes are decomposed by high-
+density gamma-ray radiolysis.
+When submitted to ionizing radiations, covalent bonds in alkane molecules are randomly broken, and
+the alkane molecule is transformed into fragments called radicals. We will ignore the case where two or
+more bonds are broken in the same molecule. These radicals recombine randomly. For example, irradi-
+ated methane CH4 is decomposed into H atoms and methyl radicals. Recombination of these fragments
+produces H2 , CH4 , and C2 H6 .
+For higher alkanes, both C-H and C-C bonds are broken, and for the scope of this problem, you can
+assume that all bonds break randomly with the same probability.
+Let's study the radiolysis of ethane (C2 H6 ) first. Assume that only one bond is broken in any molecule
+giving H atoms, methyl radicals (CH•3 ), and ethyl radicals (C2 H•5 ).
+
+    20.1     Draw all recombination products in the ethane radiolysis.
+
+
+    20.2     Calculate the probabilities of getting any formed radical in ethane radiolysis.
+
+When two radicals A and B join to form molecule AB, the probability of forming molecule AB by recom-
+bination is equal to 2·p(A)·p(B). If A=B, the probability of forming A2 is p2 (A). Recombination of the frag-
+ments in methane radiolysis therefore produces H2 , CH4 , and C2 H6 in a ratio of 1:2:1.
+
+    20.3     Find the ratio of all formed products obtained in the ethane radiolysis. If you could not
+             solve task 2, assume the probabilities of H• , CH•3 , and C2 H•5 to be 1/4, 2/4, and 1/4, respec-
+             tively.
+
+The number of products and their distribution from the radiolysis of a single alkane quickly become
+complex with increasing length or branching of the alkane. The simple step from ethane to propane
+(C3 H8 ) shall demonstrate this. Assume again that only one bond is broken in any molecule giving H
+atoms, methyl radicals (CH•3 ), ethyl radicals (C2 H•5 ), and two types of propyl radicals (C3 H•7 ).
+
+    20.4     Draw all recombination products in the propane radiolysis.
+
+
+    20.5     Determine the least likely and most likely product(s) in the radiolysis of propane.
+
+
+    20.6     Find the ratio of all formed n-alkanes obtained in the propane radiolysis.

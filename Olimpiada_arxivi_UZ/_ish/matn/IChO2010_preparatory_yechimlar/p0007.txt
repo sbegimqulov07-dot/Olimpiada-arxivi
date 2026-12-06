@@ -1,0 +1,57 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Problem 9
+a) Since one eigenstate is occupied by two electrons with opposite spin directions (up-spin
+   and down-spin), the quantum number n of the highest occupied level is N/2 for even N
+   and (N+1)/2 for odd N. The length of the chain L is expressed as a0(N-1). On the basis
+   of the given eigenenergy, the energy of the highest occupied level is written as
+                     N 2h2                                    ( N + 1) 2 h 2
+       EN =                         for even N and E N +1 =                   for odd N.
+         2
+                  32ma02 ( N − 1) 2                   2
+                                                            32ma02 ( N − 1) 2
+
+
+b) The           number      of     Na      atoms              present      in      1.00    mg        of   Na   is
+                          1.00 × 10 −3
+   N = 6.02 × 10 23 ×                  = 2.617 × 1019 .
+                             23.0
+                                                                  h2 ⎧ N 2 − 4 ⎫
+  The energy width is expressed as E N − E1 =                           ⎨            ⎬   for even N
+                                                2
+                                                                32ma 02 ⎩ ( N − 1) 2 ⎭
+                            h 2 ⎧ ( N + 1) 2 − 4 ⎫
+  and E N +1 − E1 =               ⎨              ⎬ for odd N.
+             2
+                          32ma 02 ⎩ ( N − 1) 2 ⎭
+  Since N is extremely large, the energy width is calculated as
+           h2
+                = 1.16 × 10 −19 J for the both cases.
+         32ma02
+
+
+c) The energy gap for even N is ΔE = E N − E N ; using the equation obtained in (a), the
+                                                          +1
+                                                     2            2
+
+
+   equation for energy gap is rewritten as
+               h 2 ⎧ ( N + 2) 2 − N 2 ⎫   h 2 ( N + 1)
+    ΔE =             ⎨                ⎬ =              .
+             32ma 02 ⎩ ( N − 1) 2 ⎭ 8ma 02 ( N − 1) 2
+                                           h 2 ( N + 1)
+   We solve the equation ΔE =                               = EThermal (25 meV).
+                                          8ma 02 ( N − 1) 2
+                                          ( N − 1) 2        h2
+   This equation is rewritten as                     =                = 116.2 .
+                                            N +1       8ma02 EThermal
+   Thus, we obtain the quadratic equation N 2 − 118.2 N − 115.2 = 0 , and solve the equation
+   to obtain N = 119.2.
+   Therefore, at least 120 Na atoms are required when the energy gap is smaller than the
+   thermal energy 25 meV.
+
+
+
+Preparatory Problems                                                                                            6
+Solutions

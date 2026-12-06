@@ -1,0 +1,99 @@
+                                                                                                                             a
+
+                                                                                                                         b           O          O i Ph j
+                                                                                                                                 c
+                                                                                                                                         h         g
+                                                                                                                         d                                   O
+                                                                                                                                     O                                  O H
+                                                                                                                             e                  f O
+                                                                                                     e                                                             k
+                                                                                                                                            O                               n
+                                                                       f’     * k’
+
+
+
+
+                                                               0.20
+
+
+
+
+                                                                                    0.12
+
+                                                                                              0.65
+                                                           4.40             4.30       4.20     4.10     4.00
+                                                       i
+
+
+                      j
+                                      CH2Cl2
+
+
+                                                                   k
+                                                                                                                g,h
+
+                                           f
+
+                                                                                   e                                                  d                b,c              a
+             145.42
+
+
+
+
+                                               38.28
+                                               56.87
+
+
+                                                           56.49
+
+                                                                       0.59
+                                                                       0.36
+                                                                       1.96
+
+
+
+
+                                                                                                                114.09
+
+
+
+
+                                                                                                                                     2.10
+
+                                                                                                                                                4.10
+
+
+                                                                                                                                                                 3.00
+                          7.0   6.0                5.0                             4.0                    3.0            2.0                                 1.0
+
+
+3. Give the definition of the number average degree of polymerization Xn.
+
+NMR provides access to the average degree of polymerization Xn,NMR and to the number
+averaged molecular weight Mn,NMR. For that, we compare the integrations of the protons at the
+end of the chains with those of protons of the main chain.
+4. By integration of appropriate peaks, determine Xn,NMR.
+5. Calculate Mn,NMR from this value knowing that the molecular weight of the monomer unit
+   and end chain are equal to 278 and 88 g mol‒1, respectively.
+6. In general, 1H NMR spectroscopy is an effective method to determine Mn. However, it
+   remains limited for very large polymers. Why? Choose the correct answer(s).
+              The peaks at the ends of the chains are not sufficiently resolved compared
+                   to the peaks of the main chain.
+              The integration of the different peaks observed may be distorted due to the
+                   observed peak broadening for high mass polymers.
+              The number of protons will be too high to be properly analyzed.
+
+The polymer is then analyzed by size exclusion chromatography (SEC, see question 12 in
+problem 14). The measured elution volumes can be related to the molar mass of the polymer
+obtained by, for example, the prior injection of a range of polystyrene samples of known masses
+(standard polymers). The obtained value for Mn,SEC is equal to 8950 g mol‒1.
+7. Compare Mn,NMR and Mn,SEC. How to explain this difference? Choose the correct
+   answer(s).
+               SEC is not a sufficiently precise analytical method.
+               Polystyrene has a larger hydrodynamic volume than that of polyBED.
+               Polystyrene has a smaller hydrodynamic volume than that of polyBED.
+8. Cite a property of polymers, not accessible by NMR, that SEC can provide.
+
+
+
+51st IChO – Preparatory problems                                                                                                                                                47

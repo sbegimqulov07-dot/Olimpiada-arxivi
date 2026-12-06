@@ -1,0 +1,76 @@
+       2.2a Using the Zimmerman-Traxler model, predict the arrangement of the reactants as
+
+       they come together to form the six-membered ring transition state in the reaction to
+
+       form F. Draw the substituents at positions labelled with numbers. If a position does not
+
+       have      a   substituent,   put    an   “X”   in   the   box.      Boxes   1   and   2   have   been   lled   in   as   an
+
+                                                                 2
+       example. You may use the abbreviation R                       as given in the scheme above.
+
+
+
+
+       2.2b Draw the structure of F showing all stereochemistry. You may use the abbreviation
+
+           2
+       R       as given in the scheme above.
+
+
+
+       Whilst stereochemical control is challenging synthetically, the biological synthesis controls
+
+       stereochemistry elegantly through an assembly line of various enzymes.
+
+
+
+       The       carbon   chain    is   built   up    through        the   addition    of    monomers.     These      units     are
+
+       connected via a thioester to Coenzyme A (CoA).
+
+
+
+       The functions of the various enzymes and proteins are shown in the table.
+
+
+
+       Abbreviation                 Name                                                Function
+
+
+                                  Acyl-carrier
+                 ACP                                             Carries growing chain between domains
+                                    protein
+
+
+                                                       Activates a carboxylic acid substrate to be loaded onto
+                 CoL              CoA-Ligase
+                                                                                        the ACP
+
+
+                  AT         Acyltransferase                         Selects monomer and transfers to ACP
+
+
+                                                       Accepts growing chain from previous ACP and activates
+
+                  KS          Ketosynthase             it for Claisen condensation with next monomer-loaded
+
+                                                                                             ACP
+
+
+
+                  KR          Ketoreductase            Reduces carbonyl of a previous monomer to a hydroxyl
+
+
+
+                                                       Forms     α, β-unsaturated thioester via elimination on the
+                  DH           Dehydratase
+                                                                                   previous monomer
+
+
+                                                       Reduces        α, β-unsaturated thioester to saturated chain
+                  ER         Enoylreductase
+                                                                             on the previous monomer
+  fi
+57th IChO 2025, UAE                                                                                                    Page 16 of 51
+Theory Exam, English (Official)

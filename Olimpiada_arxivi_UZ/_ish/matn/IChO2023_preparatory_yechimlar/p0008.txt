@@ -1,0 +1,51 @@
+Solutions (Theory)
+
+
+                                                                                    S3-1    English (Official)
+
+Solutions - What to do with CO2
+   3.1   The constant value k adds up to 2.69 ⋅ 105 ⋅ 1 ⋅ 5 ⋅ 10−6 ⋅ 2.35 ⋅ 10−3 = 3.15 ⋅ 10−3 unit of 𝑘 is C
+         (V–1/2 cm–2 s–1/2 )
+
+
+   3.2
+
+
+
+
+              y-axis: peak current in mA
+
+              x-axis: potential sweep rate in (V/s)1/2
+
+
+
+                                                                                      1/2
+              The plotted graph shows a slope of 14.94 ± 0.5 mA/(V/s) = 14.94 ⋅
+                           1/2
+              10 A/(V/s) . Since 𝑘 ⋅ 𝐴 = slope we have 𝐴 = slope/𝑘 and thus
+                −3
+
+              𝐴 = 14.94/3.15 = 4.74 ± 0.2 cm2 .
+
+
+
+                                           −
+   3.3   CO2 + H2 O + 2e− → CO + 2OH
+                                −
+         2H2 O + 2e− → H2 + 2OH
+
+
+   3.4   𝑛 = 𝑄          𝑡
+              𝑧 ⋅ 𝐹 = 𝐼 𝑧𝐹 ⟹ 𝐼 = 𝑛𝑧 𝐹𝑡 ⟹ 𝐼𝐶𝑂 = −(0.005mol ⋅ 2 ⋅ 96485A s / (36000 s) =
+         −0.0268A ⟹ 𝐼𝑡𝑜𝑡 = −0.0268A/0.76 = −0.0352A ⟹ 𝑗𝑡𝑜𝑡 = −0.0352 10 Acm2 =
+                        −2
+         −0.00352A cm
+         𝑛 = 𝑄          𝑡
+              𝑧 ⋅ 𝐹 = 𝐼 𝑧𝐹 ⟹ 𝐼 = 𝑛𝑧 𝐹𝑡 ⟹ 𝐼𝐶𝑂 = −(0.005mol ⋅ 2 ⋅ 96485A s / (36000 s) =
+         −0.0268A ⟹ 𝐼𝑡𝑜𝑡 = −0.0268A/0.76 = −0.0352A ⟹ 𝑗𝑡𝑜𝑡 = −0.0352 10 Acm2 =
+                        −2
+         −0.00352A cm
+
+                                               −2                          −2
+   3.5   𝑗𝐻2 = 𝑗𝑡𝑜𝑡 ⋅ 𝐹 𝐸𝐻2 = −0.00352A cm ⋅ 0.24 = −0.00084A cm                (of note, by convention ca-
+         thodic currents have a negative sign.

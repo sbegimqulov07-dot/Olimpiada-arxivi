@@ -1,0 +1,25 @@
+     The smallest possible structure in this series is an octahedron, where Q = 1, and (h, k) = (0,
+
+     1) or (1, 0). It has six vertices, eight triangular faces, and 12 edges. Nearest triangles are a
+
+     move of one face in one direction apart.
+
+
+
+
+     The second smallest structure is a cuboctahedron, where Q = 2. Nearest triangles are a
+
+     move of one face in each direction apart.
+
+
+
+
+     3.3 Complete the column in the table for Q = 2, describing the number of vertices, V,
+
+     number of edges E, the total number of faces, F, and the number of square faces, F 4.
+
+
+
+
+57th IChO 2025, UAE                                                                         Page 22 of 51
+Theory Exam, English (Official)

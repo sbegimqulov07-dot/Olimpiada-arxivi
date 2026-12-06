@@ -1,0 +1,40 @@
+Relative intensity for M+2 = 51:       (0.240/0.7491)×100      = 31.98%
+Relative intensity for M+3 = 52:       (0.0027/0.7491)×100     = 0.36%
+Relative intensity for M+4 = 53:       (8.1×10 /0.7491)×100 = 1×10−4%
+                                               −7
+
+Relative intensity for M+5 = 54:       (6×10−11/0.7491)×100 = 8×10−9%
+[A Java applet demonstrating the isotopic peaks encountered in mass spectrometry
+principles can be found at the Internet site
+http://www.chem.uoa.gr/applets/appletMS/appl_MS2.html.]
+
+1. Natural silicon consists of the following 3 stable isotopes: 28Si, 29Si, 30Si, whereas
+natural chlorine consists of the following 2 stable isotopes: 35Cl, 37Cl. How many
+isotopic lines are expected for the ionic fragment SiCl2+?
+
+2. The isotopic abundance for boron is: 10B 19.9%, 11B 80.1%, and for chlorine is:
+35
+   Cl 75.77%, 37Cl 24.23%. Which one of the following mass spectra patterns (A-E)
+corresponds to the ionic fragment BCl+?
+
+
+
+
+3. All the following ionic fragments: (a) N2+, (b) CO+, (c) CH2N+, (d) C2H4+ have
+nominal mass M = 28 and they cannot be resolved with a low resolution mass
+spectrometer. However, based on the relative intensity of the M+1 peak, identification
+still can be achieved. Identify the ionic fragment whose the relative intensity of the
+M+1 peak is 1.15. The following isotopic abundances are given:
+              1                  2
+       H:       H: 99.985%         H: 0.015%
+              12                 13
+       C:       C: 98.9%           C: 1.1%
+              14                 15
+       N:        N: 99.634%         N: 0.366%
+              16                 17                 18
+       O:        O: 99.762%         O: 0.038%          O: 0.20%
+
+
+
+
+                                           19

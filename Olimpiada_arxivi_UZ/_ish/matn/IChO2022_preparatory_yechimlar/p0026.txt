@@ -1,0 +1,58 @@
+        r H m (383K)   r H m (298K)  C p (T2  T1 )  77.57  6.3  (383  298) /1000  77.03 kJ mol1
+                                                 T
+        r Sm (383K)   r Sm (298K)   r C p ln 2  168.2  6.3  ln(383 / 298)  166.62 J K 1 mol1
+                                                 T1
+        r Gm (383K)   r H m  T  r Sm  77.03  383  166.62 /1000  13.21 kJ mol1
+       K     exp( r Gm / RT )  exp(13.211000 / 8.314 / 383)  0.0158  p (CO2 ) / p
+       p(CO2 )  K p  1.58 kPa
+
+The minimum partial pressure of CO2 needed is 1.58 kPa.
+24-3       Assume the initial amount of substance of PCl5 is 1mol.
+               PCl5 (g)          PCl3 (g)          Cl 2 (g)
+       t 0      1                  0                   0
+         eq     1 x                x                   x
+
+The molar mass of PCl5, M, is 208.5103 kg mol1. Assume PCl5 is an ideal gas.
+         M /V
+       pV  nRT  (1  x) RT  pM / 
+       x  pM /  RT  1  (105  208.5 103 ) / (4.8  8.314  440)  1  0.187 mol
+
+                                            x
+                                        (      p) 2
+                                                                       x2 p
+        r Gm   RT ln K p   RT ln[ 1  x
+                                                      1
+                                                         ]   RT ln(          )
+                                          1 x       p               1  x 2
+                                                                             p
+                                         (     p)
+                                          1 x
+        8.314  440  ln(0.187 2 / (1  0.187 2 )  12.14 kJ mol 1
+
+24-4
+
+                x2    p    y 2 0.5 p
+       Kp              
+              1  x2 p    1 y2 p
+         y2           x2           0.187 2
+               2          2               0.073
+       1 y2        1  x2       1  0.187 2
+       y  0.26 So the percentage of decomposition is 26%.
+
+
+
+
+Problem 25. The condensation of 1-butanol vapor
+25-1 According to the Kelvin equation:
+
+              2 M                  2  0.0261 74 103
+       r                  (                                 )  1.52 109 m
+             RT ln
+                      p         0.81103  8.314  273  ln 4
+                      p0
+
+                                                 4
+25-2 The volume of the droplet: V   r 3
+                                                 3
+
+                                                                                                              25

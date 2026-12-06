@@ -1,0 +1,31 @@
+                                                                              S6-2
+Theory - SOLUTIONS
+
+
+                                                                                      English (Official)
+
+
+
+  6.2   Compute the percentage of copper that reacted.                                        4pt
+        △ nmethane = pV/(RT) = 8 Pa ·10-3 m3 /(8.314 J·mol-1 ·K-1 · 528 K) = 1.822·10-6 mol
+        nCu = 4.3·10-2 · 0.2 g/(63.55 g·mol-1 ) = 1.353·10-4 mol.
+        Two copper are required per methane molecule. A fraction of 0.0269 (2.69%) of
+        the copper has reacted. (2 · 1.822·10-6 mol/1.353·10-4 mol)
+
+        for everything in the range of 2.6 to 2.8 %.; 4pt
+        if nCu was computed in the range 1.3 to 1.4·10-4 mol, but not more; 2pt
+        if the answer given is in the range 1.3-1.4% due to forgetting that there are 2
+        Cu per methane; 3pt
+        if in the answer to 6.1, the ratio of S1 to S2 sites was 2:1 and the percentage is
+        consistent with the number of sites in the answer to 6.1: 4pt
+
+
+  6.3   Experimental data is plotted in Figure 1. Based on this, decide on the (pseudo)       1pt
+        order of the oxidation of CH4 . Tick the box with the correct statement on the
+        answer sheet.
+        □ The reaction is of (pseudo) zeroth order.
+        ⊠ The reaction is of (pseudo) first order.
+        □ The reaction is of (pseudo) second order.
+        The semi-logarithmic plot is linear, which applies only to first-order reactions.
+        Because the contributing elementary reactions are bimolecular (CH4 and site
+        S1 as well as CH4 and site S2), it is of pseudo first order.

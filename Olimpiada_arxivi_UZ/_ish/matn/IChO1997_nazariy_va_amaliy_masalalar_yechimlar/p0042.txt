@@ -1,0 +1,49 @@
+                                     SOLUTION 5 (continued)
+
+ii)   Expected Steps of the Calculation:
+
+1.    From the percent composition of martensite (by mass), calculate the relative amounts of moles
+      of carbon and iron.
+2.    Bring the C/Fe molar ratio to one (1) unit cell (Note: 2 Fe atoms per unit cell).
+3.    Find the smallest whole number of C atoms for the smallest whole number of unit cell
+      (facultative).
+4.    Calculate the mass of iron per unit cell.
+5.    Calculate the mass of carbon per unit cell.
+6.    Calculate the total mass of carbon and iron in one unit cell.
+7.    Calculate the density of martensite [(martensite @ 4.3%C)] from the total mass of C and Fe
+      and volume (V1) of -iron bcc unit cell.
+
+
+ii)   Details:
+
+1.    In 100.0 g of martensite at 4.3%C:        (4.3 g C) / (12.011 g mol-1) = 0.36 mol C
+                                                  (95.7 g Fe) / (55.847 g mol-1) = 1.71 mol Fe
+
+      So we have 1 carbon atom for 4.8 iron atoms or
+      0.21 carbon atoms per iron atom
+
+2.    Martensite has a bcc crystal structure (2 iron atoms per unit cell).
+      [(1 C atom) / (4.8 Fe atoms)] x (2 Fe atoms / unit cell)
+      or: 0.42 carbon atoms per unit cell
+
+3.    5 carbon atoms [(0.42 C atom/0.42) x 5] in 12 unit cells [(1 unit cell/0.42) x 5].
+      5 carbon atoms dispersed in 12 unit cells
+
+4.    [(55.847 g/mol) / (6.02214 x 1023 atoms/mol)] x (2 atoms/unit cell of -Iron)
+      1.8547 x 10-22 g Fe per unit cell of -Iron
+
+5.    (12.011 g/mol) / (6.02214 x 1023 atoms/mol)
+      1.9945 x 10-23 g C per atom
+
+6.    [1.8547 x 10-22 g Fe + (0.42 C at. x 1.9945 x 10-23 g/C at.)] per unit cell
+      1.938 x 10-22 g C and Fe per unit cell
+
+7.    Each unit cell of -Iron occupies a volume, V1, of 2.356 x 10-23 cm3
+      (cf. Question i) 
+     (martensite @ 4.3% C) = (1.938 x 10-22 g C and Fe) / (2.356 x 10-23 cm3)
+      (martensite @ 4.3% C) = 8.228 g cm-3
+
+
+
+
+                                                - 13 -

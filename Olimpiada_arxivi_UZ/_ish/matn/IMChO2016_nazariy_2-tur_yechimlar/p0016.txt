@@ -1,0 +1,47 @@
+50th International Mendeleev Olympiad, 2016                                                      Moscow
+2nd theoretical tour                                                                            Solutions
+3.    a. (0.5 points) Using the equation obtained in (2), we calculate contact times for each feed rate
+value giving a Table:
+                                                    Yield, %
+                                τ, s
+                                         B        C          D         E
+                                1        0         2          0         9
+                                6        2        18          4        26
+                               12        6        22          9        38
+                               20       17        15         12        46
+                               30       40         5          2        50
+      b. (5 points) In revealing the kinetic scheme of reaction investigation of yield of each product
+on contact time plays a key role. The most demonstrative results can be obtained in graphical
+representation of Y(Xi) – contact time dependence for each product Xi. However, for such simple
+reaction one can reveal kinetic scheme even analytically.
+      Notice, that increase of contact time leads to increase in yield (or selectivity) for secondary
+stable products. That means if some product is secondary, its yield should be close to 0 at low
+contact times because it have no time to form; for some primary product one has to observe a sharp
+increase of its yield at low contact times. Furthermore, if the product is stable, its yield should grow
+with contact timeeven at high values of that; if it is unstable, its yield has to pass through a
+maximum and be close to 0 at high values.
+      Analyzing the dependences of yields on contact times and investigating of each product for it
+is primary/secondary (P/S) and stable/unstable (s/u), one reveal the kinetic scheme. In our case: B –
+Ps, C – Pu, D – Su, E – Ss. Therefore, the kinetic scheme should be the following:
+                                              B
+                                 A
+
+                                              C             D          E
+4.    a. (2 points) Notice, that sum of selectivities of all products at fixed contact time is equal to
+100% (or 1). Suppose Ci – conversion of A at contact time τi. Then, using the fact that selectivity
+S(X)i is the ratio of yield Y(X)i to conversion Ci (see (1)):
+
+
+we get the following equation for the sum of selectivities of all products at contact timeτi:
+
+
+
+where “prod” means sum of all products. Since conversion is fixed at the same contact time:
+
+
+
+Using the equation obtained, we calculate conversion of A at each contact time:
+
+
+
+                                                   - 16 -

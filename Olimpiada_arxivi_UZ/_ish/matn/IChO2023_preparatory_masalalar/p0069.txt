@@ -1,0 +1,60 @@
+                                                                            Q19-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                             English (Official)
+
+Predicting Indices
+Gas chromatography is an experimental technique used for analyzing mixtures of volatile substances.
+The mixture is injected at the entrance of a long, thin and hot glassy tube called the column. The column
+is internally covered by an absorbing but non-volatile substance called the stationary phase (e.g. a resin,
+an oil, etc.). A carrier gas is pushed through the column, and drives the injected air plus the injected
+substances through the column. The substances are separated while passing through the column. The
+more volatile a substance, the faster it passes through the column. All detection signals at the end of
+the column are recorded over time giving a so-called chromatogram. The time between the detection of
+air (i.e. the dead time) and the detection of another compound is called the reduced/adjusted retention
+time of the compound.
+Prof. E. Kovats, working at ETH Zurich from 1955 until 1967, observed that, at constant temperature, the
+retention times of successive homologues in the n-alkane series form a geometric sequence with factor
+𝑓 = 1.6 (e.g. 20.0 s, 32.0 s, 51.2 s, 81.9 s, 131.1 s, ...). For a given column at a given temperature, n-hexane
+has the retention time 𝑡6 = 100 s.
+
+     19.1    Calculate the retention times for the homologues series from n-hexane up to C10 H22 .
+             Transform your data to obtain a linear relationship that gives the retention time 𝑡𝑛 as a
+             function of the number of carbon atoms 𝑛.
+
+
+     19.2    Using the linear relationship, give a formula that gives 𝑡𝑛+1 from 𝑡𝑛 .
+
+
+If a mixture containing several successive n-alkanes and an unknown substance X is injected under the
+same conditions, the component X will leave the tube at a time 𝑡X between two consecutive bracketing
+n-alkanes: 𝑡𝑛 < 𝑡X < 𝑡𝑛+1 . In these cases, Kovats defined a retention index 𝑅X by the expression:
+
+                                                           log (𝑡X /𝑡𝑛 )
+                                        𝑅X = 100𝑛 + 100
+                                                          log (𝑡𝑛+1 /𝑡𝑛 )
+
+With this definition, n-alkanes have retention indices of 100𝑛. Experiment shows that the same consider-
+ations can be applied to any series of homologous compounds. So n-alcohols, or n-aldehydes, etc., have
+all consecutive retention indices which differ by a hundred: 𝑅X,𝑛+1 = 𝑅X,𝑛 + 100.
+
+
+
+     19.3    If X is a n-alcohol with a retention time of 𝑡X = 200 s under the same experimental condi-
+             tions as above, calculate its retention index 𝑅X .
+
+Kovats retention indices can also be obtained by programming the temperature of the column. If the
+tube is heated at a convenient constant rate (a couple of °C/min), this rate may be determined so that
+the n-alkanes get out at a time which is proportional to the number of C atoms 𝑛 again.
+These new retention indices 𝑅’X can also be calculated by another Kovats’ formula:
+
+                                                           𝑡′ − 𝑡′𝑛
+                                          𝑅X′ = 100𝑛 + 100 ′ X
+                                                          𝑡𝑛+1 − 𝑡′𝑛
+
+where 𝑡′𝑛 is the retention time of the previous normal alkane with 𝑛 C atoms, before 𝑡′X .
+Retention indices obtained by the isothermal method are considered as equal to those obtained by
+the temperature programming approach. As such, Kovats indices can be considered to be system-
+independent and fundamental alike to molar masses or boiling points at normal pressure.

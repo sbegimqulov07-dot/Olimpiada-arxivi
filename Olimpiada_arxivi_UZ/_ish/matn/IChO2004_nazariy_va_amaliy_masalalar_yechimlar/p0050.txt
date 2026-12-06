@@ -1,0 +1,61 @@
+                               Name: ______________________
+   P1                 1
+                               Student code:             ___________                   P1          1
+
+
+1.1 You started with 2.54 g of polycarbonate. Determine the theoretical yield of bisphenol A in g.
+                                                                                        (2 points)
+     M1 (polycarbonate) = M1 (C16H14O3)nH2 ≈ M1 (C16H14O3) = 254.30 g/mol
+
+            m1 = 2.54 g
+
+            M2 (C15H16O2) = 228.31 g/mol
+
+            m2 = m1 · M1–1 · M2
+                                                                                         2.28 g
+    Theoretical yield of bisphenol A:
+exact answer: 2 points; incorrect mathematical rounding, more or less than two figures after the decimal
+point (e.g. 2.3 g, 2.281 g): 1 point; wrong or missing answer: 0 points.
+
+1.2 Determine your theoretical yield of bisphenol A bis(carboxymethyl)ether in g based on 2.00 g
+    bisphenol A.                                                                      (2 points)
+
+            M2 (C15H16O2) = 228.31 g/mol
+
+            m2 = 2.00 g
+
+            M3 (C19H20O6) = 344.39 g/mol
+
+            m3 = m2 · M2–1 · M3
+                                                                                         3.02 g
+    Theoretical yield of bisphenol A bis(carboxymethyl)ether:
+exact answer: 2 points; incorrect mathematical rounding, more or less than two figures after the decimal
+point (e.g. 3.0 g, 3.017 g): 1 point; wrong or missing answer: 0 points.
+
+1.3 Unwanted by-products are possible in the second step. Write down the structural formulas of
+    two most probable unwanted by-products.                                          (6 points)
+
+    1. Bisphenol A reacts only once with sodium chloroacetate (monosubstitution):
+
+                                   CH3
+
+        HO                         C           O              O
+
+                                   CH3             H2C    C
+
+                                                              OH
+                                                                                                       (3)
+    2. Alkaline hydrolysis of sodium chloroacetate:
+
+
+        H      O              O
+                   H 2C   C
+
+                              OH
+
+                                                                                                       (3)
+For each of the two answers - exact structural formula: 3 points, one careless mistake: 1 point less, two
+careless mistakes: 2 points less, wrong or missing answers: 0 points.
+
+
+final                                                                                                   1

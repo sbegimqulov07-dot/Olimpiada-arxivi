@@ -1,0 +1,56 @@
+50th International Mendeleev Olympiad, 2016                                                                           Moscow
+2nd theoretical tour                                                                                                 Solutions
+
+
+                         SECTION I. ANALYTICAL CHEMISTRY
+Problem 1 (author D.V. Kandaskalov)
+1.        From the equation λ=|z|·μ·F we can calculate the molar conductivity:
+l ( H ) = z × m × F = 1 × 3.63 × 10 -7 × 96500 = 35.03 mS × m 2 / mol
+     +
+
+
+l (OH - ) = z × m × F = 1 × 2.07 × 10 - 7 × 96500 = 19.98 mS × m 2 / mol
+(0.5 points for each value, total 1 point).
+
+The autoprotolysis of water gives the next concentration of ions: [H+] = [OH-] = 10–7 M, so:
+                        s = å li × c i = l H + × c H + + l OH - × c OH - = (l H + + l OH - ) × 10 -7 × 10 3 =
+                        = (35.03 × 10 -3 + 19.98 × 10 -3 ) × 10 -7 × 10 3 = 5.50 × 10 - 6 S/m
+The concentration was taken in mol/m3, and the molar conductivity in S·m2/mol (1 point).
+2. During the titration we add the ions Me+ and ОН– to Н+ and А–. The ions ОН– and Н+
+form Н2О. Thus, before the equivalent point we have: Me+, A–, H+; in the equivalent point:
+Me+, A–; after the equivalent point: Me+, A–, ОН– (0.5 points for each answer, total 1.5
+points).
+3. The nature of ions is changing after the equivalence point, thus the conductivity changes
+also. The intersection of the two lines corresponds to the equivalence point (Veq = 2.75 mL).
+From the graph we can determine that conductivity at the equivalence point is equal to 0.30
+S/m. This conductivity is related to Me+ and A– ions. Thus:
+                                                                                        c MOH × Veq
+                 s = å l i × c i = l M + × c M + + l A - × c A - = (l M + + l A - ) ×                 Þ
+                                                                                        VHA + Veq
+                                         s                                     0.300
+                  lM+ + lA- =                      × (VHA + Veq ) =                          -6
+                                                                                                × 52.75 × 10 - 6 =
+                                     c MOH × Veq                      0.500 × 10 × 2.75 × 10
+                                                                                3
+
+
+                                -3
+                  = 11.51 × 10 S × m 2 / mol
+Comparing the sum of molar conductivities with possible combinations of “cation–anion”
+we can see that there are only two combinations: (Na+, ClO4–) with Σλ = 11.53 or (Li+, Cl–),
+with Σλ = 11.49.
+Let analyze the initial point (V = 0 mL). There are only two ions: Н+ and А–. We can
+calculate the sum of molar conductivities:
+         s = å li × c i = l H + × c H + + l A - × c A - = (l H + + l A - ) × c HA Þ
+                          s      s                        1.175
+         lH+ + lA- =         =          × V HA =                             × (50 × 10 -6 ) = 42.73 S × m 2 / mol
+                         c HA c MOH × V          0.500 × 10 3 × 2.75 × 10 -6
+         Þ l A - = 42.73 - 35.03 = 7.70 S × m 2 / mol
+The obtained value could correspond to Cl– (λ = 7.63) or to Br– (λ = 7.80). As we have
+already shown that Br– is not possible, then the acid is HCl. In this case, the alkali is LiOH
+(2 points for each of both compounds, total 4 points).
+4. After the equivalence point the solution conductivity depends on three ions: Li+, Cl– and
+ОН–:
+
+
+                                                                 -1-

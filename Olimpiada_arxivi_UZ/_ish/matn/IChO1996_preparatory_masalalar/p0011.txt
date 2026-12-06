@@ -1,0 +1,60 @@
+28a. Olimpiada Internacional de Química - Problemas preparatorios                               www.haibinh.tk
+
+
+
+potencial del electrodo de platino inmerso en esta solución se estabilizó en 0.20 V (ENH). El volumen del extracto
+fue 0.50 L.
+
+
+         • Potencial estándar redox : E°(Fe3+/Fe2+) = 0.77 V.
+
+
+         • Constantes de estabilidad: β(FeY-) = 2⋅1025, β(FeY2-) = 4⋅1014.
+
+
+El factor prelogaritmíco en la ecuación de Nernst se tomará igual a 0.059.
+
+
+1.- Estime la cantidad de hierro extraída por agua de 100 g de este suelo (en mmol y miliequivalentes).
+
+
+
+
+         PROBLEMA 15.
+
+         En una muestra de agua de desecho de una planta que produce detergente se encontró una concentración
+total de Fe(III) de 5⋅10-3 M, y de Fe(II) de 5⋅10-5 M. El potencial redox de esta solución fue E = 0.84 V.
+
+
+1.- Estime la concentración de fluoruro en el agua de desecho, si se encontró que la muestra contiene iones
+         complejos FeF2+.
+
+
+2.- ¿Debería ser multada la planta por la violación de regulaciones ambientales, si el nivel máximo permisible de
+         fluoruro libre es de 2 mg/L?
+
+
+En los cálculos se pueden despreciar los efectos de la fuerza iónica.
+β(FeF2+) = 1⋅105, la M.A.R. del F = 19, E°(Fe3+/Fe2+) = 0.77 V.
+
+
+
+
+         PROBLEMA 16.
+
+         El nivel máximo permisible de H2S en el aire es de 0.01 mg/L. Se usó la titulación coulométrica para
+determinar la contaminación del aire de una planta. El ensayo se realizó como sigue: se generó yodo por la
+electrólisis de una solución de KI por 2 min con una corriente de 2 mA. Luego, 2 L de aire se burbujearon
+lentamente a través de la solución electrolizada, lo cual resultó en la pérdida completa del color del yodo. Después
+de agregar almidón, la solución fue electrolizada por 35 s con la misma corriente hasta aparecer un color azul.
+
+
+Rendimiento de corriente: 100%; Masa molar del H2S: 34.1; Constante de Faraday F = 96500 C/mol.
+
+
+1.- Escriba las reacciones que describen la generación del yodo y la titulación coulométrica.
+
+
+2.- ¿Cuál es el papel del almidón?
+
+                                                  Page 11 of 37

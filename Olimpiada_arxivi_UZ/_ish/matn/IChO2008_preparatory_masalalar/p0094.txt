@@ -1,0 +1,53 @@
+                       A plot of initial rate as a function of light intensity:
+
+                        3.0
+
+                        2.5                y = 1.0036E+00x + 3.6836E-01
+                                                  R2 = 9.9999E-01
+                        2.0
+     v0 (nmol/dm /s)
+ 3
+
+
+
+
+                        1.5
+
+                        1.0
+
+                        0.5
+
+                        0.0
+                              0.0           0.5             1.0             1.5         2.0            2.5
+                                                            I (nmol/s photon)
+                       The slope of this plot is the quantum yield for the loss of ClO2 (1.00). The intercept is
+                       the initial rate of the dark reaction.
+                       The quantum yield for the loss of iodine is obtained by taking the stoichiometry into
+                       account is 1.00 / 2.30 = 0.43.
+
+
+Problem 29
+a)                     At a given Na–Cl distance an electron jumps from Na to Cl. At this point the energy
+                       gain arising from the electrostatic attraction and the electron affinity of the Cl atom is
+                       exactly equivalent to the energy necessary to ionize the Na atom.
+                                    kq 2
+                       EI = EA +
+                                     R
+                       where EA = 348 kJ/mol = 5.78·10–19 J, EI = 496 kJ/mol = 8.24·10–19 J.
+                       Rearranging the equation to solve for R we obtain R = 939 pm.
+
+b)                     The distance will be larger as the excited Na atom can be ionized easier. In the
+                       equation above the ionization energy should be replaced with the value EI – Eex =
+                       445 kJ/mol. The distance is: 1432 pm.
+
+c)                     The formula for R, the distance where the electron jump occurs:
+                                kq 2
+                       R=
+                              EI − EA
+                       This value increases as EI – EA decreases. However it always remains positive as
+                       the largest electron affinity of the elements is smaller than the smallest ionization
+                       energy. Therefore for all possible (ionic) diatomics there is a well-defined R value
+                       beyond which the dissociated ions are less stable than the dissociated atoms.
+
+
+94

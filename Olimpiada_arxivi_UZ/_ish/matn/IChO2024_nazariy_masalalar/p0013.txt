@@ -1,0 +1,62 @@
+                                                                                 Q2-1
+Theory
+
+
+
+                                                                                             English (Official)
+
+Problem 2 Electronic nose
+
+Resistive gas sensors, especially those using semiconducting metal oxides (SMOX), are becoming increas-
+ingly popular. They can detect tiny amounts of impurities, are small and stable, and are easy to make
+and use. These features make SMOX sensors stand out among the many types of gas sensors that work
+on different physical and chemical principles.
+
+
+The mixed oxide X that has the normal spinel crystal structure, A2+ B3+ 2 O2− 4 , is an example of one of
+these SMOX materials. X can be obtained by decomposition of the crystalline hydrated metal oxalate
+                                                       ∘
+ZC2 O4 ⋅ kH2 O of metal Z on air. When heated to 140 C, the crystalline hydrate loses 19.7% of its mass.
+                                                                                  ∘            3
+Further heating in air leads to the formation of 2.407 g of black colored X at 500 C and 3.8 dm of carbon
+dioxide at 101325 Pa.
+
+
+     2.1     Determine the formula of X and the value of k in ZC2 O4 ⋅ kH2 O.                        4 pt
+
+
+
+                                                                                                             2+
+In the spinel structures oxygen atoms form a face centered cubic (FCC) lattice. In normal spinels the A
+                                                 3+
+cations occupy part of the tetrahedral, and the B cations occupy part of the octahedral lattice sites.
+
+
+     2.2     Calculate the percentage of the tetrahedral sites that is occupied in the case of       2 pt
+             a normal spinel A2+ B3+ 2 O2− 4 .
+
+
+
+In addition to the normal spinels, the MM′ 2 O4 general formula also describes the inverse and the mixed
+spinel structures. Here M are the tetrahedrally coordinated, M′ the octahedrally coordinated cations, but
+contrary to normal spinels, particular cations are not restricted to a single lattice site. A characteristic of
+                                                                                              0  5    10
+the inverse spinel structures is that the electron configuration of the M′ site cations is d , d or d .
+
+
+     2.3     Select on the answer sheet two of the given formulas, which correspond to the           1 pt
+             structure of inverse spinel: Fe3 O4 , NiFe2 O4 , Mn3 O4 , FeCr2 O4 .
+
+
+
+Semiconductors are materials whose orbitals contain a small excess or deficit of electrons, leading to
+negative or positive charges (holes), respectively. These charges can move through the semiconductor
+and allow it to conduct electricity. Chemical reactions can increase or decrease the charge on a semicon-
+ductor, altering its conductivity.
+
+
+X is an example of a semiconductor where electricity is carried by positive charges (holes). For a resistive
+gas sensor based on X, the resistance R is measured over time t, while passing a gas over the sensor.
+This allows redox reactions to occur between the gas and the semiconductor surface, which will change
+the resistance of the sensor depending on the donor/acceptor properties of the gas. Figure 1 shows the
+two different types of signal obtained this way.

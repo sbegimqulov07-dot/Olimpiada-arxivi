@@ -1,0 +1,47 @@
+11. Clock reactions
+Clock reactions show a sudden change in some property (typically color) after a period of
+induction. In iodine clock reactions iodide containing solutions are mixed with an oxidizer
+in the presence of thiosulfate and starch. After some time, the solution will suddenly turn
+blue due to the starch-iodine complex forming.
+Measuring the time needed for this reaction gives an opportunity to study the iodide –
+oxidizer reactions, determining reaction orders and rate constants based on initial
+reaction rates.
+The reaction between Fe(III) ions and iodide can be studied in this way. When the blue
+color appears that shows that the thiosulfate present was all used up. If a small quantity
+of thiosulfate is used, we can suppose that the concentration of other reagents will not
+change. Based on this and the stoichiometry of the reactions, we can use the following:
+                                              2−        2−
+                   Δ[Fe 3+ ]    Δ[S 2 O 3 ] [S 2 O 3 ]0
+          v0 ≈ −             =−            =
+                     Δt             Δt           Δt                (1)
+                                                   2−
+                           n       m      [S 2 O 3 ]0
+          v0 = k[Fe 3+ ]0 [I − ]0 =
+                                               Δt                  (2)
+The following was found for the Δt period when the three concentrations were changed:
+          [S 2 O 3 2–] 0           [KI] 0   [Fe(NO 3 ) 3 ] 0
+                                                                        Δt (s)
+        (mmol∙dm–3)             (mmol∙dm–3) (mmol∙dm–3)
+           variable                 20.0        6.5          Δt = 2.32∙104[S 2 O 3 2–] 0
+               0.2                variable      8.5          Δt = 1.54∙10–3 ([I–] 0 ) –1.98
+             0.25                   13.0      variable       Δt = 5.01∙10–2 ([Fe3+] 0 ) –1.05
+
+11.1.     Give the balanced equation for the reaction of Fe(III) and I–.
+11.2.     How does the initial rate depend on the initial thiosulfate concentration?
+11.3.     Give the individual and the overall reaction orders? Give the rate equation.
+11.4.     Give the unit of the rate constant? Calculate the rate constant from the three sets
+          of experiments. Considering that a 10% margin of error is often acceptable in
+          reaction kinetics, assess the quality of these experiments.
+The following mechanism was proposed:
+                           k1
+          I– + Fe3+                 FeI2+               (3)
+                           k-1
+
+                           k2
+          I– + FeI2+                   Fe2+ + I 2 –     (4)
+                           k-2
+                           k3
+          I 2 – + Fe3+                  I 2 + Fe2+      (5)
+
+
+56th IChO Preparatory Problems                                                                  59

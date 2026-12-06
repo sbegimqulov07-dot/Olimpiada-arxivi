@@ -1,0 +1,49 @@
+30th International Chemistry Olympiad Preparatory Problems
+b).   The molecular orbitals of H2 are formed by combining, in equal amounts, the 1s
+      atomic orbitals on each of the hydrogen atoms. Two molecular orbitals are
+      formed: one lying higher in energy than the 1s atomic orbitals, and the other lying
+      lower in energy. The lower MO is formed from the in-phase combination of the
+      1s atomic orbitals on each hydrogen atom. The higher MO is formed from the
+      out-of-phase combination. With reference to the above diagram we may write:
+                      σ = φ1 + φ2              and           σ* = φ1 - φ2
+
+c).     It is called an antibonding molecular orbital because it results in a net decrease
+      in electron density between the atoms.
+d).
+
+                                π∗         j
+      2pz
+                                 π         i
+
+
+
+                                 σ∗        h
+      2py
+                                 σ         g
+
+                                                                       z
+                                 π∗        f
+      2px
+                                 π         e                                       y
+
+                                                                 x
+
+                                 σ∗        d
+      2s
+
+                                 σ         c
+
+
+                                 σ∗        b
+      1s
+                                 σ         a
+
+
+
+                    O2
+
+e).   The end-on overlap of two p atomic orbitals in g is much better than the side-on
+      overlap in e or i. Thus the amount of bonding character in g is larger and hence
+      the energy of the orbital is lower.
+
+46                                                       Melbourne, Australia, July 1998

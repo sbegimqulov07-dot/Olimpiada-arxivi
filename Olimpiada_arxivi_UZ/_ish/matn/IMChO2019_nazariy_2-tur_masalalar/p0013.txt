@@ -1,0 +1,41 @@
+53rd International Mendeleev Olympiad, 2019                                                Saint Petersburg
+2nd theoretical tour                                                                              Problems
+Problem 3
+      The natural mineral tetrahedrite with composition Cu12X4S13 is currently a highly efficient
+thermoelectric material. The brown gas and white precipitate A was formed under the
+decomposition of tetrahedrite by concentrated nitric acid. The filtered precipitate reacts with zinc in
+hydrochloric acid solution to form gas B, which, when passed through a heated glass tube,
+decomposes to form a metal mirror on the inner surface of the tube. This mirror does not dissolve in
+alkaline sodium hypochlorite solution.
+1.    Identify unknown compounds and write the mentioned chemical reactions if it is known that
+the oxidation state of X element in a tetrahedrite is less than in A.
+      The mineral crystallizes in a cubic system with a unit cell parameter of 10.33Å. In single unit
+cell of a tetrahedrite: twenty-four copper atoms are located on the edges of the unit cell, the same
+number of copper atoms – on the faces, and the remaining six copper atoms are located inside the
+unit cell.
+2.    Calculate the number of formula units in single unit cell of tetrahedrite and indicate the
+number of sulfur atoms located inside the unit cell, if it is known that all remaining sulfur atoms
+occupy only the vertices of the unit cell.
+3.    Calculate the theoretical density of tetrahedrite.
+      The efficiency of a thermoelectric material is estimated using the dimensionless
+thermoelectric figure of merit ZT, which is calculated as ZT = S2·T/(ρ·κ), where S is the Seebeck
+coefficient of the material, T is the absolute temperature, ρ is the specific electrical resistance of the
+material, κ is the thermal conductivity of the material. The following values were experimentally
+obtained for tetrahedrite (see the Table).
+                                 T, К     S, V/К       κ, W/m∙К      ZT
+                                 300      2.2·10-4        0.5      0.9075
+                                 600      2.5·10-4        1.5       1.25
+4.    Calculate the tetrahedrite band gap Eg, if it is known that it is related to the specific electrical
+conductivity (σ) by the Arrhenius equation σ(T) = σ0·exp(–Eg/(2kB∙T)). The Boltzmann constant is
+taken equal to 8.617∙10–5 eV/К.
+      The thermoelectric efficiency of tetrahedrite is increased by chemical modification. For
+example, the substitution of copper atoms by iron leads to a fast increase of the thermoelectric
+figure of merit.
+5.    Calculate the composition of iron-substituted tetrahedrite, if it is known that copper in
+tetrahedrite exists in two oxidation states: +1 and +2. The number of copper atoms in +2 oxidation
+state has decreased by 2 times, and all iron atoms possess +3 oxidation state after substitution.
+
+
+
+
+                                                     - 13 -

@@ -1,0 +1,37 @@
+Problem 17. Vitrimers
+     Vitrimers are a new type of material, in which chemical bonds are constantly exchanged. It has
+been developed in France by L. Leibler et al. in the early 2010s. These polymers can be easily processed
+at high temperature, which is used in self-healing materials. Here, we will examine an early example of
+vitrimer. The polymer network below was made using A and B under acidic conditions.
+
+         Scheme of
+     a polymer network                            A                                    B
+
+
+
+
+1. Write a structure for the reactive group Q in B, given that the network above is composed
+   of A’ and B’, interlinked by ester bonds (wiggly lines).
+
+
+
+
+                          A’                                               B’
+
+Each epoxy group in A reacts with two Q groups from B molecules, to form two esters. A has
+two epoxy groups and B has three Q groups. A is added to B in a 3:4 ratio. Of all the reactive
+groups (epoxy and Q groups), a fraction ζ reacts (conversion = ζ × 100), such that at 100%
+conversion (ζ = 1.0), all epoxy groups in A and all Q groups in B have reacted.
+2. Express the average number of ester bonds formed per molecule of A, nEA, as a function
+   of ζ.
+3. Express the average number of ester bonds formed by a molecule B, nEB, as a function of
+   ζ.
+
+The total number of molecules A and B is given by N = NA + NB.
+4. Calculate the total number of formed ester bonds, NE, expressed as a function of NA, NB,
+   nEA, and nEB.
+5. Calculate the average number of ester bonds attached to a molecule, 𝑛̅, as a function of ζ
+   (e.g. A’ has four ester bonds attached to it).
+
+
+51st IChO – Preparatory problems                                                                     48

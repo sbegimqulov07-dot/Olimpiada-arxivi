@@ -1,0 +1,46 @@
+Problem 14. MAGNESIUM DETERMINATION
+
+
+1.    Mg2+ + HPO42– + NH3 ® MgNH4PO4 (s)
+
+
+2.    2 MgNH4PO4 ® Mg2P2O7 + 2 NH3 + H2O
+
+
+3. Mr(MgO) = 24.31 + 16.00 = 40.31;
+Mr(Mg2P2O7) = 2×24.31 + 2×30.97 + 7×16.00 = 222.56;
+                                  2 ´ 40.31 0.1532
+                      ω(MgO) =             ´       ´ 100% = 3.08%
+                                   222.56 1.8005
+
+
+4.    2 MgHPO4 ® Mg2P2O7 + H2O
+      Mg(NH4)4(PO4)2 ® Mg(PO3)2 + 4 NH3 + 2 H2O
+(Mg3(PO4)2 ® no changes)
+      Mg(OH)2 ® MgO + H2O
+      (NH4)2HPO4 ® HPO3 + 2 NH3 + H2O
+      NH4Cl ® NH3 + HCl
+
+
+5.
+
+                                  Impurity              Error
+                                  MgHPO4                     0
+                                  Mg(NH4)4(PO4)2             +
+                                  Mg3(PO4)2                  –
+                                  Mg(OH)2                    –
+                                  (NH4)2HPO4                 +
+                                  NH4Cl                      0
+
+The error is positive if the percentage (by mass) of magnesium in the annealing product is
+lower than that in Mg2P2O7, negative if higher and equal to zero if the same or if the impu-
+rity completely volatilizes during annealing.
+
+
+6. pH = –lg[H+] = –lgKw + lg[OH–]
+
+
+                                             K sp (Mg(OH) 2 )
+                                 [OH–] =                         ;
+                                                  [Mg 2+ ]
+                                                119

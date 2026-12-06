@@ -1,0 +1,78 @@
+                                                                              18. Semiconductors
+
+
+
+                                       In the context of sustainable energy in the UAE, a country investing heavily in solar
+
+                                       technology,       semiconductors         are      promising          materials     for    photovoltaic
+
+                                       cells. Semiconductors are materials with electrical conductivity between that of a
+
+                                       conductor (such as copper) and an insulator (such as rubber). This means they can
+
+                                       conduct     electricity    under   certain   conditions,     making      them    essential   in   modern
+
+                                       electronics. One such material is cadmium telluride (CdTe), which is being explored
+
+                                       for thin-   lm solar cells due to its e        ciency in converting solar energy to electrical
+
+                                       energy.
+
+
+
+                                       In this task, you will investigate the optical properties of CdTe, focussing on its band
+
+                                       gap, molecular orbital structure, and how its properties a                 ect solar cell e       ciency in
+
+                                       the UAE's sunlight conditions.
+
+
+
+                                       Molecular orbital structure
+
+
+
+                                       (a) CdTe is a II-VI compound semiconductor. Using MO theory, discuss how                               the
+
+                                       overlap between Cd 5s and 5p orbitals with Te 5p orbitals leads to the formation of
+
+                                       the conduction and valence bands.
+
+
+
+                                       Band gap calculation
+
+
+
+                                       The experimental band gap energy of CdTe is approximately 1.45 eV.
+
+
+
+                                       (b)   Calculate      the    cuto    wavelength      (   λcuto )    for   CdTe,   beyond      which     the
+
+
+                                       semiconductor becomes transparent to light. Use the formula:
+
+
+
+                                                                                    λcutoff = Ehc  g
+
+
+
+                                       where   Eg is the band gap energy (in Joules).
+
+                                       (c) Relate    this   cuto    wavelength to       the solar        spectrum in the UAE, where the
+
+                                       maximum sunlight intensity is at approximately 550 nm. How does the band gap of
+
+                                       CdTe make it suitable for photovoltaic applications in the UAE's sunlight conditions?
+fi
+               ffi
+                                     57th IChO 2025, UAE
+                          ff
+                               ffi
+                                                                                                                                    Page 85 of 119
+                                     Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+          ff
+                     ff
+     ff

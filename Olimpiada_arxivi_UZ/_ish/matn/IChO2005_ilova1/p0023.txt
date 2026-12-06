@@ -1,0 +1,38 @@
+Country:                                                Language:
+
+7-3    Another assumption frequently made is that the rates of oxygen atom production and
+       consumption are equal (this is called steady state).                            Under the steady state
+       approximation,              that       is   d[O]/dt    =     0,   show   that   the   rate   equation   is:
+                                          2
+              d [O3 ]       2k1 k 2 [O3 ]
+          −           =                        .
+                 dt     k −1 [O2 ] + k 2 [O3 ]
+
+
+
+One pathway for the destruction of ozone (2O3 Æ 3O2) in the upper atmosphere is catalyzed by
+Freons.       For instance, when CCl2F2 (Freon-12) migrates to the upper atmosphere, the ultraviolet
+photolysis of CCl2F2 may give rise to Cl atoms according to the following reaction:
+
+                            hν
+               CCl2F2              CF2Cl + Cl                (3)
+
+
+7-4    Chlorine atom can act as a catalyst for the destruction of ozone. The first slow step of
+       a Cl-catalyzed mechanism is proposed as follows:
+
+       Cl(g) + O3(g)        → ClO(g) + O2(g)                      (4)
+
+       Assuming a two-step mechanism, propose the second step in the mechanism.
+
+
+7-5    The activation energy for Cl-catalyzed destruction of ozone is 2.1 kJ/mol, while the
+       activation energy for the reaction without the presence of catalyst is 14.0 kJ/mol.
+       Estimate the ratio of the rate constant for the catalyzed reaction to that for the
+       uncatalyzed reaction at 25 oC. Assume the frequency factor is the same for each
+       reaction.
+
+
+
+
+                                                              23

@@ -1,0 +1,47 @@
+4. The total contribution of two Kekule structures is equal to the sum of squares of the
+moduli of all the corresponding coefficients in the linear combination:
+                                                    2            2
+                                          æ 2ö æ 2ö 4
+                                pKekule = ç   ÷ +ç   ÷ = .
+                                          è 5 ø è  5 ø 5
+
+
+It means that in a given state 80% of benzene molecules have one of the Kekule struc-
+tures, and 20% – one of the Dewar ones.
+
+
+5.
+                              Y ( x, t ) = c1 (t ) Y1 ( x) + c2 (t )Y 2 ( x)
+c1(t), c2(t) – are periodic functions of time with the boundary conditions c1(0) = 1, c1(p/w) =
+0, c2(0) = 0, c2(p/w) = 1. It is natural to express these coefficients via the sine and cosine
+trigonometric functions:
+
+                                           æ wt ö              æ wt ö
+                             c1 (t ) = cos ç ÷ , c2 (t ) = sin ç ÷
+                                           è 2 ø               è 2 ø
+After a quarter of a period, at t = p/(2w), the total wave function is a superposition of both
+states with equal weights:
+
+        æ p ö        æw p ö                 æw p ö              1             1
+      Y ç x, = ÷ cos ç      ÷ Y1 ( x) + sin ç      ÷ Y 2 ( x) =    Y1 ( x ) +    Y 2 ( x)
+        è 2w ø       è 2 2w ø               è 2 2w ø             2             2
+
+
+
+
+Problem 3. QUANTUM UNCERTAINTY
+
+
+1. From uncertainty relation it follows:
+                                                          h
+                                           DVmin =
+                                                        2mDx
+
+
+Of all the particles listed above, a O2 molecule, (e), has the largest mass and Dx and
+hence is characterized by smallest DVmin. In three other cases (b)-(d) the particles have a
+comparable mass – proton (b, c) and H2 molecule, therefore uncertainty of velocity may be
+determined by localization length Dx. The uncertainty in position, Dx, is the largest for
+
+
+                                                   98

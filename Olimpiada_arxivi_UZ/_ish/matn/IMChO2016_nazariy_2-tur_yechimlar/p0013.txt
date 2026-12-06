@@ -1,0 +1,41 @@
+50th International Mendeleev Olympiad, 2016                                                            Moscow
+2nd theoretical tour                                                                                  Solutions
+
+
+                      SECTION III. PHYSICAL CHEMISTRY
+Problem 1 (authors E.N. Shved, G.M. Rozantsev)
+1.    Atom Н has one proton, that`s why for о-Н2 I = ½ + ½ = 1 (↑↑), for р-Н2 I = ½ – ½ = 0 (↑↓)
+(1 point).
+2.    ΔG° = –RTlnK and ΔG° = ΔH° – TΔS°, then lnK = ΔS°/R – ΔH°/RT. If ΔS°/R = А and
+ΔH°/R = В, we obtain lnK = A – B/T (1.5 points). For reaction о-Н2 = р-Н2 lnK = ln(χо/χр) = ln[χо/(1
+– χо)] = А – В/Т the equations can be solved in pairs.
+а) ln(0.03/0.97) = A + B/30, б) ln(0.342/0.658) = A + B/60, в) ln(0.614/0.386) = A + B/100
+From а) and б) А = 2.17, В = -169.3. From б) and в) А = 2.14, В = -167.5. From а) and в) А = 2.15,
+В = -168.5.
+Аav = 2.15 (0.5 points), Вav = -168.5 (0.5 points).
+cp = 1 - K/(1 + K) = 1/(1 + K): cp = 99.8 (20 K) и 88.7 (40 K) (1 point).
+K = 1 - (1 - cp)/cp: K = 3.09·10-2 (30 K), 0.520 (60 K) и 1.59 (100 K) (1.5 points, 5 points in total).
+3.    ΔH° = B·R = -168.4·8.314 = -1400 J/mol, ΔS° = A·R = 2.15·8.314 = 17.9 J/mol∙K (1 point).
+4.    dlnK/dT = ΔH°/RT2, K ≠ f(T) only if ΔH° = 0 (1 point).
+5.    ΔSI+II = ΔSI + ΔSII = 9.2×х – 8.314×[xlnx + (1 - x)ln(1 – x)] (0.5 points)
+                                 х             0.6     0.7         0.8     0.85
+                                ΔSI+II        11.10   11.52       11.52    11.34
+(0.5 points for the graph)
+                                                               From the graph ΔSI+II = max at х ≈ 0.75. More
+                                                      precise can be found if d(ΔSI+II)/dx = 0. Then 9.2 –
+                                                      Rln[x/(1 – x)] = 0; x/(1 – x) = 3.02 and х = 0.75
+                                                      (0.5 points). Since K = х/(1 – х) = 0.75/(1 – 0.75) = 3
+                                                      (0.5 points), that coincides with that provided in the
+                                                      condition (0.5 points, in total 2.5 points).
+                                                      6.       If the change of entropy in the reaction and at
+                                                      the change of T are equal, then the total entropy
+                                                      doesn`t change, аnd ΔSI+II = -ΔSIII, x = 0.75. In this
+case 9.2·0.75 – 8.314×(0.75×ln0.75 + 0.25×ln0.25) = -20.9×ln(T/600) and T = 345 K. At Т ≥ 345 K
+the scheme works (1 point).
+7.    D has one proton and 1 neutron, so D2 I = 4·½ = 2 (0.5 points). Possible spin states I: 0, 1, 2
+(0.5 points). For о-D2 they are 0 and 2, for p-D2 it is 1. (in total 1 point).
+
+
+
+
+                                                      - 13 -

@@ -1,0 +1,42 @@
+Name:                                                         Code:
+
+
+        In this equation, nx and ny are the quantum numbers for the energy state and are
+        integers between 1 and ∞, h is Planck’s constant, me is the mass of the electron
+        and Lx and Ly are the dimensions of the box.
+
+        For this problem, treat the  electrons of the PAHs as particles in a two
+        dimensional box. In this case, the quantum numbers nx and ny are independent.
+
+i. For this problem, assume that the benzene unit has x and y dimensions that are each of
+length d. Derive a general formula for the quantized energies of linear PAHs as a
+function of quantum numbers nx and ny, the length d, the number of fused rings w, and
+the fundamental constants h and me.
+
+
+
+
+ii. The energy level diagram below for pentacene shows qualitatively the energies and
+quantum numbers nx, ny, for all levels occupied by -electrons and the lowest unoccupied
+energy level, with the electrons of opposite spins represented as the arrows pointing up or
+down. The levels are labeled with quantum numbers (nx; ny).
+        Pentacene:
+                                         __ (3; 2)
+                                         ↑↓ (9; 1)
+                                         ↑↓ (2; 2)
+                                         ↑↓ (1; 2)
+                                         ↑↓ (8; 1)
+                                         ↑↓ (7; 1)
+                                         ↑↓ (6; 1)
+                                         ↑↓ (5; 1)
+                                         ↑↓ (4; 1)
+                                         ↑↓ (3; 1)
+                                         ↑↓ (2; 1)
+                                         ↑↓ (1; 1)
+
+
+
+
+                                                                                           43
+        th
+The 44 IChO – Theoretical Examination. The official English version

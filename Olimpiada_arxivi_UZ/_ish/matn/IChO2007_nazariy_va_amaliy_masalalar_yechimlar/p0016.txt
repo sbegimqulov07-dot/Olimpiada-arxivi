@@ -1,0 +1,56 @@
+by adding 0.12 mmol of tosyl chloride (TsCl). Polymerization was conducted for 1400 s. kp is
+1616 L∙mol-1s-1, and the steady state concentration of radicals is 1.76∙10-7mol∙L-1.
+                             CH3          CH3
+                     H2 C                                H 3C         O
+                               O
+                            O                             H 2C        O
+                             CH3                                                OSi(CH 3)3
+                                          SO2Cl
+
+
+
+                         MMA              TsCl                    HEMA-TMS
+
+
+8.2.1 Calculate mass (m) of the polymer obtained.
+
+In another experiment the time of MMA polymerization was changed, all the rest reaction
+conditions being the same. The mass of the obtained polymer was 0.73 g. Then 2-
+(trimethylsilyloxy)ethyl methacrylate, HEMA-TMS (23.7 mmol) was added to the mixture and
+polymerization was continued for another 1295 s. MMA and HEMA-TMS reactivities are the
+same under reaction conditions.
+8.2.2 Calculate degree of polymerization (DP) of the obtained polymer.
+8.2.3 Depict the structure of the obtained polymer (including end groups), showing MMA and
+HEMA-TMS units as A and B, respectively. If necessary, use the symbols in the copolymer
+structure representation: block (block), stat (statistical), alt (alternating), grad (gradient), graft
+(grafted). For example, (A65-graft-C100)-stat-B34 means that chains of polymer C are grafted on
+units A in the statistic copolymer of A and B.
+
+ATRP was applied to synthesize two block copolymers, P1 and P2. One block in both block-
+copolymers was the same and was synthesized from mono-(2-chloropropionyl)-polyethylene
+oxide used as a macroinitiator:
+
+                                                         O
+
+                                      O                                   CH3
+                               H3 C                58O
+
+
+                                                                 Cl
+The other block in P1 consisted of styrene (C), and in P2 of p-chloromethylstyrene (D) units.
+1
+ H NMR spectra of the macroinitiator, P1 and P2 are given below. Integral intensities of
+characteristic signals can be found in the table.
+
+8.3.1 Assign 1H NMR signals to substructures given in the Answer Sheet.
+8.3.2 Determine molar fractions of units C and D and molecular weights of P1 and P2.
+8.3.3 Write down all possible reactions of activation occurring during the synthesis of P1 and
+P2. You may use R symbol to depict any unchanged part of the macromolecule, but you should
+specify what substructure you use it for.
+8.3.4 Draw the structure of P1 and one of possible structures of P2 representing poly(ethylene
+oxide) chain by a wavy line and showing units of co-monomers as C and D, respectively.
+
+
+
+
+                                                                                      Official English version

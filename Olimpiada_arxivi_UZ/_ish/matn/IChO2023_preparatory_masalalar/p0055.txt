@@ -1,0 +1,29 @@
+                                                                      Q12-3
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+
+
+
+Consider a helix function with initial point at (𝑥 = 0, 𝑦 = 𝑟, 𝑧 = 0) and a 𝑧-axis located in the center
+of the helix, which the helix rotates around (see the figure). The angle 𝛼 is the inclination versus the
+horizontal 𝑋𝑌 -plane known as the helix angle. The angle 𝛽 is the angle of the helix turn, e.g., 𝛽 = 720∘
+corresponds to 2 complete turns of the helix. The 𝑥- and 𝑦-coordinates can be expressed as the functions
+of 𝛽: 𝑥 = 𝑟 ⋅ 𝑠𝑖𝑛𝛽 and 𝑦 = 𝑟 ⋅ 𝑐𝑜𝑠𝛽.
+
+    12.8    Derive the expression for the dependence of the total helix height on angles 𝛼 and 𝛽.
+
+
+    12.9    State under which conditions can the total height be represented as the linear function
+            of 𝛼 ⋅ 𝛽 product.
+
+
+    12.10   Deduce if it is possible to linearize 𝑧 as a function of 𝑥 or 𝑦 (instead of angle 𝛽) if 𝛼 is
+            constant.
+
+
+    12.11   Calculate the total length of the molecular chain (mm) of the DNA that has 2023 turns,
+            chain inclination 𝛼 = 20∘ and radius 𝑟 = 20 Å.

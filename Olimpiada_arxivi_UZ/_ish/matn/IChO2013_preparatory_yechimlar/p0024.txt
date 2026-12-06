@@ -1,0 +1,27 @@
+                                                                                                24
+4.     Both NADP+ reduction and ATP formation require one proton, and during H 2O oxidation
+two protons are released. Hence, the overall reaction equation of light stages is:
+                      NADP+ + ADP + Pi + h  ½ O2 + NADPH + ATP
+(water is not present in this reaction, because the number of H2O molecules oxidized to O2 is
+equal to the number of H2O molecules formed during ADP phosporylation).
+
+5.     The overall reaction is the sum of two reactions:
+                          H2O + NADP+ + h  ½ O2 + NADPH + H+
+and
+                                  ADP + Pi + H+  ATP + H2O.
+For the latter, the standard biochemical Gibbs energy is known (30.5 kJ/mol) and for the former
+it can be determined from the standard biochemical redox potentials.
+
+               G =  nFE =  2  96500  (0.82  (0.32)) 103 = 220 kJ/mol.
+The overall light stages reaction contains no protons, hence the standard Gibbs energy is the
+same as the standard biochemical Gibbs energy:
+
+                             G = G = 220  30.5  250.5 kJ/mol
+
+6.     This effect is easily understood using a simple orbital diagram (see Appendix in
+“Molecular Mechanisms of Photosynthesis” by R.E.Blankenship). In the ground state, a lost
+electron comes from the low-energy HOMO, while an acquired electron enters the high-energy
+LUMO. As a result, the molecule is neither a strong oxidant nor a good reductant. In the excited
+state, the situation is different: a lost electron leaves the high-energy LUMO, and the acquired
+electron comes to low-energy HOMO: both processes are energetically favorable, and the
+molecule can act both as a strong oxidant and a powerful reductant.

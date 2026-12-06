@@ -1,0 +1,45 @@
+                                                                     Student Code        AAA-1
+                                    Task 1A            a              b                  c        Total
+                                    13%           a1       a2   b1   b2    b3       c1       c2
+                                    Total         12        2    6    1     1        2        2    26
+                                    Score
+
+
+Accounted For 13% of Total Score
+Task 1A: Acid-base indicator and its application for pH measurement
+        Acid-base indicators are weak acids (or bases) that exhibit different colors when they
+are present in solution as their acidic form (HIn, color 1) or as their basic form (In-, color 2).
+They undergo the following reaction in dilute aqueous solution.
+
+                                         HIn     H+ + In-
+As the pH of a solution containing the indicator changes, the equilibrium shown above will be
+driven either towards reactants (HIn), or products (In-) causing the solution color to change
+depending on the concentration of each form present. In strongly acidic solution, most of the
+indicator will be present in the HIn form (color 1) and in strongly basic solutions, most of the
+indicator will be in the In- form (color 2). At intermediate pH values, the solution color will
+be a mix of color 1 (absorption at wavelength 1) and color 2 (absorption at wavelength 2),
+depending on the relative amounts of HIn and In- present.
+By monitoring the absorbance values at two wavelengths, the concentrations of HIn and In -
+can be calculated by using the following expressions.
+
+
+                                   Aλ1total    = Aλ1HIn + Aλ1In-
+                                               =  λ1HIn b[HIn] +  λ1In-b[In-]
+                                   Aλ2total    = Aλ2 HIn + Aλ2In-
+                                               =  λ2HIn b[HIn] +  λ2In-b[In-]
+
+
+where b is pathlength of solution and  is the molar absorptivity.
+At a certain pH value, the relative amounts of HIn and In- in solution are related to the acid
+dissociation constant (Ka) of the indicator, as shown in the following equation.
+
+                                         Ka = [H+][In-]
+                                                   [HIn]
+
+
+Therefore, for a given pH value, acid dissociation constant (Ka) of the indicator can be
+calculated when the relative amounts of HIn and In- in solution are known.
+
+
+
+Practical problems (official English version), 49th IChO 2017, Thailand                                 7

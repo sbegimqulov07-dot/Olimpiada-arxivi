@@ -1,0 +1,53 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY          Preparatory problems: THEORETICAL
+
+
+
+ Solution:
+
+
+
+25.1. The Benesi–Hildebrand plot is a straight line whose slope and intercept are equal to 1/εDSK
+and 1/εDS, respectively. Therefore, K is obtained as the intercept/slope ratio, whereas εDS is the
+intercept reciprocal.
+
+𝐼𝑛𝑡𝑒𝑟𝑐𝑒𝑝𝑡 = 1/𝜀𝐷𝑆 = 2.23 × 10−7
+
+𝜀𝐷𝑆 = 4.49 × 106 𝑚𝑜𝑙 −1 𝑑𝑚3 𝑐𝑚−1
+
+           1
+𝑆𝑙𝑜𝑝𝑒 =        = 6.20 × 10−11
+          𝐾εDS
+
+    2.23 × 10−7
+K=              = 3.60 × 103 mol−1 dm3
+   6.20 × 10−11
+
+25.2.
+
+                              𝐷     +        𝑆       ⇌     𝐷𝑆
+          Initially:
+                         9 × 10–5         9 × 10–5         ---
+
+         Reaction:
+                            –x               –x            +x
+
+  At equilibrium:      (9 × 10–5 – x)   (9 × 10–5 – x)     +x
+
+         [𝐷𝑆]         𝑥
+𝐾𝐷 =          =                = 3.60 × 103 mol−1 dm3
+        [D][S] (9 × 10−5 − 𝑥)2
+
+𝑥 = 1.84 × 10−5 𝑚𝑜𝑙 𝑑𝑚−3
+
+                                                  1.84 × 10−5
+𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛 𝑜𝑓 [𝐷𝑆] 𝑎𝑡 𝑒𝑞𝑢𝑖𝑙𝑖𝑏𝑟𝑖𝑢𝑚 =                                      × 100% = 11.4%
+                                         (2 × 7.16 × 10−5 ) + 1.8410−5
+
+25.3. 𝑟𝐺° = −𝑅𝑇𝑙𝑛 𝐾 = −8.3145 × 298.15 × 𝑙𝑛3.59 × 103 = −20.3 𝑘𝐽 𝑚𝑜𝑙 −1
+
+25.4. The relationship between the temperature and rate of reaction can be determined from the
+Arrhenius equation, 𝑘 = 𝐴𝑒 −𝐸𝑎/𝑅𝑇
+
+
+
+                                                                                              162

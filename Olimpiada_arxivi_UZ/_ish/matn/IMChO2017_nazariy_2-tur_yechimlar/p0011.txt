@@ -1,0 +1,51 @@
+51th International Mendeleev Olympiad, 2017                                                                                Astana
+2nd theoretical tour                                                                                                     Solutions
+
+                            (n-Bu)2XH2                                LiN(i-Pr)2           Sn(Bu-n)2 Li+ CH2Cl2/CH3Li
+                                                      Sn(Bu-n)2
+            II                                        III                                  IV
+
+                                     BCl3                                   (CH3)2N(CH2)3Li
+                   Sn(Bu-n)2                                        BCl                              B           S
+                                 - (n-Bu)2XCl2                                                           N
+                                                       H
+            Q1                                                                     HN(CH3)2
+                                                            ArLi
+
+                       Q2                                      B                                    B N
+                                                  T
+                 Sn
+                 (Bu-n)2                                                                            h
+
+
+
+Problem 3 (author Volochnyuk D.M.)
+1.       Transformation of maleic anhydride to С can be easily deciphered on the basis of supposition
+that the first step is photochemical [2+2]-cycloaddition. This is supported by brutto-formula and
+symmetry of compound А. Moreover, statement that [5]-ladderane was obtained by dimerization of
+hydrocarbon F demonstrates that brutto-formula of F is С6Н8. From symmetry of F and simple
+chemical logic it is possible to deduce that this is bicycle[2.2.0]hex-2-ene. This photochemical
+[2+2]-cycloaddition is usually referred to as Salomon-Kochi reaction.
+     O                       O   H                             H                         SO2    H       1. Na2S, EtOH
+            CH2=CH2                                   HO                                  O
+                                         LiAlH4                             MeSO2Cl                     2. H2O2, H2SO4        D
+     O                      O
+                  hu                        THF       HO                  Et3N, CH2Cl2     O
+                 MeCN            H                             H                          SO2   H C              SO2Cl2, Py
+     O                       O       A                  B
+                                                                                                                  CH2Cl2
+                                                                      H H H H            5% CuOTf        H           KOtBu
+                                                                                           C6H6                      DMSO
+                                                                                                                              E
+
+                                                                      H H H H                            H   F
+         The reaction of biselectrophilic compound C with sodium sulfide can be interpreted as double
+nucleophilic substitution affording tetrahdydrothiophene ring closure. The further oxidation
+produces sulfoxide that is confirmed be brutto-formula of D. The chlorination of D yields α-
+chlorosulfoxide that can exist in four diastereomeric forms. The treatment of this compound with
+base leads to elimination giving rise to alkene F (Ramber-Backlund reaction).
+
+
+
+
+                                                                   - 11 -

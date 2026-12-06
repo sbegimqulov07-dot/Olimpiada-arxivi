@@ -1,0 +1,52 @@
+                                       33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+
+
+15.    Compounds of nitrogen
+
+a.
+
+       i.     NO2 : No. of electrons in the valence shell around nitrogen
+              =5+0+2 =7
+
+              The Lewis structure for NO2 is as shown below.
+
+               .. . ..
+              :O: : N : O
+                        .. :
+
+              According to VSEPR, the molecule ideally should have linear
+              geometry. However, this molecule has one single unpaired electron
+              present on nitrogen. Due to the repulsion between the unpaired
+              electron and the other two bonded pairs of electrons, the observed
+              bond angle is less than 180 (132o). Thus, the shape of the molecule is
+              angular as shown below.
+                                    O
+
+
+                  . N
+                                   132o
+
+                                   O
+
+
+       ii.    NO2+: No. of electrons in the valence shell around nitrogen
+              = (5 + 2 + 2 –1 ) = 8
+
+              The Lewis structure is as shown below
+
+                 .. + ..
+               : O: : N : : O :
+
+
+              Thus, there are no non-bonded electrons present on nitrogen. The two
+              σ - bonds will prefer to stay at 180o to minimize repulsion between
+              bonded electron pairs giving a linear geometry (180o). The π-bonds do
+              not influence the shape.
+                     +
+              O      N         O
+
+
+
+84Mumbai, India, July 2001                                                                    84

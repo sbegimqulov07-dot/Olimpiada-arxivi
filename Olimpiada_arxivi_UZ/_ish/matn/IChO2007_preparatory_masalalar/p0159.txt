@@ -1,0 +1,59 @@
+where ktrM and ktrA are rate constants of chain transfer to monomer and compound A, re-
+
+spectively (in this task compound A is α-chlorotoluene). (According to transfer constant
+
+definition, k tr = CM × kp and k tr = CA × kp .)
+              M                     A
+
+
+
+                               Rp = kp × [M][P× ]
+
+
+Using expressions for the corresponding rates in the equation for Pn and carrying out
+transformations, we come to:
+
+                            ( 2kt,d + kt,c ) æ kin × fin [In] ö
+                                                                     1/ 2
+                       1                                                                [A]
+                          =                  ç                ÷             + CM + CA
+                       Pn      kp [M] çè k t,d + kt,c ÷ø                                [M]
+with kt,d and kt,c denoting rate constants for termination via disproportionation and recom-
+
+bination, respectively.
+
+
+Monomer concentration [M] = 9.4 g / (100.1 g/mol) / (10 g / 0.91 g/ml) = 8.5 mol/l.
+Concentration of the initiator [In] = 0.1 g / (164.2 g/mol) / (10 g / 0.91 g/ml) = 0.055 mol/l.
+Concentration of the chain transfer agent [A] = 0.5 g / (98.96 g/mol) / (10 g / 0.91 g/ml) =
+0.46 mol/l.
+Other values are given in task.
+
+
+Substituting the 2nd and 3rd items with numerals, we get:
+
+                       ( 2kt,d + kt,c ) æ kin × fin [In] ö
+                                                              1/ 2
+                  1
+                     =                  ç                ÷           + 1.0 × 10 -5 + 2.26 × 10-5
+                  Pn      kp [M] çè k t,d + k t,c ÷ø
+
+
+As disproportionation and recombination are described by similar kinetic equations (differ-
+ing only in the values of rate constants), one can substitute the sum k t,d + k t,c with the ob-
+
+served rate constant of chain termination k t . Then,
+
+                       ( kt,d + kt ) æ kin × fin [In] ö
+                                                       1/ 2
+                  1
+                     =               ç                ÷        + 1.0 × 10 -5 + 2.26 × 10 -5 =
+                  Pn      k p [M] çè k t,d + k t,c ÷ø
+                  = ( k t,d + 2.6 × 107 ) ×1.8 × 10-10 + 1.0 × 10 -5 + 2.26 × 10 -5
+
+
+Substituting Pn = 125, we get: kt,d = 1.8·107 l×mol–1×s–1.
+
+
+
+                                                    159

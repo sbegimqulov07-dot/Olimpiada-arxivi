@@ -1,0 +1,48 @@
+31st International Chemistry Olympiad Preparatory Problems
+
+
+       (ii)    From the empirical formula CrC4H8O5, the compound is
+               [Cr(CH3COO)2(H2O)]. Therefore, the ligands are acetate groups. Since the
+               acetate group (CH3COO) has a charge of -1, therefore, the oxidation state of
+               Cr is 2+.
+       (iii)   Cr2+ ion is a d4 system, i.e., having 4 electrons in the d orbitals. The
+               distribution of four electrons should be in the high spin type due to the low
+               strength of the ligands. This alone would make [Cr(CH3COO)2(H2O)] a
+               paramagnetic species.        However, from the experimental result this
+               compound is, in fact, a diamagnetic compound. This is because the
+               compound exists in the dimer form as shown.
+
+                                             CH 3
+
+                                             C           CH 3
+                                        O        O
+                                                     C
+                                             O           O
+
+                                 H2O    Cr       Cr          OH 2
+
+                                    O        O
+                                        C
+                                         O          O
+                                  H3C        C
+
+                                             CH 3
+In this structure, the two Cr atoms form a quadruple bond consisting of one sigma, two pi,
+and one delta bonds, giving a total bond order of four . The formation of the quadruple bond
+requires that all the d orbital electrons must be paired up. Therefore, in term of magnetic
+property, the compound in the dimer form is diamagnetic.
+
+Problem 16
+       (i)     P
+       (ii)    The simplest ( or empirical ) formula is CsCl.
+               Number of Cs atom ( at the center) = 1
+               Number of Cl atoms                    = (1/8) x 8 = 1
+                                        Cs : Cl      = 1 : 1
+       (iii)   Coordination number is 8.
+       (iv)    From the given information , the distance between the (100)plane can be
+               calculated by using Bragg’s Law.
+
+
+
+
+44                                                                  Bangkok, Thailand, July 1999

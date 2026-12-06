@@ -1,0 +1,56 @@
+                                                                                     Q5-3
+IChO
+
+
+
+                                                                                              English (Official)
+
+
+When a xylene solution of C is heated, it undergoes isomerization to give an equilibrium mixture of
+compounds D and E. The molar ratio is D : E = 1 : 40.0 at 50.0 ˚C and D : E = 1 : 20.0 at 120.0 ˚C.
+
+     A.3        Calculate Δ𝐻 for the transformation of D to E. Assume that Δ𝐻 does not de-            6pt
+                pend on temperature.
+
+The isomerization from C to D and to E proceeds via transformations of 𝜋-bonds into 𝜎-bonds without
+breaking any 𝜎-bonds. A 13 C NMR analysis revealed one signal for the Si2 C4 skeleton of D and two signals
+for that of E. The skeleton of D does not contain any three-membered rings, while E has two three-
+membered rings that share an edge.
+
+
+
+     A.4        Draw the structural formulae of D and E using R1 , R2 , Si, and C.                    10pt
+
+
+Part B
+Silicon is able to form highly coordinated compounds (> four substituents) with electronegative elements
+such as fluorine. As metal fluorides are often used as fluorination reagents, highly coordinated silicon
+fluorides also act as fluorination reagents.
+The fluorination reaction of CCl4 using Na2 SiF6 was carried out as follows.
+   • Standardization of Na2 SiF6 solution :
+· Preparation
+Aqueous solution F: 0.855 g of Na2 SiF6 (188.053 g mol–1 ) dissolved in water (total volume: 200 mL).
+Aqueous solution G: 6.86 g of Ce2 (SO4 )3 (568.424 g mol–1 ) dissolved in water (total volume: 200 mL).
+· Procedure
+Precipitation titration of a solution F (50.0 mL) by dropwise adding solution G in the presence of xylenol
+orange, which coordinates to Ce3+ , as an indicator. After adding 18.8 mL of solution G, the color of the
+solution changes from yellow to magenta. The generated precipitate is a binary compound that contains
+Ce3+ , and the only resulting silicon compound is Si(OH)4 .
+
+     B.1        Write the balanced equation for the reaction of Na2 SiF6 with Ce2 (SO4 )3 .           5pt
+
+
+   • Reaction of CCl4 with Na2 SiF6 :
+(Substance losses by e.g. evaporation are negligible during the following operations.)
+Na2 SiF6 (𝑥 [g]) was added to CCl4 (500.0 g) and heated to 300˚C in a sealed pressure-resistant reaction
+vessel. The unreacted Na2 SiF6 and generated NaCl were removed by filtration. The filtrate was diluted
+to a total volume of 1.00 L with CCl4 (solution H). The 29 Si and 19 F NMR spectra of solution H showed SiF4
+as the only silicon compound. In the 19 F NMR spectrum, in addition to SiF4 , signals corresponding to
+CFCl3 , CF2 Cl2 , CF3 Cl, and CF4 were observed (cf. Table 1). The integration ratios in the 19 F NMR spectrum
+are proportional to the number of fluorine nuclei.
+
+
+                                                     Table 1
+           19
+                F NMR data               CFCl3           CF2 Cl2        CF3 Cl          CF4
+           Integration ratio             45.0            65.0           18.0            2.0

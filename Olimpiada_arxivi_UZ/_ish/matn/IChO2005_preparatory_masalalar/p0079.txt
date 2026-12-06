@@ -1,0 +1,46 @@
+                 o                                              2+             2+
+       Ecell = E – (0.0592 / 2) log ([Mn ]right / [Mn ]left)
+                         -11                2+            2-
+       Ksp = 1.8×10            = [Mn ][CO3 ]
+           2+                          -8                       2+                  o
+       [Mn ]right = 1.0×10 M and [Mn ]left= 1.0 M with E = 0.0 V (both are Mn)
+                                                                     -8
+       Ecell = 0.0 - (0.0592 / 2) log (1.0×10 M / 1.0 M) = 0.237 V
+
+
+11-2
+
+
+
+
+       Reduction of O2 to H2O is obtained as (0.70V+1.76V) / 2 = 1.23 V,
+                     +             -                            o                                     : 2H2
+       for O2 + 4H + 4e → 2 H2O                                E = 1.23V
+             o
+       The E value could be obtained directly from the diagram by dividing the differences (2.46)
+       of O2 and H2O by the differences of the oxidation number (2).
+                                                      o                                               : 00
+       For H2O2 → O2 + H2O                           E = 1.06 > 0.0
+
+       The disproportionation reaction is spontaneous.
+
+
+11-3   The number of electron pair should be 5 (trigonal bipyramidal) with three electron pairs in
+       the equatorial plane, thus the molecular geometry of XeF2 is linear.
+                                   +             -        o                                           : 2H
+       2 H2O → O2 + 4H + 4e                            E = -1.23V
+                         +                  -
+       XeF2(aq) + 2H (aq) + 2e → Xe(g) + 2HF(aq)                           E° = 2.32V
+                               +
+       2 XeF2(aq) + 2H (aq) + 2 H2O → 2 Xe(g) + O2 + 4HF(aq)                            E° = 1.09 V
+
+       The decomposition of XeF2 in aqueous solution is favored in acidic solution.
+
+
+
+
+Answer 12: Metal Carbonyl Compounds
+
+12-1   Compound A is anionic, the absorption bands attributed to CO stretching appear at lower
+
+                                                                          73

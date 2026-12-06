@@ -1,0 +1,54 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+FeTiO3 + H2SO4 + 6H2O → FeSO4•7H2O + TiO2
+
+
+
+
+c) Chemical formula of neutralization:
+H2SO4 + CaCO3 → CaSO4•2H2O + CO2
+
+
+Sulfuric acid: M(H2SO4)=98.08, Calcium carbonate: M (CaCO3)=100.1
+
+
+The necessary amount of sulfuric acid for the reaction:
+                                 mFeTiO3          10.0 × 2
+                    nH 2SO 4 =             ×2 =            = 0.132mol
+                                 151.7             151.7
+The amount of surplus sulfuric acid:
+                                           25.0
+                    p H 2SO 4 = 18.00 ×         − 0.132 = 0.318mol
+                                           1000
+The necessary amount of calcium carbonate for the neutralization:
+                    xCaCO3 = 0.318mol × 100.1 = 31.8g
+
+
+m=31.8g
+
+
+Problem 13
+a) B＋C＋D－A＋E＝89 + 419 + 121 - (-437) + (-349) ＝ 717 kJ/mol
+
+
+                             K+(g)＋e＋Cl(g)
+            D: Enthalpy of dissociation of Cl2 (g),
+               121 kJ/mol（242/2）                               E: Electron affinity of Cl (g)
+              K+(g)＋e＋1/2Cl2(g)                                -349kJ/mol
+
+            C: Ionization energy of K (g),
+               419 kJ/mol                                        K+(g)＋Cl－(g)
+
+                    K(g)＋1/2Cl2(g)
+            B: Enthalpy of formation of KCl (s),
+                                                                F: Lattice energy of KCl (s),
+               89 kJ/mol
+                   K (s)＋1/2Cl2(g)                                717 kJ/mol
+
+Preparatory Problems                                                                            9
+            A: Enthalpy of formation of KCl (s),
+Solutions
+               -437 kJ/mol
+
+                             KCl (s)

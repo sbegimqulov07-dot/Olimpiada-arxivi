@@ -1,0 +1,43 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+          c = 2.997925 × 108 m s-1
+          h = 6.62618 × 10-34 J s
+          1 eV = 96.486 kJ mol-1 = 2.4180 × 1014 Hz.
+
+
+PROBLEM 13.
+     A student (the same unfortunate soul to have featured in Question 6) has received
+     a consignment of alkali halides, but – you guessed it – the labels have come off all
+     but one of the containers: the identified container is potassium bromide. The
+     laboratory in which she works does not have access to any spectroscopic
+     instruments: therefore, in an attempt to identify the unknown alkali halide
+     samples, she uses an ion-exchange column. The ion-exchange resin she selects is
+     a cross-linked polystyrene resin of the strong acid type, containing sulfonic acid
+     groups (–SO3H) from which only the protons can be exchanged. She analyzes the
+     six unknown alkali halide samples (and the KBr, as a test of the validity of the
+     method) in the following manner:
+     She weighs out 5.00 ± 0.01 g of each sample, which is dissolved in distilled water
+     in a 100 mL volumetric flask. 40 mL of each solution is passed through the
+     column; the eluant is collected in a 250 mL volumetric flask, and the column is
+     washed through twice with distilled water; the eluant sample is then made up to
+     250 mL. Before the next sample is run through the column, she recharges the
+     column resin by washing it with sufficient 1M HCl, and then with distilled water.
+     She titrates 50 mL aliquots of each eluant sample, in triplicate, against sodium
+     hydroxide solution (nominal concentration = 3.26 × 10-2 mol L-1) using
+     phenolphthalein as an indicator, obtaining the following results:
+
+
+                        Sample               Mean titre volume
+                        A                    21.15 ± 0.1 mL
+                        B                    29.30 ± 0.1 mL
+                        C                    7.40 ± 0.1 mL
+                        D                    21.20 ± 0.1 mL
+                        E                    10.30 ± 0.1 mL
+                        F                    29.15 ± 0.1 mL
+                        KBr                  10.25 ± 0.1 mL
+
+     In analyzing these results, you can assume that
+     •     each sample is of > 99 % purity
+     •     each container is both water- and air-tight
+
+14                                                       Melbourne, Australia, July 1998

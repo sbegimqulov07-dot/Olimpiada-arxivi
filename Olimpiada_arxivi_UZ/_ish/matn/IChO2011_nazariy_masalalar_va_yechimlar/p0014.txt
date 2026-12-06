@@ -1,0 +1,44 @@
+Name:                                                                       Code:
+        H2 + h  H          +     H
+                n= 1               1
+                   1               2
+                   2               1
+                   2               2
+                   ..              ..
+                    .               .
+
+   The energy of H2 molecule in its ground state is -31.675 eV
+    = 77.0 nm
+                                   ×                 ×
+    E(photon) =       =                                     = 2.58 10-18J
+                                        ×
+
+
+
+              = 2.58 10-18J                      9       =16.1 eV
+                                        60   0
+
+   E = E + E         -E      =–                 – (- 31.675) < 16.1 eV
+
+   n1 = 1, n2 = 1,
+   E =–              –                + 31.675 = 4.478 eV;
+
+   K.E. = 16.1- 4.478 = 11.6 eV
+   n1 = 1, n2 = 2 or n1 = 2, n2 = 1,
+
+   E = –             –                 + 31.675 = 14.677 eV;
+
+    K.E. = 16.1 – 14.677 = 1.4 eV
+
+   n1= 2, n2 = 2,         E = –             –               + 31.675 = 24.880 eV > 16.1 eV
+                                                                                   (5 pt)
+   Thus possibilities are
+        H2 + h  H          +     H
+                n= 1               1
+                   1               2
+                   2               1
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                      11

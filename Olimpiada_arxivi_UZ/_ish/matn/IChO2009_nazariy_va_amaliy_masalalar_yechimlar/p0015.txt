@@ -1,0 +1,35 @@
+                                         NAME:
+
+                                         STUDENT CODE:
+
+
+
+Model B
+
+Model B attempts to analyse the probability that the dust particles carry 0, 1 or 2 H
+atoms. The three states are linked by the following reaction scheme. The
+assumption is made that no more than 2 atoms may be adsorbed simultaneously.
+
+
+
+
+x0, x1 and x2 are the fractions of dust particles existing in state 0, 1 or 2, respectively.
+These fractions may be treated in the same way as concentrations in the following
+kinetic analysis. For a system in state m with fraction xm, the rates of the three
+possible processes are
+
+Adsorption (m → m + 1): rate = ka[H]xm
+
+Desorption (m → m − 1): rate = kdmxm
+
+Reaction (m → m − 2): rate = ½ kr m(m−1)xm
+
+
+
+e)     Write down equations for the rates of change, dxm / dt, of the fractions x0, x1
+       and x2.
+
+
+
+
+                                       Page 15 / 15

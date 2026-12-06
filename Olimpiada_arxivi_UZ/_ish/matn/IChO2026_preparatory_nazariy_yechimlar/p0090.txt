@@ -1,0 +1,56 @@
+         The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+6. From the data in the table in the condition, we construct the following graph and find the
+corresponding parameters of the linear function:
+
+                                                    𝐹 = 87.5 + 0.5[𝐏]
+
+                            110
+                            108                                      y = 0,5x + 87,5
+                            106
+                            104
+                            102
+                  F, a.u.
+
+
+
+
+                            100
+                             98
+                             96
+                             94
+                             92
+                             90
+                                  0           10         20              30            40   50
+                                                               [P], μM
+
+
+So, F0 = 87.50 arb.u., k = 0.5 arb.u.·μM−1.
+
+7. Let's calculate the concentration of AA at the beginning and at the end of the enzymatic
+reaction:
+
+          137.50 − 87.50                     90.65 − 87.50
+[𝐀𝐀]0 =                  = 100.0 μM; [𝐀𝐀]𝑡 =               = 6.3 μM.
+               0.5                                0.5
+Due to [S]0 ≫ 𝐾M = 0.2 μM during this enzymatic reaction, we simplify Michaelis-Menten
+kinetics as follows:
+
+      𝑟max [S]0             𝑟max [S]0
+𝑟=                  ≈                   = 𝑟max = 4.1 mM ∙ min−1 = 6.83 ∙ 10−5 M ∙ s −1
+     𝐾M + [S]0                [S ] 0
+
+     (100.0 − 6.3) ∙ 10−6
+𝑡=                        = 1.37 s
+         6.83 ∙ 10−5
+8. Co-treatment of the cell cultures with ethanol and Fomepizole, which inhibits ADH, markedly
+suppresses AAP-1 activation, with fluorescence signals comparable to basal levels (F1 ≈ F3 < F2),
+because there is no conversion of ethanol to AA. Conversely, inhibition of ALDH with
+CVT-10216 in the presence of ethanol, which leads to the intracellular accumulation of AA, further
+enhances the fluorescence signal (F2 < F4). So, F1 ≈ F3 < F2 < F4.
+
+
+
+
+                                                              90

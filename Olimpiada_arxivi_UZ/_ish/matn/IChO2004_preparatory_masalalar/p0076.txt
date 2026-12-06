@@ -1,0 +1,50 @@
+      - UL = ∆subH + ∆IEH +0.5·∆dissH + ∆EAH - ∆fH
+      UL = -(89 + 425 + 122 - 355 +438 kJ mol-1)
+      UL = -719 kJ mol-1
+      (If the lattice energy is defined in the opposite way the result will be + 719 kJmol-1)
+
+
+
+Solution problem 12: Metal Nanoclusters
+
+12.1 The potential of a half-cell is described by the Nernst equation:
+              RT        c(ox )
+     E = E0 +      ⋅ ln
+              nF        c(red )
+      The total voltage is:              U = E(cathode) – E(anode)
+
+      E = E0 + RTF-1ln(c(Ag+) mol-1L)
+                            RT     c ( Ag + )
+      U1 = E2 - E1 and U1 =    ⋅ ln 2
+                             F     c1( Ag + )
+      and with      U1 = 0.170 V                   c2(Ag+) = 0.01 mol L-1      c1(Ag+) = x mol L-1
+                  8.314 ⋅ 298.15      c ( Ag + )
+      0.170 V =                  V· ln 2
+                      96485           c1( Ag + )
+      c1(Ag+ ) = 1.337 ⋅ 10 −5 mol L-1
+      In the saturated solution c(Ag+) = c(Cl-) = 1.337·10-5 molL-1 and thus
+      Ksp = (1.337·10-5 molL-1)2                   Ksp = 1.788·10-10 mol2L-2
+
+12.2 For the right cell of (II):         E(AgCl) = 0.8 V + RTF-1ln(1.337· 10-5)
+                                         E(AgCl) = 0.512 V
+      thus                               U = E(AgCl) - E(Agn, Ag+)
+      and                                E(Agn/ Ag+) = E0(Agn/ Ag+) + RTF-1ln(0.01)
+      Ag10:                         E(Ag10/ Ag+) = 0.512 V - 0.430V = 0.082 V
+      E0(Ag10/ Ag+) = 0.082 V - RTF-1ln(0.01)             E0(Ag10/ Ag+) = 0.200 V
+      Ag5:                           E(Ag5/ Ag+) = 0.512 V - 1.030V = - 0.518 V
+      E0(Ag5/ Ag+)) = - 0.518 V - RTF-1ln(0.01)           E0(Ag5/ Ag+)) = -0.400 V
+
+12.3 The standard potential increases with increasing particle size until it reaches the bulk
+     value at a certain particle size.
+     The potential is lower for smaller particles, because they have a larger surface and the
+     process of crystallization is energetically less favourable for the surface atoms. Thus,
+     the free energy of formation of metallic silver is larger (less negative) for smaller
+     particles, i.e. the standard potential is lower. The effect decreases with increasing
+     particle size due to the decreasing relative amount of surface atoms.
+     Additional remark: However, the potential does not continuously increase with
+     increasing size. The electrochemical potentials of some small clusters of a certain size
+     are much higher. This is due to complete shells of these clusters (clusters consist of a
+     “magic number” of atoms) which make them more stable.
+     (Instead of the crystallization energy you can also argue with the sublimation energies
+     of silver atoms.)
+                                                                                                 73

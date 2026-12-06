@@ -1,0 +1,57 @@
+         The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+TRH+‧CB8 ⇌ TR‧CB8 + H+                         𝑝𝐾𝑎′
+
+Let's start with a pure TR solution. At pH ≈ 3, the TRH+ form predominates, and at pH ≈ 7, the
+TR form predominates, and accordingly, the absorbances Amax and Amin depend only on their
+concentrations respectively. At the point (Amax + Amin)/2, [TRH+] = [TR], therefore Ka = [H+], and
+from the graph, 𝑝𝐾𝑎 ≈ 5.2.
+
+Similarly, for the complex, 𝑝𝐾𝑎′ ≈ 6.7
+                                                                  𝐾
+From the thermodynamic cycle we find 𝐾TRH+ = 𝐾TR ‧ 𝐾𝑎′ = 4.42 ∙ 105 .
+                                                                      𝑎
+
+
+4. At pH = 4.0 the molar fraction of protonated form of tropicamide is higher:
+             [TRH+ ]            [H+ ]        10−4.0
+𝛼TRH+ = [TRH+]+[TRH] = [H+]+𝐾 = 10−4.0 +10−5.2 = 0.941
+                                        𝑎
+
+
+So, biologically active form is TRH+.
+
+5. Without CB8:
+             [TRH+ ]            [H+ ]        10−7.0
+𝛼TRH+ = [TRH+]+[TRH] = [H+]+𝐾 = 10−7.0 +10−5.2 = 0.0156
+                                        𝑎
+
+
+With CB8:
+                       [TRH+ ∙CB ]
+                            8               [H+ ]            10−7.0
+𝛼[TRH+∙CB8 ] = [TRH+∙CB ]+[TR∙CB   = [H+]+𝐾′ = 10−7.0 +10−6.7 = 0.334
+                           8     ]      8           𝑎
+
+                                                                          0.334
+The molar fraction of the protonated form of tropicamide increases by 0.0156 = 21.4 times in the
+presence of CB8.
+
+6. Reaction order for CPD is 2 due to the linear dependence of 1/[CPD] on reaction time. This
+dependence is as follows:
+
+              1     1                              850 − 300
+                 =       + 𝑘obs 𝑡 → slope = 𝑘obs =           = 0.14 M −1 s−1
+            [CPD] [CPD]0                           4000 − 0
+
+7. The rate of the dimerisation reaction is as follows:
+
+         𝑑[DCPD ∙ CB7 ]
+    𝑟=                  = 𝑘[(CPD)2 ∙ CB7 ] = 𝑘𝐾2 [CPD][CPD ∙ CB7 ] = 𝑘𝐾1 𝐾2 [CPD]2 [CB7 ].
+              𝑑𝑡
+
+
+
+
+                                                        32

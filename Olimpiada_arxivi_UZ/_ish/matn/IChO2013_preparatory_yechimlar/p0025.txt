@@ -1,0 +1,43 @@
+                                                                                              25
+
+7.     Consider two half-reactions:
+
+              Ox + e  R                                             )
+                                         (standard redox potential EOx/R
+
+and           Ox + e  R*                                            ).
+                                         (standard redox potential EOx/R*
+
+       The difference in their Gibbs energies is equal to the excitation energy:
+
+
+                                     
+                                       E
+                                  F EOx/R            
+                                          Ox/R* = Eex =
+                                                        hcN A
+                                                          
+                                                              ,
+
+whence it follows:
+
+                                           = E   hcN A .
+                                         EOx/R*
+                                                     F
+                                                Ox/R
+
+
+
+
+                                      6.63  1034  3.00  108  6.02  1023
+         +
+For P680 :     E
+                P680 /P680*
+                             = 1.10                                          =  0.72 V
+                                               680  109  96500
+                                         6.63  1034  3.00  108  6.02  1023
+For Chlorophyll : E 
+               +
+                     Chl /Chl*
+                                = 0.78                                          =  1.04 V
+                                                  680  109  96500

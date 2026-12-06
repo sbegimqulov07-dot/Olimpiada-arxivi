@@ -1,0 +1,50 @@
+                                                                                        S6-5
+Theory - SOLUTIONS
+
+
+                                                                                                  English (Official)
+
+
+
+    6.6     Derive the equation linear in time that relates I 2 (t) to the rate constant for the          3pt
+            loss of S1 sites.
+            Since I 2 (t) is proportional to [S1](t), we can use the rate law -d[S1]/dt = k𝑆1 [S1]
+            and the time dependence of [S1] that follows from the rate law [S1](t) = [S1](0)
+            exp(-k𝑆1 t).
+            Hence, I 2 (t) = I 2 (0) exp(-k𝑆1 t). By taking the logarithm, we linearize this equation,
+            ln I 2 (t) = ln I 2 (0) - k𝑆1 t and find that k𝑆1 is the negative of the slope of a plot of
+            ln I 2 (t) against t.
+
+            for correct result 3pt
+            for stopping at I 2 (t) = I 2 (0) exp(-k𝑆1 t) 2pt
+
+            Further clarification of marking scheme:
+            ln(I2(t)/I2(0) = -kt 3pt
+            ln(I2(0)/I2(t) = +kt 3pt
+            ln[S1](t) = ln[S1](0) - kt 2pt
+            d I2/dt = -k I2 1pt
+            correct equation for creation of product instead of loss of reactant 1pt
+            correct except for sign error 1pt
+            continuation error from 6.4 giving correct equations for 2nd-order process 2pt
+            (not full marks because it is clear that this does not match results of Fig 1)
+
+
+    6.7     Tick the boxes on the answer sheet for each measurement that needs to be                      3pt
+            calibrated with a known Cu(II) standard.
+            ⊠ Total number of paramagnetic Cu(II) sites in the sample
+            ⊠ Concentration of paramagnetic Cu(II) sites in the sample
+            □ Rate constant
+            □ Types of different paramagnetic Cu(II) species in the sample
+            For determining absolute number and concentration, we need to calibrate sig-
+            nal amplitude with respect to number of spins. The rate constant can be derived
+            from relative amplitudes in spectra obtained at different times, which does not
+            require calibration. The types of Cu(II) species can be inferred from the number
+            of spectral components and this also does not require calibration.
+
+            if all correct 3pt
+            if one error 2pt
+
+
+
+From EPR measurements, it is known that the rate constant for the reaction with S1 sites at 528 K is
+2.604×10-3 s-1 .

@@ -1,0 +1,56 @@
+                                           Magnets Going Nano
+
+18.1.
+
+    2 C24 H45 FeO6 + 64.5 O2 → 48 CO2 + 45 H2 O + 2 Fe                                                 (1)
+
+    C4 H8 O + 5.5 O2 → 4 CO2 + 4 H2 O                                                                  (2)
+
+18.2.       We first calculate the molecular weights and the amounts of both compounds fed into
+    the flame:
+
+    𝑀Fe(2−EHA)3 = 24 ∗ 𝑀C + 45 ∗ 𝑀H + 𝑀Fe + 6 ∗ 𝑀O
+                                g                g           g                g
+                  = 24 ∗ 12.01     + 45 ∗ 1.008     + 55.85      + 6 ∗ 16.00
+                               mol              mol         mol              mol
+                             g
+                  = 485.45
+                           mol
+                                              g               g            g           g
+    𝑀THF = 4 ∗ 𝑀C + 8 ∗ 𝑀H + 𝑀O = 4 ∗ 12.01      + 8 ∗ 1.008     + 16.00      = 72.10
+                                             mol             mol          mol         mol
+                        𝑚̇Fe(2−EHA)3   2.7 g/min
+    𝑛̇ Fe(2−EHA)3 =                  =           = 5.56 ∗ 10−3 mol/min
+                        𝑀Fe(2−EHA)3 485.45 g/mol
+               𝑚̇THF   1.8 g/min
+    𝑛̇ THF =         =           = 25.0 ∗ 10−3 mol/min
+               𝑀THF 72.10 g/mol
+    The stoichiometric amount of O2 based on feeds and reaction equations in task 1 are:
+                       𝜈O2 ,(1)                           64.5
+    𝑛̇ O2 ,(1) =                      ∗ 𝑛̇ Fe(2−EHA)3 =        ∗ 5.56 ∗ 10−3 mol/min = 0.179 mol/min
+                   𝜈Fe(2−EHA)3 ,(1)                        2
+                    𝜈O2 ,(2)            5.5
+    𝑛̇ O2 ,(2) =             ∗ 𝑛̇ 𝑇𝐻𝐹 =     ∗ 25.0 ∗ 10−3 mol/min = 0.138 mol/min
+                   𝜈THF,(2)              1
+
+    𝑛̇ O2 = 𝑛̇ O2 ,(1) + 𝑛̇ O2 ,(2) = 0.317 mol/min
+
+    Using the hint, the same total is found:
+                       𝜈O2 ,(1)
+    𝑛̇ O2 ,(1) =                      ∗ 𝑛̇ Fe(2−EHA)3 = 30 ∗ 5.56 ∗ 10−3 mol/min = 0.167 mol/min
+                   𝜈Fe(2−EHA)3 ,(1)
+                    𝜈O2 ,(2)
+    𝑛̇ O2 ,(2) =             ∗ 𝑛̇ THF = 6 ∗ 25.0 ∗ 10−3 mol/min = 0.150 mol/min
+                   𝜈THF,(2)
+
+    𝑛̇ O2 = 𝑛̇ O2 ,(1) + 𝑛̇ O2 ,(2) = 0.317 mol/min
+
+    The required volume feed of oxygen can then be calculated from the ideal gas law:
+
+             𝑛̇ O2 ∗ 𝑅 ∗ 𝑇 0.317 mol/min ∗ 8.3145 J/mol/K ∗ 298 K                m3          L
+    𝑉̇O2 =                =                   5
+                                                                  = 7.85 ∗ 10 −3
+                                                                                     = 7.85
+                    𝑝                      10 Pa                                 min        min
+    The same result can be obtained by performing the calculation for a fixed time interval, e.g.
+    1 min.

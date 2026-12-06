@@ -1,0 +1,54 @@
+                                                      O                                       O
+                                                                                                      R
+                                                              O
+                                                                   R
+
+         Entry     R                   Yield (%)                     ee%          Yield (%)               ee%
+
+         1         Et                        79                        95            69                   98
+
+         2         n-Pr                      54                        97            66                   92
+
+         3         Allyl                     59                        98            58                   98
+
+          ee: enantiomeric excess
+
+15-8   What is the ratio of (R)/(S) isomers of 6-allylcaprolactone in entry 3?
+
+15-9   MCPBA (meta-chloroperbenzoic acid) is a common oxidizing agent for Baeyer Villiger
+       reactions. Using MCPBA as an oxidizing agent, instead of yeast, for the above reaction,
+       what will be the ee% of the caprolactone product?
+
+
+
+
+Problem 16: Organic Synthesis
+
+One of the primary demands for the development of organic light emitting diodes (OLEDs) is the
+search for highly efficient luminescent materials which can be either small molecules or polymers.
+For example, fluorene, a methylene-bridged biphenyl, exhibits a higher quantum yield of
+fluorescence than biphenyl.
+
+                                   6     5        4   3
+                               7                          2
+                                   8                  1
+                                             9
+                                       Fluorene                                 Biphenyl
+
+
+Many fluorene derivatives have been developed that have subsequently found promising
+applications in flat-panel-display technology.                     In order to avoid intermolecular interactions, bulky
+substituents have been introduced at the C9 position of fluorene.                              One example of this is
+compound C, an interesting and useful building block in the development of a highly efficient blue
+light emitting material, the synthesis of which is shown in the following scheme.
+
+             NH2           1) NaNO2, HCl
+                              0-5 oC                          1) Mg, Et2O                  HOAc, HCl
+                                                      A                              B                    C (C25H16)
+                                                              2)                             reflux
+                           2) KI
+                                                                        O
+                                                              3) H2O
+
+
+                                                                   24

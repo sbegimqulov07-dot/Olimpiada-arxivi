@@ -1,0 +1,38 @@
+        46th International Chemistry Olympiad                        Preparatory Problem
+             Hanoi, Vietnam – 2014                                   Solutions
+               Experiment 2:                Hg2+ + 4CN-            → Hg(CN)42-
+                                            Mn2+ + Y4-            → MnY2-
+                                             Mg2+ + Y4-(excess) → MgY2-
+           CMn2+ × 20.00 = 25.00×0.040 – 20.00×0.025                                      (2)
+ According to (1) and (2): CMn = 0.025 M; CHg = 0.010 M
+                                     2+                     2+
+
+
+
+
+4.
+4.1 As Ka3/Ka4 > 1×104 and Ka4 < 10−9 only one endpoint can be determined for the
+titration of H2Y2−:
+       Titration reaction: H2Y2− + OH− →                    HY3− + H2O
+4.2 pHEP = pH(HY3−) = (pKa3 + pKa4)/ 2 = 8.21
+4.3 pHEP = pH(phenol red), hence the most suitable indicator is phenol red
+                                             X
+          Bromothymol blue                Phenol red                Phenolphtalein
+4.4
+If the final pH is 7.60 the percentage of H2Y2− that is titrated:
+               [HY3- ]                    K a3                   10-6.16
+                                =                   100 =                       100 = 96.5%
+        [H 2 Y 2- ] + [HY3- ]       [H + ] + K a3           10-6.16 + 10-7.60
+The volume of NaOH solution needed to reach pH of 7.60 is:
+                         VNaOH = V1 = (0.25 ×10 × 0.965)/0.2 = 12.06 (mL)
+                         VEP = V2 = (0.25 × 10)/0.20 = 12.50 (mL)
+   12.06 − 12.50
+q=               × 100% ≈ −3.5%
+       12.50
+(As 96.5% of H2Y2- is titrated, 3.5% of the analyte has not been titrated, or the
+error q = - 3.5%.)
+
+
+
+
+Chemistry: The flavor of life                                                                   114

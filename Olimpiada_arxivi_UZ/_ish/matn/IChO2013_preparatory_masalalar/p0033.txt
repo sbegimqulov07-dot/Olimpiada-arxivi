@@ -1,0 +1,64 @@
+IChO-2013                                                                                              Preparatory Problems
+
+
+The 1stgeneration pyrethroids are photochemically unstable, which stimulated development of
+new types of pyrethroids (of the 2nd and 3rd generations). In particular, substitution of the
+CH=C(CH3)2 fragment in chrysanthemic acid by the CH=CHal2 moiety increases photostability
+of pyrethroids. Thus, three compounds (cis-permethrin, Y, cypermethrin, Z, and deltamethrin,
+W) were prepared from cis-2-(2,2-dihalovinyl)-3,3-dimethylcyclopropane-1-carboxylic acid and
+3-phenoxybenzaldehyde according to the scheme below.
+
+                                         NaBH4                                       NaCN
+                            S                                                                           T
+                                                        O                                H+
+                                                                           OPh
+
+                                 Hal                              1) SOCl2
+                                                        OH                           Y, Z, or W
+                        Hal                                       2) S or T
+                                                   O
+
+
+5.     Write down the structural formulae of S, T, W, Y, Z. Note that the halide content in W,
+Y, Z is 31.6, 18.1, and 17.0 %, respectively.
+
+
+
+
+Problem 20. Heterocycles
+
+
+Chemists are fascinated with pyrroles and their benzannulated derivatives, indoles, for more than
+150 years owing to the high diversity of their transformations and a broad spectrum of
+bioactivity. Fischer synthesis starting from arylhydrazines and ketones is the classical method
+providing for various indoles. For a long time, the mechanism of this reaction was under
+discussion, and three pathways given below were considered as alternatives.
+                                              R2                                R2
+                                     X                 R1              X                 R1
+
+                                                   NH                                N
+X                                             N                                 N        H
+                        H+                    H                                 H
+                                a)
+              NH2                                                                                           R2
+          N                 R2                                             R2                                             R2
+          H         X              R1 3,3-sigmatropic X                                            X             R1   X
+                                                                                    R1                                         NH2
+                                            shift
+      +
+                                 NH          b)                              N                                N                R1
+                            N                                              NH H                             NH2 H         N
+          R1                H                                                                                             H
+ R2                     A
+      O                           H+
+                            c)                      R2                                   R2                                   R2
+                                          X                  R1            X                       R1                 X
+                                                                                              .
+                                                                                     .                                             R1
+                                                         NH2                                      NH2                     N
+                                                    N                                NH2                                  H
+                                                    H2
+
+
+
+                                                                  33

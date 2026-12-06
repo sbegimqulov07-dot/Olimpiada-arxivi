@@ -1,0 +1,45 @@
+Problem 3 (author V.N. Khvalyuk)
+1.   When action of concentrated hydrochloric acid on mineral pyrolusite (basic substance
+MnO2) by heating the following reaction takes place (0.5 points):
+                             MnO2 + 4HCl = MnCl2 + Cl2↑ + H2O
+2.   The chlorine content of 1000 ppm (in case of gases it is volume or molar ratio)
+                                            1000
+corresponds to its mole fraction = 1000000 = 10–3. The partial pressure of chlorine is
+
+10–3 ∙ 750 / 760 = 9.87∙10–4 atm (0.5 points).
+                                                   3163.7
+     At 20.0°С k20(Cl2) = 6.554∙105exp(– 273.15 + 20.0) = 13.476 atm∙dm3/mol (0.5 points).
+
+     At partial pressure of chlorine 9.87∙10–4 atm its molar concentration in the solution is
+         9.87∙10–4
+equal to 13.476 = 7.32∙10–5 mol/dm3. Mass concentration of Cl2 in such solution is equal to
+
+7.32∙10–5 ∙ 70.9 = 5.19∙10–3 g/dm3 = 5.19 mg/dm3 (1 point, 2 points in total).
+3.   The equilibrium takes place in solution:            Cl2 + H2O ⇄ H+ + Cl– + HOCl
+     In the presence of any significant amounts of HCl dissociation of very weak HOCl (Ka
+order of 10–7 – 10–8) can be neglected.
+                                      [H+][Cl–][HOCl]
+                                 K=        [Cl2]
+                            982798              5485.7
+     At 20.0°С lg K = – (273.15 + 20.0)2 + 273.15 + 20.0 – 10.7484 = –3.472 and this
+
+equilibrium constant is K = 10–3.472 = 3.373∙10–4 (1 point).
+     From the equilibrium equation it follows that [H+] = [Cl–] = [HOCl]. Substituting the
+                                                                   [HOCl][HOCl][HOCl]
+above values in the expression for the constant, we have: K =             [Cl2]       = 3.373∙10–4
+
+Solving this equation, we obtain [HOCl] = 2.91×10–3 М (1 point). Since [H+] = [HOCl], the
+pH of the solution is –lg 2.91∙10–3 = 2.54 (1 point, 3 points in total).
+4.   In solution the chlorine is present as Cl2, Cl– and HOCl. Since [Cl–] = [HOCl], the total
+solubility of chlorine is [Cl2] + [HOCl] (0.5 point).
+                                                   3163.7
+     At 10.0°С k10(Cl2) = 6.554∙105exp(– 273.15 + 10) = 9.205 atm∙dm3/mol. When chlorine
+
+partial pressure is 1.50 atm molar concentration of Cl2 in saturated solution is 1.50 / 9.205 =
+= 0.163 mol/dm3 (1 point).
+                                   982798                5485.7
+     At 10.0°С lg K = – (273.15 + 10.0)2 + 273.15 + 10.0 – 10.7484 = –3.633 and this
+
+equilibrium constant is K = 10–3.633 = 2.328∙10–4. HOCl concentration in the solution is equal
+to (0.163 ∙ 2.328∙10–4)⅓ = 0.0336 М (1 point).
+                                                   -8-

@@ -1,0 +1,46 @@
+                                             Problem 5
+                                                 (15 points)
+
+Iron metal melts at 1811 K. Between room temperature and its melting point, iron metal can exist in
+different allotropic or crystalline forms. From room temperature to 1185 K, the crystal structure of
+iron metal exists as a body-centered cubic (bcc) lattice known as -iron. From 1185 K to 1667 K, the
+structure becomes face-centered cubic (fcc) and is called -iron. Above 1667 K, and up to its melting
+point, iron reverts to a bcc structure similar to that of -iron. The latter phase is called -iron.
+
+
+i)      Given that the density of pure iron metal is 7.874 g cm-3 at 293 K,
+        a)       Calculate the atomic radius of iron (expressed in cm)
+        b)       Calculate its density (expressed in g cm-3) at 1250 K
+
+
+        Notes: Ignore the small effects due to the thermal expansion of the metal.
+                 Clearly define any symbols which you use, e.g. r = atomic radius of Fe
+
+
+Steel is an alloy of iron and carbon in which some of the interstitial spaces (“holes”) of the crystal
+lattice (iron) are occupied by small atoms (carbon). Its carbon content typically ranges from 0.1% to
+4.0%. In a blast-furnace, the melting of iron is facilitated when it contains 4.3% of carbon by mass. If
+this mixture is cooled too rapidly the carbon atoms remain dispersed within the -iron phase. This new
+solid, called martensite, is extremely hard and brittle. Although is it slightly distorted, the size of the
+unit cell of this solid (martensite) is the same as that of -iron (bcc).
+
+
+ii)     Assuming that the carbon atoms are evenly distributed in the iron structure,
+
+
+        a)       Calculate the average number of carbon atoms per unit cell of -iron in martensite
+                 containing 4.3% C by mass.
+        b)       Calculate the density (expressed in g cm-3) of this material.
+
+
+
+Molar masses and constants
+
+MFe = 55.847 g mol-1
+MC = 12.011 g mol-1
+NA = 6.02214 x 1023 mol-1
+
+
+
+
+                                                  -8-                                                         8

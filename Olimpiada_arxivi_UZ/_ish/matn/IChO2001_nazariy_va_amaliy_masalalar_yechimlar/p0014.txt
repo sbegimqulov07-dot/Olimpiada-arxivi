@@ -1,0 +1,52 @@
+33rd IChO  Problem 3                                       Student code:
+       (b)      it goes to the solid phase without
+                going through the liquid phase.
+
+       [Mark X in the correct box.]                                                  0.5
+mark
+
+
+
+3.6    Starting with the same pressure and temperature as above (in 3.5), CO2 is
+       compressed isothermally. In this process,
+
+       (a)     it goes first to the liquid phase and
+                then to the solid phase.
+
+
+       (b)     it goes to the solid phase without
+                going through the liquid phase.
+
+       [Mark X in the correct box.]                                                  0.5
+mark
+
+
+
+3.7    From the data given in the phase diagram, calculate the molar enthalpy
+       change of sublimation of CO2. Write down the formula used.
+
+
+
+
+              P2 ΔHsub  1  1
+         ln                                                         (1)
+              P1   R  T1 T2 
+
+
+          ΔHsub = 26.1 kJ mol1                                          (1)
+                                                                                 2 marks
+
+
+
+3.8    CO gas, used extensively in organic synthesis, can be obtained by reacting
+       CO2 gas with graphite. Use the data given below to show that the equilibrium
+       constant at 298.15 K is less than unity.
+
+       At 298.15 K
+                                                 1                    1   1
+       CO2(g) :         ΔH of = 393.51 kJ mol        ;   S=ο 213.79 JK mol
+
+
+
+
+Official version                                                           Page 14 of 58

@@ -1,0 +1,56 @@
+                                    ND
+                           THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+      where V stands for the volume of sodium hydroxide used at time t and V(8) for the
+      corresponding value at t(8).
+      t ∞ = t (8); V∞ = V (8)
+                                                           o             -3
+4.2 Calculate V(8) (density of tert-BuCl at 20 C: 850 kg m , molar mass of tert-BuCl:
+                    -1
+      92.5 g mol ).
+4.3 Fill in the table on the answer sheet whose columns will be:
+                                          V ∞ , ln V ∞
+      t (min), V (cm3 ), V ∞, V,
+                                         V∞ − V   V∞ − V
+      Draw the curve
+
+      ln    V ∞ = f (t)
+           V∞ − V
+
+4.4 Determine the value of k1 (give the value of t(0)).
+_______________
+
+
+SOLUTION
+4.1                  t-BuCl + H2O → t-BuOH + HCl
+      t=0           (t-BuCl)0
+      t             (t-BuCl)              (t-BuCl)0 – (t-BuCl)
+      t(8)                                (t-BuCl)0
+
+
+      d (HCl)    (t − BuCl)
+              =−            = k1 (t − BuCl)
+         dt          dt
+           (t − BuCl )0
+      ln                = k1 t
+            (t − BuCl )
+      t:
+                                                 V (NaOH) × c (NaOH) V × Y × 10 −2
+      c(HCl) = c0(t-BuCl) – c(t-BuCl) =                             =
+                                                       V (HCl)           10
+      t(8)
+                                  aY
+      c(HCl) = c0(t-BuCl) =
+                                  10
+                     (a − V ) Y
+      c(t-BuCl) =
+                        10
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2        469
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

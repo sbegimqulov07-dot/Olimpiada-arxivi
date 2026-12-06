@@ -1,0 +1,44 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 28. Nucleic acids
+Genetic information is encoded in a sequence of nucleobases which are bonded to
+a sugar–phosphate backbone. Deoxyribonucleic acid (DNA) contains adenine (A), cytosine (C),
+guanine (G), and thymine (T), whereas ribonucleic acid (RNA) contains uracil (U) instead of
+thymine.
+The most common structures of nucleobases are shown in Figure 1, but these are not the only
+possible ones. Since nucleobases contain a number of double bonds, they may occur in several
+different tautomeric forms. Note that even zwitterionic tautomers are possible in principle, but
+the tasks below deal only with uncharged molecular structures.
+
+
+
+
+Figure 1. Structural formulae of nucleobases A, C, G, T, and U bonded to sugar-phosphate
+backbone (R).
+28.1 Draw the structural formulae of all non-charged tautomers of cytosine. Assume the
+     nucleobase is bonded to the sugar–phosphate backbone. Consider any pair of imino E/Z
+     isomers as two different tautomers.
+DNA undergoes so-called hybridization, in which two DNA strands form a complex in a helical
+shape. Hydrogen bonds between the nucleobases contribute to the correct pairing of two
+complementary strands of double-stranded DNA (dsDNA). Cytosine pairs with guanine, and
+adenine pairs with thymine (Figure 2). However, the presence of a rare tautomer in one of the
+DNA strands opens the possibility for non-standard pairing of nucleobases.
+
+
+
+
+                              Figure 2. Standard DNA base pairs.
+28.2 Draw the structural formulae of the non-standard pairs T–G*, T*–G, A–C* and A*–C,
+     where any minor uncharged tautomer is marked with an asterisk. Keep the relative
+     orientation of the sugar–phosphate backbone the same as in the standard pairs and
+     maximize the number of hydrogen bonds between the nucleobases.
+
+Spectrophotometry is an experimental technique that is particularly useful for investigating
+nucleic acids. Being aromatic, nucleobases absorb electromagnetic radiation in the UV range.
+At 260 nm, sample 1 of a nucleic acid with an unknown concentration of adenine transmits 11%
+UV light. A standard solution in which the concentration of adenine amounts to 27 μmol dm−3,
+absorbs 57% UV light at the same wavelength.
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu      60

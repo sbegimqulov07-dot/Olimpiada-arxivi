@@ -1,0 +1,65 @@
+                           THE NINETEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Veszprém - Budapest 1987, Hungary
+
+
+
+
+PROBLEM 2
+                                                                                                                                 3
+      500 mg of a hydrated sodium salt of phosphoric acid are dissolved in 50.0 cm of 0.1
+                                                                                                                    3                  3
+molar sulphuric acid. This solution is diluted with distilled water to 100.0 cm and 20.0 cm
+of it are titrated with 0.100 molar NaOH solution using thymolphthalein as indicator. The
+                                                                    3
+average of the burette reading is 26.53 cm . The pH at the end-point is 10.00.
+Problems:
+                                                                                                                        n-3
+a) Calculate the percentage distribution by moles of all protonated HnPO4                                                     species at
+     the end-point.
+b) What is the stoichiometric formula of the salt?
+The cumulative protonation constants are given by
+                    n-3
+            [    4 ]
+      β n = HnPO
+              3-  + n
+           [PO 4 ][H ]
+where logβ1 = 11.70; logβ2 = 18.6; logβ3 = 20.6.
+The relative atomic masses are: Na = 23.0; P = 31.0; H = 1.0; O = 16.0.
+
+
+
+
+SOLUTION
+                            2-                     -                3-                  +       -10            -3
+a)    [H3PO4] + [HPO4 ] + [H2PO4 ] + [PO4 ] = Tkonst; [H ] = 10                                       mol dm
+                                   -3
+      [H3PO4] = 1 mol dm
+      [HPO4 ] = β1[PO4 ][H ] = 1.25 × 10
+               2-            3-         +                      10                  -3
+                                                                     mol dm                 = 97.97 %
+      [H2PO4 ] = β2[PO4 ][H ] = 1 × 10 mol dm
+                -            3-         + 2                8                  -3
+                                                                                            = 0.078 %
+      [PO4 ] = (β3 [H ] ) = 2.5 × 10 mol dm
+          3-              + 3 -1                       9                 -3
+                                                                                            = 1.955 %
+
+
+b)    A general formula of the salt: Na3-n(HnPO4) × m H2O (n = 0,1,2)
+      The titrated solution contains 100 mg (y mol) of the salt and 1.00 mmol of sulphuric
+      acid. The reacted protons (in mmol) can be calculated using the results of a):
+      2 + (n - 0.9797 - 2 × 0.00078) y = 2.653
+      Since y = 100/M (in mmol) but M ≥ 120 g mol , the only real solution is n = 2.
+                                                                                   -1
+
+
+                                                                                            ⇒ NaH2PO4 ⋅ 2 H2O
+                                              -1
+      Therefore M = 156 g mol , m is (156-120)/18 = 2
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS PART I,                                                          368
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

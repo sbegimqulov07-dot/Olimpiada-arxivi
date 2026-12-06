@@ -1,0 +1,56 @@
+                      Dynamic Phosphorus and Arsenic Compounds
+
+11.1.          (S)-2, (R)-ent-2
+
+
+11.2.        The Arrhenius equation is used to describe the dependence of the reaction rate constant as a
+    function of temperature and the activation energy and is an empirical law. The Eyring equation is similar
+    to that but uses a statistical mechanical treatment and transition-state model to find an expression for
+    the temperature-dependence of a rate constant. In the exam, it will be clearly stated which treatment
+    should be used (Eyring or Arrhenius):
+
+
+                                                 ‡
+      ‡           𝑘𝐵 𝑇     𝑘𝐵 𝑇     𝛥𝐺𝑒𝑛         𝑘𝐵 𝑇
+    𝛥𝐺𝑒𝑛 = 𝑅𝑇𝑙𝑛 (      ) ⇔       = 𝑒 𝑅𝑇 ⇔ 𝑘𝑒𝑛 =      ‡
+                 𝑘𝑒𝑛 ℎ     𝑘𝑒𝑛 ℎ                   𝛥𝐺𝑒𝑛
+                                                ℎ 𝑒 𝑅𝑇
+                                           ‡
+    with 𝑇 = 100 + 273.15 = 373.15 K and 𝛥𝐺𝑒𝑛 = 37.3 kcal mol−1 ⋅ 4.184 kJ kcal−1 ⋅ 1000 J kJ −1 =
+                −1
+    156000 J mol ∶
+               𝑘𝐵 𝑇                      1.38 · 10−23 J K −1 373.15 K
+    𝑘𝑒𝑛 =         ‡    = 𝑘𝑒𝑛 =                              156000 J mol−1
+                                                                                    = 1.13 ⋅ 10−9 s −1
+                𝛥𝐺𝑒𝑛
+             ℎ 𝑒 𝑅𝑇               6.63 · 10−34 J s −1 e8.314 J mol−1K−1⋅373.15 K
+    𝑘𝑒𝑛 is thus equal to 1.13 ⋅ 10−9 𝑠 −1 .
+
+
+11.3.          For first order kinetics, the rate law is described as:
+                                    𝑑[2]
+    𝑣𝑟𝑎𝑐 = −𝑘𝑟𝑎𝑐 ⋅ [2] ⋅ 𝑡 =             ⇔ ln([2](𝑡)) = ln([2]0 ) − 𝑘𝑟𝑎𝑐 ⋅ 𝑡
+                                     𝑑𝑡
+                                               [2]0
+    for the half-life, 𝑙𝑛([2](𝑡1/2 )) = 𝑙𝑛 (          ) and thus
+                                                2
+
+           [2]0                                      𝑙𝑛(2)   𝑙𝑛(2)
+    𝑙𝑛 (        ) = 𝑙𝑛([2]0 ) − 𝑘𝑟𝑎𝑐 ⋅ 𝑡1/2 ⇔ 𝑡1/2 =       =
+            2                                         𝑘𝑟𝑎𝑐   2 𝑘𝑒𝑛
+    with this, the half-life is computed from the rate constant calculated in II. (the temperature stays the
+    same) as
+                     𝑙𝑛(2)
+    𝑡1/2 =                         = 3.07 ⋅ 108 s = 3560 d = 9.74 a
+              2 ⋅ 1.13 ⋅ 10−9 s −1
+    The half-life for the racemization process is thus equal to 9.74 years.
+
+
+                                                                        |[𝑆]−[𝑅]|
+11.4.          The enantiomeric excess is described as 𝑒𝑒(%) =                      ⋅ 100%, where [𝑆] and [𝑅] stands for
+                                                                         [𝑆]+[𝑅]
+    the concentration of the enantiomers. In equilibrium, i.e. when 𝑡 → ∞, we obtain a racemic mixture of
+    50% [𝑆] and 50% (𝑒𝑒 = 0). In other words, when the concentration of the enantiomerically pure [𝑆]
+                                                       1
+    sample was [𝐴]0 , in equilibrium, [𝐴]∞ = [𝐴]0 .
+                                                       2

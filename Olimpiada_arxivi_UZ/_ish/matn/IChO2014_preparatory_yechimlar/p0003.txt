@@ -1,0 +1,60 @@
+        46th International Chemistry Olympiad                                   Preparatory Problem
+             Hanoi, Vietnam – 2014                                              Solutions
+                                                                                        α
+             µ H2 S = µ HS
+                        2
+                           + µ HS
+                               2
+                                  + 2 µ HS µ HScosα = 2 µHS
+                                                         2
+                                                            (1 + cosα ) = 4 µHS
+                                                                             2
+                                                                                cos 2
+                2
+                                                                                        2
+                                                            α
+                                       µH S = 2 µ HScos
+                                          2
+                                                            2
+
+                                            2.61×10−30        92
+        Therefore,               µH2S = 2 ×          −30
+                                                         × cos = 1.09 D
+                                            3.33 ×10           2
+
+
+3.
+3.1
+                    H                                            H
+                                                                          sp2    sp2
+                         0
+                    120      C          O
+                                                                H
+                    H
+
+ 3.2 Since χ C > χ H , µ C− H has the direction showed in the above plot, and
+                                               120
+                    µ H −C − H = 2µ C− H cos       = 2 × 0.4 × 0.5 = 0.4 D
+                                                2
+µ C = O also has the direction toward the O atom. Therefore, the net dipole moment µ
+
+of the molecule is
+                    µHCH = µHCH + µC=O = 0.4 + 2.3 = 2.7 D
+
+
+4. We can plot the geometry of the three molecules involved in this problem in the
+following scheme:
+                                                                    CH3                         CH3
+                     H
+
+         O      1050                                    O       1100                    O     α
+                                                                                              α?
+
+                                                                 CH3                            H
+                     H
+              H2O                                        CH3-O-CH3                          CH3-O-H
+
+
+
+
+Chemistry: The flavor of life                                                                         94

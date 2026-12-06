@@ -1,0 +1,41 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+A consideration of the electrode potentials would indicate that reduction of Cu2+ by I−
+is not a spontaneous reaction. However, in the iodometric titration this reaction does
+take place. Let us try to understand the anomaly:
+
+       i.     CuI has low solubility in water with Ksp ≈ 1.1× 10−12. Calculate the
+              effective E° value for the equilibrium CuI(s) = Cu+ + I−.
+
+       ii.    Using the result in i., calculate the effective E° value for the reduction
+              of Cu2+ by I−. What does this value suggest about the spontaneity of
+              the reaction?
+
+       iii.   Calculate the equilibrium constant of the reduction reaction in ii.
+
+Problem 10 Solubility of sparingly soluble salts
+
+Two important factors that affect the solubility of a sparingly soluble salt are pH and
+the presence of a complexing agent. Silver oxalate is one such salt, which has low
+solubility in water (2.06 x 10−4 at pH = 7.0). Its solubility is affected by pH as the
+anion oxalate reacts with hydronium ions, and also by a complexing agent such as
+ammonia as the cation silver forms complexes with ammonia.
+
+a.     Calculate the solubility of silver oxalate in acidified water with pH = 5.0. The
+       first and second dissociation constants for oxalic acid are 5.6 x 10−2 and 6.2 x
+       10−5 respectively.
+b.     In the presence of ammonia in aqueous solution, silver ion forms two
+       complexes Ag(NH3)+ and Ag(NH3)2+. The values of the stepwise stability
+       constants for the formation of these complexes are 1.59 x 103 and 6.76 x 103.
+       What is the solubility of silver oxalate in an aqueous solution that contains
+       0.02 M NH3 and has pH = 10.8?
+
+Problem 11 Spectrophotometry
+
+a.     Manganese and chromium in steel can be determined simultaneously by
+       absorption spectral method. Dichromate and permanganate ions in 1M H2SO4
+       (Cr2O72− and MnO4−) absorb at 440nm and 545nm. At these wavelengths,
+       molar absorptivity of MnO4− is 95 Lmol−1cm−1 and 2350 Lmol−1cm−1
+       respectively and that of Cr2O72− is 370 Lmol−1cm−1 and 11 Lmol−1cm−1
+       respectively.
+  16                                                                Mumbai, India, July 2001
+16

@@ -1,0 +1,45 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 25: Kiliani-Fischer synthesis
+D-Arabinose is predominantly found in the cyclic form, which is in equilibrium with a minute
+amount of the open form. Treatment of D-arabinose with hydrogen cyanide (HCN) yields a
+diastereomeric mixture of cyanohydrins A and B. Hydrolysis of cyanohydrins A and B
+yields their corresponding carboxylic acids, which lactonize on heating and form the
+5-membered lactones C and D (the planar structures of the lactones are shown below),
+respectively. The lactones C and D can be reduced with sodium amalgam (or sodium
+borohydride) to yield D-mannose and D-glucose, respectively. This chain-extension
+procedure is known as Kiliani-Fischer synthesis.
+
+
+                                    hydrolysis             reduction     HO   HO O
+                               A                   C                   HO
+                                                                        HO
+                                                 OH                                    OH
+                                          HO                              D-mannose
+       O     OH        HCN                             O
+            OH                                                O
+  HO
+HO                                               HO
+                                                       OH                HO
+   D-arabinose                      hydrolysis                                   O
+                                                           reduction   HO
+                               B                   D                    HO
+                                                                                 OH    OH
+                                                                          D-glucose
+
+
+
+a) Draw a Fischer projection of the open-form D-arabinose.
+
+
+b) Draw Fischer projections of the cyanohydrins A and B.
+
+
+c) Draw stereostructures of the lactones C and D.
+
+
+
+
+Preparatory Problems                                                                        38

@@ -1,0 +1,43 @@
+4. Chose the correct statement indicating the reactivity of sodium hydride:
+              base
+              acid
+              nucleophile
+              electrophile
+5. Chose the correct statement indicating the reaction that occurs in a second step:
+              nucleophilic addition
+              nucleophilic substitution
+              elimination
+              electron transfer
+6. Draw the structure of compound 3.
+
+Compound 4 is obtained after hydrolysis of the acetal function of 3 to get a hemiacetal function.
+
+
+
+
+                                            Scheme 6
+
+Compound 4 yields lactone 5. A bicyclic structure is then obtained in 6 steps, not detailed here.
+From there, product 7 is obtained after deprotection of the alcohol functions of 6 with
+dihydrogen in the presence of Pd/C. Three analogs of 7 are then synthesized from 6 in 4 steps
+(10a, 10b, 10c).
+7. Write down the redox half-reaction between 4 and 5.
+8. Using the structure given in question 1, draw a scheme explaining the mode of action for
+   the mimic 7.
+
+A library of potential glycosidase inhibitors has thus been obtained. It is now necessary to know
+if the synthesized glycosidase inhibitors are true mimics of the transition state. To do so, we
+have to characterize the affinity of each inhibitor with the active site. A kinetic study based on
+a classical model in enzymatic kinetics, called the Michaelis-Menten model, is presented here.
+
+Michaelis-Menten kinetics
+
+The following mechanism is often used to rationalize the early stages of enzymatic catalysis
+processes. In the first step, the enzyme E associates with the substrate S to give an enzyme-
+substrate complex denoted ES. This equilibrium is fast. The enzyme-substrate complex
+dissociates in a second step to give the product P and the regenerated catalyst E.
+
+
+
+
+51st IChO – Preparatory problems                                                               55

@@ -1,0 +1,55 @@
+      They are transferred onto the surface by the evaporation of 10 µL of solution, so the
+      concentration has to be
+      126 · 106 / (10 · 10-6 L) = 1.26 · 1013 molecules L-1
+      which corresponds to a molar concentration of
+      c = 1.26 · 1013 L-1 / (6.022 · 1023 mol-1) = 2.1 · 10-11 mol L-1
+
+14.3 When E = hc/λ, the energy per photon is:
+     E = hc/λ = 6.626 · 10-34 J s · 3.00 · 108 m s-1 / (543.5 · 10-9 m)
+     = 3.66 · 10-19 J
+     3 · 1010 photons per second amount to an excitation power of
+     P = 3.65 · 10-19 J · 3 · 1010 s-1 = 1.1 · 10-8 J s-1 = 11 nW
+
+14.4 On average, there are 10 molecules per µm2, so that one molecule occupies
+     statistically an area of Smol = (10-6 m)2 / 10 = 10-13 m2.
+     The total illuminated area of π · (50·10-9 m)2 = 7.85 · 10-15 m2 receives 3 · 1010 photons
+     per second, and the area occupied by a single molecule receives
+     3 · 1010 s-1 · 10-13 m2 / (7.85 · 10-15 m2) = 3.82 · 1011 photons per second.
+     Only 2.3 · 105 photons are absorbed every second, so the area which is capturing
+     photons is:
+     σ = 10-13 m2 · 2.3 · 105 s-1 / (3.82 · 1011 s-1) = 6 · 10-20 m2 or 6 Å2
+     (or σ = (7.85 · 10-15 m2/3 · 1010 s-1) · 2.3 · 105 s-1 = 6 · 10-20 m2)
+
+14.5 A dilC12 molecule that absorbes 2.3 · 105 photons per second emits
+     Nfluo = 0.7 · 2.3 · 105 s-1 = 161 · 103 fluorescence photons per second. Due to the
+     detection efficiency, this results in
+     Ndet = 161 · 103 s-1 · 0.2 · 0.55 = 17 710 detected photons per second.
+     In a time interval of 10 ms, the number of detected photons is:
+     17 710 s-1 · 10 · 10-3 s = 177 photons.
+
+14.6 Each point in the illuminated sample area is hit by the same number of photons per
+     second (uniform illumination). A molecule that is located in the spot’s center is emitting
+     as many fluorescence photons as if it was sitting anywhere else in the illuminated spot.
+     As the illuminated area is raster-scanned across the sample surface, the molecule will
+     be visible as long as it is inside the illuminated area. This is the reason why the
+     fluorescence spot of one molecule will have a size equal to the illuminated area, i.e.
+     100 nm in diameter (14.3).
+
+
+
+
+Solution probl. 15: Infrared Spectroscopy of Tetrahedral Molecules
+              k
+15.1 2πν =      ➜              k = 4π 2ν 2 µ   ,             ν = c· ~
+                                                                    ν
+              µ
+      from the diagram:        ~
+                               ν (CF4) = 1280 cm-1            ~
+                                                              ν (SiF4) = 1010 cm-1
+      hence                    ν (CF4) = 38.4·1012 s-1        ν (SiF4) = 30.3·1012 s-1
+            3m X ⋅ mY
+      µ=                      µ(CF4) = 6.11 g·mol-1·NA-1     µ(SiF4) = 9.99 g·mol-1·NA-1
+          3m X + 4mY
+                              µ(CF4) = 1.01·10-23 g         µ(SiF4) = 1.66·10-23 g
+
+76

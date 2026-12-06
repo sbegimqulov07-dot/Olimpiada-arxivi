@@ -1,0 +1,51 @@
+Problem P3: Aspirin® tablet
+      Acetylsalicylic acid has been used as a drug since ancient Egypt. It has been
+synthetized for the first time in 1853 by the French chemist C Gerhardt from
+sodium salicylate and acetyl chloride, but the compound thus obtained was
+unstable and not pure enough. The preparation method was improved in the
+following years and in the end F Hoffman, a German chemist and employee of
+Bayer, succeeded in the total synthesis of the pure compound.
+     This compound was then marketed under the name Aspirin®, now worldwide
+known, by Bayer. The patent and the trademark were deposited 120 years ago, in
+1899.
+     It is used to treat pain, fever, or inflammation, and is as well an antiplatelet drug.
+     For its 120th anniversary, Aspirin® is still one of the most widely used medications, with an
+estimated 44 000 tons produced and 120 billion pills consumed each year. Bayer is still responsible for
+85% of this production.
+     It is on the World Health Organization's List of Essential Medicines as one of the safest and most
+effective medicines needed in a health system.
+
+
+
+
+     The proposed task aims to determine the amount of aspirin contained in a commercial tablet thanks
+to a back titration, using sodium hydroxide solution. A saponification reaction is first performed and the
+excess of sodium hydroxide is titrated with hydrochloric acid.
+     The second part of the task consists of the optimization of TLC eluent in order to monitor this
+saponification reaction.
+
+Chemicals
+ Deionized water
+ Acetylsalicylic acid
+ Salicylic acid
+ Eluent A (Pure cyclohexane)     flammable H225-H304-H315-H336-H410; P210-P261-
+                                           P273-P301 + P310-P331-P501
+ Eluent B (Pure ethyl acetate)   flammable H225-H319-H336; P210-P233-P261-P280-
+                                           P303 + P361 + P353-P370 + P378
+ Eluent C (Mixture 65:30:5 of flammable H225-H304-H315-H319-H336-H410 ; P210 -
+ cyclohexane: ethyl acetate:               P233-P261-P273-P280-P301 + P310-P331-
+ acetic acid)                              P501-P303 + P361 + P353- P370 + P378
+         ®
+ Aspirin tablets (500 mg of
+ acetylsalicylic acid)
+ Phenolphthalein       indicator
+ solution
+ Standardized           0.200 M
+ hydrochloric acid solution
+ Sodium hydroxide (pellets) corrosive H290-H314; P260-P280-P303 + P361 + P353-
+ (M = 40.00 g mol‒1)                       P304 + P340 + P310-P305 + P351 + P338
+ Acetone                         flammable H225-H319-H336; P210-P233-P261-P280-
+                                           P303 + P361 + P353-P370 + P378
+
+
+51st IChO – Preparatory problems                                                                       79

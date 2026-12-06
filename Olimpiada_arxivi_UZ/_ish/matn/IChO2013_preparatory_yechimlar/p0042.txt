@@ -1,0 +1,57 @@
+                                                                                                                                                                     42
+                                   C
+
+                           O                                                                         C
+                   H           H
+               H                H                   A                                        O
+                   O           OH
+                                                                                     H           H
+           O       P       O                                                     H                H
+                                            O                                        O           OH                  A
+                       -               H        H                                                                                O
+                   O
+                                                                             O       P       O                           +   -
+                                                                                                                                                           A
+                                   H             H                                                           O               O   P    O                        (2)
+                                       OH       OH                                       -
+                                                                                     O                   H       H                        CH2
+                                                                                                                                 OH                O
+                               O            O                                                        H            H                           H        H
+          H2N          CH C            O    P    O
+                                                                +        A                               O       OH
+                                                                                                                                          H             H
+                                                        CH2                                      O       C                                    OH       OH
+                       R                    OH                   O
+                                                            H        H                                   CH R
+                                                        H             H                                  NH2
+                                                            OH       OH
+                                                                                     aminoacyl-tRNA
+
+
+        Thus, the carboxylic group of the amino acid reacts with 3’-OH group of its tRNA.
+
+5. а)   Met-Asp-His-Ala-Ile-Asn-Val-Val-Gly-Trp-Ser-Val-Asp-Thr-Leu-Asp-Asp-Gly-Thr-
+Glu-Ala or fMet-Asp-His-Ala-Ile-Asn-Val-Val-Gly-Trp-Ser-Val-Asp-Thr-Leu-Asp-Asp-Gly-
+Thr-Glu-Ala, depending on the biosynthesizing species (Eukaryotes, Prokaryotes, or Archaea).
+b) The third amino acid is tyrosine, and the last one is valine. All the rest positions are the same.
+c) The N-terminal amino acid is leucine. All the rest positions are the same. It should be noted
+that the translation in bacteria would not start without the START codon.
+d) The last but one codon is changed into STOP codon, which will result in the oligopeptide
+shorter by 2 amino acid residues than that in i. 5a.
+
+6.      AUG-GAU/C-GUN-AAU/C-CAU/C-CCN-GAA/G-UAU/C-GGN-AAA/G
+
+7.      The protein consists of 51000/110≈464 amino acid residues.
+Hence, it is encoded by the mRNA containing 464*3+3=1395 nucleotide residues including the
+STOP codon.
+The length of mRNA is 1395*0.34=474.3≈474 nm.
+The time needed for biosynthesis of the protein is:
+1395/20=69.770 s, that is a bit more than one minute.
+
+8.      Taking into account that the A:C ratio is 1:5, the probability of finding A and C at any
+position is 1/6 and 5/6, respectively. Thus, the probability of finding certain codons is:
+AAA =(1/6)3=1/216                                                                            CCC=(5/6)3=125/216
+AAC=(1/6)2*5/6=5/216                                                                         CCA=(5/6)2*1/6=25/216
+ACA=1/6*5/6*1/6=5/216                                                                        CAC=5/6*1/6*5/6=25/216
+ACC=1/6*(5/6)2=25/216                                                                        CAA=5/6*(1/6)2=5/216
+Using the table of genetic code one gets: Lys:Asn:Thr:Pro:His:Gln=1:5:30:150:25:5

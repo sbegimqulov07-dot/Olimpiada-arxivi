@@ -1,0 +1,30 @@
+5. Demonstrate that the concentration [Fru] of fructose at time t can be deduced from the
+   concentration [S(IV)] at time t and the initial concentrations [S(IV)]0 and [Fru]0 as:
+                              [Fru] = [Fru]0 – [S(IV)]0 + [S(IV)]
+6. Using the following graph and the rate equations determined in question 2, determine the
+   kinetic order α of fructose in step (1) of the mechanism. It can be equal to 0, 1 or 2.
+7. Determine the kinetic rate constant k1.
+
+
+
+
+    Figure 1: [S(IV)] as a function of time for the fructose - glycine - sodium metabisulphite S(IV)
+                                                 reaction
+
+A second experiment (B) was carried out by adding nFru,B,0 = 1 mol of fructose and
+nGly,B,0 = 0.5 mol of glycine without sodium metabisulphite to a 1 L sodium acetate/acetic acid
+buffer. A magnetic stirrer was used all along the experiment. Every 6 hours, the absorbance of
+an aliquot of 1 mL was directly measured at 470 nm in a cell of l = 1 cm. The obtained data is
+shown in figure 2. Given the steps (1) and (2), the concentration of the melanoidin product [M]
+can be written as:
+                                                𝑘1
+                                  [M] = 𝑘1 𝑡 − (1 − e−𝑘2 𝑡 )
+                                                𝑘2
+
+
+
+
+    Figure 2: A470 (absorbance at 470 nm) as a function of time for the fructose - glycine reaction
+
+
+51st IChO – Preparatory problems                                                                       52

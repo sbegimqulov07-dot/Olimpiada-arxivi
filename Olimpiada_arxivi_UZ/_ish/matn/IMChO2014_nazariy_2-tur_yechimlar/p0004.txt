@@ -1,0 +1,43 @@
+                          dN            1     ln 2            10
+                          dt = 0.001 ∙ 30 ∙ 1.67∙108 = 8.33∙10 decays/sec
+
+      The energy of one g-quantum is 1.332∙106 ∙ 1.6∙10–19 = 2.13×10–13 J. Release of radiant
+energy (and its absorption by water) per time unit comprises
+                           dE          –13       10        –2     –1
+                           dt = 2.13∙10 ∙ 8.33∙10 = 1.77∙10 J∙sec
+
+      As radiation-chemical yield is the number of particles, produced by a unit of the
+absorbed radiation energy (this is obvious from dimensions of the quantity), for the quantity
+of generated hydrogen one obtains
+            dN (H 2 )
+                      = 4.7 ×10 -8 mol × J -1 ×1.77 ×10 - 2 J × sec -1 = 8.32 ×10 -10 mol × sec -1
+              dt
+In 1 hour 3600 ∙ 8.32∙10–10 = 3.0∙10–6 mol of hydrogen is released. At normal conditions this
+corresponds to the volume Vrad = 3.0∙10–6 ∙ 22.4 = 6.72∙10–5 L (1.5 points)
+      The quantity of hydrogen, produced by electrolysis, can be found from Faraday¢s law.
+Ion H+ is singly charged, and the number of H2 molecules is half as many as H+, then
+                                1 I ×t          8 C × sec -1 × 3600 sec
+                     N (H 2 ) =        = 0 .5 ×                         = 0.15 mol .
+                                2 F               96485 C × mol -1
+Hence, Vel = 22.4 ∙ 0.15 = 3.36 L (1 point, 4 points in total for q.1).
+2.    Let us put down the rate of change of the acid concentration, which is consumed in
+reactions (2) and (3): -d[B]/dt = k2[B][Н2О2] + k3[B][OH·]. Concentration of intermediate
+(hydroxyl) can be found from the equation
+      d[OH·]/dt = k1[Н2О2][Fe2+] – k3[OH·][B] – k4[Н2О2][OH-] – k5[OH·][Fe2+] = 0.
+                                    ·              k1[ H 2 O 2 ][ Fe 2+ ]
+Herefrom                     [ OH     ] =
+                                          k 3 [ B] + k 4 [ H 2 O 2 ] + k 5 [ Fe 2+ ]
+     Substituting [OH·] in the expression for the rate of consumption of B, we obtain (3 points):
+                      d [ B]                               k3 [B] × k1[ H 2 O 2 ][Fe 2 + ]
+                    -        = k 2 [B][ H 2 O 2 ] +
+                       dt                            k3 [ B] + k 4 [ H 2 O 2 ] + k5 [ Fe 2+ ]
+3. a) Fe2+ + Cl–2· = Fe3+ + 2Cl-. b) From e.m.f. values of the reaction and the
+standard potential of Cl–2·/Cl- couple one can find the potential of Fex/Fey couple (1 point):
+                           E – E0(Cl–2·/Cl-) = 2.3 V – 1.528 V = 0.771 V
+The potential E0(Fe3+/Fe) = -0.058 V does not satisfy this value. Let us find the potential of
+Fe3+/Fe2+ couple: E0(Fe3+/Fe2+) = 3E0(Fe3+/Fe) - 2(Fe2+/Fe) = 3∙(-0.058) - 2∙(-0.473) = 0.771 V
+Hence, Cl2–· consumes in the reaction Fe2+ + Cl–2· = Fe3+ + 2Cl- (0.5 points). The equilibrium
+constant can be found from the Gibbs energy DrG0 = -RTlnK. The standard Gibbs energy is
+
+
+                                                   -4-

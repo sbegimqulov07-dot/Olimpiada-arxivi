@@ -1,0 +1,47 @@
+2. Derive Equation 1 (an expression for the wavelength  (nm) corresponding to the
+transfer of an electron from the HOMO to the LUMO) in terms of k and the
+fundamental constants, and hence calculate theoretical value of the constant Bcalc..
+
+
+2. The formula:                   (1)
+
+
+E is calculated as:                                                   (2)
+
+In which, and        are wavelength and frequency for the corresponding
+photon respectively, k is the quantum number for the HOMO, which is equal
+to the number of double bonds. So, we have:
+
+
+
+
+Replace L = (k + 2) × 1.40 Å into (3):
+
+
+
+
+                                                                                5 points
+
+
+                                    ;
+                                                                                2 points
+
+Bcalc. = 64.6 nm
+
+
+
+
+3. We wish to synthesize a linear polyene for which the excitation of a π electron from
+the HOMO to the LUMO requires an absorption wavelength of close to 600 nm. Using
+your expression from part 2, determine the number of conjugated double bonds (k) in
+this polyene and give its structure. [If you did not solve Part 2, use the semi-empirical
+Equation 1 with B = 65.01 nm to complete Part 3.]
+
+3. With λ = 600 nm, we have
+
+
+
+Solve the equation to obtain: k1 = 14.92, k2 = - 0.355 (Eliminated).            4 points
+                                                                                       5
+      th
+The 46 IChO – Theoretical Examination. Official English Version

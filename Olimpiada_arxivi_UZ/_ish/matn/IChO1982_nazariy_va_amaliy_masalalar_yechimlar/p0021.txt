@@ -1,0 +1,57 @@
+                           THE FOURTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Stockholm 1984, Sweden
+
+
+
+
+PROBLEM 2
+       Each of 8 numbered test tubes contains a solution of one salt. In the solutions the
+following positive ions can be found (a maximum of one in each test tube):
+   +    3+       2+   +                          2+
+Ag , Al , Cu , Na , NH+4 , and Zn
+and the following negative ions (at most one in each test tube)
+  –     –    –             –
+Br , Cl , I , NO3– , OH , and S3O32- .
+
+       A test plate, test tubes in a rack, dropping pipettes, indicator paper, and a gas
+burner are also provided.
+       Determine by means of mutual reactions which salt is dissolved in each test tube.
+Confirm your conclusions by carrying out as many reactions as possible. It may be
+necessary to use combinations of solutions and reagents.
+       Give a list of numbers and corresponding formulae of the substances, indicate the
+formation of a precipitate by a downward arrow, and gas evolution by an upward arrow in
+the square array provided for reporting the reactions.
+       Write chemical equations for all the reactions observed.
+
+
+
+
+SOLUTION
+
+
+   Numbers of                                   Chemical equation for the observed reaction
+ solutions mixed
+                          NH+4 + OH → NH3(g) + H2O
+                                        –
+        1+2
+                          2 OH + 2 Ag → Ag2O(s) + H2O
+                                    –           +
+        2+3
+                          Ag2O(s) + 4 NH+4 + 2 OH → 2 Ag(NH3 )+2 + 3 H2O
+                                                           –
+       2+3+1
+                                    + 2 OH → Zn(OH)2(s) ↔ Zn(OH)2(s) + 2 OH → Zn(OH)2-
+                               2+           –                                       –
+        2+4               Zn                                                        4
+
+
+                                + 3 OH → Al(OH)3(s) ↔ Al(OH)3(s) + OH → Al(OH)-4
+                           3+               –                                  –
+        2+5               Al
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                   262
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

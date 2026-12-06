@@ -1,0 +1,56 @@
+33rd IChO  Problem 7                                                         Student code:
+
+7.2     Assuming that the following hexapeptide is in –helix conformation, draw a
+        connecting arrow between an oxygen atom and an amide NH with which it is
+        hydrogen bonded.
+
+
+
+
+                                          H          O         R4        H         O
+                        O       R2                                                         R6
+            +                                                                                           -
+            H3N                           N                              N                             O
+                            N                            N                             N
+
+
+                   R1                 O         R3       H          O         R5       H         O
+                            H
+
+
+        [1 mark for any correct answer; 0 for any wrong connections]                                           1
+mark
+
+7.3     The following two hexapeptides (A and B) display contrasting conformations in
+        water at pH 7.0, especially when their serine hydroxyls are phosphorylated. A
+        is moderately helical and                    it becomes a              stronger helix on              serine
+        phosphorylation. B is weakly helical and it is completely disordered on serine
+        phosphorylation. Draw connecting arrows to indicate the interactions between
+        the residues that are responsible for this differing behaviour.
+
+
+
+
+                   H
+        A     CH3CON            Lys           Ser        Leu            Phe        Glu          Arg         COOCH3
+
+
+
+
+                   H
+         B    CH3CON            Lys           Ser        Leu            Phe        Arg          Glu         COOCH3
+
+
+
+
+        [0.5 mark for each correct arrow]                                                                      2
+marks
+
+Consider the following process of folding/unfolding of a tripeptide segment in a large
+protein. The free energy change (ΔG) will depend on the interaction of the unfolded
+tripeptide with the solvent (water) and with the rest of the protein in the folded state
+
+
+
+
+Official version                                                                                      Page 34 of 58

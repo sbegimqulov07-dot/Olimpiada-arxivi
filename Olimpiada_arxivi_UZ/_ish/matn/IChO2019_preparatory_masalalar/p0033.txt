@@ -1,0 +1,51 @@
+Problem 11. The mineral of winners
+
+      The mineral pyromorphite (from Greek pyro
+‒ fire and morpho ‒ form) has the following
+formula: A5(PO4)3B. It was named after its
+property to recrystallize after melting. Therefore,
+it is also sometimes called mineral of winners. In
+France, deposits of this mineral are found in the
+Centre region.
+      Pyromorphite crystallizes into a hexagonal
+crystal system of parameters: a = b = 0.999 nm,
+c = 0.733 nm, α = γ = 90°, β = 120°, Z = 2. Its
+density is ρ = 7.111 g cm‒3.
+      After complete dissolution of 1.000 g of
+pyromorphite in concentrated nitric acid, the
+solution was neutralized with potassium
+hydroxide up to pH ≈ 5. An addition of 1.224 g of     Pyromorphite from Chaillac Mine, Centre,
+KI was needed to form 1.700 g of a bright yellow           France (© Didier Descouens)
+precipitate.
+
+1. Determine the formula of pyromorphite.
+Hint 1: the volume of a hexagonal unit cell is V = abc × sin β.
+Hint 2: the mass m of 2 A5(PO4)3B in one unit cell is: m = 2M/NA, where M is the molar mass
+of the mineral and NA Avogadro’s constant. Also, m = ρV, where ρ is the density and V the
+volume of a unit cell.
+2. Write an equation for a reaction that could occur if the KI was added in excess.
+
+In some cases, A is replaced by the impurity C in a significant proportion. The atomic mass of
+A is 3.98 times more than that of C. To determine the amount of the impurity, 1.00 g of the
+mineral was dissolved in HNO3. After addition of Na2SO4 to the solution, a white precipitate
+was formed. The precipitate was filtered out and the filtrate was added to an aqueous solution
+of ammonia (NH3). Then, C(OH)n was separated and dissolved in a sulfuric acid (H2SO4)
+solution. To proceed to the titration of C(+n), this impurity should be pre-oxidized into C(+m).
+For this purpose, the solution of C(+n) in H2SO4 was heated in the presence of Ag2S2O8 (Ag+
+was used as a catalyst). The solution was then transferred to a 100.0 mL volumetric flask and
+brought up to volume with distilled water. A 10.0 mL aliquot was then transferred to a titration
+flask. Then, 10.0 mL of a 0.100 mol L‒1 acidic solution of Fe(NH4)2(SO4)2 were added. The
+obtained mixture was finally titrated by 15.0 mL of an aqueous solution of KMnO4 solution of
+concentration 9.44·10‒3 mol L‒1.
+3. Identify the impurity C. Write an equation for each reaction mentioned in the text.
+4. Calculate the percentage of C in the studied pyromorphite (w. %).
+5. Calculate the equilibrium constant of the titration reaction, for one equivalent of
+   permanganate ions, at 298 K.
+
+Mn2+ can be added to the solution to indicate the completeness of the C(+n) pre-oxidation
+reaction.
+
+
+
+
+51st IChO – Preparatory problems                                                                 33

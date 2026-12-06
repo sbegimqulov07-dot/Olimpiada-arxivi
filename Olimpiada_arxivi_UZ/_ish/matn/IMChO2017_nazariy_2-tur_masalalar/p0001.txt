@@ -1,0 +1,45 @@
+51th International Mendeleev Olympiad, 2017                                                               Astana
+2nd theoretical tour                                                                                    Problems
+
+
+                       SECTION I. INORGANIC CHEMISTRY
+Problem 1
+      Anion HEOn– is commonly used in synthesis of different compounds. Thus, one can obtain
+monomeric and polymeric anions of element Е from HEOn– by the scheme:
+                                                         Fe3+
+               EOn2-                 HEOn-                              HEOn+1-             EOn+12-
+                                                       MnO2               elect-
+                  E     I      HE- Zn+       t                          t rolysis           OH-
+                                   EOn-1                 IV         V     VI          HEOn+2-
+                                II               III                           H2O
+      Polynuclear anions (I – VI) with general formula EmOn+i2– (0 ≤ i ≤ 5) contain element Е from
+33.4 to 57.2% mass., whereby in the row I – IV i increases monotonically. There are oxygen
+containing bridges in the structures of anions V and VI.
+1.    Decode Е and formulae in the scheme.
+2.    Figure structural formulae I – VI and H2EOn+2.
+3.    Write down ionic reaction equations.
+      Dissociation constants of polybasic acids usually differ by 5–6 orders. H2EOn has
+K1 = 1.7∙10–2; K2 = 6.3∙10–8 and there is an equilibrium mHEOn–                     III + … K = 7.0∙10–2.
+4.    Denote the reason of small difference K1 = 5.0∙10–1 and K2 = 3.6∙10–2 between acid and anion II.
+5.    Draw fragment in structure of acids which explains the difference of acid strength: one with
+anion VI is strong by two stages and H2EOn+2 is strong by the first one (K2 = 4.0∙10–10).
+6.    Calculate particle concentration in 0.1 mol/L solution H2EOn with рН = 3.00.
+      Fremy used anion HEOn– to obtain salt D with unusual N–O bond length. For this purpose, he
+added KNO2 to KHEOn solution and isolated salt A. He oxidized slightly heated solution of A by
+PbO2 up to formation of hydroxide precipitate and of violet containing paramagnetic anion B. By
+cooling of this solution yellow diamagnetic salt D was crystalized. Chemical and XRD analysis of
+salts is given in the table.
+               Containing, % mass.                Bond length, nm (number of bonds)
+      Salt
+              E          N          K        E–O       E–N              N–O          O–H
+      А     23.83       5.20      29.03     0.148     0.169            0.132         0.097
+      D     23.92       5.22      29.14     0.144     0.166     0.128 (2); 0.284 (2)   –
+     K2B    23.92       5.22      29.14     0.145     0.166          0.129 (1)         –
+7.   Decode A, B, D and write reaction equations of obtaining А and D.
+8.    Draw structural formulae B and anions in A and D. Explain different length of σ-bonds N–O
+in D by the localized molecular orbitales method (LMO), considering them two-centered.
+
+
+
+
+                                                              -1-

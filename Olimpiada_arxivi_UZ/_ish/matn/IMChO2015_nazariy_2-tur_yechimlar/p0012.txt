@@ -1,0 +1,73 @@
+              [Co(en)2F2H2+]
+3.     K = [Co(en) F+][H+]; C Co(en) 2 F2 Н 2+ = [Co(en)2F+2] + [Co(en)2F2H2+] = [Co(en)2F+2](1 + K[H+]);
+                        2 2
+
+                       CCo(en) F+                                                1
+[Co(en) 2 F2+ ] =                2 2
+                                                         a Co(en) F+ =                                (0.5 points)
+                       1 + K [H ]  +                              2 2
+                                                                            1 + K [H + ]
+                              K [ H + ]СCo(en) F+                                 K [H + ]
+                  2+
+[Co (en) 2 F2 H ] =                            2 2
+                                                         a Co(en) F Н 2+ =                            (0.5 points)
+                                 1 + K [H + ]                     2 2
+                                                                                1 + K [H + ]
+                         1
+a Co(en) F+ = 1 + 10.20∙10–2 = 0.9074 (90.74%)                             (0.5 points);
+        2 2
+
+
+
+a Co(en) F Н 2+ = 1 – 0.9074 = 0.0926 (9.26%)                              (0.5 points, 2 points in total).
+        2 2
+
+
+
+4.     w = k3[Co(en)2F+2] + k4[Co(en)2F2H2+] =                                           90 kH∙10–3,
+                                                                                              min–1
+                                          +
+    k3                          k4K[H ]
+1 + K[H+] C Co(en) 2 F2 Н 2+ + 1 + K[H+] C Co(en) 2 F2 Н 2+ =                            60
+
+k3 + k4K[H+]                                 k3 + k4K[H+]
+ 1 + K[H+] C Co(en) 2 F2 Н 2+ (1 point) kH = 1 + K[H+] and 30
+
+w = kH C Co(en) 2 F2 Н 2+ (0.5 points)                                                                                                pH
+                                                                                          0
+(1 point for plot, 2.5 points in total)                                                       0         1         2       3           4
+                         +                       +
+5.     kH + kHK[H ] = k3 + k4K[H ]
+                              6.173∙10–3 + 6.173∙10–3 ∙ 10.20∙10–4 = k3 + 10.20∙10–4k4
+                              7.716∙10–3 + 7.716∙10–3 ∙ 10.20∙10–3 = k3 + 10.20∙10–3k4
+                 k4 = 0.176 (1 point);                     k3 = 6.00∙10–3 (1 point, 2 points in total).
+6.     The sharp rise of kН at рН < 2 is caused by acidic catalysis.
+7.     (0.5 points for each intermediate structure, 1 point in total)
+                                  Cl                             Cl                                   Cl
+                                  Co                                                or                Co
+                                                                 Co
+                                   Cl
+                             octahedron               square pyramide                     trigonal bipyramide
+                                                                                                                           - EA   1   1
+                                                                                                                     k2       ( - )
+8.     From the Arrhenius equation k1 = Ae                        - EA RT1
+                                                                                and k 2 = Ae      - E A RT2
+                                                                                                              obtain    = e R T2 T1
+
+                                                                                                                     k1
+     k 2 EA (T2 - T1 )                                     RT1T2 ln k 2 k1
+or ln =                – Van’t-Hoff equation. From it EA =                 .
+     k1    RT1T2                                             T2 - T1
+                                                                        1.5∙10–4
+                                           8.314 ∙ 308 ∙ 298 ∙ ln3.5∙10–5
+       For trans-isomer: EA =                          308 – 298                   = 111052 J/mol                  (0.5 points)
+                                                                           –4
+                                                                  8.1∙10
+                                        8.314 ∙ 308 ∙ 298 ∙ ln2.4∙10–4
+       For cis-isomer: EA =                          308 – 298                  = 92822 J/mol                      (0.5 points)
+
+       ΔН# = 92822 – 8.314 ∙ 298 = 90344 J/mol                                      (0.5 points)
+                                              lnk = ln(2.08∙1010 ∙ T) – ΔG# / RT
+
+
+                                                                  - 12 -

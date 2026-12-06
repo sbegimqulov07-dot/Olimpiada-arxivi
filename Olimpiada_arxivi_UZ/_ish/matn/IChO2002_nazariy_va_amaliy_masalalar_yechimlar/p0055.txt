@@ -1,0 +1,63 @@
+Name:                                                               Student Code:
+
+
+                 V           (27.4 + 26.99 n) × 10-3
+a0(min) =           =                                  nm2
+                 lc          (0.154 + 0.1265 n)
+
+n                            26.99 × 10-3 = 0.213 nm2
+      large
+                               0.1265
+                                                                      10
+Vesicles formed from DDAC (above its critical vesicle concentration, cvc) catalyse the unimolecular
+decarboxylation of 6-nitro-benzisoxazole-3-carboxylate (6-NBIC).
+                                  -
+                              CO2
+                                                                       CN
+                                             k1
+                                N                                              +     CO2
+                                                                         -
+           ON                O                        ON               O
+                 2                                             2
+                            6-NBIC
+
+In water at 25 ºC k1 = 3.1 × 10-6 s-1. At the concentration c1 of DDAC at which 6-NBIC becomes fully
+bound to the vesicles, k1 = 2.1 × 10-3 s-1.
+
+III-1-4 Sketch a plot of k1 vs. [DDAC] for [DDAC] = 0  3 c1.
+
+
+                     10-2
+
+
+
+
+                     10-3
+
+
+
+
+                     10-4
+
+
+            k1
+
+                     10-5
+
+
+
+
+                     10-6
+
+
+
+                              cvc                  1                    2              3
+                                                             × c1
+
+We expect curved bends in the graph, sharp corners are also accepted 20
+Cvc not included -5, above c1 not constant -15
+
+
+
+
+Unofficial Version - Answers and grading                                                        18

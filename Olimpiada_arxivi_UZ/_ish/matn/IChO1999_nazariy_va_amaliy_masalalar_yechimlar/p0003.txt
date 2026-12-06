@@ -1,0 +1,50 @@
+where Tf is the freezing point of the solution, Tf0 the freezing point of solvent, Hf the heat of
+fusion of the solvent, and XS the mole fraction of solute. The molar mass of benzene is
+78.0 g mol-1. At 1 atm pure benzene freezes at 5.40 oC. The heat of fusion of benzene is
+9.89 kJ mol-1.
+
+       1-5.     Calculate the freezing point (Tf) of a solution containing 0.244 g of Q in
+                5.85 g of benzene at 1 atm.
+
+
+
+Problem 2
+PART A
+
+A diprotic acid , H2A , undergoes the following dissociation reactions :
+                H2A               HA- + H+;           K1 = 4.50 x 10-7
+                HA-               A2- + H+;           K2 = 4.70 x 10-11
+A 20.00 mL aliquot of a solution containing a mixture of Na2A and NaHA is titrated with
+0.300 M hydrochloric acid. The progress of the titration is followed with a glass electrode
+pH meter. Two points on the titration curve are as follows :
+
+                  mL HCl added                                pH
+
+                       1.00                                   10.33
+                       10.00                                   8.34
+
+       2-1.     On adding 1.00 mL of HCl, which species reacts first and what would be the
+                product?
+       2-2.     What is the amount (mmol) of the product formed in (2-1)?
+       2-3.     Write down the main equilibrium of the product from (2-1) reacting with the
+                solvent ?
+       2-4.     What are the amounts (mmol) of Na2A and NaHA initially present?
+       2-5.     Calculate the total volume of HCl required to reach the second equivalence
+                point.
+
+PART B
+
+Solutions I, II and III contain a pH indicator HIn (KIn = 4.19x10-4) and other reagents as
+indicated in the table. The absorbance values at 400 nm of the solutions measured in the
+same cuvette are also given in the table. Ka of CH3COOH is 1.75 x 10-5.
+Table:
+
+                               Solution I         Solution II         Solution III
+
+Total concentration          1.00 x 10-5 M        1.00 x 10-5 M       1.00 x 10-5 M
+of indicator HIn
+
+Other reagents                 1.00 M HCl         0.100 M NaOH        1.00 M CH3COOH
+Absorbance at 400 nm               0.000              0.300                 ?
+
+Version 19.45                                                                         Page 3 of 9

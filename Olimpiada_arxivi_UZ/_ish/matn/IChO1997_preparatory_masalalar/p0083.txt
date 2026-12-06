@@ -1,0 +1,43 @@
+                 29th International Chemistry Olympiad Preparatory Problems
+
+IUPAC name: (2R)-(-)-2-hydroxypropanoic acid
+
+other variations include:        (2R)-(l)-2-hydroxypropanoic acid
+                                 (R)-(-)-2-hydroxypropanoic acid
+                                 (R)-(l)-2-hydroxypropanoic acid
+                                 (2R)-(-)-lactic acid
+                                 (2R)-(l)-lactic acid
+                                 (R)-(-)-lactic acid
+                                 (R)-(l)-lactic acid
+
+c)     Tooth decalcification is related to the reaction of demineralization of hydroxyapatite, or
+       to the shift of its equilibrium through the formation of the ions in solution. So, the
+       influence of an acidic medium should shift the equilibrium to the right. Since the
+       quantity of solid hydroxyapatite has no effects, one has to look at the species that can
+       react with acids. In an acidic medium, the H+ ions can strongly react with two of the
+       three ions produced during demineralization of hydroxyapatite, namely OH- and PO43-
+       ions. The latter are strong bases which will react with H+ ions to form their respective
+       conjugate acid as shown by the following equations:
+
+              HO - (aq) + H + (aq)                      H 2O (l)              K w-1
+
+
+               PO 43- (aq) + H +                        HPO 42- (aq)          K a3 -1
+d)
+                                   H2O (l)
+            Ca 5(PO 4) 3F (s)                5Ca 2+ (aq) + 3PO 43- (aq) + F - (aq)
+
+       The dissolution of x mol of Ca5(PO4)3F in 1 L of water will produce 5x mol/L of Ca2+,
+       3x mol/L of PO43- and x mol/L of F-.
+       The solubility product, Ksp, of fluoroapatite is expressed as:
+
+                                Ksp = [Ca2+]5 [PO43-]3 [F-] = 1.0 x 10-60
+
+                  1.0 x 10-60 = (5x)5 (3x)3 (x) = (3125x5) (27x3) (x) = 84375x9
+
+                            x = [(1.0 x 10-60)/84375]1/9 = 6.1 x 10-8 mol/L
+
+       The solubility of fluoroapatite in water is 6.1 x 10-8 mol/L.
+
+
+Montréal Canada, July 1997                                                                          61

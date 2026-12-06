@@ -1,0 +1,57 @@
+Name:                                                                       Student Code:
+
+Theme 1 - Chemistry of Life
+Life runs on chemistry. Understanding and monitoring life processes receive much
+attention in chemistry.
+
+
+Problem I-1 Oxygen in Your Life                                                        Score: 6 points
+                                                                                            1    2   3    4       5
+                                                                                   Marks    25 25 15 25 10
+
+Oxygen is of vital importance for all of us. Oxygen enters the body via the lungs and is transported to
+the tissues in our body by blood. There it can deliver energy by the oxidation of sugars:
+                      C6H12O6 + 6 O2                   6 CO2 + 6 H2O
+
+This reaction releases 400 kJ of energy per mol of oxygen. O2 uptake by blood is at four heme (Hm)
+groups in the protein hemoglobin (Hb).
+Free Hm consists of an Fe2+ ion attached to four N atoms of a porphyrin2- ligand. Oxygen can bind at
+the coordination site of Fe2+ giving a Hm.O2 complex. Carbon monoxide can be complexed similarly,
+giving a Hm.CO complex. CO is a poison as it binds more strongly to Hm than O2 does. The
+equilibrium constant K1 for the reaction:
+                     Hm + CO                   Hm.CO               (1)
+is 10000 times larger than the equilibrium constant K2 for the reaction:
+                     Hm + O2                   Hm.O2                (2)
+Each Hb molecule can take up four molecules of O2. Blood in contact with O2 absorbs a fraction of
+this amount, depending on the oxygen pressure, as shown in Figure 1 (curve 1). Also shown are the
+curves (2) and (3) for blood with two kinds of deficient Hb. These occur in patients with certain
+hereditary diseases.
+
+
+                       oxygenated fraction of hemoglobin
+                           1
+  Oxygenated fraction of
+
+
+
+
+                                   (2)
+                                         (1)
+      hemoglobin
+
+
+
+
+                                                                    (3)
+
+
+
+
+                           0
+                               0           5                  10          oxygen pressure,
+                                                                                  15       kPa       20
+                    Figure 1
+                                                          Oxygen pressure, kPa
+
+
+Official Version                                                                                              1

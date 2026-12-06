@@ -1,0 +1,48 @@
+10.7 Calculate the ideal rM/rX ratio for cation-anion and anion-anion contacts of an
+     octahedral arrangement of anions around a cation as illustrated in one plane in
+     the figure below.
+
+
+
+
+     X              X                             Cation-anion and anion-anion contacts
+                                                  in one plane of an octahedron.
+            M
+
+
+
+Problem 11: Titanium carbide – A High-Tech Solid
+
+Transition metal carbides, such as TiC, are widely used for the production of cutting and
+grinding tools, because they are very hard, very corrosion-resistant and have high melting
+points. Apart from these properties, titanium carbide has a high electric conductivity that is
+almost independent of temperature, so that it is important in the electronics industry.
+11.1 What kind of structure is TiC likely to adopt, if the radii are r(Ti4+) = 74.5 and r(C4-)
+     = 141.5 pm?
+
+TiC is technically obtained from TiO2 by the reduction with carbon. The enthalpy change of
+this reaction can directly be measured only with difficulty. However, the heats of combustion
+of the elements and of TiC can be measured directly. As energy is always conserved and the
+enthalpy change for a given process does not depend on the reaction pathway (this special
+application of the First Law of Thermodynamics is often referred to as Hess´s Law), the
+missing thermodynamic data can be calculated.
+11.2 Calculate the enthalpy of reaction of the technical production process of TiC:
+                       TiO2 + 3 C           →      TiC + 2 CO
+                                -1
+     ∆fH (TiO2) = - 944.7 kJ mol
+     ∆fH (CO) = -110.5 kJ mol-1
+     ∆rH (TiC + 3/2 O2 → TiO2 + CO) = -870.7 kJ mol-1
+
+In 1919, Born and Haber independently applied the First Law of Thermodynamics to the
+formation of solids from their elements. In this way, getting exact information about lattice
+energies for solids was possible for the first time.
+Potassium chloride is isotypic to TiC and crystallizes in the NaCl structure.
+11.3 Use the given data to construct a thermodynamical Born-Haber-cycle of the
+     formation of potassium chloride from its elements and calculate the lattice
+     energy of potassium chloride.
+     sublimation enthalpy for potassium     K(s) → K(g)                ∆subH = 89 kJ mol-1
+     dissociation energy of chlorine        Cl2(g) → 2 Cl              ∆dissH= 244 kJ mol-1
+     electron affinity of chlorine          Cl(g) + e- → Cl-(g)        ∆EAH = -355 kJ mol-1
+     ionization energy of potassium         K(g) → K+(g) + e-          ∆IEH = 425 kJ mol-1
+     enthalpy of formation for KCl          K(s) + ½ Cl2(g) → KCl(s)   ∆fH = -438 kJ mol-1
+18

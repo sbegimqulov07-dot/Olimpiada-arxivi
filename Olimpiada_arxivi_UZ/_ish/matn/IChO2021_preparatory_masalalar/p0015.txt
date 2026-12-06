@@ -1,0 +1,51 @@
+Three of these constants are presented in Table 1.
+
+            Table 1. Three re-defined constants
+                Constant         Notation     Newly defined value                Unit
+            Avogadro constant       NA          6.02214076 × 1023                mol-1
+             Planck constant         h          6.62607015 × 10-34                Js
+             Velocity of light       c           2.99792458 × 108                m s-1
+
+Here, the product of the Avogadro and Planck constants is theoretically also a constant.
+
+2-1. Based on these facts, select all the appropriate options for the determination of mass.
+     To determine mass:
+□ N A alone is sufficient          □both N A and h are required       □h alone is sufficient
+
+Let us define mass by considering the units of the constants. The Avogadro constant has the unit
+mol-1. Since this unit has no apparent unit of mass, discussion of mass based on this constant would be
+difficult. On the other hand, the unit of the Planck constant, J s, can be rewritten as kg m2 s-1, which
+seems more suitable for obtaining a definition of mass. To use this approach, we must understand the
+definitions of 1 s of time and 1 m of distance.
+In the new definitions of the SI units, 1 s is based on the experimental observation that the energy
+difference of the hyperfine energy splitting of 133Cs in a magnetic field (details are omitted here) is
+expressed in units of Hz as:
+     Dn Cs = 9192631770 Hz
+This highly accurate piece of information can be rewritten using the definition of Hz = s-1 as:
+     Dn Cs = 9192631770 (1 s)-1
+We then obtain the following definition:
+           9192631770
+     1s=
+              Dn Cs
+This means that 1 s is 9192631770 times longer than the time of the Dn Cs transition, which is the new
+definition of 1 s.
+In a similar manner, 1 m of distance is defined by using the velocity of light, c = 299792458 m s-1. In
+other words, 1 m is defined as the distance that light travels in 1 s divided by 299792458. The definition
+of 1 s can be substituted into this definition of 1 m to afford:
+           9192631770 c                  c
+     1m=                    = 30.663319
+            299792458 Dn Cs             Dn Cs
+, which is the new definition of 1 m.
+
+2-2. Write a new definition for 1 kg of mass using these new definitions with eight significant digits.
+
+On the other hand, mass can also be discussed in terms of energy. The mass of a particle at rest, m, is
+equivalent to the energy having a frequency of ν (i.e., the rest energy):
+      hn = mc 2
+In this definition, a photon can also be recognized to have mass.
+
+2-3. Calculate the apparent mass of a photon, m [kg], emitted from a laser pointer with a wavelength
+of 635 nm.
+
+
+                                                   12

@@ -1,0 +1,55 @@
+IChO-2013                                                                     Preparatory Problems
+
+
+Problem 9. TOF and TON
+
+
+TOF, turnover frequency, and TON, turnover number, are two important characteristics of a
+catalyst. According to the definitions given by the International Union of Pure and Applied
+Chemistry (IUPAC), TOF is the maximum number of molecules of a reagent that a catalyst can
+convert to a product per catalytic site per unit of time. TON is the number of moles (or
+molecules) of a reagent that a mole of catalyst (or a catalytic site) can convert before becoming
+inactivated. TON characterizes the stability (life time) of a catalyst, while TOF is a measure of its
+best efficiency. Very important is the word “maximum” in the definition of TOF!
+
+
+
+
+                         In Russian, TOF and TON sound like names of two clowns
+
+1.      TON is a dimensionless value. What is the dimension of TOF? Derive a relation between
+TON and TOF.
+
+2.    Let a catalytic reaction А + Cat → B proceed in a closed system. А and В are gases, Cat is
+a solid catalyst.
+        а) The dependence of the amount of B produced at 1 cm2 of a catalytic surface upon time
+is given in Fig. 1a. There are 1015 catalytic sites in 1 cm2 of the surface. Estimate TOF.
+
+                            NВ, mol/cm2 • 108
+
+
+
+
+                       13
+
+
+
+                        9
+
+
+
+                        5
+
+
+
+                        1
+                            α
+
+                                2      4                            t, s
+
+
+
+
+                       Figure 1а. The amount of the product NB as a function of time
+
+                                                   16

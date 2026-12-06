@@ -1,0 +1,82 @@
+                                                                                          S7-2
+Theory - SOLUTIONS
+
+
+                                                                                                  English (Official)
+
+
+
+    7.1     Choose the correct alternative form(s) of the initial rate (𝑣0 ) expressions (1) and          3pt
+            (2) on the answer sheet. [ES]max is the maximum concentration of the ES com-
+            plex.
+
+
+              ⊠ 𝑣0 = 𝑘[S]3 [E]+𝐾
+                               0 [S]0
+                                             □ 𝑣0 = 1+𝐾𝑘3 [E]/[S]           ⊠ 𝑣0 = 𝑗[ES]max
+                            0     𝑀                        𝑀        0
+
+              □ 𝑣0 = 𝑘3[S][E]0+𝐾
+                               [ES]max                𝑘3 [E]0
+                                             ⊠ 𝑣0 = 1+𝐾                     □ 𝑣0 = 𝐾 𝑗[E] 0
+                            0     𝑀                     𝑀 /[S]0                       𝑀+[S]   0
+
+
+
+
+            The answers represent the same kinetic equation 𝑣0 = [𝑆]   𝑣𝑚𝑎𝑥 [𝑆]0
+                                                                                 = 𝑘[𝑆]
+                                                                                     3 [𝐸]0 [𝑆]0
+                                                                                                 =
+                                                                         0 +𝐾𝑀          0 +𝐾𝑀
+            𝑗[𝐸]0 expressed in different ways.
+            (1pt for each correct option, –1pt for each incorrect option until minimum 0pt
+            is reached, 3pt in total)
+
+
+    7.2     Choose the pair(s) of axes (𝑦 vs. 𝑥) on the answer sheet that are expected to                 4pt
+            give a linear plot.
+
+
+              □ 𝑣0 vs. 1/[S]0                ⊠ 𝑣0 vs. 𝑣0 /𝐾𝑀                □ 𝑣0 vs. 𝐾𝑀 /𝑣0
+              □ 1/𝑣0 vs. 𝑣0 /[S]0            □ 1/𝑣0 vs. 𝑣0 /𝐾𝑀              ⊠ [S]0 /𝑣0 vs. [S]0
+
+            When the equation 𝑣0 = [𝑆] +𝐾 is inversed, the following equation is obtained:
+                                   𝑣𝑚𝑎𝑥 [𝑆]0
+                                         0     𝑀
+
+            𝑣0 = 𝑣𝑚𝑎𝑥 [𝑆]0 = 𝑣𝑚𝑎𝑥 + 𝑣𝑚𝑎𝑥 ⋅ [𝑆]0 . This equation matches the linear form 𝑦 = 𝑎𝑥+𝑏
+            1    [𝑆]0 +𝐾𝑀      1     𝐾𝑀     1
+
+            with 𝑣1 vs. [𝑆]1 as 𝑦 vs. 𝑥 coordinates. Thus, options 𝑣0 vs. 1/[𝑆]0 and 1/𝑣0 vs.
+                   0        0
+            𝑣0 /[𝑆]0 are not correct. Option [𝑆]0 /𝑣0 vs. [𝑆]0 can be checked if the reversed
+            equation is multiplied by [𝑆]0 : [𝑆]
+                                              𝑣0 = 𝑣𝑚𝑎𝑥 + 𝑣𝑚𝑎𝑥 , making it the correct answer.
+                                                 0  [𝑆]0   𝐾𝑀
+
+            The other three options don't contain [𝑆]0 as a variable, thus, the MM equa-
+            tion is not needed to check them. Only option 𝑣0 vs. 𝑣0 /𝐾𝑀 reflects the linear
+            dependence 𝑣0 = 𝐾𝑀 𝐾𝑣0 .
+                                      𝑀
+            (2pt for each correct option, –2pt for each incorrect option until minimum 0pt
+            is reached, 4pt in total)
+
+
+
+Many enzymes catalyze multi- rather than single-substrate transformations. However, if the concentra-
+tion of one of the substrates is much higher than that of the other substrate or it is kept constant, the MM
+kinetics is also valid. Here we will look at two independent enzymatic systems that follow the MM kinetics.
+
+
+
+Enzymatic System I
+
+Enzyme E converts substrates A and B to products PA and PB . At rapid pre-equilibrium between the free
+enzyme and all enzyme-substrate complexes, the following 𝑣0 equation applies:
+
+
+
+                                                      𝑘[E]0 [A]0 [B]0
+                                         𝑣0 =                                                                    (3)
+                                                   (𝐾 + [A]0 )(𝐾 + [B]0 )

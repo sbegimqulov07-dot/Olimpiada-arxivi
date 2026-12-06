@@ -1,0 +1,52 @@
+                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+The melting temperature of dsDNA, Tm is defined as the temperature at which 50% of the original
+amount of DNA double strands are dissociated into separate strands.
+1.3   Consider the Drew–Dickerson dodecanucleotide (1). Assume that a G–C nucleobase pair
+      contributes to the DNA duplex stability more than an A–T pair does. What is the probability
+      that its Tm increases when a single randomly selected base pair is replaced by a G–C pair?
+
+       Probability
+       The thermodynamic stability, and thus the melting temperature increases whenever an A–T
+       pair is replaced by a G–C pair. The probability of randomly drawing one of the 4 A–T pairs
+       from the Drew–Dickerson dodecanucleotide containing 12 base pairs is
+       4/12 = 1/3 ~ 0.333 ~ 0.33 or 33.3% ~ 33%
+       4 points in total
+       Any of the numerical results above scores full marks.
+       No additional explanation is needed to score full marks.
+       Example of a partially correct solution:
+       2 points if the student declares 4/12 but they present an incorrect final result (e.g. 4/12 = 0.25).
+       Examples of incorrect solutions that do not score any marks:
+       The student counts only two A–T pairs rather than four, yielding the probability of 2/12.
+       The student incorrectly counts the total number of nucleotide pairs.
+
+
+
+Let us analyze the thermodynamics of formation of double-helical DNA from single strands, and its
+dependence on the length of the DNA and on the temperature. The equilibrium constant of
+association of single strands to form dsDNA differs for palindromic and non-palindromic dsDNA.
+A solution of dsDNA with the initial concentration of cinit = 1.00 × 10−6 mol dm−3 was heated to Tm and
+equilibrium was reached.
+1.4   Calculate the equilibrium constant of association of single strands at Tm for both non-
+      palindromic and palindromic DNA.
+
+       Non-palindromic dsDNA
+       Calculation:
+       The association reaction of a non-palindromic dsDNA reads
+                                          ssDNA1 + ssDNA2 ⇌ dsDNA
+       and the equilibrium constant of association takes the form
+                                                      [dsDNA]
+                                                         c0
+                                          Knp =
+                                                [ssDNA1] [ssDNA2]
+                                                   c0    ×    c0
+       where c0 is the standard concentration of 1.00 mol dm−3 and the lower index np stands for
+       “non-palindromic”.
+       At Tm, one half of the initial dsDNA concentration has melted to ssDNA, so
+                                   [dsDNA] = [ssDNA1] = [ssDNA2] = 1/2 cinit
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                        6

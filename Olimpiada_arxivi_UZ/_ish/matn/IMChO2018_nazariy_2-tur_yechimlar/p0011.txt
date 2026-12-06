@@ -1,0 +1,43 @@
+52nd International Mendeleev Olympiad, 2018                                                                      Minsk
+2nd theoretical tour                                                                                          Solutions
+3.    Sumanene molecule has three methylene groups, capable to deprotonation, which occurs
+when it interacts with an excess of such strong base as tBuLi. Subsequent deuterium leads to
+compound Z (0.5 points for each structure, 1 point in total).
+                                                                                                     D
+                                                                       3 Li+
+                                 excess
+                                  tBuLi                                 CD3OD
+                                                                                D
+
+                                                                   Z
+                                                                                                         Y
+                                                                                                     D
+4.    As the molecule is sterically strained, it is not flat and it has a conformation of the bowl (cup);
+accordingly, methylene protons are nonequivalent. However, this bowl (in the far approximation as
+an ammonia molecule) can be reconciled, changing the position of the methylene protons. This
+phenomenon is easier to observe with the example of a deuterated analog compound. When
+choosing two conformers for chemical shift of the methylene proton, we take into account the
+anisotropic effect of the central benzene nucleus, which will lead to a signal at 4.71 ppm
+corresponds to the conformer where the proton looks "out of the bowl" (0.5 points for each
+conformer, 1 point in total).
+
+
+
+
+5.    We have the frequency transformation between two forms “Concave-Convex” at two different
+temperatures. It is all we need to calculate activation energy Еа using Arrhenius equation (1 point):
+                                                      Ea                      E
+                                 k1 = A × exp( -          ) и k 2 = A × exp( - a )
+                                                      RT1                     RT2
+               k1   E 1 1
+          ln      =- a ( - )Þ
+               k2    R T1 T2
+                                              -1                                         -1
+                          æk ö æ1 1 ö                            æ 0.066 ö æ 1    1 ö
+          E a = - R × ln çç 1 ÷÷ × çç - ÷÷         = -8,314 × ln ç       ÷ ×ç   -    ÷        = 88389 J/mol
+                          è k 2 ø è T1 T2 ø                      è 0.007 ø è 318 298 ø
+
+
+
+
+                                                          - 11 -

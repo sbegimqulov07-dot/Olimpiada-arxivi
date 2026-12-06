@@ -1,0 +1,48 @@
+52nd International Mendeleev Olympiad, 2018                                                       Minsk
+2nd theoretical tour                                                                           Problems
+4.    Show the structures of two forms of Y, which has the corresponding signals in NMR: 3.42
+and 4.71 ppm
+5.    Calculate the activation energy to pass from one form of Y to another.
+
+
+Problem 3
+      Halomon: chemist vs algae. In 1992, substance X later called halomon, was isolated from
+the red alga Portieria hornemannii. The compounds surprisingly possessed a unique ability of
+selective toxicity to certain cancer cells lines. Combustion of 1.00 g of halomon leads to formation
+of 24.9 mmol of CO2, 12.5 mmol of water and a mixture of hydrogen halides, which under AgNO3
+treatment gave 2.01 g of precipitate. In the mass spectrum of halomon there is a bizarre signal in the
+region with an unusual distribution of isotopic peaks. In addition, it was found that halomon in
+nature is synthesized from β-myrcene -– an acyclic monoterpene and has a 3-S, 6-R-configuration.
+However, despite the preliminary success of the compound testing, its low natural concentration
+and difficulties with the breeding of Portieria hornemannii, forced the project to stop. He was
+rescued by synthetic chemists in 2000 by the synthesis of racemic halomon from β-myrcene
+according to the scheme presented below. But the synthesis did not solved the problem due to its
+low selectivity and accessibility only to the racemic compound. On the step of compound B
+formation, the main product was compound B1 with a terminal double bond, as well as impurity B2
+as a mixture of cis / trans isomers. At the final step of halomon formation, the byproduct D was
+isolated, which appears halomon diastereomer.
+
+                      1 eq. Bu4NBrCl2 1 eq. Bu4NBrCl2
+                                      A                 B
+                        0°C, CH2Cl2       0°C, CH2Cl2
+                                                          1 eq DBU
+     b-myrcene               84%              27%
+                                                           DMF, rt
+                                                             86%
+                                            Bu4NBrCl2
+                            (+/-)-halomon               C
+                                          -55°C, CH2Cl2
+                                               42 %
+                                                                       The molecular peak of halomon
+1.    Determine the empirical formula of halomon, the answer is confirmed by calculation.
+2.    Give the structural formula of the natural enantiomer of halomon.
+3.    Decipher compounds A – C, B1, B2 and D.
+      The final synthetic victory over halomon chemists celebrated in 2015, developing a
+preparative method for the synthesis of the natural enantiomer. The method was based on the
+enantioselective halogenation of allylic alcohols according to the general scheme given below.
+Thus, the dual use of this method using different enantiomers of the catalyst starting from
+hydroxylated β-myrcene in 6 preparative steps with high yield and optical purity.
+
+
+
+                                                  -8-

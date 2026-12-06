@@ -1,0 +1,31 @@
+1. Determine the relationship between the following concentrations [I]0 (initial concentration
+   of I), [I], ∑𝑛𝑖=1[A𝑖 ] and ∑𝑛𝑖=1[P𝑖 ].
+2. Apply the steady state approximation to all An intermediates.
+3. Derive the rate of disappearance of the monomer MH as a function of the reactant
+   concentrations [I]0, [MNa], [MH], ki and K°.
+4. Show that, depending on the rate-limiting step, the partial order with respect to the
+   monomer MH is 0 or 1 and express the conversion τ, fraction of the initial monomer
+   concentration that has been consumed.
+5. In the two limit cases studied in the previous question, draw the conversion of monomer
+   MH versus time curve.
+
+The monomer conversion τ vs time curve obtained by Macosco et al. is the following:
+
+
+
+
+6. What does the shape of the monomer conversion vs time curve stress out? Choose the
+   correct answer(s).
+               An inhibition effect of the monomer
+               An oscillatory reaction
+               A second order reaction
+               An autocatalytic process
+               A catalyzed reaction
+
+To explain the experimental kinetic data, a competing mechanism was suggested. This side
+reaction decreases the degree of polymerization of nylon:
+
+
+
+
+51st IChO – Preparatory problems                                                           38

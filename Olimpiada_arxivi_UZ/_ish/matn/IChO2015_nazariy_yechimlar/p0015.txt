@@ -1,0 +1,52 @@
+Let pressures of neutral molecules keep standard values p(H2) = p(Br2) = p(HBr) = 1 bar, and
+pressures of radicals p(H), p(Br) reach steady-state values. Rate constant k6 is 10 times larger than
+k–5.
+
+                             r5
+2.2. Calculate ∆G(5) and        under such conditions.
+                            r−5
+
+
+Calculations
+The steady-state condition is the same for both radicals, e.g. for radical Н
+
+        d [H]
+              = k5 [Br][H 2 ] − k −5 [HBr][H] − k6 [H][Br2 ] = 0
+          dt
+        [H]           k5 [H 2 ]
+             =
+        [Br] k−5 [HBr] + k6 [Br2 ]
+
+
+The concentrations of all the neutral molecules are the same (they correspond to the pressure of 1
+bar), therefore
+
+        [H]      k5      k /k       1.8 ⋅ 10−6
+            =         = 5 −5 =                 = 1.6 ⋅ 10−7                                     2 points
+        [Br] k −5 + k6 1 + k6 / k−5  1 + 10
+
+
+The Gibbs energy of reaction (5) under such conditions is:
+
+                         [H][HBr]
+        ∆G = ∆Go + RT ln            = 66 + 8.314 ⋅ 10−3 ⋅ 600 ⋅ ln (1.6 ⋅ 10−7 ) = −12 kJ ⋅ mol −1
+                         [Br][H 2 ]
+                                                                                                2 points
+The ratio of rates is:
+
+         r5   k [Br][H 2 ]   k [Br] k5 1 + k6 / k−5      k
+            = 5            = 5     =                = 1 + 6 = 11                                2 points
+        r−5 k−5 [HBr][H] k−5 [H] k−5 k5 / k−5            k−5
+
+
+        ∆G(5) = –12 kJ⋅mol–1
+
+         r5
+            = 11
+        r−5
+                                              Total – 6 points
+
+
+
+
+                                                     15

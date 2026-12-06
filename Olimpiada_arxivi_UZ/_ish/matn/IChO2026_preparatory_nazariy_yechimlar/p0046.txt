@@ -1,0 +1,28 @@
+    The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+                                                      [ArO−∗ ]
+                                     5 = 3.08 + log
+                                                      [ArOH ∗ ]
+                                        [ArOH ∗ ]
+                                                  = 0.012
+                                        [ArO−∗ ]
+   Note: we can’t use fluorescence maxima wavelengths 𝜆max1 , 𝜆max2 for the calculations of
+   pKa*. The necessity of using intersection of absorption and fluorescence spectra is born
+   because of vibrational relaxation (and this is why the wavelength shift occurs – this is
+   also called the Stokes shift), that’s why the intersection of the two spectra shows the
+   minimum electronic energy difference needed for a molecule to reach its excited state.
+6. Based on the rule, we find out that a, c, and d are Baird-antiaromatic, and thus acidic
+   forms of these molecules will try to relieve antiaromaticity and show photoacidic nature.
+
+
+
+
+7. This is the result of the small charge redistribution on the ring. In the case of 2-naphthol,
+   charge is partially redistributed to the aromatic core. But in the case of 2-naphthoate, the
+   charge is mostly on the two oxygen atoms and that’s why it doesn’t help to lessen the
+   antiaromaticity of naphthalene ring in the excited state.
+
+
+
+
+                                            46

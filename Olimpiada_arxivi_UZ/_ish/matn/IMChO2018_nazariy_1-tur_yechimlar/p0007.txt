@@ -1,0 +1,45 @@
+52nd International Mendeleev Olympiad, 2018                                                         Minsk
+1st theoretical tour                                                                             Solutions
+Problem 5 (author Beklemishev M.K.)
+1.    The amount of thiosulfate spent was equal to: 8.8 mL ∙ 0.5 M = 4.4 mmol, that is equivalent to
+2.2 mmol of hydrogen peroxide (0.5 points):
+                   H2O2 + 2I– + 2H+ ® I2 + 2H2O;                   I2 + 2S2O32– ® 2I– + S4O64–
+      Initially there was 0.5 mL ∙ 5.0 М = 2.5 mmol Н2О2, i.e. 0.3 mmol of peroxide reacted.
+Epoxidation reaction (1 point):
+
+                                              + H2O2                    + H2O
+                                                                   O
+(stoichiometry 1:1, Prilezhaev reaction). Thus, 88 mg of fat contained 0.3 mmol of double bonds
+(0.5 points). The general formula for fat is C3H5(OCOR)3, its molar weight is 173 + 3R. If each
+fatty acid residue contains one double bond (and by the problem situation, all the residues are the
+same), we will get that there was 0.1 mmol of fat, and its molar weight is 88 : 0.1 = 880 g/mol, and
+R = C17H33 (oleic acid residue, then Mfat = 884). If there were two double bonds in each fatty acid,
+there would be 0.05 mmol of fat, and its molar weight would be 88 : 0.05 = 1760 g/mol, then R =
+C38H73 (Mfat = 1760), which is impossible (0.5 points for the gross formula and molar weight, and 1
+point for the structure, 3.5 points in total for paragraph 1).
+2.    Fat is oxidized by a radical mechanism, and the most stable radical should be formed next to
+the double bond. A probable structure of R–ООН hydroperoxide is as follows (1 point):
+                                                                                        OH
+                                                                                    O
+                                                               O
+
+                                                                   O
+                                                               O
+                                                       O
+                                                           O
+                                                 O
+      Reactions (1 point):
+                                              R–H + O2 ® R–OOH
+                                R–OOH + 2I– + 2H+ ® R–OH + I2 + H2O
+                                        I2 + 2S2O32– ® 2I– + S4O64–
+      Thus, 2 moles of thiosulfate are equivalent to 1 mole of hydroperoxide, or 1 mole of O2
+absorbed. Then the amount of O2 equals 2.2 mL ∙ 0.10 M / 2 = 0.11 mmol, and PN = 0.11 / 0.01 kg
+= 11 mmol O2 / kg fat (1 point, 3 points in total for paragraph 2).
+3.    a) 0.48 mmol of KMnO4 was consumed for the oxidation of fat, which corresponds to
+2.4 mmol-equivalents (taking into account the production of 5 electrons upon reduction of KMnO4
+in an acidic medium). The amount of fat was 0.1 mmol, i.e. each molecule of fat lost 24 electrons (1
+point), or each fatty acid residue lost 8 electrons, or each atom near the double bond – 4 electrons.
+Since the initial formal oxidation state of carbon in the –CH= group is –1, it became +3, which
+
+
+                                                       -7-

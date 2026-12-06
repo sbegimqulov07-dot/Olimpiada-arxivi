@@ -1,0 +1,45 @@
+                         THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Veszprém 1975, Hungary
+
+
+
+THE SEVENTH
+INTERNATIONAL CHEMISTRY OLYMPIAD
+
+VESZPRÉM 1975
+HUNGARY
+_______________________________________________________________________
+
+
+
+THEORETICAL PROBLEMS
+
+
+PROBLEM 1
+     How many grams of alum KAl(SO4)2 . 12 H2O are crystallised out from 320 g
+KAl(SO4)2 solution saturated at 20 °C if 160 g of water are e vaporated from the solution at
+20 °C?
+(The solution saturated at 20 °C contains 5.50 % of KAl(SO4)2 by mass.)
+Relative atomic masses:
+Ar(K) = 39.10; Ar(Al) = 26.98; Ar(S) = 32.06; Ar(O) = 16.0;                   Ar(H) = 1.01
+
+
+
+
+SOLUTION
+     Let us mark       x - mass of crystallised alum,
+                       y - mass of the saturated solution of AlK(SO4)2 which remains after
+                             crystallisation
+     Mass fraction of KAl(SO4)2 in the crystallohydrate is equal to 0.544.
+     Then:       320 = x + y + 160
+     i. e.           y = 160 − x
+     Mass balance equation for AlK(SO4)2:
+     320 × 0.055 = x . 0.544 + (160 − x) 0.055
+                  x = 18.0 g
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                  80
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

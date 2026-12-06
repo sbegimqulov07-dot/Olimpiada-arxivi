@@ -1,0 +1,48 @@
+          Type of chain termination       Radical polymerization Anionic polymerization
+          Disproportionation
+          Recombination
+          Chain transfer to solvent
+          Chain transfer to monomer
+
+
+        b) Explain why a polymer obtained by anionic polymerization has narrower molecular
+        mass distribution than that obtained by radical polymerization.
+
+
+        c) The following solvents are used as a medium for anionic polymerization: (a) ben-
+        zene; (b) 1,4-dioxane; (c) tetrahydrofuran; (d) 1,2-dimethoxyethane. Arrange the sol-
+        vents in the order of increasing polymerization rate.
+
+
+        d) Compare the rates of anionic polymerization with sodium, potassium and cesium
+        naphthalenides used as initiators.
+
+
+
+
+Problem 27. CO-POLYMERIZATION
+
+
+To synthesize macromolecules with complex architecture one can use various ap-
+proaches: apply different types of polymerization, vary initiators, solvents and reaction
+conditions, copolymerize different monomers, as well as modify the obtained polymers.
+Some examples of copolymers are given in the table hereunder.
+Type of a copolymer                   Schematic structure                      Abbreviation
+Block                     AAAAAAAAAAAABBBBBBBBBBBBBB                      poly(A)-block-poly(B)
+                                                                          poly(A-alt-B),
+Alternating               ABABABABABABABAB
+                                                                          poly(AB)
+Statistical               AABABAABBBAABBBABAABABAAB                       poly(A-stat-B)
+                          AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+
+                            B         B               B
+                            B         B               B
+Graft                       B         B               B                   poly(A)-graft-poly(B)
+                            B         B               B
+                            B         B               B
+                            B         B               B
+
+Gradient                  AAAAABAAABAABBABABBBBABBBB                      poly(A-grad-B)
+
+
+                                                 57

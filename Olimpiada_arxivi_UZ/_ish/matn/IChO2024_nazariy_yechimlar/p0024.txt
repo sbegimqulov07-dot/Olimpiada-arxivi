@@ -1,0 +1,48 @@
+                                                                                  Q3-4
+Theory
+
+
+
+                                                                                              English (Official)
+
+
+
+
+ inactivation reaction time               L-DOPA concentration after 2.0 minutes from the start of the assay
+                                                         −𝟥
+ 𝘵 (min)                                  [DOPA] (μmol dm )
+ 0                                        2.0
+ 20.0                                     1.9
+ 40.0                                     1.7
+ 60.0                                     1.3
+ 70.0                                     1.00
+ 80.0                                     0.72
+ 90.0                                     0.38
+
+
+
+     3.4     Derive a formula that allows you to calculate the actual concentration of active         4.0 pt
+             enzyme ([E]) from the data of these experiments in terms of k (= 250 min−𝟣 ),
+             K M (= 0.49 mmol dm−𝟥 ), and/or reagent concentrations.
+             SOLUTION:
+             We already saw: 𝑟 = 𝐾𝑘[S][E]
+                                     +[S] M
+
+             The rate is calculated from the concentration of DOPA formed: 𝑟 = 2.0
+                                                                               [DOPA]
+                                                                                   min
+             Therefore 2.0
+                         [DOPA]
+                            min = 𝑘[S][E]
+                                  𝐾 +[S]  ⇒[E] = 𝐾M +[S] [DOPA]
+                                                  𝑘[S] 2.0 min
+                                      M
+                                 −1                          −𝟥                          −𝟥
+             Using 𝘬 = 𝟤𝟧𝟢 min , K M = 𝟢.𝟦𝟫 mmol dm and [S] = 𝟣𝟢.𝟢 mmol dm gives:
+             [E] = 0.0021[DOPA]
+             (Correct formula without substituting the constants is still maximum points.)
+
+
+
+The change in the active enzyme concentration as a function of time is well described by a parabola ([E] =
+[E]0 −𝑘obs 𝑡2 ), where 𝘬obs is an observed rate constant (i.e. one that can be written later as a combination of

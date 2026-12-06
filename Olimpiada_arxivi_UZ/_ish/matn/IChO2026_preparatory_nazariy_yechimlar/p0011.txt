@@ -1,0 +1,64 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+BrO3− + 6I − + 6H + → Br − + 3I2 + 3H2 O
+
+I𝟐 + 2S2 O2−    −      2−
+          3 → 2I + S4 O6
+
+4. In the second titration the following reaction occurs:
+
+                            BrO3− + 6I − + 6H + → Br − + 3I2 + 3H2 O
+
+                                               0.0505
+                                    𝐶0 =                  = 2.8 M
+                                             6 ∙ 3 ∙ 10−3
+
+5. In this case, too, only the β− decay of the anion 83BrO4− will lead to the formation of two
+neutral gaseous elements С and D. The stoichiometric ratio (1:2) allows us to conclude that C is
+83
+  Kr and D is O2.
+
+6. The maximum concentration of anion A1 will occur when the following condition is met:
+
+                                  𝑑[𝐀𝟏]
+                                        = 𝑘1 [𝐁] − 𝑘2 [𝐀𝟏] = 0
+                                    𝑑𝑡
+Let's express the concentrations of B and A1 through the initial concentration of B and time:
+
+                     𝑑[𝐀𝟏]                     𝑘2 𝑘1 [𝐁]0 −𝑘 𝑡
+                           = 𝑘1 [𝐁]0 𝑒 −𝑘1 𝑡 −           (𝑒 1 − 𝑒 −𝑘2 𝑡 ) = 0
+                       𝑑𝑡                       𝑘2 − 𝑘1
+
+                                                𝑘2 𝑘1 [𝐁]0 −𝑘 𝑡
+                            𝑘1 [𝐁]0 𝑒 −𝑘1 𝑡 =             (𝑒 1 − 𝑒 −𝑘2 𝑡 )
+                                                 𝑘2 − 𝑘1
+
+                                               𝑘2
+                                 𝑒 −𝑘1 𝑡 =           (𝑒 −𝑘1 𝑡 − 𝑒 −𝑘2 𝑡 )
+                                             𝑘2 − 𝑘1
+
+                                     𝑘2 − 𝑘1
+                                             = 1 − 𝑒 (𝑘1 −𝑘2)𝑡
+                                       𝑘2
+
+                                             𝑘1
+                                                = 𝑒 (𝑘1 −𝑘2)𝑡
+                                             𝑘2
+
+                                  𝑘          0.031
+                              ln ( 1 )   ln (0.0048)
+                                  𝑘2
+                           𝑡=          =             = 71.2 min
+                              𝑘1 − 𝑘2 0.031 − 0.0048
+
+An alternative solution method is using the derivative:
+                                                                  ′
+                                   𝑘1 [𝐁]0 −𝑘 𝑡
+                                 (         (𝑒 1 − 𝑒 −𝑘2 𝑡 )) = 0
+                                   𝑘2 − 𝑘1
+
+
+
+
+                                                    11

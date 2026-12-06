@@ -1,0 +1,55 @@
+40th International Chemistry Olympiad                              Preparatory Problems
+
+
+Problem 28
+Chlorine dioxide is a somewhat exceptional molecule because it contains an unpaired
+electron.
+
+a)   Draw the Lewis structure of chlorine dioxide.
+
+b)   Name at least two other stable molecules which do not contain metals but have an
+     odd number of electrons.
+Chlorine dioxide is increasingly used in water treatment. In one study, the reaction of
+chlorine dioxide with iodine was studied in aqueous solution. Light accelerated the process
+greatly. Chloride and iodate ions were detected as final products.
+
+c)   Write the expected balanced equation for the process.
+The ratio of the decreases in chlorine dioxide and iodine concentration was experimentally
+determined to be 2.3.
+
+d)   What side reactions can cause this deviation from the expected stoichiometry?
+
+e)   Suggest a method to detect the possible side reactions.
+Quantitative measurements on the photochemical reaction were carried out using a very
+intense halogen lamp. Between the lamp and the photoreactor, an interference filter was
+also used, which excluded all light with the exception of the 455–465 nm wavelength
+region. This wavelength band is sufficiently narrow to consider the light beam as
+monochromatic 460 nm light. Iodine has a molar absorption of ε = 740 dm3 mol–1 cm−1 at
+460 nm, whereas the molar absorption of chlorine dioxide is immeasurably low at this
+wavelength. A 25.00 cm3 photoreactor with a 5.00 cm long light path length was used in all
+of the experiments. The reaction was studied in an acidic solution with initial
+concentrations [I2]0 = 5.1·10−4 mol/dm3 and [ClO2]0 = 4.0·10−4 mol/dm3. Reference
+experiments were also carried out in the absence of selected reagents. When the solution
+contained chlorine dioxide but no iodine, no change was observable.
+
+f)   Does this prove that chlorine dioxide does not photodecompose?
+When the solution contained iodine but no chlorine dioxide, a very slow decay of iodine
+was observed, but it was orders of magnitude smaller than in the presence of chlorine
+dioxide. In the remaining experiments, the solution contained both reagents. In each
+experiment, the initial rate of the loss of chlorine dioxide (v0) was determined. The first
+experiment was carried out using the described experimental setup. In later experiments, a
+grey filter was inserted into the light beam before the photoreactor. The absorbance of this
+grey filter at 460 nm was measured in an independent experiment. In the final experiment,
+a steel sheet was inserted into the light beam that did not let any light through. The initial
+rates were determined in all of these experiments:
+
+                          no filter      filter 1     filter 2     filter 3  steel sheet
+                                      A460 = 0.125 A460 = 0.316 A460 = 0.582
+     ν0 (nmol dm–3 s−1)    2.51            1.97        1.40         0.93        0.37
+
+g)   Why doesn’t the rate fall to 0 in the experiment with the metal sheet?
+
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                    39

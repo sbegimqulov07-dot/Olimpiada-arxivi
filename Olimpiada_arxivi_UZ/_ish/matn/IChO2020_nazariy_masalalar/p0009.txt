@@ -1,0 +1,35 @@
+Theory IChO 2020
+
+
+
+
+                                                                  G0-9     English (Oﬃcial)
+
+IR Absorption Frequency Table
+
+
+ Functional Group    Type of Vibration     Absorption Frequency   Intensity
+                                           Region (cm–1 )
+ Alcohol
+                     (stretch, H-bonded)   3600–3200              strong, broad
+ O–H
+                     (stretch, free)       3700–3500              strong, sharp
+ C–O                 (stretch)             1150–1050              strong
+ Alkane
+                     stretch               3000–2850              strong
+ C–H
+                     bending               1480–1350              variable
+ Alkene
+                     stretch               3100–3010              medium
+ =C–H
+                     bending               1000–675               strong
+ C=C                 stretch               1680–1620              variable
+ Alkyl Halide
+ C–F                 stretch               1400–1000              strong
+ C–Cl                stretch               800–600                strong
+ C–Br                stretch               600–500                strong
+ C–I                 stretch               500                    strong
+ Alkyne
+ C–H                 stretch               3300                   strong, sharp
+ C≡C                 stretch               2260–2100              variable, not present in
+                                                                  symmetrical alkynes

@@ -1,0 +1,54 @@
+        [Br2 ]0       [C3H6 O]0       [HClO4 ]0       reaction time
+                  3               3               3
+     mmol/dm          mmol/dm         mmol/dm
+      0.151             300             50                   5′56″
+      0.138             300             100                  2′44″
+      0.395             300             100                  7′32″
+      0.520             100             100                 30′37″
+      0.520             200             100                 15′13″
+      0.520             500             100                  6′09″
+      0.520             300             200                  4′55″
+      0.520             300             400                  2′28″
+
+d)   Determine the orders of reaction with respect to all three components.
+
+e)   What is the rate equation of the process?
+
+f)   What is the value and unit of the rate constant?
+A different, electrochemical method allowed detection of much smaller concentrations of
+Br2. A kinetic curve, the initial concentrations for which were [Br2]0 = 1.80 μmol/dm3,
+[C3H6O]0 = 1.30 mmol/dm3, and [HClO4]0 = 0.100 mol/dm3, is given in the following table:
+
+     t (s)             0    10   20   30   40   50   60   70
+                   3
+     [Br2] (μmol/dm ) 1.80 1.57 1.39 1.27 1.06 0.97 0.82 0.73
+
+     t (s)             80   90 100 110 120 130 140 150
+     [Br2] (μmol/dm3) 0.66 0.58 0.49 0.45 0.39 0.34 0.30 0.26
+
+g)   Which is the limiting reagent in this experiment?
+
+h)   What is the order of reaction with respect to the limiting reagent?
+The half life of the limiting reagent was determined in a few experiments, and is
+independent of the concentration of the limiting reagent:
+
+     [Br2]0 (μmol/dm3) [C3H6O]0 (mmol/dm3) [HClO4]0 (mol/dm3) t½ (s)
+             1.20              3.0               0.100          24
+             1.50              3.0               0.100          23
+             1.50              1.0               0.100          71
+             1.50              0.4               0.100         177
+             1.50              3.0               0.030          23
+             1.50              3.0               0.400          24
+
+i)   Determine the order of reaction with respect to all three components.
+
+j)   What is the rate equation of the process?
+
+k)   What is the value and unit of the rate constant?
+
+l)   Suggest a detailed mechanism to interpret the experimental findings.
+
+
+
+
+38

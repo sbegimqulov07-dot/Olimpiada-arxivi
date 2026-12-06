@@ -1,0 +1,65 @@
+     E 2  H2   PextV(phase change ) = H2  P ext (Vl  Vg )                          1 mark
+     but Vl is approximately 0 and can be neglected
+     (ca. 4.5 mL liquid volume vs. ca. 17.6 L; ca. 0.03% error)
+        E2 = (0.1)(-Hvap) + PextVg
+              = (0.1)(-20420) + 1(1.96 L)(101.325 J L-1 atm-1)
+              = -2042.0 + 198.5
+              = -1843.5 J                                                                   1 mark
+     E = E1 + E2 = -1748.3 + (-1843.5) = -3591.8 J                                    0.5 marks
+     Ssys = S1 + S2 and C p  C v  R = 28.66 + 8.314 = 36.97 J K-1 mol-1             0.5 marks
+                  T        P                  239            1
+     S1  nC p ln 2  nRln 2  1.0(36.97) ln      8.314ln                              0.5 marks
+                  T1       P1                 300           100
+            = -8.40 + 38.29 = 29.89 J K-1                                                0.5 marks
+            H 2 (01
+                   . )( 20420)                H 2 (01
+                                                      . )( 20420)
+     S 2                      8.54 S 2                      8.54 J K-1
+             T         239                      T         239
+                                                                                         0.5 marks
+     Thus Ssys = 29.89 - 8.54 = 21.35 J K-1                                             0.5 marks
+        o
+b)   G for Reaction 3:                 -15.35                kJ mol-1   (2 marks; see breakdown)
+       o
+     S for Reaction 3:                  39.08                J K-1      (2 marks; see breakdown)
+     Kc for Reaction 3:                   490                            (2 marks; see breakdown)
+                                                 o
+     One reverses the signs of lnKc and H for Reaction 1 when it is reversed.
+     Equilibrium constants are multiplied when equations are added, thus lnK’s will add.
+     Reaction 3 = Reaction 2 - Reaction 1                                                    1 mark
+     Thus S3 = S2 - S1 and G3 = G2 - G1                                            0. 5 marks
+       o
+     G 1 = -RTlnKc1 = -8.314(298)(11.60) = -28740 J mol-1 = -28.74 kJ mol-1                 1 mark
+        o
+     H 1 = -33.5 kJ mol-1
+       o                o       o
+     S 1 = (H 1 - G 1)/T                                                              0.5 marks
+          = (-33.5) - (-28.74))/298 = -0.0161 kJ K-1 mol-1 = -16.1 J K-1 mol-1           0.5 marks
+     Similarly:
+        o
+     G 2 = -44.05 kJ mol-1                                                              0.5 marks
+        o
+     H 2 = -37.2 kJ mol-1
+       o
+     S 2 = -22.98 J K-1 mol-1                                                           0.5 marks
+     Reaction 3 = Reaction 2 - Reaction 1, thus
+        o           o           o
+     H 3 = H 2 - H 1 = -3.7 kJ
+       o            o       o
+     S 3 = S 2 - S 1 = 39.08 J K-1
+        o           o               o
+     G 3 = H 3 - TS 3 = -15.35 kJ mol-1                                               0.5 marks
+                                                 15.35
+                o
+    Since G 3 = -RTlnKc3 then K c3  e          RT
+                                                         = 4.90 x 102                       1 mark
+     Alternatively:
+       o       o      o
+     G 3 = G 2 - G 1 = -44.05 - (-28.74) = -15.31 kJ mol-1 thus K = 4.82 x 102)
+       o      o     o
+    S = (H - G )/T= ( - (-15311))/298 = 38.96 J K-1
+
+
+
+
+                                                     - 11 -

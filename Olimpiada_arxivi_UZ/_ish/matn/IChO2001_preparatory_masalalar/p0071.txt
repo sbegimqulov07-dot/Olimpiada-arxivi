@@ -1,0 +1,46 @@
+                                      33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+Worked Solutions to Problems
+
+1.        Water
+
+A.        Phase diagram
+
+a.        The three phases of water coexist in equilibrium at a unique temperature and
+          pressure (called the triple point):
+
+          Ttr = 273.16 K = 0.01 °C                Ptr = 6.11 x 10−3 bar
+
+b.        If pressure decreases, boiling point decreases, but melting point increases
+         (slightly).
+
+c.        Beyond this point, there is no distinction between liquid and vapour phases of
+          water. Put alternatively, it is possible to have liquid to vapour transition by a
+          continuous path going around the critical point. (In contrast, solid-liquid
+          transition is discontinuous.)
+
+d.        T = 300K,         P = 12.0 bar : liquid phase
+          T = 270K,         P = 1.00 bar : solid phase
+
+e.        Below P = 6.11 x 10−3 bar, ice heated isobarically will sublimate to vapour.
+
+f.        If xl and xv are the mole fractions of water in liquid and vapour phases,
+
+
+           V    = xl Vl + x v V v      =   x l Vl + (1 − xl ) V v
+                            Vv − V
+          ∴          xl =            = 4.6 x 10−1
+                            V v − Vl
+           Vl          xl Vl
+                 =              = 0.140
+           V            V
+           Vv
+                 =     1 −     0.14   = 0.860
+           V
+
+
+
+
+     Mumbai, India, July 2001                                                                51
+                                                                                              51

@@ -1,0 +1,44 @@
+Problem 31: Surfactant Micelles
+
+Surfactants, amphiphilic molecules with a hydrophilic head group and a hydrophobic tail,
+have been used for washing since 2500 B.C. In aqueous solutions, they self-assemble, i.e.
+organize spontaneously into aggregated structures, so-called micelles. This concept of
+structuring is not only widely found in nature and in many every-day applications but it has
+recently become of interest for the controlled design of more complex structures in the
+nanometer size range as well.
+Self-assembly takes place above a certain concentration, the so-called critical micelle
+concentration (cmc).
+Micellar aggregates are separated from solutions of varying initial surfactant concentrations
+c0, and the surfactant concentration in the remaining solution c1 is determined.
+
+                   c0 ·(gL-1)-1     0.5       0.75          1         1.5
+                   c1 ·(gL-1)-1     0.5       0.75        0.75       0.75
+
+
+31.1 What is the cmc of the surfactant?
+31.2 Why do amphiphilic molecules aggregate in aqueous solution?
+31.3 Sketch the osmotic pressure as a function of surfactant mass concentration and
+     indicate the cmc.
+
+
+
+There is the general aggregation equilibrium of N molecules of A in an aggregate B with the
+equilibrium constant K. c(A) and c(B) are the molar concentrations of monomers and
+aggregates, and c0 the total concentration of monomers in the solution.
+31.4 a) Determine a relationship between K, c0, N and c(A).
+
+     N = 50 and K = 1090 L49mol-49 are values of self-assembly of a typical surfactant.
+     b) Calculate c0, c(A) and c(B) if the fractions f = c(A)/c0 of surfactant molecules
+     present as monomers are 0.9999, 0.5, 0.01, 10-3 and 10-4 respectively.
+
+
+
+Depending on the surfactant architecture, micelles can have different shapes. In this context,
+surfactant molecules are characterized by the area a of their head group, the length l of the
+molecule and the volume v of the molecule, being combined in the so-called packing
+parameter v·(a·l)-1.
+
+
+
+
+                                                                                           39

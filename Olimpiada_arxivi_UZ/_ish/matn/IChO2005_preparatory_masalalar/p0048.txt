@@ -1,0 +1,62 @@
+particle motion in one dimension, are given in the following.
+
+24-1    The distribution of speeds of gaseous molecules at a fixed temperature can be described
+        by the following probability density, called the Maxwell-Boltzmann distribution,
+
+                                                 ⎛ − Mv 2 ⎞
+                                      3/ 2
+                      ⎛ M ⎞
+       F ( v) = 4πv 2 ⎜      ⎟               exp⎜⎜        ⎟⎟
+                      ⎝ 2πRT ⎠                   ⎝ 2 RT ⎠
+
+       where v is the speed of molecule, M is the mass of molecule, T is the temperature in Kelvin,
+        and R is the gas constant.                 Calculate the average speed, <v>, and the standard deviation,
+        σv, of the distribution of speeds of the O2 molecules at 300 K. (O2 = 32 g/mol, R = 8.31 J
+          -1         -1
+        K mol )
+
+
+24-2    Suppose a particle moving in the x direction has a normalized wavefunction,
+
+              ϕ = [(1 / 2π ) exp(− x 2 / 2)]1 / 2 ;              −∞ ≤ x ≤ ∞ ,
+
+        Calculate the average position, <x>, and the standard deviation, σ x , of the position
+        distribution of the particle after a large number of measurements of x.
+
+
+24-3    In quantum mechanics, momentum for one dimension can be expressed by an operator,
+                           ih d
+        i.e., p= −               , where h is the Planck’s constant. Calculate the average momentum,
+                           2π dx
+        <p>, and the standard deviation, σp, for the particle with the same wavefunction described
+        in part 2.
+
+
+24-4    Calculate the uncertainty product of position and momentum, σxσp, for the above quantum
+        mechanical example.
+
+        Some useful integrals are given below:
+
+                            1 ⋅ 3 ⋅ 5 ⋅ ⋅ ⋅ (2n − 1) ⎛ π ⎞
+                                                                           1/ 2
+          ∞
+         ∫0 x exp(−ax )dx =                          ⎜ 2 n +1 ⎟
+                2n               2
+
+                                      2 n +1         ⎝a       ⎠
+
+          ∞                                    n!
+         ∫ x
+                2 n +1
+                          exp(− ax 2 )dx =                     where n = 0,1,2,3…
+         0                                    2a n +1
+
+
+
+
+Problem 25: A Particle in a 2-D Box Quantum Mechanics
+
+The π electrons of the iron-heme of a hemoglobin molecule can be visualized as a system of free
+electrons moving in a two-dimensional box.                      According to this model, the energy of the electron is
+
+                                                                  36

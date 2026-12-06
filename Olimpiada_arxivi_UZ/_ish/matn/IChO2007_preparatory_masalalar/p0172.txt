@@ -1,0 +1,45 @@
+Problem 33. ACID ORANGE 7
+
+
+1-2. The most apparent functional group in the dye molecule which can account for pH-
+dependent changes is a phenolic hydroxyl. Thus, the compound is a weak acid, which can
+be deprotonated under weakly alkaline conditions. Actually, pH-range in which the trans-
+formation takes place is within 7.5-8.5. As phenolate oxygen is a stronger donor than hy-
+droxy-group, the color deepens upon the addition of a base (from yellow-orange to red-
+dish).
+
+                                            OH–
+
+                  N                         H2O                    N
+                   N              SO3Na                             N          SO3Na
+                OH                                            O–
+
+
+However, somebody might take into consideration that all azo-dyes are protonated at ni-
+trogen atom of the azo-group under strongly acidic conditions. In fact, only those azo-dyes
+which contain amino groups are useful as indicators in the acidic region, but phenolic dyes
+should also be protonated below pH 1, though this transition is not practically useful.
+Therefore, this idea can only be regarded as a secondary optional answer.
+
+
+3-4. When choosing how to correctly assemble some azo-dye molecule, the most impor-
+tant criterion is a weak electrophilicity of diazonium salts which can react only with such
+electron-rich benzene derivatives as amines or phenolates. Therefore, in the case of
+chrisoidine the choice is unambiguous to involve the coupling between benzenediazonium
+and m-phenylenediamine. The orientation rules suggest the only possible site for the at-
+tack (position 6). Position 2 is not attacked due to sterical hindrance.
+
+
+The azo-coupling with amines is usually done under mildly acidic conditions.
+
+                                           H2N              NH2
+         NH2                      N2+Cl–                                 NH2
+               NaNO2, HCl                                                      N
+                                                                                   N
+                                                 pH 5-5.5
+                                                                   H2N
+
+
+
+
+                                              172

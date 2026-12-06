@@ -1,0 +1,42 @@
+Problem 1: Thermodynamics                                                       (24 points)
+
+
+
+For his 18th birthday party in February Peter plans to turn a hut in the garden of his parents
+into a swimming pool with an artificial beach. In order to estimate the costs for heating the
+water and the house, Peter obtains the data for the natural gas composition and its price.
+1.1     Write down the chemical equations for the complete combustion of the main
+        components of natural gas, methane and ethane, given in Table 1. Assume that
+        nitrogen is inert under the chosen conditions.
+        Calculate the reaction enthalpy, the reaction entropy, and the Gibbs energy
+        under standard conditions (1.013·105 Pa, 25.0°C) for the combustion of methane
+        and ethane according to the equations above assuming that all products are
+        gaseous.
+        The thermodynamic properties and the composition of natural gas can be found in
+        Table 1.
+
+
+1.2     The density of natural gas is 0.740 g L-1 (1.013·105 Pa, 25.0°C) specified by PUC,
+        the public utility company.
+        a)      Calculate the amount of methane and ethane (in moles) in 1.00 m3 of
+                natural gas (natural gas, methane, and ethane are not ideal gases!).
+        b)      Calculate the combustion energy which is released as thermal energy
+                during the burning of 1.00 m3 of natural gas under standard conditions
+                assuming that all products are gaseous. (If you do not have the amount
+                from 1.2a) assume that 1.00 m3 natural gas corresponds to 40.00 mol
+                natural gas.)
+        According to the PUC the combustion energy will be 9.981 kWh per m3 of natural
+        gas if all products are gaseous. How large is the deviation (in percent) from the
+        value you obtained in b)?
+
+
+
+The swimming pool inside the house is 3.00 m wide, 5.00 m long and 1.50 m deep (below
+the floor). The tap water temperature is 8.00°C and the air temperature in the house
+(dimensions given in the figure below) is 10.0°C. Assume a water density of ρ = 1.00 kg L-1
+and air behaving like an ideal gas.
+
+
+
+
+Final                                                                                         4

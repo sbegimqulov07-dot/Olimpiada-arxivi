@@ -1,0 +1,42 @@
+52nd International Mendeleev Olympiad, 2018                                                       Minsk
+1st theoretical tour                                                                           Solutions
+there is no known oxide of P(+1). Thus, A = I2 (0.25 points), B = HIO3 (0.25 points), and D = I2O5
+(0.25 points).
+       Assuming that C, which is 74.69% iodine by mass, has the composition xI2O5 ×yH2O and
+solving equation
+                                                x×M(I2)           x×253.8
+                       w(I) = 0.7469 =                       =                 .
+                                         x×M(I2O5) + y×M(H2O) x×333.8 + y×18.0
+   x
+or y , we obtain x = 3×y. Thus, C – 3I2O5∙H2O or I2O5∙HIO3 (0.50 points). The strong acids X and Y
+
+must be strong oxidizing agents that leave no reduction products in the final solution. This suggests
+that X and Y are HNO3 (0.25 points) and HClO3 (0.25 points), respectively, although other
+possibilities cannot be ruled out. Acid Z must be H2O2 (0.25 points) because it is binary and very
+weak (всего 2.0 балла).
+2.     The reactions in question are as follows (2 points in total):
+                         I2 + 10HNO3 = 2HIO3 + 4H2O + 10NO2- (0.50 points)
+                     I2 + 2HClO3 = 2HIO3 + Cl2- (0.50 points) (HBrO3, pKa = –2)
+     I2 + 5H2O2 = 2HIO3 + 4H2O (0.25 points) and in parallel 2H2O2 = 2H2O + 2O2- (0.25 points)
+3.     Since the +1 and +3 oxidation states of iodine are unstable at high temperatures, only the
+following processes need to be considered:
+                             I(+5) + O(–2) ® I(–1) + O2;          (process 1)
+                             I(+5) ® I(–1) + I(+7);               (process 2)
+                             I(+5) + O(–2) ® I2 + O2.             (process 3)
+Note that process 2 may be accompanied by I(–1) + I(+5) ® I2 (process 4).
+       Process 1 is ruled out because salt E cannot be BaI2, which is a stable and readily soluble
+compound. Process 3 does not lead to the formation of a salt and therefore is possible only as
+another side reaction. Thus, the principal reaction is process 2, possibly accompanied by 3 and 4.
+Salt E must contain I(+7) but it cannot be Ba(IO4)2 because the reaction Ba(IO3)2 ® Ba(IO4)2 is
+accompanied by an increase in mass, which contradicts the experimental data. Thus, salt E must be
+Ba5(IO6)2 (1.0 points). This salt cannot be obtained in aqueous solution. The reaction of formation
+of E is:         5Ba(IO3)2 = Ba5(IO6)2 + 4I2- + 9O2- (1 point)         (2.0 points in total)
+4.     The gas produced by the reaction of B with excess concentrated sulfuric acid is slightly
+heavier than air. Considering that the elements involved are H, I, S, and O, the only possibility is O2
+gas. The reactants contain oxygen in the form of O(–2) atoms. Since the oxygen is oxidized, some
+other element must be reduced. S(+6) atoms cannot oxidize O(–2) to O2 but I(+5) can. The reaction
+         0.382
+produced 22.4 = 17.05 mmol of O2 which means that 17.05×4 = 68.2 mmol of electrons was
+
+
+                                                   -3-

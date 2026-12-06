@@ -1,0 +1,41 @@
+51th International Mendeleev Olympiad, 2017                                             Astana
+2nd theoretical tour                                                                  Solutions
+
+
+                     SECTION IV. ANALYTICAL CHEMISTRY
+Problem 1 (author Dubenskiy A.S.)
+1.    In reaction А, a precipitate of bismuth oxalate is formed:
+                               2Bi3+ + 3C2O42– = Bi2(C2O4)3↓ (0.75 points)
+2.    Since 1 mL of oxalate solution corresponds to 13.93 mg of Bi, the amount of oxalate is
+n(C2O42–) = 1/1000 · 0.1000 = 1·10–4 mol (0.75 points), the amount of bismuth n(Bi) =
+13.93 / 1000 / 208.98 = 6.67·10–5 mol (0.75 points), and the ratio n(Bi) : n(C2O42–) =
+6.67·10–5 : 1·10–4 = 2 : 3 (0.75 points). Thus, the composition of the obtained precipitate
+corresponds to formula Bi2(C2O4)3 (2.25 points in total).
+3.    According to the results of titration,
+      n(C2O42-) = 14.36 / 1000 · 0.1000 = 1.436·10–3 mol (0.75 points),
+      n(Bi) = 2/3 · n(C2O42-) = 2/3 ·1.436·10–3 = 9.57·10–4 mol (0.75 points),
+      с(Bi) = 9.57·10–4 ·1000 / 25 = 0.03829 mol/L, or 0.03829·208.98 = 8.00 g/L (0.75 points,
+2.25 points in total).
+4.    At the endpoint of titration, the BiInd complex is destroyed, releasing the free yellow
+indicator (reaction C):
+      2BiInd + 3C2O42– = Bi2(C2O4)3↓ + 2Ind3– (0.75 points)
+5.    Reactions D – L:
+      Bi3+ + Br– + H2O = BiOBr↓ + 2H+ (reaction D) (0.75 points)
+      BiOBr↓ + 5Br– + 2H+ = [BiBr6]3– + H2O (reaction E) (0.75 points)
+      [BiBr6]3– + 3OH– = BiOOH↓ + 6Br– + H2O (reaction F) (0.75 points)
+      [Cr(NH3)6]3+ + [BiBr6]3– = [Cr(NH3)6][BiBr6]↓ (reaction G) (0.75 points)
+      [Cr(NH3)6][BiBr6] + H2O = [Cr(NH3)6]3+ + BiOBr↓ + 2H+ + 5Br– (reaction H) (0.75 points)
+      [Cr(NH3)6]3+ + 3OH– = Cr(OH)3↓ + 6NH3↑ (reaction J) (0.75 points)
+      4H3BO3 + 2NH3 = B4O72– + 2NH4+ + 5H2O или H3BO3 + NH3 = NH4+ + BO2– + H2O
+(reaction K) (0.75 points)
+      B4O72– + 2H+ + 5H2O = 4H3BO3 or BO2– + H+ + H2O = H3BO3 (reaction L) (0.75 points,
+6 points in total)
+6.    According to the results of titration:
+      n(H+) = 17.20 / 1000 ·0.1000 = 1.72·10–3 mol (0.75 points),
+      n(NH3) = n(H+) = 1.72·10–3 mol (0.75 points),
+      n(Bi) = n(NH3) / 6 = 1.72·10–3 / 6 = 0.29·10–3 mol (0.75 points),
+      c(Bi) = 0.29·10–3·1000 / 100 = 0.0029 mol/L (0.75 points ).
+
+
+
+                                                  - 19 -

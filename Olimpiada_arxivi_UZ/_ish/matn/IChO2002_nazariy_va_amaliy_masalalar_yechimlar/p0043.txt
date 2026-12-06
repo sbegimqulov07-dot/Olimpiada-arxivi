@@ -1,0 +1,57 @@
+Name:                                                         Student Code:
+
+I-2-4 Determine from the data given above, using the values corrected for the solvent impurities, the
+slope m and the intercept b of the calibration curve A = m c + b.
+
+Answer:         m = 0.176
+                b = 0.003
+
+Calculation of m:
+Slope m of the calibration curve:
+             A A2  A1                     0.325  0.164 0.161
+         m                      5  m                          0.176
+             c     c2  c1                 1.830  0.915 0.915
+        Correct absorbances 5                  Calculation of m 5
+(Explanation: From the corrected absorbance values A2 = 0.325 and A1 =0.164,
+and the concentrations c2 = 1.830 ppm and c1 = 0.915 ppm, follows the value of m)
+
+Calculation of b:
+From the corrected absorbance A = 0.325
+the concentration c = 1.830 ppm
+and the slope m = 0.176
+follows the value of b:
+        0.325 = 0.176 × 1.830 + b
+        b = 0.325 – 0.322 = 0.003                        Calculation of b 10
+
+
+
+The duplicate analyses of a water sample are given below. The measurements have been performed at
+a wavelength of 543 nm and in a 2.000 cm cuvet.
+        water sample                    absorbance
+        analysis 1                      0.562
+        analysis 2                      0.554
+For the calculation of the concentration of the nitrite nitrogen (c in ppm) the equation obtained by the
+method of least squares
+        corrected absorbance = 0.1769 c + 0.0015
+may be applied, using the measurements in a 1.000 cm cuvet.
+
+I-2-5   Calculate the average nitrite nitrogen concentration in ppm and g mL-1. Hint: Take the blank
+        from problem I-2-4.
+
+        Answer: 1.55 ppm
+
+        Calculation:
+        The average absorbance in a 2.000 cm cuvet is 0.558                       5
+        The average absorbance in a 1.000 cm cuvet is 0.279                       5
+        The corrected average absorbance in a 1 cm cuvet is 0.276
+        Substituting this value into the equation gives:
+        Corrected absorbance = 0.1769 c + 0.0015
+
+        c = (0.276 - 0.0015) / 0.1769 = 1.55 ppm                                  10
+
+        c is also 1.55 g mL-1                                                    5
+
+
+
+
+Unofficial Version - Answers and grading                                                            6

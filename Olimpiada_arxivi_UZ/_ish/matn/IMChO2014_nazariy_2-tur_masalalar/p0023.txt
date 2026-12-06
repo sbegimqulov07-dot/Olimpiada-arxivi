@@ -1,0 +1,39 @@
+     d)    An amount of NaF was added to an aliquot of the same sample (5c), so that the
+concentration of NaF was 0.005 M. Determine the sign of the bias of determination of
+oxygen. Take into account that Fe(OH)3 reacts with F– significantly faster than with I–.
+Please write the reactions explaining this bias.
+
+
+Problem 3
+     Coulometric analysis is based on measuring the amount of
+electricity consumed for electrolysis of the substance to be determined
+or equivalent amount of a reactant. To determine H2SO4, 1.00 mL of the
+sample solution, 25 mL 0.1 M K2SO4 and a drop of phenolphthalein
+solution were placed into a cell with a platinum electrode (1) and glass
+tube (2) with a diaphragm were submerged in the solution. The tube was filled with 0.1 M
+K2SO4 and another platinum electrode (3) was placed into it. The electrolysis was carried
+out at 25°C with 100% current efficiency (i.e., without any side electrochemical reactions)
+until pink coloring of the indicator appeared. It took 8 min 48.6 sec at a current of 4.50 mA.
+The charge of 1 mol of electrons is equal to 9.6485∙104 C.
+1.   Is the working electrode cathode or anode? Write down the equations of
+electrochemical reactions at the cathode and at the anode.
+2.   Calculate H2SO4 concentration (in g/L) in the sample solution.
+3.   The coloring of phenolphthaleine appears at pH 8.5, i.e. in non-neutral medium. It
+causes some error in the endpoint detection. What is the relative error (%) of the H2SO4
+concentration determined as described above?
+4.   a) At what potentials will metallic nickel deposit at the electrode from 1∙10–3 M NiSO4
+solution? Standard potential: E°(Ni2+/Ni) = –0.228 V.
+     b) What side electrochemical reaction can take place during the electrodeposition of
+nickel?
+5.   Electrolysis of 1.00∙10–3 M NiSO4 solution at pH 6.0 was stopped when current
+efficiency became less than 100%. What is the residual nickel concentration in the solution?
+Assume no Ni(II) hydroxide complexes are formed.
+6.   At what pH the electrodeposition of nickel will be quantitative (i.e., its residual
+concentration will be not greater than 1∙10–6 M) from 1.00∙10–3 M solution of Ni(II) in 2 M
+NH3, if the current efficiency is 100%? Assume that under these conditions only complex
+                                                     8
+Ni(NH3)2+
+       6 exists (overall stability constant β6 = 2∙10 ).
+
+
+                                             - 17 -

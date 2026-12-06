@@ -1,0 +1,57 @@
+                                                                               XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+3.7   Fill in the following Latimer diagrams with the forms of hydrazine and ammonia prevailing at the
+      given conditions and write the redox potential value for each arrow representing the
+      electrochemical half-reaction. Record all the necessary calculations.
+
+
+      a)        Acidic environment (pH = 0)
+                     N2
+
+
+
+
+      b)        Basic environment (pH = 14)
+
+                     N2
+
+
+
+
+Acidic environment:           N2                           N2H5+                             NH4+
+                                         −0.23 V                          +1.28 V
+
+                                                          +0.27 V
+
+
+Basic environment:                                                                           NH3
+                             N2                            N2H4
+                                        −1.16 V                          +0.10 V
+
+
+                                                        −0.74 V
+
+
+       Calculations:
+       Redox potentials for N2 to NH4+ and N2 to NH3, respectively, are calculated as follows:
+
+                    +     4 E°(N2 /N2 H+5 ) + 2 E°(N2 H+5 /NH+4 ) 4 × (– 0.23) + 2 × 1.28
+           E°(N2 /NH4 ) =                                        =                        V = 0.27 V
+                                             6                                  6
+                            4 E°(N2 /N2 H4 ) + 2 E°(N2 H4 /NH3 ) 4 × (– 1.16) + 2 × 0.10
+           E°(N2 /NH3 ) =                                       =                        V = – 0.74 V
+                                              6                             6
+       6 points in total
+       1 point for each diagram completely correctly filled with chemical species, no partial points given
+       if any mistake occurs
+       1 point for the numerically correct value of each of the standard redox potentials E°(N2 /NH+4 ) and
+        E°(N2 /NH3 ), no partial points given if any mistake occurs
+       1 point for each diagram correctly filled with the remaining standard redox potentials, no partial
+       points given if any mistake occurs
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                      26

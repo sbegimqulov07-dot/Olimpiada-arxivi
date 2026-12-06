@@ -1,0 +1,53 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+    the flask. This will be the start time of the reaction.
+(4) Charge six Erlenmeyer flasks with cold water (50 mL) and add a few drops of
+    phenolphthalein to each flask. Keep the flasks at room temperature.
+(5) Fill a 25-mL burette with the 0.3 mol L-1 NaOH solution.
+(6) Ten minutes after the start of the
+    reaction, stop stirring the mixture in
+    order to settle out the catalyst, and
+    transfer about 5 mL of the solution to a
+    glass vial using a graduated pipette.
+    Immediately, transfer 3 mL of the
+    solution to an Erlenmeyer flask charged
+    with water with a volumetric pipette.
+    (You can directly transfer the solution
+    from the reactor to the Erlenmeyer flask,
+    depending on your skill level). Stir the
+    solution again.
+(7) Repeat procedure (6) at intervals of 10
+    min until 60 min have elapsed from the
+    start of the reaction. Then similarly
+    prepare five more samples for titration
+    in Erlenmeyer flasks.
+(8) Titrate six samples in the Erlenmeyer
+    flasks with the NaOH solution. It is
+    recommended that you calculate the
+    amount of the NaOH solution required                 Fig. 36.1 Experimental setup.
+    for complete hydrolysis of ethyl acetate
+    prior to the titration.
+
+Analysis
+1. Determine the concentration of acetic acid in the solution at each reaction time t, defined
+   as Ct, from the titration results. The density of ethyl acetate is 0.900 g cm-3.
+                Cc
+2. Plot log10           against t, where Cc is the expected concentration for complete
+              Cc − Ct
+   hydrolysis.
+3. Estimate the first-order rate constant from the plot.
+
+ Substance                                                      R phrases      S phrases
+ ethyl acetate                           liquid                 11-36-66-67    16-26-33
+ Amberlyst®-15                           solid (granular)       36             26-36
+                                         0.5 wt.% solution in
+ phenolphthalein                                                10             7-16
+                                         ethanol/water (1/1)
+                                         0.3 mol L–1
+ sodium hydroxide                                               36/38          26
+                                         aq. solution
+
+
+
+Preparatory Problems                                                                       60

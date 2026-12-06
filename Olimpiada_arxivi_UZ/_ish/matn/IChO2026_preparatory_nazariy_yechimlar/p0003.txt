@@ -1,0 +1,54 @@
+          The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 1. Khoja Nasreddin is now a chemist
+1. F is dark blue liquid at low temperatures. One well-known substance with this property is
+ozone. This identification is consistent with the observation that when F is passed through a
+potassium iodide solution, the solution turns brown due to the formation of iodine, while an
+equal amount of a colourless gas (O₂) is released — a behaviour characteristic of ozone
+reactions. O2 and N2O3 does not fit these conditions since they cannot oxidise iodide solution
+with producing another colourless gas with the same amount.
+
+F – O3.
+
+D has a complex cation, which is obtained by treating E with ozone in liquid ammonia. The
+ligands could be ammonia since the reaction occurs in ammonia. This can be verified. We find
+                                                    16.3∗10−3 ∗0.0998
+the moles of ozone for the synthesis of 1 g of D:                       ∗ 10 = 8.1337 ∗ 10−3 mol
+                                                           2
+
+              1                         g                           0.0983
+М(D) = 8.1337∗10−3 ∗ 𝑥 = 122.945𝑥 mol ; N(H) = 122.945𝑥 ∗ 1.008 = 12𝑥 which is divisible by
+3 without a remainder, which indirectly means that the ligands in it are ammonia molecules.
+                                                                                                   g
+When assumed that x = 1 (which means the ratio of D to ozone is 1), then М(D) = 122.945 mol;
+
+N(NH3) = 12 ∶ 3 = 4
+
+122.945 − 17 ∗ 4 − 48 = 6.945 ; this equals the atomic mass of lithium. This is consistent with
+the fact that the coordination number of lithium is always 4. The salt is an ozonide. D-
+[Li(NH3)4]O3.
+
+4.21% is a very small mass fraction. It may be hydrogen since its atomic mass is the smallest.
+                         1.008𝑥              g
+Let's check this, М(Е)= 0.0421 = 23.94𝑥 mol. It suits lithium hydroxide. E – LiOH.
+
+                                                                               6.94         g
+In C there is the same metal as in D, that is, lithium.            М(С) = 0.1263 = 54.95 mol; which
+corresponds to C – LiO3.
+
+In A, the anion is also an ozonide. There are no solids left after all the reactions have completed,
+which suggests NH4+ as the cation.
+
+The increase in pressure at the first stage indicates that gas is formed.
+                               (106.42−100)∗1
+Let's find its quantity, 𝑛1 = 8.314∗(−70+273.15) = 3.8 ∗ 10−3 mol
+
+At a temperature of 128 ℃ the pressure should be,
+
+                                   128 + 273.15
+                   𝑃 = 106.42 ∗                 = 210.14 kPa < 260.63 kPa
+                                   −70 + 273.15
+
+
+                                                  3

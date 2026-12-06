@@ -1,0 +1,30 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 21. Rate Constant Models and Kinetic Isotope Effect
+
+Transition state theory (TST) is a very helpful model to explain the reaction rates of elementary
+chemical reactions. The TST assumes a quasi-equilibrium between reactants and transition
+state.
+
+
+
+
+Similar to the Arrhenius model, the TST proposes the following temperature-dependent rate
+constant expression:
+                                        𝑘𝐵 𝑇        ∆𝐺 ‡
+                                 𝑘𝑇𝑆𝑇 =      exp [−      ]
+                                         ℎ          𝑅𝑇
+
+where, 𝑘𝐵 is the Boltzmann constant, ℎ is the Planck constant, and ∆𝐺 ‡ is the activation free
+energy.
+
+The TST rate constant introduces a simple temperature-dependent factor instead of Arrhenius
+factor 𝐴. Further, the TST model allows us to better understand the activation energy concept
+and build a bridge between the theory and experiment. Moreover, the TST activation free energy
+is a temperature dependent parameter instead of Arrhenius temperature independent 𝐸𝑎 .
+
+
+                                                                                             138

@@ -1,0 +1,29 @@
+                                 RD
+                        THE 23        INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+      Thus, for mass of water for production of m1 kg 20 % oleum and m2 kg 98 % H2SO4:
+      y = 0,1470 m1 + 0,2001 m2 .
+      Analogically for mass balance of SOa:
+      4,462 = 1,0655 m1 + 0,9992 m2
+                    y    14.70 m1 + 20.01 m2
+      Then:            =
+                  4.462 1.0655 m1 + 0.9992 m2
+      After substitution: m1lm2 = x the above relation may written in the form of a function
+      y = f(x):
+
+
+           61.65 x + 83.79
+      y=
+             x + 0.9378
+      Production of oleum: m2 = 0, y = 61,56,
+      production of the acid: m1 = 0, y = 89,35,
+      Results are similar to those obtained in parts 6.1 and 6.2.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2           487
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

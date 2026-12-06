@@ -1,0 +1,52 @@
+                                                                                 Q4-4
+Theory
+
+
+
+                                                                                            English (Official)
+
+
+    4.5      Determine the average number of collisions required, n𝑐 , to slow a neutron            2.0 pt
+             from 2 MeV to 0.012 eV, using water as the moderator. 𝜉 (water)=0.948
+             SOLUTION:
+                     𝐸
+                  ln 𝐸𝑖𝑛𝑖𝑡𝑖𝑎𝑙
+                    ( 𝑓 𝑖𝑛𝑎𝑙 )
+             𝑛𝑐 =      𝜉
+                               = 19.97 ≈ 20
+             2 points for the correct answer 20.
+
+             1 point may be given for the right formula but the wrong answer.
+
+In 1963, the Urtabulak gas field suffered an uncontrolled natural gas well blowout, releasing enormous
+volumes of burning methane.
+
+    4.6                    ∘ (kJ mol−1 ) for one mole of methane combustion reaction at
+             Calculate Δ𝑟 𝐻298                                                                      2.0 pt
+             298 K. Assume all species are gaseous. Use the thermodynamic data below
+             SOLUTION:
+             Balanced reaction:       CH4 (𝑔) + 2O2 (𝑔)       →      CO2 (𝑔) + 2H2 O(𝑔)
+                 ∘ = [Δ 𝐻 ∘ (CO ) + 2Δ 𝐻 ∘ (H O)] − [Δ 𝐻 ∘ (CH ) + 2Δ 𝐻 ∘ (O )]
+             Δ𝑟 𝐻298    𝑓        2      𝑓     2       𝑓       4      𝑓      2
+                 ∘ = ([−393.5 + 2(−241.8)] − [−74.8 + 0])kJ mol−1 = −802.3 kJ mol−1
+             Δ𝑟 𝐻298
+             Molar enthalpy of methane combustion at 298 K, Δ𝑟 𝐻298 = −802.3 kJ mol−1
+             2 points for the correct answer; 1 point if the answer is incorrect but the calcu-
+             lation of difference in enthalpies of products and reagents exists.
+
+
+
+                                 ∘ (CH )
+                             Δ𝑓 𝐻298  4                         -74.8 kJ mol−1
+                               ∘ (H O, gas)
+                           Δ𝑓 𝐻298 2                           -241.8 kJ mol−1
+                                 ∘ (CO )
+                             Δ𝑓 𝐻298  2                        -393.5 kJ mol−1
+                                𝐶𝑃 (CH4 )                      35 J mol−1 K−1
+                             𝐶𝑃 (H2 O, gas)                    34 J mol−1 K−1
+                                𝐶𝑃 (O2 )                       29 J mol−1 K−1
+                                𝐶𝑃 (CO2 )                      37 J mol−1 K−1
+
+
+                                              ∘ = −750 𝑘𝐽 𝑚𝑜𝑙−1 for further calculations.
+If you did not get an answer for 4.6, use Δ𝑟 𝐻298

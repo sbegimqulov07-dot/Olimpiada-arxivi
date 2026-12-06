@@ -1,0 +1,38 @@
+                                                                                  Q6-3
+Theory
+
+
+
+                                                                                               English (Official)
+
+
+    6.3     The voltages applied during the AFM-mediated synthesis of C𝑛 may vary. Us-                 2.0 pt
+            ing the given C–X bond energies, choose the possible halogen(s) in the halo-
+            genated reagent for C18 synthesis via a retro-Bergman reaction with a voltage
+            of 2.5 V acting on the electrons.
+
+                                    Bond       Bond Dissociation Energy /
+                                    (C–X)              kJ mol−1
+                                     C–F                   467
+                                     C–Cl                  346
+                                    C–Br                   290
+                                     C–I                   228
+
+            SOLUTION:
+            First, we need to convert eV to kJ mol−1 :
+
+                    𝐸𝑔𝑖𝑣𝑒𝑛 [kJ mol−1 ] = 2.5 × (1.602 × 10−19 × 6.022 × 1023 )/1000 kJ mol−1    (1)
+
+
+                               𝐸𝑔𝑖𝑣𝑒𝑛 = 2.5 ⋅ 96.485 kJ mol−1 = 241.2 kJ mol−1                  (2)
+            The only candidate with 𝐵𝐷𝐸 ≤ 𝐸𝑔𝑖𝑣𝑒𝑛 is the C–I bond.
+
+              X=I
+
+            1 point for unit transformation, 1 point for correct halogen choice.
+            (2 pts awarded if I is chosen with no working)
+            0 pts for other halogens or more than one halogen chosen.
+
+In 2025, the first relatively stable cyclo[48]carbon was synthesised. The molecule was stabilised by cate-
+nation (forming interlocking rings) with macrocycle E and was first characterised by electrospray mass
+spectrometry in positive mode.

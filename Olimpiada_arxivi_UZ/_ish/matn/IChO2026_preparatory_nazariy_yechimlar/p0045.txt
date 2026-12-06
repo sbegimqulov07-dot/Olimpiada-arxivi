@@ -1,0 +1,20 @@
+    The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+5. Based on the intersection of the two spectra we can find the minimal energy of excitation:
+
+
+
+
+                                   𝑁A ℎ𝑐     1            1
+                        ∆p𝐾𝑎 =           (       −9
+                                                    −            )
+                                 2.303𝑅𝑇 333 × 10     371 × 10−9
+                                  Δp𝐾𝑎 = p𝐾𝑎 − p𝐾𝑎∗ = 6.45
+                                  p𝐾𝑎∗ = 9.53 − 6.45 = 3.08
+   At pH 5:
+
+
+
+
+                                           45

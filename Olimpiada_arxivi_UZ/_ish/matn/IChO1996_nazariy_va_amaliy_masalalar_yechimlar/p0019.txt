@@ -1,0 +1,63 @@
+                                       TH
+                             THE 28         INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+PROBLEM 5
+     Potentiometric          and       spectrophotometric      methods    are   widely   used   for   the
+determination of equilibrium concentrations and equilibrium constants in solution. Both
+methods are frequently used in combination to achieve simultaneous determination of
+several species.
+     Solution I contains a mixture of FeCl2 (aq)) and FeCl3(aq), and solution II contains a
+mixture of K4Fe(CN)6 and K3Fe(CN)6. The concentrations of iron-containing species
+satisfy the relations [Fe2+ ] I = [Fe(CN)4-
+                                         6 ]II and [Fe3+ ] I = [Fe(CN)3-
+                                                                      6 ]II . The potential of
+
+
+platinum electrode immersed into the solution I is 0.652 V, while the potential of platinum
+electrode immersed into solution II is 0.242 V. The transmittance of the solution II
+measured relative to the solution I at 420 nm is 10.7 % (optical pathlength l = 5.02 mm).
+The complexes Fe(CN)64- , Fe(H2O)3+              2+
+                                 6 , and Fe(H2 O)6 do not absorb light at 420 nm.
+
+
+     Molar absorption at this wavelength ε ([Fe(CN)3-
+                                                   6 ]) = 1100 M cm .
+                                                                -1 -1
+
+
+
+     Standard redox potential for Fe(H2O)3+          2+
+                                         6 / Fe(H2 O)6 is 0.771 V.
+
+
+     The factor before the logarithm in the Nernst equation is 0.0590.
+5.1 Write Nernst equations for redox systems of
+     a)    solution I,
+     b)    solution II.
+5.2 What are the units of the pre-logarithm factor 0.0590 in the Nernst equation?
+5.3 Calculate the ratio of the stability constants β [Fe(CN)3-
+                                                            6 ] / β [Fe(CN)6 ] .
+                                                                           4-
+
+
+
+5.4 What is the absolute range of variation for the following physical values
+     a)    transmittance T;
+     b)    absorbance A.
+5.5 Sketch the graphs of concentration dependences satisfying the Lambert-Beer law
+     for
+     a)    absorbance A;
+     b)    transmittance T;
+     c)    molar absorption ε.
+5.6 Calculate the concentrations of
+                2+
+     a)    Fe        in solution I;
+                3+
+     b)    Fe        in solution II.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,                        610
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

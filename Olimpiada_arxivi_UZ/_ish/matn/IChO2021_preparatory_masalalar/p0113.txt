@@ -1,0 +1,40 @@
+Discussion
+Relationship between the pH value and the reaction rate
+                                                     -[I9$ ]
+The transformation and definite integration of 𝑣 = −
+                                                       -f
+                                                             = 𝑘46 [OH . ] from t = 0 to t = t gives:
+
+                                                  [OH . ]
+                                          − ln            = 𝑘46 𝑡
+                                                 [OH . ](
+
+where [OH . ]( is the initial concentration of sodium hydroxide, and [OH . ] is the concentration of
+sodium hydroxide at time t. Using the common logarithm, the equation will be:
+
+                                            [OH . ]     1
+                                     − log          =       × 𝑘46 𝑡.
+                                           [OH . ](   2.303
+
+Furthermore, this equation can be transformed to give:
+
+                                                             1
+                          − log[OH . ] + log[OH . ]( =           × 𝑘46 𝑡    (a)
+                                                           2.303
+
+Since [OH . ] = pH − 13.833 at 30 °C, equation (a) can be rewritten as:
+
+                                                      𝑘46
+                                       (pH)( − pH =       ×𝑡
+                                                    2.303
+or:
+                                                 𝑘46
+                                      pH = −         × 𝑡 + (pH)( .
+                                               2.303
+
+Here, (pH)( and pH are the pH value of the solution before the reaction and at time t, respectively.
+
+
+
+
+                                                    110

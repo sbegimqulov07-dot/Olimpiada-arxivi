@@ -1,0 +1,42 @@
+                                                                                                  53
+There is only one set of integer values corresponding to m = k = 1. Still, then l=3.5, which is in
+contradiction with the conditions of the problem.
+
+A and B with higher number of carboxylic groups (for example, two dicarboxylic acids) are
+impossible, as this results in negative k, l, or m.
+
+3.      l and m are integers, and l + m = 6. This suggests the following possible ratios: 1:1 (3:3),
+1:2 (2:4) and 1:5. Still, l·x +m·y = 20, which makes the ratio of 1:1 impossible (both x and y non-
+integer, 20/3 = 6.67). Ratios of 2:1 and 5:1 are theoretically possible. Thus, the correct variants
+are b, e and f.
+
+4.      The next step is a search for integer solutions of the equation l·x + m·y = 20 for the ratios
+established in i. 3.
+                                      l = 2; m = 4 l = 1; m = 5
+                                         х     y      х      y
+                                        8      1     15      1
+                                        6      2     10      2
+                                        4      3      5      3
+                                        2      4
+
+Since the number of carbon atoms decreases as a result of fermentation (x<6 and y<6), only the
+variants underlined in the above table are left for consideration. These correspond to four
+unbranched monocarboxylic acids:
+                  H3C COOH            COOH                   COOH               COOH
+                  acetic acid    propanoic acid       butyric acid      valeric acid
+
+Further discrimination of the variants based on the available data is impossible.
+For your information: A and B are acetic and butyric acids, respectively.
+5.      Since Zstart and Zfinish contain the same number of nitrogen atoms, a system of equations
+(2) and (3) can be set up:
+                                𝑎                𝑎
+                                  = 0.12727 2 ;     = 0.12069 (3)
+                                𝑏               𝑏+𝑛
+                                             𝑏 = 18.34 ∙ 𝑛
+where a is the number of N atoms, whereas b and b+n are the total numbers of atoms in Zfinish
+and Zstart, respectively.
+
+The given limitation of less than 100 atoms in each of Zstart and Zfinish can be written as n<6.
+Variable b is necessarily integer, thus leading to the solely possible combination of b=55 and
+n=3. So, Zstart and Zfinish are composed of 58 and 55 atoms, respectively. This means that Zstart
+loses 3 atoms in acetyl-CoA formation.

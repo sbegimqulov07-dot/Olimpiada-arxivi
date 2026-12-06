@@ -1,0 +1,54 @@
+51th International Mendeleev Olympiad, 2017                                                                                   Astana
+2nd theoretical tour                                                                                                        Problems
+                (n-Bu)2XH2                       LiN(i-Pr)2                             CH2Cl2/CH3Li
+     terminal                    C5H6X(n-Bu)2                   [C5H5X(n-Bu)2]-Li+                             Q1
+      alkyne                                                                                  - Q2
+        II                           III                              IV                                    BCl3 - (n-Bu)2XCl2
+                                                                                        (CH3)2N(CH2)3Li              ArLi
+                                                                                    S                           H            T
+                                                                                                                    HN(CH3)2
+                                                                                                                h
+                                                                                                        1
+5.      Write down structural formulae of compounds II – IV, Q, H, T, S, if Н NMR spectrum of
+compound II consists of two singlets with the relative intensities of 1:1; except II, all other
+compounds are cyclic and have substituents at an heteroatom only; S has spiro-conjugated rings; Q2
+is bicyclic isomer of Q1, two rings in Q2 being isoelectronic.
+
+
+Problem 3
+        Pentacycloanammoxic acid is component of phospholipid 1 forming membrane of
+anammoxosome (organelle wherein anammox proceeds). Anammox (ANaerobic AMMonium
+OXidation) is globally important microbial process of the nitrogen cycle. This process (NH+4 + NO2–
+→ N2 + 2H2O) is very slow and includes toxic N2H4 and NH2OH, as well as reactive radicals as
+intermediates. This is why anammoxosome membrane is formed by so unusual phospholipids that
+prevent diffusion of these toxic intermediates into the cell. In 2004–2006 Corey and co-workers
+synthesized pentacycloanammoxic acid in both racemic and optically active forms. However, these
+syntheses do not provide to prepare this interesting compound in gram quantities. Only in 2016,
+group from Stanford University developed the preparative method for the synthesis of such
+compounds including lipid 1.
+                                                                                    H H H H
+
+
+
+                                                     O                              H H H H
+                             +
+                             N                                                           H
+                                                     O                               HH
+                                      O-
+                                   O P
+                                        O                                                           H
+                                    O            O                                           HH
+                                                                           1
+        The key to the success of this synthesis was the development of multi-gram approach to [5]-
+ladderane based on dimerization of hydrocarbon F (scheme 2). Among further steps it is needed to
+point out enantioselective hydroboration of hydrocarbon H followed by Zweifel coupling (I-to-J
+step). The sequence of transformation during this coupling is given in Scheme 1 using a general
+example of reaction between chiral organoboron compound, vinylmagnesium bromide and iodine.
+            BPin         MgBr                   I2                             I                        NaOMe
+                                                                                             BPin                    R1
+       R1      R3                   [X1]                 [X2]                  R1
+            R2                                                                 R2                                    R2
+                                                                                        R3                                  R3
+                                           Scheme 1. Zweifel coupling.
+
+                                                           -7-

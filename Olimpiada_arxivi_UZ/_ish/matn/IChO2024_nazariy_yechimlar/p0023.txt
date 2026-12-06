@@ -1,0 +1,60 @@
+                                                                              Q3-3
+Theory
+
+
+
+                                                                                         English (Official)
+
+                   catechol concentration       initial rate of o-quinone formation
+                             −3
+                   (mmol dm )                               −3
+                                                (μmol dm min )
+                                                                   −1
+
+
+                   1.0                          0.75
+                   4.0                          3.0
+                   6.0                          4.5
+                   8.0                          6.0
+                   10.0                         7.5
+
+
+
+    3.3     Determine the rate law of the reaction between catechol and oxygen produc-           5.0 pt
+            ing o-quinone. Calculate the rate constant of this process (kcatechol ) with an
+            appropriate unit.
+            SOLUTION:
+            The text stated that the rate is independent of the concentration of dissolved
+            oxygen, so the rate law is zeroth order with respect to oxygen. The data in the
+            table show that the initial rate is directly proportional to the catechol concen-
+            tration, so the order of reaction is 1.
+            The rate law is: r = kcatechol [catechol]
+            kcatechol can be calculated from any point in the table above:
+                               −3   −1
+            kcatechol = 7.5 μmol dm min                 −1
+                              10 mmol   = 7.5 × 10−4 min
+            (1 point for each of the two orders of reaction, 1 point for stating the rate law,
+            1 point for calculation, 1 point for unit)
+
+
+
+In separate experiments, it was confirmed that neither o-quinone, nor the by-product inactivates the
+enzyme alone, nor even in combination.
+
+
+An experiment in which the enzyme is reacted with catechol in the presence of dissolved oxygen did
+show inactivation, though.
+
+
+The experiment was done in an open vessel so that any oxygen consumed in the process could be con-
+                                                                                       −3
+tinuously replenished from air. The initial concentration of the enzyme was 4.2 nmol dm , the initial
+                                              −3     ∘
+concentration of catechol was 2.00 mmol dm at 37 C and at pH 7.5.
+
+
+Samples were taken regularly from the enzyme-catechol reaction mixture, and the activity of the enzyme
+was assayed by adding L-tyrosine, tetrahydrofolic acid and ferrous ion. During the enzyme activity mea-
+                                                                     −3
+surements, the concentration of added L-tyrosine was 10.0 mmol dm and the concentration of L-DOPA
+in each assay sample was measured after 2.0 minutes. The following results were obtained:

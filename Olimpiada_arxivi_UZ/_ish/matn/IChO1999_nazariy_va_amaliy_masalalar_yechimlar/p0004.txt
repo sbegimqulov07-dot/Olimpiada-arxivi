@@ -1,0 +1,48 @@
+        2-6.     Calculate the absorbance at 400 nm of Solution III.
+        2-7.     Apart from H2O, H+ and OH-, what are all the chemical species present in the
+                 solution resulting from mixing Solution II and Solution III at 1:1 volume
+                 ratio?
+        2-8.     What is the absorbance at 400 nm of the solution in (2-7)?
+        2-9.     What is the transmittance at 400 nm of the solution in (2-7)?
+
+Problem 3
+
+One of naturally occurring radioactive decay series begins with 232
+                                                                 90Th and ends with a stable
+208
+ 82 Pb .
+
+        3-1.     How many beta (-) decays in this series? Show by calculation.
+        3-2.     How much energy in MeV is released in the complete chain?
+                                                                                      -1
+        3-3.     Calculate the rate of production of energy (power) in watts (1W = J s )
+                                                232                       10
+                 produced by 1.00 kilogram of         Th (t1/2 = 1.40 x 10     years).
+                 228                                                                     3
+        3-4.        Th is a member of the thorium series, what volume in cm of helium at 0
+                                                            228
+                 C and 1 atm collected when 1.00 gram of       Th (t1/2 = 1.91 years) is stored
+                 in a container for 20.0 years. The half-lives of all intermediate nuclides are
+                 short compared to the half-life of 228Th.
+                                                                                                           10
+        3-5.     One member of thorium series, after isolation, is found to contain 1.50 x 10
+                 atoms of the nuclide and decays at the rate of 3440 disintegrations per minute.
+                 What is the half-life in years?
+
+The necessary atomic masses are :
+
+           4 He = 4.00260 u,        208                             232
+           2                        82 Pb = 207.97664 u,            90 Th = 232.03805 u ; and
+
+        1u = 931.5 MeV
+
+        1MeV = 1.602 x 10-13 J
+
+        NA = 6.022 x 1023 mol-1
+
+        The molar volume of an ideal gas at 0C and 1 atm is 22.4 L.mol-1.
+
+
+
+
+Version 19.45                                                                                Page 4 of 9

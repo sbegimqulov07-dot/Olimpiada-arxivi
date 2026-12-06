@@ -1,0 +1,53 @@
+       hence    k(CF4) = 4π2·(38.4·1012 s-1)2 · 1.01·10-23 g    k(CF4) = 588 Nm-1
+       and      k(SiF4) = 4π2·(30.3·1012 s-1)2 · 1.66·10-23 g   k(CF4) = 602 Nm-1
+       The force constants of the two compounds are almost identical.
+
+15.2 The heats of formation and the force constants do not match. They are not expected to
+     match, since the initial states of the compounds need to be taken into account. In
+     addition, the vibrational force constant describes the potential just in the vicinity of the
+     zero point but not far away from it.
+
+15.3 Taking into account the heat of vaporization, we obtain the heats of formation of CF4
+     and SiF4 from C and Si vapours of –1939 kJmol-1 and –2054 kJmol-1. This is the reason
+     why we can assume a similar shape of the energy curve of breaking the bonds
+     between C and F and between Si and F, since the extrapolation from the curvature
+     close to the bonding distance to the rest of the curve is quite good.
+
+http://www.ansyco.de/IR-Spektren
+
+
+
+Solution problem 16: Spectroscopy in Bioorganic Chemistry
+Mass spectrometry: http://masspec.scripps.edu/information/intro/
+IR spectroscopy:   http://www.chem.ucla.edu/~webspectra/irintro.html/
+NMR spectroscopy: http://chipo.chem.uic.edu/web1/ocol/spec/NMR.htm
+
+16.1 152 g·mol-1
+     The molecular weight corresponds to the peak with the highest m/z in the mass
+     spectrum. The smaller peak at 153 g·mol-1 is due to molecules with one 13C isotope (8
+     Carbon atoms · 1% 13C isotopes in nature ≈ 8% of the total signal at 152 g·mol-1).
+
+16.2 C8H8O3
+     n(H) = 2·m(H2O) /M(H2O) = 2·2.37 g/18.02 g·mol-1 = 0.263 mol.
+                                                 106.3kPa ⋅ 6.24L
+       n(C) = p·V(CO2)·(RT)-1 =
+                                          8.314kPa ⋅ L ⋅ mol −1 ⋅ K −1 ⋅ 303.7K
+            = 0.263 mol
+       n(O) = (m(A) – n(H)·M(H) – n(C)·M(C)) / M(O)
+            = (5.00g - 0.263 mol·1.01 gmol-1 - 0.263 mol·12.01 gmol-1)·(16.00 gmol-1)-1
+            = 0.098 mol
+       n(A) = m(A)·(M(A))-1 ≈ 5.00 g·(152 g·mol-1)-1 = 0.033 mol
+       N(O) = n(O)/n(A) = 3          N(H) = n(H)/n(A) = 8        N(C) = n(C)/n(A) = 8
+
+16.3                               H
+                                                                                       H
+
+               B: C3H3+                                      C: C5H5+       H
+                                                                                       +           H
+                                   +
+
+                           H              H
+                                                                                  H            H
+                               m/z = 39                                               m/z=65
+
+                                                                                                       77

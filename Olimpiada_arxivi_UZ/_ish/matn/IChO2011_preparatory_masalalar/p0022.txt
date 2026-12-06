@@ -1,0 +1,48 @@
+                                                          Preparatory Problems, Theoretical
+
+Problem 14            Clock reaction
+The iodine clock reaction is a classical chemical clock demonstration experiment to display
+chemical kinetics in action. In this reaction two clear solutions are mixed and after a short
+time delay, the colorless liquid suddenly turns to a shade of dark blue. The iodine clock
+reaction   has    several   variations.   One     of    them     involves     the   reaction   between
+peroxydisulfate(VI) and iodide ions:
+
+    Reaction A:        S2O82-(aq) + 3 I-(aq)  2 SO42-(aq) + I3-(aq)
+
+The I3- ion formed in Reaction A reacts immediately with ascorbic acid (C6H8O6) present
+originally in the solution to form I- ion (Reaction B).
+
+    Reaction B:        C6H8O6(aq) + I3-(aq)  C6H6O6(aq) + 3 I-(aq) + 2 H+(aq)
+
+When all the ascorbic acid present in the solution is consumed, the I3- ion generated in
+Reaction A forms a blue colored complex with starch present in solution (Reaction C).
+
+    Reaction C:        I3-(aq) + starch  Blue-complex.
+
+Thus, the time t elapsed between mixing the reactants and the appearance of the blue color
+depends on the amount of I3- ion formed. Therefore 1/t can be used as a measure of
+reaction rate.
+
+At 25 C, 25.0 mL (NH4)2S2O8, 25.0 mL KI, 5.0 mL 0.020 M C6H8O6, and 5.0 mL starch
+solutions are mixed with different initial concentrations of (NH4)2S2O8 and KI, and the elapsed
+time t for the appearance of blue color is measured. All the data are tabulated below.
+
+
+
+   Experiment No       [(NH4)2S2O8]o (mol/L)     [KI]o (mol/L)        t (s)
+           1                  0.200                    0.200          20.5
+           2                  0.100                    0.200          41.0
+           3                  0.050                    0.200          82.0
+           4                  0.200                    0.100          41.0
+
+
+a) Find the rate law for Reaction A using the data given in Table.
+b) Using the data for the experiment 1, find the initial rate of Reaction A in mol·L-1·s-1.
+
+c) Calculate the rate constant for Reaction A at 25 C.
+
+d) The following mechanism is proposed for Reaction A:
+
+
+
+                                                 22

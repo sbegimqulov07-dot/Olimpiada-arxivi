@@ -1,0 +1,44 @@
+                                                                               S6-1
+Theory - SOLUTIONS
+
+
+                                                                                       English (Official)
+
+Direct conversion of methane to methanol - Solutions
+
+                                                    7% of total
+   Question       6.1     6.2      6.3      6.4      6.5     6.6   6.7   6.8   6.9     6.10    Total
+   Points         2       4        1        2        4       3     3     3     4       6       32
+   Score
+
+
+
+Methane is widely available as natural gas making it an attractive feedstock for the chemical industry,
+such as for the production of methanol. However, control of this process is challenging as methanol is
+more easily oxidized than methane.
+
+
+Overoxidation is avoided in a chemical looping process, where active sites of copper-exchanged zeolite
+catalysts provide only the single oxygen atom required for oxidation to methanol and are consumed. In
+a second step, the catalyst is regenerated with oxygen in the absence of methane. The scheme below
+shows two potential catalytic copper sites.
+
+
+
+
+During the reaction, Cu(II) is reduced to Cu(I) .
+
+     6.1     Give the number of S1 sites and the number of S2 sites required to oxidize one    2pt
+             methane molecule to methanol.
+             Two S1 sites or one S2 site would be needed, since oxidation state changes by
+             two units.
+
+             if both correct; reasoning not needed 2pt
+
+
+
+In the absence of oxygen, the formed methanol does not desorb from zeolite. If the reaction is performed
+in a container with constant volume and temperature (an autoclave), a pressure drop results only from
+the consumption of methane, which can be considered as an ideal gas. In a 1 L autoclave containing
+200 mg of zeolite loaded with 4.3 wt.% copper, the initial methane pressure 𝑝0 = 933 Pa dropped to
+𝑝∞ = 925 Pa after completion of the reaction at 528 K.

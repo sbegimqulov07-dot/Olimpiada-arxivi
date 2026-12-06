@@ -1,0 +1,54 @@
+Code:                                                             Name:
+
+
+HCO3- is the major species in solution.
+
+
+The pH of the solution can be estimated as pH = (pKa1 + pKa2)/2 = (3.65 + 10.33)/2 = 6.99 ≈ 7.00,
+
+where Ka1 and Ka2 are the dissociation constants of H2CO3.
+                             -                 +                                       2-         -
+At pH 7.00, both [OH ] and [H ] can be neglected. Besides, [CO3 ]<<[HCO3 ] (from 6-1)
+
+                    -                     2-             -    +              -
+Alkalinity = [HCO3 ] +2[CO3 ] + [OH ] – [H ] ≈ [HCO3 ]                                                         (3 points)
+
+                                                   -         2+
+From 6-6, mass balance, [HCO3 ] = 2[Ca ] = (a) 1.02x10-3 mol/L (using [Ca2+](aq) from 6-6(a))
+
+                                                                    (b) 1.035x10-3 mol/L (using [Ca2+](aq) from 6-6(b))
+
+                                                                    (c) 1.0744x10-3 mol/L (using [Ca2+](aq) from 6-6(c))
+
+                                                                    (d) 0.9831x10-3 mol/L (using [Ca2+](aq) from 6-6(d))
+
+                                                                    (e) 2.00x10-3 mol/L (assuming [Ca2+](aq) = 40.1mg/L)
+
+  Alkalinity = (a) or (b) or (c) or (d) or (e)                                                                  (3 points)
+
+
+
+
+6-8(a) (4 Points)
+                                 -5
+(Using Keq = 4.28x10 for calculation)
+                                      -            2+
+Mass balance        [HCO3 ] = 2[Ca ]
+   2+                                      -3
+[Ca ] = 100 mg/L = 2.50x10 mol/L
+                                          -5            2+        - 2
+Inserting into Keq = 4.28x10 = [Ca ][HCO3 ] / [CO2(aq)] = 4[Ca2+]3/[CO2(aq)]
+                        -3
+[CO2(aq)] = 1.46x10 mol/L                                                                                      (2 points)
+
+PCO2 = ([CO2(aq)] / KCO2) x 1.01x105 Pa = 4.28x103 Pa                                                           (2 points)
+
+
+
+6-8(b) (4 Points)
+                                 -5
+(Using Keq = 5.00x10 for calculation)
+                                      -            2+
+Mass balance        [HCO3 ] = 2[Ca ]
+
+                                                                        19

@@ -1,0 +1,35 @@
+53rd International Mendeleev Olympiad, 2019                                           Saint Petersburg
+2nd theoretical tour                                                                         Solutions
+that compound F is hexaiodobenzene. Obviously, when it is treated with a strong oxidizing agent
+CF3SO2–OOH (which is formed from H2O2 and (CF3SO2)2O), hexaiodobenzene can be oxidized
+forming compounds [C6I6]n+(CF3SO3–)n. Based on the carbon content in compound G, it is possible
+to determine unambiguously that n = 2, and compound G is [C6I6]2+(CF3SO3–)2. The stability of
+such a dication can be explained by the formation of an additional σ-aromatic ring formed by the p-
+orbitals of 6 iodine atoms. In the case of the neutral molecule C6I6, the formation of the second
+aromatic system is impossible due to the Hückel’s rule (contains 12 electrons). However, it
+becomes possible in the dication, because the number of electrons becomes 10, which corresponds
+to the Hückel rule.6,7
+
+
+
+
+                          Fig. 1. Schematic view of σ-aromatic ring in [C6I6]2+.
+Next, it is possible to define scheme of synthesis of ionic compound N (Scheme 1). Based on the
+reagents, it can be assumed that the first stage of the synthesis is nitration, which leads to the
+formation of trinitroaniline (TNA) – compound N. Then, the unusual reagent N-aminotriazole can
+be considered as the donor “NH2+” particle that can be formed due to the fact that the starting
+triazole can play the role of a good leaving group. In this case, double amination occurs with the
+formation of a substance I – 1,3,5-triamino-2,4,6-trinitrobenzene (TATB), which has a third-order
+symmetry axis. It is then reduced by sodium in liquid ammonia forming J – hexaaminobenzene
+(HAB) with 6th-order symmetry axis.8 Acylation of an unstable HAB with excess of chloroacetyl
+chloride results in the corresponding hexa-acetyl derivative K. The addition of the base to K leads
+to its intramolecular cyclization with the formation of amide L. Reduction of this amide with borane
+results in formation of polycyclic hexaamine M – hexaazaoctahydrocoronene (HOC).9 Oxidation of
+the compound M by Ag+ ions gives dication N. However, conformational constraines created by
+methylene groups make impossible formation of σ-aromatic ring. Therefore, the compound exists as
+a conjugated dication, which has a second order symmetry axis.10
+
+
+
+
+                                                  - 19 -

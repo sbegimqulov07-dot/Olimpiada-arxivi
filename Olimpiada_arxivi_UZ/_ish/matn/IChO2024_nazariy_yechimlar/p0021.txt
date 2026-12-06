@@ -1,0 +1,57 @@
+                                                                               Q3-1
+Theory
+
+
+
+                                                                                        English (Official)
+
+Problem 3 Tyrosinase
+
+The enzyme tyrosine 3-monooxygenase has an important biological role because it catalyzes the initial
+and rate-limiting step in the biosynthesis of the neurotransmitter dopamine. In this first step, L-DOPA is
+produced from the amino acid L-tyrosine (Tyr) in the presence of dissolved oxygen, tetrahydrofolic acid
+and ferrous ions. In a subsequent step, another enzyme transforms L-DOPA into dopamine.
+
+
+
+                              O                                  O
+                                            HO                            HO              NH2
+                                  OH                                 OH
+                          NH2                              NH2
+           HO                               HO                            HO
+                 L-Tyrosine                       L-DOPA                       Dopamine
+
+
+
+The activity of the tyrosine 3-monooxygenase enzyme is described well by the simplest model of enzyme
+action, the Michaelis-Menten equation. This gives the rate of the formation (𝘳 ) of L-DOPA as a function
+of the enzyme (E) and substrate Tyr (S) concentrations as follows:
+
+
+
+                                                       𝘬[E][S]
+                                                 𝘳=
+                                                      𝘒M + [S]
+
+
+The following values of enzymatic turnover frequency (k = 250 min−𝟣 ) and Michaelis constant (K M = 0.49
+mmol dm−𝟥 ) can be used in this task when needed.
+
+
+Catechol (1,2-dihydroxybenzene) inactivates the enzyme tyrosine 3-monooxygenase irreversibly by turn-
+ing it into an inactive form. When a carefully purified sample of catechol is mixed with the enzyme with
+the exclusion of dissolved oxygen, no change is seen at all. So the reaction of catechol with dissolved
+oxygen, which produces o-quinone, must be important.
+
+
+
+                                       HO                   O
+
+                                       HO                   O
+                                       Catechol             o-Quinone
+
+
+
+This process can be studied in the absence of the enzyme. A test experiment in a reactor not in contact
+                       ∘
+with ambient air at 37 C and at pH 7.5 gave the following kinetic data:

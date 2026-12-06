@@ -1,0 +1,56 @@
+53rd International Mendeleev Olympiad, 2019                                                              Saint Petersburg
+1st theoretical tour                                                                                            Solutions
+and the compound D is dicyclohexylcarbodiimide (DCC). DCC is a substance that is actively used
+to create a peptide bond. The conversion of isocyanates to carbodiimides is catalyzed by a large
+number of compounds, one of which is VIII – methylcyclopentadienyl manganese tricarbonyl (in
+scientific literature it is found under the abbreviation MMT).4 It should be noted that MMT is
+produced in large quantities, though not as a catalyst, but as an additive to gasoline, which increases
+the octane rating, having replaced tetraethyl lead.
+
+                                                Me
+                                    MMT Mn         VIII
+                                N      OC    CO                      N
+                                          CO
+                     2
+                                  C
+                                    O
+                                                                         C                    + CO2↑
+                                                                             N
+                                         xylene                                                 C
+                                                                         D
+      Reaction 4. In this case the molecular mass analysis shows that only one carbene molecule
+was inserted into the hydrocarbon. Since the initial hydrocarbon (2,3-dimethylbutane) has only two
+types of C–H bonds where this insertion can occur, the isomeric products become obvious. When
+choosing the major of two isomeric products, we should be guided by the fact that there are more
+“primary” C–H bonds in a molecule than “tertiary” (6:1). Accordingly, the attack on the “primary”
+CH, i.e. methyl group will prevail if the insertion of carbene is statistical. This type of
+transformation is catalyzed by various transition metal complexes, including gold derivative
+VII (IPrAuCl). In addition to complexes of gold, the compounds of rhodium, silver, copper,
+palladium and ruthenium can also be used.5
+                                              iPr             Pri
+                                                    N     N
+
+                                                     Au             VII IPrAuCl
+                                                iPr     Pri
+                                                     Cl                                                COOEt
+                H                                   NaBArF4                           COOEt
+                           N2     COOEt
+                     H                                                                   +
+                                                      CH2Cl2                     E1                    E2
+      Reaction 5. The molecular mass of the product F indicates that the isomerization of allyl
+alcohol has been occurred. An additional analysis of the NMR spectrum, namely the presence of a
+one-proton doublet at 9.80 ppm, clearly indicates that it is propanal. This transformation of allyl
+alcohols into aldehydes is catalyzed by ruthenium complex V (abbreviation [(p-cymene)RuCl2]2)6a,
+which is used to generate aldehydes in reaction medium, that are prone to self-condensations, unlike
+allyl alcohols.6b
+
+                                                             Cl
+                                                        Cl  Ru
+                                                      Ru Cl
+                                                    Cl        V
+                                               [(p-cymene)RuCl2]2
+                                     OH                                               O
+                                                         ∆, THF                           F
+
+
+                                                           - 13 -

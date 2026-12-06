@@ -1,0 +1,39 @@
+51th International Mendeleev Olympiad, 2017                                                     Astana
+2nd theoretical tour                                                                          Solutions
+Problem 2 (author Malinina L.I.)
+1.    а)      α(Fe3+) = [Fe3+]/([Fe3+] + [Fe(OH)2+] + [Fe(OH)2+] + [Fe(OH)3]) =
+= (1 + β1[OH–] + β 2[OH–]2 + β 3[OH–]3)–1 = 2∙10–10 (1 point)
+b)    Fe3+ + 3OH– = Fe(OH)3↓ or Fe3+ + 3H2O = Fe(OH)3↓ + 3H+ (1 point)
+c)    Since the concentration of iron in the solution is limited by the condition of precipitate
+formation, we can estimate the maximal concentration of iron in the solution from the solubility
+product. Taking into account the fact that some iron is bound into hydroxocomplexes, Ks =
+[Fe3+][OH–]3 = α(Fe3+)c(Fe)[OH–]3, i.e. c(Fe) = Ks/α(Fe3+)[OH–]3 = 4∙10–8 – 8∙10–7 (depending on
+the calculation accuracy), i.e. the concentration is about 2 orders lower than the recommended
+concentration of 2 µM. Therefore, adding salts of iron(III) as fertilizers is useless because the
+recommended concentration cannot be achieved under these conditions (2 points).
+2.    а)      Oxidation of iron(2+) and hydrolysis of the product: 4Fe2+ + O2 + 2H2O + 8OH– =
+4Fe(OH)3 and similar reactions (1 point).
+b)    The equilibrium constant of the reaction from the task is K = [Fe3+][OH–]/[Fe2+][O2]0.25, and
+since [Fe3+] = Ks/[OH-]3, [Fe2+] = Ks/(K[OH-]2[O2]0.25) » 10-28 М, i.e. extremely low, about 10–19 %
+of c(Fe) (2 points).
+3.    а)      In the presence of two ligands (EDTA and hydroxide ions) the total concentration of
+dissolved iron is c(Fe) = [Fe3+] + [FeY–] + [Fe(OH)2+] + [Fe(OH)2+] + [Fe(OH)3]. Using the
+equations for complex stability constants and the given values and taking into account that [Y4–] =
+α(Y4-)c(EDTA) = 8·10–4·3·10–6 = 2.4·10–9, we can obtain α(Fe3+) = (1+βIII[Y4–]+β1[OH-]+β2[OH–]2
++ β3[OH–]3)–1 = 4∙10–17 (2 points). The dominating form of iron is its complex with EDTA: α(FeY–)
+= [FeY–]/(1+βIII[Y4–]+β1[OH-]+β2[OH-]2+β3[OH-]3)=0.99 (1 point).
+b)    Using the earlier calculated molar fraction, we can estimate the value of [Fe3+][OH–]3 =
+c(Fe)α(Fe3+)[OH-]3 ~ 10–43 (2 points), which is lower than Ks(Fe(OH)3) = 10–38. Therefore, iron(III)
+does not precipitate in the presence of 1.5-fold excess of EDTA (2 points).
+с)    Both iron(II and III) form stable complexes with EDTA, so oxygen oxidizes iron according to
+the following scheme: Fe2+Y + ¼O2 +½H2O = Fe3+Y + OH–. In this case the fraction of iron(II) can
+be estimated from the ratio [Fe2+Y]/[Fe3+Y]. Using the expressions for free iron ions obtained from
+the corresponding stability constants we can find that [Fe3+]/[Fe2+]=[Fe3+Y]/[Fe2+Y]∙βII/βIII. The
+equilibrium constant of the redox reaction K is given in the task, so [Fe2+Y]/[Fe3+Y] =
+βII/βIII[OH–]/[O2]0.25/K = 10–22, i.e. despite the presence of EDTA only about 10–20 % iron is iron(II)
+(3 points).
+
+
+
+
+                                                - 20 -

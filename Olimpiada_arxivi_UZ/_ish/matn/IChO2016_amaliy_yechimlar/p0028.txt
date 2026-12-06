@@ -1,0 +1,52 @@
+                                                                                 Code: XXX-01
+
+
+Task 3                                                 13% of the total
+          3.1.   3.2.   3.3.   3.4.     3.5.         Sum
+          32     16      4      4        4            60
+
+
+
+
+3.1.    Indicate the results and observations of tests by giving the Roman numerals of
+        the appropriate observations in the table. Fill in all cells of the table. Use + and –
+        to indicate positive and negative tests. Choose one or more codes from the list
+        below.
+ I – Immediate disappearance of purple          VI - Formation of a yellow or orange-red
+ color                                          precipitate
+ II – Slow disappearance of purple color        VII - Appearance of orange or red color in
+                                                solution
+ III - Disappearance of yellow color            VIII - Appearance of magenta color
+ IV – Formation of a brown or black             IX - The unknown compound is insoluble in
+ precipitate                                    ethanol
+ V - Formation of a white precipitate           X – no visible changes
+
+
+ Sample No.                                    1       2     3     4      5     6     7     8
+
+ Baeyer test result (+/–)                      +       –     +     –      –     –     –     +
+                                                I,           I,    II,          II,         I,
+ Baeyer test observations (I-X)                        X                  X           X
+                                               IV           IV     IV           IV         IV
+
+ Ce(IV) nitrate test result (+/–)              +       +     –     –      –     –     –     –
+                                                                                 X
+                                                            III,
+ Ce(IV) nitrate test observations (I-X)    VII        VII          III    X     or    X    III
+                                                             V
+                                                                                III
+ 2,4-DNPH test result (+/–)                    –       –     –     +      –     –     –     –
+
+ 2,4-DNPH test observations (I-X)              X       X     X     VI     X     X     X     X
+
+ Fe(III) hydroxamate test result (+/–)         –       –     –     –      +     –     –     +
+                                                                                       X
+ Fe(III) hydroxamate test
+                                               X       X     X     X     VIII   X     or   VIII
+ observations (I-X)
+                                                                                      IX
+
+
+
+
+48th IChO Practical Tasks, Official English version                                               7

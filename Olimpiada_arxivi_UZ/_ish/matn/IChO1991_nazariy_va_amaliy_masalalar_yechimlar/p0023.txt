@@ -1,0 +1,78 @@
+                                           RD
+                                THE 23          INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+                                                                        2+
+2.3 Calculate the concentrations of [Cu(NH3)4]                               and NH3 in the B type cell, i.e. after the
+                                                      2+
+      addition of NH3 to the Cu/Cu                         half-cell.
+2.4 Determine the values of the thermodynamic formation (stability) constants KB and ln
+                                      2+
+      KB for the [Cu(NH3)4] ions.
+                                                                        2+
+2.5 Calculate the concentrations of [Zn(NH3)4]                               and NH3 in the type C cell, i. e. after the
+                                                      2+
+      addition of NH3 to the Zn/Zn                         half-cell.
+2.6 Determine the values of the thermodynamic formation (stability) constant KC and ln
+                                2+
+      KC for [Zn(NH3)4] ions.
+_______________
+
+
+
+SOLUTION
+                                                                                                                      3
+2.1 The mass of the solutions (kg) can be transformed to volumes of the solutions (dm )
+                                                                                                              -3
+      using the given densities. The concentrations are then given in units mol dm .
+                            RT                                            RT                       
+2.2   E =  E 0 (Cu2+ /Cu) +    ln([Cu2+ ] × fCu 2+ )  −  E 0 (Zn2+ /Zn) +    ln([Zn2+ ] × fZn2 + )  − Edif
+                            2F                                            2F                       
+      For Edif = 0 :
+
+                                      RT [Cu ] × fCu 2 +
+                                               2+
+
+      E A = E (Cu /Cu) − E (Zn /Zn) +
+                  0        2+          0
+                                         ln      2+
+
+                                      2F    [Zn2+ ] × fZn2 +
+
+      EA can be measured. All other data required are given in the text of the problem or in
+      the answer sheet.
+
+
+2.3 Concentrations after the addition of NH3:
+                    c (Cu2+ ) × V
+                     2+
+      [ Cu(NH ) ] =
+                       V + V1
+                   3 4
+
+
+
+                      (c (NH3 ) × V 1 ) − (4 c (Cu2+ ) × V )
+      [NH3] =
+                                    V + V1
+
+
+2.4 After the addition of NH3 the following complex equilibrium is established:
+           2+
+      Cu        + 4 NH3              Cu(NH3 )2+
+                                             4
+
+
+                         4 ] × fCu(NH )2+
+                [Cu(NH3 )2+
+      β4 =                                 3 4
+
+                [Cu ] × fCu2+ × [NH3 ]4
+                      2+
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                      493
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

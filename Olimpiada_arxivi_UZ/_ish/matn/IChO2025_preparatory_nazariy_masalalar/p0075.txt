@@ -1,0 +1,57 @@
+                                       16. Fullerenes and polyhedra
+
+
+
+       Fullerenes are allotropes of the element carbon that take the shape of polyhedra.
+
+       C 60, the most famous member of the fullerenes, has the shape of a truncated
+       icosahedron. This shape is far more commonly known as “a football”. Although
+
+       approximately spherical when in            ated, footballs are made from stitching together
+
+       hexagonal      and   pentagonal      pieces    of   fabric   in   the   shape   of   the   faces    of   the
+
+       truncated icosahedron. In C         60, a carbon atom sits at every vertex of the truncated
+       icosahedron, and there is a bond along every edge.
+
+
+
+
+       In 1758, the mathematician Leonhard Euler came up with a theorem describing the
+
+       relationship between the number of vertices, v, the number of edges, e, and the
+
+       number of faces, f, in a polyhedral shape:
+
+
+
+                                                      v + f=e + 2
+
+       In   a   fullerene   of   formula    n
+                                           C ,   as   each   carbon      atom   sits   at   the   vertex   of   the
+
+
+       polyhedron, we know that:
+
+
+
+                                                       v = n
+
+       In fullerenes, assume that vertices are always trivalent (i.e., each carbon atom is
+
+       bonded to three others) and all faces are either pentagons (p) or hexagons (h).
+
+
+
+       (a) In terms of n, derive an expression for the number of edges in a fullerene.
+
+
+
+       (b) In terms of n, derive an expression for the number of faces in a fullerene.
+
+
+
+       All fullerenes have 12 pentagonal faces (p = 12).
+fl
+     57th IChO 2025, UAE                                                                             Page 75 of 119
+     Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

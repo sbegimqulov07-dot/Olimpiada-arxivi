@@ -1,0 +1,28 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+            Figure 3. Pourbaix diagram for dissolved iron species and metallic iron.
+      It should be noted that this type of Pourbaix diagram would be valid only in highly diluted
+      solutions of iron species. The increase in concentration will lead to the precipitation of
+      insoluble (first ferric, then ferrous) oxides/hydroxides as well as the formation of polynuclear
+      hydroxido complexes.
+(b)   Each borderline is drawn with the assumption that the activities of both participating species
+      are equal. The equations which refer to lines 11 and 17, respectively, can be derived from
+      the corresponding forms of the Nernst–Peterson equation (10) and (11) assuming the
+      equilibrium conditions [Fe3+] = [Fe2+] and [Fe2+] = a(Fe,s). Because there is no term which
+      depends on pH, the results are horizontal constant lines numerically equal to the standard
+      redox potentials, see Figure 3.
+      line 11 (Fe3+/Fe2+): E = E° − 0.059 × log([Fe2+] / [Fe3+]), thus E = 0.77               (10)
+      line 17 (Fe2+/Fe): E = E° − (0.059 / 2) × log(a(Fe,s) / [Fe2+]), thus E = −0.44         (11)
+      The conditions for lines 2 and 5 are [Fe3+] = [Fe(OH)2+] and [Fe(OH)3] = [Fe(OH)4−],
+      respectively, i.e. the expressions imply constant lines again, but in this case vertical ones,
+      since there is no connection with the redox potential. The analytical expressions are
+      represented by equations (12) and (13).
+      line 2 (Fe3+/[Fe(OH)]2+): pH = pKw − logβ1, thus pH = 2.2                               (12)
+      line 5 ([Fe(OH)3]/[Fe(OH)4]−): pH = pKw + logβ3 − logβ4, thus pH = 9.6                  (13)
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu            31

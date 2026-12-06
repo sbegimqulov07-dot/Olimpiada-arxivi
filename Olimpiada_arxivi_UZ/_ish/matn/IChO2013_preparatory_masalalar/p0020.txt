@@ -1,0 +1,53 @@
+IChO-2013                                                                             Preparatory Problems
+
+
+3. Oxidation of formate ion by peroxydisulfate in water solution
+                             HCOO– + S2O82– = CO2 + 2SO42– + H+
+                                    r = k[HCOO–]1/2[S2O82–]
+
+4. Oxidation of azide ion by iodine in carbon disulfide solution
+                                      I2 + 2N3– = 3N2 + 2I–
+                                            r = k[N3–]
+
+5. Condensation of aldehydes with acryl esters in the presence of the base –
+1,4-diazabicyclo[2.2.2]octane (DABCO) in tetrahydrofurane solution
+
+                                                 N
+
+                                                                              OH
+                                    COOR2        N
+                                                                                      COOR2
+                    R1CHO +                                       R1
+
+
+                                r = k[aldehyde]2[ester][DABCO]
+
+6. Decomposition of peroxyacids in water solution
+                                    2RCO3H = 2RCO2H + O2
+                                                           k1  H + 
+                                  r = c ( RCO3 H )
+                                       2
+                                                                                  ,
+                                                     (                    )
+                                                                              2
+                                                         k2 +  H + 
+
+where c(RCO3H) is the total concentration of acid. Consider the following: when the mixture of
+normal RCO–O–O–H and isotopically labeled RCO–18O–18O–H peroxyacid is used as a
+reactant, the main species of evolving oxygen are 16O2 and 18O2.
+
+
+
+
+Problem 11. Black box
+
+
+Substance P is synthesized from substances X and Y in a constant-flow reactor which has two
+feeds for reagent solutions and one outlet for a resulting solution (all solutions are liquid). The
+operator of the reactor can set flows of the reagents at his will. Due to intensive stirring the
+concentration of any substance is the same in any part of the reactor. The measured parameters
+of the working reactor are given in the table below.
+
+
+
+                                                20

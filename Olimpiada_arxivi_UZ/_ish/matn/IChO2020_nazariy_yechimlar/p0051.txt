@@ -1,0 +1,59 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                   Problems & Solutions
+
+
+
+5.6. Calculate the wavelength (in nm) at which the transition between the highest occupied
+and lowest unoccupied energy levels occurs.
+
+ Calculation:
+ The quantum numbers for the highest occupied and lowest unoccupied energy levels are 11
+ and 12, respectively.
+                                           𝟏𝟐𝟐 𝒉𝟐      𝟏𝟏𝟐 𝒉𝟐   𝟐𝟑𝒉𝟐   𝒉𝒄
+ ∆𝑬 = 𝑬𝟏𝟐 − 𝑬𝟏𝟏 = 𝑬𝒏 = 𝟖𝒎 𝑳𝟐 − 𝟖𝒎 𝑳𝟐 = 𝟖𝒎 𝑳𝟐 = 𝝀 then,
+                                             𝒆           𝒆       𝒆
+
+
+      𝟖𝒎𝒆 𝒄𝑳𝟐
+ 𝝀=             =1360 nm
+        𝟐𝟑𝒉
+
+
+ 10 points for the correct answer.
+ If wavelength expression is written correctly but the result is calculated wrongly then 3 points will be
+ deducted.
+ 1 point will be deducted for incorrect unit.
+
+
+5.7. Calculate the energies (in J) of the highest occupied and the lowest unoccupied energy
+levels and the wavelength (in nm) at which the transition between these energy levels occurs.
+
+ Calculation:
+
+              𝒏 𝟐        𝒏𝒚 𝟐        𝒉𝟐          𝒏 𝟐    𝒏𝒚 𝟐
+ 𝑬𝒏𝒙,𝒏𝒚 = [ 𝒙𝟐 +              𝟐   ] {𝟖𝒎 } = [𝟐𝟔𝒙 𝟐 + 𝟑𝟐 ] 6.025 × 10–18 J, where Lx and Ly should be in Å.
+              𝑳𝒙         𝑳𝒚            𝒆
+
+
+ The quantum numbers and the energies of the highest occupied and the lowest
+ unoccupied energy levels are:
+
+ nx = 11, ny = 1 and nx = 12, ny = 1
+
+          𝟏𝟏𝟐       𝟏𝟐
+ E11,1 = [𝟐𝟔𝟐 + 𝟑𝟐 ] 6.025 × 10–18 J = 17.48 × 10–19 J
+
+          𝟏𝟐𝟐       𝟏𝟐
+ E12,1 = [𝟐𝟔𝟐 + 𝟑𝟐 ] 6.025 × 10–18 J = 19.53× 10–19 J
+
+ The transition wavelength is:
+
+ ΔE = E12,1 – E11,1= (19.53 – 17.48) × 10–19 J = 2.050 × 10–19 J
+ ΔE = Ephoton = (hc)/λ and λ = (hc)/ΔE = 9.69 × 10–7 m,          λ = 969 nm
+
+ 17 points for the correct answer.
+ 12 points for correct energies
+ 5 points for the correct wavelength
+ 1 point will be deducted for incorrect unit.
+ No partial credit will be given.
+
+                                                                                                              49

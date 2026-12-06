@@ -1,0 +1,40 @@
+                  SECTION V. ANALYTICAL CHEMISTRY
+Problem 1 (author L.I. Malinina)
+1.   Let us determine the molar weight of X: its molality is m = 16.15 / x (mol/kg) and
+∆Tm = imK = 0.50°С; i = 1 because the substance does not dissociate. Consequently, x =
+= 16.15 ∙ 1.86 / 0.50 = 60.1 g/mol (1 point). If the substance consists of C, N, H and O only,
+it is urea (NH2)2CO (1 point, 2 points in total).
+2.   Titration 1 quantifies ammonium ion (from NH4HCOO):
+              4NH+4 + 6CH2O = (CH2)6N4 + 4H+ + 6H2O             H+ + OH– = H2O
+c(NH+4) = c(OH–)V(OH–) / Valiqout = 7.2 ∙ 0.1000 / 10 = 0.0720 M, therefore, the concentration
+of ammonium formate in the sample is w = 0.0720 ∙ 1 ∙ 63 / 30 = 0.15 = 15% (1.5 points)
+     Titration 2 quantifies formate ion (from Ca(HCOO)2 and NH4HCOO):
+                          HCOO– + Br2 + OH– = CO2 + 2Br– + H2O
+     The excess of bromine reacts further as follows:
+                                                                          –
+                  Br2 + 2KI = 2KBr + I2        and I2 + 2S2O2–     2–
+                                                            3 = S4O6 + 2I
+
+Consequently, c(HCOO–) = (c(Br2)V(Br2) – c(S2O2–      2–
+                                              3 )V(S2O3 ) / 2) / Valiqout =
+
+(30 ∙ 0.1000 – 27.2 ∙ 0.1000 / 2) / 10 = 0.1640 M.
+     Since the concentration of formate from ammonium formate (see titration 1) is
+0.0720 M, the concentration of calcium formate ion is (0.1640 – 0.0720) / 2 = 0.0460 M, i.e.
+its weight fraction in the sample is 20% (1.5 points).
+     Titration 3 quantifies calcium (from CaCl2 and Ca(HCOO)2).
+                                 Ca2+ + H2Y2– = CaY2– + 2H+
+c(Ca2+) = c(EDTA)V(EDTA) / Valiqout = 0.1000 ∙ 12.7 / 10 = 0.1270 M. Calcium formate
+concentration is 0.0460 M, therefore, calcium chloride concentration is 0.1270 – 0.0460 =
+0.0810 M, i.e. its weight fraction in the sample is 30% (1.5 points).
+     Titration 4 quantifies chloride ion (from CaCl2 and NaCl):
+                                       Ag+ + Cl– = AgCl
+     Reaction with indicator is 2Ag+ + Cr2O2–
+                                           7 = Ag2Cr2O7↓ (orange precipitate)
+
+с(Cl–) = c(Ag+)V(Ag+) / Valiqout = 23.9 ∙ 0.1000 / 10 = 0.2390 M. Calcium chloride
+concentration is 0.0810 М, sodium chloride concentration is 0.2390 – 2∙0.0810 = 0.0770 M
+and corresponds to its weight fraction of 15% in dry sample (1.5 points). The sample also
+contains 20% sand (0 points, 6 points in total).
+
+                                              - 21 -

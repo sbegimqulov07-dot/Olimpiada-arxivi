@@ -1,0 +1,35 @@
+                                                                                  Q5-4
+IChO
+
+
+
+                                                                                        English (Official)
+
+
+
+                           1
+  T = 50 ˚C = 323.15 K (       = 0.3722) : 𝐾DE = 40
+                          𝑅𝑇
+                             1
+  T = 120 ˚C = 393.15 K (       = 0.3095) : 𝐾DE = 20
+                           𝑅𝑇
+                            Δ𝐻      Δ𝑆
+  According to ln 𝐾DE = –        +
+                             𝑅𝑇     𝑅
+           ln(𝐾DE50 ) − ln(𝐾DE120 )        ln 40– ln 20
+  Δ𝐻 = −          1        1         =–                   = −10.5 kJ mol–1
+                𝑅𝑇    −  𝑅𝑇
+                                        0.3722  −  0.3059
+                    50     120
+
+
+  6 points: (+4 points for the correct equation. -2 points for the positive value. )
+
+The isomerization from C to D and to E proceeds via transformations of 𝜋-bonds into 𝜎-bonds without
+breaking any 𝜎-bonds. A 13 C NMR analysis revealed one signal for the Si2 C4 skeleton of D and two signals
+for that of E. The skeleton of D does not contain any three-membered rings, while E has two three-
+membered rings that share an edge.
+
+
+
+    A.4      Draw the structural formulae of D and E using R1 , R2 , Si, and C.                 10pt

@@ -1,0 +1,47 @@
+P2. Synthesis of (2,4-Dichlorophenoxy)acetic Acid and Evaluation of
+Product Purity
+     Questions
+     1 The main side reaction is showed as follows
+           ClCH2COONa + NaOH  HOCH2COONa + NaCl
+     2.
+               m1 M1         m 221
+          Y          100%  1      100%
+               m2 M 2        3.3 163
+
+          m1: the weight of 2,4D，M1: the molecular weight of 2,4D;
+
+          m2: the weight of 2,4-dichlorophenol，M2: the molecular weight of 2,4-dichlorophenol.
+
+     3. Concentration of NaOH standard solution
+                         m1
+           c(NaOH)            1000
+                        M1 V1
+
+          Where, m1 is the mass of weighed potassium hydrogen phthalate (g), M1 is the molar mass of
+          potassium hydrogen phthalate (204.22 g mol1), V1 is the volume of NaOH standard solution
+          consumed by titration (mL).
+      Concentration of HCl standard solution
+                     m2  2
+          c(HCl)            1000
+                     M 2 V2
+
+          Where, m2 is the mass of weighed anhydrous sodium carbonate (g), M2 is the molar mass of
+          anhydrous sodium carbonate (105.99 g mol1), V2 is the volume of HCl standard solution
+          consumed by titration (mL).
+      Purity of      product
+
+                   m                 m
+                                           25.00  c(NaOH)  c(HCl) V (HCl)  M 
+          w(%)       100
+                   G                                       1000
+          Where, m is the calculated mass of product (g), M is the molar mass of product (221.04 g
+          mol1), c(NaOH) is the concentration of NaOH standard solution (mol L1), c(HCl) is the
+          concentration of HCl standard solution, V(HCl) is the volume of HCl standard solution
+          consumed by titration (mL), G is the weighed mass of product.
+     4. The product is difficult to dissolve in water.
+      5. Sodium salt of the product (weak base) is titrated by HCl solution in procedure 11 and the pH
+at the ending-point is in the alkaline range.
+
+
+
+                                                                                                    31

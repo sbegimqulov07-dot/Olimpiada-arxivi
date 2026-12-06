@@ -1,0 +1,54 @@
+                            Solution – A Cheaper Storage Battery
+
+17.1
+Total reaction equation:
+2𝑀𝑔 + 𝑀𝑜6 𝑆8 ↔ 𝑀𝑔2 𝑀𝑜6 𝑆8
+The standard electromotive force (voltage) of the battery:
+ 0        0        0
+𝐸𝑐𝑒𝑙𝑙 = 𝐸𝑐𝑎𝑡ℎ𝑜𝑑𝑒 -𝐸𝑎𝑛𝑜𝑑𝑒 = −1.3 𝑉 − (−2.4 𝑉) = 1.1 𝑉
+The standard Gibbs energy of the reaction:
+              0
+∆𝐺 0 = −𝑛𝐹𝐸𝑐𝑒𝑙𝑙   = −4 × 96485 𝐶 𝑚𝑜𝑙 −1 × 1.1 𝑉 = − 424 𝑘𝐽 𝑚𝑜𝑙 −1
+
+17.2
+To answer the second part of the question, one should calculate the specific energy density
+of the described Mg-ion battery (in Wh kg-1).
+Let's assume that the battery is composed of 1 mol of Mo6S8 and 2 mol of Mg, which can
+deliver 4 mol of electrons (4 mol of electrons moves from Magnesium anode to Mo 6S8
+cathode). Therefore, the charge (in Ah), which can be delivered by this battery can be
+calculated as follows (considering that 1 𝐴ℎ = 3600 𝐶):
+96485 𝐶 𝑚𝑜𝑙−1 ×4 𝑚𝑜𝑙×1 𝐴ℎ
+                        = 107.2 Ah
+         3600 𝐶
+Taking into account that the sum of masses of the Mg foil and Mo 6S8 takes 50% of the total
+mass of the battery, one can calculate the mass of this battery:
+𝑀(𝑀𝑔)𝑔 𝑚𝑜𝑙−1 ×2 𝑚𝑜𝑙+𝑀(𝑀𝑜6 𝑆8 ) 𝑔 𝑚𝑜𝑙−1 ×1 𝑚𝑜𝑙       24.3 𝑔 𝑚𝑜𝑙−1 ×2 𝑚𝑜𝑙+832.1 𝑔 𝑚𝑜𝑙−1 ×1 𝑚𝑜𝑙
+                                                =                                              = 1761.44 g
+                     0.5                                              0.5
+= 1.76144 kg
+                                                              107.2 𝐴ℎ ×1 𝑘𝑔
+Thus, the specific capacity of the discussed Mg-ion battery is 1.76144 𝑘𝑔 =60.86 Ah kg-1 and
+its specific energy density is 60.86 Ah kg-1 × 1.1 V = 66.95 Wh kg-1
+Considering that energy density of Tesla powerwall Li-ion battery is 200 Wh kg-1, the Mg-ion
+                                                                      200 𝑊ℎ 𝑘𝑔−1
+battery (which can store the same amount of energy) will be 60.86 𝑊ℎ 𝑘𝑔−1 =
+3 times heavier.
+
+17.3
+                            𝑚(𝑀𝑔 𝑓𝑜𝑖𝑙 𝑢𝑠𝑒𝑑 𝑑𝑢𝑟𝑖𝑛𝑔 𝑑𝑖𝑠𝑐ℎ𝑎𝑟𝑔𝑒)
+                                  𝑚(𝑀𝑜6 𝑆8 ) 𝑔
+                            =                         × 𝑀(𝑀𝑔)𝑔 𝑚𝑜𝑙 −1
+                               𝑀(𝑀𝑜6 𝑆8 ) 𝑔 𝑚𝑜𝑙 −1
+                            × 𝑛 𝑚𝑜𝑙(𝑚𝑜𝑙𝑒𝑠 𝑜𝑓 𝑀𝑔 𝑝𝑒𝑟 1𝑚𝑜𝑙 𝑜𝑓 𝑀𝑜6 𝑆8 )
+                                    2.5 𝑔
+                            =                     × 24.3 𝑔 𝑚𝑜𝑙 −1 × 2 = 0.146 𝑔
+                               832.12 𝑔 𝑚𝑜𝑙 −1
+                                               0.146 𝑔
+𝑉(𝑀𝑔 𝑓𝑜𝑖𝑙 𝑢𝑠𝑒𝑑 𝑑𝑢𝑟𝑖𝑛𝑔 𝑑𝑖𝑠𝑐ℎ𝑎𝑟𝑔𝑒) =                        = 0.084 𝑐𝑚3
+                                           1.738 𝑔 𝑐𝑚−3
+𝑇ℎ𝑖𝑐𝑘𝑛𝑒𝑠𝑠 (𝑀𝑔 𝑓𝑜𝑖𝑙 𝑢𝑠𝑒𝑑 𝑑𝑢𝑟𝑖𝑛𝑔 𝑑𝑖𝑠𝑐ℎ𝑎𝑟𝑔𝑒 𝑎𝑠𝑠𝑢𝑚𝑖𝑛𝑔 𝑡ℎ𝑎𝑡 𝑠𝑢𝑟𝑓𝑎𝑐𝑒 𝑎𝑟𝑒𝑎 𝑜𝑓 𝑓𝑜𝑖𝑙 𝑖𝑠 100 𝑐𝑚2 )
+  0.084 𝑐𝑚3
+=             = 0.00084 𝑐𝑚 = 8.4 µ𝑚
+   100 𝑐𝑚2
+Therefore, the thickness of the Mg foil, left after complete discharge of Mg-ion battery is 10
+µm – 8.4 µm = 1.6 µm

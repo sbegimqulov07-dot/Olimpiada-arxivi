@@ -1,0 +1,56 @@
+51th International Mendeleev Olympiad, 2017                                                                           Astana
+2nd theoretical tour                                                                                                Solutions
+2.        E = ΔE° = 0.77 + 0.41 = 1.18 V (1 point)
+3.        Since E°(Cr3+/Cr2+) < E°(H+/H2), reaction Cr2+ + H+ → Cr3+ + ½H2 can occur spontaneously.
+
+In other words, hydrogen evolution (2H+ + 2e– → H2) will accompany reduction of Cr3+ during the
+battery charging. If this side reaction is not prevented, it reduces the real capacity of the battery and
+leads to disbalance of the anolyte and catholyte compositions (1 point).
+4.        M is a transition metal forming the compounds in oxidation states +2, +3, +4, and +5 (cf. the
+referenced potentials). Since the contents of O and S in compound A are high, it is likely sulfate of
+the metal (oxidation state of S other than +6 is unlikely, since the redox reaction involves the metal,
+and the anion should not be redox active). The S:O ratio in the compound (13.64/32.06 :
+61.26/15.99 = 1:9) is less than that in sulfate anion (1:4). The sum of mass fractions of M, S, and O
+= 96.57%. The rest may be hydrogen, and part of oxygen constitutes the crystal hydrate water. Then
+S:H = 13.64/32.06 : 3.43/1.008 = 1:8, and the following part of the structure is decoded:
+(?)OSO4×4H2O. Molar mass of M (at M:S = 1:1) is 21.64×32.08/13.64 = 50.9 g/mol, corresponding
+to vanadium. Other simple M:S ratios do not give reasonable solutions. Vanadium is known for the
+ability to form a series of oxygen-containing cations (i. e. vanadyl VO2+) and exhibits the oxidation
+states listed in the task for M. Hence, M is vanadium and A is VOSO4×4H2O, vanadyl sulfate
+tetrahydrate (1.5 point for the metal, 1.5 point for the salt, 1 point for hydrate = 4 points in total).
+5.        Evident restrictions for the anolyte and
+                                                                         V0
+catholyte composition are as follows. First, V(0)                 0.0
+
+cannot be a redox pair component, since it is                     -0.5
+                                                                                                                VO+2 (-0.92)
+
+unstable at pH = 0. Second, a redox pair                          -1.0
+                                                         nEo, V
+
+
+
+
+components should not comproportionate in the                     -1.5
+
+solution. Stability of the redox pairs against                    -2.0                                     VO2+ (-1.92)
+                                                                                   2+
+                                                                                  V
+comproportionation         can    be     conveniently             -2.5            (-2.26)        V3+
+                                                                                             (-2.52)
+estimated from the Frost diagram (see the figure;                 -3.0
+                                                                         0    1      2         3       4           5
+the diagram is plotted using the standard                                          oxidation state
+
+
+oxidation potentials, the plotting is evident from the given coordinates): is the point corresponding
+to an intermediate oxidation state is below the line connecting the points for a higher and a lower
+oxidation state, the comproportionation is thermodynamically favorable. For example, compounds
+of VII and VIV comproportionate in aqueous solution to form a VIII compound.
+          From the diagram, it is evident that possible redox pairs are VII + VIII, VIII + VIV and
+VIV + VV. (The same can be concluded from calculation of ΔG° of the possible comproportionation
+reaction, ΔG° < 0 will mean the instability of the redox pair) (1 point for each pair, 3 points in
+total).
+
+
+                                                     - 26 -

@@ -1,0 +1,54 @@
+              The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+Problem 34. Cottonseed oil
+Notes:
+        If cottonseed oil is not available, you may use other plant oil (sunflower, olive, corn, soy bean etc).
+        It is important to use freshly prepare KOH solution for hydrolysis step.
+        Instead of “Alkali Blue 6B” indicator, you can use Phenolphthalein or Thymolphthalein, if they are
+         allowed in your countries.
+Q1.
+
+
+
+
+                                            KOH + HCl → KCl + H2O
+                    0.5000×V0 (HCl)
+Q2. CKOH (M) =
+                          25.0
+                                            0.5000×[V0 (HCl)−V(HCl)]
+Q3. Saponification value (mg/g) =                                      × 56.1
+                                               m1 (cottonseed oil)
+Q4. Let determine the mole ratio of ICl3 and I2:
+                                                 0.45
+                                       nICl3 233.29 1
+                                            =           ≈ .
+                                        nI2      0.50      1
+                                                253.84
+The product of the reaction between 1 mole of ICl3 and 1 mole of I2 is ICl:
+                                         ICl3 + I2 → 3ICl.
+So, X is ICl (iodine monochloride).
+Q5.
+
+
+
+                                               ICl + 2I− → Cl− + I3−
+                                          I3− + 2S2 O2−    −      2−
+                                                     3 → 3I + S4 O6
+
+
+                 0.1000×V0 (Na2 S2 O3 )
+Q6. C𝐗 (M) =            2×10.0
+                                      0.1000×[V0 (Na2 S2 O3 )−V(Na2 S2 O3 )]             100
+Q7. Iodine value (g/100 g) =                       (cottonseed
+                                                                             × 253.84 ×
+                                            2×m2                oil)                    10000
+Q8. a) Triglycerides of short chain fatty acids require more KOH for saponification per unit mass.
+Therefore, butter oil with the highest saponification value (210–232) contains the highest number of
+short-chain fatty acids.
+b) Triglycerides, which contain more unsaturated fatty acids, have higher iodine value. Therefore, it
+is fish oil (142–176). It has the lowest melting point and it easily spoils when heated.
+
+
+
+
+                                                          11

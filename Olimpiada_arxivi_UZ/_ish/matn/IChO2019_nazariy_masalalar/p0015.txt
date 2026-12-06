@@ -1,0 +1,46 @@
+                                                                                                     Candidate: AAA-1
+
+
+The difference between Emin and Eth is responsible for losses in the device.
+
+5.     Give the expression of the device power efficiency elec (fraction of the power used for water
+       splitting) as a function of Eth and Emin. Assuming an identical current value I, calculate the
+       water electrolysis power efficiency when a Pt cathode and a Fe2O3 anode are used. Give the most
+       efficient anode.
+
+elec =
+
+
+
+
+Power efficiency when a Pt and a Fe2O3 electrodes are used:
+
+
+
+
+elec =                   %
+
+Most efficient anode:
+                           If you could not calculate elec, the value elec = 75%
+                                   can be used in the rest of the problem.
+
+An alternative to water electrolysis is direct photocatalytic water-splitting. It uses a semiconductor that
+can be activated by absorbing light.
+     V vs SHE
+
+
+
+
+                                                                    Name of semiconductor
+                                                                   Potential of equivalent cathode
+
+                                                              : Minimal light energy to activate
+
+                                                                    Potential of equivalent anode
+
+
+Fig. 2 – Activation condition and equivalent electrode potentials of different semiconductors. Dashed
+ lines correspond to water oxidation and reduction potentials. SHE = Standard Hydrogen Electrode
+
+
+51st IChO – Theoretical Exam                                                                                      15

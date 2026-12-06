@@ -1,0 +1,43 @@
+IChO-2013                                                            Preparatory Problems
+
+
+1.     Any amino acid is encoded by a codon, a sequence of three nucleotide residues in
+mRNA. How many codons do exist, if only four main ribonucleotides are taken into
+consideration? Do all codons encode amino acids?
+
+2.     Is it possible to derive a unique ribonucleotide sequence for a protein with a known
+amino acid sequence?
+
+Amino acids are delivered to a functioning ribosome by a specific small RNA (referred to as
+transfer RNA, or tRNA). Each tRNA corresponds to a sole codon.
+
+3.     How many different tRNAs can deliver an individual amino acid to ribosome? Consider
+leucine and methionine.
+
+To be delivered to a ribosome, an amino acid should be covalently bound to its tRNA. This
+reaction requires energy provided by ATP hydrolysis and is catalyzed by aminoacyl-tRNA
+synthetase (aaRS), an enzyme specific for a particular amino acid. The side chain of the attached
+amino acid is not involved in covalent linkage with the tRNA.
+
+4.     Write down equation(s) of the reaction(s) catalyzed by aaRS during the process of amino
+acid binding to tRNA. Indicate groups of the tRNA and amino acid involved in the linkage
+formation.
+
+5.     Using the table of genetic code write down amino acid sequences for the oligopeptides:
+a) encoded by the hereunder mRNA
+b) encoded by the hereunder mRNA with the first and the last C replaced by U
+c) encoded by the hereunder mRNA with the first G replaced by C
+d) encoded by the hereunder mRNA with the last but one G replaced by U
+
+5'AUGGAUCACGCCAUCAAUGUUGUCGGUUGGAGUGUGGAUACGUUGGAUGAUGG
+AACUGAAGCU3'.
+
+6.     Write down the nucleotide sequence of mRNA encoding the peptide Met-Asp-Val-Asn-
+His-Pro-Glu-Tyr-Gly-Lys. Use A, U, G, and C for unambiguously decided positions, N1/N2 if
+any of two nucleotides is possible at a particular position, and N if any of four nucleotides is
+possible at a particular position (N1 and N2 can be any of A, U, G, and C).
+
+
+
+
+                                               37

@@ -1,0 +1,36 @@
+Theoretical          Code:                           Question      1a    1b    2       3    Total
+Problem 2            Examiner                        Mark          12     8    3       10     33
+  5.0 % of the
+                                                     Grade
+      total
+
+
+
+
+Problem 2. Dissociating Gas Cycle
+      Dininitrogen tetroxide forms an equilibrium mixture with nitrogen dioxide:
+                                 N2O4(g) ⇌ 2NO2(g)
+   1.00 mole of N2O4 was put into an empty vessel with a fixed volume of 24.44 dm 3.
+The equilibrium gas pressure at 298 K was found to be 1.190 bar. When heated to
+348 K, the gas pressure increased to its equilibrium value of 1.886 bar.
+1a. Calculate ∆G0 of the reaction at 298K, assuming the gases are ideal.
+1b. Calculate ∆H0 and ∆S0 of the reaction, assuming that they do not change
+significantly with temperature.
+1a.                                 N2O4       ⇌       2 NO2
+Initial molar number                  1                     0
+At equilibrium                      1-x                   2x
+ntotal,equi. = 1 - x + 2x = 1 + x (mol)
+Ptotal,equi = Pini(1 + x)
+(Pini - initial pressure; ntotal,equi. – total molar number of gases at equilibrium;
+Ptotal,equi - total pressure of gases at equilibrium; x – number of moles N2O4
+dissociated).
+
+
+
+
+1.174 = 1 + x
+
+
+                                                                                                    8
+        th
+The 46 IChO – Theoretical Examination. Official English Version

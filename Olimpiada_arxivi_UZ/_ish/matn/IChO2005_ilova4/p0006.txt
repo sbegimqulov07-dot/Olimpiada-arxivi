@@ -1,0 +1,57 @@
+Country:                                     Language:
+
+Risk statements
+R 11         Highly flammable.
+R 20         Harmful by inhalation.
+R 22         Harmful if swallowed.
+R 25         Toxic if swallowed.
+R 31         Contact with acids liberates toxic gas.
+R 32         Contact with acid liberates very toxic gas.
+R 34         Causes burns.
+R 35         Causes severe burns.
+R 36         Irritating to eyes.
+R 37         Irritating to respiratory system.
+R 38         Irritating to skin.
+R 40         Limited evidence of a carcinogenic effect
+R 41         Risk of serious damage to the eyes.
+R 43         May cause sensitization by skin contact.
+R 50         Very toxic to aquatic organisms.
+R 52         Harmful to aquatic organisms.
+R 53         May cause long-term adverse effects in the aquatic environment.
+
+Combination of risk statements
+R 20/21/22   Harmful by inhalation, in contact with skin, and if swallowed.
+R 36/37/38   Irritating to eyes, respiratory system and skin.
+
+
+Safety statements
+S7           Keep container tightly closed.
+S 13         Keep away from food, drink and animal foodstuffs.
+S 16         Keep away from sources of ignition - No smoking.
+S 22         Do not breathe dust.
+S 23         Do not breathe gas/fumes/vapour/spray (appropriate wording to be specified by the
+             manufacturer).
+S 23.2       Do not breathe vapor.
+S 24         Avoid contact with skin.
+S 26         In case of contact with eyes, rinse immediately with plenty of water and seek medical advice.
+S 28         After contact with skin, wash immediately with plenty of soap-suds.
+S 30         Never add water to this product.
+S 36         Wear suitable protective clothing.
+S 37         Wear suitable gloves.
+S39          Wear eye / face protection.
+S 41         In case of fire and/or explosion do not breathe fumes.
+S 45         In case of accident or if you feel unwell, seek medical advice immediately (show the label
+             where possible).
+S 60         This material and its container must be disposed of as hazardous waste.
+S 61         Avoid release to the environment. Refer to special instructions / Safety data sheets.
+
+Combination of safety statements
+S 24/25      Avoid contact with skin and eyes.
+S 36/37/39   Wear suitable protective clothing, gloves and eye/face protection.
+S 36/37      Wear suitable protective clothing and gloves.
+S 37/39      Wear suitable gloves and eye/face protection.
+
+
+
+
+                                                   6

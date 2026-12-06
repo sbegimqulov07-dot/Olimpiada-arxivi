@@ -1,0 +1,42 @@
+                              30th International Chemistry Olympiad Preparatory Problems
+      Since equilibrium will be established between the left and right hand side of each
+      reaction, and since we are starting from CO2 (g) and H2O, the resulting solution
+      will clearly be acidic.
+b).   NH3 is a basic gas:
+               NH3 (g)                             NH3 (aq)
+               NH3 (aq) + H2O                      NH4+ (aq) + OH– (aq)
+
+      so an acid-base reaction will be established, pulling the equilibria (2) and (3)
+      towards the right hand side. This will increase the tendency for atmospheric CO2
+      to dissolve.
+      Cl2 is an acidic gas:
+               Cl2 (g)                             Cl2 (aq)
+               Cl2 (aq) + H2O                      H+ (aq) + Cl– (aq) + HOCl (aq)
+               HOCl (aq)                           H+ (aq) + OCl– (aq)
+
+      The increase in [H+] engendered by these reactions will drive the equilibria (2)
+      and (3) back towards the left hand side. This will decrease the tendency for
+      atmospheric CO2 to dissolve.
+      Thus the tendency for CO2 to dissolve is:
+
+                                mixture ii) > mixture i) > mixture iii).
+
+c).   Acetate, CH3COO–, is the conjugate base of a weak acid:
+               CH3COO– (aq) + H2O                         CH3COOH (aq) + OH– (aq).
+
+      The sodium acetate solution is significantly alkaline, and will pull each of the
+      CO2 equilibria towards the right hand side.
+      The hydrochloric acid solution will drive the CO2 equilibria back towards the left
+      hand side.
+      Thus the tendency for CO2 to dissolve is:
+
+                                solution iii) > solution i) > solution ii).
+
+d).   The concentration of aqueous CO2 is given by Henry's law:
+      [CO2 (aq)] = KH P(CO2) = 3.39 × 10-2 mol L-1 atm-1 × 3.5 × 10-4 atm
+      = 1.187 × 10-5 mol L-1.
+      It will be helpful to convert Kb values to Ka, using Ka = Kw / Kb at 25 °C:
+      Ka(CO2 (aq)) = 4.46 × 10-7
+
+
+Melbourne, Australia, July 1998                                                      67

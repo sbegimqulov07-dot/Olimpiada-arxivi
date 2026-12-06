@@ -1,0 +1,52 @@
+                           Constants and useful formulas
+
+
+     f           p         n           µ                 m            k            M       G           T
+  femto         pico      nano        micro             milli        kilo        mega     giga       tera
+   10-15        10-12     10-9        10-6              10-3         103          106     109        1012
+
+
+
+Gas constant            R = 8.314 J K-1 mol-1                   Faraday constant        F = 96485 C mol-1
+Use as standard pressure:                  p = 1.013·105 Pa
+Use as standard temperature:               T = 25°C = 298.15 K
+Avogadro’s number NA = 6.022·1023 mol-1                         Planck constant         h = 6.626·10-34 J s
+Speed of light          c = 3.00·108 m s-1
+
+
+∆G = ∆H - T ∆S                   ∆G = - nEF
+                                                                        product of c( products )
+∆G0 = - RT·lnK                   ∆G = ∆G0 + RT·lnQ with Q =
+                                                                        product of c(reactands)
+∆H(T1) = ∆H0 + (T1 - 298.15 K)·Cp      (Cp = constant)
+
+                                                Ea
+                                            −
+Arrhenius equation               k = A ·e       R ⋅T
+
+
+
+Ideal gas law                    pV = nRT
+                                                RT     c
+Nernst equation                  E = E0 +          ⋅ ln ox
+                                                nF     c red
+
+Bragg’s law                      nλ = 2d·sinθ
+                                           P0
+Beer- Lambert Law                A = log      = ε·c·d
+                                           P
+     F
+p=                               F = ma
+     A
+                                                                              4 3
+V(cylinder) = πr2h               A(sphere) = 4πr 2              V(sphere) =     πr
+                                                                              3
+
+
+1J=1Nm                           1 N = 1 kg m s-2               1 Pa = 1 N m-2                   1 W = 1 J s-1
+1C=1As
+
+
+
+
+Final                                                                                                         3

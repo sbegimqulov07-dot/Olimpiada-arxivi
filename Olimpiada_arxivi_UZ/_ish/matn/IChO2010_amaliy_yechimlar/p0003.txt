@@ -1,0 +1,43 @@
+       42nd International Chemistry Olympiad
+                                                  NAME:
+              Tokyo, July 19-28, 2010
+                                                  STUDENT CODE:
+
+       1) The scientific committee will measure the percent yield after drying at 60 °C.
+       2) In most cases, the sample is pure and dissolved in CDCl3 completely.                         The
+         following calculation based on the percent yields obtained will be applied only if
+         no 1,4-DHP or byproducts is observed in the 1H NMR spectrum and the product is
+         completely soluble in CDCl3.
+
+
+
+
+         If 80.0 ≤ %yield <92.0, 0-24 points
+         If 92.0 ≤ %yield < 99.0, 24 points.
+         If 99.0 ≤ %yield < 102.0, 24-0 points.
+
+
+
+
+       3) If there are peaks of 1,4-DHP (ca δ 2.19 ppm) and the corresponding pyridine
+         product (ca δ 2.85 ppm) in the 1H NMR spectrum and the percent yield is 100% or
+         less, the actual percent yield is calculated by the following equation:
+
+
+
+         Sample mass (g)                           (Integral at δ 2.85 ppm) x 251.3
+                                x                                                                     x 100
+        Theoretical yield (g)       (integral at δ 2.19) x 253.3 + (integral at δ 2.85 ppm) x 251.3
+
+
+
+
+       4) If insoluble material remains after the addition of CDCl3 for 1H NMR measurement,
+         6 points will be subtracted.
+       5) If byproducts are detected evidently in the 1H NMR spectrum, 6 points will be
+         subtracted.
+
+
+
+
+Practical Problems Answer Booklet                                                                     3 / 12

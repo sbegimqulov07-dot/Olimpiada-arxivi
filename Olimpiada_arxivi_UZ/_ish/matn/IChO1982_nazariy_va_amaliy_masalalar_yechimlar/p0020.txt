@@ -1,0 +1,56 @@
+                       THE FOURTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Stockholm 1984, Sweden
+
+
+
+
+     Mix in an Erlenmeyer flask 50.0 cm3 of the buffer solution with 5.0 cm3 of the
+hydrochloric acid.
+     Hand in your answer sheet to the referee who will also measure the pH of your
+two solutions and note your results.
+     The pKa values for phosphoric acid are:
+      pKa1 = 1.75,      pKa2 = 6.73,        pKa3 = 11.50
+
+
+
+
+SOLUTION
+The buffer solution must contain
+                                     -3
+H2PO-4 (concentration a mol dm ) and
+                                     -3
+HPO2-
+   4 (concentration b mol dm ).
+
+The concentrations should satisfy the condition
+b 10−6.73
+ =
+a 10−7.20
+After addition of HCl the condition will be
+50.0 b - 0.50 10-6.73
+             =
+50.0 a + 0.50 10-6.80
+From these equations,
+a = 0.0122     b = 0.0361
+                                                                    -3
+Total concentration of the phosphate system = 0.0483 mol dm
+                              +                  -3                      -3
+Total concentration of Na = (a + 2 b) mol dm = 0.0844 mol dm
+If the concentration of both phosphoric acid and sodium hydroxide solution are 0.500
+        -3                3
+mol dm , then 100.0 cm buffer solution will require:
+                                  0.0483 × 0.1000
+volume of H3PO4 solution =                    3
+                                                  = 9.7 cm3
+                                     0.500 dm
+                                  0.0844 × 0.1000
+volume of NaOH solution =                     3
+                                                  = 16.9 cm3
+                                     0.500 dm
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,     261
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

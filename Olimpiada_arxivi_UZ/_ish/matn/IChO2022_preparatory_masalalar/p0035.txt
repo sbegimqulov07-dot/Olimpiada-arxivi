@@ -1,0 +1,29 @@
+Problem 13. Allenes
+     Allenes (1) are powerful chemicals in organic synthesis because they can undergo a number of
+important transformations such as electrophilic addition, nucleophilic addition, radical addition,
+carbometalation, and nucleometalation. Additionally, allene moieties occur in many natural products
+and pharmaceuticals.
+
+
+
+
+     When appropriately substituted, allenes are chiral compounds having an axis of chirality owing
+to the two perpendicular C=C bonds. Chirality of allenes can be described by stereodescriptors (Ra)
+and (Sa) as shown below. When there are several kinds of substituents on the allene, the definition
+obeys the Cahn-Ingold-Prelog priority rule (a > b, c > d).
+
+
+
+
+13-1 The reaction of propargyl electrophiles with organic metal reagents is one of classical methods
+for the synthesis of allenes. The propargyl electrophiles are derived from propargyl alcohols which
+can be readily prepared from terminal alkyne and aldehydes or ketones. Chiral allenes can be prepared
+from chiral propargyl alcohols. For example, asymmetric alkynylation of isovaleraldehyde 3 with
+terminal alkyne 4 under the catalysis of (−)-N-methylephedrine/Zn(OTf)2 forms an optical pure
+propargyl alcohol 5. This alcohol is converted to the mesylate and subsequently converted to (+)-2
+without loss of enantiomeric excess.
+
+
+
+
+   54th IChO – Preparatory Problems                                                            34

@@ -1,0 +1,47 @@
+Problem 2
+                                   As there is no fish without bones, there are no materials without defects
+        The structures of real materials generally are not regular crystals as there are always
+different defects inside. These defects are formed in equilibrium, during material fabrication
+or use. The simplest defect is vacancy – absence of atoms in crystalline lattice.
+        Metal А is largely used in industry, it has body-centered cubic
+(bcc) lattice (see figure). If each 32th elementary cell has one vacancy,
+this metal have the following parameters: a0 = 2.87 Å, ρ = 7.73 g∙sm–3.
+1.      a)        How many atoms has one elementary bcc cell?
+b)      Determine the metal А by calculation of its molecular mass to one place decimals.
+        There are several characteristics of vacancies (v): concentration cv, formation Gibbs
+energy DfGv0, diffusion coefficient D (sm2∙sec–1) and diffusion energy ED. Diffusion energy
+ED is the sum of vacancy formation energy DfUv0 and migration activation energy EA:
+
+                    æ D f G 0v ö                 æ E ö           æ D U 0 + EA ö
+            cv = expç -        ÷,     D = D0 expç - D ÷ = D0 expç - f v       ÷.
+                    ç   RT     ÷                 è RT   ø        ç      RT    ÷
+                    è          ø                                 è            ø
+        Assume that vacancy formation enthalpy equals to formation energy.
+
+  -60       lnD
+                                                           2.   The change in which values should be
+  -70
+  -80                                                      neglected to be certain that DH » DU:
+  -90
+ -100
+                                                           a) temperature,     b) pressure,     c) volume,
+ -110
+ -120
+                                                           d) entropy?
+ -130                                                      3.   Using the plot, determine D0 and
+ -140
+ -150                                            1000/T    vacancy diffusion energy ED.
+ -160
+        2         2.5   3    3.5    4      4.5       5     4.   Neglecting vacancy formation entropy
+and taking into account that DfU0v = 3EA, determine the vacancy concentration at 800K.
+5.      Is it possible that material with the defects concentration, pointed in question 1, is
+formed in equilibrium at 800K?
+        Diffusion coefficient is related to the vacancy jump frequency ν and jump distance d
+by the equation: D0 = νkd2 / 6, where k - the number of equivalent jumps (i.e. the number of
+nearest neighboring atoms).
+6.      Calculate jump frequency ν for a metal with bcc cell if D0 = 0.01 sm2∙sec–1.
+7.      Vacancy formation energy is directly proportional to the number of neighbors (k).
+Calculate DfU0v on two surfaces, which are formed by cutting the metal by planes (200) and (110).
+
+
+                                                     -2-

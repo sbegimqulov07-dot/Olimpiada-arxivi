@@ -1,0 +1,43 @@
+                                                  Preparatory Problems IChO 2012
+
+log (kcat/Km)   A                                                        B
+
+
+
+
+                                                        log (kcat/Km)
+                      5     6     7     8     9    10                        5   6   7    8   9   10
+                                  pH                                                 pH
+
+a) Which curve in the Figure above corresponds to the reaction with pyruvate and NADH?
+           Which curve corresponds to the reaction with lactate and NAD+?
+
+
+                As shown in Scheme 1, the side chains of Arg-109 and His-195 are very close to the
+carbonyl group of pyruvate.
+b) What type of weak intermolecular interactions exists between Arg-109 and the carbonyl group
+           of pyruvate, and between His-195 and the carbonyl group of pyruvate? What is the electronic
+           basis of this interaction?
+
+
+                The side chain of Ile-250 lies directly below the plane of the dihydronicotinamide ring of
+NADH (Scheme 1).
+c) What type of intermolecular interaction would the side chain of Ile-250 make with NADH?
+
+
+                The function of Arg-109 in catalysis by LDH was investigated by site-directed
+mutagenesis. Arg-109 was changed to glutamine, and the catalytic activity of the mutant enzyme
+was studied. The results were:
+                     The rate of the (pyruvate + NADH) reaction catalyzed by the mutant enzyme was 1400-
+                      fold less than the reaction catalyzed by the wild-type enzyme.
+                     The ability of the mutant enzyme to bind pyruvate in the active site was also reduced,
+                      but by only about 15-fold compared to the wild-type enzyme.
+                     The rate of the reaction of sulfite with NAD+ was unaffected by the mutation.
+d) Given the observations above, what is the function of Arg-109 in catalysis by LDH?
+
+
+                    The side chain of Asp-168 is thought to interact non-covalently with the side chain of
+His-195 (see Scheme 1). Two hypotheses were proposed for the function of Asp-168 in catalysis
+by LDH:
+
+                                                                        32

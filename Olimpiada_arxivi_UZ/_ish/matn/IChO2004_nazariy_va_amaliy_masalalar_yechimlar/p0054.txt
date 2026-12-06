@@ -1,0 +1,77 @@
+     P2              3
+                                  Grading scheme for mentors only
+                                                                                                                                               P2                    3
+
+
+
+2.2 Complexometric Titration                                                                                                                             (35.0 points)
+
+
+             (C1 − ( MV 1 ⋅ PS / 100) − (( MV 1 ⋅ PS / 100) ⋅ 0.005)                                                         11.60 mL
+P = 35 ⋅ 1 −                                                                                                  (master value; determined for 100.0 mL)
+          (( MV 1 ⋅ PS / 100) ⋅ 0.03) − (( MV 1 ⋅ PS / 100) ⋅ 0.005)                            35      ~11.54 mL (0.5 %)          ~11.66 mL (0.5 %)
+
+                                                                                                    30
+
+
+
+
+                                                                                 points (max. 35)
+P          = points                                                                                 25
+
+C1         = experimental consumption (mL)                                                          20
+
+MV1        = actual master value                                                                    15
+
+PS         = mL of superconductor solution handed                                                   10
+
+                 out (100.0, 99.00, 98.00, 97.00 mL)                                                5
+
+                                                                                                                                         ~11.95 mL (3 %)
+if P       ≥ 35 use the maximum points of 35                                                        0       ~11.25 mL (3 %)
+                                                                                                     11,2   11,3   11,4   11,5   11,6   11,7        11,8    11,9   12,0
+if P       ≤ 0 use zero points                                                                           Consumption of 0.1000 mol L Na2EDTA
+                                                                                                                                                    -1
+
+
+
+
+2.3 Iodometric Titration                                                                                                                                 (35.0 points)
+
+
+
+             ( C 2 − ( MV 2 ⋅ PS / 100 ) − (( MV 2 ⋅ PS / 100 ) ⋅ 0.0075 )                                                    10.50 mL
+P = 35 ⋅ 1 −                                                                                                   (master value; determined for 100.0 mL)
+          (( MV 2 ⋅ PS / 100 ) ⋅ 0.04 ) − (( MV 2 ⋅ PS / 100 ) ⋅ 0.0075 )                       35      ~10.42 mL (0.75 %)          ~10.58 mL (0.75 %)
+
+                                                                                                    30
+P          = points
+                                                                                 points (max. 35)
+
+
+
+
+                                                                                                    25
+C2         = experimental consumption (mL)
+                                                                                                    20
+MV2        = actual master value
+                                                                                                    15
+PS         = mL of superconductor solution handed
+                                                                                                    10
+              out (100.0, 99.00, 98.00, 97.00 mL)
+                                                                                                     5
+if P       ≥ 35 use the maximum points of 35                                                                                              ~10.92 mL (4 %)
+                                                                                                     0      ~10.08 mL (4 %)
+                                                                                                     10,0 10,1 10,2 10,3 10,4 10,5 10,6 10,7 10,8 10,9 11,0
+if P       ≤ 0 use zero points                                                                                                                 -1
+                                                                                                     Consumption of 0.01000 mol L Na-thiosulfate
+
+
+
+
+Accuracy of points for 2.2 and 2.3: rounding value is one digit after the decimal point.
+
+
+
+
+                                                                                                                                                             Mentor 2

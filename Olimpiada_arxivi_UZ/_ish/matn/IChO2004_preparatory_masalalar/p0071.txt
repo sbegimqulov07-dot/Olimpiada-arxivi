@@ -1,0 +1,64 @@
+                                                            O
+                                                       H             H
+
+
+             ...          O            ...     Zn          ...       O       ... showing a hydrogen bond
+
+
+                                              OH                     H
+
+                                                   -                     +
+             ...          O            ...     Zn          ...       O       ... showing the formation of “zinc hydroxide” and
+
+                                                                                  OH-groups on the catalyst surface.
+
+7.4
+
+      H 3C         CH 2       CH             CH2       D     D                      H3C     CH2       CH            CH2         D       D
+                                                                                                      .             .           .       .
+                              catalyst
+
+
+
+
+                                                                                      H3C       CH         CH           CH2 D       D                    H3C   CH        CH   CH2 D
+
+                                                                                                .          .                        .       -D
+                                                                                                                                            - catalyst               1
+         H3C          CH2          CH          CH2 D             D
+                                                                             -H
+                                   .                             .
+
+
+
+                                                                                          H3C       CH2        CH         CHD       D
+                                                                                                                                                         H3C   CH2       CH   CHD
+                                                                                                               .          .         .       -D
+                                                                                                                                                                     2
+                                                                                                                                            - catalyst
+
+
+
+7.5          Knowing the derivation of the Langmuir isotherm from the law of mass action you can
+             obtain:
+                                                      K i ⋅ pi
+                                            θ(i) =
+                                                   1+     Kj ⋅ pj                                         ∑j
+
+
+
+
+Solution problem 8: Kinetics of an Enzymatic Reaction
+
+8.1          x = 1, y = -1, z = 1
+              dc(E )
+8.2.                 = -k1c(S)c(E) + k-1c(ES) + k2c(ES)
+               dt
+8.3          The reciprocal rate is plotted as a function of the reciprocal substrate concentration:
+
+              1    KM        1        1
+                =         ⋅     +
+              r k 2cT (E ) c(S ) k 2 cT (E )
+
+
+68

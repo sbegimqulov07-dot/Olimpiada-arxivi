@@ -1,0 +1,45 @@
+                                                      Preparatory Problems, Theoretical
+
+f) Estimate the frequencies and wavelengths of the lowest electronic transition for 1,3-
+     butadiene and 1,3,5-hexatriene.
+
+
+
+Problem 23           Radioactive decay
+Although twenty three isotopes of phosphorus are known (all the possible isotopes from 24P
+up to 46P), only 31P, with spin 1/2, is stable and is therefore present at 100% abundance. The
+half-integer spin and high abundance of 31P make it useful for nuclear magnetic resonance
+(NMR) spectroscopic studies of biomolecules, particularly DNA. Two radioactive isotopes of
+phosphorus have half-lives that make them useful for scientific experiments. 32P has a half-
+life of 14.3 days and 33P has a half-life of 25.3 days. Both radioisotopes of phosphorous, 32P
+and 33P, are beta emitters and they decay as shown in the following nuclear reactions;
+
+                                         
+
+
+Isotope           isotopic masses (amu)
+32
+ P                31.97390727
+33
+ P                32.9717255
+32
+ S                31.97207100
+33
+ S                32.97145876
+
+a) Calculate the energy of  particles emitted in the decay reactions of 32P and 33P.
+b) To shield beta radiation usually lead is used. However, secondary emission of X-rays
+     takes place via a process known as Bremsstrahlung in the case of high energy -
+     emission, Therefore shielding must be accomplished with low density materials, e.g.
+     Plexiglas, Lucite, plastic, wood, or water. During shielding of -emission from 32P, X-
+     ray photons of  = 0.1175 nm are produced. Calculate the energy of X-ray photons in eV.
+
+c) Find the mass of 32P which has activity of 0.10 Ci (1 Ci = 3.7×1010 disintegration/s).
+d) A sample containing both radioisotopes 32P and 33P has an initial activity of 9136.2 Ci. If
+     the activity decreases to 4569.7 Ci after 14.3 days, calculate the 32P/33P ratio initially
+     present in the sample.
+
+
+
+
+                                              34

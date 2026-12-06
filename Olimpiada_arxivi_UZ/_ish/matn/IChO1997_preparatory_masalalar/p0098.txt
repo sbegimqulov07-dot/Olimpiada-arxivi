@@ -1,0 +1,45 @@
+                        29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 27
+  a)   Silica, SiO2, is a covalent lattice compound in which each Si is surrounded by a
+            tetrahedron of O and each O bridges between two Si atoms. To melt this lattice requires
+            rupture of very strong chemical bonds and hence the compound has a very high melting
+            point. Phosphorus pentoxide is actually P4O10 in the solid state. The P is surrounded by
+            a tetrahedron of O, three of which are bonding to other P’s and the fourth, a P=O is
+            terminal.     The solid consists of a lattice of these molecules, with relatively weak
+            secondary bonding forces holding the lattice together. Hence the relatively low melting
+            point compared to SiO2. Sulfur trioxide is also a simple molecular compound and in the
+            solid the intermolecular forces are weak. It is monomeric and of substantially lower
+            molecular weight than P4O10, hence its lower melting point.
+     b)
+            SiO2 + 2 H2O → H4SiO4                 [1]
+
+
+            P4O10 + 6 H2O → 4 H3PO4               [2]
+
+            SO3 + H2O → H2SO4                     [3]
+
+
+            SiO2 + 2K2O → K4SiO4                  [4]
+
+            P4O10 + 6 K2O → 4 K3PO4               [5]
+
+
+            SO3 + K2O → K2SO4                     [6]
+
+
+     Energetics:
+            [1] is an endothermic reaction. A large amount of energy is required to break strong
+            Si-O-Si bonds; the resulting acid is weak due to the low electronegativity of Si and hence
+            not much H+ solvation energy is available to compensate (the hydration of a proton in
+            water liberates a large amount of energy). The higher electronegativities of P(V) and
+            S(VI) result in strong acids in [2] and [3]; the ionization of H+ is essentially complete,
+            liberating a huge amount of hydration energy. In [4], [5] and [6], the oxide ion is a
+            powerful base, which has no difficulty in attacking the electron deficient Si, P or S to
+            produce additional strong X-O- bonds. The formation of highly charged ions in these
+            reactions also gives rise to very large, favourable electrostatic attraction energies, known
+            as lattice energies in the solid compounds.
+
+
+
+76                                                                      July 1997, Montréal Canada

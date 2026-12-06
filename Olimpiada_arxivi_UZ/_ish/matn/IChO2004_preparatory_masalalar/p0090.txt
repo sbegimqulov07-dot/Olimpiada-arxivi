@@ -1,0 +1,58 @@
+         The lone pair of nitrogen in pyridine is not involved in the aromatic π-system;
+         protonation is easier than in pyrrole. Nitrogen, however, is sp2-hybridized and therefore
+         less electronegative and more difficult to protonate than in a normal amine in which
+         nitrogen is sp3-hybridized.
+                                                                  H
+                                        N         + H+
+                                                                  N
+                                   Et        Et                        Et
+                                            Et           Et
+                                                                      Et          pKb = 3.1
+         Triethyl amine is the most basic compound in this series. The higher the p-character of
+         the lone pair, the easier is protonation.
+
+22.5 – 22.7 As a hydrocarbon, cyclopentadiene is unusually acidic (pKa = 16). The
+      increased acidity is due to the stability of the cyclopentadienide anion containing 6 π-
+      electrons and in which the delocalization is extended over all 5 carbon atoms in
+      complete cyclically conjugated system. Hence, the anion is aromatic. Just as in
+      benzene, the anion is symmetric (D5h-symmetry), all C-C and all C-H bonds are the
+      same. Therefore, the 1H nmr spectrum only shows one signal.
+
+          H   H
+                          NaOEt
+
+                          - EtOH
+         pKa = 16                                                         A
+
+22.8 & 22.9 The first step in this synthesis is the nucleophilic addition of the Grignard
+     reagent to the carbonyl group. Benzhydrol (B) , an alcohol, forms. According to the
+     elemental composition of C, C is the oxidation product of B, the ketone. This oxidation
+     can be carried out with KMnO4 or K2Cr2O7, as there are no other oxidizable functional
+     groups in the molecule. The cyclopentadienide anion is a potent nucleophile that adds
+     to the carbonyl group. After the elimination of water (E1cB mechanism) it forms the
+     corresponding fulvene derivative X.
+
+          O                                              HO H                                    O
+
+              H                                                                 KMnO4
+                      +   PhMgBr
+                                                                                oxidation
+                                                              B                                  C
+
+
+C +                                                       (C18H14)
+
+
+                                                              X
+
+  via:
+                  O                                      O                                  HO
+                                                                      H
+                                                                              E1cB
+                                                                                                             X
+                                                                                                     - OH-
+
+
+
+
+                                                                                                        87

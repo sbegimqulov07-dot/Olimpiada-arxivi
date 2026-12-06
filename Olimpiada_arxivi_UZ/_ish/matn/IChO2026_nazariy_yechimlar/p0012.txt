@@ -1,0 +1,40 @@
+                                                                                       Q2-4
+Theory
+
+
+
+                                                                                                   English (Official)
+
+During the BZ reaction, the concentrations of HBrO2 and Br− oscillate strictly in relation to each other,
+and this is sketched in the phase portrait of [HBrO2 ] vs [Br− ]:
+
+
+
+
+Here [Br− ]max is the maximum concentration and [Br− ]critical is the critical concentration of Br− at which
+there is a switch over in processes from A to B or from B to A. To switch Process A to Process B, the
+reaction rate of the elementary step (4) must exceed that of the elementary step (1) and vice versa.
+
+     2.3      Calculate [Br− ]critical .                                                                      4.0 pt
+              SOLUTION:
+              During the switching process the following equality is observed:
+
+              𝑘1 [HBrO2 ][BrO−
+                             3
+                               ][H+ ] = 𝑘4 [HBrO2 ][Br− ][H+ ] (eq.3.1)
+                              𝑘
+              [Br− ]𝑐𝑟𝑖𝑡𝑖𝑐𝑎𝑙 = 𝑘1 [BrO−
+                                      3
+                                        ] (eq.3.2)
+                                  4
+                                      4
+              [Br− ]𝑐𝑟𝑖𝑡𝑖𝑐𝑎𝑙 = 1.0×109 ⋅ 0.06 = 3.0 × 10−7 M
+                               2.0×10
+              [Br− ]𝑐𝑟𝑖𝑡𝑖𝑐𝑎𝑙 = 3.0 × 10−7 M
+
+              For fully correct equation 3.1: 1 point.
+              For fully correct equation 3.2: 2 points.
+              For calculated [Br− ]critical value: 1 point.
+              For correct calculation without formula derivation: full marks.
+
+If you could not calculate [Br− ]critical , use [Br− ]critical = 1 × 10−7 M for the following calculations.

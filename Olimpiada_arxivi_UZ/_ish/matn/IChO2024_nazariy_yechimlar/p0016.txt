@@ -1,0 +1,71 @@
+                                                                                   Q2-1
+Theory
+
+
+
+                                                                                             English (Official)
+
+Problem 2 Electronic nose
+
+Resistive gas sensors, especially those using semiconducting metal oxides (SMOX), are becoming increas-
+ingly popular. They can detect tiny amounts of impurities, are small and stable, and are easy to make
+and use. These features make SMOX sensors stand out among the many types of gas sensors that work
+on different physical and chemical principles.
+
+
+The mixed oxide X that has the normal spinel crystal structure, A2+ B3+ 2 O2− 4 , is an example of one of
+these SMOX materials. X can be obtained by decomposition of the crystalline hydrated metal oxalate
+                                                       ∘
+ZC2 O4 ⋅ kH2 O of metal Z on air. When heated to 140 C, the crystalline hydrate loses 19.7% of its mass.
+                                                                                  ∘            3
+Further heating in air leads to the formation of 2.407 g of black colored X at 500 C and 3.8 dm of carbon
+dioxide at 101325 Pa.
+
+
+     2.1     Determine the formula of X and the value of k in ZC2 O4 ⋅ kH2 O.                        4 pt
+             SOLUTION:
+                                                         ∘
+             The mass loss under heating to 140 C is the loss of H2 O.
+             Calculation the number of moles of CO2 released:
+             𝘱𝘝
+             𝘙𝘛 =
+                   𝟣𝟢𝟣𝟥𝟤𝟧⋅𝟥.𝟪⋅𝟣𝟢−𝟥
+                      𝟪.𝟥𝟣𝟦⋅𝟩𝟩𝟥    = 𝟢.𝟢𝟨𝟢 mol
+             The general equation for the decomposition:
+             3 ZC2 O4 + 2 O2 −−→ Z3 O4 + 6 CO2 ↑
+                                    2.407 g
+             Then M(Z3 O4 ) = 0.010     mol = 240.7 g ⋅ mol .
+                                                           −1
+
+             M(Z) = (240.7−64)
+                           3       g ⋅ mol−1 = 58.9 g ⋅ mol−1 .
+                                                                              2+           3+
+             Consequently, the semiconducting oxide X is Co3 O4 , An+ −Co , Bm+ −Co .
+                                                                         𝟣𝟪𝘬 g/mol
+             Let's determine the composition of crystalline hydrate: (𝟣𝟦𝟨.𝟫+𝟣𝟪𝘬) g/mol = 𝟢.𝟣𝟫𝟩.
+             We obtain that k−2.
+                             −
+
+
+
+                                                                                                             2+
+In the spinel structures oxygen atoms form a face centered cubic (FCC) lattice. In normal spinels the A
+                                                 3+
+cations occupy part of the tetrahedral, and the B cations occupy part of the octahedral lattice sites.
+
+
+     2.2     Calculate the percentage of the tetrahedral sites that is occupied in the case of       2 pt
+             a normal spinel A2+ B3+ 2 O2− 4 .
+             SOLUTION:
+             Number of tetrahedral voids per FCC unit cell is 𝟤 ⋅ 𝟦 = 𝟪.
+             According to the formula AB2 O4 there is 1 A cation per FCC unit cell.
+             Thus ( 𝟪𝟣 ) ⋅ 𝟣𝟢𝟢% = 𝟣𝟤.𝟧%.
+
+
+
+
+In addition to the normal spinels, the MM′ 2 O4 general formula also describes the inverse and the mixed
+spinel structures. Here M are the tetrahedrally coordinated, M′ the octahedrally coordinated cations, but
+contrary to normal spinels, particular cations are not restricted to a single lattice site. A characteristic of
+                                                                                              0  5    10
+the inverse spinel structures is that the electron configuration of the M′ site cations is d , d or d .

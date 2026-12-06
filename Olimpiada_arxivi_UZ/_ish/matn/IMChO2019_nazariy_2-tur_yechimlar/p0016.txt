@@ -1,0 +1,41 @@
+53rd International Mendeleev Olympiad, 2019                                                          Saint Petersburg
+2nd theoretical tour                                                                                        Solutions
+Therefore, the unknown element X in the composition of the tetrahedrite is antimony. The emitted
+gas B in the reaction with zinc in nitric acid is SbH3 stibine, and since the oxidation state of
+antimony in A is more than in SbH3, the precipitate is insoluble antimony oxide (V) – Sb2O5, which
+exists as hydrated form in solution.
+      Thus, the mineral tetrahedrite has the formula Cu12Sb4S13, the reaction of its dissolution in
+nitric acid:
+               Cu12Sb4S13 + 122HNO3 = 2Sb2O5 + 12CuSO4 + 122NO2 + H2SO4 + 60H2O
+           or Cu12Sb4S13 + 122HNO3 = 2Sb2O5·H2O + 12CuSO4 + 122NO2 + H2SO4 + 58H2O
+      Marsh test:
+          Sb2O5 + 8Zn +16 HCl = 2SbH3 + 8ZnCl2 + 5H2O                                     2SbH3 = 2Sb + 3H2
+(1 point for each compound and reactions, 5 points in total)
+2.    The number of formula units of a tetrahedrite is easy to determine by calculating the number
+of copper atoms in single unit cell:
+      on the edges: 24·1/4 = 6
+      on the faces: 24·1/2 = 12
+      inside the unit cell: 6·1 = 6
+      24 atoms in single unit cell. Hence the number of formula units is 2 (2 points for formula
+units).
+      Calculate the number of sulfur atoms in a single unit cell. It is known that there are two types
+of sulfur atoms: located at the vertices and inside the unit cell. Then, in a single cell: 8·1/8 = 1 atom
+at the vertices, and since the number of formula units is 2, there are 13 ∙ 2 – 1 = 25 atoms inside the
+cell. (2 points for number of sulfur atoms, 4 points in total)
+3.    Theoretical density is the mass of the unit cell per volume of the unit cell (2 points for
+density):
+                               2 ∙ (12 ∙ 63.55 + 4 ∙ 121.76 + 13 ∙ 32.07)
+                                          NA ∙ 10.333 ∙ (10−8)3
+                                                                          = 5.023 g/cm3
+4.    To calculate the value of band gap, it is necessary to calculate the values of specific electrical
+conductivity at two temperatures from the available data. First, we calculate the electrical resistivity
+from the formula of figure of merit.
+      ρ is 3.2·10–5 Оhm·m at the 300K
+      ρ is 2·10–5 Оhm·m at the 600K
+      Specific electrical resistivity is the reciprocal of specific resistance:
+      σ is 31250 (Оhm·m)–1 at the 300K
+      σ is 50000 (Оhm·m)–1 at the 600K
+      Taking advantage of the Arrhenius equation and solving the system of equations, we obtain
+the value of Eg.
+
+                                                       - 16 -

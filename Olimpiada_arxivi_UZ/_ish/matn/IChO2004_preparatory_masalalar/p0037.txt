@@ -1,0 +1,54 @@
+A lot of stereo- and regiochemical issues are associated with both these reactions, especially
+when the carbonyl compound is not symmetrical. Have a look, for example, at the following
+regioselective alkylation of 2-methyl-cyclohexanone (only mono-alkylation shall be
+considered):
+               O
+                    CH3         NaOEt/EtOH                          + Et-Br
+                                                   A                                    B
+                               room temperature
+
+
+               O
+                    CH3              LDA                            + Et-Br
+                                                   A'                               B'
+                                     - 78 °C
+
+LDA: lithium diisopropyl amide, Pr2NLi, a strong non-nucleophilic base
+24.1 Write down the structures of A, A’, B and B’ (ignore stereochemistry here) and
+     explain the different results of the two reactions with regard to the reaction
+     conditions.
+24.2 Why can butyllithium (BuLi) not be used for deprotonation?
+
+The direct alkylation of enolates is often not very efficient for a preparative synthesis due to
+problems with further di- or tri-alkylation. Hence, enamines are sometimes used as an
+alternative.
+
+               O                                                          O
+                                       N                    1.) +
+                    CH3                H
+                                                   C                                D
+                                 p-TsOH (cat.)              2.) AcOH, NaOAc
+
+
+24.3 Write down the mechanism of the formation of enamine C. What about
+     regiochemistry here?
+24.4 Explain with appropriate resonance structures why enamines react with
+     electrophiles.
+24.5 Write down the structure of the reaction product D (ignore stereochemistry here).
+
+Consider the following reaction sequence for the synthesis of a coumarin derivative
+(nowadays solid phase bound acids such as Nafion H or Amberlyst are used as acid
+catalysts).
+                      OH             O     OMe
+                                                  acid catalyst
+                           +
+                                 O                                      E     C10H8O2
+                                                   - MeOH
+                                     CH3           - H2O
+
+24.6 Write down the structure of E and explain its formation.
+
+
+
+
+                                                                                             35

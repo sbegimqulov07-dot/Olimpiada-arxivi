@@ -1,0 +1,55 @@
+24. Neurotransmitters
+Information is transmitted between neurons using neurotransmitters, chemicals that
+carry messages from one nerve cell across space to the next nerve. Catecholamines are
+neurotransmitters released by neurons and the adrenal gland. Dopamine, for example,
+induces feelings of pleasure, satisfaction and motivation.
+                                       HO                     NH2
+
+                                       HO
+                                               Dopamine
+
+Other examples of catecholamines include epinephrine (D) and norepinephrine, derived
+from the amino acid phenylalanine. The following scheme shows a synthetic route to
+epinephrine (D), starting from catechol. D is stable under acid/alkaline hydrolysis
+conditions.
+                                                                        CH3
+                        ClCH2COCl                                   N
+        HO                                                          H
+                           AlCl3
+                                               A                                  B        NaBH4
+
+        HO
+         catechol
+
+                 H2
+                                                          CH3
+        C      Pd (cat.)
+                                D          +
+
+                             epinephrine
+
+24.1.   Draw the structures of compounds A–D.
+The synthetic route above leads to a racemic epinephrine. However, our body produces it
+as a single enantiomer of (R)-configuration. Using chiral resolution, it is possible to isolate
+one enantiomer from a racemic mixture.
+                                                   OH
+                                 1. HOOC
+                                                     COOH
+                                                OH
+                                             -tartaric acid
+                    D                                                         (R)-D
+                                       L-(+)
+
+                                  2.           NH3
+                 racemic                                                enantiomerically pure
+               epinephrine                                                  epinephrine
+
+24.2.   Explain how the chiral resolution works and draw the structure of (R)-D.
+Another group of neurotransmitters is derived from lipids. Anandamide is a fatty acid-
+based neurotransmitter, first isolated and identified by William A. Devane in 1992. It is
+present in the brain and binds to cannabinoid receptors. The name anandamide is derived
+from the Sanskrit word ananda, which means joy, bliss, delight. It is responsible for
+calmness and dream states.
+
+
+56th IChO Preparatory Problems                                                                     110

@@ -1,0 +1,59 @@
+Name:                                                                                   Code:
+                                Cl3CCOCl + Zn
+
+                                          Et2O, 25 oC
+
+
+
+           Na, liquid NH3                S                    Zn, CH3COOH                   m-CPBA
+             -78 C  o       A                           B                           C                       D
+                                                                     70 oC                  CH2Cl2, 25 oC
+
+
+
+The reaction of C with one equivalent m-chloroperbenzoic acid (m-CPBA) in methylene chloride
+gives D as a major product. The C-13 NMR spectrum of D exhibits also three signals in the sp2
+region at 177.0, 125.8, 124.0 ppm.
+
+Draw the structures of A, B, C, D, and the intermediate S.
+
+  A                                      S                                      B
+                                                   Cl                                        O
+                                                        C C O
+                                (2 pt)             Cl           (2 pt)                        Cl
+                                                                                        Cl                       (2 pt)
+
+
+
+
+  C                                                              D
+                                                                                 O
+                        O                                                               O
+                                                                                                            (2 pt)
+                                         (2 pt)
+
+
+
+
+Reduction of D with LiAlH4 yields E, which reacts with excess acetyl chloride in pyridine to give F.
+Draw the structures (use one enantiomer) of E and F using dashed-wedged line notation. Assign
+the configurations (R or S) at the asymmetric carbon atoms in E.
+The compound F (use the drawn enantiomer) is reacted with bromine to give the stereoisomers
+G1and G2. Draw the structures of G1and G2 using dashed-wedged line notation.
+A mixture of G1and G2is reacted with two equivalents of 1,8-diazabicyclo[5.4.0]undec-7-ene (DBU),
+which is a strong amine base, to afford H. Draw the structure of H using dashed-wedged line
+notation.
+
+        LiAlH4, Et2O              CH3COCl                      Br2                      DBU (2 eq)
+   D           o            E                o
+                                  Pyridine, 25 C
+                                                        F                    G1 + G2                        H
+            25 C                                            CH2Cl2, 0 oC                Benzene, reflux
+
+                N
+   DBU =
+                    N
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                                             27

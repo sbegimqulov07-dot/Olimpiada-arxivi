@@ -1,0 +1,33 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                     Problems & Solutions
+
+
+
+this case, the length of the box can be approximated as L=1.40×nC (in Å), where nC is the
+number of carbon atoms in the conjugated segment.
+Use this information to answer the questions 5.2–5.6.
+
+
+
+
+Figure 2. Schematic representation of the conjugated line segment made up carbon atoms of β-
+carotene in a one-dimensional box of length L.
+
+5.2. Calculate the energies (in J) of the lowest two energy levels
+5.3. Draw the wavefunctions of the lowest two energy levels with proper labelling the x-axis.
+5.4. Sketch the energy level diagram up to n = 4 showing the relative spacing.
+5.5. What is the total π-energy (in J) of the molecule?
+5.6. Calculate the wavelength (in nm) at which the transition between the highest occupied
+and lowest unoccupied energy levels occurs.
+Use the particle in a two-dimensional box model to answer questions 5.7–5.8.
+
+
+
+
+Figure 3. Schematic representation of the conjugated carbon atoms of β-carotene in a two-
+dimensional box.
+
+Assume that the conjugated segment is made up of conjugated bonds that are all-trans to each
+other. The motion of the π-electrons is studied in the two-dimensional rectangular box with the
+dimensions Lx = 26.0 Å, Ly = 3.0 Å (Figure 3).
+
+                                                                                                45

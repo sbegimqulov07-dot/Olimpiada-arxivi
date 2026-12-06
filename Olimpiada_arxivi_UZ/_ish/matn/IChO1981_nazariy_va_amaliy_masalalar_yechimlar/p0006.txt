@@ -1,0 +1,79 @@
+                             THE THIRTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                            Burgas 1981, Bulgaria
+
+
+SOLUTION
+
+1.   α0 = α1
+                                            = 1.20 × 10
+                       -pH          -1.92                 -2
+     K1 = cH+ = 10           = 10
+
+     α1 = α2
+                                            = 6.02 × 10
+                       -pH          -6.22                 -7
+     K2 = cH+ = 10           = 10
+
+2.   F = cH2+ + K1 cH+ + K1 K2
+
+                                        = 1.20 × 10 ; F = 2.88 × 10
+                                -1.92                -2                  -4
+     pH = 1.92; cH+ = 10
+
+                  cH2+   (1.20 .10 −2 )2
+     α0 = α1 =         =                 = 0.500
+                   F      2.88 .10 −4
+
+            K1 K 2   1.20 .10 −2 × 6.02 . 10−7
+     α2 =          =                  −4
+                                               = 2.51 × 10
+                                                           -5
+              F             2.88 .10
+                                            = 6.02 × 10 ; F = 1.445 × 10
+                                    -6.22                 -7                   -8
+     pH = 6.22; cH+ = 10
+
+          cH2+   (6.02 × 10 −7 )2
+     α0 =      =                  = 2.51 × 10
+                                              -5
+           F      1.445 × 10 −8
+
+
+
+                 K1 K 2   1.20 × 10−2 × 6.02 × 10−7
+     α1 = α2 =          =                           = 0.500
+                   F            1.445 × 10 −8
+
+                 K1F − K1 cH + (2 cH + + K1 
+3.    (α )'C + =                               =0
+            H
+                            F2
+      cH2 + = K1 K 2
+
+      cH + =   (1.20 × 10−2 × 6.02 × 10 −7 = 8.50 × 10 mol dm
+                                                                    -5        -3
+
+
+     F = 1.034 × 10
+                        -6
+                                    pH = 4.07
+            K1 cH+   1.20 ×10 −2 × 8.50 × 10−5
+     α1 =          =                           = 0.986
+              F            1.034 × 10 −6
+     The pH and the maximum value of α1 can be estimated either by calculating α1 for a
+     set of values of cH+ in the interval 1 × 10 – 1 × 10 mol dm or from the condition
+                                                               -5        -3         -3
+
+
+     that α1 can reach a maximum value only when α0 = α2
+4.   The first equivalence point is found in the region of the α1 maximum at pH = 4.07
+                                      0.1
+     where       cHA - = cNaHA =          = 0.05 mol dm−3 .
+                                       2
+     The second equivalence point is found in the alkaline region, where:
+                                      0.1
+      cOH − = cHA−       c A2 − =         − cOH − = 0.0333
+                                       3
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              225
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

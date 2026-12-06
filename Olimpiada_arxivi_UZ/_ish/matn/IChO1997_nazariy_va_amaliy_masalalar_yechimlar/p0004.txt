@@ -1,0 +1,55 @@
+                                                Problem 3
+                                                 (15 points)
+
+     Chemists at Merck Frosst Canada in Montréal have developed a promising drug which is useful
+     against asthma. The structure of MK-0476 is shown below.
+
+                                                                           COOH
+                                                                              H3C
+                                                                                       OH
+                                                                    S          H 3C
+
+                 Cl               N
+
+
+                                           MK-0476
+        During their investigation, they devised a simple and efficient synthesis, depicted below, for
+        the thiolated portion of MK-0476 starting from diethyl ester A.
+
+
+i)      Give the structures of the intermediate products B - F prepared during this synthesis.
+                                                                                           continued…
+                                                                               N
+
+       COOC2H5              1) LiAlH 4
+                                                                   CO Cl   ,
+                                                 B                                    C (C12H14O3)
+       COOC2H5              2) H3O+
+        A
+                                                                                        1) CH3-SO2Cl
+                                                                                           (C2H5)3N
+
+                                                                                        2) NaCN
+                          1) CH3-SO2Cl
+                             (C2H5)3N                      1) KOH (aq), then H +
+F (C9H14O3S)                                     E                                    D (C13H13O2N)
+                                   O
+                                                            2) CH2N2
+                         2) CH3
+                                       -    +
+                                    S Cs
+          1) NaOH (aq)
+          2) H3O+
+
+
+
+
+       CH2COOH
+
+       CH2SH
+       G
+
+
+
+
+                                                     -4-                                                 4

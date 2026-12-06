@@ -1,0 +1,58 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY                         Preparatory problems: PRACTICAL
+
+
+                               A at 420 nm     Cpyr/M     Ciodine      Cfree pyr/M    A/Cfree pyr
+                                  0.085         0.002     0.0004        0.0016         53.13
+                                  0.155         0.004     0.0004        0.0036         43.06
+                                  0.211         0.006     0.0004        0.0056         37.68
+                                  0.249         0.008     0.0004        0.0076         32.76
+                                  0.285         0.010     0.0004        0.0096         29.69
+
+                               55
+
+                               50
+
+                               45
+                 A/Cfree pyr
+
+
+
+
+                               40
+
+                               35
+                                                        y = -116.81x + 62.274
+                               30
+                                                              R² = 0.9926
+                               25
+
+                               20
+                                    0        0.05       0.1         0.15        0.2       0.25      0.3
+
+                                                         A at 420 nm
+
+
+
+
+P3.2. Slope of the Scatchard plot presents a K value of 166.81.
+
+P3.3. Intercept of this plot is 62.27. Thus,
+𝐾∆𝜀𝐼2(0) = 62.274
+166.81 × ∆𝜀 × 4.0 × 10−4 = 62.27
+∆𝜀 =933.2 𝐿 𝑚𝑜𝑙 −1 𝑐𝑚−1
+
+P3.4. A at 520 nm for pure I2 (4.0 × 10–4 M) is 0.46.
+𝐴 = 𝜀𝐼2 𝑙𝑐𝐼2
+0.46 = 𝜀𝐼2 4.0 × 10−4
+𝜀𝐼2 = 1150 𝐿 𝑚𝑜𝑙 −1 𝑐𝑚−1
+
+P3.5. ∆𝜀 = 𝜀𝐼2 .𝑝𝑦𝑟 − 𝜀𝐼2
+933.2 = 𝜀𝐼2 .𝑝𝑦𝑟 − 1150
+𝜀𝐼2 .𝑝𝑦𝑟 = 2083.3𝐿 𝑚𝑜𝑙 −1 𝑐𝑚−1
+
+P3.6. Yes, there is an isosbestic point in this experiment.
+
+P3.7. The isosbestic point indicates a single equilibrium, which confirms a 1:1 stoichiometry
+for the formation of pyridine–iodine complex.
+
+                                                                                                             188

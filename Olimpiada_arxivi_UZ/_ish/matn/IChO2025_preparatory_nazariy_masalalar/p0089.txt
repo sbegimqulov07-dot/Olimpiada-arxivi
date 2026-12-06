@@ -1,0 +1,87 @@
+                                                   19. Reverse combustion
+
+
+
+  Necessary information:
+
+  Assume            that   enthalpies         and     entropies           of        all   reactions          do    not     depend          on
+
+  temperature.
+
+  Δ    vap
+           S°     (H2 O) = 118 J / (mol·K)
+
+
+  Δ    vap
+           H°     (H2 O) = 44 kJ / mol
+
+
+
+
+  Natural gas is used for heating, electricity generation, and as a chemical feedstock.
+
+
+
+  The reaction:
+
+
+
+                                        CH4 (g) + 2O 2 (g)       → CO (g) + 2H O(l)
+                                                                               2             2
+
+
+
+
+  which           accounts    for       ~20%        of    global          CO 2       emissions,          is       highly    favourable
+
+
+  thermodynamically (            Δ G°
+                                    r        298
+                                                   = –818 kJ / mol) and releases much heat
+
+
+  (   Δ H°
+       r      298
+                     = –890 kJ /        mol). However, the                reverse unfavourable process                              (carbon
+
+
+  dioxide methanation) is also possible, but consumes much energy and is performed
+
+  in several stages.
+
+
+
+  (a) Draw the graph of the dependence                               Δ G°(T) for CO
+                                                                      r                          2
+                                                                                                     methanation in the range
+
+
+  from 298 K to 800 K.
+
+
+
+  Synthetic          methane     production               is   already             carried       out    through          power-to-gas
+
+  technology which             employs            photovoltaic         cells        to    electrolyse water           and       generate
+
+  hydrogen, which subsequently reduces CO 2 to CH4 via heterogeneous catalysis. The
+
+
+  CO 2       to    CH4   reduction       (   Δ G°
+                                              r     298
+                                                          =    –131       kJ   /    mol;    Δ H° r     298
+                                                                                                              =   –253     kJ   /   mol)   is
+
+
+  performed using a Ni catalyst, supported on metal oxides, such as Al2 O 3 or ZrO 2 .
+
+
+  Common             operating   temperatures                  are   between              200    and    550°C,       with       pressures
+
+  ranging from 1 to 100 bar.
+
+
+
+
+57th IChO 2025, UAE                                                                                                         Page 89 of 119
+Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

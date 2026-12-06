@@ -1,0 +1,47 @@
+                          THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Torun 1978, Poland
+
+
+PROBLEM 4
+                                          3
+     A vessel of a volume of 5.0 dm was filled with ethane at a temperature of 300 K and
+normal pressure and sealed. The vessel with the gas was then heated and the pressure in it
+was measured at distinct temperatures. The following data were found:
+
+
+                             Pressure p,                          Pressure p’,
+            T (K)
+                            measured (kPa)                      calculated (kPa)
+            300                  101.25
+            500                  169.20
+            800                  276.11
+            1000                 500.48
+
+
+Problems:
+1. Calculate the pressure p’ of ethane in the vessel according to the ideal gas law equation
+                                                                                   -1   -1
+    and fill in the values in a free column in the above table. (R = 8.314 J mol K )
+2. Explain the differences between theoretical value p’ and those (p) obtained by
+    measurements.
+3. Write the chemical equation for the reaction which takes place probably in the vessel at
+    higher temperatures.
+4. Calculate the value for the conversion degree α of ethane and that for equilibrium
+    constant Kp of the reaction that takes place at temperatures of 800 and 1000 K.
+5. The ratio of equilibrium constant Kp at two different temperatures is according to van’t
+    Hoff’s equation equal to:
+         K 1 ∆H  1    1
+    ln      =   = − 
+         K2   R  T 2 T1 
+    (ln = 2.303 log)
+    Calculate the mean value ∆H for reaction heat in the temperature range of 800 –
+    1000 K.
+6. What influence will have an elevation of temperature and pressure on the conversion
+    degree of ethane?
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                  153
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

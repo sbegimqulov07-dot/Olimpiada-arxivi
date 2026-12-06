@@ -1,0 +1,44 @@
+ 2.1. The solution was prepared with the initial concentrations [H]0 = 1 M and [G]0 = 2 M. After the
+ reactions were completed, the concentration of H decreased by 10 times and that of G by 4 times.
+ For these host and guest, Kb = 2Ka. Determine the concentrations of all other species in the solution
+ and find the binding constant Ka and the factor β.
+
+
+Calculations:
+       From Kb = 2Ka it follows: [HGb] = 2[HGa]                            1 pt
+Material balance with respect to H:       [H] + [HGa] + [HGb] + [HG2] = [H]0 = 1 M, or
+                                          0.1 + 3[HGa] + [HG2] = 1 M       0.5 pt
+Material balance with respect to G:       [G] + [HGa] + [HGb] + 2[HG2] = [G]0 = 2 M, or
+                                            0.5 + 3[HGa] + 2[HG2] = 2 M.         0.5 pt
+
+Solving the system of two equations, we find: [HGa] = 0.1 M, [HG2] = 0.6 M, hence [HGb] = 0.2
+M.
+               [ HGa ]      0.1
+       Ka =              =          =2
+              [ H ][G ] 0.1 ⋅ 0.5
+                 [ HG2 ]         0.6
+       β=                  =               =3
+            [ HGa ][G ]Kb    0.1 ⋅ 0.5 ⋅ 4
+
+
+        [HGa] = 0.1 M                [HGb] = 0.2 M               [HG2] = 0.6 M
+(1 pt for [HGa], 2 pts for [HG2], and [HGb] is not marked if [HGb] = 2[HGa] was given 1 pt,
+otherwise 1 pt)
+
+
+       Ka = 2                                      1 pt
+
+
+       β=3                                         2 pts
+                                           Total 8 pts
+ If you could not answer this question, for further calculations use reference values Ka = 3.14 and β
+ = 2.72.
+
+ 2.2. Find the correct order of standard molar Gibbs energies of formation of host H and all host-
+ guest complexes from H and G. In the scheme below, write the corresponding chemical formula
+ near every line.
+
+
+
+
+                                                  18

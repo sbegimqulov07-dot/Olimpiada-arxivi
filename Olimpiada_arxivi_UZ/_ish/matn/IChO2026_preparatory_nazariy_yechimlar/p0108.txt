@@ -1,0 +1,50 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+5. The partitioning according to the criterion of fragment pairing is as follows:
+
+                                for A: (X1)2X2 + X3─X4 + X5─X3;
+
+                                for B: (X1)2X6 + X4─X7 + X5─X8.
+
+The trisaccharide fragments (X1)2X2 and (X1)2X6 have the molecular masses of 642 and 700,
+respectively (Mr(X6) > Mr(X2). X1 is not an isomer of either X2 or X6, since monomers with
+identical molecular masses do not form covalent bonds with each other. So, Mr(X1) ≠ Mr(X2) ≠
+Mr(X6).
+
+Note that three molecular masses correspond to four dipeptide fragments. This means that two
+dipeptides have the same molecular mass, and they are isomers (if not, four molecular masses
+would be needed in the case of two similar peptides). Thus, there are four dipeptides built of five
+amino acids, Moreover, the set includes two pairs or trios of structural isomers (interclass
+isomerism between monosaccharides and amino acids is impossible!). Given that no dipeptide
+contains amino acid residues that are isomeric to each other, a system of three equations can be
+proposed:
+
+                                    𝑀(AA1) + 𝑀(AA2) = 235
+                                   {𝑀(AA1) + 𝑀(AA3) = 236
+                                    𝑀(AA2) + 𝑀(AA3) = 293
+
+The solution leads to the molecular masses of the amino acids of 89, 146, and 147 g/mol.
+
+The molecular mass of 89 g/mol can only correspond to alanine, which naturally occurs in two
+stereoisomers (D and L) as well as in a structural isomer, β-alanine. Alanine cannot be found at
+branch points; these positions can be occupied by amino acids with an additional carboxyl group
+or amino group resides: M(lysine) = 146 g/mol and M(glutamic acid) = 147 g/mol. For these
+amino acids, possible presence of their stereoisomers in A and B can also be assumed. Thus. we
+cannot identify at least some of the monomers at this stage, since there may be both lysine and
+glutamate at the branching points.
+
+6. Options a) and b) may be correct, since four elements (C, H, N, and O) can easily be combined
+into various combinations with matching molecular masses (for example, CH4 and O. As to
+option c), evolution has no design, purpose, or predetermined plan from the scientific biological
+perspective.
+
+7. Since each sequence is split into three pairs of fragments, the sum of the molecular masses of
+the three different fragments can be found as 2270/2 = 1135 g/mol. Note that the identical
+masses of the sums of the fragments can only be explained by the presence of the Glu+Lys pair
+in A. This leaves 860 g/mol of molecular mass for the two remaining pairs, which can be
+represented as the sum of 218 (Ala+Glu) and 642 [(X1)2X2].
+
+
+
+                                                108

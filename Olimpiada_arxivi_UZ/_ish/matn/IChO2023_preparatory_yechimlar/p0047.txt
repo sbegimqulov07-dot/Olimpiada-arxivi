@@ -1,0 +1,50 @@
+First row to second, Nv / N increases by a factor of 1.799 and D by 1.83; first row to third – NV / N
+increases by factor 7.398, D by 7.34; first row to fourth - NV / N increases by factor 11.92, D by 11.4 →
+linear increase
+
+                                         50
+   Diffusion coefficient, 10-10 cm2s-1
+
+
+
+
+                                         40
+
+                                         30
+
+                                                                                        y = 3.0014x
+                                         20
+                                                                                        R² = 0.9996
+
+                                         10
+
+                                          0
+                                              0                    5               10                 15
+                                                        Fraction of oxygen vacancies Nv/N, 10-17
+
+                                                                     𝑁   1
+Diffusion coefficient: 𝐷 = 3 ∙ 107 ∗ ( 𝑁𝑉 )
+
+             16.7.
+
+                                                                         1000/T. K-1
+                                                  0.8         0.9            1          1.1           1.2
+                                           -14
+                                         -14.5
+                                           -15
+                                         -15.5
+   Ln(D)
+
+
+
+
+                                           -16
+                                         -16.5
+                                           -17
+                                         -17.5
+                                                              y = -16.51x - 0.18
+                                           -18                     R² = 0.99
+                                         -18.5
+
+
+A linear regression of ln(D) with 1 / T (in Kelvin) gave -16510.7 as a slope. EA = - slope * R = 137 kJ / mol.

@@ -1,0 +1,26 @@
+                                                                                Q9-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                           English (Official)
+
+
+This mechanism was elucidated by spin trapping of C with phenyl N-t-butylnitrone and subsequent de-
+tection of the trapped cation radical G by electron paramagnetic resonance (EPR) spectroscopy.
+
+
+
+
+    9.5      Draw the structure of G.
+
+EPR spectra are split into hyperfine multiplets by nuclear spins following the same rules as for NMR.
+Besides 1 H (spin ½ corresponding to multiplicity 2 or d), 14 N (spin 1 corresponding to multiplicity 3 or t)
+is the only magnetic nucleus with high natural isotope abundance in G. The EPR spectrum is shown in
+Figure 1 as a function of magnetic field 𝐵0 . Note that EPR lines are derivative absorption lines, so that
+each line features a positive and a negative peak.
+
+
+
+
+    9.6      Give the number of 1 H and 14 N nuclei that contribute to the resolved hyperfine structure.

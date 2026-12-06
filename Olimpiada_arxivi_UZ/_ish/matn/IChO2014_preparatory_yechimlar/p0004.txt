@@ -1,0 +1,71 @@
+       46th International Chemistry Olympiad                                    Preparatory Problem
+            Hanoi, Vietnam – 2014                                               Solutions
+
+ - The dipole moment µ is a vector which can be calculated by adding individual
+ bond moments µ1 and µ2
+                                 µ 2 = µ12 + µ 22 + 2 µ1µ 2 cos α                (1)
+α is the angle formed by the individual bond moments.
+ - The dipole moment µ in the water molecule with the bond angle α formed by
+ the two bond moments of O-H can be calculated as follows.
+  From equation (1) we have
+                     µ = ( 2 µOH        cos α )
+                                                          1/2
+                              2
+                                 + 2µOH
+                                     2
+
+
+
+                                                                         α
+                                                                          1/2
+                                                             2
+                                   (1 + cos α )
+                                                    1/2
+                         =  2µOH
+                                2
+                                                          =  4 µOH cos 2 
+                                                                        2
+                                            α
+                         = 2µOH cos
+                                            2
+ Given α = 105o, the bond moment µOH in water can be calculated:
+                                            105
+                1.84 = 2 µOH cos                → µOH = 1.51 D
+                                             2
+ Similarly, we can calculate the bond moment for O-CH3 in dimethylether:
+                                            110
+               1.29 = 2 µ OCH3 cos              → µOCH3 = 1.12 D
+                                             2
+ - In methanol, the individual bond moments are given as µ1 = µOH and µ2
+ = µOCH as in water and dimethylether. The bond angle α is formed by the two
+       3
+
+
+
+ individual bond moments.
+     From equation (1), cosα is:
+                                                                                CH3
+           cos α =
+                     (µ − µ − µ )
+                         2      2
+                                1
+                                        2
+                                        2
+
+                             2µ1µ 2
+
+              =
+                (1.69 − 1.51 − 1.12 )
+                         2          2           2
+
+                                                          →
+                                                                    O         α=?
+                                                                              /
+                    2 ×1.51×1.12
+            α = 101 57
+                     o                                                          H
+
+Therefore, the bond angle C – O – H in methanol is of 101o57
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                                95

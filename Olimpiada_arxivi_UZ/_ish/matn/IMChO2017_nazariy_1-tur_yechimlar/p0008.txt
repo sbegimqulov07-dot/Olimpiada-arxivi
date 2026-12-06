@@ -1,0 +1,56 @@
+51th International Mendeleev Olympiad, 2017                                                                  Astana
+1st theoretical tour                                                                                       Solutions
+leading to it. Moreover, knowledge of structure of anti-[3]-ladderane allows to write down the
+second part of the scheme (structural formulae of two ladderanes, compounds B and D – 1 point for
+each, structural formula of A and C – 0.5 points for each; 5 points in total).
+              H H                                                                Li              H H
+                                          Na/Hg           Cl       Li/Hg
+
+                                          Et2O                     Et2O                 -LiCl
+              H H B               [A]                     Cl                                     H H
+                                 C4H4                                       Cl                         D
+                                                                                    [C]
+              H H                                                                LiC8H8Cl        H H
+
+                      syn-[3]-ladderane                                     anti-[3]-ladderane
+              H H          (C8H12)                                                (C8H12)        H H
+3.    Analysis of the determined structures of [2]- and [3]-ladderanes allows for determining the
+general structural formula of [n]-ladderane (1 point).
+
+
+                                                               n
+4.    Analysis of data given in the problem allows for determining umambiguously the structure of
+pentacycloanammoxic acid (2 points including 1 point for scaffold, 0.5 point for the relative
+configuration of the substituent and rings, 0.5 point for the absolute configuration)
+                                              H
+                                          H
+                                   H H                                        O
+
+                                                                                   OH
+
+                                          H   H H
+                                      H
+
+
+
+
+Problem 6 (author Likhanov M.S.)
+1.    During the combustion metals can be oxidized to oxides, suboxides, peroxides, superoxides.
+Examining the possible oxidation states for metals and types of their oxygen compounds, we get the
+following variants: M2O, MO, M2O3, MO2, M2O2, where M is the unknown metal. Then, based on
+the mass fraction of oxygen 10 equations can be obtained:
+                                                    16                      16
+                            in case of M2O: 16 + 2x = 0.45 and 16 + 2x = 0.41
+                                              16                      16
+                                    MO: 16 + x = 0.45 and 16 + x = 0.41
+                                              48                       48
+                                  M2O3: 48 + 2x = 0.45 and 48 + 2x = 0.41
+                                              32                      32
+                                   MO2: 32 + x = 0.45 and 32 + x = 0.41
+                                              32                       32
+                                  M2O2: 32 + 2x = 0.45 and 32 + 2x = 0.41
+      In all cases, x is a mass of unknown metal. Solving the equations, we find that in the case of
+MO2 with ω(O) = 45% x = 39.1, this is potassium. And for the case of M2O2 and ω(O) = 41%
+x = 23.0, this is sodium (1 point for the calculation).
+
+                                                         -8-

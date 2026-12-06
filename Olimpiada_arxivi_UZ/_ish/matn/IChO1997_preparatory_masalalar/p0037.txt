@@ -1,0 +1,42 @@
+                       29th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 26
+  Silicon carbide (SiC) has a high thermal conductivity and a low thermal expansion. These
+   properties make it more resistant to thermal shock than other refractory materials. It is a ceramic
+   material that has many applications in metallurgical, abrasive and refractory industries.
+
+   However, the useful properties (hardness, high melting point, and chemical inertness) of this
+   material present enormous problems in fabrication.        In fact, these types of ceramics were
+   traditionally manufactured as powders, and objects were made by cementing and sintering these
+   powders into the required forms. These processes are costly because they necessitate many
+   technical steps and consume much energy.           Moreover, the desired physical and chemical
+   properties of the final products are severely limited by the presence of gaps and other defects in
+   their structures.
+
+   A great deal of effort is now being directed to the development of new methods for the
+   preparation of ceramics of this type.       One of these methods is the use of inorganic and
+   organometallic polymers as pre-ceramic materials. In this problem, we will examine the specific
+   case of the preparation of silicon carbide by such processes.
+
+
+   The usual commercial method for the manufacture of SiC, known as the Acheson process,
+   involves high-temperature solid-state reactions of silica (fine grade sand) with graphite or coke
+   in an electrical furnace. Carbon monoxide is also produced during this reaction. The silicon
+   carbide obtained by this method is infusible, intractable, and not useful for the preparation of
+   fibers or films.
+
+   Acheson Process:
+                                                  ∆
+                                   SiO2 + 3C               SiC + 2CO
+
+   In the mid-1970’s, Yajima and coworkers developed a process for the formation of silicon
+   carbide ceramics by the thermal conversion of a low molecular weight poly(dimethylsilane) or
+   [(CH3)2Si]n. The proximity between carbon and silicon atoms in the polymer favours the
+   formation of Si-C bonds and allows the production of silicon carbide in three simple pyrolysis
+   steps as shown below. This process has been adapted for the commercial production of
+   Nikalon® SiC fibers.
+
+
+
+
+   Montréal Canada, July 1997                                                                            15

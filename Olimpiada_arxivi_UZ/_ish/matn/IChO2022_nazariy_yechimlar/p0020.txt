@@ -1,0 +1,104 @@
+Theory-Marking Scheme
+
+
+                                                                             M5-2      English (Official)
+
+
+
+ 5.4 (4.0 pt)
+ Calculation:
+ Because Δr 𝐻m   −
+                 ⊖−
+                    and Δr 𝑆m−
+                             ⊖−
+                                do not change with temperature,
+      −⊖
+       −
+ Δ𝑟 𝐻𝑚 (600K)
+         −
+         ⊖−
+ = Δ 𝑟 𝐻𝑚   (298K)
+           −
+           ⊖−                     −
+                                  ⊖−                  −
+                                                      ⊖−
+ = 2Δ𝑓 𝐻𝑚     (NO2 , 298K) − Δ𝑓 𝐻𝑚   (NO, 298K) − Δ𝑟 𝐻𝑚  (O2 , 298K)
+ = −116.4 kJ mol   −1
+
+
+     −
+     ⊖−
+ Δ𝑟 𝑆𝑚  (600K)
+        −⊖
+         −
+ = Δ𝑟 𝑆𝑚   (298K)
+      −
+      ⊖−                −
+                        ⊖−               −
+                                         ⊖−
+ = 2𝑆𝑚 (NO2 , 298K) − 2𝑆𝑚  (NO, 298K) − 𝑆𝑚  (O2 , 298K)
+
+ −146.6 J K−1 mol−1
+                                                                                −1
+ For a thermostatic process, Δ𝐺 = Δ𝐻 − 𝑇 Δ𝑆, thus Δr 𝐺−
+                                                      m (600 K) = −28.44 kJ mol
+                                                      ⊖−
+
+ Using the equation of 𝐾𝑝 = exp(−Δr 𝐺m /𝑅𝑇 ), 𝐾𝑝 (600 K) = 299.2 is obtained.
+                         −
+                         ⊖−           −
+                                      ⊖−        −
+                                                ⊖−
+
+
+
+
+ 4 points in total
+ 1 point for the correct value of Δr 𝐻m −⊖
+                                         −
+                                           (600 K)
+ 1 point for the correct value of Δr 𝑆m (600 K)
+                                       −⊖
+                                        −
+
+ 1 point for the correct value of Δr 𝐺−     m (600 K) or the correct relationship among Δr 𝐻m (600 K),
+                                            ⊖−                                              −
+                                                                                            ⊖−
+
+ Δr 𝑆m (600 K) and 𝐾𝑝 (600 K)
+      −
+      ⊖−              −
+                      ⊖−
+
+ 1 point for the correct value of 𝐾𝑝−⊖− (600 K)
+ If any miscalculation exists, 1 point will be deducted.
+
+
+ 5.5 (3.0 pt)
+ Calculation:
+ Using the equation of Δr 𝑈m
+                           −
+                           ⊖−        −
+                                     ⊖
+                              = Δ r 𝐻m−
+                                        −∑ 𝜈𝑅𝑇 and ∑ 𝜈 value of −1 (𝜈NO2 −𝜈NO −𝜈O2 = 2−2−1 = −1),
+                                  −1
+     −
+     ⊖
+ Δr 𝑈m−
+        (600 K) = −111.4 kJ mol        is obtained.
+
+ 3 points in total
+ 1 point for the correct relationship between Δr 𝑈m  −
+                                                     ⊖−
+                                                        and Δr 𝐻m−⊖
+                                                                  −
+
+ 1 point for the correct value of Σ𝜈
+ 1 point for the correct value of Δr 𝑈m−⊖
+                                        −
+                                          (600 K)
+ If Δr 𝑈m
+        −
+        ⊖−
+           (600 K) is incorrect due to miscalculation, 0.5 points will be deducted

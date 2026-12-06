@@ -1,0 +1,55 @@
+                                     TH
+                            THE 25        INTERNATIONAL CHEMISTRY OLYMPIAD, 1993
+
+
+
+In answering to the questions remember that:
+
+              N α −1 K'
+      R =       ×                                      (1)
+              4   α K' +1
+             t 2'    t −t
+      α =          = 2 0                               (2)
+             t1  '
+                     t1 − t 0
+
+                       t 2'   t −t
+      K ' = K 2' =          = 2 0                      (3)
+                       t0       t0
+Questions:
+2.1 Using R, α and K' values, demonstrate which of the two chromatographic columns
+      would you use, considering that an accurate determination requires the best possible
+      (baseline) separation of all compounds (do not take into account the unretained
+      compound)?
+2.2 Calculate the amounts of each acid in the extract solution.
+_______________
+
+
+
+SOLUTION
+      Nowadays, chromatography is the most powerful technique for the separation and
+quantification of organic compounds from volatiles to high molecular weight substances. In
+conjunction with a mass-spectrometer, it can lead to the undoubted identification of
+compounds even in extremely complex mixtures. Liquid chromatography (HPLC) is
+becoming a routine analytical technique in a large variety of fields and in particular in
+biochemistry and in medicine where compounds are unsuitable for gas chromatographic
+analysis.
+
+
+2.1 Baseline separation requires R ≥ 1.5 for each pair of peaks (GCA/CA, i.s./GCA). N
+                                              -1
+      can be calculated from N m value taking into account that the column length is 25
+      cm:
+      N = 2.56×10 × (25/100) = 64×10
+                      4                            2
+
+
+      By substituting of α, K and N values in equation 1, the resolution for each pair of
+      peaks can be found.
+
+
+
+
+ THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2        528
+ Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

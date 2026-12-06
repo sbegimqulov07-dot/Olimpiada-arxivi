@@ -1,0 +1,43 @@
+                                                                              Problem 4
+
+4-1. On the answer sheet, use a similar approach to construct the molecular orbitals
+     arising from the separate interaction of the 2s, 2px, 2py, and 2pz atomic orbitals.
+     (Remember to form the symmetric and anti-symmetric combinations of Oa and
+     Oc first.)
+
+
+We may now rearrange these molecular orbitals in order of increasing energy. This can
+be generalised to other triatomic molecules. The energy of these orbitals is different in
+a bent triatomic molecule (like ozone) compared to a linear molecule (like carbon
+dioxide). The variation in orbital energy may be represented in a "Walsh diagram" for
+XY2 molecules as shown on the answer sheet. It shows a plot of the energy of each
+orbital versus the Y–X–Y bond angle. The orbitals have been given labels which we
+call “symmetry labels”.
+The 6a1 orbital referred to in the Walsh diagram is shown below.
+
+
+                                                     6a1
+
+
+
+4-2. Why does the energy of the 6a1 orbital increase so rapidly as the bond angle
+     changes from 90° to 180°?
+
+Only occupied molecular orbitals affect the geometry, and a doubly occupied orbital
+has more influence than a singly occupied orbital. For example, O3 has 24 electrons
+and so at a bond angle of 135° the orbitals are doubly occupied up to 6a1. Thus, the
+lowest-energy geometry of ozone (taking into account steric repulsion and the
+contrasting energy behaviour of the 4b2, 1a2 and 6a1 orbitals) is probably towards the
+left of the Walsh diagram, which is consistent with the observed bond angle of 116°.
+
+4-3. At a bond angle of 135°, what are the highest occupied orbitals for the molecules
+     BO2, CO2, NO2 and FO2?
+
+4-4. The bond angles of BO2, CO2 and O3 are known experimentally to be 180°, 180°
+     and 116°, respectively. Use the Walsh diagram on the answer sheet to predict
+     whether NO2 and FO2 are more or less bent than O3.
+
+
+
+
+Official Version                                                                14 of 19

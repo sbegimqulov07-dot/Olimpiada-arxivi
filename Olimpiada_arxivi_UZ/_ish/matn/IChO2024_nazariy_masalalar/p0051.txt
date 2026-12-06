@@ -1,0 +1,62 @@
+                                                                                     Q8-2
+Theory
+
+
+
+                                                                                               English (Official)
+
+A unique pentacyclic indole alkaloid, serotobenine found in safflower has antimicrobial properties. Its
+total synthesis is shown below:
+
+
+
+                                                     1. Me2NCH(OMe)2,
+                                                                                             TsCl
+HO            Me                Br                     HN           , D                     NaOH
+
+                          K2CO3
+                                             F         2. Zn, AcOH
+                                                                                    G                      H
+              NO2
+
+
+                                              OMe
+                                     BnO
+                                                                          OsO4             1. Pb(OAc)4
+ D, Et2NPh      HO                                     Br                 NMO                 K2CO3
+
+                                             K2CO3
+                                                                I                   J      2. NaClO2
+                                                                                                                   K
+                             N
+                             Ts
+
+                     HO
+                             OMe
+                                                       Me             Et             Ph               Bn
+
+                                O                      CH3
+                      H     H           NH                                CH3
+                       O
+
+                                                        Ac                  TsCl              NMO
+
+                                    N                                              O O        O       CH3
+                                    H                       O
+                                                                                    S             N
+                                                                                      Cl
+                      Serotobenine                          CH3
+                                                                                                  O
+
+
+
+Hints:
+
+
+   • G is a bicyclic compound with one of the rings being a heterocycle.
+   • H isomerizes upon heating in the presence of the amine base.
+   • K is a product of an oxidative cleavage of the newly formed functional group in J. K has a 1 H NMR
+     signal at 12 ppm.
+
+
+     8.2.    Draw the structures of compounds F–K.                                                         18 pt

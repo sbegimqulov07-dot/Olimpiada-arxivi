@@ -1,0 +1,53 @@
+                                                                                                  21
+       In the phase transition
+                                                  
+                                       H2O(ice,I) 
+                                                   H2O(l)
+
+the volume decreases and heat is absorbed (V < 0, H > 0). Hence, with the increasing pressure
+the phase equilibrium is shifted to the right, and temperature should be decreased to keep the
+equilibrium.
+
+2.     a) 250 К: vapor  ice I  ice III  ice V  ice VI
+       b) 400 К: vapor  liquid  ice VII
+       c) 700 К: only vapor (at high pressure it may be called “supercritical fluid”), no phase
+transitions occur.
+
+3.     Phase transitions between condensed phases are described by the Clapeyron equation:
+                                            dp    H
+                                               =      ,
+                                            dT   T V
+or, in approximate form:
+                                            p    H
+                                               =      .
+                                            T   T V
+                                                           
+We calculate the right side of this equation for the ice I 
+                                                            water transition. The volume change
+
+is determined from the densities:
+
+                                    M (H 2O) M (H 2O)     18   18
+      V = V (water)  V (ice) =                     =            =  1.63 cm3/mol
+                                    (water)   (ice)   1.000 0.917
+
+      p    H              6010 J/mol
+         =      =                     6
+                                                =  1.35  107 Pa/K =  13.5 MPa/K .
+      T   T V   273 K  ( 1.63  10 m / mol)
+                                         3
+
+
+
+If this slope does not depend on pressure and temperature then at the pressure of 210 MPa the
+temperature of liquid water in equilibrium with ice I and Ice III is approximately:
+
+                                            210  0.1
+                     T = 273  T = 273              =  257.5 K =  15.5 C .
+                                             13.5
+
+This is an estimate; the real value is –22 oC. The difference between the estimated and real
+values is due to the fact that the enthalpy of fusion and densities vary with pressure. For
+example, at 210 MPa the enthalpy of fusion of ice I is 4230 J/mol (instead of 6010 at normal
+pressure), and the volume change is V = –2.43 cm3/mol (instead of –1.63 cm3/mol at normal
+pressure).

@@ -1,0 +1,34 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                 Problems & Solutions
+
+
+
+6.13. Calculate the ΔfH ( kJ mol–1) and S°( kJ mol–1 K–1) of H2O(g) using the values given in
+the table below. (ΔfH = enthalpy of formation, S° = standard entropy)
+
+(If you fail to find ΔrH° and ΔrS° of the combustion, please use ΔH° = 1000 kJ mol-1, ΔS°= 150
+J K-1 mol-1)
+
+ Calculation:
+
+                             B2H6 (g)+ 3O2 (g) → B2O3 (s) + 3H2O (g)
+
+ ∆𝐻° = [∆𝐻𝑓 (𝐵2 𝑂3 (𝑠)) + 3 × ∆𝐻𝑓 (𝐻2 𝑂(𝑔))] − [∆𝐻𝑓 (𝐵2 𝐻6 (𝑔)) + 3 × ∆𝐻𝑓 (𝑂2 (𝑔))]
+
+ ∆𝑆° = [𝑆°(𝐵2 𝑂3 (𝑠)) + 3 × 𝑆°(𝐻2 𝑂(𝑔))] − [𝑆°(𝐵2 𝐻6 (𝑔)) + 3 × 𝑆°(𝑂2 (𝑔))]
+
+ ∆𝑯𝒇 (𝑯𝟐 𝑶(𝒈)) = −𝟑𝟎𝟗. 𝟐 𝒌𝑱 𝒎𝒐𝒍−𝟏
+
+ 𝑺°(𝑯𝟐 𝑶(𝒈)) = 𝟎. 𝟏𝟑𝟕 𝐤𝐉 𝐦𝐨𝐥−𝟏 𝐊 −𝟏
+
+              3 points for ∆𝑯𝒇 (𝑯𝟐 𝑶(𝒈)), 3 points for 𝑺°(𝑯𝟐 𝑶(𝒈)), in total 6 points.
+ If ∆𝑯𝒇 (𝑯𝟐 𝑶(𝒈)) is in correct due to miscalculation, 2 points will be deducted.
+ If 𝑺°(𝑯𝟐 𝑶(𝒈)) is in correct due to miscalculation, 2 points will be deducted.
+ No points will be deducted if wrong values are obtained for ∆𝐻° and ∆𝑆° from 6.11 or the
+ values provided here. If there are miscalculations, 2 points will be deducted for each.
+
+ If any other unit than asked unit is used in the answer, 0.5 points will be deducted.
+
+
+
+
+                                                                                                            63

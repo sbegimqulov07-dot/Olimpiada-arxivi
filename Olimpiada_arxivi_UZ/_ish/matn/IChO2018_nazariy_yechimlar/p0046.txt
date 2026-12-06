@@ -1,0 +1,89 @@
+                                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+       C−N bond reduced mass:
+                 14
+                  N          14.000 g mol–1 × 12.000 g mol–1
+               μ12 =                        –1               23 –1
+                                                                   = 1.0730 × 10–26 kg
+                  C  (14.000 + 12.000) g mol × 6.0221 × 10 mol
+                         14
+                              N
+       Alternatively, (μ 12 )’ = 6.4615 g mol–1
+                              C
+                15
+                  N          15.000 g mol–1 × 13.000 g mol–1
+              μ 13 =                        –1               23 –1
+                                                                   = 1.1565 × 10–26 kg
+                  C  (15.000 + 13.000) g mol × 6.0221 × 10 mol
+                         15
+                              N
+       Alternatively, (μ13 )' = 6.9643 g mol–1
+                              C
+                                                             14        2        14
+                                                              N                  N
+       C−N bond force constant: k = (2π c ν̃ 12C ) × μ12 = 636.48 kg s–2
+                                                                                 C
+
+       C−N substituted bond wavenumber:
+
+                                            15
+                                               N         1     k
+                                           ν̃ 13C =         √      = 1 245.5 cm–1
+                                                        2πc    15
+                                                                 N
+                                                              μ13
+                                                                            C
+
+       Hypothetical kinetic isotope effect:
+                                    14
+                                      N
+                                   k 12C        hc      14      15
+                                                          N       N
+                                        = exp (       ̃
+                                                     (ν 12  − ν
+                                                              ̃ 13 )) = 1.1166
+                                    15
+                                      N        2kB T      C       C
+                                   k 13C
+
+       16 points in total
+       2 points for the correct formula for the reduced mass, 1 point for each numerical value of the reduced
+       mass (4 points in total), full marks will be scored if the reduced mass is given in units such as kg, g,
+       amu, kg mol−1 or g mol−1
+       2 points for the correct formula for the C–N force constant, 2 points for its numerical value
+       2 points for the correct formula for the wavenumber, 2 points for its numerical value
+       2 points for the correct formula for the KIE, 2 points for its numerical value
+
+       Alternative to force constant and wavenumber one can derive formula for KIE as follows
+
+                                                                       14
+                                                                            N
+                                            15          14         μ12
+                                                 N        N                 C
+                                           ν̃ 13C = ν̃ 12C √ 15 = 1 245.5 cm–1
+                                                                N
+                                                            μ13
+                                                                            C
+                                                                  14
+                                                                       N
+                                                        hcν̃ 12C
+                                           E 14N =                         = 1.2851 × 10–20 J
+                                            ν̃ 12             2
+                                                    C
+
+                                                                  15
+                                                                   N
+                                                        hcν̃ 13
+                                                                   C
+                                           E 15N =                         = 1.2379 × 10–20 J
+                                            ν̃ 13            2
+                                                 C
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                          45

@@ -1,0 +1,49 @@
+                            THE SEVENTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Bratislava 1985, Czechoslovakia
+
+
+
+
+PROBLEM 7
+     Propanal, A, reacts in an aqueous-ethanolic solution of sodium hydroxide to yield
+compound B that is readily dehydrated to give compound C (C6H10O).
+
+
+Problems:
+1) Give the structural formulae of substances B and C.
+2) Give the formula of intermediate M that is formed from propanal A by the action of
+    hydroxide ions.
+3) Give the formulae of the two most important mesomeric structures of intermediate M
+    and denote the nonbonding electron pairs and the charge distribution.
+4) The reaction of propanal A with sodium hydroxide, producing substance B, can be
+    described by the scheme:
+
+            –        k1
+    A + OH                       M + H2O         the first reaction step
+                     k −1
+                k
+    M + A →
+           1  B                                  the second reaction step
+    The rate of the formation of substance B is given by the equation:
+
+    v = k2 [M] [A]                                      (1)
+The above values of k are the rate constants for the individual reaction steps.
+    Assume that the concentration of intermediate M is small and constant during the
+    reaction and express this fact by an aquation involving terms with constants k1, k-1 and
+    k2.
+    d [M]
+          =0                                           (2)
+     dt
+    Derive an expression for the concentration of M from equation 2 and then substitute
+    for [M] in equation 1. This gives equation 3 which is the complete rate equation for the
+    formation of substance B.
+    If it is assumed that the second reaction step is rate determining, then the
+    rearrangement of equation 3 gives equation 4, the rate equation.
+    Give equations 2, 3, and 4.
+5) Determine the overall order of the reaction described by equation 4.
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             333
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

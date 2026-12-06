@@ -1,0 +1,56 @@
+             46th International Chemistry Olympiad                     Preparatory Problem
+                  Hanoi, Vietnam – 2014                                Solutions
+
+                        hK1 K 2 × 0.1
+[HPO 24− ] =
+                 h + h K1 + hK1 K 2 + K1 K 2 K 3
+                  3        2
+
+
+
+                        K1 K 2 K 3 × 0.1
+[PO34− ] =
+              h3 + h 2 K1 + hK1 K 2 + K1 K 2 K 3
+As pH of the solution is of about 7 – 9 so we can ignore the [H+], [OH-], [H3PO4]
+and [PO43-] in the equation (1):
+                                           [H2PO4-] = [NH3]
+                                        h 2 K1 × 0.1              K NH+ × 0.2
+                                                                =     4
+
+                                h + h K1 + hK1 K 2 + K1 K 2 K 3
+                                 3   2
+                                                                  h + K NH+
+                                                                           4
+
+
+
+                 h × 0.1   h × 0.1     10−9.24 × 0.2 3
+                         =           =              (h + K1 K 2 K 3 is ignored)
+                 h + K 2 h + 10−7.20    h + 10−9.24
+Solving for h gives h = 8.81 × 10-9 M and pH = 8.06.
+3. Mixing of B and Mg(NO3)2 solution leads to precipitation reaction:
+                          NH4+(aq) + Mg2+(aq) + PO43-(aq) → NH4MgPO4(s)
+[Mg2+] = 0.2/2 = 0.1 M
+As B is a buffer solution when it is diluted to twice the original volume, pH is
+virtually unchanged and is 8.06.
+                hC      10−8.06 × 0.1
+[NH +4 ] =            = −8.06           = 0.094 M
+             h + K NH+ 10     + 10−9.24
+                      4
+
+
+
+             K1K 2 K 3 × Co   K 2 K 3Co   10−7.20 ×10−12.38 × 0.05
+[PO34− ] =                  =           =  −8.06 2    −8.06      −7.20
+                                                                       = 2.06 ×10−8 M
+             h K1 + hK1 K 2 h + hK 2 (10 ) + 10
+              2                2
+                                                            ×10
+
+The ionic product:
+[NH4+][Mg2+][PO43-] = 0.1 × 0.094 × 2.06 × 10-6 = 1.93 × 10-8 > 2.5 × 10-13
+Therefore, the precipitation occurs.
+4. We have: Ca3(PO4)2                 3Ca2+ + 2PO43-
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                      123

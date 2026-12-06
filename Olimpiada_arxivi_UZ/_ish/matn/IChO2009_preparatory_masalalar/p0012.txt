@@ -1,0 +1,46 @@
+                                                              Preparatory Problems
+
+   c) Use the answer to part (a) to estimate σ for the reaction at 400 K.
+
+   d) Compare the value obtained with an estimate of 4.0 × 10–19 m2 for the collision
+      cross section.
+
+
+Problem 9           Hinshelwood
+Sir C.N. Hinshelwood shared the 1956 Nobel prize in Chemistry for his work on the
+mechanisms of high temperature reactions.
+
+   a) The pyrolysis of ethanal proceeds by the following simplified mechanism:
+
+         reaction                                    rate        Ea / kJ mol–1
+                                                   constant
+
+         CH3CHO → CH3· + HCO·                          k1             358
+
+         CH3· + CH3CHO → CH4 + CH3CO·                  k2              8
+
+         CH3CO· → CH3· + CO                            k3              59
+
+         HCO· → H· + CO                                k4              65
+
+         H· + CH3CHO → H2 + CH3CO·                     k5              15
+
+         2CH3· → C2H6                                  k6              0
+
+   b) List each reaction as initiation, propagation or termination.
+
+   c) Use the steady-state approximation on the radical intermediates to find
+      expressions for the steady-state concentrations of the HCO, H, CH3 and
+      CH3CO radicals.
+
+   d) Find rate laws for the rate of loss of ethanal, and the rates of formation of
+      methane, ethane, hydrogen and CO.
+
+   e) There are two pathways for the dissociation of ethanal. Write a balanced
+      equation for each reaction and for each find the order with respect to ethanal,
+      and the activation energy.
+
+
+
+
+                                           11

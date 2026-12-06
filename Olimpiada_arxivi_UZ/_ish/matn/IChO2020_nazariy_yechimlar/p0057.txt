@@ -1,0 +1,45 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                              Problems & Solutions
+
+
+
+Solution:
+
+6.1. Calculate the molar enthalpy of sublimation (in kJ mol-1) for H3BO3 at 300 K.
+
+ Calculation:
+ Hess rule:
+ 𝜟𝑯(𝟑) – 𝟐 × 𝜟𝑯(𝟐) + 𝟏𝟐 × 𝜟𝑯(𝟒)– 𝜟𝑯(𝟏) = − 𝟐 × 𝜟𝑯𝒔𝒖𝒃 (𝑯𝟑 𝑩𝑶𝟑 )
+ 𝜟𝑯𝒔𝒖𝒃 (𝑯𝟑 𝑩𝑶𝟑 ) = 𝟐𝟓 𝒌𝑱 𝒎𝒐𝒍−𝟏
+
+ 5 points.
+
+ 2 points will be deducted if student forgets to divide by 2 in last step
+ 3 points will be deducted if Hess rule is applied correctly, but the answer is incorrect due to
+ miscalculation.
+ If the answer is incorrect due to any other reason, Zero point will be given
+ If any other unit than asked unit is used in the answer, 0.5 points will be deducted.
+
+
+
+
+6.2. Calculate the ΔrU (internal energy) in terms of kJ mol-1 at 300 K for the reactions (2) and
+(4) given above (assume ideal gas behavior for each gaseous species in each reaction).
+
+ Calculation:
+
+ 𝛥𝑈 = 𝛥𝐻 – 𝛥(𝑃𝑉) = 𝛥𝐻 – (𝛥𝑛𝑔𝑎𝑠 )𝑅𝑇
+ 𝑅𝑇 = 8.3145 𝐽 𝑚𝑜𝑙 −1 𝐾 −1 × 300 𝐾 = 2.494 𝑘𝐽 𝑚𝑜𝑙 −1
+ 𝛥𝑈 = 𝛥𝐻 – (𝛥𝑛𝑔𝑎𝑠 ) × 2.494 𝑘𝐽 𝑚𝑜𝑙 −1
+ 𝛥𝑈(2) = −112.5 𝑘𝐽 – (3 𝑚𝑜𝑙) × 2.494 𝑘𝐽 𝑚𝑜𝑙 −1 = −120.0 𝑘𝐽
+ 𝛥𝑈(4) = −92.3 𝑘𝐽 – (0) × 2.494 𝑘𝐽 𝑚𝑜𝑙 −1 = −92.3 𝑘𝐽
+
+ 6x2=12 points.
+ For each calculation considering that the logic for solving this question is correctly established;
+ 1 point will be deducted if the answer is not correct in due to miscalculation.
+ If the logic for solving this question is not established correctly, no points will be given.
+ If any other unit than asked unit is used in the answer, 0.5 points will be deducted.
+
+
+
+
+                                                                                                         55

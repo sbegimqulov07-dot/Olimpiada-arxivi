@@ -1,0 +1,43 @@
+Task 6. Camphor in Benzene
+Xben = nben/(nben + ncam)
+nben = (100 cm3)(0.877 g cm-3)(1 mol/78.1 g) = 1.12 mol
+ncam = (24.6 g)(1 mol/152.2 g) = 0.162 mol
+Xben = (1.12 mol)/(1.12 mol + 0.162 mol) = 0.874
+Pben = (Xben)(Poben ) = (0.874)(100 torr) = 87.4 torr
+
+
+massben = (100 cm3)(0.877 g cm-3)(1 kg/1000 g) = 0.0877 kg
+
+molality of camphor in solution = 0.162 mol camphor/0.0877 kg benzene = 1.85 mol kg-1
+ΔT = Kf m = (5.12 oC kg mol-1)(1.85 mol kg-1) = 9.46 oC
+Since pure benzene freezes at 5.50 oC, the solution will freeze at -3.96 oC.
+
+
+
+Task 7. Gas and Liquid
+7.1) According to the graph, the volume becomes zero at T = -100 oC. This means that the absolute
+temperature should be calculated as T (K) = oC + 100 (not T (K) = oC + 273.15).
+
+If V1 = 15 cm3, T1 = -50 oC + 100 = 50 K, and T2 = 100 oC + 100 = 200 K, then we have
+(15 cm3/50 K) = (V2/200 K).
+Therefore, V2 = (15 cm3)(200 K)/(50 K) = 60 cm3.
+7.2) From Dalton’s law, the total vapor pressure is the sum of the individual vapor pressures:
+                Ptotal = PB + PC                                           (1)
+
+Using the Raoult’s law, the total pressure may be obtained by substituting each P term with
+Pi  Xi, where Pi is vapor pressure above pure liquid i and Xi is mole fraction of liquid i:
+                            o            o
+                Ptotal = ( PB  XB) + ( PC  XC)                           (2)
+
+We know from the question that there are 7 mol of liquid. We obtain the respective mole fractions
+X: the mole fraction of B is 3/7 and the mole fraction of C is 4/7.
+Substituting values of Xi and Pi into equation (2) yields the total pressure Ptotal as follows
+
+                Ptotal    = (100.1 kPa  3/7) + (60.4 kPa  4/7)
+                          = (42.9 kPa) + (34.5 kPa)
+                So Ptotal = 77.4 kPa
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                  8

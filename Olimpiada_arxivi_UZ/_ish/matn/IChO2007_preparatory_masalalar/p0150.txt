@@ -1,0 +1,53 @@
+4. It is seen that the adduct of lysine with Y contains six extra carbon atoms as compared
+to the starting amino acid. Y contains three carbon atoms (as X does). Thus, attachment of
+two Y molecules to lysine is needed to form FDP-lysine.
+
+
+Since equimolar amount of water is being released, the brutto-formula of Y is:
+      Y = (FDP-lysine – lysine + H2O)/2 = (C12H20O3N2 – C6H14O2N2 + H2O)/2 = C3H4O.
+
+
+FDP-lysine contains carbonyl group, which strongly suggests that Y is an aldehyde (it was
+shown in question 1 that aldehydes are common products of peroxidation of lipids). Then
+Y is acrolein (only vinyl group can be the substituent C2H3 attached to carbonyl group).
+                                                        O
+                                                                  Y
+                                                    H
+
+
+
+Methyl ketene CH3–CH=C=O also meets the formula C3H4O. Still, this variant is hardly
+possible because of chemical properties of the substance. For instance, there are no
+methyl groups in the adduct, which would have inevitably been found in the case of methyl
+ketene.
+
+
+5.
+     R2                                        R2
+           NH                         O             NH                                           O
+R1                                        R1
+      C                 NH2                    C                         N              O
+                                                                         H
+      O                                        O                  (II)
+                (I)
+      R2                                                     R2
+           NH                                                      NH
+ R1                                                     R1
+      C                 N         O                          C                      N        O       - H2O
+      O         (III)                                        O               (IV)
+                              O                                                             OH
+
+      R2
+           NH
+ R1
+       C                N         O
+       O         (V)
+
+
+At the first stage, nucleophilic addition of free ε-amino group of lysine to the double bond
+(C-3) of acrolein leads to a derivative of secondary amine (II) with retention of carbonyl
+group. II interacts with the second acrolein molecule according to Michael reaction to give
+III, which transforms into IV as a result of aldol condensation. Subsequent dehydration
+(croton condensation) finally gives FDP-lysine residue (V).
+
+                                                150

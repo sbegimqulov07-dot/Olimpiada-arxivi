@@ -1,0 +1,87 @@
+                                                                      Gc = 3 ΔG16ν πγ
+                                                                                       3
+                                                                                      iw
+                                                                    Δ
+                                                                               (   +ΔGsl 2  )
+
+
+                        where   γiw   is the interfacial tension between ice and water,                ΔGν    is the volumetric Gibbs
+
+                        free energy di    erence, and       ΔGsl    is the added energy from the lattice interaction.
+
+
+
+                        For supercooled water, the volumetric Gibbs free energy di                      erence is:
+
+
+
+                                                                    ΔGv = (ΔHf ⋅ ΔT )/Tm
+                        where   ΔT     is the degree of supercooling (below                 0∘   C   ) and   ΔHf     is   the enthalpy of
+
+                        melting of ice which is 335 kJ/kg. The additional interaction energy due to lattice energy
+
+                        can be approximated by:
+
+
+
+                                                                    ΔGsl = α ⋅ ΔHlattice
+                        where    α = 0. 001      ,   and   is   a   proportionality    constant        (for   AgI)    representing     the
+
+                        interaction e    ectiveness of the lattice energy.
+
+
+
+                        It is known that for the INP compound NaCl, the critical Gibbs free energy change for
+
+                                 ΔGc = 108. 3 kJ / mol
+                        nucleation,                                      for   a   degree   of   supercooling        of    10 ∘ C,   whilst
+
+                        ΔGsl = −350 J / mol           .
+
+
+
+                        (d) Find the critical Gibbs         free energy change for           nucleation of         AgI at    a degree of
+                                             ∘
+                        supercooling of     6 C.
+
+                        (e) In which regions of the UAE is the possibility of having supercooled water in the
+
+                        atmosphere highest if there is no wind? Circle all that apply.
+
+
+
+                           A) above the city
+
+
+
+                           B) above the desert
+
+
+
+                           C) above the sea,
+
+
+
+                           D) in the air where aircraft regularly          y
+
+
+
+                        The kinetics of cloud sediment depends on the particle size, which de                               nes the total
+
+                        active surface of the compound. The sizes of two nanoparticles are rarely the same, and
+
+                        there is always a distribution of sizes. We will assume that all particles are spherical and
+
+                        that only a small part of the clouds turns into rain. To                      nd the order of reaction, two
+
+                        experiments were carried out with a sample of 1.08 g of nanoparticles (blue distribution)
+
+                        and a sample with unknown mass (yellow distribution).
+ ff
+            ff
+                      57th IChO 2025, UAE                                                                                     Page 94 of 119
+ff
+                      Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+      fl
+                 fi
+           fi

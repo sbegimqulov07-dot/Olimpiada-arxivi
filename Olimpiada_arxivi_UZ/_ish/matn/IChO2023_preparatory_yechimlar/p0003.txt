@@ -1,0 +1,57 @@
+5.
+                                      0.1∗10−3 𝑏𝑎𝑟
+      2 𝛼1673 = 𝑒𝑥𝑝 (−0.2105 𝑙𝑜𝑔 ( 1 𝑏𝑎𝑟 ) − 2.613) = 0.0169
+                𝛿𝑟𝑒𝑑 − 𝛿𝑜𝑥 𝛿𝑟𝑒𝑑,1773 𝐾
+      𝛼1673 𝐾 =           ≅            = 0.0085
+                     2           2
+      𝛼1673 𝐾 − 𝛼1773 𝐾 0.0085 − 0.0194
+                       =                  = −0.562
+           𝛼1773 𝐾           0.0194
+      The oxygen exchange capacity drops by 56.2%.
+
+6.
+      𝑛𝐻2       𝑛𝐻2          40.7
+           =            =            = 1.52
+      𝑛𝐶𝑂𝑥   𝑛𝐶𝑂 + 𝑛𝐶𝑂2   4.3 + 22.4
+
+7.
+                  𝑛𝐶𝑂           4.3
+      𝑐𝑜𝑛𝑣 =              =            = 0.16
+               𝑛𝐶𝑂 + 𝑛𝐶𝑂2   4.3 + 22.4
+8.
+      𝑛𝐻2        𝑛𝐻2          59.9
+           =            =            = 2.58
+      𝑛𝐶𝑂𝑥   𝑛𝐶𝑂 + 𝑛𝐶𝑂2   6.0 + 17.2
+                𝑛𝐶𝑂           6.0
+      𝑐𝑜𝑛𝑣 =            =            = 0.26
+             𝑛𝐶𝑂 + 𝑛𝐶𝑂2   6.0 + 17.2
+
+
+9.
+      Alkanes:      𝑛 𝐶𝑂 + (2𝑛 + 1) 𝐻2 → 𝐶𝑛 𝐻2𝑛+2 + 𝑛 𝐻2 𝑂
+      Alkenes:      𝑛 𝐶𝑂 + 2𝑛 𝐻2 → 𝐶𝑛 𝐻2𝑛 + 𝑛 𝐻2 𝑂
+
+10.
+      H2 + CO:      𝐶𝑂 + 2 𝐻2 → 𝐶𝐻4 𝑂
+      H2 + CO2:     𝐶𝑂2 + 3 𝐻2 → 𝐶𝐻4 𝑂 + 𝐻2 𝑂
+
+11.
+      Liquid alkane/alkene production requires a H2 to CO ratio of about 2, whereas the
+      methanol production requires a H2 to COx ratio of 2.5 – 2.8. Thus the 20 minute run is
+      not ideal for either process, the short run is well suitable for the production of
+      methanol.
+
+12.
+                     96.2 𝐿
+      𝑛𝐻2 = 59.5% ∗         = 2.55 𝑚𝑜𝑙
+                     22.4 𝐿
+                   96.2 𝐿
+      𝑛𝐶𝑂 = 4.6% ∗         = 0.20 𝑚𝑜𝑙
+                   22.4 𝐿
+             𝑛𝐻 − 2.69 ∗ 𝑛𝐶𝑂
+      𝑛𝐶𝑂2 = 2                = 0.75 𝑚𝑜𝑙
+                   2.69
+
+      Judging from the stoichiometries in 10, full conversion requires 2 ∗ 0.20 𝑚𝑜𝑙 + 3 ∗
+      0.75 𝑚𝑜𝑙 = 2.65 𝑚𝑜𝑙 H2. As such H2 is the limiting component and the theoretical
+      maximum amount of methanol produced is:

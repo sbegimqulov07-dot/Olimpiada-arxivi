@@ -1,0 +1,52 @@
+          47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.             ABC-1
+
+Problem 3. Two binding centers – competition or cooperation?
+(7 points)
+                                                      1                          2
+                                     Question                                                     Total
+                                                  1.1 1.2 2.1              2.2       2.3   2.4
+                                            Marks       3      2       8   3         6     6       28
+
+
+Many chemical reactions in living organisms include the formation of “host-guest” complexes
+where the host molecule reversibly binds one or several guest molecules. Consider a host molecule
+H with two binding centers – say, a and b which have different affinities for the guest molecules G:
+
+
+                  → HGa                   [ HGa ]
+              H+G ←
+                                    Ka =
+                                          [ H ][G ]
+                  → HGb                   [ HGb ]
+              H+G ←
+                                    Kb =                   Kb ≠ Ka.
+                                          [ H ][G ]
+where HGa and HGb denote a complex where guest is bound to a center and b center, respectively.
+Ka and Kb are the binding constants for the centers a and b, brackets denote molar concentrations.
+       Attachment of one G molecule to H can change the binding ability of the second centre.
+This change is described by the “interaction factor” β which reflects the influence of one binding
+center on another and is defined as follows:
+                         → HG2                [ HG2 ]
+              HGa + G ←                                 = βK b
+                                             [ HGa ][G ]
+where HG2 is the completely bound complex.
+
+
+1.1. Determine the range of values (or one value, if necessary) of β which correspond to three
+possible ways of interaction between binding centers: a) cooperation (binding by one center
+facilitates subsequent binding); b) competition (first binding complicates the second); c)
+independence (no interaction).
+
+
+      Cooperation:
+
+
+      Competition:
+
+
+      Independence:
+
+
+
+
+                                                 18

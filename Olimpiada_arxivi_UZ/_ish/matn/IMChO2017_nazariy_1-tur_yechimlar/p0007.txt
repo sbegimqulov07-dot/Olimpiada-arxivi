@@ -1,0 +1,44 @@
+51th International Mendeleev Olympiad, 2017                                                     Astana
+1st theoretical tour                                                                          Solutions
+b)    From –d[АК]/dt = k1[H2O2][I–] we find k1 = 3.1·10–5/(0.125·0.05) = 0.0050 М–1×s–1 (1 point).
+c)    Let us evaluate the rate of reaction 1 in terms of question 2d, knowing the value of k1: d[I2]/dt
+= k1[H2O2][I–] = 0.005∙0.05∙0.05 = 1.25∙10–5 M/s. On account that reaction (2) is fast and d[I2]/dt =
+–d[АК]/dt, we can find the time necessary to work out the iodine concentration corresponding to the
+concentration of AA given in the question: t = [АA]/k1[H2O2][I–] = 1.25·10–3 М/1.25·10–5 М/s =
+100 s (2 points).
+3.    а)     –d[H2O2]/dt = k1[H2O2][I–] + kMo[H2MoO5][I–] (1 point).
+b)    In the expression derived under 2c, an additional summand (kMo[H2MoO5][I–]) will appear
+due to the catalytic action of molybdate: t = [АA] / (k1[H2O2][I–] + kMo[H2MoO5][I–]) =
+= 1.25·10–3 / (1.25·10–5 + kMo·1·10–4·0.05) = 50 s, wherefrom kMo = 2.5 М–1∙s–1 (1 point).
+c)    t = [АA]/(k1[H2O2][I–] + kMo[H2MoO5][I–]) = 1.25·10–3/(1.25·10–5 + 2.5·3·10–4·0.05) = 25 s
+(0.5 points).
+
+
+
+
+Problem 5 (author Volochnyuk D.M.)
+1.    The solution below is not the most efficient but demonstrates the general principles allowing
+for solve this problem using knowledge typical for the most participants of Olympiad. So, from the
+molecular formula of [2]-ladderane we can conclude that this may be alkyne, diene, cycloalkene or
+bicycloalkane. Evidently, it is possible to write down all possible isomers and select compounds
+with symmetry pointed out in the problem. However, this approach is time-consuming. We know
+that 13С NMR spectrum contains two signals only demonstrating high symmetry of [2]-ladderane.
+Only two compounds meet this requirement.
+                                                    H
+
+
+
+                                         1      2   H   [2]-ladderane
+                                                    1
+      Both structures have also 3 signals in their Н NMR spectra. Only compound 2 has no free
+rotating bonds. So, it is [2]-ladderane. Two rings in this molecule have cis-annulation as trans-
+connection is impossible due to vast steric strain. The nomenclature name of this compound is
+bicycle[2.2.0]hexane (1 point for structural formula, 1 point for name; 2 points in total).
+2.    To answer this question, we can consider topology of molecule or analyze chemical data. It is
+possible to suppose that intermediate A is antiaromatic cyclobutadiene (other possible isomers, such
+as methylenecyclopropene or butatriene do not meet the requirements of problem). Therefore,
+compound В is the product of the Diels-Alder dimerization of cyclobutadiene, i.e. syn-annulated
+tricyclic diene hydrogenation of which produces syn-[3]-ladderane. To determine this structure, we
+can write down structural formula of anti-[3]-ladderane even considering no the transformation
+
+                                                 -7-

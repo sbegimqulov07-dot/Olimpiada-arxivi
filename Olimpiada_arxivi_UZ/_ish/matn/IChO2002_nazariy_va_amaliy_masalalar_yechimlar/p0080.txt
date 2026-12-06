@@ -1,0 +1,54 @@
+Name:                                                            Student Code:
+
+Enzymatic Hydrolysis of Methyl N-Acetyl-phenylalaninate
+Introduction
+-Chymotrypsin, a protease enzyme recognizing derivatives of natural -amino acids,
+catalyses the hydrolysis of esters. In this experiment the enzymatic hydrolysis of racemic
+methyl N-acetyl-phenylalaninate A is investigated (Scheme).
+                   CO2CH3                                                        CO2 H
+                                          -chymotrypsin
+                            + H2O                                                        + CH3OH
+            H NCCH3                          pH < 8                       H NCCH3
+              H                                                             H
+               O                                                             O
+             A                                                             B
+
+The rate of formation of N-acetyl-phenylalanine B can be monitored by titration with 0.100 M
+NaOH in the presence of propyl red as a pH indicator.
+
+
+                                      +
+                                H N                   N
+                                                          N
+
+                                                          HO2C
+
+                                Propyl red (protonated form)
+                               At pH < 5: pink; at pH > 6: yellow
+
+
+Procedure
+Note: the required amount of -chymotrypsin will be supplied in a sample vial by the
+laboratory assistant on request.
+
+Racemic methyl N-acetyl-phenylalaninate A [500 mg, the exact weight (± 1 mg) is
+indicated on the label of the vial marked as NacPheOMe] is transferred quantitatively
+into a 50 mL Erlenmeyer flask and dissolved in methanol (~ 2.5 mL). Subsequently,
+propyl red (0.02% solution in ethanol; 4 drops) is added. The kinetic experiment is
+started by adding -chymotrypsin (10.0 mL of a 0.05% solution in distilled water) in
+one portion (start the stopwatch).
+
+When the reaction mixture turns pink, it is immediately titrated with 0.100 M NaOH
+until the colour changes to yellow. When the pink colour reappears, add just enough
+titrant to restore the pale yellow colour, swirling the flask continually during the
+addition. You only need to record the reading on the burette every 5 minutes. (Note: at
+the beginning colour changes occur very frequently.)
+
+Monitor the reaction for 75 minutes. A graph showing the amounts of NaOH consumed
+in mL versus time is constructed, in order to visualize the kinetic course of this
+enzymatic reaction.
+
+
+
+
+Official Version                                                                             1

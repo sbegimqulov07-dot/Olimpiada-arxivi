@@ -1,0 +1,56 @@
+                                                                  Preparatory Problems
+
+
+                                  Mass difference        Number of
+                                                                           Mass of amino
+     ion              m/z          between b(n)     corresponding amino
+                                                                               acid
+                                    and b(n-1)        acid in sequence
+
+
+     b9              1082.2            97.2                   9                 115.2
+
+
+     b8               985               113                   8                 131.0
+
+
+     b7               872              128.2                  7                 146.2
+
+
+     b6              743.8             97.1                   6                 115.1
+
+
+     b5              646.7              137                   5                 155.0
+
+
+     b4              509.7             97.2                   4                 115.2
+
+
+     b3              412.5             186.1                  3                 204.1
+
+
+     b2              226.4             114.2                  2                 132.2
+
+
+     b1              112.0
+
+
+Finally the identity of amino acid 10 can be verified using the masses of the polypeptide X
+and ion b9:
+
+                    Mr(amino acid 1) = Mr(X) - mass(b9) + Mr(H) = 115.6.
+
+The sequence is therefore:
+
+                     Mod-Asn-Trp-Pro-His-Pro-Gln-Ile-Pro-Pro
+
+d)         The mass of the modified amino acid is 129.2.
+
+e)         It is known from the amino acid composition that Mod must be based on Gln
+           or Glu. The mass and NMR spectra are consistent with the cyclic amino acid
+           usually referred to as pyroglutamatic acid:
+
+
+
+
+                                               30

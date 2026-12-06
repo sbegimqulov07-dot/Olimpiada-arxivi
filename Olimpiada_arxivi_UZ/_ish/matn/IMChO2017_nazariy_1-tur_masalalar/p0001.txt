@@ -1,0 +1,45 @@
+51th International Mendeleev Olympiad, 2017                                                              Astana
+1st theoretical tour                                                                                   Problems
+Problem 1
+                                                                                                  “I’ll be back”
+                                                                                               Terminator T-800
+                                                                        Paying tribute to my constant co-author
+        Plastic pollution is defined as accumulation of plastic products in the environment producing
+a negative impact on animal and human habitats. This problem is among the most vital challenges
+facing humanity nowadays. Surprisingly, sometimes nature itself offers assistance, such as
+bioremediation. Thus, Japanese researchers have recently discovered that the bacterium Ideonella
+sakaiensis can use polyethylene terephthalate (PET), a polymer with an extremely high resistance
+towards biodegradation, as the major source of carbon and energy.
+
+                                              O               O
+
+                                              O               O
+                                                                   n
+        PET biodegradation involves two enzymatic steps catalyzed by hydrolases and leading to
+three low molecular weight (М<600 g/mole) aromatic products A, B, and C with the number of
+types of hydrogens of 2, 4, and 6, respectively. After penetration inside Ideonella sakaiensis cells, C
+is metabolized into А, which turns out to be the only source of carbon for the bacterium.
+1.      Show the chemical bonds (use arrows) in the PET formula that are cleaved in the process of
+its hydrolase-catalyzed biodegradation.
+2.      Draw all possible structures of A, B, and C, which are in agreement with the given data.
+        A undergoes a three-step enzyme catalyzed metabolic transformation (all chemical equations):
+          O2                                      CO2                  O2                          O
+
+A                              A1                             A2                         X             OH
+                                                                                          A3           X
+     NADPH + H+   NADP+              NADP+ NADPH + H+
+
+        X is a functional group in A3, NADP+ and NADPH are oxidized and reduced co-enzyme
+forms, respectively.
+3.      Deduce the structural formula of A3 if its molar fractions of oxygen and hydrogen are equal
+and lower than that of carbon.
+4.      Draw the structural formulae of A1 and A2.
+5.      Choose the correct statement concerning Ideonella sakaiensis in the Answer Sheet.
+        It was reported that the rate of the PET-based film biodegradation by an established bacterial
+colony with a constant number of cells is of 0.13 mg∙cm–2∙days–1.
+6.      Calculate how many days the colony would need to degrade 1 mass% of spherical PET
+granules with the diameter of 1 cm and density of 1.45 g∙cm–3.
+        The possibility of PET hydrolysis was previously shown for cutinase, the enzyme involved in
+nature in a similar process of degradation of the biopolymer cutin, which is the major component of
+
+                                                        -1-

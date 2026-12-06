@@ -1,0 +1,48 @@
+                                                                                                 10
+From this equation we find the required temperature:
+1 1          R            0.35 pw0    1         8.314                 0.35  3200
+                     ln                                        ln              0.00329
+T T0 H d / 2  H vap       ph 0    298 105.04 / 2  44   10 3
+                                                                         1047
+                                          1
+                                T0             304 K or 31 °С.
+                                       0.00329
+
+3.     b)
+
+4.     After several repetitions of the procedure, the equilibrium is established between the
+anhydrous copper sulfate and its monohydrate: CuSO4·H2O = CuSO4 + H2O. In this case the
+saturated vapor pressure of water over its solution in ethanol is equal to the saturated vapor
+                                                               ph
+pressure of water over CuSO4·H2O. Thus, ph  pw x , x              0.0136 , the mass fraction of
+                                                               pw 
+water is:
+
+                                       xM (H 2O)
+                 w(H 2O)                                       0.0054 , or 0.54%.
+                             xM (H 2O)  (1  x ) M (C2 H 5OH)
+
+
+5.     Enthalpy of decomposition of CuSO4·H2O is: Hd = –241.83 – 770.4 + 1084.4 = 72.17
+kJ·mol–1. From the equations above it follows that:
+
+                             ph    p        H d  H vap  1 1  
+                        x        h 0 exp                   .
+                             pw  pw0           R         T0 T  
+
+At T = 273 K, x = 0.0048, w = 0.19 %; at T = 313 K x = 0.0235, w = 0.93 %.
+
+
+
+
+Problem 9. TOF and TON
+
+
+1.     The TOF unit is {time–1}. SI unit for TOF is {s–1}.
+TOF relates to TON by the equation
+                                         TOF t  TON ,
+where t is the time till the moment of inactivation of a catalyst. The formula gives the upper limit
+for TON. It assumes that the catalyst works with its best efficiency (TOF) all the time and
+becomes inactivated suddenly, in a moment. It is more realistic to assume that TOF goes down
+gradually. Then the following relation is valid:
+                                        TOF t  TON .

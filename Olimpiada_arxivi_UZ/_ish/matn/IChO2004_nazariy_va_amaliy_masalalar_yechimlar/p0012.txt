@@ -1,0 +1,50 @@
+5.2        Calculate first the equilibrium constant K' of reaction (2) and then the ratio
+           c(glucose 6-phosphate) / c(glucose) in the red blood cell in chemical equilibrium
+           at 25°C and pH = 7.
+
+
+
+
+To shift the equilibrium to a higher concentration of glucose 6-phosphate, reaction (2) is
+coupled with hydrolysis of ATP:
+                        hexokinase
+                   4-      →
+glucose + ATP              ←        glucose 6-phosphate2- + ADP3- + H+                (3)
+
+
+5.3        Calculate ∆G°’ and K’ of reaction (3). What is now the ratio
+           c(glucose 6-phosphate) / c(glucose) in the red blood cell in chemical equilibrium
+           at 25°C and pH = 7?
+
+
+
+
+ATP synthesis:
+
+An adult person ingests about 8000 kJ of energy (∆G’) per day with the food.
+5.4 a) What will be the mass of ATP that is produced per day if half of this energy is
+       used for ATP synthesis? Assume a ∆G’ of -52 kJ mol -1 for reaction (1), and a
+       molecular weight of 503 g mol-1 for ATP.
+      b)     What mass of ATP does the human body contain on average if the mean
+            lifetime of an ATP molecule until its hydrolysis is 1 min?
+      c) What happens to the rest of the free energy, which is not used for ATP
+         synthesis? Mark on the answer sheet.
+
+
+
+
+In animals the energy obtained by the oxidation of food is used to pump protons out of
+specialized membrane vesicles, the mitochondria. ATP-synthase, an enzyme, will allow
+protons to re-enter the mitochondria if ATP is simultaneously synthesized from ADP and
+phosphate.
+5.5 a) How many protons (H+) are in a spherical mitochondrium with a diameter of 1
+       µm at pH = 7?
+      b) How many protons have to enter into each of the 1000 mitochondria of a liver
+         cell via the ATP-synthase to allow the production of a mass of 0.2 fg of ATP per
+         cell? Assume that 3 protons have to enter for the synthesis of 1 molecule of
+         ATP.
+
+
+
+
+final                                                                                        12

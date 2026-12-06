@@ -1,0 +1,37 @@
+Grading Protocol Determination of Iron in Iron Pills
+
+Item 1: max 15 points
+Dimension error = -10 penalty points
+Weight of pill no in range 315 – 332 = -5 penalty points
+
+Item 2: max 40 points
+Only 1 value (observed or corrected) = -10 penalty points
+Value in range 0.475 – 0.575 = 40 points
+Value in range 0.376 – 0.475 = 20 points
+Value in range < 0.375 = 0 points
+Value in range 0.575 – 0.659 = 20 points
+Value in range > 0.659 = 0 points
+
+Item 3: max 20 points
+Lambert-Beer formula = 10 points
+Correct calculation = 10 points
+Dimension error = -10 penalty points
+
+Item 4: max 10 points
+Factor 10 wrong in calculation = -5 penalty points
+Factor 4 wrong in calculation = -5 penalty points
+Factor 2.5 wrong in calculation = -5 penalty points
+No molecular mass in calculation = -5 penalty points
+
+Item 5: max 15 points
+Correct calculation = 5 points
+Iron-value 15 – 25 % = 10 points
+Iron value 10 - 15 % = 5 points
+Iron value < 10 % = 0 points
+Iron value 25 – 30 % = 5 points
+Iron value > 30 % = 0 points
+
+
+
+
+                                                            4

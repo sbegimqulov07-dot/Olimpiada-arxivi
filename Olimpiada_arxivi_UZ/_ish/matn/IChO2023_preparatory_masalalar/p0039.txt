@@ -1,0 +1,53 @@
+                                                                             Q7-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                        English (Official)
+
+Heavy Metal Detoxification
+2,3-dimercaptosuccinic acid (DMSA) is a medication for metal poisoning, such as lead (Pb), mercury (Hg),
+and arsenic (As), with the formula HO2 CCH(SH)CH(SH)CO2 H. Its mechanism of action is based on chelat-
+ing by which the drug, called a chelating agent, strongly binds the metal ion, forming a water soluble 1:1
+complex that is then excreted via the urinary system.
+Dicarboxylicacetylene A is reacted with thioacetic acid to give compound B to yield the product DMSA.
+
+
+
+
+    7.1     Write this reaction sequence with structures of all compounds and the reagent X.
+
+
+    7.2     DMSA has several stereoisomers. Draw all of them, give them a number, and state the
+            absolute configuration of each chiral center. Are there sets of enantiomers within the
+            possible isomers? If yes, indicate which of them.
+
+
+    7.3     The active substance in the medication is only one isomer. This isomer reveals a rotation
+            angle of zero under the polarimeter. Give the isomer that represents the active substance
+            in the pharmaceutical.
+
+
+    7.4     DMSA is a tetraprotic acid. Its acid dissociation constants are:
+               • pK𝑎1 : 2.71
+               • pK𝑎2 : 3.48
+               • pK𝑎,SH1 : 9.65
+               • pK𝑎1,SH2 :12.05
+            Calculate the pH of a 0.1 mol/L solution of uncoordinated DMSA (The autoprotolysis of
+            water may be neglected and the deprotonation steps can be considered decoupled).
+
+The acid dissociation constants of the uncoordinated groups in the Pb2+ and Hg2+ chelates of mono-O-
+methyl DMSA are given:
+                                     PbLH → PbL− + H+ , pK𝑎 = 5.28
+                                     HgLH → HgL− + H+ , pK𝑎 = 3.38
+The IR spectrum of HgLH shows the presence of a protonated carboxylic group, that of PbLH the presence
+of a carboxylate group.
+
+    7.5     Draw the structure of the Pb and of the Hg complex.
+
+
+    7.6     Explain the different pK𝑎 values.
+
+
+A person was diagnosed with Pb-poisoning when a blood test revealed a blood lead level (BLL) of 85
+µg/dL. The patient was treated with intravenously administered DMSA and the given dose corresponded

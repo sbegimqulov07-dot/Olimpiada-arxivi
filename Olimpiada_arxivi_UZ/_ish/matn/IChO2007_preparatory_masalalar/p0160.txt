@@ -1,0 +1,41 @@
+The first item makes the maximal contribution to the 1/Pn value, whereas those of the sec-
+ond and third items are comparable (the second item is slightly less than the third). So,
+contributions of the processes to the observed value of Pn decrease in the following order:
+chain termination >> chain transfer to chlorotoluene> chain transfer to monomer.
+
+
+7. Signal a corresponds to protons of an aromatic ring. This suggests that benzene ring
+can be found at least at one end of the polymer, which is due to chain transfer to chloro-
+toluene. So, one or both ends have the following structure
+                                                    Cl
+
+
+                                                         R
+
+
+
+
+Then, either peak b or peak c should be assigned to the proton of the chloromethyl group
+(this is supported by the values of chemical shifts of b and c and by the ratios b/c and a/c
+both being equal to 1:5).
+
+
+If chlorotoluene residues are found at both ends of the polymer, the molecular formula of
+the polymer may be written as follows: (C7H6Cl)-(C5H8O2)n-(C7H6Cl). Ratio of the total in-
+tegral intensities of peaks a and (b or c) to the total integral intensities of peaks (c or b) +
+d + e + f + g (peak of TMS h is omitted) is equal to 6:111. Thus, the total signal of
+(C5H8O2)n corresponds to 111×12/6 = 222 protons. Dividing this value by the number of
+protons in one repeated unit (8), one obtains the polymerization degree of 27.75. Polym-
+erization degree being an integer number, the deviation of 0.25 exceeds possible round-off
+error. So, the polymer has the chlorotoluene residue only at one of its ends. Moreover,
+there is only one proton in the weak field area (at 5 ppm), which is seen from the ratio of
+integral intensities a:b:c. This chemical shift can hardly be ascribed to aromatic protons. It
+may rather correspond to the proton located near a double bond. Analysis of all possible
+variants of chain termination and transfer allows concluding that the structure fitting best of
+all to all ratios of peak intensities is formed as a result of disproportionation. Then, the
+polymer structure is:
+
+
+
+
+                                              160

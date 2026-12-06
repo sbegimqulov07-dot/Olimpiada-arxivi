@@ -1,0 +1,51 @@
+Problem 1. Butadiene π-electron system
+     Buta-1,3-diene (simply called butadiene thereafter) is a diene of chemical formula C4H6, which was
+isolated for the first time in 1863 by the French chemist E. Caventou and identified in 1886 by the
+English chemist H. E. Armstrong. It is a key reagent in the production of synthetic rubber. Over
+12.7 million tons of butadiene are produced every year. We will study here the properties of its
+π-electron system. We will then compare them to those of the hypothetical cyclobutadiene, which has
+never been isolated in its free form.
+                               butadiene                       cyclobutadiene
+
+
+
+
+1. Give the number of π-electrons of butadiene.
+
+The Molecular Orbitals (MO) Ψi of the π-electron system can be written as a weighted sum
+(linear combination) of the 2pz atomic orbitals of each carbon atom, φj:
+                                           4
+
+                                    𝛹i = ∑ 𝑐ij 𝜑j ; 𝑖 = 1 − 4
+                                          𝑗=1
+
+
+We provide below an approximate expression for the MOs together with their associated
+energy. The energy of each MO is expressed as a function of two parameters, α and β, both
+negative real numbers. α represents the energy of an electron in an isolated 2pz orbital, and β is
+the interaction energy between two neighboring 2pz orbitals.
+       𝛹1 = 0.3717 𝜑1 + 0.6015 𝜑2 + 0.6015 𝜑3 + 0.3717 𝜑4 ; 𝐸1 = 𝛼 + 1.62 𝛽
+       𝛹2 = 0.6015 𝜑1 + 0.3717 𝜑2 − 0.3717 𝜑3 − 0.6015 𝜑4 ; 𝐸2 = 𝛼 + 0.62 𝛽
+       𝛹3 = 0.6015 𝜑1 − 0.3717 𝜑2 − 0.3717 𝜑3 + 0.6015 𝜑4 ; 𝐸3 = 𝛼 − 0.62 𝛽
+       𝛹4 = 0.3717 𝜑1 − 0.6015 𝜑2 + 0.6015 𝜑3 − 0.3717 𝜑4 ; 𝐸4 = 𝛼 − 1.62 𝛽
+2. Draw and fill in the MO diagram of butadiene. Draw schematically each MO and identify
+   its nature (bonding or anti-bonding).
+
+We consider the formation of the butadiene π-electron system, starting from four carbon atoms,
+each bringing an electron in a 2pz orbital of energy α.
+3. Calculate the formation energy ΔEf associated with this transformation.
+
+Here, the conjugation energy is defined as the difference between the total π-energy of the
+studied compound and that of two non-interacting ethylene molecules. The π-energy of ethylene
+is equal to 2(α + β).
+4. Calculate the conjugation energy ΔEc of butadiene. Give its sign. Which system is the most
+   stable? Choose the correct answer.
+              Butadiene
+              2 ethylene molecules
+              Both are equally stable
+
+The net charge qj on each carbon atom (i.e., the charge gained or lost by the atom compared to
+its neutral state) can be calculated in the present case as:
+
+
+51st IChO – Preparatory problems                                                                    11

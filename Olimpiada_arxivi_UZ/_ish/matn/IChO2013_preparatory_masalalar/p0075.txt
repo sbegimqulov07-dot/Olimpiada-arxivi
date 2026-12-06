@@ -1,0 +1,44 @@
+IChO-2013                                                                    Preparatory Problems
+
+
+ Volumetric pipette, 5 mL
+ Stopwatch
+
+Procedure
+a)        For both polymer solutions, prepare a number of dilutions (in the concentrations range of
+1 to 10 g/L).
+b)        Measure flow time for the solvent (toluene) using the Ubbelohde viscometer (repeat three
+times).
+c)        Measure flow times for all polystyrene solutions in toluene (repeat each three times)
+d)        Fill in the table below.
+e)        Repeat ii. b) – d) for polystyrene solutions in methyl ethyl ketone.
+
+ Concentration                                          t                 t − t0        η sp
+ of the polymer       Flow time t, s         η rel =             η sp =                        , L/g
+                                                       t0                   t0             c
+      c, g/L
+10
+
+
+
+
+Questions and data analysis
+
+1.        Calculate the relative, specific and reduced viscosities for each solution studied
+
+2.        Plot the reduced viscosity against polystyrene concentration for each solvent.
+
+3.        Approximate the dependences from i. 2 with appropriate straight lines.
+
+4.        Determine the intrinsic viscosity of the polystyrene solutions in toluene and methyl ethyl
+ketone as Y-intercept.
+
+5.        Using the Mark-Kuhn-Houwink equation, determine the corresponding values of
+viscosity-average molar masses of the polystyrene sample.
+
+6.        Evaluate the polydispersity index of the polystyrene sample.
+
+
+
+
+                                                       75

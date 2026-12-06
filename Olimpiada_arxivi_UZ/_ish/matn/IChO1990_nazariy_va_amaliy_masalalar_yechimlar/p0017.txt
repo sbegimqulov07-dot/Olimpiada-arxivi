@@ -1,0 +1,57 @@
+                                       ND
+                              THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+      The decomposition is studied in a buffered solution of a constant volume V at a
+constant temperature by measuring the partial pressure of the gas N2O, considered to be
+
+
+insoluble in water, in a constant volume of the same value V above the solution. The
+following results are obtained:
+
+
+      t(min)                  0                   5          10        15            20    25
+
+
+      p(Pa)                   0                 6800        12400    17200       20800    24000
+
+
+      After a sufficiently long time, the pressure stabilises at 40000 Pa.
+5.5 Express the pressure p as a function of time and the constant k` such that
+                k
+      k` =            .
+              [H3O+ ]
+
+5.6 Verify graphically that the kinetic law is confirmed by these experimental results.
+5.7 Calculate k' giving its units.
+_______________
+
+
+SOLUTION
+                                           +
+5.1 In a buffer solution [H3O ] is constant and the reaction is of the first order:
+      v = k' [NO2NH2]
+5.2 The rate laws of the three mechanisms proposed are:
+      v1 = k1 [NO2NH2]
+                          +        k3 k 2              +
+      v2 = k3 [NO2NH3 ] =                 [NO2NH2] [H3O ]
+                                    k −2
+
+      v3 = k5 [NO2NH ] =
+                          –       k5 k 4       [NO2NH2 ]
+                                   k −4         H3O+ 
+
+      Thus, it is the third mechanism that is correct.
+             k5 k 4
+5.3 k =
+              k −4
+
+5.4 Noting that [H3O+] = Ke / [OH–] it follows that v = k / Ke [NO2NH2] [OH–], which shows
+                                       –
+      the catalytic role of OH .
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                     446
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

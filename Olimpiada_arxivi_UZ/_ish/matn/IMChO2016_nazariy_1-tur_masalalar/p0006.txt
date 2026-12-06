@@ -1,0 +1,45 @@
+50th International Mendeleev Olympiad, 2016                                                   Moscow
+1st theoretical tour                                                                         Problems
+Problem 6
+      In 1888 Rydberg and Ritz discovered an empirical formula which determines the positions of
+spectral lines of hydrogen atoms by light absorption:
+
+                                              1     æ 1   1 ö
+                                                = Rçç 2 - 2 ÷÷ ,
+                                              l     è n1 n2 ø
+where l - wavelength, R – Rydberg constant, n1 and n2 – natural numbers. A given spectral series
+corresponds to transfer (jump) of electron from different states n2 to a given state n1.
+                               Spectral series          n1          n2    λ, nm
+                                                        1           3     ~100
+                                  Layman
+                                                        1                  121
+                                  Brackket              4                 1456
+                                  Ballmer                           3
+1.    Using the data from the table, calculate the Rydberg constant R and complete this table with
+the absent data.
+      In 1913 Bohr developed his model of Hydrogen atom. This model is based on the supposition
+that the atom has stationary circular orbits where electron is located without emission of energy.
+Electron transfer from orbit n1 to n2 is accompanied by absorption or emission of light (photon)
+with specific wavelength.
+      The potential energy of electron in the electrostatic field of the nuclei is
+
+                                                         e2
+                                              Eп = -            ,
+                                                       4pe 0 rn
+where е = 1.6∙10-19 C - elementary charge, ε0 = 8.85∙10-12 F/м - electric constant,
+rn - radius of nth orbit. And rn = a0n2, а0 – radius of 1st Bohr orbit (Bohr’s radius).
+      It is known that the value of kinetic energy of electron in Hydrogen atom is twice smaller than
+those of potential energy and it is opposite in sign.
+2.    Which series does correspond to transfer of electron to the ground state?
+3.    Knowing constant R, calculate the energy of 1 mole of hydrogen atoms in the ground state.
+4.    Calculate the Bohr’s radius а0 and minimal distance between 3rdand 2nd orbits.
+5.    Find the ionization energy of hydrogen atom.
+6.    Taking into account that the total energy of H2 molecule is -3070 kJ/mol (energy is measured
+from the energy of nuclei and electrons at rest, situated at infinite distance from each other),
+calculate the bond energy between H atoms in this molecule.
+      Additional data: h = 6.627∙10-34 J∙s, c = 3∙108 m∙s-1.
+
+
+
+
+                                                    -6-

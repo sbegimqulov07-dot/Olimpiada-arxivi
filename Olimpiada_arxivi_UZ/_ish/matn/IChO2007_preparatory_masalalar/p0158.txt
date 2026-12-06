@@ -1,0 +1,51 @@
+                                                                  1/ 2
+                                        ×   æ k × f × [In] ö
+                                     [P ] = ç in in        ÷
+                                            è      kt      ø
+
+                                                                         1/ 2
+                d [M]                           æ k × f × [In] ö
+5.            -       = kp × [P× ] × [M] = kp × ç in in        ÷                × [M]
+                  dt                            è      kt      ø
+Thus the order of the reaction is 1 on the monomer, ½ on the initiator.
+
+
+6. Number-average degree of polymerization Pn can be expressed as a ratio of the num-
+ber of polymerized monomer units to that of polymer chains appeared during the same
+time interval. The latter value is equal to ½ of the number of polymer end groups not in-
+volved in the polymerization process (inactive end groups of the polymer).
+                                                     Dn(M)
+                                            Pn =
+                                                   1
+                                                     Dn(tails)
+                                                   2
+
+Different stages either increase or remain unchanged the number of end groups. Namely,
+       Initiation: + 1 end group per each radical formed,
+       Propagation: 0 end groups,
+       Chain transfer: + 2 end groups,
+       Disproportionation: + 1 end group,
+       Recombination: + 0 end groups.
+
+
+So,
+                                     Rp × dt                              Rp
+                    Pn =                                  =                             ,
+                           1
+                           2
+                             ( Ri + Rt,d + 2 Rtr ) × dt       1
+                                                              2
+                                                                ( Ri + Rt,d + 2 Rtr )
+where Rp, Ri, Rt,d, Rtr are rates of propagation, initiation, disproportionation and chain
+transfer, respectively.
+
+                             Ri = 2 f in × kin × [In] = 2 × ( kt,d + k t,c ) × [P× ]2
+
+                             Rt,d = 2kt,d × [P× ]2
+
+                             Rtr = k trM [P× ][M] + k trA [P× ][A] ,
+
+
+
+
+                                                   158

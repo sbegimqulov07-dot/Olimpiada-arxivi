@@ -1,0 +1,47 @@
+Name:                                                                     Team Code:
+
+
+Problem 2                                                                              20 points
+2-1. In what year did Nathan Thompson plant the seeds?
+     Calculations:
+         Over a depth of 50 cm the apparent decay of Pb-210 was equal
+         to 356 - 178 - 89 - 44.5 - 22.5 - 11.25 - 5.63 - 2.81 - 1.39 = 8 half-lives
+         = 8 x 22 years = 176 years
+                                                                                         2 marks
+         If 1995 was the year of coring then year of arrival was
+         1995 - 176 = 1819 ( 2)
+                                                                                          1 mark
+                                                                                        3 marks
+2-2. Which step in the decay scheme explains how Pb-210 ends up in rainwater while
+     its parent U-238 is only present in the earth‟s crust?
+                   U-238 – U-234
+                   U-234 – Th-230
+                   Th-230 – Ra-226
+         3         Ra-226 – Rn-222
+                                                                                         1 mark
+2-3. Use the distribution coefficients D given in Figures 1 and 2 and rank the
+     following solvent systems for isolating Cu-64 and Co-55 by writing the numbers
+     1 to 4 in the boxes (1 is best).
+
+               A            0.2 M HCl 96% methanol                  to remove Ni-57 followed by
+                            2.0 M HCl 55% isopropyl alcohol         to remove Cu-64 followed by
+                            1.0 M HCl 55% isopropyl alcohol         to remove Co-55
+
+               B            0.2 M HCl 96% methanol                  to remove Ni-57 followed by
+                            2.0 M HCl 55% isopropyl alcohol         to remove Co-55 followed by
+                            1.0 M HCl 55% isopropyl alcohol         to remove Cu-64
+
+               C            2.0 M HCl 55% isopropyl alcohol         to remove Co-55 followed by
+                            1.0 M HCl 55% isopropyl alcohol         to remove Cu-64
+
+               D            0.2 M HCl 96% methanol                  to remove Ni-57 followed by
+                            3.0 M HCl 55% isopropyl alcohol         to remove Co-55 followed by
+                            4.0 M HCl 55% isopropyl alcohol         to remove Cu-64
+                                                                                        3 marks
+         A              B                 C                D                 Marks
+         4              1                 2                3                 3
+         3              1                 2                4                 2.5
+         4              2                 1                3                 2
+
+
+Official version                                                                          4 of 17

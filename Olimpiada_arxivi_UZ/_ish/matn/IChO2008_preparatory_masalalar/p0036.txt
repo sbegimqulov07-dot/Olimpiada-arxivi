@@ -1,0 +1,53 @@
+                      0.15
+
+
+
+
+                       0.1
+         Absorbance
+
+
+
+
+                      0.05
+
+
+
+
+                        0
+                             0         100              200         300
+                                             Time [s]
+
+
+
+f)   From this plot:
+        i.            Estimate the molar absorption coefficient.
+       ii.            Estimate the initial rate and the rate constant.
+      iii.            Estimate the half-life from the rate constant.
+      iv.             Discuss whether the estimated half-life is consistent with the plot.
+       v.             Calculate the time required to consume 99 % and 99.99 % of the compound.
+
+
+Problem 26
+Upper atmospheric (stratospheric) ozone protects us from harmful ultraviolet radiation
+coming from the Sun. On the other hand, ozone in the lower atmosphere (troposphere)
+damages the human respiratory system as well as crops and other plants, since ozone is a
+strong oxidizing agent.
+Ozone formation in urban areas can be attributed mainly to the two-step reaction
+mechanism:
+     NO2 + hν → NO + O                       k1               (1)
+     O + O2 → O3                             k2               (2)
+The first step is the photolysis of NO2, which is a common air pollutant in cities. (N.B.: k1
+includes the intensity of the solar radiation on an average sunny day.) The second step is
+the reaction of the O atom formed with atmospheric oxygen. Under atmospheric conditions
+reaction (2) is orders of magnitudes faster than reaction (1).
+Let us suppose that a small amount of NO2 (e.g. 10–7 mole fraction of air) is introduced into
+the atmosphere and only reactions (1) and (2) take place.
+
+a)   Which species is going to be in a quasi steady-state? Write down the algebraic
+     equation to calculate its concentration after an initial (so-called induction) period.
+
+b)   Write down the differential and integral rate equations describing ozone formation.
+
+
+36

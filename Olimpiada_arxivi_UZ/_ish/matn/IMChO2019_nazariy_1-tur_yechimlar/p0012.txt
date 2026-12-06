@@ -1,0 +1,58 @@
+53rd International Mendeleev Olympiad, 2019                                                                    Saint Petersburg
+1st theoretical tour                                                                                                  Solutions
+
+                                 DpSc-H
+                                              DpSc
+                                                                                                       ScDp
+
+
+                                                                                                        ScDp
+
+                                              A
+                                                                               - DpSc-H
+                                                     H2
+
+      Reaction 2. As in the previous case, based on the mass spectrum, we can find the molecular
+formula of the compound B – C5H9N, which has a degree of unsaturation 2. The information about
+hydrogenation product 10 immediately gives us the information about the order of atoms in the
+molecule 11. There are six possible ways to insert a double bond in it, giving the isomers 12 – 17.
+Among these compounds, only the compounds 16 and 17 have an intense band at 1650 cm–1 in IR
+spectrum (vibrations of C=N bond). Upon further selection, the compound 16 is rejected due to the
+fact that it evidently has a signal of aldimine proton in the region of δ > 4 ppm. So, the compound B
+is 5-methyl-3,4-dihydro-2H-pyrrole. This transformation is the intramolecular hydroamination of
+the triple bond, which is catalyzed by titanium compounds. Compound II is dimethyl titanocene,
+which is widely used in organic synthesis.3а In this case the reaction occurs through the formation of
+an intermediate with Ti=N bond, which can react with the acetylene moiety.3b
+
+
+                                                                N                 N                N
+                                                                H 12              H    13          H 14
+                     N                    N 11
+                     H 10
+                                                                                                               B
+             2-methylpyrrolidine                                N                 N                N
+                                                                H 15                   16              17
+                                                                                intense           intense
+                                                                               band in IR        band in IR
+
+
+                                                                     Me
+                                              Cp2TiMe2          Ti
+                                                                     Me
+                                                                          II
+                                                   NH2
+                                                            ∆, PhH               N
+                                                                                      B
+
+                               Cp2TiMe2                         TiCp2                 Cp2Ti N
+                         NH2                                N
+                                - 2CH4
+                                                                                                                NH2
+
+                                                                                                  HN
+                     N                        HN                                      Cp2Ti
+                                                                                            NH
+      Reaction 3. The analysis of the molecular mass of the product gives that it is equal to two
+molecular masses of the initial isocyanate minus 44. This clearly indicates that the gas C is CO2,
+
+                                                          - 12 -

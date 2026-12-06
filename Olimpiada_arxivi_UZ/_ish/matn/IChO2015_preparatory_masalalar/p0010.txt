@@ -1,0 +1,49 @@
+IChO-2015
+
+
+Problem 3. Carnot cycle
+
+
+In the following graph, a reversible Carnot cycle for an ideal gas is shown in «pressure-
+temperature» coordinates. A cycle consists of two isotherms and two adiabates.
+
+
+                       6
+                       5
+                       4
+              p/bar
+
+
+
+
+                       3
+                       2
+                       1
+                       0
+                           250             300                   350                     400
+                                                   T/K
+
+Using this graph, calculate the following magnitudes or show that it is impossible:
+       1. The useful work of the cycle.
+       2. The efficiency η of the cycle.
+       3. The isochoric molar heat capacity of a gas.
+       4. The number of atoms in the molecule of a gas.
+
+
+                                                             1 R /CV 
+Hint: in reversible adiabatic process for an ideal gas, pV                  const where CV is the isochoric
+molar heat capacity.
+
+
+
+
+Problem 4. Quasi-equilibrium model
+
+
+Equilibrium constants are often included into the rate equations for complex chemical reactions. For
+some rapid reversible steps the ratio of concentration of products to concentration of reactants is
+assumed to be equal to equilibrium constant, though reaction as a whole still proceeds and chemical
+
+
+
+                                                 10

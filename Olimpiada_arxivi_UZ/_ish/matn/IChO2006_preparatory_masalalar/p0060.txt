@@ -1,0 +1,49 @@
+                                38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+contains an end-group suitable for simple acid-base titration, the average molecular
+weight of the polymers can be determined by end-group analysis. A main problem in
+such an approach for molecular weight determination is finding a solvent for the
+polymer that is compatible with the titration. Fortunately, an appropriate solvent system
+is available for PCL. PCL can be titrated with KOH in isopropyl alcohol/1,4-dioxane
+solvent (v/v=1/4) using 1% phenolphthalein solution in pyridine as an indicator. The
+average molecular weight, Mn, of the polymer can be calculated as follows from the
+sample weight and the number of moles of the end group:
+
+
+    Mn = weight of polymer sample in g / number of moles from end group analysis
+
+
+The degree of polymerization at specific reaction time can be obtained from Mn for each
+polymer sample.
+
+
+          DP = Mt/M0,
+          Mt; molecular weight at time t
+          M0; molecular weight of one monomeric unit
+
+
+Materials
+(R and S codes refer to risk and safety phrases for the chemicals.)
+
+
+L-alanine,
+ε-caprolactone (S 23-24/25),
+KOH (R 22-35, S 26-36/37/39-45),
+Tetrahydrofuran (THF, R 11-19-36/37, S 16-29-33),
+methanol (R 11-23/24/25-39/23/24/25, S 7-16-36/37-45),
+isopropyl alcohol (R 11-36-67, S 7-16-24/25-26),
+1,4-dioxane (R 11-19-36/37-40-66, S 9-16-36/37-46),
+1% phenolphthalein solution in pyridine (R 11-20/21/22, S 26-28)
+
+
+Apparatus
+Balance with at least 0.01 g accuracy, four 50 mL flask, four 250 mL beaker, test tubes,
+50 mL burrette, Pasteur pipette, oil bath, and hot plate stirrer, vacuum oven, mg-scale
+balance
+
+
+
+
+                                            60

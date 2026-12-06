@@ -1,0 +1,37 @@
+1
+ H NMR
+
+Chemical shifts of hydrogen (in ppm/TMS)
+
+
+
+
+H-H coupling constants (in Hz)
+                       Hydrogen type                        |Jab| (Hz)
+                         R2CHaHb                               4-20
+                      R2HaC—CR2Hb                              2-12
+                       RHaC=CRHb                     cis: 7-12; trans:12-18
+                        R2C=CHaHb                             0.5-3
+                      Ha(CO)—CR2Hb                              1-3
+                     RHaC=CR—CR2Hb                           0.5-2.5
+
+IR spectroscopy table
+                 Vibrational mode              (cm −1)               Intensity
+             alcohol O—H (stretching)         3600-3200                strong
+                 N—H (stretching)             3500-3350                strong
+                C—H (stretching)               3300                   strong
+                =C—H (stretching)             3100-3000                 weak
+                 C—H (stretching)             2950-2840                 weak
+                 CN (stretching)               2250                   strong
+                 CC (stretching)             2260-2100               variable
+                 C=O (stretching)             1850-1690                strong
+              alkene C=C (stretching)         1680-1600                 weak
+             aromatic C=C (stretching)        1600-1400                 weak
+                  CH2 (bending)               1480-1440               medium
+                  CH3 (bending)          1465-1440;1390-1365          medium
+               C—O—C (stretching)         1250-1050 (several)          strong
+                C—OH (stretching)             1200-1020                strong
+
+
+
+    54th IChO – Preparatory Problems                                              10

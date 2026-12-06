@@ -1,0 +1,45 @@
+51th International Mendeleev Olympiad, 2017                                                       Astana
+2nd theoretical tour                                                                            Problems
+Problem 3
+      Spectrophotometry is sensitive method of analysis which allows determining small
+concentrations of compounds. This method is based on absorption of light of certain wavelength by
+molecules, which is related to specific electron transitions. The Beer-Lambert law describes the
+                                                                     I
+relation between light absorption and compound concentration: A = log 0 = ecl = å e i ci l , where А
+                                                                      I         i
+
+is absorbance, I and I0 are intensities of passed and initial light, ε – extinction coefficient, l – path
+length and с – concentration. Absorption А is additive quantity.
+1.    Choose all correct answers: absorbance: а) could be negative value, b) could be larger than
+100, c) is always positive, d) does not depend on ε.
+2.    Express absorbance as function of light transmittance Т = (I / I0)·100%.
+
+                                                    H        NH2   H H   NH2
+                                                                                  λ,
+                                                              O            O             А(2)     А(3)
+                                                                                 nm
+                                                    N               N            260    0.981    1.047
+                                                    R NAD+          R NADH       340    0.325    0.433
+                                                  NAD+ + H+ + 2e-        NADH
+
+
+      Nicotinamide adenine dinucleotide (NAD) is a coenzyme existing in oxidized (NAD+) and
+reduced (NADH) forms (see the scheme) which take part in redox reactions of all live cells.
+3.    Write the reaction of oxalic acid Н2С2О4 oxidation by this coenzyme.
+      From initial solution 1 containing 25 mM of NAD+ and a deficient quantity of Н2С2О4, a 5.0-
+mL aliquot was taken and diluted to 1000 mL, to obtain solution 2. The absorbance of solution 2
+was measured at two wavelengths: 260 and 340 nm (А(2)). Simultaneously, 5.0 mL of 4.0 mM of
+NADH solution was diluted (to give solution 3) and absorbance А(3) was measured at the same
+both wavelengths. However, the laboratory assistant forgot what fold he diluted the solution. All the
+results are presented in the table. In all absorbance experiments l = 5 mm.
+4.    Using the absorption spectrum (see Fig.) point out which color has solution 1:
+      а) bluish, b) colorless, c) pale green, d) rich red.
+5.    At which wavelength in the range of 240 – 390 nm the light transmittance Т of solution 1 is
+maximal?
+6.    From the table data, estimate the NAD+ and NADH concentrations in solution 1 and find the
+extinction coefficients ε for NAD+ and NADH at 260 and 340 nm.
+7.    What fold did the poor laboratory assistant dilute the solution of NADH to obtain solution 3?
+8.    Estimate the minimal concentration of NAD detectable by this method (limit of detection), if
+the maximal detectable transmittance (T) is 99%.
+
+                                                   - 16 -

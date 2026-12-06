@@ -1,0 +1,44 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 28. Non-archea-typal form of life
+
+Molecule A, with the formula CxHyOz, where x, y, z ∈ ℕ, is found in some fossil deposits (such as
+oil), and serves as a biomarker for the presence of archaea in a particular region of the planet in
+the past.
+Molecule A can be represented using a simplified version of knot notation: each covalent bond,
+regardless of the type of atoms forming it, is represented by a strand, with the atoms themselves
+being the knots at the ends of one or more strands. The ethane molecule, written in this notation,
+looks like this:
+
+
+
+
+Using scissors, it takes 123 cuts to completely separate molecule A into individual nodes along the
+strands (the same operation with ethane requires 7 cuts). Note that two nodes are separated by the
+number of cuts equal to the number of strands between them (for example, a double bond requires
+two cuts). It is known that there is a single cut that bisects the molecule A into two identical
+fragments (similarly to ethane, as shown by the dashed line in the figure above).
+1.   Based on the data presented above, decide whether the indices x, y, and z are even or odd
+     numbers or can be either of these. Is it possible to decide wither x ≤ 60 or not? For x = 60,
+     suggest two fundamentally different theoretically possible structures that meet the conditions
+     (ignore the reality of their existence; this is just a theoretical concept).
+Hint: Using the method of incomplete mathematical induction, try to consider the dependence of
+the number of bonds on the molecular formula for the first members of the homologous series of
+alkanes or saturated alcohols, as well as the acetylene-ethylene-ethane series.
+2.   Deduce whether there exists a theoretical acyclic form of A that can be divided into two
+     identical fragments: a) by two cuts; b) by three cuts. If you answered yes, propose a molecular
+     formula supporting your choice.
+It is known that A has a molecular mass, rounded to the nearest whole number, of 595 g/mol.
+3. Without guessing, uniquely find the molecular formula of A.
+Molecule A, containing 8 stereocentres, can be cut along the strands into two types of fragments
+(fragments of the same type are defined as those that can be superimposed). Note that the cuts are
+made at equal distances from each other (the shortest number of strands between them, excluding
+branches), and one of the cuts coincides in location with the one that bisects A into two identical
+fragments as described above. Based on the experiment, A can be represented as a sequence of
+two fragments, c and d, as dccccccccd.
+
+
+
+
+                                                98

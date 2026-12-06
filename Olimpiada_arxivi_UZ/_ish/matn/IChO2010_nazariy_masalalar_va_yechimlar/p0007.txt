@@ -1,0 +1,60 @@
+         42nd International Chemistry Olympiad
+                Tokyo, July 19-28, 2010
+
+
+
+
+  Figure 2 shows an energy diagram of the atomic orbitals of helium. The arrows indicate
+the "allowed" transitions according to the spectroscopic principle.
+
+                                                           3p     3d
+                                            3s
+                                      3.6                              3.6
+                                                 [D]       [ E]
+
+                                      3.4                              3.4
+                                                 [C]       2p
+                        E / 10–18 J
+
+
+
+
+                                      3.2   2s                         3.2
+                                                 [ B]
+                                      3.0           [ A]               3.0
+
+
+
+
+                                      0.0   1s
+                    Figure 2. Energy diagram of atomic orbitals of helium
+                         when an electron resides in the 1s orbital.
+
+
+d)    Identify the transition relevant to the D3 line of helium among the transitions [A] to [E]
+      indicated in Figure 2. Mark one on the answer sheet:
+
+     [E] The energy, 3.382 × 10–19 J, matches with the energy of the transition [E]
+            between the 2p and 3d orbitals.                                        (1 pt)
+                               –19
+     cf.) Energy difference [10 J] = [A]:33.6, [B]:36.9, [C]:5.1, [D]:2.8, [E]:3.4
+
+
+e)    Which equation explains the occurance of helium in cleveite among [A] to [D] below?
+      Mark one on the answer sheet:
+
+      [A] 238U → 234Th + α
+      [B] UHe2 → U + 2He
+      [C] 240U → 240Np + β–
+      [D] 235U + n → 95Y + 139I + 2n
+
+     [A] Considering that the α particle is the nucleus of helium, α-decay [A] is the
+           relevant source of helium in such rocks. No compound of He such as UHe2
+           in [B] is known to be stable at ambient temperature. [C] is a radio active
+           decay of 240U in the thorium series. [D] is a nuclear fission reaction of 235U
+           occuring in nuclear reactors. The correct answer is [A].                 (1 pt)
+
+
+
+
+Theoretical Problems                                                                 6/32

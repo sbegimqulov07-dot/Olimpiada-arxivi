@@ -1,0 +1,43 @@
+                                                                Preparatory Problems
+
+
+
+
+      Mr(amino acid 15) = mass(a15) – mass(a14) + Mr(C) + 2Mr(O) + 2Mr(H) = 115.0
+
+                           Therefore amino acid 15 must be Pro.
+
+The difference in mass between ions y3 and y5 gives the mass of the fragment
+corresponding to amino acids 15 and 16.
+
+                   Mr(15-16 dipeptide) = mass(y5) - mass(y3) + Mr(H2O)
+
+      Mr(amino acid 16) = Mr(15-16 dipeptide) – Mr(amino acid 15) + Mr(H2O) = 131.1
+
+                      Amino acid 16 must therefore be Ile, Leu or Hyp.
+
+The mass of amino acid 10 can be determined from the difference in mass between b9 and
+b10:
+
+                   Mr(amino acid 10) = mass(b10) – mass(b9) + Mr(H2O)
+
+                                   Amino acid 10 is Ala.
+
+The difference in mass between ions y11 and y9 gives the mass of the fragment
+corresponding to amino acids 9 and 10.
+
+                   Mr(9-10 dipeptide) = mass(y11) - massr(y9) + Mr(H2O)
+
+            Mr(amino acid 9) = Mr(9-10 dipeptide) – Mr(amino acid 10) + Mr(H2O)
+
+               Amino acid 9 has a mass of 131.1, so must be Ile, Leu or Hyp.
+
+The sequence of the polypeptide is therefore:
+
+Tyr-Leu-Asp-His-Trp-Leu/Ile/Hyp-Gly-Ala-Leu/Ile/Hyp-Ala-Pro-Tyr-Pro-Asp-Pro-Leu/Ile/Hyp-
+Glu-Pro-Arg
+
+b)      The sequence is most similar to that of the horse.
+
+
+                                            33

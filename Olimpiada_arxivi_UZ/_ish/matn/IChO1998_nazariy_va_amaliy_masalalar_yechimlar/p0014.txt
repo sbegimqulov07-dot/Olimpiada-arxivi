@@ -1,0 +1,46 @@
+Problem 4                                                                      15 points
+When two hydrogen atoms come together, the 1s atomic orbitals combine to form
+bonding and anti-bonding molecular orbitals:
+                                                                       anti-bonding
+           1s      +         1s
+      H                  H                                             bonding
+
+                                                           H2
+In a similar way, we may combine the atomic orbitals of more complicated atoms to
+form molecular orbitals, taking into account the symmetry of the molecule.
+Consider the ozone molecule, O3, which is shaped like an Australian boomerang. We
+can arrange the oxygens as follows (in the yz plane) and assume that there are 1s, 2s,
+2px, 2py and 2pz orbitals on each atom.
+
+                             z
+            Ob
+      Oa           Oc                y        1s     2s   2px    2py     2pz
+
+
+The atoms Oa and Oc are "related by symmetry" and the 1s orbitals on these atoms form
+symmetric and anti-symmetric combinations:
+
+
+
+
+     Symmetric                      Anti-symmetric
+
+In this molecule the 1s atomic orbital on Ob is classified as symmetric. It can combine
+with the symmetric combination of Oa and Oc given above (but not with the anti-
+symmetric combination) to form bonding and anti-bonding molecular orbitals. The anti-
+symmetric combination is non-bonding. The final three molecular orbitals are:
+
+
+                             anti-bonding
+
+
+
+                             non bonding
+
+
+                             bonding
+
+
+
+
+Official Version                                                                 13 of 19

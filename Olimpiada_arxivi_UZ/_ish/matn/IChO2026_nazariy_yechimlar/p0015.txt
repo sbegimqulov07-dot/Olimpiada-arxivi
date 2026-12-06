@@ -1,0 +1,42 @@
+                                                                             Q2-7
+Theory
+
+
+
+                                                                                         English (Official)
+
+
+  2.6    What will be the effect if the following actions (1-4) are performed on an open         4.0 pt
+         system where a BZ reaction is taking place? Tick only one box (a-e) for each
+         case.
+
+
+          1. Adding of small amount of Ce4+
+          during Process A.                              [ a ] prolongs Process A
+          2. Adding of a small amount of Ag+             [ b ] prolongs Process B
+          during Process B.                              [ c ] Process A switches to Process B
+          3. Adding of a small amount of Br−             [ d ] Process B switches to Process A
+          during Process B.                              [ e ] oscillations stop
+          4. Continuous addition of Br− .
+
+         SOLUTION:
+
+                                        [a]   [b]    [c]    [d]   [e]
+                                  1.                 ×
+                                  2.                        ×
+                                  3.           ×
+                                  4.                              ×
+
+
+         1. “Adding of small amount of Ce4+ during Process A” will lead to the formation
+         of Br− in Process C, there will be 𝑟1 < 𝑟4 and “[ c ] Process A switches to Process
+         B”.
+         2. “Adding of small amount of Ag+ during Process B” will lead to precipitation
+         of AgBr, there will be 𝑟1 > 𝑟4 and “[ d ] Process B switches to Process A”.
+         3. “Adding of small amount of Br− during Process B” will lead to increase in
+         [Br− ]max value, accordingly, the time required to reduce [Br− ]max to [Br− ]critical
+         will be extended, so it will “[ b ] prolongs Process B”.
+         4. “Continuously adding of Br− " will lead to the concentration of Br− always
+         being above the [Br− ]critical value and Process B never switching to Process A,
+         so it will “[ e ] stop oscillations”.
+         For correct answers: 1 point each.

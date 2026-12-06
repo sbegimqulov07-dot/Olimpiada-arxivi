@@ -1,0 +1,47 @@
+                                                                                        Candidate: AAA-1
+
+
+
+
+                                Fig. 3 – Evolution of 1/∆A as a function of 1/[C]0.
+
+Calculations:
+ 1    1     1
+   = 𝑎 𝛽 ( [𝑪] + 𝐾t )                                                                      (1 point)
+∆𝐴                 0
+       𝑖𝑛𝑡𝑒𝑟𝑐𝑒𝑝𝑡
+Kt =                                                                                       (1 point)
+        𝑠𝑙𝑜𝑝𝑒
+
+
+Using either the graph or linear regression on calculator, we determine the equation
+ 1             1
+   = 0.0144 ([𝐂] ) + 2.76                    (1 point: 0.5 slope + 0.5 intercept, within 10%)
+∆𝐴                      0
+(within ± 10% for slope and intercept, no unit needed).
+          𝑦𝑍−𝑦𝑌                      𝑥𝑍.𝑦𝑍−𝑥𝑍.𝑦𝑌
+Slope = 𝑥𝑍−𝑥𝑌 ; intercept =                        ;
+                                       𝑥𝑍−𝑥𝑌
+     intercept         𝑥𝑍.𝑦𝑌−𝑥𝑌.𝑦𝑍
+So               =
+        slope      𝑦𝑍−𝑦𝑌
+       1000×4.2−100×17.2
+Kt =        17.2−4.2
+
+
+                                          Kt = 191        (2 points if within 10%, 1 point if within 20%)
+Total: 5 points
+
+Determination of the association constant Kc
+
+In tasks 7 to 9, we will determine by kinetic studies the association constant Kc, corresponding to the
+formation of the inclusion complex with Mcis, CMcis. A sample containing only Mtrans is irradiated,
+thus producing a known amount of Mcis, [Mcis]0. Mcis (free or within the inclusion complex) then
+thermally isomerizes into Mtrans. In the absence of C, the isomerization follows a first order kinetics
+with a rate constant k1. All complexation equilibria are faster than the isomerization processes. The
+kinetic scheme corresponding to this experiment is provided in Fig. 4.
+
+
+
+
+51st IChO – Theoretical Exam                                                                           32

@@ -1,0 +1,49 @@
+                             30th International Chemistry Olympiad Preparatory Problems
+
+                                                        (Bq mL-1)               (Bq mL-1)
+                                      71Zn            261                   0.104
+                                      67Ga            6.96 × 107            2.78 × 104
+                                      68Ge            6.9995 × 107          2.80 × 104
+
+b).   71Zn has too short a half-life to remain active for long: after 30 minutes, almost all
+
+      of the activity has ceased. The count rate, especially after dilution into the
+      patient's blood volume, is too low to give a reliable measurement. Furthermore,
+      such a short half-life means that the nuclide needs to be synthesized for each
+      patient: it has negligible storage time!
+      68Ge has the opposite problem: it's still almost as active after 30 minutes, and with
+
+      a half-life of almost a year will remain active over a very long time. If the nuclide
+      is retained within the patient, this means that the patient is being subjected to an
+      unacceptably high dose of radiation over this period, with consequent dangers of
+      cellular damage etc.
+      67Ga has a lifetime which is sufficiently long for convenience, but sufficiently
+
+      short that a reliable measurement (of blood volume) can be made using a
+      comparatively small dose of radioactive material.
+c).
+            71
+            30Zn                  →      71
+                                         31Ga   + -10 e (+ γ)
+            67                           67
+            31Ga   + -10 e        →      30Zn   (+ γ)
+            68
+            32Ge   + -10 e        →      68
+                                         31Ga   (+ γ)
+
+d).   i). The radiopharmaceutical initially contains (1.025 × 10-2 g / 69.72 g mol-1 =)
+      1.47 × 10-4 moles Ga, and therefore contains (1.47 × 10-4 × 5.0 x 10-7 =) 7.35 ×
+      10-11 moles of 67Ga (i.e. 4.43 × 1013 atoms of this nuclide).
+            For radioactive decay, first-order kinetics gives
+               Rate = It = k nt(67Ga),
+            (where It is in Becquerels and nt(67Ga) is the number of atoms of 67Ga
+            present at time t),
+            and k = ln(2) / t1/2, where t1/2 = 78.25 hr = 2.817 × 105 s.
+            Thus, k = 2.461 × 10-6 s-1 and I0 = 1.09 × 108 Bq (in 100 mL at t = 0).
+
+            In the 1 mL dose at t = 8 hr,
+               It = I0 e–(t / t1/2) × Vdose / Vtotal = 1.09 × 108 Bq × e–(8/78.25) × 1/100
+               It = 9.84 × 105 Bq.
+
+
+Melbourne, Australia, July 1998                                                              75

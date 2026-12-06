@@ -1,0 +1,58 @@
+         42nd International Chemistry Olympiad
+                Tokyo, July 19-28, 2010
+
+
+
+
+ Argon is also found in minerals such as malacon.
+
+
+f)    Which equation explains the occurance of argon in rocks among [A] to [D] below?
+      Mark one on the answer sheet.
+
+      [A] ArF2 → Ar + F2
+      [B] ArXe → Ar + Xe
+      [C] 40K → 40Ar + ε/β+ (electron capture / positron emission)
+      [D] 126I → 126Ar + β–
+
+     [C] [C] is a well-known radioactive decay reaction occurring with a half-life of the
+           order of the age of the earth. No stable compound of Ar, such as ArF2 or
+           ArXe, can be expected. Products of [D] should be 126Xe + β–. The correct
+           answer is [C].                                                           (1 pt)
+
+  One of the strongest evidences for the monoatomicity of argon and helium is the ratio of
+the heat capacity under constant pressure to that at constant volume, γ = Cp / CV, which is
+exactly 5/3 (1.67 ± 0.01) for a monoatomic gas. The ratio was derived from the
+measurement of speed of sound vs by using the following equation, where f and λ are the
+frequency and wavelength of the sound, and R, T, and M denote the molar gas constant,
+absolute temperature, and molar mass, respectively.
+                   γ RT
+      vs = f λ =
+                    M
+For an unknown gas sample, the wavelength of the sound was measured to be λ = 0.116
+m at a frequency of f = 3520 Hz (Hz = s–1) and temperature of 15.0 °C and under
+atmospheric pressure (1.013 × 105 Pa). The density ρ of the gas for these conditions was
+measured to be 0.850 ± 0.005 kg m–3.
+
+
+g)    Calculate the molar mass M [kg mol–1] of this gas.
+
+
+                                    nM
+     The density ρ is given by ρ =     .                           [or equivalent]   (1 pt)
+                                     V
+     By combining with the ideal gas law gives:
+           ρ RT 0.850 × 8.314 × 288.15
+      M=        =                                                  [or equivalent]   (1 pt)
+             p          1.013 ⋅ 105
+      = 2.01 × 10 kg mol–1. (20.1 g mol–1)
+                  –2
+                                                                                     (1 pt)
+
+
+                                                   M=                                kg mol–1
+
+
+
+
+Theoretical Problems                                                                  7/32

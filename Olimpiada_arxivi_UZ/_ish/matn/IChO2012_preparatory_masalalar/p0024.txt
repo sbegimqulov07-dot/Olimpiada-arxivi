@@ -1,0 +1,46 @@
+                                       Preparatory Problems IChO 2012
+f) Predict the variation of the rate constant for the reaction of 4H with 5 as pyridine
+  concentration is increased.
+g) Explain the observed variation of the isotope effect of reactions of 1 with the structure of the
+  diazonium salt used (all reactions in the absence of pyridine):
+
+Diazonium ion:        N2         N2          N2
+
+
+
+
+                                       Cl
+
+                      Cl                     NO2
+
+
+k1H/k1D:            6.55        5.48        4.78
+
+
+Problem 16. Fluorescent Lamps: Heating Inert Gas Atoms by Electrons
+
+
+Fluorescent lamps provide around 80% of the world’s needs in artificial lighting. They
+consume several times less energy per light output than incandescent light bulbs, and hence are
+important in the fight to reduce world’s energy consumption. Fluorescent lamps are filled with
+low pressure noble gas, such as argon, and also mercury vapor at even lower pressure.
+Electrical discharge in fluorescent lamps causes partial ionization of Hg, resulting in
+emergence of electrons and equal number of ionized Hg atoms. Collisions of electrons with
+neutral Hg atoms lead to the electronic excitation of the latter atoms, which emit UV light
+when decaying back to the ground state. The UV light strikes the glass surface of the tube
+covered with a phosphor, which produces a glow of visible light that we can see.
+  The electric field between the tube cathode and the anode continuously transfers energy to
+the electrons. The electrons redistribute the energy among themselves, quickly reaching the
+temperature on the order of 11,000 K. Similarly, neutral Ar atoms also quickly equilibrate
+thermally among themselves. However, because of a very large mass mismatch between
+electrons and argon, collisions between electrons and Ar atoms are extremely inefficient in
+transferring the electrons’ energy to Ar atoms. Hence, the argon temperature in a tube is much
+lower than the electrons’ temperature.
+  Using the steady state approximation, find the steady state temperature of neutral Ar gas in
+middle column of the fluorescent lamp, given that electrons’ temperature, Te, is 11,000 K and
+the temperature of the outer tube wall, Twall, is 313 K.
+
+
+In all calculations use the following specific parameters describing a typical fluorescent lamp
+having dimensions of 120 cm in length and 3.6 cm in diameter, and Ar pressure of 3 Torr
+                                                   24

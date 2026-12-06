@@ -1,0 +1,43 @@
+        Write the high spin and the low spin configuration that may exist for this complex.
+
+                                                                             eg
+                            eg
+
+                                t2g                                           t2g
+                                                              Low spin configuration
+            High spin configuration
+                                                                                       2 marks
+Which configuration , high or low spin , is the correct one (please tick)?
+
+                    High spin
+
+                     Low spin
+                                                                                        1 mark
+The best evidence to support your answer for this high/low spin selection:
+                    Color
+                    Elemental analysis data
+                   Magnetic moment
+                    Molar conductance
+                                                                                     1 mark
+            We can use a simple relation between number of unpaired electrons and the
+            magnetic moment as follows.
+                    μ           n(n  2)
+
+            where  is the so-called ‘spin-only’ magnetic moment and n is the number of
+            unpaired electrons. Thus , for high spin case ,
+                              5(5  2)    35  5.92 B.M.
+
+            And for low spin case ,         1(1  2)       3  173
+                                                                   . B.M
+            The measured magnetic moment ,  , of A given in Table 4b is 6.13 B.M.
+            which is in the range for high spin case . Therefore , we can conclude that A
+            would exist as a high spin complex.
+
+4-7.    max of complex A is          450      nm.
+                                                                                        1 mark
+        From Table 4c , the color absorbed is complementary to the color seen.
+
+
+
+
+Version 22.30   Page 10 of 69

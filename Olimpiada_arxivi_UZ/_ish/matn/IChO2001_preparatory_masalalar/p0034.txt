@@ -1,0 +1,44 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+           Identify the missing species and numbers.
+
+b.         Consider the first of the reactions above. The unstable fission fragments
+           undergo successive β-decays giving          Zr and   Ce. Write down the net nuclear
+           reaction and calculate the total energy released in MeV. You are given the
+           following data on atomic masses :
+
+           m ( 235 U) = 235.0493 u
+           m (94 Zr) = 93.9063 u
+           m (140 Ce) = 139.9054 u
+           mn    =    1.00866 u
+           1u    =    931.5 MeV/c 2
+
+c.         1 kg of natural uranium metal was put in a nuclear research reactor. When the
+           total energy released reached 1 Mega Watt Day (MWd), it was removed from
+           the reactor. What would be the percentage abundance of 235U in the uranium
+           metal at that time, if it is 0.72% in natural uranium. Your result in b. above may
+           be taken to be the average energy released per fission. Assume that all the
+           energy is due to fission of 235U only.
+
+Problem 8 Radioactive decay
+
+The radioactive isotope 210Bi is the daughter product of 210Pb and decays by β -
+emission to 210Po, which is also radioactive. 210Po decays by α-emission to the stable
+206
+     Pb.
+
+210                β          210             β          210           α         206
+     Pb                           Bi                       Po                       Pb
+            T1/2 = 22.3 y              T1/2 = 5.01 d             T1/2= 138.4 d
+
+A sample of radiochemically pure 210Bi was freshly isolated from 210Pb and was
+allowed to stand for the growth of 210Po. The radioactivity of the freshly purified 210Bi
+sample was 100 µCi. (1 Ci = 3.7 x 1010 disintegration per second)
+
+a.         What is the initial mass of the sample (210Bi)?
+
+b.         Calculate the time it takes for the amount of 210Po in the sample to grow to its
+           maximum value. How much is the maximum amount of 210Po?
+
+
+  14                                                                      Mumbai, India, July 2001
+14

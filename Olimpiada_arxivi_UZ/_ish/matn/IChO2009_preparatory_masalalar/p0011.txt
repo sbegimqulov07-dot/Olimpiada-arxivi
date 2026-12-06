@@ -1,0 +1,48 @@
+                                                                Preparatory Problems
+
+   b) Show that the overall rate of production of NH3 is given by
+
+                               d[ NH3 ]
+                                        = k2nd [ N + ][H 2 ]
+                                  dt
+
+   where k2nd is the second order rate constant for the reaction. Give an expression
+   for k2nd in terms of the rate constants for the elementary steps, k1 to k6.
+
+   c) What is the origin of the activation energy in a chemical reaction?
+
+The rates of many ion-molecule reactions show virtually no dependence on
+temperature.
+
+   d) What does this imply about their activation energy?
+
+   e) What relevance does this have to reactions occurring in the interstellar
+      medium?
+
+
+Problem 8          Simple collision theory
+For the elementary gas phase reaction H + C2H4 → C2H5, the second-order rate
+constant varies with temperature in the following way:
+
+              T/K                      198         298         400     511        604
+
+ k × 1012 / cm3 molecule–1 s–1        0.20        1.13         2.83    4.27       7.69
+
+   a) Use the data to calculate the activation energy, Ea, and the pre-exponential
+      factor, A, for the reaction.
+
+The simple collision theory of bimolecular reactions yields the following expression
+for the rate constant:
+
+                                       8k BT  ⎛ E ⎞
+                              k =σ         exp⎜ − a ⎟
+                                        πμ    ⎝ RT ⎠
+
+where μ is the reduced mass of the reactants and σ is the reaction cross section.
+
+   b) Interpret the role of the three factors in this expression; σ, the exponential, and
+      the square-root term.
+
+
+
+                                             10

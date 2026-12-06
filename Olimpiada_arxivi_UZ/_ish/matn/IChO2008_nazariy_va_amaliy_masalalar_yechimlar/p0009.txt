@@ -1,0 +1,53 @@
+Name:                                                                   Code: XXX-
+
+Problem 2                                                     7% of the
+total
+        Task 2
+        18
+
+
+Determine the structure of the compounds A-H (stereochemistry is not expected), based
+on the information given in the following reaction scheme:
+
+                    Pd                       radical                      ZnCl2
+         A                         B                           C                          D
+                  + 5 H2                                                  H2O
+                                ( C10H18 ) oxidation        (C10H18O)
+                                                                                                  1. O3
+450°C                                                                                         2. Zn/H+
+
+
+                 Pd/C, 350°C                 1. Pd/H2                    Na2CO3, 
+             H                      G                          F                              E
+                  H2O,  8 H                2. NaBH4
+                                                                             H2O
+
+
+Hints:
+     A is a well-known aromatic hydrocarbon.
+     A hexane solution of C reacts with sodium (gas evolution can be observed), but C
+      does not react with chromic acid.
+       13
+         C NMR spectroscopy shows that D and E contain only two kinds of CH2 groups.
+     When a solution of E is heated with sodium carbonate an unstable intermediate
+      forms at first, which gives F on dehydration.
+A                          B                            C                     D
+                                                               OH
+
+
+
+
+H                          G                            F                     E
+                                        HO                                                O
+                                                                    O
+
+
+
+
+                                                                                          O
+
+
+
+
+                                                                    2 pts each, 4 pts for F
+40th IChO Theoretical Problems, Official English version                                             9

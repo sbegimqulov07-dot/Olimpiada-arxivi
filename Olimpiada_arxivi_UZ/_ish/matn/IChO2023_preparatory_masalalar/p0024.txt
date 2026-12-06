@@ -1,0 +1,43 @@
+                                                                              Q3-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+What to do with CO2
+The electrochemical reduction of CO2 (in the following denoted CO2 RR) has the great potential to sub-
+stantially contribute to the closing of the so-called anthropogenic carbon cycle.
+What renders the CO2 RR particularly appealing is that value-added products such as high energy density
+fuels (e.g. methanol, ethanol, and n-propanol) or chemical feedstock (e.g., formic acid, ethylene, and
+syngas (CO/H2 )) can be produced using the surplus of renewable electricity originating from solar, hydro
+and wind sources. The counter reaction to the CO2 RR taking place on the anode side of the electrolysis
+cell is typically the oxidative oxygen evolution reaction (OER).
+Key to the CO2 RR process is the use of specific catalyst materials which control both the overall CO2 RR
+rate and the resulting product distribution. The product distribution of an electrolysis event is typically
+expressed in terms of the so-called Faradaic efficiency (𝐹 𝐸𝑝𝑟𝑜𝑑𝑢𝑐𝑡 in %). This quantity can be derived
+from the ratio of the charge consumed for the production of a specific electrolysis product (𝑄𝑝𝑟𝑜𝑑𝑢𝑐𝑡 ) and
+the total charge (𝑄𝑡𝑜𝑡𝑎𝑙 ) transferred at the electrode surface during the electrolysis reaction:
+
+                                                      𝑄𝑝𝑟𝑜𝑑𝑢𝑐𝑡
+                                       𝐹 𝐸𝑝𝑟𝑜𝑑𝑢𝑐𝑡 =            ⋅ 100%
+                                                       𝑄𝑡𝑜𝑡
+
+The sum of Faradaic efficiencies of all formed products adds to 100%.
+Silver (Ag) is among the most efficient CO2 RR catalysts for the production of carbon monoxide (CO).
+A recently developed fabrication method of high surface area catalysts is based on the simultaneous
+release of H2 and the electrodeposition of metals on the cathode producing metal foam. A prime example
+of such novel porous catalyst material is presented at various length scales in Figure 1a-d for a silver
+catalyst.
+
+
+
+
+                    Figure 1: a-d) Scanning electron microscopy of a novel Ag foam.
+
+
+The effective surface area of this foam can be calculated using electrochemical techniques. A peak cur-
+rent 𝑖𝑝 in mA is measured against the potential sweep rate 𝑣 in V/s. The peak current 𝑖𝑝 is proportional
+to the surface area 𝐴 and the potential sweep rate 𝑣 measured in V/s.
+This relationship is represented by the Randles-Sevcik equation valid for reversible systems at room tem-
+perature.

@@ -1,0 +1,36 @@
+Part C.
+        The metal oxide catalyst contains oxygen atoms on its surface that serve as active sites
+for the ODH. Denoting red* as a reduced site and O(s) as an oxygen atom on the surface of the
+catalyst, one of the proposed mechanisms for the ODH in the presence of the catalyst can be
+written as follows:
+
+       C3H8(g) + O(s) 
+                       k1
+                          C3H6(g) + H2O(g) + red*                                                (1)
+
+       C3H6(g) + 9O(s) 
+                        k2
+                           3CO2(g) + 3H2O(g) + 9red*                                             (2)
+
+       O2(g) + 2red* 
+                      k3
+                         2O(s)                                                                   (3)
+                         number of reduced sites
+       Given                                      , the rate laws for the above 3 steps are:
+                       total number of active sites
+
+          r1  k1 pC3H8 (1   ) ,
+          r2  k 2 pC3H 6 (1   ) ,
+       and r3  k 3 pO2  .
+
+1-C) Assuming that the amount of oxygen atoms on the surface stays constant at any time of
+reaction, calculate  as a function of k1, k2, k3, pC3 H 8 , pC3 H 6 , and pO2 .
+
+
+
+   Calculation:
+
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand                          8

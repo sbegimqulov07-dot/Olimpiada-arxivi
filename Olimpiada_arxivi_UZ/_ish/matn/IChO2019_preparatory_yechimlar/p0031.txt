@@ -1,0 +1,45 @@
+     Then, a linear regression of the plot gives:
+
+
+
+                                                             y = 9.65 x – 1.54
+                                                                r² = 0.994
+
+
+
+
+     From which we estimate EA = R × 1000 × 9.65 = 80.2 kJ mol–1.
+
+9. Correct answers: Anything that makes k increase, makes also η decrease, so:
+   I) η decreases (Transesterification catalyst increases k)
+   II) η increases (Lower temperature decreases k, see Arrhenius)
+   III) η decreases (Transesterification can be base-catalyzed or acid-catalyzed)
+
+
+
+Problem 18. A kinetic study of the Maillard reaction
+1.
+
+
+
+
+                                (only the intermediates are required)
+
+2. The rate equations can be written:
+                                           d[Fru]
+                                        −         = 𝑘1 [Fru]𝛼
+                                             d𝑡
+                                       d[I]
+                                     −      = −𝑘1 [Fru]𝛼 + 𝑘2 [I]
+                                        d𝑡
+3. Correct answers:
+   Equilibrium constants can depend on temperature.
+   Rate constants can depend on pH.
+   Rate constants can depend on temperature.
+
+4. S(IV) is known to react with Ellmann’s reagent to form a colored compound with an
+   absorbance maximum at 412 nm. Hence, 412 nm is an appropriate wavelength to work at
+
+
+
+51st IChO – Preparatory problems – Solutions                                        31

@@ -1,0 +1,42 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+2nd theoretical tour                                                                          Solutions
+from paragraph 2a, the complexation reaction (Ca, Mg)2+ + H2Y2– ® (Ca, Mg)Y2– + 2H+ acidifies
+the medium even further; therefore. H2Y2– and its monoprotonated form H3Y– will be present in the
+solution. We can calculate their concentrations: the amount of EDTA added: 30 L · 1.00 M / 103 L
+= 30 mM, then the excess of EDTA after the complexation was: 30.0 – (2.9 + 2.0) = 25.1 mM.
+When interacting with the metal ions, the above reaction produces a double amount of hydrogen
+ions: 2 · (2.9 + 2.0) = 9.8 mM, some of which will react with hydrocarbonate (0.9 mM), which will
+form CO2, while 9.8 – 0.9 = 8.9 mM of H+ will react with an excess of H2Y2– to form 8.9 mM of
+H3Y–, leaving 25.1 – 8.9 = 16.2 mM H2Y2– (where 25.1 mM is the total concentration of EDTA not
+bound to metals). So, the pH will be determined by H3Y– (8.9 mM) and H2Y2– (16.2 mM). It is
+possible to estimate the pH of such a mixture from the expression for the second acidity constant of
+EDTA (Henderson-Hasselbach formula): K2 = [H+][H2Y2–] / [H3Y–], whence [H+] = K2·[H3Y–] /
+[H2Y2–] = 2.1·10–3· 8.9 / 16.2 = 1.2·10–3, рН 2.9 (2 points). At this acidity the dissolved CO2 will
+not affect the pH. In this calculation, we neglected some amount of H4Y, which will be present at
+pH 2.9. However, the result obtained is purely theoretical: in fact, such a low pH value will not be
+achieved upon adding EDTA. The reason for this is that the acidity increases significantly upon
+complexation, which is therefore incomplete (calcium and magnesium complexes with EDTA in an
+acidic medium are unstable).
+      с. Upon the addition of alkali, practically all of the CO2 will transfer into the hydrocarbonate
+(it can be shown that this form of carbonic acid predominates at pH 8.0). By problem situation, CO2
+did not evaporate; then its concentration is 1.8 mM. Besides, the following formula should be
+fulfilled: K3 = [H+][HY3–] / [H2Y2–], or 6.9·10–7 = 1·10–8·[HY3–] / [H2Y2–], or [HY3–] / [H2Y2–] = 69
+(i.e., almost all EDTA at pH 8.0 exists as HY3–). Then, with a total concentration of free EDTA
+equal to 25.1 mM (see the previous paragraph), we should have 0.36 mM H2Y2– and 24.74 mM
+HY3–. Before the addition of alkali, there were 8.9 mM H3Y– and 16.2 mM H2Y2– (1 point), then
+8.9 mmol of alkali would be required for the conversion of all HY3– into H2Y2– and 24.74 mM for
+the conversion of H2Y2– to HY3– (the required 0.36 mM H2Y2– will remain), totally 33.7 mM
+(1 point), and together with the alkali spent for CO2, it will amount to 35.5 mM, or 35.5 L of 1 M
+alkali per cubic meter of the mixture (1 point, 3 points in total).
+
+
+
+
+Problem 2 (author Kandaskalov D.V.)
+1.    Using equation (1), we can write potential E as a function of рН:
+                                          [H + ]test
+                             DE = S × log +          = S × ( pHinner - pHtest )
+                                         [H ]inner
+
+
+                                                     - 15 -

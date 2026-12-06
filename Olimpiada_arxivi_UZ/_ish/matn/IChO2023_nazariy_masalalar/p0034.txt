@@ -1,0 +1,39 @@
+                                                                                    Q7-3
+Theory
+
+
+                                                                                                English (Official)
+
+
+2. The plot of 𝑣0𝑖 vs 𝑣0𝑖 /[Si ]0 , known as Eadie–Hofstee plot, for SA , SB , SC , with rate given per active site
+(𝑣0𝑖 ), is shown below, but the scale and the legend are omitted.
+
+
+
+
+3. When E is saturated with SA , SB , SC , the catalytic turnover number (TON) for SC per site is 10200 min−1 ,
+and 2023 PA , PB , PC , product molecules in total are synthesized per second. At the same time, no more
+than 5.94 ⋅ 106 molecules of PA and PB are detected to form per hour.
+
+
+4. At equimolar concentrations of SA , SB , SC , which are at least 1000 times lower than corresponding 𝐾𝑀
+values, the PA , PB , PC , concentrations become proportional to the catalytic efficiency (𝜀𝑖 = 𝐾𝑘𝑖3 ), and
+                                                                                                   𝑀,𝑖
+their ratio is 3 ∶ 2 ∶ 5, respectively.
+
+
+5. Two ESi complexes have equal rate constants for dissociation to E and Si . The activation barrier for
+                                                            −1
+the reaction of ESC into the initial compounds is 1266 J mol higher than for the reaction into the final
+products. Assume that the pre-exponential factors are equal for both reactions and 𝑇 = 25 ∘ C.
+
+                                          −1
+6. For E + Si reaction: 𝑘𝑐1 = 1.57 ⋅ 107 M s−1 and 𝑘𝑎1 = 𝑘𝑏1 .
+
+     7.5     Fill in the table on the answer sheet and provide your calculations.                       17pt
+             Hints:
+                  • Use information from 1. and 2. to find the relation between 𝐾𝑀,𝐴 , 𝐾𝑀,𝐵
+                    and 𝐾𝑀,𝐶 (<, >, =).
+                  • Information from 3. and 5. allows you to complete the first column (num-
+                    ber of active sites for each substrate) and the last row (all the constants for
+                    substrate SC ) of the table. Check that the sum of active sites is equal to 5.

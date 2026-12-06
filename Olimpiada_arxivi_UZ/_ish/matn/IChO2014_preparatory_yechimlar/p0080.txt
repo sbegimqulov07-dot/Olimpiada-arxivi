@@ -1,0 +1,38 @@
+            46th International Chemistry Olympiad                         Preparatory Problem
+                 Hanoi, Vietnam – 2014                                    Solutions
+
+                                                 d [ P]
+                                       Rate =           = k2 [ I ]
+                                                  dt
+With regard to the stability of the intermediate I, the two possibilities, which may be
+considered, are
+i) If k-1     k2, means the rate of reconversion of I into asp and OH- is significantly
+greater than the rate with which it undergoes to give the P, the concentration of
+intermediate I, [I] can be calculated by considering equilibrium (1) alone
+[I] = K[asp][OH-]
+Where equilibrium constant K = k1/k-1 and, therefore
+Rate of the reaction = k2K[asp][OH-]
+which is matching well with experimental results.
+ii) If intermediate complex I is much less stable species, means the rate of its
+conversion to product (step 2) is not small compared with the reverse rate in step 1. In
+this case, the concentration of I must be calculated by using steady-state treatment.
+By applying the steady state with respect to [I], we get
+                                  k1[asp ][OH − ] = k−1[ I ] + k2 [ I ]
+
+                                                   k [asp ][OH − ]
+or                                           [I ] = 1
+                                                      k −1 + k 2
+
+and, therefore
+                                             k1k2 [asp ][OH − ]
+                          Rate of reaction =
+                                                   k −1 + k 2
+
+However, when k-1         k2, the rate law becomes same as case 1. Thus, the steady
+state treatment is the general one, and reduces to the equilibrium treatment when k-1
+     k2.
+Conclusion: if the equilibrium in step 1 is controlled throughout the reaction
+process (step 1 is very fast and represents rapid pre-equilibrium to the rate), the
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                         171

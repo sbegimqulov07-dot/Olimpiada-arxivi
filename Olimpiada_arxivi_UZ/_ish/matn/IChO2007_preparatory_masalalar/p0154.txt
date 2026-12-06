@@ -1,0 +1,45 @@
+6. PEP cuts off the 8th amino acid residue from Ang (3-8), revealing that proline is the 7th
+residue in Ang I. Molecular mass of the 8th eighth amino acid in Ang I is: 774 – 627 + 18 =
+165, which corresponds to Phe.
+
+
+Heptapeptide Y is Ang (1-7). ACE catalyzed hydrolysis can lead only to one pentapeptide,
+Ang (1-5). Molecular mass of the 6th amino acid, which is released from Y as a part of the
+dipeptide, is: 1045 – 664 – 165 – 115 + 3×18 = 155, which corresponds to His.
+
+
+Thus, C-terminal amino acid of Ang II is Phe, and dipeptide released from Y is His-Pro.
+
+
+7. Only two tetrapeptides are formed when octapeptide Ang II is treated with chymotrypsin.
+This means that one the following amino acids: Tyr, Phe or Leu is among the first 7 amino
+acids and occupies the 4th position. Phe was earlier established as the 8th amino acid, and
+can be thus omitted from subsequent considerations. If the 4th position is occupied by Leu,
+Tyr should be either the 3rd or 5th residue (the 10th position is already occupied by either
+Leu or Ile, see answer to question 2), which will result in a complicated mixture of products
+of chymotrypsin catalyzed hydrolysis. Thus, the 4th amino acid is Tyr. For similar reasons,
+Leu can be placed in the 3rd or 5th position. So, it is Leu that occupies the 10th position.
+
+
+There are only two positions (the 3rd and 5th) and two amino acids (Val and Ile) left. Exact
+assignment can be done by calculating possible molecular masses of tetrapeptides formed
+as a result of Ang II treatment with NEP.
+
+
+Variant 1. Val – 3, Ile – 5: M(angiotensin (1-4)) = 133 + 174 + 117 + 181 – 3×18 = 551;
+                            M(angiotensin (5-8)) = 131 + 155 + 115 + 165 – 3×18 = 512;
+
+
+Variant 2. Val – 5, Ile – 3: M(angiotensin (1-4)) = 133 + 174 + 131 + 181 – 3×18 = 565;
+                            M(angiotensin (5-8)) = 117 + 155 + 115 + 165 – 3×18 = 498.
+
+
+It is seen that Variant 1 is in agreement with the task conditions. Finally, Ang I structure:
+                          Asp-Arg-Val-Tyr-Ile-His-Pro-Phe-His-Leu
+
+
+8.     X1 – Ang (5-8);
+       Y1 – Ang (2-7);
+       Z1 – Ang (3-10).
+
+                                              154

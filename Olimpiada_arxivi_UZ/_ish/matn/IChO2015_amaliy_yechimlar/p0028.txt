@@ -1,0 +1,32 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.        ABC-1
+
+Note! You will get zero point for this part of the task if less than 12 values are included in the plotted
+data range.
+
+
+   4) Analyze similarly the experimental data obtained with the other DCF concentrations and with the
+       medicine solution “Control” (“DCFmed” file).
+   5) Calculate the DCF concentrations in the reaction mixtures (in mg/L). Write down the DCF
+       concentrations and initial rates in appropriate cells of the “Results” Excel sheet.
+   6) Plot the calibration graph on the “Results” sheet and use it to determine the DCF concentration
+       in the analyzed mixture prepared from the medicine (“Control”). Fill in the appropriate cells of
+       the “Results” Excel sheet with the coefficients of linear approximation of the calibration graph.
+       Calculate the DCF concentration in the medicine.
+
+
+
+
+   20 marks maximum (including 8 marks for data obtained and calculations). To be graded similarly
+   to the procedure in Task 1.
+The grading scheme takes into account two values re-measured by the Science Committee: R-squared
+value (R2) and obtained concentration of the control solution (Conc).
+    • If the value obtained is within region A, 100% of 12 marks
+    • If the value obtained is within region B, 0.1926*Conc-154.2857 (%) of 12 marks
+    • If the value obtained is within region C, 400*R2-372 (%) of 12 marks
+    • If the value obtained is within region D, -0.1926*Conc+188.5714 (%) of 12 marks
+                                       Master value – 890.1 mg/L
+
+
+   7) Write down the accepted value in the cell F10 of the “Results” sheet.
+                                                    28
+                                                          Practical examination. Official English version.

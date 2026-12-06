@@ -1,0 +1,48 @@
+                                       33rd International Chemistry Olympiad ∗ Preparatory Problems
+      Consider again the Michaelis-Menten type of mechanism to describe the
+      situation :
+                            k1
+       E + S                         ES
+                            k1'
+
+                       k3
+       E + I                         EI
+                       k3'
+
+                  k2
+           ES                     E + P
+
+
+      i.        Show that the degree of inhibition decreases with increase in
+                concentration of the substrate (for constant concentration of the
+                inhibitor), and the inhibitor ceases to be effective for large substrate
+                concentrations. (This is known as competitive inhibition.)
+
+      ii.       For    low         substrate   concentration      of   penicillin,   determine   the
+                concentration of the inhibitor that reduces the rate of the inactivation of
+                penicillin by a factor of 4. The dissociation constant of enzyme-inhibitor
+                complex is given to be 5.0 x 10−5.
+
+Problem 5 Schrödinger equation
+
+The simplest Schrödinger equation, describing a free particle confined to move in a
+one-dimensional ‘rigid box’ brings out a most basic fact: quantization arises due to
+boundary conditions on the wave function.
+
+a.   An electron of mass m is confined to move in a line along the x-axis from x = 0
+      to x = L. Between the two ends it experiences no force.
+
+      i.        Write down the (time-independent) Schrödinger equation for the wave
+                function ψ of an electron.
+      ii.       Which of the following are possible wave functions of an electron in
+                one-dimensional rigid box :
+                                                      e− kx
+                                                           n[
+                                                      cos
+                                                            L
+                                                      sin kx
+                                                            n[
+                                                      sin
+                                                             L
+ Mumbai, India, July
+                                                                                                   99

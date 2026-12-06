@@ -1,0 +1,52 @@
+Problem 2. Does water boil or evaporate?
+
+1.   When 1 mol of liquid water evaporates to water vapor at 𝑝! [bar] the entropy change is ∆𝑆"○ . The
+     entropy of the water vapor at 𝑝$ [bar] is by −𝑅 ln (𝑝$ /𝑝! ) larger than that at 𝑝0 . Therefore, when
+     1 mol of liquid water evaporates to water vapor at 𝑝$ , the change in entropy can be derived from
+     (1) as:
+                                 ∆𝑆" = ∆𝑆"○ − 𝑅 ln (𝑝$ /𝑝! )       (1% ).
+
+2.   The boiling point corresponds to the temperature where the Gibbs energy change is 0 when liquid
+     water evaporates to water vapor at 1 bar.
+     From:
+                                      ∆𝐺" = ∆𝐻"○ − 𝑇" ∆𝑆"○ = 0
+     follows that:
+                                   ∆𝐻"○
+                              𝑇" =       = 373.05 K = 99.9℃ (100℃).
+                                   ∆𝑆"○
+
+3.   The saturated vapor pressure at a given temperature is the pressure where the Gibbs energy change
+     is 0 when water evaporates at that temperature. The Gibbs energy change when water is evaporated
+     at a pressure 𝑝$ and temperature 𝑇$ can be derived from (1′) as
+                        ∆𝐺" = ∆𝐻" − 𝑇$ ∆𝑆" = ∆𝐻"○ − 𝑇$ (∆𝑆"○ − 𝑅 ln (𝑝$ /𝑝! ) )
+     When 𝑝$ is equal to the saturated vapor pressure:
+                                  ∆𝐻"○ − 𝑇$ (∆𝑆"○ − 𝑅 ln (𝑝$ /𝑝! ) ) = 0
+     then:
+                                 ∆𝐻"○ − 𝑇$ ∆𝑆"○ = −𝑅𝑇$ ln(𝑝$ /𝑝! ) (2% )
+     From 𝑝! = 1 bar, 𝑇$ = 360.15 K, ∆𝐻"○ = 4.070 × 10& J mol'$ , and ∆𝑆"○ = 1.091 ×
+     10( J K '$ mol'$ , it follows that:
+                                              𝑝$ = 0.62 bar
+
+4.   The Gibbs energy change when 1 mol of liquid water evaporates at 0.5 𝑝$ of water vapor can be
+     derived from (1% ) as:
+           ∆𝐺" = ∆𝐻" − 𝑇$ ∆𝑆" = ∆𝐻"○ − 𝑇$ (∆𝑆"○ − 𝑅 ln (0.5 𝑝$ /𝑝! ) )
+                          = ∆𝐻"○ − 𝑇$ ∆𝑆"○ + 𝑅𝑇$ ln(𝑝$ ) − 𝑅𝑇$ ln2 = −𝑅𝑇$ ln2 [from (2% )]
+     For 𝑝! =1 bar, 𝑇$ = 360.15 K, it follows that:
+                                       ∆𝐺" = −2.07 kJ mol'$
+
+5.   Before moving the piston, the partial pressure of water vapor is 𝑝) (87 ℃) = 0.62 bar (c), the
+     partial pressure of Ar is 1 − 0.62 = 0.38 bar (b), and the volume of gas is:
+                           0.10 × 8.31 × 10* × 360.15
+                                                         = 7.88 (7.9) L (d).
+                                   0.38 × 10+ Pa
+     Let 𝑛 be the number of moles of water vapor:
+                          62000 Pa × 7.88 L = 𝑛 × 8.31 × 10* × 360.15 K
+                                           𝑛 = 0.16 mol
+     Therefore, the number of moles of liquid water is:
+                                   𝑛$ = 1.00 − 0.16 = 0.84 mol (e)
+     When the piston is pulled back quickly and the volume is increased to 15.8 L, the partial pressures
+     of water and Ar decrease to:
+                                                           7.88
+                        (partial pressure of Ar) = 0.38 ×       ＝0.19 bar (f)
+                                                           15.8
+                                                    4

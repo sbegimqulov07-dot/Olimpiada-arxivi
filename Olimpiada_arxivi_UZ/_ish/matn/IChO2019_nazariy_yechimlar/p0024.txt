@@ -1,0 +1,52 @@
+                                                                                      Candidate: AAA-1
+
+
+                                                   62n
+M (M B )  M (M B (NO3 ) n )  n  M ( NO3 )               62n  21.22n g mol -1
+                                                 1  0.255
+Finally we find B: Ca(NO3)2                                                             (2 points)
+MA: K and MB: Ca
+                                              A:       KNO3           and B:           Ca(NO3)2
+Total: 6 points (3 points for each correct compound).
+To obtain A, 262.2 g of solid compound C were added to the solution containing 442.8 g of B. B is
+known to be in excess. As a result, 190.0 g of white precipitate D were formed and removed by
+filtration. The filtrate was evaporated, and the obtained solid mixture E was heated until the mass of
+the sample (containing only nitrites, NO2−) was constant. The only gaseous product was dioxygen:
+60.48 L at 0 °C at 1 atm (dioxygen can be considered as an ideal gas).
+
+2.   Calculate the composition (in w%) of mixture E considering that it contained only compounds A
+     and B and no other impurities, and that C was taken in pure anhydrous state.
+
+We have the following reaction: Ca(NO3)2 + C → KNO3 + D(s)
+As Ca(NO3)2 is in excess thus C is the limiting reactant. All compound C was consumed and
+D was precipitated, thus the mixture E represents a mixture of Ca(NO3)2 in excess and KNO3
+which was formed. Using the mass conservation law, we can calculate the mass of the mix E:
+m(nitrates) = m(A) + m(B) ‒ m(D) = 442.8 + 262.2 ‒ 190 = 515.0 g               (2 points)
+The reactions of the decomposition of both nitrates can be written:
+Ca(NO3)2 = Ca(NO2)2 + O2
+2KNO3 = 2KNO2 + O2
+                                                        (1 point for each equilibrated reaction,
+                                         ‒0.5 point per reaction if the coefficients are wrong)
+
+Now we can calculate the amount of O2:
+PV  n(O 2 )  RT
+               PV 101.325  60.48
+ n (O 2 )                       2.70 mol
+               RT 8.314  273.15
+                                                                                       (2 points)
+[It is not necessary to calculate the amount of O2, which is the same as the initial amount of
+Ca(NO3)2.]
+
+Now we can write the following equation for the numbers of moles, assuming that the mass of
+A is x g and the mass of B is (515 – x) g.
+   x      515  x
+                  2.70  x  383.8 g                         (2 points)
+2  101     164
+So the mass of A (KNO3) is 383.8 g and the mass of B is 131.2 g (Ca(NO3)2).
+And thus the w% of A is 74.5% and w% of B is 25.5%.                    (1 point)
+
+                                      w% of A:         74.5           and of     B:           25.5
+
+Total: 9 points
+
+51st IChO – Theoretical Exam                                                                         24

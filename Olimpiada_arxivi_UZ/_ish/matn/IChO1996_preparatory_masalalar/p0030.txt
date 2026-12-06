@@ -1,0 +1,57 @@
+28a. Olimpiada Internacional de Química - Problemas preparatorios                             www.haibinh.tk
+
+
+
+
+2.- Las concentraciones de protones y electrones en el espacio interestelar son extremadamente pequeñas, así que la
+         distancia promedio entre un electrón y un protón (es decir, un núcleo de átomo de hidrógeno) puede ser
+         muy grande. Además, cualquier par electrón-protón puede ser teóricamente considerado como un átomo
+         de hidrógeno aunque con el electrón ocupando una órbita muy distante. ¿En qué número cuántico
+         principal el radio orbital del electrón podría exceder 1 mm, de tal forma que el átomo podría ser (con
+         mucha imaginación) visible a simple vista?
+
+
+3. En la práctica, los átomos de hidrógeno en el espacio interestelar son detectados por la medición de su espectro
+         de excitación, el cual se provoca como resultado de la transición electrónica n → n-1. Las frecuencias de
+         tales transiciones están descritas por la fórmula de Planck:
+
+                                                              -
+                                                     ν = E n E n -1                                                 (4)
+                                                              h
+
+
+Calcule la frecuencia de transición para el átomo de hidrógeno mencionado en la pregunta 2, dada la frecuencia
+         4.571⋅1014 s-1 para la transición 3 → 2. ¿Puede este átomo ser detectado por un radiotelescopio en la
+         Tierra, si el la frecuencia más baja que puede atravesar la atmósfera terrestre es 107 s-1 (10 MHz)?
+
+
+4.- Los cálculos de la estructura electrónica de átomos pesados frecuentemente deben tomar en consideración
+         efectos relativistas, porque los electrones internos de los átomos pesados se mueven a muy altas veloci-
+         dades. Uno de los efectos es un incremento de la masa de un electrón en movimiento:
+
+                                                              m0
+                                                     mr =            2
+                                                                                                                    (4)
+                                                              1 - v2
+                                                                  c
+
+
+
+Aquí mo es la masa del electrón en reposo, v es la velocidad del electrón, y c es la velocidad de la luz
+         (c = 3⋅105 Km/s). ¿Cuál es el primer elemento para el cual la masa relativista de un electrón 1s se
+         incrementa en más de un 25% con respecto a su masa en reposo? ¿Como afecta este incremento de masa a
+         la energía del electrón, comparada con la energía no relativista?
+
+
+
+
+         PROBLEMA 44.
+
+         Uno de los fundadores de la radioquímica moderna, el físico Austríaco F. Lerch inició el estudio del
+decaimiento radiactivo del torio en los 1910s. Actualmente, la cadena de decaimiento radiactivo del isótopo más
+abundante en la naturaleza23290Th (el núclido más persistente, con vida media de    1.40⋅1010 años) ha sido estudiada
+en detalle, lo cual permite la aplicación de este conocimiento a la resolución de problemas prácticos, tales como la
+determinación de la edad de los minerales en la corteza terrestre.
+
+
+                                                  Page 30 of 37

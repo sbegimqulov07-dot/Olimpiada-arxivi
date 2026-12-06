@@ -1,0 +1,43 @@
+                                                                             Problem 5
+
+5-3. [Au(CN)2]- is a very stable complex under certain conditions. What concentration
+     of cyanide ion is required to keep 99 mol% of the gold in solution in the form of
+     the cyanide complex ? {[Au(CN)2]- : Kf = 4 x 1028}
+
+
+         Au+ + 2CN-               [Au(CN)2]-     Kf = 4 x 1028
+
+         99 mol% [Au(CN)2]-              Kf = [Au(CN)2-] / {[Au+] [CN-]2 }
+
+
+
+         [Au(CN)2-] / {[Au+] + [Au(CN)2-]} = 99/100
+
+         so     100[Au(CN)2-] = 99[Au+] + 99[Au(CN)2-]
+
+         therefore [Au+] = [Au(CN)2-] / 99
+
+
+         Substituting into Kf:
+
+         4 x 1028 = 99 / [CN-]2          [CN-] = 5 x 10-14 M
+
+
+
+
+                                                                              6 marks
+5-4. There have been several efforts to develop alternative gold extraction processes
+     which could replace this one. This is because:
+
+                   sodium cyanide solutions corrode mining machinery
+
+         3         sodium cyanide escapes into ground water and produces
+                   hydrogen cyanide which is toxic to many animals.
+                   gold obtained by this process is not pure.
+
+                                                                               1 mark
+
+
+
+
+Official version                                                              18 of 17

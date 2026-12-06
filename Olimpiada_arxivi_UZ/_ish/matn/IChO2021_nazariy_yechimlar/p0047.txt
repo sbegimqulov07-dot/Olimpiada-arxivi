@@ -1,0 +1,53 @@
+                                                                                       Q6-6
+IChO
+
+
+
+                                                                                                    English (Official)
+
+
+
+  𝑙𝑥 : 0.3833 ÷ 2 = 0.1917 (= 0.192 nm).
+  𝑙𝑧 : (1.3313 – 0.2520 × 2) ÷ 4 = 0.2068 (= 0.207 nm)
+
+  4 points in total (2 points for each correct answer).
+
+
+     B.3        For Cu2+ in the distorted [CuO6 ] octahedron in A of Fig. 1, write the names of the         4pt
+                split eg orbitals (d𝑥2 −𝑦2 and d𝑧2 ) in (i) and (ii), and draw the electron configuration
+                in the dotted box in your answer sheet.
+
+
+  (i) d𝑥2 −𝑦2 , (ii) d𝑧2
+
+
+
+
+  4 points in total: 2 points for the correct names of the orbitals in (i) and (ii), and 2 points for the correct
+  electron configuration in the dotted box. Full mark is given even spin up and down directions of the
+  electrons are not shown (the electrons can be shown in arrows, lines, circles etc.).
+
+A is an insulator. When one La3+ is substituted with one Sr2+ , one hole is generated in the crystal lattice
+that can conduct electricity. As a result, the Sr2+ -doped A shows superconductivity below 38 K. When a
+substitution reaction took place for A, 2.05 × 1027 holes m−3 were generated.
+
+     B.4        Calculate the percentage of Sr2+ substituted for La3+ based on the mole ratio               4pt
+                in the substitution reaction. Note that the valences of the constituent ions and
+                the crystal structure are not altered by the substitution reaction.
+
+
+  The corresponding reaction equation, where the amount of Sr2+ is x%, is:
+  La2 CuO4 + (2x/100)Sr2+ → [La2(1−x/100) Sr(2x/100) CuO4 ](2x/100)− + (2x/100)La3+
+  The charge of [La2(1−x/100) Sr(2x/100) CuO4 ] is negative, and the amount of doped holes is (2x/100)h+
+  per mole. The volume of the unit cell is 0.38332 × 1.3313 = 0.1956 nm3 . The unit cell contains four
+  La3+ , two Cu2+ , and eight O2− ions, i.e., the unit contains two La2 CuO4 . Accordingly, the number of
+  holes per unit cell is (4x/100).
+  Since the concentration of holes is the number of holes divided by the unit cell volume, the following
+  equation is satisfied: (4x/100)/(0.1956 × 10−27 ) = 2.05 × 10−27 , x = 10%
+  Alternative answer without giving the substitution reaction; density of La3+ in the unit cell
+  4/(0.38332 × 1.3313) = 20.45 nm−3
+  Density of holes in the unit cell is 2.05 nm−3
+  Therefore, the percentage of substitution is 2.05/20.45 × 100 = 10%
+
+  4 points for the correct answer; whether the substitution reaction is given does not affect grading;
+  partial credit of 1 point for 20% (forgetting that the unit cell contains two La2 CuO4 ).

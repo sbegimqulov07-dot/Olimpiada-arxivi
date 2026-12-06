@@ -1,0 +1,37 @@
+Problem 2
+      The rate of acidic hydrolysis Co(en)2Cl+2 + H2O → Co(en)2(H2O)Cl2+ + Cl– is not
+depend on [H+], is described by the kinetic equation w = kС Co(en) 2 Cl +2 and has rate constants
+
+k = 2.4∙10–4 (25°С) and k = 8.1∙10–4 (35°С) for cis-complex, k = 3.5∙10–5 (25°С) and
+k = 1.5∙10–4 (35°С) for trans-complex. However, in the case of complexes with ligands,
+which are hard bases capable to form hydrogen bonds, the rate of hydrolysis depends on pH.
+Kinetic characteristics of the acid-basic hydrolysis Co(en)2F+2 (table) were described by the
+mechanism:
+                           Co(en)2F+2 + Н2О → Co(en)2(Н2О)F2+ + F–                       (k3)
+                                 Co(en)2F+2 + H+ ⇄ Co(en)2F2H2+                          (K = 10.20)
+                          Co(en)2F2H2+ + Н2О → Co(en)2(Н2О)F2+ + HF                      (k4)
+                     [H+], mol/L        10–4     10–3       10–2   5∙10–2      10–1
+                    kН∙103, min–1      6.173    7.716      21.74   63.42      91.84
+1.    Describe the hydrolysis of Co(en)2Cl+2 by the two-stage mechanism (k1; k–1; k2).
+2.    Using the method of stationary concentrations derivate the kinetic equation and
+indicate the condition of its agreement with the experimental one ( w = kС Co(en) 2 Cl +2 ).
+
+3.    Derivate the expressions for α, calculate the mole fractions of Co(en)2F +2                 and
+Co(en)2F2Н2+ at рН = 2.
+4.    Display graphically the dependence kН = f(pH) and derivate the equation for kН, which
+describe the dependence kН = f([H+]), using the expression for α.
+5.    Calculate the rate constants k3 and k4.
+6.    Indicate the process, which explain the sharp rise of kН at рН < 2.
+7.    Write down the structural formula of the possible intermediates in the two-stage
+mechanism in the case of trans-Co(en)2Cl+2.
+8.    Calculate activation energy (ЕA) for cis- and trans-Co(en)2Cl+2 and enthalpy (ΔН#) and
+entropy    (ΔS#)     of    formation     of    activated     complex        only   for    cis-complex
+                                   #
+( k = Ae - EA /RT = 2.08 ×1010 T e - DG /RT , ΔH# = EA – RT, Т = 298 K).
+
+
+Problem 3
+      A liquid mixture of substances 1 and 2 forms an ideal solution, so the Raul’s law is
+valid Pi = xiP0i , where P0i - vapor pressure of pure component at a certain temperature. Let
+P10 / P20 = r, x and y – the molar fraction of the substance 2 in the liquid solution and its vapor,
+                                                - 10 -

@@ -1,0 +1,47 @@
+                           THE SEVENTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Bratislava 1985, Czechoslovakia
+
+
+SOLUTION
+
+
+
+                                       CH3                                   CH3
+
+1)      CH3CH2CHOHCH                                      CH3CH2CH=C
+
+                                       CHO                                   CHO
+                   B                                                C
+
+            (-)
+2)       CH2CHCHO
+
+                                                                            (-)
+            (-)                O                             (-)        O
+3)       CH3CH         C                                  CH3CH     C
+                               H                                        H
+4)
+        d [M]
+              = 0 = k1 [ A ] [OH- ] − k −1 [M] − k2 [ A ][M]                      (2)
+         dt
+
+
+                  k1 [ A] [OH- ]               k1k 2 [ A]2 [OH- ]
+          [M] =                          v =                                      (3)
+                  k −1 + k 2 [ A]                k −1 + k2 [ A]
+
+         for k2[A][M] << k-1[M] it holds, that
+
+                           2       -
+               k 1 k 2 [A] [OH ]
+          v=                                                                      (4)
+                        k -1
+
+5)       Rate equation (4) corresponds to the overall reaction order of (3).
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             334
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

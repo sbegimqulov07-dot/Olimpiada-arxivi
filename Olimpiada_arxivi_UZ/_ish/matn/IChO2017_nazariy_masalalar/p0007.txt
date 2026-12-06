@@ -1,0 +1,33 @@
+Part B.
+
+        A better reaction to produce large quantity of propene is the oxidative dehydrogenation
+(ODH) using solid catalysts, such as vanadium oxides, under molecular oxygen gas. Although
+this type of reaction is still under intense research development, its promise toward the
+production of propene at an industrial scale eclipses that of the direct dehydrogenation.
+
+                                                                                      1
+1-B) The overall rate of propane consumption in the reaction is rC3 H 8                           ,
+                                                                              p 
+                                                                                            p   
+                                                                                               
+                                                                         k red pC H     k   p   
+                                                                                  3 8     ox O2 
+
+where kred and kox are the rate constants for the reduction of metal oxide catalyst by propane
+and for the oxidation of the catalyst by molecular oxygen, respectively, and p  is the standard
+pressure of 1 bar. Some experiments found that the rate of oxidation of the catalyst is 100,000
+                                                                                    pC H
+times faster than that of the propane oxidation and the experimental rC3 H 8  k obs 3 8 at 600
+                                                                                     p
+K, where kobs is the observed rate constant (0.062 mol s-1). If the reactor containing the catalyst
+is continuously passed through with propane and oxygen at a total pressure of 1 bar, determine
+the value of kred and kox when the partial pressure of propane is 0.10 bar. Assume that the partial
+pressure of propene is negligible.
+
+
+   Calculation:
+
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand                         7

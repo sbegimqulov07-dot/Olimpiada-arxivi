@@ -1,0 +1,52 @@
+2.2    Calculate the thermodynamic properties (reaction enthalpy, entropy, and Gibbs
+       energy) for this reaction under standard conditions. Use the values in Table 1. Is
+       the reaction exothermic or endothermic? Is it exergonic or endergonic?
+2.3    What will happen if you mix nitrogen and hydrogen gas at room temperature?
+       Explain your reasoning.
+2.4    Calculate the thermodynamic properties (reaction enthalpy, entropy, and Gibbs
+       energy) for this chemical reaction at 800 K and 1300 K at standard pressure. Is
+       the reaction exothermic or endothermic? Is it exergonic or endergonic?
+       The temperature dependence of the heat capacity and the entropy are described by
+       Cp(T) = a + b·T + c·T 2 and S(T) = d + e·T + f·T 2. The values of the constants a-f can be
+       found in Table 2.
+
+2.5    Calculate the mole fraction of NH3 that would form theoretically at 298.15 K,
+       800 K and 1300 K and standard pressure.
+       Assume that all the gases behave like ideal gases and that the reactants are added in
+       the stochiometric ratio.
+
+In an industrial process, the reaction has to be fast and result in high yields. Task 2.3 shows
+that the activation energy of the reaction is high and task 2.5 shows that the yield decreases
+with increasing temperatures. There are two ways of solving this contradiction.
+2.6    The reaction can proceed at lower temperatures by using a catalyst (for example
+       iron oxide). How does the catalyst influence the thermodynamic and kinetic
+       properties of the reaction?
+2.7    It is also possible to increase pressure.
+       How does the pressure change influence the thermodynamic and kinetic
+       properties of the reaction?
+2.8    What are the best conditions for this reaction?
+
+
+
+                                             Table 1:
+
+    Chemical Substance        ∆fH0·( kJ mol-1)-1        S0·(J mol-1K-1)-1    Cp0 ·(J mol-1K-1)-1
+
+         N2 (g)                      0.0                     191.6                     29.1
+         NH3 (g)                  - 45.9                     192.8                     35.1
+         H2 (g)                      0.0                     130.7                     28.8
+
+                                             Table 2:
+ Chemical           a·        b·        c·        d·        e·        f·
+ Substance      (Jmol K ) (Jmol K ) (Jmol K ) (Jmol K ) (Jmol K ) (Jmol-1K-3)-1
+                     -1 -1 -1  -1 -2 -1  -1 -3 -1  -1 -1 -1  -1 -2 -1
+
+
+      N2 (g)       27.3        5.2·10-3     -1.7·10-9          170.5        8.1·10-2          -2.3·10-5
+      NH3 (g)      24.2        4.0·10-2     -8.2·10-6          163.8        1.1·10-1          -2.4·10-5
+      H2 (g)       28.9       -5.8·10-4      1.9·10-6          109.8        8.1·10-2          -2.4·10-5
+
+
+
+
+8

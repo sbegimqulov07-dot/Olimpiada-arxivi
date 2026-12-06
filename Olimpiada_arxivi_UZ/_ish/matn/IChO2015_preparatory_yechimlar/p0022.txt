@@ -1,0 +1,44 @@
+IChO-2015                                                   Solutions to Preparatory Problems
+
+       c) I2 + 2Na2S2O3  2NaI + Na2S4O6.
+
+
+2.2. a) Concentration of iron(II) can be calculated from equation 2.1(а):
+       12.30.10005 = 20x,
+       x = 0.3075 M.
+
+
+b) Using equation 2.1(b) one can assume that the amount of iodine occurred after potassium iodide addition
+is two times smaller than the amount of iron(III). From equation 2.1(с) the amount of thiosulfate spent for
+iodine titration is two times greater than that of iodine. Therefore, concentration of iron in the initial aliquot
+is:
+       1x = 0.08884.6,
+       x = 0.4085 M.
+
+
+c) The initial amount of potassium permanganate is 7.15 mL0.1000 M = 0.7150 mmol. So, from
+stoichiometry of 2.1(a) the amount of Fe2+ is
+       (Fe2+) = 7.150.10005 = 3.5750 mmol.
+At the endpoint of the redox titration all iron is in the Fe3+ form and therefore total iron is determined by
+titration with sodium thiosulfate.
+       (Fe total) = 13.70.4150 = 5.6855 mmol.
+Then, the amount of iron(III) is:
+       (Fe3+) = 5.6855 – 3.5750 = 2.1105 mmol.
+The iron concentrations are:
+       c(Fe2+) = 3.5750 / 5 = 0.7150 M,
+       c(Fe3+) = 2.1105 / 5 = 0.4221 M.
+
+
+3.1.   a–6–β–           b–9–β–         c–4–α             d–5–β–       e–8–α
+
+
+3.2. a) First, calculate the number of 226Ra atoms:
+       NRa = NA = NAm/M = 6.0210231.3141/(226+71) = 2.66361021.
+Then, the decay constant (half-life in seconds) can be determined:
+                        ln 2
+       Ra =                          = 1.363510–11 s–1.
+               1612  365  24  3600
+The radioactivity is (round to the integer number):
+
+
+                                                    22

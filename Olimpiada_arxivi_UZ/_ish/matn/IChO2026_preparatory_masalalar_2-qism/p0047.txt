@@ -1,0 +1,41 @@
+                  The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 15. Microscopy in chemistry
+
+Scanning tunnelling microscopy (STM) is a
+microscopy method that lets us see individual
+atoms and molecules on the surface. It works by
+moving a sharp metal tip very close to the surface
+and applying a small voltage. In 1986, Binnig,
+Quate, and Gerber combined the principles of STM
+with a stylus profilometer to create Atomic Force
+Microscopy (AFM). While STM can only be used
+to image conductive samples, AFM does not
+require a current flow between the tip and the
+sample and can map a surface regardless of its       Figure. 40 years ago, in 1986, Gerd Binnig and Heinrich
+                                                     Rohrer shared a Nobel Prize in Physics "for their design
+conductivity.                                                 of the scanning tunneling microscope".
+
+In 2012, an article was published reporting that
+British chemists from the University of Warwick, together with a group of scientists from IBM
+Research, had captured an AFM image of a hydrocarbon molecule called X (see the image below).
+This image was subsequently recognised as the smallest logo for the London 2012 Summer
+Olympics.
+
+The synthesis of this hydrocarbon began with pyrene-4-carbaldehyde:
+
+
+
+
+DMF – dimethylformamide, Amberlyst – protonic ion exchange resin. Initially obtained
+hydrocarbon molecule E easily isomerises to more symmetrical X under proton migration
+conditions.
+
+1.   Draw the structures of A–E, X. Note: Molecule X possesses a twofold symmetry axis.
+2.   Compound X was named as ...cene. Suggest its full name.
+
+
+
+
+                                              58

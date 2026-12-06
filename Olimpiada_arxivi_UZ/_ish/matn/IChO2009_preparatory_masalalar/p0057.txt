@@ -1,0 +1,44 @@
+                                                                 Preparatory Problems
+
+
+
+Problem 11           Hydrocyanic acid
+      HCN          H + + CN −
+a)
+     c(1 − x)      cx cx
+
+              cx 2
+     Ka =           ⇒ cx 2 + K a x − K a = 0
+            (1 − x)
+             − K a + K a2 + 4 K a c
+     ⇒x=
+                       2c
+
+                [H + ] = cx = 2.22 × 10−5 M ⇒ pH = 4.65 Acceptable to ignore [OH–]
+
+b)
+
+     (1) [H + ][CN − ] = K a [HCN]
+     (2) [H + ][OH − ] = K w
+     (3) [H + ]+[Na + ]=[CN − ] + [OH − ]
+     (4) [Na + ]=[CN − ] + [HCN]
+     (5) [H + ]=3.98 × 10−8 M
+
+     From (2) [OH − ] = 2.51× 10−7 M
+
+                            [H + ][CN − ]
+     From (1) [HCN] =                     = 80.8 [CN − ]
+                                 Ka
+
+     From (3) [Na + ] = [CN − ] + 2.11× 10−7 M
+
+     From (4) [HCN] = 2.11× 10−7 M
+
+             Hence [CN − ] = 2.62 × 10−9 M , [Na + ] = 2.14 × 10−7 M
+
+             Hence 10 L contains 2.14×10–6 mol = 0.105 mg
+
+
+
+
+                                                12

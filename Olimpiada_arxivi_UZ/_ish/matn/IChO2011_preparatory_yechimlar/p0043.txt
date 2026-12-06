@@ -1,0 +1,47 @@
+                                                           Preparatory Problems, Theoretical
+
+Problem 17                 Chemical Equilibrium
+Iodine is an essential trace element for life and is the heaviest element commonly needed by
+living organisms. At high temperatures an equilibrium between I 2(g) and I(g) takes place.
+
+The following table summarizes the initial pressure of I2(g) and the total pressure when the
+equilibrium is reached at the given temperatures.
+
+        T (K)                    1073             1173
+      P(I2) (bar)               0.0631           0.0684
+      Ptotal (bar)              0.0750           0.0918
+
+
+a) Calculate H°, G° and S° at 1100 K. (Assume that H° and S° are independent of
+   temperature in the temperature range given.)
+
+           I2(g)           2I(g)
+      P(I2)0 – x           2x
+ At equilibrium P(I2)eq = P(I2)0 – x
+ Thus, Ptotal = P(I2)0 – x + 2x = P(I2)0 + x
+ At 1073 K,        x = 0.0750 – 0.0631 = 0.0119 bar
+ P(I)eq = 2x = 0.0238 bar
+ P(I2)eq = 0.0631 – 0.0119 = 0.0512 bar
+       P               8
+ K= P                       = 0.01106 = 0.0111
+           eq
+
+ At 1173 K, x = 0.0918 – 0.0684 = 0.0234 bar
+ P(I)eq = 2x = 0.0468 bar
+ P(I2)eq= 0.0684 – 0.0234 = 0.0450 bar
+                       8
+ K=                         = 0.04867 = 0.0487
+
+    Results are collected in the following Table
+               T/K                    1073                 1173
+            P(I2)/bar                0.0631               0.0684
+            Ptotal/bar               0.0750               0.0918
+                 x                   0.0119               0.0234
+          P(I2 )eq /bar              0.0512                0.045
+          P(I)eq / bar                0.023               0.0468
+                 K                   0.0111               0.0487
+
+
+
+
+                                                   43

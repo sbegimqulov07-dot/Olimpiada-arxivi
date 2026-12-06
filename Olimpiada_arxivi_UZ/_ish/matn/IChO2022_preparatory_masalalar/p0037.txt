@@ -1,0 +1,21 @@
+13-3 Electrophilic cyclization of 2,3-allenoic acids and their esters is a powerful method for the
+synthesis of -substituted butenolides. As shown in the following scheme, racemic 2,3-allenoate 9
+reacts with I2 in MeCN/H2O to yield 10. Treatment of 10 with LiHMDS and TIPSCl leads to the
+formation of intermediate 11, which is directly subjected to silver-mediated alkylation with 2-
+bromomethylbut-1-ene to afford 12. Then, hydroboration of 12 followed by oxidative workup gives
+13 with a pair of inseparable diastereoisomers. However, upon oxidation of 13 into 14 using
+pyridinium chlorochromate (PCC), the resulting diastereoisomers 14a and 14b are successfully
+separated using column chromatography on silica gel. Upon treatment of 14b with a catalytic amount
+of base such as DBU, 14a is afforded through an epimerization of 14b in an overall 45% yield after
+several cycles. Subsequently, 14a reacts with Ph3PCH3I and LiHMDS to give 15, which is a key
+intermediate for the synthesis of (±)-gracilioether F.
+
+
+
+
+  Hint: Treating phosphonium salt with a suitable base (e.g., LiHMDS, RLi, NaH) leads to the
+generation of a phosphorane (phosphorous ylide), which can react with carbonyl compounds to form
+carbon-carbon double bonds. This type of reaction is known as the Wittig reaction, one of the most
+important and most effective method for the synthesis of alkenes.
+
+   54th IChO – Preparatory Problems                                                         36

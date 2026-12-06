@@ -1,0 +1,43 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 4. Nanozymes
+
+Nanozymes are nanoparticles (NPs) that exhibit enzymatic activities under different physiological
+conditions, offering advantages such as high stability, low cost, and tunable activity compared to
+natural enzymes. Nanozyme XnOm NPs can be obtained by co-precipitation of salts S1 and S2,
+both containing element X, in alkaline media. 2.7025 g of S1 and 1.3901 g of S2 were dissolved
+in an acidic solvent and treated with tetramethylammonium hydroxide, and 1.1578 g of XnOm NPs
+were formed as a result as the only substance containing X. The electrospray ionisation mass
+spectrometry of S1 revealed positive ion [XHal2(H2O)4]+ with m/z 198 and negative ion [XHal4]⁻
+with m/z 196 being the most intense peaks. S2 lost 45.36% of the total of the original mass and
+changed colour from green to white above 300 ℃. Elemental analysis revealed a mass fraction of
+20.09% of element X in S2.
+1.   Find element X, and salts S1 and S2.
+2.   Determine the values of n and m for XnOm NPs.
+3.   Write the equation of the co-precipitation reaction of XnOm NPs in ionic form.
+Peroxidases are enzymes that catalyse the oxidation of substrates with H2O2 as an electron
+acceptor. Horseradish Peroxidase (HRP) catalyses a typical colourimetric reaction involving H2O2
+and a chromogenic substrate (H2TMBred):
+
+                                                 HRP
+                            H2 TMBred + H2 O2 →        TMBox + 2H2 O
+XnOm NPs behave like peroxidase due to their ability to participate in the following reaction:
+                             𝐗 (𝑛−1)+ + H2 O2 → 𝐗 𝑛+ + OH ∗ + OH −
+4.   The peroxidase activity of XnOm NPs is short-lived. After a certain time, XnOm NPs are
+     converted into another oxide NPs of element X and lose their catalytic activity. Determine
+     the chemical formula of the latter, if the mass fraction of X in them is smaller than that in
+     XnOm.
+5.   Which of the following reagents can be used to sustain the catalytic activity of XnOm NPs?
+     Choose the correct answer(s).
+          a) NaIO4       b) NaBH4       c) Na3C6H5O7 (sodium citrate)         d) Na3PO4
+In contrast, another Yp-based nanozyme can act not only as a peroxidase or catalase (converts
+hydrogen peroxide into water and oxygen) but also can exhibit hydrolase and
+phosphomonoesterase-like activities without being consumed during the reaction. Yp has a
+spherical structure, in which the Y atoms are linked together by covalent bonds. The covalent
+spherical framework Yp has a volume of 1.128 × 10−4 m3·mol–1 and a surface area of
+1.324 × 106 m2·kg−1.
+6.   Identify element Y and number p.
+The catalytic activity of Yp-based nanozymes fits Michaelis-Menten kinetics.
+
+                                                20

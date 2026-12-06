@@ -1,0 +1,40 @@
+                                                                    Preparatory Problems
+
+
+                      ⎛    G ⎞                          ⎛G −G⎞
+                   ln⎜⎜1 −    ⎟⎟ = − k app t   or    ln⎜⎜ ∞   ⎟⎟ = − k app t
+                      ⎝    G∞ ⎠                         ⎝ G ∞  ⎠
+
+                            or     ln(G∞ − G ) = −k app t + ln G∞
+
+Hence a plot of ln (G∞ − G ) against t should be a straight line with slope kapp.
+
+The Guggenheim Method
+From Eqn. [9] the conductance at time t, G(t), can be written
+
+                                 G (t ) = G∞ (1 − exp[−k app t ])
+
+At some time (t + Δ) later the conductance is G(t + Δ)
+
+                          G (t + Δ ) = G∞ (1 − exp[−k app (t + Δ)])
+
+The difference G(t + Δ) – G(t) is
+
+           G (t + Δ ) − G (t ) = G∞ (1 − exp[−k app (t + Δ )] − 1 + exp[− k app t ])
+
+                                 = G∞ (exp[−k app t ] − exp[− k app (t + Δ )])
+
+                                 = G∞ exp[− k app t ](1 − exp[−k app Δ ])
+
+Taking logarithms of both sides gives, from the last line,
+
+              ln(G (t + Δ ) − G (t ) ) = ln G∞ − k app t + ln (1 − exp[−k app Δ ])
+
+This implies that a plot of ln (G (t + Δ) − G (t ) ) against time should be a straight line of
+slope –kapp; to make this plot there is no need to know the value of the conductance at
+     infinite time, G∞, and this is the main advantage of the Guggenheim method.
+
+
+
+
+                                               P15

@@ -1,0 +1,70 @@
+                                   Q                     1                 2
+
+
+                                  (h, k)          (0, 1) or (1, 0)       (1, 1)
+
+
+                                    V                    6
+
+
+                                    E                   12
+
+
+                                    F                    8
+
+
+                                   F3                    8                 8
+
+
+                                   F4                    0
+
+
+
+
+     All structures obey the following rules:
+
+
+
+                                                 V −E+F =2
+                                                    V = 6Q
+                                                   F −V =2
+     3.4 Complete the table for the third smallest structure, where Q = 4.
+
+
+                                           Q                         4
+
+
+                                        (h, k)
+
+
+                                           V
+
+
+                                           E
+
+
+                                           F
+
+
+                                           F3                        8
+
+
+                                           F4
+
+
+
+
+     In contrast to these large structures, the smallest structures contain two metals and four
+
+     ligands and are called lanterns. They are similar in shape to the traditional lanterns seen
+
+     at the Dubai light festival. Lanterns are formed by ligands such as L, which make two
+
+     parallel N →Pd bonds. Ligand L has two planes of symmetry and can adopt a planar
+     conformation with the angles shown.
+
+
+
+
+57th IChO 2025, UAE                                                                    Page 23 of 51
+Theory Exam, English (Official)

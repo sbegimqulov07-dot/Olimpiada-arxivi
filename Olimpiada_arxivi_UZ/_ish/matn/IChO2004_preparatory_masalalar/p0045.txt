@@ -1,0 +1,49 @@
+Problem 34: Silica Nanostructures
+
+
+Porous silicates are important as ion exchangers, molecular sieves and catalysts in
+petrochemistry. Classic zeolites are silicates having defined channels with diameters of
+0.4 nm to 1.5 nm. Materials with larger pore diameters are needed to accept larger
+molecules and make them react. Surfactants or block copolymers are used as ”templates” for
+the production of amorphous silicates with pore sizes of 1.6 nm to 50 nm.
+The production of SiO2 is carried out according to the following equation:
+                               - 4 CH3OH
+                              (H2O, pH = 2)          - 2 H 2O
+                       A      →           B      →       SiO 2
+34.1 Write down the formulas of A and B.
+
+When this reaction is carried out in the presence of surfactants, silica-organic hybrid
+materials form. The organic component can be removed by combustion or dissolution and
+pure minerals with pores can be obtained. In the following example, X-ray scattering detects
+hexagonal pore structures.
+
+
+
+
+The table contains the scattering angles 2θ of the first diffraction peaks (wavelength
+λ = 0.15 nm) and the relative mass loss w after the removal of the surfactants.
+                        surfactant              2θ                w
+                     C12H25N(CH3)3Cl          2.262°            37.2 %
+                     C14H29N(CH3)3Cl          2.046°            47.6 %
+                     C16H33N(CH3)3Cl          1.829°            54.4 %
+                     C18H37N(CH3)3Cl          1.719°            60.0 %
+                                        -3                     -3
+                     ρ (SiO2) = 2.2 g·cm , ρ(surfact.) = 1 g·cm
+34.2 a) Calculate the pore distance d using Bragg`s law for the diffraction peaks.
+     b) What are the radii r of the pores? Calculate.
+      (disregard possible end caps of cylindrical pores)
+
+
+
+In another experiment, hexagonal pore structures form by using surfactants of different chain
+lengths but the same surfactant mass concentrations.
+34.3 How do a) pore diameter and b) pore distance depend on the tail lengths of the
+     surfactants? Answer qualitatively and explain.
+
+
+
+The specific surface Asp (surface area per mass) of porous materials can be determined by
+gas adsorption experiments.
+The Langmuir adsorption isotherm can be derived from a kinetic consideration of adsorption
+and desorption in a monolayer.
+                                                                                          43

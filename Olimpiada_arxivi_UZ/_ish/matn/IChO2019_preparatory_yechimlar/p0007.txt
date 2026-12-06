@@ -1,0 +1,61 @@
+2.
+                                                            ΔfH°(C6H6(l))
+                          6 C(graphite) + 3 H2(g)                                       C6H6(l)
+
+                                                                                                – ΔvapH°(C6H6)
+     6 ΔsubH°298K(C(graphite))
+                                                                                            H
+          + 3 D°(H2(g))
+                                                                                    H               H
+
+
+                              6 C(g) + 6 H(g)
+                                                                                    H               H
+                                                – 6 ΔdH°(C–H) – 3 ΔdH°(C–C)                             (g)
+                                                      – 3 ΔdH°(C=C)                         H
+
+
+
+     ∆fH°(C6H6(l)) = 6∆subH°(C(graphite)) + 3D°(H2(g)) – 6∆dH°(C-H) ‒ 3∆dH°(C-C) ‒
+     3∆dH°(C=C) ‒ ∆vapH°(C6H6(l))
+     ∆fH°(C6H6(l)) = 6 × 716.7 + 3 × 436.0 – 6 × 414.8 ‒ 3 × 346.9 – 3 × 614.5 – 33.9
+     ∆fH°(C6H6(l)) = 201.3 kJ mol–1
+
+3. ∆fH°(C6H6(l)) = 6∆combH°(C(graphite)) – 3∆combH°(H2(g)) – ∆combH°(C6H6(l))
+   ∆fH°(C6H6(l)) = –6 × 393.5 – 3 × 285.6 + 3268.0
+   ∆fH°(C6H6(l)) = 50.2 kJ mol–1
+
+4. Eresonance = 50.2 – 201.3 = –151.1 kJ mol–1
+   Correct statement:
+   The method used at question 2 does not take into account the nature of bonds in benzene.
+
+5. C6H6(l) + 3H2(g) = C6H12(l)
+   ∆rH°(hydrogenation) = – ∆fH°(C6H6(l)) – 3∆fH°(H2(g)) + ∆fH°(C6H12(l))
+   ∆rH° = –50.2 – 3 × 0.0 – 156.4 = ‒206.6 kJ mol–1
+
+6. ∆rH°(hydrogenation) = x – 112.1 – 119.7 = ‒206.6
+   x = 25.2 kJ mol–1
+
+7. Correct statement:
+   The breaking of benzene aromaticity.
+
+8.
+
+                                                     2 H2
+
+
+
+
+          2 H2
+                                                 Eres = 7.6 kJ mol-1
+
+
+                                                                       2 × 119.7 kJ mol-1
+
+
+     119.7 + 112.1 kJ mol-1
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                                     7

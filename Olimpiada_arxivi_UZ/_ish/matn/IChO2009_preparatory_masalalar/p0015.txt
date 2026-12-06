@@ -1,0 +1,48 @@
+                                                             Preparatory Problems
+
+Protein samples were rapidly mixed with different concentrations of GTP. The
+change in absorbance with time was measured at 299 nm in a 1 ml cell with a 1 cm
+pathlength. A 100 μM solution of the purified product gave an absorbance of 0.9 in a
+1 cm pathlength cell at 299 nm.
+
+  Time
+                                     GTP concentration
+   /s
+
+          200 μΜ     150 μΜ     100 μΜ     80 μΜ      60 μΜ      40 μΜ       20 μΜ
+
+    6     0.00514    0.00469    0.00445    0.00393    0.00377    0.00259     0.00197
+
+    7     0.00583    0.00547    0.00477    0.00454    0.00388    0.00253     0.00247
+
+    8     0.00708    0.00639    0.00568    0.00506    0.00452    0.00309     0.00253
+
+    9     0.00698    0.00703    0.00639    0.00591    0.00521    0.00325     0.00295
+
+   10     0.00818    0.00800    0.00709    0.00645    0.00574    0.00387     0.00302
+
+   11     0.00901    0.00884    0.00752    0.00702    0.00638    0.00445     0.00352
+
+   12     0.0103     0.00922    0.00849    0.00771    0.00707    0.00495     0.00386
+
+   e) Calculate the initial rate of reaction at each of the GTP concentrations.
+
+   f) Express the equation obtained in part (d) in the form y = mx + c.
+
+   g) Hence determine Vmax and Km for this enzyme (you may assume that the
+      kinetic scheme outlined above is valid for this enzyme)
+
+
+Problem 11          Hydrocyanic acid
+Hydrocyanic acid is a weak acid with dissociation constant Ka = 4.93×10–10
+
+   a) Find the pH of a 1.00 M solution of HCN.
+
+   b) 10 L of pure water is accidentally contaminated by NaCN. The pH is found to
+      be 7.40. Deduce the concentrations of each of the species, Na+, H+, OH–, CN–
+      , HCN, and hence calculate the mass of NaCN added.
+
+
+
+
+                                          14

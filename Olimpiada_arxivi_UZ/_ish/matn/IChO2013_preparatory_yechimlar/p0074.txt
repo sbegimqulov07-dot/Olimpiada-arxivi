@@ -1,0 +1,51 @@
+                                                                                             74
+Note 1. The molecular weights of the repeating units of PMMA and PEG are of 86.06 and 44.05
+g/mol, respectively. Mixing of equal volumes of a 2 g/L PMMA and a 1 g/L PEG (of any
+molecular weight) solutions results in a reaction mixture with the molar ratio of the PMMA and
+PEG units of approximately 1:1.
+
+Note 2. The final concentration of PMMA in the resulting mixtures and its aqueous solutions is
+of 1 g/L.
+
+Composition              Temperature, °С      Flow time t, s           Specific viscosity of the
+                                                                       solution ηsp
+Water                             25                  44.0                         -
+PMAA, 1 g/L                       25                  60.2                      0.368
+PMAA+PEG-1000                     25                  60.0                      0.364
+PMAA+PEG-2000                     25                  58.3                      0.325
+PMAA+PEG-3000                     25                  49.6                      0.127
+PMAA+PEG-6000                     25                  46.3                      0.052
+Water                             40                  31.2                        -
+PMAA, 1 g/L                       40                  41.8                      0.340
+PMAA+PEG-1000                     40                  40.2                      0.288
+PMAA+PEG-2000                     40                  35.6                      0.141
+PMAA+PEG-3000                     40                  31.8                      0.019
+PMAA+PEG-6000                     40                  31.6                      0.013
+
+
+2.
+
+
+                       0.4
+                                                               25 0C
+                                                               40 0C
+                       0.3
+
+
+                       0.2
+                sp
+
+
+
+
+                       0.1
+
+
+                       0.0
+                             0   1000 2000 3000 4000 5000 6000
+                                       PEG molecular weight
+
+3.     The reaction scheme of the complex formation is given below. A decrease of the specific
+viscosity of the PMАA solution upon addition of the equimolar amount of PEG is observed,
+which reflects that that polymer coils in the interpolymer complex are more compact than those
+in the initial solution. The compaction is due to hydrophobization of the PMAA chain with PEG.

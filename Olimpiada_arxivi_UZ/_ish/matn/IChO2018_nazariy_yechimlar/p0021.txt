@@ -1,0 +1,62 @@
+                                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+the rate constant k1 of arginine racemization within the protein at 373 K and pH = 7 has the value of
+5.10 × 10−3 h−1.
+In order to analyse the isomeric composition of arginine in Lothar’s bones, we need to start with
+transferring arginine into solution. Lothar’s bones were hydrolyzed in a highly acidic environment for
+                                                                        [D]
+4 hours at 383 K. The ratio of the optical isomers was [L] = 0.090. Lothar’s wife Richenza was not
+boiled after her death. Her bones were hydrolyzed using the same procedure and in this case the
+          [D]
+ratio was [L] = 0.059. (Note that the racemization also takes place during the hydrolysis, with the rate
+constant k'1 , different from k1).
+2.8   How long was the Holy Roman Emperor Lothar III boiled in water in 1137?
+      Note: The racemization of arginine is an extremely slow process at temperatures typically
+      encountered in graves. As both bodies are only some 880 years old, we can neglect the natural
+      racemization during this time.
+
+       Calculation:
+       Let us assume the following schemes for Lothar and Richenza
+                                                   '
+                                      k1          k1
+                Lothar:          0 → 1 → 2
+                                      '
+                                     k1
+                Richenza:        0 → 3
+                                                             [D]
+       where 0 is the state before boiling with [L] ratio X0, 1 corresponds to the Lothar’s state after
+                                                   [D]
+       boiling in water in 1137 with the [L] ratio X1, 2 is the Lothar’s state after the acidic hydrolysis
+                [D]                                                                       [D]
+       with the     ratio X2, and 3 is the Richenza’s state after the hydrolysis with the     ratio X3. k1
+                [L]                                                                       [L]
+
+       is the rate constant for racemization at 373 K, k'1 is the rate constant for acid-catalyzed
+       racemization at 383 K.
+       We can write the following equations:
+                                                   1 + X3
+                                              ln          = 2 k'1 thydrolysis (eq. 1)
+                                                   1 – X3
+                                                       1 + X1
+                                                  ln          = 2 k1 tboiling (eq. 2)
+                                                       1 – X1
+                                          1 + X2                          1 + X1
+                                     ln          = 2 k'1 thydrolysis + ln        (eq. 3)
+                                          1 – X2                          1 – X1
+       Combining the equations leads to
+                                                  1 + X2      1 + X3
+                                             ln          = ln        + 2 k1tboiling
+                                                  1 – X2      1 – X3
+       From which the time of boiling tboiling is
+                                                   (1 + X2 ) (1 – X3 )
+                                             ln                        = 2 k1 tboiling
+                                                   (1 – X2 ) (1 + X3 )
+       Using the values X2 = 0.090 and X3 = 0.059 we get
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                   20

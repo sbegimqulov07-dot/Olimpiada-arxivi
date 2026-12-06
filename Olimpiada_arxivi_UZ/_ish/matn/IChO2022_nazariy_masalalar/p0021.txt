@@ -1,0 +1,61 @@
+                                                                                Q4-2
+Theory
+
+
+                                             NLD-1 T-4 Q-2
+                                                                                            English (Official)
+
+
+standard solution. When the color of the solution turns light brown, 3 mL 0.5% starch indicator is added.
+Continue the titration until the blue color disappears.
+
+     4.2     Write the balanced reaction equations involving I2 in the above measurement.           4.0 pt
+
+
+     4.3     In such a test experiment starting from pyrite, 17.6 g of elemental sulfur was         4.0 pt
+             collected. The analysis of the by-product gases according to the above proce-
+             dure resulted in the consumption of 18.47 mL of Na2 S2 O3 standard solution. As-
+             suming that no other sulfur containing species were produced, calculate what
+             percentage of the sulfur in pyrite was lost as the by-product?
+
+
+
+The lithium-sulfur battery is a compelling energy storage system because its high theoretical energy den-
+sity exceeds conventional Li-ion batteries. The net reaction of a lithium-sulfur battery can be simplified
+as: 16 Li + S8 −−→ 8 Li2 S. Sulfur is the cathode and metallic lithium is the anode active material during
+discharge.
+
+
+     4.4     Write the balanced equations for reactions that take place at cathode (a) and          3.0 pt
+             anode (b) during discharge.
+
+
+     4.5     Calculate the mass ratio of the cathode active material to the anode active ma-        1.0 pt
+             terial, according to the net battery reaction.
+
+
+
+A lithium-ion battery (LIB) that possesses an average operating voltage of 3.8 V and a deliverable capacity
+of 3110 mAh can provide energy for a mobile phone to play videos continuously for 22 hours upon a full
+charge.
+
+     4.6     If the LIB is replaced by an ideal lithium-sulfur battery pack, which has an av-       5.0 pt
+             erage operating voltage of 4.2 V and contains 23 g sulfur as the active elec-
+             trode material that can react stoichiometrically during discharge, calculate
+             how many hours the new battery pack will provide energy for the phone to
+             play videos continuously after a full charge.
+
+
+
+Elemental sulfur generally exist as S8 molecules. In real lithium-sulfur batteries, S8 is not directly reduced
+to Li2 S during discharge, but it undergoes stepwise reactions generating different soluble lithium poly-
+sulfides (Li2 Sn , n = 3 − 8). These lithium polysulfides could diffuse to the anode and corrode it, which
+results in the loss of active electrode materials. This phenomenon is called "shuttle effect".
+
+     4.7     Write the balanced reaction equation for the corrosion of anode by soluble             2.0 pt
+             lithium polysulfides (Li2 Sn ) that produces Li2 S.
+
+
+
+In order to suppress the "shuttle effect", the forms of polysulfides in an electrolyte have been extensively
+studied. Li2 S6 is one of the most representative intermediate products:

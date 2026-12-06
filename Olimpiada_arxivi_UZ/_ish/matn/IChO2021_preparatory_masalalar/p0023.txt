@@ -1,0 +1,35 @@
+7.   Assign the following crystal structures as diamond and lonsdaleite.
+
+
+
+
+8.   Under ambient conditions, the distance between covalently bonded carbon atoms in graphite is
+     1.42 Å, while the distance between the graphene layers of graphite is 3.35 Å; the distance between
+     covalently bonded carbon atoms in diamond is 1.54 Å. Calculate the density of graphite and
+     diamond under ambient conditions. The unit cell of diamond is shown below:
+
+
+
+
+In the puckering mechanism, there are two energy barriers: The barrier for the transformation from the
+2H structure to the 3R structure (Step 1), and the barrier for the transformation of the carbon atoms
+from a planar to a tetrahedral configuration via puckering (Step 2).
+
+9.   The activation energy in Step 2 will be small if there is no volume change between graphite and
+     diamond. Calculate the distance between the graphene layers of graphite for which there would
+     be no volume change. Assume that the distances between the covalently bonded carbon atoms in
+     graphite and diamond do not change on account of the applied pressure.
+
+[Note] The direct conversion method described above requires high temperature (3000–4000 K) to
+increase the reaction rate in addition to high pressure (~ 10 GPa). A new conversion method, in which
+the graphite is first melted with metals to break the covalent bonds among the carbon atoms before
+new covalent bonds are generated under high-pressure conditions where diamond is
+thermodynamically stable, has been developed.
+
+In addition to the direct conversion method, diamond can also be synthesized by a chemical vapor
+deposition (CVD) method. In this technique, a thin layer of diamond is grown on a substrate exposed
+to a gas containing hydrocarbon radicals prepared by heating or electrical discharge.
+As an example, let us consider a diamond synthesis using methane and hydrogen molecules as sources.
+The reaction rates for the synthesis of diamond and graphite on the substrate, 𝑣% and 𝑣? , can be
+expressed in terms of the concentration of active hydrocarbons (such as CH3 radicals) near the surface
+                                                  20

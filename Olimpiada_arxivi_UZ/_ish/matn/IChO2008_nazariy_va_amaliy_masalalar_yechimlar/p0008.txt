@@ -1,0 +1,29 @@
+Name:                                                                        Code: XXX-
+d)   Could it be possible that the solution contained EDTA (ethylene diamino tetraacetic
+     acid)? You may use reasonable approximations.
+     EDTA: pKa1 = 1.70, pKa2 = 2.60, pKa3 = 6.30, pKa4 = 10.60
+          Yes       No
+
+If yes, calculate the concentration.
+
+         Yes (1 pt)
+         We can suppose that this solution would be quite acidic, so the 3rd and 4th
+         dissociation steps can be disregarded. (1 pt) The following equations are thus
+         true:
+              c = [H4A] + [H3A–] + [H2A2–] = [H+]                  (1 pt)
+              [H+] = [H3A–] + 2[H2A2–]                             (1 pt)
+         This means that [H4A] = [H2A2–] (1 pt)
+                           [H  ]2 [H 2 A 2 ]
+                K1 K 2                         [H  ]2 (or pH = (pK1 + pK2 ) / 2 = 2.15)   (2 pts)
+                                [H 4 A]
+         c = 0.0071 mol/dm3 (1 pt)
+
+
+
+
+cEDTA:
+
+
+
+
+40th IChO Theoretical Problems, Official English version                                               8

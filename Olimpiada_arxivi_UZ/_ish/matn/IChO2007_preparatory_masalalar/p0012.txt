@@ -1,0 +1,50 @@
+where momentum is the product of mass and velocity: p = mV, the Planck’s constant is h
+= 1.05×10–34 J×s.
+
+
+1. Without performing calculations arrange the following particles in the order of increasing
+minimal uncertainty of velocity, DVmin:
+        a) an electron in a H2 molecule;
+        b) a H atom in a H2 molecule;
+        c) a proton in the carbon nucleus;
+        d) a H2 molecule within a nanotube;
+        e) a O2 molecule in the room of 5 m width.
+
+
+2. For the first and the last particles from the list above calculate DVmin. Take the neces-
+sary reference data from handbooks or Internet.
+
+
+
+
+Problem 4. QUANTUM CHEMISTRY OF VISION
+
+
+The first step in the very complex mechanism of vision is the photoinduced
+cis ® trans isomerization of the chromophore retinal embedded in rhodopsin molecules.
+Absorption of visible light by cis-retinal causes a change of the configuration of a double
+bond:
+
+
+  H3C                 CH3                           H3C   CH3         CH3              CH3
+          CH3
+                                           h
+                                                                                             O
+
+
+                CH3            H3C                              CH3
+
+
+                 cis-retinal         O                                 trans-retinal
+
+
+
+1. Show the double bond, which participates in the cis-trans-isomerization. Indicate the re-
+action coordinate.
+
+
+2. Energies of the reactant and the product were found to be periodic functions of the reac-
+tion coordinate x:
+
+
+                                               12

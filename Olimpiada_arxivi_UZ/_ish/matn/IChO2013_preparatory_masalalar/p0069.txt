@@ -1,0 +1,52 @@
+IChO-2013                                                             Preparatory Problems
+
+
+4.     Draw the osazones of D-glucose, D-mannose and D-fructose. What can you say about the
+similarity in stereochemistry of the starting sugars?
+
+5.     Do the pairs of osazones of the hereunder sugars represent the same or different
+molecules?
+       a) D-glucose and L-glucose
+       b) D-allose and D-talose
+       c) D-galactose and D-talose
+       d) D-ribose and D-allose
+
+
+
+
+Problem 33. Acetone as a protecting agent
+
+
+Protecting groups play significant role in modern organic synthesis, since they allow hiding the
+reactive X-H groups (X = O, N, S) from interaction with, mainly, nucleophilic and oxidizing
+reagents. At the same time, protecting groups are further easily removed by applying specific
+reagents under mild conditions. Acetone, commonly known as an organic solvent, is also widely
+used in organic synthesis as a protecting agent. Acetone reveals a broad spectrum of the reaction
+ability towards hydroxyl, amino and thiol groups forming either hemiketals or ketals (and their
+N- and S-analogues) depending on the number and location on nucleophilic X-H groups. In the
+form of its (hetero)ketal, the acetone residue can be considered in the protected molecule as part
+of a five-membered saturated 1,3-diheterocycle.
+In this task you will prepare acetone derivatives of carbohydrate D-mannose (I) and α-amino
+acid L-cysteine (II).
+
+     H3C      O         H3C       CH3
+                                                                                O
+
+                                                                      H
+                                                             H3C      N         C
+     H3C      O               O
+                                                                                         OH
+                         O        O         OH                                  H
+                                                            H3C           CH2       II
+                                                                     S
+                   H
+                                        I
+                         H        H
+
+Chemicals and Reagents
+•    D-Mannose
+•    Iodine, crystalline
+•    Anhydrous acetone
+•    Na2S2O3 solution, dilute
+
+                                                 69

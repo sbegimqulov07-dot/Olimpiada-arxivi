@@ -1,0 +1,28 @@
+d. Give the integer reaction order in acetone, triiodide, and hydrogen ion.
+                                       [   ]
+                             rate =            [           ] [ ] [      ]
+
+
+
+
+       m=      1                      n=       0                     p= 1
++4 points each exponent. If noninteger values are reported, they will be marked
+after rounding to nearest integer with 1 point penalty
+
+
+e. Calculate the rate constant kH for the reaction of acetone, (CH3)2CO, and indicate the units.
+
+
+                              k = 2.8 ± 0.4  10-5 M-1s-1 (n = 38)
+               Points = min(15, 25*(k/ktrue)2, 25*(ktrue/k)2)
+
+               Value of k will be calculated based on data in (a) using the
+               correct rate law, and taking the runs selected for analysis
+               by the student in (c).
+
+               +1 point for appropriate units
+
+
+
+
+                                                                                                   9

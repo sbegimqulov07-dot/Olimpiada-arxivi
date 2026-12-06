@@ -1,0 +1,51 @@
+In order to describe the formation of melanoidin products, the following mechanism has been
+proposed (S. Mundt et al., J. Agric. Food Chem., 2003):
+                                                  𝑘1
+                                 𝐆𝐥𝐲 + 𝐅𝐫𝐮         →     𝐈    (1)
+                                                 slow
+                                      𝑘2
+                                 𝐈     →     𝐌                (2)
+                                     slow
+
+where Gly stands for glycine, Fru for fructose, I an unknown intermediate and M the
+melanoidin product.
+Previous kinetic studies showed that step (1) exhibits a zero kinetic order for glycine Gly and
+step (2) a first kinetic order for the intermediate I. We will now determine the rate constants k1
+and k2 as well as the kinetic order (named α) for the fructose during step (1).
+We consider the reaction of the intermediate product I with sodium metabisulphite, S(IV). This
+reaction is known to be thermodynamically and kinetically favorable and leads to a stable
+product DSH (3,4-dideoxy-4-sulfohexosone), which does not react with other compounds of
+the reaction medium. This reaction strongly favors products and is fast.
+                                             𝑘3
+                                 𝐈   + 𝐒(IV) →          𝐃𝐒𝐇   (3)
+                                            fast
+
+Sodium metabisulphite reacts with Ellman’s reagent (5,5’-dithiobis-(2-nitrobenzoic acid)). It
+produces a colored compound, the concentration of which can be spectrophotometrically
+determined at 412 nm. Sodium metabisulphite does not interact with other reactants or products.
+The melanoidin product M absorbs at 470 nm and its absorption coefficient in these conditions
+is εM = 478 L mol‒1 cm‒1. All other compounds are considered colorless in the range of the UV-
+visible wavelengths.
+1 L of solution was prepared with a sodium acetate/acetic acid buffer (pH = 5.5). All the
+experiments were carried out at 55 °C. The length of the cell was l = 1 cm for the
+spectrophotometric measurements.
+2. Write down the rates of disappearance of Fru and I.
+3. Controlling the pH and temperature of the chemical mixture is compelling in this study
+   case. Choose the correct answer(s).
+              Equilibrium constants can depend on pH.
+              Equilibrium constants can depend on temperature.
+              Rate constants can depend on equilibrium constants.
+              Rate constants can depend on pH.
+              Rate constants can depend on temperature.
+
+The first experiment (A) was carried out by adding nFru,A,0 = 1 mol of fructose, nGly,A,0 = 0.5 mol
+of glycine and nS(IV),A,0 = 0.02 mol of S(IV) at the same time to a 1 L sodium acetate/acetic acid
+buffer. Every 15 hours (roughly), an aliquot of 1 mL was extracted from the reactive medium,
+put in a cell of l = 1 cm and a drop of Ellman’s reagent was added. The absorbance was
+measured after stirring. Results obtained from this experiment are shown in figure 1.
+4. Choose a wavelength to measure the absorbance of the aliquots of experiment (A).
+
+
+
+
+51st IChO – Preparatory problems                                                                51

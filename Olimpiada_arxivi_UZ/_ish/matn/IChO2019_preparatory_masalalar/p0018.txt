@@ -1,0 +1,49 @@
+10. Calculate the associated thermodynamic efficiency. Compare it to the efficiency of the
+    dihydrogen fuel cell.
+11. Calculate the volume of liquid methanol required to produce 20 kWh. Compare this value
+    to the previously calculated volume of gaseous dihydrogen.
+12. Assuming H2 is an ideal gas, determine the pressure to store the dihydrogen necessary to
+    produce 20 kWh in the same volume as methanol (question 11).
+
+Data:
+
+Standard enthalpies of formation ∆fH° at 298 K in kJ mol‒1
+        Compound          O2(g)         CO2(g)        H2O(g)                    CH3OH(l)
+           ∆fH°            0.0          ‒394.0        ‒241.8                     ‒239.0
+
+Molar heat capacities at constant pressure C°P in J mol‒1 K‒1. They are supposed to be
+independent of the temperature.
+                    Compound            H2O(g)             H2O(l)
+                      C°P                33.6               75.3
+
+Standard latent heat of water at 373 K
+∆vapH°(H2O) = 40.66 kJ mol‒1
+
+Standard potentials at 25 °C related to the standard hydrogen electrode (SHE)
+E°(O2(g)/H2O(l)) = 1.23 V /SHE
+E°(CO2(g)/CH3OH(l)) = 0.03 V /SHE
+
+Liquid methanol density
+ρmethanol = 0.79 g cm‒3
+
+
+
+Problem 5. Hydrogen storage
+     Dihydrogen is a promising fuel for the future, notably for power production or mobility purposes.
+It is an attractive alternative to the use of fossil fuels (hydrocarbons), which release carbon dioxide
+during their combustion, thus contributing to global warming. Unfortunately, storing efficiently large
+amounts of H2 is not easy. Dihydrogen has a low energy per unit volume at room temperature, is highly
+flammable and requires several technological advances to be competitive with fossil fuels. In this
+problem, we investigate the advantages and disadvantages of some hydrogen storing methods.
+
+Storing H2 as a gas
+
+Compressing dihydrogen is one of the methods commonly used to store it. The gas is stored in
+containers at a pressure kept between 350 and 700 bars.
+1. Calculate the density of an ideal dihydrogen gas at a pressure of 500 bar and at room
+   temperature (293 K).
+
+
+
+
+51st IChO – Preparatory problems                                                                    18

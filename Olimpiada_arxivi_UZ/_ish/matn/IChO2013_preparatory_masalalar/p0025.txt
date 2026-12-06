@@ -1,0 +1,45 @@
+IChO-2013                                                              Preparatory Problems
+
+
+In this process water is oxidized to O2, and carbon dioxide is reduced to carbohydrates. The
+former reaction occurs under the action of light and consists of the so called light stages, the
+latter is driven by exergonic chemical reactions and involves the dark stages only.
+
+
+        Half-reaction                                         Standard redox potential,
+                                                                       E° (V)
+
+        O2 + 4H+ + 4e → 2H2O                                            1.23
+
+        S + 2H+ + 2e → H2S                                              0.14
+
+        Plastoquinone + 2H+ + 2e → Plastoquinone⋅H2                     0.52
+
+        Cytochrome f(Fe3+) + e → Cytochrome f(Fe2+)                    0.365
+
+        NADP+ + H+ + 2e → NADP⋅H                                       –0.11
+
+        P680+ + e → P680                                                1.10
+
+        Chlorophyll+ + e → Chlorophyll                                  0.78
+
+
+1.     Calculate the standard biochemical redox potential for all half-reactions presented in the
+table above.
+
+2.     Using the answers obtained in Problem 2, determine E° and E°’ for the half-reaction of
+CO2 reduction to CH2O.
+
+Some bacteria convert CO2 into organic matter, but do not produce molecular oxygen. In these
+organisms, other substances are oxidized instead of water, e.g. H2S or H2.
+
+3.     Write the overall reaction equation of photosynthesis in green sulfur bacteria, which
+oxidize hydrogen sulfide to elementary sulfur. Separate this equation into the oxidation and
+reduction steps. Calculate the standard Gibbs energy of the overall reaction at 298 K. Assuming
+that the reaction is driven by light energy only, determine the minimum number of photons (840
+nm) necessary to oxidize one molecule of hydrogen sulfide.
+
+Light reactions in green plants lead to the oxidation of water, reduction of NADP+ to NADP⋅H,
+and formation of adenosine triphosphate (ATP) from adenosine diphosphate (ADP) and HPO42–
+(designated as Pi). The latter process is described by the equation:
+                                                25

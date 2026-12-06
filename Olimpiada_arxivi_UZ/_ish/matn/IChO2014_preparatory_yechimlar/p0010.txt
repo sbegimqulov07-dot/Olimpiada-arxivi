@@ -1,0 +1,43 @@
+          46th International Chemistry Olympiad                    Preparatory Problem
+               Hanoi, Vietnam – 2014                               Solutions
+
+     investigated dyes calculated with different methods.
+                                                  L
+                                                               L
+                                           calculated                   Experimental
+                      L=(2k+1)0.140                      calculated
+       Substance                           based on                            L
+                           nm (1)                             from
+                                            the bent
+                                                           λexp. (3)
+                                           chain (2)
+       BD                    7.0                 6.05         7.06           7.66
+       HT                    9.8                 8.47         8.63           8.64
+       OT                    12.6            10.89            12.64             -
+
+
+            Method (1) is the best fit
+            Method (2) is the best fit
+            Method (3) is the best fit                    ×
+            All methods (1), (2) , (3) are best fit
+
+
+
+
+Problem 4. Electron in a 2 or 3 – Dimensional Box
+1.
+                h2        h2   h2
+1.1 ∆E = n 2        − 12
+                             =     (n 2 − 12 )
+               8mL2      8mL2 8mL2
+
+
+1.2 According to Planck’s equation:
+                             hc (6.626 ×10-34 J s)(2.9979 ×108 m/s)
+                      ∆E =     =                                    = 1.446 ×10-20 J
+                             λ            1.374 ×10-5 m
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                     101

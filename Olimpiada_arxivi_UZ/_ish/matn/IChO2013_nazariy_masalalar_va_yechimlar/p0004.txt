@@ -1,0 +1,52 @@
+Problem 1. Clathrate gun (8 points)
+
+                                         Question    1     2     3     4    5     6    Total
+                                         Marks       2     1     3     5    6     2     19
+
+                              The only gun that is able to kill all living people in one shot
+
+On the floors of oceans and seas there are vast reserves of methane
+in the form of clathrate compounds called methane hydrates. These
+reserves can be mined and serve as a source of energy or of raw
+materials for organic synthesis. However, scientists are seriously
+worried about the possibility of spontaneous decomposition of
+hydrates caused by the raising ocean temperature. It is believed that
+if a sufficient amount of methane is released into the atmosphere,
+then the oceans will warm up quicker due to the greenhouse effect,
+further accelerating the decomposition of clathrates. Due to the
+explosion of the resulting methane-air mixture and/or changes in the composition of the
+atmosphere, all living creatures may become extinct. This apocalyptic scenario is called a
+clathrate gun.
+
+
+Upon decomposition of 1.00 g of a methane hydrate with a fixed composition at 25 °C
+and atmospheric (101.3 kPa) pressure, 205 mL of methane is released.
+
+
+1.   Determine n (not necessarily integer) in the formula of methane hydrate, CH4nH2O.
+
+                                                  pV       101300  205
+By the ideal gas law, the amount of methane          6                  8.38 103 mol,
+                                                  RT 10  8.314  298.15
+                                        1  8.38 103 16
+then the amount of water in hydrate                       4.81102 mol. The ratio of
+                                               18
+amounts of water and methane is 4.81102 / 8.38 103  5.75 , i.e. the composition of
+methane hydrate is CH4·5.75H2O or xCH4·5.75xH2O, where x is any natural number.
+
+CH4·5.75H2O                                                                             2p
+
+Real methane hydrate has a non-stoichiometric composition close to CH4·6H2O. At
+atmospheric pressure, methane hydrate decomposes at –81 °C. However, under high
+pressures (e.g. on the ocean floor) it is stable at much higher temperatures.
+Decomposition of methane hydrate produces gaseous methane and solid or liquid water
+depending on temperature.
+
+2. Write down the equation of decomposition of 1 mole of CH4·6H2O producing solid
+water (ice) H2O(s).
+
+CH4·6H2O = CH4 + 6H2O                                                                  1p
+
+
+
+                                            4

@@ -1,0 +1,36 @@
+                                        Preparatory Problems IChO 2012
+Problem 14. Metal Phthalocyanines: Mechanism of Reduction
+
+
+Phthalocyanines and their metal complexes were discovered in 1920 by accident, when 1,2-
+dicyanobenzene (phthalonitrile) was heated in a copper jar. An amazingly thermally stable blue
+powder was collected. Besides thermal stability, metal phthalocyanines also have a property of
+being excellent catalysts of a number of oxidation reactions. This feature of phthalocyanines is
+due to the ability of the dianionic phthalocyanine (Pc) ligand to stabilize metals in various
+oxidation states; this is illustrated by the following problem.
+a) Given the atom connectivity in a metal-free phthalocyanine molecule provided below, draw
+   the structure of iron(III) phthalocyanine chloride, with a correct pattern of double bonds.
+
+
+
+
+b) Dithionite anion occurs in aqueous solution at equilibrium with its monomer, SO2–, a free
+   radical species. Draw the Lewis structure of dithionite anion and write a reaction of its
+   dissociation into SO2–.
+c) Another reduced sulfur species, sodium hydrosulfoxylate, NaHSO2, is also known. Show
+   which common sulfur species can be used to synthesize sequentially both a metal dithionite
+   anion and a hydrosulfoxylate anion using suitable reducing agents.
+d) This question concerns the dithionite reduction of phthalocyanine complexes.
+      i. The following kinetic equation was obtained for the iron(III) phthalocyanine (PcFeIII)
+         reduction to iron(II) phthalocyanine by dithionite:
+       S2O42– + PcFeIII  PcFeII + sulfur containing products; the reaction is relatively fast.
+       rate1 = k [PcFeIII][S2O42–]
+      ii. By contrast, for the iron(II) phthalocyanine reduction to iron(I) phthalocyanine the
+       following kinetic equation was obtained:
+       S2O42– + PcFeII  PcFeI + sulfur containing products; the reaction is very slow.
+       rate2 = k [PcFeII][S2O42–]0.5.
+
+
+
+
+                                                 21

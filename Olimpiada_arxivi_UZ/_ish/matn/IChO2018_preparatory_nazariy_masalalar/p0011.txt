@@ -1,0 +1,51 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 2. Thermochemistry of rocket fuels
+Common rocket engines that power spacecraft used for the transportation of space probes to
+Earth’s orbit or to leave its gravitational field rely on simple nitrogen-based fuels.
+Methylhydrazine and 1,1-dimethylhydrazine (also known as unsymmetrical dimethylhydrazine)
+are commonly used in combination with nitrogen dioxide (or fuming nitric acid) for this purpose.
+Despite the relatively high toxicity of the given hydrazine derivatives, these compounds possess
+several beneficial characteristics which make them most suitable for powering rocket engines in
+the outer space. First, all hydrazine derivatives form hypergolic (spontaneously ignitable)
+mixtures with nitrogen dioxide, making it possible for the engine to work without any additional
+ignition system. Next, the melting temperatures of both methylhydrazine and 1,1-
+dimethylhydrazine are sufficiently low, so these species remain liquid even at extreme
+conditions.
+To investigate the thermochemical properties of selected derivatives of hydrazine, the following
+calorimetric experiments were performed. Samples of liquid hydrazine, methylhydrazine, and
+1,1-dimethylhydrazine, each weighing 1 gram, were combusted in an adiabatic bomb
+calorimeter operating at a constant volume, in a stoichiometric amount of oxygen. The
+temperature in the calorimeter was initially 298.15 K, and it increased by 8.25 K, 12.55 K and
+14.76 K during the experiments with the respective individual compounds. By calibration, the
+heat capacity of the calorimeter was determined to be 2.04 kJ K−1.
+2.1   Assuming that all three hydrazine derivatives react with oxygen to yield molecular
+      nitrogen, water vapour and, if relevant, carbon dioxide at 298.15 K and 101 325 Pa,
+      calculate the enthalpies of combustion for the reactants at the given conditions. Consider
+      all gaseous species participating in the reaction to behave as ideal gas, and neglect any
+      differences between the enthalpy and internal energy of all condensed phases.
+2.2   Calculate the reaction enthalpies for combustion reactions of the three selected fuels with
+      dinitrogen tetroxide at 298.15 K and 101 325 Pa (again, water vapour is produced).
+      Consider all of the reacting hydrazine species to be liquid, mimicking the chemical
+      processes occurring in rocket engines. Dinitrogen tetroxide enters the reaction in gaseous
+      state. Use the standard enthalpies of formation of gaseous water (−241.83 kJ mol−1),
+      carbon dioxide (−393.52 kJ mol−1) and dinitrogen tetroxide (9.08 kJ mol−1).
+Extensive calorimetric experiments were performed for the relevant low-temperature phases of
+all chemical compounds present in the given systems at temperatures ranging from the vicinity
+of absolute zero up to ambient temperature. From these measurements, the absolute values of
+the standard molar entropies (at 298.15 K and 101 325 Pa) were evaluated according to the
+third law of thermodynamics:
+
+             Compound          S°, J K−1 mol−1      Compound            S°, J K−1 mol−1
+               N2H4 (l)            121.92              N2 (g)                191.61
+             CH3N2H3 (l)           166.35             CO2 (g)                213.79
+            (CH3)2N2H2 (l)         199.60              H2O (l)                69.95
+               N2O4 (g)            209.46
+
+2.3   Calculate standard reaction Gibbs energies for the three combustion reactions with
+      dinitrogen tetroxide, estimate the corresponding equilibrium constants and predict
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        10

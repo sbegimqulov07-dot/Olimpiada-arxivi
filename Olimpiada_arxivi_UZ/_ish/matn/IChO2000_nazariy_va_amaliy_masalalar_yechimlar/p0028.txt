@@ -1,0 +1,27 @@
+32nd IChO • Problem 6                                                   Student Code
+
+
+
+
+1-5   The solubility of calcium carbonate in water at 0 °C is 0.0012 g per 100 mL of water.
+      Calculate the concentration of calcium ions in a saturated solution of calcium carbonate in
+      water.
+
+
+
+
+The hard groundwater in Denmark is formed via contact of water with limestone in the subsoil
+which reacts with carbon dioxide dissolved in the groundwater according to the equilibrium
+equation:
+
+      CaCO3(s) + CO2(aq) + H2O(l)           Ca2+(aq) + 2 HCO3– (aq)
+
+The equilibrium constant, K, for this reaction is 10–4.25 M2 at 0 °C.
+
+1-6   Calculate the concentration of calcium ions in water in equilibrium with calcium carbonate
+      in an atmosphere with a partial pressure of carbon dioxide of 1.00 bar.
+
+
+
+
+17/09/09-13:21                                                                           28 of 56

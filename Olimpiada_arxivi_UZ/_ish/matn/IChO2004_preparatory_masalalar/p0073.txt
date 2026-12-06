@@ -1,0 +1,39 @@
+       This process that is technically important is called the Frank-Caro process.
+9.2             CaCN2        +   3 H2O        →           CaCO3     +      2 NH3
+9.3
+                HN       C       NH                         N      C       NH2
+
+
+
+       The first compound is the acid of the carbodiimide ion, the second is that of cyanamide.
+       The equilibrium favours the more symmetric structure.
+       (Inorg.Chem. 2002, 41, 4259 - 4265)
+
+
+
+Solution problem 10 : Closed-Packed Structures
+
+10.1
+
+
+
+
+In the two-dimensional model each indistinguishable atom is surrounded by six other atoms.
+
+10.2
+
+
+
+
+                   (I)                        (a1)                         (a2)
+
+       A transformation into a three-dimensional model can be achieved by stacking the 2D
+       closed-packed layers (I). Each atom has six neighbours in the plane surrounding it, and
+       three further atoms located in the holes above the atom and three atoms located in the
+       holes below the atom.
+       a) Looking at the second layer, there are two possibilities of putting a third layer on
+          top. Either the atoms are put into the holes such that there is no atom directly
+          beneath them in the first layer (a1), or into the same positions they occupy in the
+          first layer (a2). These possibilities create the two different closed-packed structures,
+          ABCABC (cubic closed-packed) and ABAB (hexagonal closed packed).
+70

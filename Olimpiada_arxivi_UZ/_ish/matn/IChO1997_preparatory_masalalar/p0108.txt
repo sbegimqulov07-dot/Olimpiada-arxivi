@@ -1,0 +1,59 @@
+                      29th International Chemistry Olympiad Preparatory Problems
+
+                              d[O 3 ]           ⎛      2k 2 [O 3 ]     ⎞    2k1 k 2 [O 3 ]2
+                          −           = k 1[O3 ]⎜                      ⎟ =
+                                dt              ⎝ k-1 [O 2 ]+ k2 [O 3 ]⎠ k-1[O 2 ] + k 2 [O 3 ]
+
+                                     d[O 3 ] 2k1 k 2 [O 3 ]2 2k 1k 2 [O 3 ]2 [O 2 ]-1
+     If k-1[O2]>>k2[O3] then: −             =               =                         = k exp [O 3 ]2 [O 2 ]−1
+                                       dt      k -1[O 2 ]             k -1
+
+                                     d[O 3 ] 2k1 k 2 [O 3 ]2
+     If k-1[O2]<<k2[O3] then: −             =                = 2k 2 [O 3 ]2 = k ' exp [O 3 ]2
+                                       dt      k 2 [O 3 ]
+
+                   2k1 k 2
+     Thus kexp =           and k'exp = 2k1
+                     k-1
+
+SOLUTION 35
+                                                     d[P]
+                                                          = k[X] [Y] [Z]
+                                                                x   y    z
+     a)    Assuming that the rate law has the form:
+                                                       dt
+           Then by inspection x = 2, y = 0, and z = 1/2
+
+                                         1
+                     d[P]
+                          = k[X] [Z]2
+                                2
+           Thus
+                      dt
+
+     b)    Substituting in data from the first experiment:
+
+                                                               1
+                              d[P]
+                                   = k[0.01M] [0.01M]2
+                                             2
+           0.002 M h-1 =
+                               dt
+                                             3
+           which provides k = 200 M 2 h −1
+
+
+           There is a large excess of Y and Z with respect to X and thus the rate equation simplifies
+           and becomes: rate = k'[X]2 where k' = k[2.00]0.5
+
+
+           Pseudo second order kinetics now apply and thus:
+
+                                         1            1
+                                t1 =         =                      = 0.35h (21 min )
+                                 2     c 0 k' (0.01)(283M −1 h −1 )
+
+
+
+
+86                                                                                   July 1997, Montréal Canada

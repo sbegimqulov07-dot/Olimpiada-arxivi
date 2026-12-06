@@ -1,0 +1,50 @@
+                                38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 2: Hydrogen in outer space
+
+Hydrogen is the most abundant element in the universe constituting about 75% of its
+elemental mass. The rest is mostly helium with small amounts of other elements.
+Hydrogen is not only abundant. It is the building block of all other elements.
+    Hydrogen is abundant in stars such as the sun. Thus the Milky Way galaxy,
+consisting of over 100 billion stars, is rich in hydrogen. The distance between stars is
+several light years on the average. Hydrogen is also the major constituent of the
+interstellar space. There are about 100 billion galaxies in the universe. The empty
+space between galaxies is vast. For example, the Milky Way galaxy is separated from
+its nearest neighbor, the Andromeda galaxy, by 2 million light years. Hydrogen again is
+the primary constituent of the intergalactic space even though the number density is
+much less than in the interstellar space. The average density of matter in the
+intergalactic space, where the current temperature is the cosmic background energy of
+2.7 K, is about 1 atom/m3.
+
+
+2-1. Calculate the average speed, (8RT/πM)1/2, of a hydrogen atom in the intergalactic
+    space.
+
+
+2-2. Calculate the volume of a collision cylinder swept out by a hydrogen atom in one
+    second by multiplying the cross-sectional area, πd2, by its average relative speed
+    where d is the diameter of a hydrogen atom (1 x 10-8 cm). Multiply the average
+    speed by square root of 2 to get the average relative speed. Molecules whose
+    centers are within the cylinder would undergo collision.
+
+
+2-3. Calculate the number of collisions per second experienced by a hydrogen atom by
+    multiplying the above volume by the number density. How many years does it take
+    for a hydrogen atom to meet another atom in the intergalactic space?
+
+
+2-4. Calculate the mean free path λ of hydrogen in the intergalactic space. λ is the
+    average distance traveled by a particle between collisions.
+
+
+Hydrogen atoms are relatively abundant in interstellar regions within a galaxy, there
+being about 1 atom per cm3. The estimated temperature is about 40 K.
+
+
+2-5. Calculate the average speed of hydrogen atom in the interstellar space.
+
+
+
+                                            3

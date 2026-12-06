@@ -1,0 +1,55 @@
+                                                                             XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+The mean contributions to the Gibbs energy of association of two single strands to form dsDNA were
+estimate over a certain range of experimental conditions, and they amount to −6.07 kJ mol−1 per one
+G–C pair, and −1.30 kJ mol−1 per one A–T pair present in a dsDNA.
+1.5   How many base pairs are there in the shortest dsDNA oligonucleotide that has Tm above
+      330 K? At this Tm, consider the following values of the equilibrium constant of association of
+      single strands to form a dsDNA: Knp = 1.00 × 106 for a non-palindromic dsDNA, Kp = 1.00 × 105
+      for a palindromic dsDNA. Is the shortest oligonucleotide palindromic or non-palindromic?
+
+       Calculation of the number of base pairs:
+
+       K is related to the association Gibbs energy as ∆G°np = – RT ln Knp , so the Gibbs energy at
+       Tm is
+
+                                         ∆G°np (Tm ) = – RT ln Knp (Tm ) =
+
+                    = – 8.314 J K–1 mol–1 × 330 K × ln(1.00 × 106 ) = – 37.9 kJ mol–1
+       The shortest oligonucleotide will be obtained if C–G-only dsDNA is considered, because
+       C–G pairs are more stable than A–T pairs.
+       Then, the smallest number of base pairs is obtained by dividing the Gibbs energy by the
+       contribution of one C–G pair, which for a non-palindromic dsDNA is:
+
+                                                 – 37.9 kJ mol–1
+                                         nnp =                     = 6.2
+                                                 – 6.07 kJ mol–1
+       The needed length of a non-palindromic dsDNA: 7
+       For a palindromic dsDNA, the Gibbs energy at Tm is
+
+                                         ∆G°p (Tm ) = – RT ln Kp (Tm ) =
+
+                    = – 8.314 J K–1 mol–1 × 330 K × ln (1.00 × 105) = – 31.6 kJ mol–1,
+       and the number of base pairs is
+
+                                                 – 31.6 kJ mol–1
+                                          np =                     = 5.2
+                                                 – 6.07 kJ mol–1
+       The needed length of a palindromic dsDNA: 6
+
+       The shortest oligonucleotide is
+       ☐ palindromic (P)
+       ☐ non-palindromic (NP).
+       A smaller number of base pairs was obtained under the assumption of a palindromic dsDNA.
+       Therefore, we conclude that the shortest dsDNA that has Tm above 330 K has a palindromic
+       sequence of 6 C–G pairs.
+       5 points for the calculations of Gibbs energies
+       2 points for the consideration of C–G-only DNA (either stated explicitly, of just considering
+       −6.07 kJ mol−1 for the contribution of a single base pair to the Gibbs energy of association; not
+       awarded if the value for A–T DNA is considered)
+       3 points for the calculation of the number of base pairs
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                8

@@ -1,0 +1,44 @@
+51th International Mendeleev Olympiad, 2017                                                             Astana
+2nd theoretical tour                                                                                  Problems
+Problem 3
+      State-of-art chemistry allows designing drugs highly efficient at both molecular and cellular
+level. However, lack of target delivery of biologically active molecules often hinders the resulting
+effect. Thus, many promising drugs are poorly soluble in water, which makes attaining therapeutical
+concentrations (i.g., IC50) in body impossible. For instance, the solubility of an anti-cancer remedy
+Paclitaxel (M = 854 g/mole) in water is as low as 6.7 mg/L. Use of amphiphilic polymers capable of
+small (up to 50 nm) micelles formation is one of the options. Polymers with high drug-loading capacity
+LC = 45%. (LC = mdrug/(mdrug + mpolymer)∙100% , where mdrug and mpolymer are the drug and polymer
+masses in the solution, respectively) have been recently developed (see the hereunder scheme):
+
+
+
+
+      The polymer shown in the scheme was obtained by co-polymerization of heterocyclic
+compounds A1 – A3 belonging to one and the same class. These compounds can be prepared by the
+interaction of corresponding nitriles (R–CN, R1 = Me, R2 = n-Bu, R3 = CH2Ph) with
+H2N–CH2CH2–OH mediated by Cd(CH3COO)2∙2H2O. The structure of the parent polymer obtained
+from the simplest heterocyclic monomer (A) of the class (end groups omitted) is shown hereunder:
+
+                                TsOMe            CHO
+                                                                                   SO3CH3
+                            A                    N
+                                                                               TsOMe
+1.    Draw the structures of A, A1 – A3.
+      Cationic polymerization of monomers of А class proceeds via «living chains» mechanism, i.e.
+active centers are infinitely long retained in the system when the entire monomer is consumed,
+whereas addition of new portions of monomer(s) re-initializes the polymerization process. Co-
+polymers P and Q were obtained according to the hereunder scheme (all polymerization steps were
+conducted till complete consumption of corresponding monomer(s)).
+
+                        TsOMe               A2 (0.065 mol) +              A1
+                        (0.93 g)             A3 (0.025 mol)           (0.17 mol)             NH
+                   A1                  P1                        P2                P3             P
+               (0.17 mol)
+                                                   A1 (0.33 mol) +
+                                    TsOMe          A2 (0.065 mol) +         KOH/
+                                    (0.93 g)        A3 (0.025 mol)          MeOH
+                              A1                   Q1                 Q2                Q4
+                          (0.01 mol)
+2.    Draw the structures of co-polymers P and Q, clearly showing the degree of polymerization
+and terminal groups.
+                                                        - 12 -

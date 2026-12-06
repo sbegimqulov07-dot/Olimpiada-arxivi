@@ -1,0 +1,65 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 6. Kinetic isotope effects
+                                𝑚 ×𝑚           19
+6.1   Reduced mass: 𝜇 = 𝑚F + 𝑚H = 20 amu = 1.578 × 10−27 kg
+                                 F     H
+
+
+                            𝜈     1  𝑘          1               968
+      Wavenumber: 𝜈̃ = =
+                            𝑐
+                                    √ = 2𝜋 × 2.9979 × 108 √1.578 × 10−27 = 4.159 × 105 m−1
+                                 2𝜋𝑐 𝜇
+
+      𝜈̃ = 4 159 cm−1
+                        1                  1
+      Energies: 𝐸0 = 2 ℎ × 𝑐 × 𝑣̃ = 2 × 6.6261 × 10−34 × 2.9979 × 108 × 4.159 × 105 =
+
+      = 4.13 × 10−20 J
+           3
+      𝐸1 = ℎ × 𝑐 × 𝑣̃ = 1.24 × 10−19 J
+           2
+6.2   We are going to determine the atomic mass A of the lighter isotope of the element X.
+                 2 × (𝐴 + 2)
+       𝑣̃1 2 𝜇2              2 × (𝐴 + 2) × (𝐴 + 1)
+      ( ) =     = 2+𝐴+2 =
+       𝑣̃2   𝜇1     1×𝐴           𝐴 × (𝐴 + 4)
+                    𝐴+1
+      1 2 439.0 2 𝐴2 + 3 × 𝐴 + 2
+       (       ) =
+      2 1 734.8     𝐴2 + 4 × 𝐴
+      A = 79.4 amu
+      A = 79; A + 2 = 81; X = Br
+      The second root of the quadratic equation 2.155, which would correspond to A = 2
+      and A + 2 = 4, is unphysical.
+6.3   The difference of the activation energies Ea(H−C) − Ea(D−C) is equal to the negatively taken
+      difference of zero-point vibrational energies: − E0(H−C) + E0(D−C)
+      𝑘(C‒ H)          𝐸a (C‒ H) − 𝐸a (C‒ D)          𝐸0 (C‒ H) − 𝐸0 (C‒ D)
+              = exp (−                      ) = exp (                      )
+      𝑘(C‒ D)                   𝑘𝑇                             𝑘𝑇
+
+      𝑘(C‒ H)         ℎ𝑐
+              = exp (    (𝑣̃(C‒ H) − 𝑣̃(C‒ D)))
+      𝑘(C‒ D)        2𝑘𝑇
+
+      𝑘(C‒ H)        6.6261 × 10−34 × 2.9979 × 108
+              = exp (                              (2.9 × 105 − 2.1 × 105 ))
+      𝑘(C‒ D)           2 × 1.3807 × 10−23 × 300
+
+      𝑘(C‒ H)
+              = 6.81
+      𝑘(C‒ D)
+6.4   E2 elimination. The value of the kinetic isotope effect of 6.5 indicates that the C−H/D bond
+      is broken in the rate-determining step of the reaction.
+6.5   For a tertiary substrate, we can expect E1 elimination, where the C−H/D bond is not broken
+      during the rate-determining step. Therefore, we observe only a small secondary kinetic
+      isotope effect with the kH / kD ratio slightly larger than 1.0.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                     www.50icho.eu          13

@@ -1,0 +1,44 @@
+the reaction mixture. Suppose that the yield of each product is proportional to the square
+of its molar fraction in the mixture of alcohols prior to synthesis.
+
+
+3. To 1 mmol of mixture Y1 and Y2, containing 55% of Y1, 1 mmol of aldehyde and 1 mmol
+of diisopropylzinc are added several times. Assuming that total reaction yield is 100%, cal-
+culate how many times we should add the reagents to enrich the mixture of alcohols up to:
+a) 70%, b) 90%, c) 99% of Y1.
+
+
+Note. You need to write a small iteration program.
+
+
+
+
+Problem 11. RADIOCARBON DATING
+
+
+The carbon-14, a radioactive isotope of carbon, is often used to date archaeological, geo-
+logical, and hydrogeological samples. The half-life of 14C is t1/2 = 5730 years, but in calcu-
+lations of the age of samples, a different value of half-life, t’1/2 = 5568 years, is used. The
+14
+ C is produced from nitrogen in the atmosphere under the action of cosmic rays. It can be
+included in the organisms of plants and animals through the photosynthesis and the food
+chains. The radiocarbon content in living organisms is nearly constant with the activity of
+14
+ C being 230 Bq per kg of carbon. After death of an organism, the carbon exchange stops
+and the 14C content starts decreasing continually.
+
+
+1. Give the balanced reaction equations of formation and decay of 14C.
+
+
+2. Activity of radiocarbon in a sample of cloth from an Egyptian pyramid corresponds to
+480 disintegrations per hour per gram of carbon. What is the age of the cloth?
+
+
+In another pyramid, a white powder was found. Analysis showed it was a pure phenoxy-
+methylpenicillin (Penicillin V):
+
+
+
+
+                                               22

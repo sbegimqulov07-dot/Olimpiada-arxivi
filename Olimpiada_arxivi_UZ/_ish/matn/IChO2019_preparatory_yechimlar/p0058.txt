@@ -1,0 +1,64 @@
+    Let us take V2 = 12.45 mL as a typical value for V2.
+    At the equivalence point:
+                                          2𝑛I2 = 𝑛S2 O2−
+                                                      3
+                                         𝑛Cu2+ = 𝑛S2 O2−
+                                                       3
+                                   𝑐Cu2+ × 𝑉Cu2+ = 𝑐S2 O−3 × 𝑉2
+                                                𝑐S O− × 𝑉2
+                                       𝑐Cu2+ = 2 3
+                                                   𝑉Cu2+
+                                        0.0196 M × 12.45 mL
+                              𝑐Cu2+ =
+                                              20.00 mL
+                                     𝑐Cu2+ = 0.0122 M
+
+12. The mass mCu of copper in the 250 mL of SBM solution is:
+                                   𝑚Cu = 𝑐Cu2+ × 𝑀Cu × 𝑉𝐒𝐁𝐌
+                        𝑚Cu = 0.0122 M × 63.55 g mol−1 × 250 mL
+                                        𝑚Cu = 194 mg
+    Assuming that mBM = 1.000 g of Bordeaux Mixture was weighed in step 1., the weight
+    percentage %Cu is:
+                                                    𝑚Cu
+                                      %Cu = 100 ×
+                                                    𝑚BM
+                                                  194 mg
+                                    %Cu = 100 ×
+                                                  1.000 g
+                                         %Cu = 19.4
+
+13. Copper concentration in SBM was found to be 𝑐Cu2+ = 0.0122 M. A 0.0200 M standardized
+     copper(II) solution is provided. In order to have absorbance values around the one of
+     “Bordeaux” test tube, the following volumes may be used:
+    Tube #            0          1         2         3         4         5       Bordeaux
+   0.0200 M
+copper sulfate      0 mL      1.0 mL 2.0 mL 3.0 mL 4.0 mL             5.0 mL       0 mL
+    solution
+1 M ammonia
+                   5.0 mL 5.0 mL 5.0 mL 5.0 mL 5.0 mL                 5.0 mL      5.0 mL
+    solution
+  Deionized
+                   5.0 mL 4.0 mL 3.0 mL 2.0 mL 1.0 mL                  0 mL        0 mL
+      water
+Solution SBM        0 mL       0 mL      0 mL      0 mL      0 mL      0 mL       5.0 mL
+  Copper(II)
+                                                                                  6.1 mM
+concentration      0 mM      2.0 mM 4.0 mM 6.0 mM 8.0 mM 10.0 mM
+                                                                                (estimated)
+  in the tube
+ Absorbance
+                    0.001      0.098     0.188     0.283     0.383     0.476       0.292
+ (at 610 nm)
+
+17. The plot 𝐴 = 𝑓([Cu2+ ]) is shown hereafter.
+
+    The plot 𝐴 = 𝑓([Cu2+ ]) is linear. The determination of [Cu2+ ] concentration in the tube
+    Bordeaux is performed by reporting the absorbance value of 0.292 on the linear fit.
+    We found [Cu2+ ] = 6.1 mM in the tube Bordeaux.
+    Given that the tube is obtained by dilution with a factor of 2 from the SBM solution, we find
+    that:
+                                     [Cu2+ ]spectro
+                                            𝐒𝐁𝐌     = 0.0122 M
+
+
+51st IChO – Preparatory problems – Solutions                                                  58

@@ -1,0 +1,33 @@
+                        THE SEVENTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                   Bratislava 1985, Czechoslovakia
+
+
+
+
+4)   The equation,
+     ∆G = ∆H − T ∆S,
+     is employed to calculate ∆rH298, substituting
+               dG
+      ∆S = −
+               dT
+     Rearrangement yields the relationship
+                     dG
+      ∆H = ∆G − T
+                     dT
+     As it holds that
+      dG       dE
+         = −nF
+      dT       dT
+     the final expression is:
+                                 dE
+      ∆r H298 = ∆G298 + n F T
+                                 dT
+               = – 301417.9 + [2 × 96 484.6 × 298 × (– 1.09 ×10 )] = 364098.1 J mol
+                                                                      -3          -1
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,            329
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

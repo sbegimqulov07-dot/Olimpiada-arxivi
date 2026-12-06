@@ -1,0 +1,50 @@
+Problem 7. Diverse permanganatometry (8 points)
+
+                                               Quest. 1       2     3     4    5    Total
+                                               Marks 2        2     14 7       9    34
+The amount of many reducing agents can be determined by permanganatometric titration
+in alkaline medium allowing permanganate ion reduction to manganate.
+1.     Write down the ionic reaction equation for formate titration with permanganate in
+an aqueous solution containing ~0.5 M NaOH.
+ 2MnO4– + HCOO– + 3OH– = 2MnO42– + CO32– + 2H2O                             Total:      2p
+                                                                       If unbalanced 2 p
+                                                                                        1p
+
+Titration with permanganate in alkaline medium is often supplemented by addition of a
+barium salt, which leads to precipitation of manganate as BaMnO4.
+2.     Which side redox processes involving manganate is suppressed by the barium salt?
+Write down an example of equation of the corresponding reaction.
+ MnO42– + 2H2O + 2e– = MnO2 + 4OH–
+ OR
+ 3MnO42– +2H2O = MnO2 + 2MnO4– + 4OH–                                                 2p
+                                                                            Total: 2 p
+                                                                    If unbalanced 1 p
+
+10.00 mL (VMn) of 0.0400 М (сMn) KMnO4 solution was placed in each of flasks А, В,
+and С and different reactions were conducted in each flask.
+
+3. To flask A, a sample solution containing crotonic acid (CA) СН3–СН=СН–СООН, an
+alkali and barium nitrate (both in an excess) were added, and the reaction mixture was
+incubated for 45 min. It is known that crotonic acid loses 10 electrons under the
+experiment conditions.
+a) Write down the total ionic reaction equation.
+   С4H5O2– + 10MnO4– + 14OH– + 12Ba2+ = 10BaMnO4 + CH3COO– + 2BaCO3 +
+                                        8H2O
+                                                                                     4p
+                                                                     If unbalanced 3 p
+                                                                 If CO2 is evolved   3p
+
+8.00 mL (VCN) of 0.0100 М (cCN) potassium cyanide solution was further added to the
+incubated mixture. This resulted in completion of the following reaction:
+                2Ba2+ + 2MnO4– + CN– + 2OH– = 2BaMnO4 + CNO– + H2O
+BaMnO4 precipitate was then filtered off, and the excess of cyanide in the filtrate was
+titrated with 0.0050 M (cAg) AgNO3 solution till detectable precipitation was observed.
+Note that both CN– and CNO– are analogs of halide ions, but CNO– affords soluble silver
+salt.
+ b) Give the formula for the complex formed when Ag+ ions were initially added to the
+cyanide solution (until the precipitate was formed).
+  b) (before the endpoint was attained):
+   [Ag(CN)2]–                                                                        2p
+
+c) Give the formula of the precipitate formed.
+                                            29

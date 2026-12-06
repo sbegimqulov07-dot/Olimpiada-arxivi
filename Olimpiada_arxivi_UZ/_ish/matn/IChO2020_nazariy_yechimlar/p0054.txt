@@ -1,0 +1,49 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                      Problems & Solutions
+
+
+
+After heat transfers, the remaining energy is released as work (w). Also, qH and qC are related
+to TC and TH as follows:
+
+                                                 |𝑞𝐻 |   𝑇𝐻
+                                                       =
+                                                 |𝑞𝐶 |   𝑇𝐶
+
+The efficiency of the cycle can be found by work released by cycle (w) divided by heat absorbed
+by cycle (qH).
+
+You are provided with the change in enthalpies of the following reactions at 300 K.
+
+
+(1) B2H6(g) + 6 Cl2(g) → 2 BCl3(g) + 6 HCl(g)                 𝚫𝐫 𝐇(𝟏) = −𝟏𝟑𝟐𝟔 𝐤𝐉 𝐦𝐨𝐥−𝟏
+
+(2) BCl3(g) + 3 H2O(l) → H3BO3(g) + 3 HCl(g)                  𝚫𝐫 𝐇(𝟐) = −𝟏𝟏𝟐. 𝟓 𝐤𝐉 𝐦𝐨𝐥−𝟏
+
+(3) B2H6(g) + 6 H2O(l) → 2 H3BO3(s) + 6 H2(g)                 𝚫𝐫 𝐇(𝟑) = −𝟒𝟗𝟑. 𝟒 𝐤𝐉 𝐦𝐨𝐥−𝟏
+   1           1
+(4) 2 H2(g) + 2 Cl2(g) → HCl(g)                               𝚫𝐫 𝐇(𝟒) = −𝟗𝟐. 𝟑 𝐤𝐉 𝐦𝐨𝐥−𝟏
+
+
+6.1. Calculate the molar enthalpy of sublimation (in kJ mol-1) for H3BO3 at 300 K.
+
+6.2. Calculate the ΔrU (internal energy) in terms of kJ mol-1 at 300 K for the reactions (2) and
+(4) given above (assume ideal gas behavior for each gaseous species in each reaction).
+
+6.3. Calculate the amount of overall work produced by a heat engine (|w|) in terms of J and the
+amount of overall heat released to the cold sink (|qC|) in terms of J.
+
+6.4. Calculate the efficiency of the heat engine described above.
+
+6.5. Calculate the entropy change (ΔS) for A→B and D→C processes in the heat engine in
+terms of J K −1.
+
+6.6. Calculate the Gibbs energy change (ΔG) in terms of J for A→B and D→C processes in
+the heat engine.
+
+6.7. Calculate the ratio of pressure at point A to the pressure at point B in the cycle (standard
+pressure: 1 bar).
+
+
+
+
+                                                                                                 52

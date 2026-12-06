@@ -1,0 +1,44 @@
+                                                NAME:
+
+                                                STUDENT CODE:
+
+        least a factor of two).
+
+Problem 3                                                         11% of the total
+Protein Folding
+3a     3b    3c      3d   3e        3f   3g    3h   Total
+2.5    3.5   1       6    2         4    2      2    23
+
+
+
+
+The unfolding reaction for many small proteins can be represented by the
+equilibrium:
+
+                                    Folded            Unfolded
+
+You may assume that the protein folding reaction takes place in a single step. The
+position of this equilibrium changes with temperature; the melting temperature Tm is
+defined as the temperature at which half of the molecules are unfolded and half are
+folded.
+
+The intensity of the fluorescence signal at a wavelength of 356 nm of a 1.0 μM
+sample of the protein Chymotrypsin Inhibitor 2 (CI2) was measured as a function of
+temperature over the range 58 to 66 °C:
+
+
+      Temp /°C                58               60            62      64          66
+
+  Fluorescence
+     intensity                 27              30            34      37          40
+ (arbitrary units)
+
+
+A 1.0 μM sample in which all of the protein molecules are folded gives a
+fluorescence signal of 21 units at 356 nm. A 1.0 μM sample in which all of the
+protein molecules are unfolded gives a fluorescence signal of 43 units.
+
+
+
+
+                                              Page 18 / 15

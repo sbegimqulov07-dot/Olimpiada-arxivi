@@ -1,0 +1,46 @@
+                                                                                           Candidate: AAA-1
+
+
+        Problem    Question     1     2     3       4     5      6     7      8        9   10   Total
+          T2         Points     1     4     2       3     3      6     4      1        8   2     34
+          7%         Score
+
+
+Problem T2: Hydrogen production by water-splitting
+
+Data:
+
+                     Compound               H2(g)       H2O(l)       H2O(g)       O2(g)
+                      ∆fH° (kJ mol−1)           0       −285.8       −241.8        0
+                      Sm° (J mol−1 K−1)     130.6        69.9        188.7        205.2
+
+Molecular hydrogen (H2) can be used as an alternative to carbon dioxide-emitting fuels. Hence,
+lowering the cost and the environmental impact of its production is a major challenge. In this field,
+water-splitting is a promising candidate technology.
+
+1. Write down the balanced equation of liquid water splitting reaction using a stoichiometric
+   coefficient of 1 for water.
+
+
+
+
+2.   Using only the provided thermodynamic data, justify numerically whether this reaction is
+     thermodynamically favorable at 298 K.
+Calculations:
+
+
+
+
+Reaction thermodynamically favorable?
+                                     Yes                        No
+
+
+
+
+Water splitting can be performed electrochemically using two electrodes in an acidic water bath,
+connected by a generator (Fig. 1). Gas bubbles are formed at both electrodes.
+
+
+
+
+51st IChO – Theoretical Exam                                                                            13

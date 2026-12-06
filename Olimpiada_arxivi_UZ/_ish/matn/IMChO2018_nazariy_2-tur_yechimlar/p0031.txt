@@ -1,0 +1,51 @@
+52nd International Mendeleev Olympiad, 2018                                                                                             Minsk
+2nd theoretical tour                                                                                                                 Solutions
+5.     In the Vaska’s complex, ligands are СО, PPh3 and Cl–, and central atom is Me+. On the basis
+                                   A Me
+of MeCl3          w Me =                    = 0.643 AMe = 191.8 g/mol, Ме – Ir (A = 192.2 g/mol) (1 point).
+                               A Me + 106.5
+The     Vaska’s       complex            is        [Ira(CO)b(PPh3)cCld].            According            to       the       electroneutrality:
+67.2       3.57        w Ir       100 - 67.2 - 3.57 - w Ir
+     (0) +      (0) +       (1) +                          (-1) = 0
+262         28        192.2                35.5
+ w Ir   29.23 - w Ir
+      =                                  wIr =24.7%                      wCl– = 29.23 – 24.7 = 4.53%. Then a:b:c:d =
+192.2      35.5
+24.7/192.2 : 3.57/28 : 67.2/262 : 4.53/35.5 = 0.129 : 0.128 : 0.256 : 0.128 = 1:1:2:1. The Vaska’s
+complex is [Ir(CO)(PPh3)2Cl] (1 point). For Ir+ (6s15d7                                  5d86s0) dsp2-hybridization is typical
+                                                      Cl     PPh3
+                                                          Ir
+(0.5 point). Structural formula is                   Ph3P    CO               (0.5 points, 3 points in total).
+6.     In the reaction, Cl– exchanges with B5H8–, and the formula of the complex A is
+[Ir(CO)(PPh3)2(B5H8)] (0.5 points) [Ir(CO)(PPh3)2Cl] + K[B5H8] = [Ir(CO)(PPh3)2(B5H8)] + KCl
+(0.5 points). νB = 0.390/779.7 = 5∙10-4 mol; νK[B5H8] = νB5H9 = 0.315/63 = 5∙10–4 (mol) (stoichiometry);
+                                                               8.93 × 10 -5 × 100%
+νА = 0.0720/806.2 = 8.93∙10–5 mol, yield =                                         = 17.9% (0.5 points, 1.5 points in total)
+                                                                     5 × 10 -4
+7.     (0.25 points for a, 0.25 points for b, 0.5 points in total)
+                                     H                                                               H
+
+                                     B                                                               B
+
+                  H        B                  B      H                               H       B                B         H
+                                    H                                                                H
+                                                    PPh3                                                            PPh3
+                H      B                          Ir CO                             H    B                        Ir CO
+                                B                                                                B
+                                                    PPh3                                                            PPh3
+                       H                 H                                                H               H
+                                 H                         a                                     H                           b
+Problem 3 (author Likhanov M.S.)
+1.     A oxide is V2O5, the yellow vanadium(V)oxide, what can be easily confirmed by calculating
+the mass fraction of oxygen scanning various oxide variants. It is widely known that at the result of
+the interaction of freshly precipitated vanadium oxide or acidified solutions of VO2+ vanadates with
+hydrogen peroxide peroxycomplexes are formed, what is accompanied by intense red coloration of
+the solution:
+                  V2O5 + 2H2O2 + H2SO4 = [VO(O2)]2SO4 + 3H2O, B – [VO(O2)]2SO4
+       The interaction of vanadium oxide with oxalic acid and hydrogen peroxide in an alkaline
+medium leads to the formation of a complex with seven-coordinated vanadium, and the crystals of
+this complex salt can be isolated from the solution by adding alcohol:
+      V2O5 + 6KOH + 4H2O2 + 2H2C2O4 = 2K3[VO(O2)2(C2O4)] +9H2O, E – K3[VO(O2)2(C2O4)]
+
+
+                                                                     - 31 -

@@ -1,0 +1,50 @@
+                               38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 11: Lewis acids and bases
+
+Acids and bases are essential for life. Amino acids have both acidic and basic groups.
+DNA and RNA are nucleic acids that contain bases such as adenine, guanine, thymine,
+cytosine, and uracil. Thus, understanding acid-base chemistry is essential for
+understanding life. Oxygen was so named by Lavoisier because of its acid-forming
+nature; the acid-forming nature of oxygen is a manifestation of its high electronegativity.
+Lewis extended the definition of acids and bases, and electronegativity is again central
+in understanding Lewis acidity and basicity.
+
+
+11-1. Describe the molecular structure of BX3. What is the hybridization of the boron
+    orbitals?
+
+
+11-2. How does this hybridization change when the boron halide forms an adduct with
+    a base such as pyridine (C5H5N)? Is the structural change around boron upon
+    adduct formation more favorable when X is F or I? List BF3, BCl3, and BBr3 in the
+    order of increasing Lewis acidity based on the above structural consideration.
+
+
+11-3. Electronegativity is another important consideration in predicting Lewis acidity.
+    List BF3, BCl3, and BBr3 in the order of increasing Lewis acidity, based only on the
+    electronegativity of the halogen elements (inductive effect).
+
+
+11-4. Is adduct formation between the boron halide (Lewis acid) and pyridine (Lewis
+    base) exothermic or endothermic? Which Lewis acid will show the greatest
+    enthalpy change upon adduct formation?
+
+
+11-5. Although the gaseous state would be best for computing the relative strengths of
+    the three boron halides under consideration, the liquid state of these materials
+    could be used as a satisfactory reference state since the boron halides are
+    relatively non-polar liquids or gases.
+        The enthalpy changes when mixing liquid boron halide with nitrobenzene, ∆H1,
+    and when mixing the nitrobenzene-boron halide solution with pyridine also in
+    nitrobenzene, ∆H2, are given below.
+
+
+    BX3(liq.) + C6H5NO2(liq.) → C6H5NO2⋅BX3 (soln.)                                  ∆H1
+    C6H5NO2⋅BX3(soln.) + C5H5N(soln.) → C5H5N⋅BX3(soln.) + C6H5NO2(soln.)            ∆H2
+
+
+
+                                             20

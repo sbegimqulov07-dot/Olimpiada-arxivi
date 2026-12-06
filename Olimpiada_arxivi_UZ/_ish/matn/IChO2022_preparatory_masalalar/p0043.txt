@@ -1,0 +1,27 @@
+Problem 15. Lewis base catalysis
+     The Lewis acid-base theory is one of the most fundamental theories in the chemistry. By the
+theory, acid is defined as species that can accept electron pair in its vacant orbital; while base is the
+species that can donate electron pair. Lewis base generally donates a pair of electrons, either unshared
+or in a π orbital.
+
+15-1 According to the Lewis acid-base theory, choose all the Lewis bases from the listed species
+below.
+
+    (a) AlCl3         (b)                (c)               (d)               (e)BF3
+
+     By accepting electron pair from substrates, Lewis acids can act as effective catalysts in such
+important reactions as the Friedel-Crafts reaction, the SN1 substitution reaction and the Diels-Alder
+reaction. In contrast, by donating electron pair to form covalent bonding interactions with substrates,
+Lewis bases also can effectively catalyze many reactions.
+      Early in 1963, Rauhut and Currier reported a tertiary phosphine Lewis base-catalyzed
+dimerization of acrylonitrile or acrylate in a patent application. Afterwards, this reaction is called
+Rauhut-Currier (RC) reaction that takes place in an alcoholic solvent. Its plausible mechanism
+consists of the following four steps: Initially, tertiary phosphine engages in nucleophilic attack at
+electron-deficient alkene, producing zwitterionic intermediate A (step 1); intermediate A
+subsequently reacts with another substrate molecule to generate intermediate B (step 2); intermediate
+B undergoes proton transfers under the aid of protic alcoholic solvent to produce intermediate C (step
+3); finally, intermediate C decomposes, releasing product dimer and catalyst phosphine (step 4).
+
+
+
+   54th IChO – Preparatory Problems                                                                42

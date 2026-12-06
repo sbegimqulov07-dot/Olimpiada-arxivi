@@ -1,0 +1,57 @@
+28a. Olimpiada Internacional de Química - Problemas preparatorios                            www.haibinh.tk
+
+
+
+
+2.- Escriba la ecuación de la reacción de la glicina con fenilisotiocianato.
+
+
+
+
+         PREGUNTA 41.
+
+         El buckminsterfullereno, C60 es una nueva forma alotrópica del carbono. Su molécula parece un balón de
+soccer y tiene una geometría esferoidal. Los átomos de carbono-60 ocupan los vértices del poliedro con simetría
+icosahédrica. Cada átomo de carbono esta unido a otros tres átomos usando tres de sus cuatro átomos de valencia
+para formar uniones σ. El otro electrón se encuentra en el sistema electrónico π, el cual está deslocalizado sobre
+todo el esqueleto de carbono. Los estados electrónicos del C60 son comúnmente descritos por un modelo de
+electrones libres moviéndose en una esfera de radio r. En este modelo,los niveles de energía son:
+                                                            2
+                                                         h L(L + 1)
+                                                  EL =
+                                                       2 mr 2
+
+
+         Donde h es la constante de Planck (h = 1.05X10-34 J⋅s), m es la masa del electrón (m = 9.11⋅10-31 kg), L es
+el número cuántico de momento angular (L = 0, 1, 2,...). El nivel con número cuántico L está degenerado (2L+1)
+veces. La transición óptica puede ocurrir entre los niveles con ∆L = ±1.
+
+
+1.- Determine el número de electrones π en la molécula de C60.
+
+
+2.- ¿Cuál es valor del número cuántico L del mayor nivel ocupado en el estado electrónico basal de la molécula de
+         C60?
+
+
+3.- ¿Cuántos electrones no apareados debería tener la molécula de C60 de acuerdo al modelo de electrones libres?
+
+
+4.- El primer pico de absorción en la parte de onda larga del espectro electrónico del C60 se observa en una longitud
+         de onda 404 nm. Calcule el radio de la molécula de C60.
+
+
+5.- Se sabe que el C60 en su estado basal no tiene electrones desapareados. Para explicar este hecho, se debe
+         introducir la simetría icosahédrica en el modelo de electrones libres. En el ambiente icosahédrico, la
+         degeneración es menor que en la jaula esférica. Todos los niveles por arriba de L = 2 se dividen en grupos
+         que contienen 1,3,4 o 5 niveles degenerados. Describa la división de los niveles con L = 3, 4 y 5 (no se
+         forman niveles no degenerados).
+
+
+6.- Tomando en cuenta la división de arriba, determine el número de electrones no apareados en el estado basal de
+         las siguientes moléculas:    (a)K3C60; (b)K6C60.
+
+
+
+
+                                                   Page 27 of 37

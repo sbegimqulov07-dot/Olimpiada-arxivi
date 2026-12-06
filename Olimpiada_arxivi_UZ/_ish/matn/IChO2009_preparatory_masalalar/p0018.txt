@@ -1,0 +1,46 @@
+                                                                Preparatory Problems
+
+
+
+Problem 15         Photodissociation of Cl2
+Photodissociation is the process in which a molecule fragments after absorbing a
+photon with sufficient energy to break a chemical bond. The rupture of a chemical
+bond is one of the most fundamental chemical processes, and has been studied in
+great detail.
+
+In a modified time-of-flight mass spectroscopy technique for studying Cl–Cl bond
+cleavage, a laser beam is crossed with a molecular beam of Cl2, and dissociation
+occurs at the crossing point. A second laser beam ionises the resulting Cl atoms
+(without affecting their velocities), so that a carefully tuned electric field may be used
+to guide them along a 40 cm flight path to a position sensitive detector.
+
+
+The image of the Cl fragments recorded at the
+detector is shown on the right. Note that this
+represents a two-dimensional projection of the full
+three-dimensional velocity distribution.
+
+
+
+   a) A potential of 3000 V is used to direct the ionised Cl atoms to the detector.
+      What is their flight time? Take the mass of a Cl atom to be 35 g mol–1.
+
+   b) The image appears as a single ring of Cl atoms as a result of conservation of
+      energy and momentum. The outside diameter of the ring is 12.68 mm. What
+      velocity did the Cl atoms acquire as a result of the photodissociation?
+
+   c) The bond dissociation energy of Cl2 is 243 kJ mol–1. Use conservation of
+      energy to determine the laser wavelength.
+
+
+Problem 16         Laser Cooling
+This question is about laser cooling, which is a quick and efficient way of cooling ions
+down to very cold temperatures. The mean kinetic energy of a molecule is related to
+its temperature by E = 32 k BT , where kB is the Boltzmann constant.
+
+   a) Calcium atoms leak out of an oven at 600 °C. Calculate the mean kinetic
+      energy of the calcium atoms and hence the rms momentum and rms speed of
+      a 40Ca atom, whose relative isotopic mass is 39.96.
+
+
+                                            17

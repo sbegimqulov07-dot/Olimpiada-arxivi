@@ -1,0 +1,44 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+2nd theoretical tour                                                                          Problems
+Problem 3
+      In 2017, the HVMN Company commercialized Ketone, a novel
+energy drink based on the compound X and designed to improve the
+athletes’ results.
+      If taken, X (54.53% C, 9.15% H, 36.32% O by mass) is hydrolyzed
+in small intestine affording the compounds A and B. A is absorbed into
+blood, which is followed by its metabolic transformation into B in liver.
+The corresponding reaction equations are given hereunder (Е1 – Е3 are
+enzymes):
+
+                                                  NAD+      NADH + H+     1/2 O2
+
+                     E1
+     X + H2 O             A + B (1);             A                    C                 B   (2, 3)
+                                                           E2                      E3
+1.    Deduce the molecular and all possible structural formulae of X meeting the above conditions
+including A transformation into B and having the minimum possible molecular mass.
+2.    How would your previous answer change if you get to know that the molar fraction of C is
+higher by 6.7% than that of O in B. Be sure to support your new answer by calculations.
+      B can be enzymatically oxidized in blood into the compound D, which decomposes either
+enzymatically or non-enzymatically to the compound Е containing hydrogen atoms of only one
+type. The corresponding reaction equations are given hereunder (Е4 and Е5 are enzymes):
+                                  NAD+        NADH + H+                 CO2
+
+                              B                       D                       E
+                                         E4                      E5
+3.    Deduce the structural formulae of A and X.
+      Let us suppose you have decided to use Ketone to run marathon (42.2 km) having in mind to
+demonstrate a very good time of 2 hours 20 minutes (neglect energy consumption on all other
+process but running). It is known that:
+·     The derivative of D with co-enzyme А reacts with free co-enzyme A affording the sole
+product J. Complete oxidation of J in mitochondria leads to energy elaboration of 360 kJ/mol;
+·     The efficiency of J oxidation in man approaches two thirds of the theoretical maximum;
+·     Running on a plane road requires 40 kJ/min at the speed of 8 km/h, 65 kJ/min at 11 km/h, and
+95 kJ/min at 19 km/h.
+4.    Calculate the number of the Ketone bottles (shown on the picture) you will need provided X
+is your only energy source when running. If you have failed to deduce the structure of X, show your
+work in general form.
+      Some bacteria (e.g. Ralstonia eutrophus) produce a biopolymer using B as the only starting
+substance.
+
+                                                     -4-

@@ -1,0 +1,49 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: THEORETICAL
+
+
+The harmonic oscillator model can readily be extended to polyatomic molecules. In this case,
+the total vibrational energy of a molecule with nfreq vibrational frequencies can be written as
+follows:
+
+                                                   𝑛𝑓𝑟𝑒𝑞
+                                                            1
+                               𝐸𝑛1 𝑛2 …𝑛𝑛     = ℎ ∑ 𝜈𝑖 (𝑛𝑖 + )
+                                         𝑓𝑟𝑒𝑞               2
+                                                   𝑖=1
+
+
+where 𝜈𝑖 are the harmonic vibrational frequencies, ℎ is the Planck constant, and 𝑛𝑖 are
+nonnegative integers.
+
+For the water molecule the harmonic vibrational frequencies are 1649, 3832, and 3943 cm –1.
+Using the harmonic oscillator model, for the water molecule:
+
+19.6. Calculate the ZPVE value (in J and cm–1 units).
+
+19.7. Calculate the first 5 energy levels (in cm–1).
+
+To describe the rotational motion of a diatomic molecule, the rigid rotor model is used. In this
+model the bond length (𝑅) of the diatomic molecule is kept constant during the rotational
+motion. Using the rigid rotor model, the rotational energy of a diatomic molecule can be written
+as follows:
+                                              ℎ2
+                                      𝐸𝑙 =         𝑙(𝑙 + 1)
+                                            8 𝜋2𝐼
+
+where 𝐼 is the moment of inertia and 𝑙 is a nonnegative integer. The moment of inertia can be
+written as follows:
+
+                                             𝐼 = 𝜇 𝑅2
+
+where 𝜇 is the reduced mass and 𝑅 is the bond length of the diatomic molecule.
+
+In the microwave spectrum of the 12C16O molecule the value of frequency for the lowest energy
+transition is 115.270 GHz.
+
+19.8. Calculate the bond length of the 12C16O molecule in Å.
+
+19.9. For the 12C16O molecule predict the frequency of the next two absorptions (selection
+rule is ∆𝑙 = ±1).
+
+19.10. For the 12C17O molecule, calculate the frequency of the lowest energy absorption.
+                                                                                             130

@@ -1,0 +1,41 @@
+                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+       A              kJ mol−1
+       B              kJ mol−1
+       C              kJ mol−1
+       D              kJ mol−1
+
+
+2.4   If we take into account stereoisomerism at all stereocentres, what is the maximum possible
+      number of the stereoisomers of the tripeptide Ile-Ile-Ile?
+
+       The number of stereoisomers is
+
+
+
+At the start of the epimerization, we can neglect the reverse reaction. The epimerization then follows
+the first-order kinetics:
+
+
+The value of the rate constant at 374 K is k1(374 K) = 9.02 × 10−5 h−1 and at 421 K it is
+k1(421 K) = 1.18 × 10−2 h−1.
+In the following calculation, shorten the concentration of L-isoleucine to [L] and of D-allo-isoleucine
+to [D].
+We can define a quantity de (diastereomeric excess):
+                                              [L] – [D]
+                                       de =             × 100(%).
+                                              [L] + [D]
+2.5   Let us boil L-isoleucine for 1 943 hours at 374 K. What is the value of de (with three significant
+      figures) for L-isoleucine a) before boiling and b) after boiling?
+
+       a) Before boiling
+       Calculation:
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                               11

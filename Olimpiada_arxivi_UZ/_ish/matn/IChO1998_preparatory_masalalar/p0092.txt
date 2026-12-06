@@ -1,0 +1,41 @@
+30th International Chemistry Olympiad Preparatory Problems
+      These expressions yield threshold values of:
+      i).    [H+] < 11.2 mol L-1, i.e. pH > -1 for U(V) to be stable against U(VI), and
+             [H+] < 3.19 × 10-4 mol L-1, i.e. pH > 3.50 for U(V) stable versus U(IV).
+      ii).   [H+] < 1.12 × 10-5 mol L-1, i.e. pH > 4.95 for U(V) stable against U(VI), and
+             [H+] < 3.19 × 10-2 mol L-1, i.e. pH > 1.50 for U(V) stable versus U(IV).
+      Thus UO2+ is seen to be stable against other oxidation states over a pH range of
+      3.5 – 7 (we are considering only acidic or neutral solutions) under a standard
+      hydrogen atmosphere, but is stable against oxidation to U(VI) only at pH values
+      greater than 4.95.
+      The H2 partial pressure in the atmosphere is very low, so the latter conditions (ie
+      ii)) correspond more closely to those encountered in typical terrestrial
+      environments. UO2+ isn't actually as stable as its standard cell potentials would
+      suggest.
+
+PROBLEM 20.
+a).   The colour is due to nitrogen dioxide, NO2. Since air is 78% N2 and 21% O2,
+      oxygen is the limiting reagent: if there is complete conversion of O2 to NO2
+      (which is very unlikely), the nitrogen oxide concentration will be:
+      [NO2] = 0.21 (mole % of O2) / 22.414 L mol-1 (molar volume at STP)
+             = 9.4 x 10-3 mol L-1
+b).   2NO + O2         →      2NO2.
+c).   i). Orders for NO and O2 can be found from those measurements in which one or
+      other concentration is held approximately constant (i.e. [NO] is essentially
+      constant in measurements #1, 2, & 3, while [O2] is similar for #2, 4, and 5):
+
+      Order with respect to NO:
+
+                           Measurements         [NO] ratio      Initial rate ratio
+                              #4 : #2              2.01               4.03
+                              #4 : #5              4.02               15.9
+                              #2 : #5              2.00               3.95
+
+      The rate is observed to vary as [NO]2: therefore the reaction is second order in
+      NO.
+      Order with respect to O2:
+
+                           Measurements         [O2] ratio      Initial rate ratio
+                              #2 : #1              1.99               1.98
+
+78                                                        Melbourne, Australia, July 1998

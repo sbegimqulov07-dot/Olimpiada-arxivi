@@ -1,0 +1,61 @@
+Another metabolite, propionyl CoA, is elaborated as a result of every second cycle when
+prystanic acid is degraded. Propionyl CoA would be formed if a methyl group is linked with
+α-carbon atom. In this case α-carbon atom must also be linked with hydrogen atom which
+is removed at the first stage of the cycle. Thus, presence of the methyl group in this posi-
+tion does not prevent the fatty acid from being involved into β-oxidation, which is illustrated
+at the scheme below:
+                             FAD               FADH2                                        H20
+                                                                     O                                                    OH O
+             O
+                                        1.3.                                                        4.2.
+                                                          R                S CoA                                    R                    S CoA
+  R                S CoA
+
+                                                                                                           NAD+
+
+                                                                                                                          1.1.
+
+                                                                                                      NADH + H+
+
+
+                                                                     O                         2.3.                     O        O
+
+                                                                 R         S CoA                                   R                   S CoA
+                                                                                        O
+                                                                                                    HS-CoA
+                                                                                            S CoA
+
+
+
+It is seen from the scheme that the final products of prystanic acid metabolism can be
+achieved if only R is substituted by H for the 7th β-oxidation cycle. Then, the product result-
+ing from the 6th cycle would be:
+                                                                     O
+
+                                                                          S CoA
+                                                                         metabolite 6
+
+
+
+Similarly, moving in the direction opposite to oxidative degradation of prystanic acid we
+have:
+        O                                             O                                                        O
+                            cycle №6                                       cycle №5
+              S CoA                                           S CoA                                                 S CoA
+                           acetyl CoA                                    propionyl CoA
+            metabolite 6                            metabolite 5                                               metabolite 4
+
+
+                                         O                                                                 O
+ cycle №4                                                     cycle №3
+                                               S CoA                                                               S CoA
+acetyl CoA                                                propionyl CoA
+                                   metabolite 3                                                            metabolite 2
+                                                      O                                                                              O
+ cycle №2                                                     S CoA cycle №1                                                              S CoA
+acetyl CoA                                     metabolite 1        propionyl CoA                                                     pristanoyl CoA
+
+
+
+
+                                                                      140

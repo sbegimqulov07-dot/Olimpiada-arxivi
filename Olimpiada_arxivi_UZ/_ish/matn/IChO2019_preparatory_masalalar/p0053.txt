@@ -1,0 +1,42 @@
+                                                    d𝐴470⁄
+8. Determine graphically the value of                     d𝑡⌋𝑡=80h derivative of A470 absorbance at
+    470 nm at t = 80 h based on figure 2.
+               t (h)         15.0         30.5  44.6      62.7                        80.0
+          dA470/dt (h‒1) 6.95·10‒3 9.22·10‒3 1.35·10‒2 1.82·10‒2
+
+            Derivative of A470 as a function of time data for the fructose – glycine reaction
+                                1       d𝐴470
+9. Assuming that: ln [1 − 𝜀 𝑙𝑘                  ] = −𝑘2 𝑡, determine the rate constant k2.
+                               M    1    d𝑡
+
+
+
+
+Problem 19. Glycosidases and inhibitors
+     The glycosidic bond is one of the most stable bonds among biological polymers. This bond is found
+in DNA, in glycoproteins and in polysaccharides. Glycosidases, also called glycoside hydrolases, are
+enzymes that catalyze this reaction (scheme 1). They are the most abundant and most efficient enzymes
+in nature: they can increase the speed of the C—O bond cleavage reaction by a factor of 1017.
+
+
+
+
+                             Scheme 1: Hydrolysis of the glycosidic bond
+
+Mechanism of hydrolysis catalyzed by glycosidase
+
+The hydrolysis of the glycosidic bond can occur with inversion (scheme 2) or with retention of
+the configuration (scheme 3).
+
+
+
+
+                        Scheme 2: Mechanism with inversion of configuration
+
+
+
+
+                        Scheme 3: Mechanism with retention of configuration
+
+
+51st IChO – Preparatory problems                                                                   53

@@ -1,0 +1,46 @@
+                                                            Preparatory Problems
+
+c)
+
+
+                          T/K         δobs         K
+
+                           220        6.67       0.5607
+
+
+                           240        6.5        0.4211
+
+
+                           260        6.37       0.3300
+
+
+                           280        6.27       0.2676
+
+
+                           300        6.19       0.2217
+
+
+d)   A plot of ln K vs 1 /T gives a straight line with slope (= –ΔrH° / R) = 764.1 K
+     [and intercept (= ΔrS° / R) = –4.050].
+
+                ΔrH° = –764.1 ×8.3145 J mol–1= – 6.4 kJ mol–1
+
+         ΔrS°(300) = ((ΔrH°–ΔrG°(300)) / 300) J K–1 mol–1= – 34 J K–1 mol–1
+
+e)   The enthalpy change is exothermic, which is not surprising since a new bond
+     is formed. However, the value is much smaller than that for forming a full
+     covalent bond.
+
+     The entropy change is negative due to the loss of rotational freedom as the
+     chain becomes a ring.
+
+
+Problem 18      Magnetic Complexes
+a)   The NCS ligand could bond either through the sulfur, or through the nitrogen.
+     Representing the bidentate phenanthroline ligand as a line between two
+     adjacent sites on the octahedral complex gives the following isomers.
+
+
+
+
+                                        18

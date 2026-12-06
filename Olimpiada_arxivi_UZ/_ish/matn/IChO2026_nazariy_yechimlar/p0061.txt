@@ -1,0 +1,35 @@
+                                                                                Q7-8
+Theory
+
+
+
+                                                                                            English (Official)
+
+
+    7.6     Rank the following Red/Ad combinations A-D by the decrease in ammonia                   6.0 pt
+            yield.
+
+
+
+
+            SOLUTION:
+            B>C>D>A=0
+            A = 0: NiCp2 at −0.09 V is below the reductant threshold, so no NH3 is produced.
+            B>C: B benefits from a slightly higher 𝑝𝐾𝑎 : stronger acids favour hydrogen evo-
+            lution. It can be seen from the table as well (3 vs 4). (2 pt)
+            C>D: Switching from OTf− to Cl− causes a large suppression because of the
+            stronger coordination. This is shown in the table (2 vs 3). (2 pt)
+            D>A: D gives small non-zero yield — Cl− suppresses heavily but the strong re-
+            ductant and good 𝑝𝐾𝑎 sustain some catalytic turnover (2), when A gives zero.
+            (2 pt)
+            Total: 6 pt
+
+Nitrogen fixation can also be achieved via binary nitrides (compounds containing N3− ). Such nitrides 7,
+8, 9 were obtained from pure elements. When they are heated together with SiO2 , red crystals of a stable
+compound 10 are formed as the single product. The minimal possible formula, describing the structure
+of compound 10 is Q𝛼 R𝛽 S2 T[Si12 N24 ]. In addition:
+  1. Mass fractions of nitrogen are 𝑤(N)7 =9.16%, 𝑤(N)8 =18.90%, 𝑤(N)9 =39.94%
+  2. Q and R are metal cations in their highest oxidation state.
+  3. S is a monoatomic anion.
+  4. T is an anion with tetrahedral configuration.
+  5. For the quantitative formation of 10, the mass ratio 7 : 8 : 9 : SiO2 = 5.09 : 2.96 : 3.27 : 1.00.

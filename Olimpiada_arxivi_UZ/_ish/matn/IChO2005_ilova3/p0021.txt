@@ -1,0 +1,51 @@
+Code:                                              Name:
+
+
+
+                                          7-1          7-2         7-3   7-4   7-5   ∑
+           Total Points                    6            6          6     4     6     28
+               Received
+
+
+
+7-1
+
+               d [O3 ]
+           −           = k1 [O3 ] − k −1 [O][O2 ] + k 2 [O3 ][O]
+                  dt
+
+               d [O2 ]
+           −           = −k1[O3 ] + k −1[O][O2 ] − 2k 2 [O3 ][O]
+                  dt
+
+               d [O]
+           −         = −k1 [O3 ] + k −1 [O][O2 ] + k 2 [O3 ][O]
+                 dt
+
+
+
+
+7-2
+
+
+Equilibrium constant K is expressed as
+
+
+                  [O][O2 ] k1
+           K=             =
+                    [O3 ]   k −1
+
+
+                       k1 [O3 ]
+               [O] =
+                       k −1 [O2 ]
+
+
+               d [O3 ]                 k k [O ] 2
+           −           = k 2 [O3 ][O] = 1 2 3
+                  dt                    k −1 [O2 ]
+
+
+
+
+                                                         21

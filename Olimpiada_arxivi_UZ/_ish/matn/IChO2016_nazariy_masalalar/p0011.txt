@@ -1,0 +1,49 @@
+                                                                           Code: XXX-01
+
+
+Problem 4                                             8% of the total
+Application of kinetic studies in water treatment
+Industrial waste is a major cause of water pollution and kinetic studies are carried out in
+a laboratory to design effluent treatment. 1,4-dioxane, more commonly known as
+dioxane (C4H8O2), an industrial solvent and by-product, is a significant water
+contaminant. It can be oxidised to hazard free chemicals using oxidants such as
+peroxodisulfate, ozone or hydrogen peroxide.
+The data obtained in the kinetic study of oxidation of dioxane with potassium
+peroxodisulfate (K2S2O8) as oxidant and AgNO3 as catalyst at T = 303.15 K are given
+below. The reaction was monitored by the estimation of unreacted peroxodisulfate. The
+concentration of AgNO3 used in this study was 1.00∙10−3 mmol∙dm−3.
+                   Dioxane        K2S2O8         Initial rate
+          Trial
+                  mmol∙dm−3      mmol∙dm−3     mmol∙dm−3∙min−1
+           1        0.0100         2.50          1.661∙10−2
+           2        0.0100         5.10          3.380∙10−2
+           3       0.00500         13.8          9.200∙10−2
+           4        0.0110         13.8          9.201∙10−2
+
+
+In many countries the accepted maximum level of dioxane in drinking water is specified
+as 0.35 μg dm−3.
+A water sample contains an initial dioxane concentration of 40.00 μg dm−3. Assume that
+1 mol dioxane requires 1 mol of peroxodisulfate for oxidation. The concentration of
+AgNO3 used in this study was 1.00∙10−3 mmol∙dm−3.
+4.1.1.   Calculate the time in minutes the oxidation process has to continue in order to
+         reach the accepted level of dioxane at 303.15 K if the initial concentration of
+         K2S2O8 is 5.0∙10−6 mol dm−3. Assume that the rate law obtained from the data
+         above is valid under these conditions.
+Various mechanisms have been proposed for the peroxodisulfate oxidation of dioxane.
+Misra and Ghosh (1963) proposed the following mechanism:
+                                 k1
+                  S2O82− + Ag+   ⇄    Ag3+ + 2SO42−
+                                 k2
+
+                                 k3
+          Ag3+ + D (dioxane)     ⟶ D’ (dioxane oxidised) + 2H+ + Ag+
+
+
+4.1.2.   Assuming Ag(III) to be in steady state, deduce the rate equation for the
+         oxidation of dioxane.
+
+
+
+
+48th IChO Theoretical Problems, Official English version                                11

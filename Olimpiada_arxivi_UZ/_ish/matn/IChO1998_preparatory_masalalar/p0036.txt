@@ -1,0 +1,44 @@
+30th International Chemistry Olympiad Preparatory Problems
+d).   Determine the pH range, for acidic or neutral solutions, under which a 1 molar
+      solution of UO2+ would be stable:
+      i).    under otherwise standard conditions (i.e. P(H2) = 1, concentrations of other
+             uranium-containing species = 1)
+
+      ii).   with P(H2) = 1.0 × 10-6 atm, and with conditions otherwise standard.
+
+      Which set of conditions is more relevant to the speciation of uranium in natural
+      waterways?
+
+PROBLEM 20.
+      A sealed glass vessel, fitted with two tungsten filaments separated by a 5 mm gap,
+      is filled with clean, dry air at standard temperature and pressure. An electrical
+      discharge is established between the two filaments. Over the next several
+      minutes, the gas within the vessel is seen to take on a distinct brownish tinge.
+a).   What species is responsible for the observed coloration? Estimate an upper limit
+      to its concentration within the vessel.
+b).   The same brown colour is seen to develop spontaneously when oxygen and nitric
+      oxide are introduced into an evacuated glass bulb. Write an overall equation for
+      the reaction in the bulb.
+c).   The following measurements were obtained from several experiments, performed
+      at a temperature of 25°C:
+
+                 [NO]                  [O2]             initial rate           A∞
+               (mol L-1)            (mol L-1)          (mol L-1 s-1)      (λ = 400 nm)
+              1.16 × 10-4          1.21 × 10-4          1.15 × 10-8           0.341
+              1.15 × 10-4          2.41 × 10-4          2.28 × 10-8           0.331
+              1.18 × 10-4          6.26 × 10-5          6.24 × 10-9           0.335
+              2.31 × 10-4          2.42 × 10-4          9.19 × 10-8           0.656
+              5.75 × 10-5          2.44 × 10-5          5.78 × 10-9           0.166
+
+      i).    Determine the reaction order in O2, in NO, and overall.
+      ii).   Determine the reaction rate constant at 298 K.
+
+d).   The column on the far right of the above table shows the absorbance at 400 nm
+      (path length = 10 cm) after sufficient time has elapsed for the reaction mixture to
+      have reached equilibrium.
+      i).    Does the reaction go essentially to completion, or not?
+      ii).   Determine the molar absorption coefficient ε at the stated wavelength.
+
+
+
+22                                                       Melbourne, Australia, July 1998

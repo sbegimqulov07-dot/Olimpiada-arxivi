@@ -1,0 +1,42 @@
+                 Student name                                        VN-01
+
+∆S0 = _________________________________
+
+If you cannot calculate ∆H0, use ∆H0 = 30.0 kJ·mol–1 for further calculations.
+    The tendency of N2O4 to dissociate reversibly into NO2 enables its potential use in
+advanced power generation systems. A simplified scheme for one such system is
+shown below in Figure (a). Initially, "cool" N 2O4 is compressed (1→2) in a
+compressor (X), and heated (2→3). Some N2O4 dissociates into NO2. The hot mixture
+is expanded (3→4) through a turbine (Y), resulting in a decrease in both temperature
+and pressure. The mixture is then cooled further (4→1) in a heat sink (Z), to promote
+the reformation of N2O4. This recombination reduces the pressure, thus facilitates the
+compression of N2O4 to start a new cycle. All these processes are assumed to take
+place reversibly.
+
+                                                   q in
+               (a)
+                         1       X         2                 3          Y       4
+
+
+                                                                     work out
+
+                                       1           Z             4
+
+
+                                                   q out
+To understand the benefits of using reversible dissociating gases such as N 2O4, we will
+focus on step 3 → 4 and consider an ideal gas turbine working with 1 mol of air
+(which we assume to be an inert, non-dissociating gas). During the reversible adiabatic
+expansion in the turbine, no heat is exchanged.
+
+2. Give the equation to calculate the work done by the system w(air) during the
+reversible adiabatic expansion for 1 mol of air during stage 3 → 4. Assume that
+Cv,m(air) (the isochoric molar heat capacity of air) is constant, and the temperature
+changes from T3 to T4.
+
+
+
+
+                                                                                      9
+      th
+The 46 IChO – Theoretical Examination. An official English version

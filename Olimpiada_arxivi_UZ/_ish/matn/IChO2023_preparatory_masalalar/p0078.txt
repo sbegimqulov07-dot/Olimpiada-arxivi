@@ -1,0 +1,47 @@
+                                                                      Q23-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                        English (Official)
+
+A Sweet Introduction to Peptides
+Peptides are omnipresent chemicals with a range of biological properties and industrial applications. In
+nature, peptides serve as hormones (e.g., oxytocin), neurotransmitters (e.g., enkephalins), or as defense
+mechanisms (e.g., dendrotoxins produced by mamba snakes). Countless peptides are industrially pro-
+duced in kilogram to ton quantities as medications. Switzerland is one of the World’s hubs of peptide
+chemistry, led by companies such as the peptide giant Bachem. To take a first dive into peptide chem-
+istry, we will look at one of the most well-known synthetic peptides – the artificial sweetener aspartame.
+
+    23.1    Draw the structure of aspartame (H-Asp-Phe-OCH3 ).
+
+
+Aspartame can be synthesized by amide bond formation between H-Phe-OCH3 and protected amino acid
+A, followed by removal of the protecting groups.
+
+
+
+
+    23.2    Complete the scheme above: Draw the structures of H-Phe-OCH3 and B. Select the cor-
+            rect designation of protected amino acid A using the three-letter amino acid notation.
+            Select a suitable reagent C.
+
+            Three letter code for compound A:
+                □ Boc-Asp(𝑡 Bu)-CO2 H
+                □ Boc-Asp(𝑡 Bu)-OH
+                □ Boc-Asp(𝑡 Bu)-H
+                □ Cbz-Asp(Bn)-CO2 H
+                □ Cbz-Asp(Bn)-OH
+                □ Cbz-Asp(Bn)-H
+            Reagent C:
+                □ 1% CF3 CO2 H in CH2 Cl2
+                □ H2 (g), Pd/C
+                □ 4M aqueous HCl
+                □ LiOH in THF
+                □ 20% piperidine in DMF
+
+A dipeptide like aspartame can easily be prepared by a solution-phase synthesis. The longer a peptide
+gets, the less practical it is to synthesize it by a sequence of solution phase steps where each step re-
+quires a workup and purification. Solid-phase peptide synthesis (SPPS) has emerged as a convenient
+alternative to solution-phase synthesis of long peptides. SPPS takes advantage of the immobilization of
+the growing peptide chain on a solid support, streamlining the repetitive sequence of coupling, washing

@@ -1,0 +1,52 @@
+                           THE THIRD INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Budapest 1970, Hungary
+
+
+
+
+PROBLEM 4
+      An alloy consists of rubidium and one of the other alkali metals. A sample of 4.6 g of
+                                                                    3
+the alloy when allowed to react with water, liberates 2.241 dm of hydrogen at STP.
+
+
+Problems:
+1. Which alkali metal is the component of the alloy?
+2. What composition in % by mass has the alloy?
+
+
+Relative atomic masses:
+Ar(Li) = 7; Ar(Na) = 23; Ar(K) = 39; Ar(Rb) = 85.5; Ar(Cs) = 133
+
+
+
+
+SOLUTION
+
+M - alkali metal
+Reaction: 2 M + 2 H2O → 2 MOH + H2
+n(H2) = 0.1 mol
+n(M) = 0.2 mol
+Mean molar mass:
+       4.6 g
+M =           = 23 g mol-1
+      0.2 mol
+
+
+Concerning the molar masses of alkali metals, only lithium can come into consideration,
+i.e. the alloy consists of rubidium and lithium.
+      n(Rb) + n(Li) = 0.2 mol
+      m(Rb) + m(Li) = 4.6 g
+      n(Rb) M(Rb) + n(Li) M(Li) = 4.6 g
+      n(Rb) M(Rb) + (0.2 – n(Rb)) M(Li) = 4.6
+      n(Rb) . 85.5 + (0.2 – n(Rb)) × 7 = 4.6
+      n(Rb) = 0.0408 mol
+      n(Li) = 0.1592 mol
+
+                0.0408 mol × 85.5 g mol −1
+      % Rb =                               × 100 = 76
+                         4 .6 g
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              28
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

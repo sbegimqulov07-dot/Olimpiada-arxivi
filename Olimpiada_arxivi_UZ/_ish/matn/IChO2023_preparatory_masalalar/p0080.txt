@@ -1,0 +1,40 @@
+                                                                       Q23-3
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+
+
+    23.4    Draw the structure of monomer G. Select all suitable chloromethylating reagents H.
+            Reagent H:
+               □ CH3 OCH2 Cl, H2 SO4
+               □ CH2 Cl2 , KOH
+               □ CHCl3 , (𝑡 BuO)2
+               □ Cl2 , h𝜈
+               □ formaldehyde, HCl, ZnCl2
+
+SPPS is performed by an iterative sequence of coupling, washing and deprotection steps. The most
+common strategy used today is the so called Fmoc/𝑡 Bu strategy that employs amino acid building blocks
+with a Fmoc-protected α-amino group, a free α-carboxylic group and reactive side chains protected with
+acid-labile protecting groups (such as 𝑡 Bu or Boc). The synthesis of certain amino acid building blocks
+is not trivial. For instance, the synthesis of Fmoc-Glu(𝑡 Bu)-OH requires the selective introduction of a
+𝑡
+  Bu protecting group on the side-chain carboxylic group in the presence of the α-carboxylic group. This
+issue can be solved by bidentate coordination of the α-amine and α-carboxylate to a Lewis acid, effectively
+blocking the two groups.
+
+
+
+
+    23.5    Draw the structure of intermediates I and J, and product Fmoc-Glu(𝑡 Bu)-OH.
+
+A common side-product formed during the introduction of the Fmoc protecting group using Fmoc-Cl is
+the dimer of the amino acid – a dipeptide.
+
+
+
+
+    23.6    Draw the structure of intermediate K and the dimerization product H-Glu(𝑡 Bu)-Glu(𝑡 Bu)-
+            OH.

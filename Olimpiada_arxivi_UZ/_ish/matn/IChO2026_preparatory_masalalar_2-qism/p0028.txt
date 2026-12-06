@@ -1,0 +1,26 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+where kL/D is the rate constant of the reaction, Ea is the activation energy of the process, and HSO
+is the spin-orbit energy.
+
+The enantiomeric excess, ee, is a measure of the purity of a chiral substance in terms of the
+predominance of one enantiomer over the other in a mixture:
+
+                                               [LY] − [DY]
+                                        𝑒𝑒 =
+                                               [LY] + [DY]
+
+4.   Given HSO = 0.5 meV, considering that the A factor is equal for L- and D-isomers and the
+     substrate is a racemic mixture ([LX] = [DX]), determine the ee of the reaction product Y at
+     T = 313 K (~40 ℃), which is a good assumption for the average surface temperature of water
+     bodies during the prebiotic era.
+5.   Consider some racemic solution of L-/D-isomers in water with a total concentration of 1 M,
+     where symmetry breaking (i.e. conversion of one isomer into another) occurs, resulting in
+     overall chiral amplification of the system. Depict possible symmetry-breaking trajectories in
+     a phase portrait of the system.
+
+
+
+
+                                                39

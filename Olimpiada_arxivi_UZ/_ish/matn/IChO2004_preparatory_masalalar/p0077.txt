@@ -1,0 +1,49 @@
+12.4 a) For a solution with a pH of 13:
+     E (H2/2H+) = RTF-1ln(10-7) E (H2/2H+) = - 0.769 V
+       As an estimate, this potential can be compared with the standard potentials of the silver
+       clusters calculated in 12.2. Both are higher than the standard potential of hydrogen.
+       Thus, the silver clusters behave as noble metals and are not oxidized in this solution.
+       No reaction takes place.
+       Quantitatively, a small amount of silver is oxidized into Ag+ ions until equilibrium is
+       reached and E(Agn/ Ag+) = E (H2/2H+).
+       E0(Agn/ Ag+) + RTF-1ln(c(Ag+) mol-1L) = - 0.769 V
+       for Ag10: c(Ag+) = 4.17 10-17 mol L-1     and for Ag5:      c(Ag+) = 5.78 10-7 mol L-1
+
+       b) For a solution with a pH of 5:
+       E (H2/2H+) = RTF-1ln (10-2)     E (H2/2H+) = - 0.269 V
+       As an estimate, the standard potential of the Ag10 clusters is higher than the standard
+       potential of the hydrogen. No reaction takes place. The standard potential of the Ag5
+       clusters is lower than the standard potential of hydrogen. Thus, hydronium ions will be
+       reduced to hydrogen while Ag5 clusters (metallic silver) are oxidized into silver ions:
+       The Ag-clusters dissolve.
+       Quantitatively, equilibrium is reached for Ag10 at: c(Ag+) = 4.16 10-9 mol L-1
+                                        and for Ag5 at : c(Ag+) = 57.29 mol L-1       (which will
+       probably not be reached in a diluted solution and all nanoclusters dissolve)
+       (After some time, silver ions that are present in the solution can also be reduced to
+       metallic bulk silver. Under this condition, this reduction will preferably take place,
+       because the electrochemical potential is even higher than that of the hydronium-ion
+       reduction.)
+
+       c) Potentials of all possible reactions are considered:
+       1.              E(Cu/ Cu2+)      = 0.345 V + 0.5 · RTF-1ln(0.001)      =   0.256 V
+       2.              E(Ag/ Ag+)       = 0.800 V + RTF-1ln(10-10)            =   0.208 V
+       3.              E(Ag10/ Ag+)     = 0.200 V + RTF-1ln(10-10)            = - 0.392 V
+                                    +                     -1     -10
+       4.              E(Ag5/ Ag )      = - 0.400 V + RTF ln(10 )             = - 0.992 V
+                                +             -1     -7
+       5.              E(H2/2H )        = RTF ln(10 )                         = - 0.414 V
+       The reduction with the highest potential and the oxidation with the lowest potential will
+       preferably take place: Copper(II) ions will be reduced into metallic copper while Ag5
+       clusters dissolve and form silver(I) ions.
+       After some time, the silver concentration of the solution increases, Ag5 clusters are
+       used up and the concentration of copper ions decreases. Since the latter is comparably
+       high, it is expected to have minor influence. The next possible steps of the reaction are
+       the following:
+(i)    After the Ag5 clusters are used up, Ag10 clusters will start to be oxidized. (Note that if a
+       hydrogen electrode was present, H2 would be oxidized. In this system, however, there
+       are protons instead of H2).
+(ii)   After the increase of the silver ion concentration, the potential of the silver ion reduction
+       (into metallic bulk silver) increases, so that it might exceed the potential of the copper
+       reduction. Afterwards, the silver ions will be reduced to metallic silver (after further
+       dissolution of silver nanoclusters).
+74

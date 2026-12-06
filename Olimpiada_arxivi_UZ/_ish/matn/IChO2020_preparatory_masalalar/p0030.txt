@@ -1,0 +1,39 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: THEORETICAL
+
+
+For N; 1H NMR (300 MHz, CDCl3): δ = 6.95 (d, J = 8.0 Hz, 1H), 6.61 (d, J = 2.8 Hz, 1H), 6.57
+(dd, J = 8.0, 2.8 Hz, 1H), 5.39 (bs, 1H), 2.16 (s, 3H), 2.14 (s, 3H). 13C NMR (100 MHz, CDCl3):
+δ 153.4, 137.9, 130.4, 128.6, 116.6, 112.3, 19.8, 18.7.
+
+4.4. Find the structure of product N and propose a plausible mechanism.
+
+4.5. What kind of difference do you expect in the 1H NMR spectrum after a drop of D2O is
+added to the solution in the NMR tube?
+
+Zaitsev’s Rule
+
+Zaitsev, who described a rule named after him (Zaitsev's or Saytzeff's or Saytzev's rule), was
+another PhD student of Butlerov’s. Zaitsev's rule is an empirical rule for estimating preferred
+alkene product(s) in elimination reactions. At Kazan University, the chemist Alexander Zaitsev
+studied various elimination reactions and observed a general trend in the resulting alkenes. More
+generally, Zaitsev's rule stipulates that in an elimination reaction the most substituted product
+will be formed. The following problem is mainly related to Zaitsev’s rule.
+
+4.6. Draw the structures of elimination products O–Q and compound R. What is the major
+product formed by the thermal reaction of R described in the following scheme?
+
+
+
+
+4.7. Which base(s) can be used to increase the ratio of Q relative to EtONa?
+
+     ☐    NaOMe
+     ☐    KOMe
+     ☐    i-PrOK
+     ☐    t-BuOK
+     ☐    NH3
+     ☐    DBU
+     ☐    i-Pr2NEt
+
+
+                                                                                              28

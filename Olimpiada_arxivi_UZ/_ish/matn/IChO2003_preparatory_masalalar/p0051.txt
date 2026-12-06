@@ -1,0 +1,45 @@
+therefore the percentage of S extracted is 100 −2.2 = 97.8%. The result is indicative
+of the fact that successive extractions with smaller individual volumes of extractant
+are more efficient than a single extraction with all the volume of the extractant.
+3. Using Equation 1-4 we have:
+                            n
+               100.0        
+0.01 =                      or 0.01 = 0.2963n hence n = log(0.01)/log(0.2963) =
+         9.5 × 25.0 + 100.0 
+3.78, therefore at least 4 extractions are required.
+4. The equilibria involved are represented schematically as follows:
+
+
+
+
+We have (subscripts w and o denote concentrations in aqueous and organic phase,
+respectively)
+     (C HA ) o     [HA]o
+D=             =
+     (C HA ) w [HA]w + [A − ] w
+KD = [HA]o / [HA]w and Ka = [H+]w [A−]w / [HA]w
+Combining all three equations we finally obtain:
+                      K D [H + ] w
+                D= +                                        (1.5)
+                    [H ] w + K a
+Last equation predicts that if [H+]w >> Ka (strongly acidic aqueous phase), then D ≈
+KD (i.e. D acquires the maximum possible value) and the acid is extracted (or prefers
+to stay) in the organic phase. On the other hand, if [H+]w << Ka (strongly alkaline
+aqueous phase), we have D ≈ KD[H+]w / Ka, and because of the small value of D the
+acid is then extracted (or prefers to stay) in the aqueous phase. In this way, by
+regulating the pH of the aqueous phase, the course of extraction is shifted towards the
+desired direction.
+5. (a) By using the previously derived Equation 1.5, we obtain the following plots of
+the D/KD ratio vs. pH.
+
+
+
+
+(b) From these plots it is clear that at the pH region 7-8 the distribution ratio for
+benzoic acid will be practically 0, whereas that of phenol will acquire the maximum
+possible value. Therefore, phenol can be efficiently separated from an aqueous
+solution of both compounds by extraction with diethylether, provided that the pH of
+this solution has been adjusted in the range 7 to 8 (e.g. by the presence of excess of
+NaHCO3).
+
+                                          57

@@ -1,0 +1,28 @@
+IChO-2015                                             Solutions to Preparatory Problems
+
+
+
+Problem 25. Number One Enzyme
+
+
+1.   Reaction: CH3CH2OH + NAD+ = CH3CHO + NADH + H+.
+Only nicotinamide moiety of the coenzyme is affected as a result of the reaction:
+
+
+
+
+2.   Both enzymatic steps are oxidation (dehydrogenation) reactions. Generally, coenzymes reveal
+a “specialization”. Thus, the NAD-system is involved in dehydrogenation of polar bonds (discussed
+above with ethanol as an example), whereas the FAD-system in that of nonpolar bonds. Therefore,
+it is necessary to decide on the A3 nature. Its equivalent in the silver mirror reaction is
+1.00
+      107.9  14.3 g/mol. Usually oxidation of an aldehyde group provides 2 electrons. Then such a
+7.52
+small equivalent can correspond to low molecular weight fragment only. Analyzing cleavage
+options, one comes to the following scheme (note, that intermediates of A3 oxidation are easily
+decarboxylated):
+
+
+
+
+                                                 45

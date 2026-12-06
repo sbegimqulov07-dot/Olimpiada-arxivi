@@ -1,0 +1,48 @@
+                                                                                              51
+                             Se          COOH          S          COOH
+
+                                    NH2                         NH2
+                            селенометионин
+                          Selenomethionine                 метионин
+                                                           Methionine
+
+Isotope 76Se is found in nature (~1% of the total selenium pool), so the residue of
+selenomethionine with 76Se can be found (though rarely) in proteins.
+
+Variant 1 is impossible, since posttranslational modification leading to A should involve
+methylation of selenohomocysteine residue, the latter amino acid also lacking its own tRNA:
+
+                       HSe           COOH                  Se         COOH
+
+                                   NH2                             NH2
+
+Variants 3 and 5 are impossible, since protein biosynthesis admits the only way of polypeptide
+chain elongation, which involves an amino acid residue transfer from aminoacyl-tRNA.
+
+Variant 4 is impossible for the same reasons as Variant 2. Methylselenocysteine is structurally
+similar to S-methylcysteine (compare the hereunder structures), which is not a canonical amino
+acid, thus lacking its own tRNA:
+
+                                      COOH                        COOH
+                              Se                           S
+                                   NH2                          NH2
+                          метилселеноцистеин               метилцистеин
+                       Methylselenocystein                  Methylcysteine
+                       e
+
+
+
+Problem 25. Specific features of Clostridium metabolism
+
+
+1.     Glucose consists of carbon, oxygen and hydrogen. As a result of its fermentation in H2O
+the following gaseous (at STP) products could be theoretically formed:
+               1) Molecular hydrogen,
+               2) Various hydrocarbons,
+               3) Formaldehyde,
+               4) CO and CO2.
+Absence of C-H bonds in C and D allows excluding variants 2 and 3 from further consideration.
+
+Molecular mass of the gas mixture is 10.55*2 g/mol = 21.1 g/mol. It is obvious that hydrogen is
+one of the two gases, whereas either CO or CO2 is the other one. CO seems to be an improbable
+variant; still all the options should be checked by applying the hereunder formula for n:

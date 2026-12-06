@@ -1,0 +1,48 @@
+                                                                                Preparatory Problems
+
+      and the appropriate constants.
+
+The maximal rate of reaction, Vmax, occurs when all of the enzyme molecules have
+substrate bound, i.e. when [ES] = [E]0, therefore:
+
+                                              Vmax = k2 × [E]0
+
+   d) Obtain an expression for the rate of production of P in terms of Vmax, [S] and
+      the appropriate constants.
+
+The enzyme GTP cyclohydrolase II catalyses the first step in riboflavin biosynthesis
+in bacteria:
+
+                                                                     O
+
+                                                             N
+                                                                         NH
+                        O         O       O
+                        P         P       P                  N       N        NH 2
+                    O        O        O       O        O
+                        O         O       O
+
+                                                  HO       OH
+                                                      GTP
+
+                                                           GTP cyclohydrolase II
+
+                                      O
+                            H2N
+           O                              NH                                             O       O
+                                                                     O
+           P                HN        N        NH 2
+                                                       +                       +         P       P
+       O       O        O                                        H       O           O       O       O
+           O                                                                             O       O
+
+                   HO       OH
+
+
+The absence of this enzyme in higher organisms makes GTP cyclohydrolase II a
+potential target for antimicrobial drugs.
+
+
+
+
+                                                      13

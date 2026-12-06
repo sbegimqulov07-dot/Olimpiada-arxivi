@@ -1,0 +1,49 @@
+                               38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+16-3. Using the value of ∆Hfo you selected above, calculate the entropy change at 25oC
+    of the system and the surroundings combined.
+
+
+16-4. Reaction rate is another important consideration. The rate determining step of the
+    reaction, N2(g) + 3H2(g) → 2NH3(g) is the atomization of the nitrogen molecule.
+    Assuming that the activation energy of the atomization is the bond energy of the
+    nitrogen molecule (940 kJ mole-1) and that the A factor of the rate determining step
+    is 1013 sec-1, calculate the rate constant of atomization at 800oC using the
+    Arrhenius rate law. Calculate the rate constant at the same temperature when the
+    activation energy is lowered by half with a catalyst.
+
+
+The amount of catalyst used by the chemical industry is enormous. More than 100 tons
+of catalyst are used in a factory where 1000 tons of ammonia can be produced daily. In
+addition to the Fe catalyst that has been used since Haber and Bosch, a Ru catalyst is
+used in ammonia synthesis. Metal complex binding with elemental nitrogen and
+hydrogen is also studied as homogeneous catalyst for ammonia synthesis in solution.
+
+
+16-5. Reactions between reactants and undissolved metal catalyst can occur at the
+    metal surface so that the catalyst surface area affects the catalysis rate. Calculate
+    the mole number of nitrogen molecules adsorbed on 1 kg of Fe catalyst. Assume
+    that the catalyst is composed of 1 µm3 cube (very fine powder) and that all six
+    faces of the cube are available for nitrogen adsorption. The density of Fe is 7.86
+    g/cm3 and the adsorption area for a nitrogen molecule is 0.16 nm2.
+
+
+16-6. If a soluble, homogeneous catalyst with MW of 500 g/mole is synthesized for
+    nitrogen molecule binding, how many nitrogen molecules bind to 1 kg of catalyst?
+    Assume one catalyst molecule binds one nitrogen molecule. Compare the result
+    with the number of nitrogen molecules adsorbed on the Fe surface in Problem 16-
+    2.
+
+
+16-7. While ammonia is synthesized under high pressure and temperature in the
+    chemical industry, natural ammonia is synthesized from atmospheric nitrogen,
+    ~0.8 atm. Enzymes for ammonia synthesis in nature called nitrogenases are
+    proteins with cofactors that contain Fe or Mo. The ammonia synthesis reaction by
+    nitrogenases is an electron transfer reaction: N2(g) + 8H+ + 8e- → 2NH3(g) + H2(g).
+    16 ATP molecules are consumed in the reaction. ATP molecule decomposes into
+
+
+
+                                           29

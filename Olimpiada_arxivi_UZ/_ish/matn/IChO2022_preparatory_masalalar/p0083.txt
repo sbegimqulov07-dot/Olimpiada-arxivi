@@ -1,0 +1,47 @@
+Chemicals
+       Substance                     Name                State      GHS hazard statements
+    Fe(ClO4)2·xH2O      Iron(II) perchlorate hydrate     Solid     H272, H315, H319, H335
+    Fe(BF4)2·6H2O       Iron(II) tetrafluoroborate       Solid     H302, H312, H314, H318,
+                                                                   H332
+     C6H8O6             L-ascorbic acid                 Solid      Non-hazardous
+     C2H3N3             1H-1,2,4-triazole               Solid      H302, H319
+     C2H6O              Absolute ethanol                Liquid     H225, H319
+
+Glassware and equipment
+    1 Balance
+    1 Magnetic stirrer with stir bars and heater
+    1 Water pump
+    1 Buchner Funnel
+    1 Filtering flask
+    1 Oven
+    1 Beaker (50 mL)
+    1 Pipette (1000 μL)
+    1 Dropper (2 mL)
+    1 Glass rod
+    2 glass tubes (5 mL)
+    1 Water bath with a thermometer
+
+Other materials
+
+     Filter paper
+
+     Weighing paper
+
+Experiment procedure
+    I. Synthesis of {[Fe(Htrz)3](BF4)2}n
+   1. Add 0.88 g Fe(BF4)2·6H2O and 0.54 g 1H-1,2,4-triazole to a beaker (50 mL).
+   2. Add 0.05 g ascorbic acid to prevent oxidation of Fe(II).
+   3. Add 25 mL absolute ethanol and stir for 15 min under room temperature.
+   4. Collect the solid by suction filtration and wash the product with absolute ethanol (2 mL × 2).
+   5. Dry the product in oven at 50 C for 15 min.
+    II. Synthesis of {[Fe(Htrz)3](ClO4)2}n
+   6. Add 0.89 g Fe(ClO4)2·xH2O and 0.54 g 1H-1,2,4-triazole to a beaker (50 mL).
+   7. Add 0.05 g ascorbic acid to prevent oxidation of Fe(II).
+   8. Add 25 mL absolute ethanol and stir for 15 min under room temperature.
+   9. Collect the solid by suction filtration and wash the product with absolute ethanol (2 mL × 2).
+   10. Dry the product by oven at 50 C for 15 min.
+    III. Verification of spin conversion properties of two complexes
+   11. Take a small amount of powder of {[Fe(Htrz)3](BF4)2}n and {[Fe(Htrz)3](ClO4)2}n to two
+         tubes separately.
+
+   54th IChO – Preparatory Problems                                                           82

@@ -1,0 +1,57 @@
+Name:                                                                Team Code:
+
+
+Problem 4                                                                          15 points
+4-1. On the next page of the answer sheet, construct the molecular orbitals arising
+     from the separate interaction of the 2s, 2px, 2py, and 2pz atomic orbitals and fill
+     them in under the column labelled 'Molecular orbitals'. Remember to form the
+     symmetric and anti-symmetric combinations of Oa and Oc first.
+         1 mark for each correct orbital, 0 otherwise.
+                                                                         9 marks
+4-2. Why does the energy of the 6a1 orbital increase so rapidly as the bond angle
+     changes from 90° to 180° ? (Choose one)
+        a)                Because the bonding character decreases                   1 mark
+
+        b)                Because the anti-bonding character increases              1 mark
+
+        c)         3      Both (a) and (b)                                          2 marks
+
+        d)                Because the overlap decreases                             0 marks
+
+         The correct answer is c). The energy changes so rapidly because the overlap is
+         bonding between all three atoms in the bent molecule, but becomes more and more
+         anti-bonding as the molecule approaches linearity:
+
+
+
+                                                 linear molecule
+                                                                          2 marks
+4-3. With reference to the Walsh diagram attached, write the symmetry label for the
+     highest occupied orbital for each of the molecules BO2, CO2, NO2 and FO2, at a
+     bond angle of 135°.
+           O3              BO2              CO2           NO2            FO2
+
+             6a1 (24e-)       4b2 (21e-)      4b2 (22e-)       6a1 (23e-)      2b1 (25e-)
+
+         0.5 marks for each correct label, 0 otherwise.
+                                                                                    2 marks
+4-4. Which of the following statements is predicted to be true? (Choose one)
+        a)                NO2 is more bent than O3, and FO2 is more bent than O3     1 mark
+
+        b)                NO2 is more bent than O3, and FO2 is less bent than O3     0 marks
+
+        c)                NO2 is less bent than O3, and FO2 is less bent than O3     1 mark
+
+        d)        3       NO2 is less bent than O3, and FO2 is more bent than O3     2 marks
+
+     The correct answer is d). NO2 is less bent than O3
+                     –                        –
+       NO2 has 23 e , one less than O3, (24 e ) => 6a1 is singly occupied
+       => bending is less strong than in O3 (experimental bond angle is actually 134°)
+     FO2 is more bent than O3
+                    –
+       FO2 has 25 e , one more than O3, => 2b1 is singly occupied
+
+
+
+Official version                                                                     12 of 17

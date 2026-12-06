@@ -1,0 +1,52 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+B.     Clausius – Clapeyron equation
+
+a.       dP    ∆H
+            =
+         dT   T ∆V
+        ∆H = molar enthalpy change in phase transition
+
+        ∆V       = molar change in volume in phase transition.
+
+       For ice-liquid water transition :
+
+       ∆H > 0                  ∆V    < 0,   since ice is less dense than water.
+
+                 dP
+       ∴                   <   0
+                 dT
+
+       Since          ∆V       is not large, the P-T curve for this transition is steep, with a
+       negative slope. Thus decrease of pressure increases the melting point
+       slightly.
+
+       For liquid water - vapour transition
+
+        ûH > 0                      ûV< 0
+                 dP
+       ∴            > 0
+                 dT
+
+       Decrease of pressure decreases the boiling point.
+
+b.     Clausius - Clapeyron equation for (solid) liquid - vapour transition is
+
+       dP          P ∆Hvap
+             =
+       dT           RT 2
+       This equation follows from the Clapeyron equation under the assumptions:
+
+       1.        Vapour follows ideal gas law.
+
+       2.        Molar volume of the condensed phase is negligible compared to molar
+                 volume of vapour phase.
+
+       3.        If further ∆Hvap is assumed to be constant (no variation with T), the eq.
+                 is integrated to give
+
+                    P    ∆Hvap         1      1
+                  ln 2 =                   −    
+                    P1    R              T1   T2  
+
+5252                                                                     Mumbai, India, July 2001

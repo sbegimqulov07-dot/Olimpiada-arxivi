@@ -1,0 +1,35 @@
+       46th International Chemistry Olympiad              Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+   Calculate the mole percentage (in comparison with the initial concentration) of
+UO2(NO3)2 remaining in the aqueous phase after extracting 1.0 L of the solution
+(with an initial concentration of 0.01 M) with 500 mL of organic solvent.
+
+5. Propose a scheme to extract 96% of UO2(NO3)2 from 1.0 L of the aqueous phase
+into 500 mL of the organic phase. Assume that the distribution coefficient remains
+constant throughout the extraction process (D = 10).
+
+
+
+
+Problem 7. Applied thermodynamics
+
+
+1. In applied thermodynamics, Gibbs free energy plays an important role and can
+be calculated according to the following expression:
+                            ∆Go298 = ∆Ho298 – T∆So298
+      ∆Go298 - standard free energy change
+      ∆Ho298 - standard enthalpy change
+      ∆So298 - standard entropy change
+The burning of graphite is represented by two reactions:
+      C (graphite) + ½ O2 (g) → CO (g)       (1)
+      C (graphite) + O2 (g) → CO2 (g)        (2)
+The dependence of ∆Ho, ∆So on temperature is as follows:
+Reaction (1):   ∆HoT (1) (J·mol-1) = –112298.8 + 5.94T;
+                ∆SoT (1) (J·K-1·mol-1) = 54.0 + 6.21lnT
+Reaction (2):   ∆HoT (2) (J·mol-1) = – 393740.1 + 0.77T;
+                ∆SoT (2) (J·K-1·mol-1) = 1.54 – 0.77lnT
+Based on the above data:
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                     19

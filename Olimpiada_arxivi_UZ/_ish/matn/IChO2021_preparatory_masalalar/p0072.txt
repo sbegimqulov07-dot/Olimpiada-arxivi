@@ -1,0 +1,48 @@
+                  (a)                                      (b)
+
+
+                        Si      Si       Si                   Si      Si      Si
+
+
+                        Si      Si        Si                  Si      P        Si
+
+
+                        Si      Si        Si                     Si   Si       Si
+
+              Figure 2. Schematic view for electron states of (a) Si and (b) P-doped Si.
+
+2.   Indicate which elements in the following list could be used to produce p-type semiconductor
+     properties in Si.
+                                          Ga, Ge, As, B
+
+TiO2, a representative oxide semiconductor, is capable of inducing the water-splitting reaction at room
+temperature using light energy as a driving force. The water-splitting reaction, which generates
+hydrogen (H2) from water, is expected to be a significant source of renewable energy in the near future.
+The discovery of the following phenomena is one reason for the development of photocatalysts such
+as TiO2. (1) The electrolysis of water occurs when a voltage is applied. In contrast, (2) when TiO2 and
+platinum electrodes are arranged as shown in Figure 3 and the TiO2 side is exposed to light irradiation,
+oxygen and hydrogen are generated from each electrode. This phenomenon is called the Honda–
+Fujishima effect and was discovered in 1972. Electrons and holes are produced by irradiating TiO2
+with light, which leads to the reduction and oxidation of water, respectively.
+
+                                               Current
+
+
+                                                  V
+
+
+
+
+                                        Pt                 TiO2
+        Figure 3. Schematic illustration of the photoelectrochemical water-splitting reaction.
+
+3-1. When TiO2 is subjected to a thermal treatment under an H2 flow, it exhibits n-type semiconductor
+     properties. Explain the reasons for this phenomenon.
+
+3-2. Regarding the underlined part in (1), calculate the voltage at which water can be
+     thermodynamically electrolyzed. The standard Gibbs energy change for the splitting of 1 mole of
+     water is 237 kJ.
+
+
+
+                                                      69

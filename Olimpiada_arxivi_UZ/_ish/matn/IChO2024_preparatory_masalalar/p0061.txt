@@ -1,0 +1,42 @@
+Naphthoquinone-based 1,2,3-triazole I was shown to have potent trypanocidal and
+antitumor activities. This compound can be synthesized starting from lawsone according
+to the scheme below. E contains two condensed six-membered rings. The final step is the
+azide–alkyne cycloaddition, which proceeds according to the scheme in the box.
+            O
+                                                                Na2CO3                        O
+
+                                                       F
+                               Br                                H2O2
+                                                                                                  OH
+                        OH          NEt3                                                           OH
+            O                                        C15H14O3                            HO       O
+
+
+                                                                                         NaOH/Na2CO3
+                                                                                            CuSO4
+                               CuSO4
+                             Na-ascorbate                                                    O
+        O           N
+                                    I                 NaN3
+                                                                G
+                                                 H
+                N       N                                                Br2
+
+                                                                                                  OH
+            O
+                                                                                             O
+        O
+            J
+
+                azide-alkyne cycloaddition               CuSO4                     N
+                                                       Na-ascorbate            N       N R
+                         R N N N        +   R'
+                                                                           R'
+
+
+25.3.   Draw the missing compounds F–I in the total synthesis of triazole J.
+
+
+
+
+56th IChO Preparatory Problems                                                                        116

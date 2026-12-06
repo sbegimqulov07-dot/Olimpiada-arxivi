@@ -1,0 +1,51 @@
+                                   ND
+                          THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+
+PROBLEM 7
+In this problem tick the appropriate box in the tables of the answer sheet.
+      Hydrogenation of benzene to cyclohexane is performed in continuous reactors. The
+reaction is as follows:
+                                                 ∆H = 214 kJ mol at 200 °C
+                                                    0             -1
+    C6H6 + 3 H2  C6H12 (catalyst)
+      Two basic types of continuous reactors are examined: a continuous plug flow reactor
+and a continuous stirred reactor.
+      The continuous plug flow reactor (Fig. 1)
+
+                  F1                               reactor
+
+
+                                                                                 F3
+
+
+                 F2
+                                               displacement
+
+                                                    Fig. 1
+
+The reagents are introduced and mixed at the inlet of the reactor (flow F1 and F2). Each
+slice of the reaction medium (marked zone in the diagram) moves along inside the plug
+flow reactor without mixing with the others and exits from the reactor (flow F3). When the
+flow has stabilized, concentrations and conditions are time-independent but dependent on
+the location in the reactor.
+      The continuous stirred reactor (Fig. 2)
+
+
+                                                   stirring
+                  F1
+                                                                            F3
+                  F2
+
+
+
+                                                   reactor
+                                                    Fig. 2
+The reagents are introduced into the reactor (flows F1 and F2). Inside the reactor they are
+stirred perfectly and instantaneously. When the flow is stabilized, concentrations and
+conditions are time-independent and identical at every point of the reactor.
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2          456
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

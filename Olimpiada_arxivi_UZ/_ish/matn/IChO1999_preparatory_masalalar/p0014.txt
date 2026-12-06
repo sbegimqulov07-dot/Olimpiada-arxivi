@@ -1,0 +1,49 @@
+31st International Chemistry Olympiad Preparatory Problems
+        (vi)   Calculate the ionic radius of Cs+ , assuming that the ion touch along a
+               diagonal through the unit cell and the ion radius of Cl- is 1.81 Å.
+
+
+Problem 17
+a)       Phosphoric acid, H3PO4, is a triprotic acid. If a solution of 0.1000 M H3PO4 is
+titrated with 0.1000 M NaOH, estimate the pH at these points:
+         (i)    Halfway between the initial point and the first equivalent point.
+         (ii)   At the second equivalent point.
+         (iii) Why might it be difficult to define the titration curve after the second end
+                point?
+                K1 = 7.1x10-3         K2 = 6.2x10-8           K3 = 4.4x10-13
+
+b)      A solution contains 530 millimoles of sodium thiosulfate and an unknown amount of
+potassium iodide. When this solution is titrated with silver nitrate, 20.0 millimoles are
+added before the first turbidity of silver iodide persists. How many millimoles of potassium
+iodide are present? A final volume is 200 mL.
+
+            Ag(S2O3) 32−               Ag+ + 2S2O 32 − (aq)          Kd = 6.0x10-14
+
+                   AgI (s)             Ag +(aq) + I-(aq)             Ksp = 8.5x10-17
+
+
+Problem 18
+a)     The Eo value for the half reactions of Fe and Ce are given as follows
+       Fe3+ + e-             Fe2+             Eo     = 0.77 V
+       Ce4+ + e-              Ce3+            Eo     = 1.61 V
+       The potential at the equivalent point for a titration of Fe2+ with Ce4+ is found to be
+1.19 V. Two new indicators are proposed to detect the equivalent point.
+       di-Bolane (dip)       Inox + 2e-              Inred          E odip = 0.76 V
+                            violet                   coloress
+       p-nitro-di-Bolane (pn)
+                            Inox + 2e-               Inred           E opn = 1.01 V
+                              violet                 colorless
+
+The color change of both indicator is visible when [Inox] / [Inred] = 10. Would either, or both
+indicators be suitable for the Fe2+ - Ce4+ titration?
+
+b)     Compound A, formula weight 134, consists of three basic elements with atomic
+       numbers of 11, 6, and 8. This compound reacts with potassium permanganate to
+       form Mn (II) and a gaseous product with formula weight 44 which is essential for
+       photosynthesis, and involve in the green house effect. Compound A can be used as a
+       standardizing agent for potassium permanganate solution. The standard potential of
+       acidified potassium permanganate at 298 K is 1.51 V.
+
+
+
+14                                                               Bangkok, Thailand, July 1999

@@ -1,0 +1,25 @@
+                                                           Preparatory Problems
+
+
+
+
+Fossilised bones potentially contain DNA and protein sequences that can be used to
+infer evolutionary links to modern species. Advances in mass spectrometry have
+made it possible to get sequence information from subpicomolar quantities of
+polypeptide, allowing analysis of material obtained from fossils. In reality, fossil
+polypeptide sequences typically have to be determined from mass-spectra using a
+combination of database searching and synthetic polypeptide standards. However
+for some younger fossils, where more material can be extracted, it is possible to
+determine the polypeptide sequence from the mass spectra once the ions have been
+identified.
+
+The protein osteocalcin was extracted from a 42000 year old fossil bone found in
+Juniper Cave, Wyoming, USA.
+
+The MS-MS spectrum of a 19 amino acid polypeptide fragment of this protein is
+shown below:
+
+
+
+
+                                         36

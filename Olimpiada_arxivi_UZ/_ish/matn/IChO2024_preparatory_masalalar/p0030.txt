@@ -1,0 +1,44 @@
+10. Minions and berries
+Dr. Nefario after getting tired of doing evil, started a new project preparing his own brand
+of berry juice. Unfortunately, the product was a complete flop on the market, so he started
+a quality check on the process.
+It turned out that the flavor compound berrine coming from the fruits is oxidized to
+diberrine during cooking by the moxone additive they used. Their research showed that
+when 75% of the berrine is used up, then the juice will become unpalatable due to the
+bitter taste of diberrine.
+The reaction takes place according to the following overall reaction:
+        2 berrine + moxone → diberrine
+During their experiments they changed the quantity of the fruit and the added moxone.
+After starting cooking, they took samples from the mixture every minute and determined
+the initial rate of formation of diberrine. Every batch of juice was 100 dm3. The fruit
+contains 8.0 mass% berrine, and we can suppose that all of it is liberated at the start of
+cooking. Moxone was added as 1.0 mol/dm3 solution.
+                                           moxone      diberrine formation rate
+          experiment          fruit (kg)
+                                            (dm3)       (10–5 mol dm−3 min−1)
+               1                10.0          2.6                4.36
+               2                 5.0          2.6                2.19
+               3                20.0          2.6                8.75
+               4                10.0         10.4               17.42
+               5                10.0          5.2                8.80
+
+10.1.   Determine the reaction order of the components and give the rate equation of
+        the reaction, based on the initial rate data.
+In a different series of experiments, a great excess of moxone was used when monitoring
+the formation of diberrine.
+10.2.   Identify the shapes of the detected kinetic curves?
+The observed rate constants were the following in experiments with different oxidizer
+concentrations:
+  moxone
+                k obs (h-1)
+ (mol/dm3)
+   0.040           0.180
+   0.100           0.460
+   0.160           0.747
+   0.220           1.020
+   0.280           1.320
+   0.340           1.560
+   0.400           1.838
+
+
+56th IChO Preparatory Problems                                                          54

@@ -1,0 +1,35 @@
+        46th International Chemistry Olympiad            Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+PART 1. THEORETICAL PROBLEMS
+
+Problem 1. Polar and non-polar molecules
+
+
+   In chemistry, a molecule is considered non-polar when its positive charge
+center and negative charge center coincide, i.e. the charge distribution is
+symmetrical in the molecule. On the other hand, when a molecule has two distinct
+centers for positive and negative charges, it is considered polar.
+This charge distribution property is measured by a quantity called the dipole
+moment which is defined as the magnitude of the charge q and the distance l
+between the charges:
+                                        µ = ql
+
+The dipole moment is a vector pointing from the positive charge center to the
+negative one.
+
+
+
+The dipole moment is often expressed in debyes (D). The relationship between
+debyes (D) and coulomb meters (C·m) in SI units is as follows: 1 D = 3.33×10–30
+C·m.
+
+
+1. The dipole moment is closely related to the molecular geometry. In order to
+calculate the net dipole moment µ of multi-atomic molecules, we can add the
+dipole moment vectors for individual bonds. In this case, an individual bond is
+considered to have its own dipole moment called the bond moment.
+
+
+
+ Chemistry: The flavor of life                                                8

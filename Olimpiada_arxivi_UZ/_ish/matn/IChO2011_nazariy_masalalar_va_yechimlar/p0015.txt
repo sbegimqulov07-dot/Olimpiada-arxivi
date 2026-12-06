@@ -1,0 +1,20 @@
+Name:                                                                  Code:
+d.   Calculate the electron affinity of H2+ ion in eV if its dissociation energy is 2.650 eV. (If you do
+     not have the value for the dissociation energy for H2 then use 4.500 eV for the calculation.)
+
+
+
+     H = E             =–            –             = 13.598 eV
+ H2+ + e-  H2          EA(H2+) = - IP(H2)
+ H2+  H+ + H           DE(H2+) = 2.650 eV
+ H  H + + e-           IP(H) = 13.598 eV
+ H2  H + H             DE(H2) = 4.478 eV
+ EA(H2+) = DE(H2+ ) - IP(H) - DE(H2) = 2.650 - 13.598 – 4.478 = -15.426 eV
+
+
+ Electron affinity = -15.426 eV                                                      (5 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                             12

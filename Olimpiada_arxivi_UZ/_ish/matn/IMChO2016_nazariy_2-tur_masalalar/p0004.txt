@@ -1,0 +1,20 @@
+50th International Mendeleev Olympiad, 2016                                         Moscow
+2nd theoretical tour                                                               Problems
+    4. The potential corresponding to the reduction of complex MetLx is described with
+equations: E = E½(Metn+) + 0.059/n·lg[Metn+] = E½(MetLx) + 0.059/n·lg[MetLx], where
+E½(Metn+) and E½(MetLx) are the half-wave potentials for the free and complexed metal-
+ions, respectively; [MetLx] and [Metn+] are the concentrations in the equilibrium, and n is
+the metal ion charge.
+   а) Give the reaction for the complex formation between lead(II) and glycine and the
+expression of the cumulative stability constant b2 for the complex Pb(gly)2. What reactions
+involving glycine or lead(II) may compete with the complex formation in the neutral water
+solution? Give at least one reaction for the metal ion and one for the ligand.
+   b) Derive an equation for the calculation of half-wave potential for complex Pb(gly)2
+reduction (use stability constant b2). Calculate E½ for (Pb(gly)2) in 0.5M glycine solution
+under рН » 7–8, if b2 = 3.2·107. Compare the obtained value E½ with that given in the table
+for Pb2+ ion. What is easier to reduce: complex Pb(gly)2 or aqueous ion Pb2+?
+
+
+
+
+                                              -4-

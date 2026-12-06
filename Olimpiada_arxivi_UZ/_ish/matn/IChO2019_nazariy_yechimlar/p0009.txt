@@ -1,0 +1,57 @@
+                                                                                       Candidate: AAA-1
+
+
+     +1 point if the gap between levels increases with increasing energy in model 1
+     +1 point if the gap between levels increases with increasing energy in model 2
+     +1 point if the gap of model 1 is larger than the gap of model 2
+Total: 3 points
+
+2.    Place the π electrons for model 1 in the previous diagrams and express the total energy of the π
+      system in model 1, as a function of h, me and d.
+
++ 1 point for two electrons for each level
++ 1 point if four electrons in total
++ 1 point if they fill levels by increasing energy
+                            ℎ2
+E(1) = 2 × 2𝐸1 =                    (1 point)
+                         2 𝑚e 𝑑 2
+
+Total: 4 points
+3.    Place the π electrons for model 2 in the previous diagrams and express the total energy of the π
+      system in model 2, as a function of h, me and d.
+
++ 1 point for two electrons for each level
++ 1 point if four electrons in total
++ 1 point if they fill levels by increasing energy
+                                    5ℎ2
+𝐸(2) = 2𝐸1 + 2𝐸2 =                           (1 point)
+                                 36𝑚𝑒 𝑑 2
+
+Total: 4 points
+
+The conjugation energy is the total energy of the actual π system, minus the sum of the energies of
+ethylene molecules involving the same number of electrons.
+
+4.    Express the conjugation energy ΔEc of butadiene, as a function of h, me and d.
+
+                                          13 ℎ2
+∆𝐸c = 𝐸(2) − 𝐸(1) = −
+                                     36 𝑚e 𝑑 2
+1 point for the expression E(2) – E(1)
+1 point for consistent computation
+Total: 2 points (only if consistent with Q2 and Q3)
+
+Models 1 and 2 are too simplistic. A new model will be detailed in the following.
+
+5.    Draw three other resonance structures of butadiene using Lewis notation.
+
+
+
+
+1 point for each acceptable resonance structure (correct charge, number of electrons, etc.).
+The non-bonding electron pairs are not required.
+Total: 3 points
+
+To take into account the size of carbon atoms, model 2 is now modified into model 3, as follows:
+
+51st IChO – Theoretical Exam                                                                         9

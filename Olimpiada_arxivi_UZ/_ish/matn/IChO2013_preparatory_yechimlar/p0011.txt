@@ -1,0 +1,50 @@
+                                                                                                    11
+2.     a) TOF is a maximum value of
+                            N B
+                                                                                         (1)
+                           t  1015
+Maximum of NB/t corresponds to the initial linear part of the curve in Fig. 1a and is equal to
+
+                     N B           7         mol               molec
+                           tan      108         21  1015
+                      t            2        cm  s
+                                                 2
+                                                                  cm2  s
+TOF is equal to
+                                                 N B
+                                       TOF                21
+                                                t  1015
+       b) There are several curves in Fig. 1b. It is obvious that the value of NB/t for the
+initial linear parts of the curves goes up with the increase of the initial pressures of the reagent A.
+However for curves (10) and (11) the initial slopes NB/t are the same. It means that the
+
+maximum efficiency of the catalyst is achieved. Now NB/t is independent of the reagent
+pressure and no more A can be converted into products per unit of time per catalytic site. The
+initial slopes of the curves (10) and (11) should be used to calculate TOF and TON
+             N B
+                      210 s1 ;             ТОN  ТОF  t  210  40  60  5 105
+            t 1015
+
+
+
+3.     a) The slope of the linear dependence in Fig. 2a should be used to calculate TOF:
+
+                                       TOF  tan   6s1
+It is assumed that every single atom of the metal forms a catalytic site and works independently.
+TOF is independent of the amount of atoms deposited.
+       b) In this case a group of n atoms, rather than a single atom, forms a catalytic site. The
+number of catalytic sites is
+
+                      N B 18  6.02 1023 1011
+                  k                             3.1  1012 molec / cm2 ,
+                     TOF            35
+and the number of atoms n in one catalytic site is equal to:
+
+                               N Cat N Cat        7 1012
+                          n              TOF              2.2  2
+                                k     NB         3.1  1012
+
+4)     The authors of this study considered every single Au atom to be a catalytic site. One has
+to calculate the number of Au atoms involved in the catalytic process in Fig. 3a and 3b. In the
+case (b), all yellow spheres are taking part in the reaction. In the case (a), 1/3 of the yellow
+spheres from the lower monolayer are involved together with all red spheres. 2/3 of the yellow

@@ -1,0 +1,41 @@
+                                      Preparatory Problems IChO 2012
+Problem 18. Particles in a Box Problem and Conjugated Polyenes
+
+
+The energy levels of -electrons in molecules with conjugated bonds can be calculated with
+varying degrees of accuracy, depending on the complexity of the model. The most sophisticated
+and accurate approaches involve complex theoretical methods for solving the multi-particle
+Schrödinger equation. A simplified yet still powerful approach is to treat the -electrons as
+independent “particles in a box.” This model is useful for determining the energies of -electrons
+and the electronic spectra of such molecules as ethylene or molecules with conjugated double
+bonds. In this problem, use the “particle in a box” model to describe the -electron states of
+ethylene as well as linear and cyclic conjugated molecules.
+       The particle in a box model yields the energy levels for -electrons by treating them as
+moving freely along the length of the conjugated -bonds. An example of a hydrocarbon with a
+non-branched chain of conjugated -bonds is trans-1,3,5-hexatriene shown below.
+
+
+
+
+       The allowed quantum states occur for electronic wavefunctions that have wavelengths of
+ = nL/2, where n is an integer starting with n = 1 and L is the length of the molecule. The
+effective molecule lengths are L = 289 pm for ethylene and L = 867 pm for trans-1,3,5-
+hexatriene. The allowed energy states for the -electrons are given by Eq. 1.
+
+                                               n2h2
+                                       En                                          (Eq. 1)
+                                              8me L2
+       In Eq. 1, n is the quantum number for the energy state and is an integer between 1 and ∞,
+h is the Planck’s constant in J∙s, me is the mass of the electron in kilograms and L is the length of
+the box in meters. Use two significant figures for your calculations.
+a) Use the particle in a box model to determine the following:
+       i. the first two energy levels for the -electrons in ethylene;
+       ii. the first four energy levels for the -electrons in 1,3,5-hexadiene.
+b) For each species, fill the energy levels with the -electrons, keeping in mind the Pauli
+   principle for electron pairing. Identify the quantum number n of the highest occupied energy
+   level of each species.
+
+
+
+
+                                                  27

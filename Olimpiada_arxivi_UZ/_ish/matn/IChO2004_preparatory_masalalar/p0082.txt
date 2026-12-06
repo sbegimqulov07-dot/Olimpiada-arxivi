@@ -1,0 +1,64 @@
+Solution problem 17: DNA, RNA, Proteins
+
+17.1
+                                                                 NH2                  O
+
+
+                                                          N
+                                                                        N        HN
+
+
+
+                       O         Na+                      N
+                                                                 N           O        N
+                                                                                      H
+                 O-    P         O
+                                                O
+                                                                                   Thymine
+                       O   -               H          H
+
+                                       H                  H
+                               Na+         OH         H
+
+                                               dAMP
+                                                                  O                               NH2
+
+
+                                                          N
+                                                                        NH                    N
+
+
+                                                          N                               O       N
+                                                          H       N          NH2
+                                                                                                  H
+
+                                                              Guanine                         Cytosine
+
+
+17.2 RNA contains ribose instead of 2’-deoxyribose as the sugar moiety. Uracil (in RNA)
+     takes the place of the nucleobase thymine (in DNA).
+     The 2’-OH group in ribose affects the stability of RNA against base-catalysed
+     hydrolysis, which is initiated by deprotonation of the 2’-OH group and results in
+     backbone cleavage. This 2’-OH group is missing in DNA which is therefore more stable
+     than RNA.
+
+17.3 Proteins
+     - build structures (cytoskeleton, keratin, connective tissue,...)
+     - generate motive forces (myosin,...)
+     - transport ions/small molecules (ion carriers, protein complexes,...)
+     - catalyse reactions (enzymes)
+     - fight against infections (immune response)
+     other answers are possible.
+
+17.4 Reaction scheme of peptide formation see next page.
+     The peptide bond is almost planar (due to the partial double-bond as indicated in the
+     figure). The two Cα carbon atoms are arranged in trans-configuration.
+     The human ribosome is a particle made up by 4 ribosomal RNA molecules and several
+     dozen protein subunits with a total molecular weight of 4,200,000 u. It binds to the
+     messenger RNA and, depending on the base sequence, catalyses the formation of
+     peptide bonds between the COO- group of the nascent polypeptide chain and the NH3+
+     group of the correct activated amino acid.
+
+
+
+                                                                                                         79

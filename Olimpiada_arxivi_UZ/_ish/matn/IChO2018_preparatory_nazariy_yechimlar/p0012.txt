@@ -1,0 +1,54 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+5.7   The pH before irradiation is calculated from the dissociation constant of the ground state of
+      6-hydroxynaphthalene-2-sulfonate.
+                                       [H + ][A− ]
+                                𝐾a =               = 10−9.12 = 7.59 × 10−10
+                                         [HA]
+      where [A− ] is the concentration of 6-oxidonaphthalene-2-sulfonate and [HA] is the
+      concentration of 6-hydroxynaphthalene-2-sulfonate.
+      The concentration of [H + ] is equal to the concentration of [A− ] due to electroneutrality and
+      can be denoted as y. The equilibrium concentration of the undissociated acid [HA] is 𝑐 − 𝑦,
+      where 𝑐 is the analytical concentration of the acid. The equilibrium constant is then given
+      as
+                                                         𝑦2
+                                                 𝐾a =
+                                                        𝑐−𝑦
+      Because the amount of dissociated acid is very small, we can neglect y in the denominator
+                                                         𝑦2
+                                                  𝐾a =
+                                                         𝑐
+      From which
+
+                   𝑦 = √𝐾a × 𝑐 = √7.59 × 10−10 × 5.0 × 10−3 = 1.9 × 10−6 mol dm−3
+                                       pH = −log(1.9 × 10−6 ) = 5.72
+      During irradiation, 1 cm3 of sample absorbs 2.228 × 10−3 J of energy. 1 dm3 would thus
+      absorb 2.228 J. The number of absorbed photons corresponds to the number of excited
+      molecules of 6-hydroxynaphthalene-2-sulfonate.
+      One photon has energy
+                               ℎ𝑐 6.626 × 10−34 × 3.0 × 108
+                          𝐸=     =                          = 6.7 × 10−19 J
+                               𝜆         297 × 10−9
+      The number of absorbed photons in 1 dm3 is
+                                                   2.228
+                                  𝑁𝑝ℎ𝑜𝑡𝑜𝑛𝑠 =                = 3.3 × 1018
+                                                6.7 × 10−19
+      The number of moles of excited molecules of 6-hydroxynaphthalene-2-sulfonate is
+                                            𝑁𝑝ℎ𝑜𝑡𝑜𝑛𝑠
+                                       𝑛=            = 5.5 × 10−6 mol
+                                              𝑁A
+      The pH can again be calculated from the p𝐾a∗ in the excited state; the analytical
+      concentration c* of the excited acid is now 5.5 × 10−6 mol dm−3 .
+      Let us denote by x the proton concentration [H + ] and by y* the concentration of the
+      6-oxidonaphthalene-2-sulfonate in the excited state [A− ]∗. The electroneutrality condition
+      implies
+                                                 𝑥 = 𝑦∗ + 𝑦
+      The two equilibrium constants are expressed as
+                                              𝑥 𝑦∗
+                                     𝐾a∗ =           = 10−1.66 = 0.022
+                                             𝑐∗ − 𝑦∗
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu           11

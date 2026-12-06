@@ -1,0 +1,52 @@
+30th International Chemistry Olympiad Preparatory Problems
+     Notes on the Solution
+     At first sight this problem seems very difficult. However the problem is rich in
+     information and tests an understanding of reactions together with a knowledge of
+     simple oxidations, reductions and esterifications. The most difficult part of the
+     problem is setting up the conversion of B to C.
+          Me 3SiH2CH2CO2C                                           Me 3SiH2CH2CO2C
+
+
+                               O                                                      O
+                                       O:              CH3     H+                                O+
+                                                                                          H              CH3
+                                   H
+                                            H3CO       C     OCH3                             H3CO       OCH3
+
+
+                                                       OCH3
+
+             Me 3SiH2CH2CO2C
+                                                                    Me 3SiH2CH2CO2C
+
+                                   O
+                                            O                                         O
+                                                                                                 O         H
+                                                OCH3                                                     OCH3
+                                                                                                 +
+                                                                                          H 3C       O
+          INTERMEDIATE FOR CLAISEN LIKE REARRANGEMENT                                                H
+
+
+     There is no need to have this depth of mechanistic chemistry as the problem gives
+     in its introduction a significant clue as to how this chemistry must work in overall
+     terms.
+     The oxidation with pyridinium chlorochromate is noteworthy in as much that
+     under anhydrous conditions the primary alcohol is oxidised only to the aldehyde
+     and NOT the carboxylic acid. The reductants hold no special significance and do
+     not need to be learned as special reagents. They simply achieve selective
+     reductions and the nature of these are outlined in the problem.
+     The conversion of C to D must involve reduction of the methyl ester since D still
+     contains silicon. Had the trimethylsilylethyl ester been reduced the silicon would
+     have been removed. This is a nice challenge for the student to work out and
+     requires no advanced knowledge of the different ester reactivities - it simply
+     follows from the elemental composition.
+     Finally it is worth noting that this problem uses the symbolism for a Wittig
+     reagent, ie a structure with a formal double bond rather than the more frequently
+     used dipolar structure for the ylid. It is worth noting that reagent G effectively
+     allows one to extend the chain length of an aldehyde.
+Key Points to Aid Study
+     •     Claisen like rearrangements- students may care to look at the rearrangement
+           of the allyl ethers of phenols as another example.
+
+92                                                                      Melbourne, Australia, July 1998

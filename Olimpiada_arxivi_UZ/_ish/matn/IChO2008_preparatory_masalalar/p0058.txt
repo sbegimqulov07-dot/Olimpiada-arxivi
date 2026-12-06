@@ -1,0 +1,51 @@
+Problem 7
+a)   [H3O+] = 10−4 mol/dm3
+     [HCl]total = [H3O+] = 10−4 mol/dm3
+
+b)   [H3O+] = 10−4 mol/dm3
+     Material balance: [HAc]total = [Ac−] + [HAc]
+     Charge balance: [H3O+] = [Ac−]
+            [H3O+ ] ⋅ [Ac − ]       [H3O+ ]2
+     Ka =                     =
+               [HAc]            [HAc]total − [H3O+ ]
+     [HAc]total = 6.75·10−4 mol/dm3
+
+c)   [H3O+] = 10−4 mol/dm3
+     Material balance: [H2SO4]total = [HSO4−] + [SO42−]
+     Charge balance: [H3O+] = [HSO4−] + 2[SO42−]
+              [H3O+ ] ⋅ [SO24− ] [H3O+ ] ⋅ ([H3O+ ] − [H2SO4 ]total )
+     K 2a =                     =
+                 [HSO−4 ]            2[H2SO4 ]total − [H3O+ ]
+     [H2SO4]total = 5.024·10−5 mol/dm3
+
+d)   [H3O+] = 10−4 mol/dm3
+     Material balance: [H3A]total = [H3A] + [H2A−] +[HA2−] + [A3−]
+     Charge balance: [H3O+] = [H2A−] +2[HA2−] +3[A3−]
+           [H3O+ ] ⋅ [H2 A − ]
+     K1a =
+               [H3 A]
+
+              [H3O+ ] ⋅ [HA 2− ]
+     K 2a =
+                 [H2 A − ]
+
+            [H3O+ ] ⋅ [A 3 − ]
+     K 3a =
+               [HA 2− ]
+     [H3A]total = 8.29·10−5 mol/dm3
+
+e)   In the mixture [HCl]total = 5.00·10−5 mol/dm3 and [NaOH]total = 5.00·10−5 mol/dm3, so
+     this is a neutral solution with pH = 7.00.
+
+f)   In the mixture [HAc]total = 3.375·10−4 mol/dm3 and [NaOH]total = 5.00·10−5 mol/dm3.
+     Material balance: [HAc]total = [Ac−] + [HAc]                and [NaOH]total = [Na+]
+     Charge balance: [H3O+]+ [Na+] = [Ac−]
+              [H3 O + ] ⋅ [ Ac − ]
+     Ka =
+                  [HAc ]
+     [H3O+] = 4.46·10−5 mol/dm3                                  pH = 4.35
+
+g)   In the mixture [H2SO4]total = 2.512·10−5 mol/dm3 and [NaOH]total = 5.00·10−5 mol/dm3,
+     so this solution is nearly neutral.
+
+58

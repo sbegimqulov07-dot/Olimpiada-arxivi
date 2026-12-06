@@ -1,0 +1,39 @@
+                                                                             Code: XXX-01
+
+Acetylsalicylic acid, more commonly known as aspirin is a medicine often used for
+reducing fever, pain and inflammation. Like LAS, the hydrolysis of aspirin can also take
+different pathways depending on the pH. The pH rate profile of aspirin hydrolysis at
+333.15 K is given below:
+
+
+
+
+The following are possible reactions for the hydrolysis of aspirin. Depending on the pH,
+one or more of these reactions will predominate.
+        I.    CH3COOC6H4COOH + H3O+ ⟶ HOC6H4COOH + CH3COOH + H+
+        II.   CH3COOC6H4COOH + H2O ⟶ HOC6H4COOH + CH3COOH
+        III.  CH3COOC6H4COOH + OH− ⟶ HOC6H4COOH + CH3COO−
+        IV.   CH3COOC6H4COO− + H3O+ ⟶ HOC6H4COOH + CH3COOH
+        V.    CH3COOC6H4COO− + H2O ⟶ HOC6H4COOH + CH3COO−
+        VI.   CH3COOC6H4COO− + OH− ⟶ HOC6H4COO− + CH3COO−
+4.3.1. Using the pH-rate profile diagram and the reactions given above, state which of
+the following statements is/are correct. (pKa of aspirin = 3.57 at 333.15 K)
+a) In the region C-D, reaction IV is predominant
+b) In the region C-D, reaction V is predominant
+c) In the region D-E reaction VI is predominant
+d) In the region A-B, reaction II is predominant
+The plot of kobs vs pH for the hydrolysis of aspirin has been confirmed to show a
+minimum at a particular pH. At 290.15 K the following rate constants for reactions I, II
+and III were determined:
+             kH (reaction I)    k0 (reaction II)     kOH (reaction III)
+          1.99 dm ∙mol ∙day
+                  3    −1    −1 2.29∙10 day
+                                        −4    −1 3.18∙109 dm3∙mol−1∙day−1
+
+
+The ionic product of water at 290.15 K can be taken as 1.0∙10−14.
+4.3.2.   Assuming that only reactions I, II and III occur, calculate the value of the pH at
+         the minimum.
+
+
+48th IChO Theoretical Problems, Official English version                                  14

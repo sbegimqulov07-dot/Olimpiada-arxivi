@@ -1,0 +1,59 @@
+Theory-Marking Scheme
+
+
+                                                                                       M5-1       English (Official)
+
+[Marking Scheme] Interconversion among Nitrogen Oxides
+
+
+                                                   15% of the total
+                Question    5.1   5.2    5.3      5.4   5.5   5.6      5.7   5.8   5.9   5.10   Total
+                 Points      4     4         2     4     3     8       4     6     4      6      45
+                 Score
+
+
+ 5.1 (4.0 pt)
+                                  [N2 O2 ]                         2
+ Using the definition of 𝐾c1 =          2
+                                             , [N2 O2 ] = 𝐾c1 [NO] is obtained.
+                                    [NO]
+                                           2
+ Thus, 𝑟+ = 𝑘2 [N2 O2 ] [O2 ] = 𝑘2 𝐾c1 [NO] [O2 ]
+
+
+ 4 points in total
+ 1 point for the correct expression of 𝐾c1
+ 1 point for the expression of 𝑟+ with [N2 O2 ] and [O2 ]
+ 1 point for the correct [N2 O2 ]
+ 1 point for the correct 𝑟+
+
+
+ 5.2 (4.0 pt)
+                                                 𝐸a,2
+ Combining 𝐾c1 = exp (𝑀 − 𝑁 /𝑇 ), 𝑘2 = 𝐴2 exp (−      ) and 𝑘+ = 𝑘2 𝐾c1 ,
+                                                 𝑅𝑇
+                         𝐸a,2            𝑁𝑅                        𝐸a,2 + 𝑁 𝑅
+ 𝑘+ = 𝑘2 𝐾c1 = 𝐴2 exp (−      ) exp (𝑀 −    ) = 𝐴2 exp(𝑀 ) exp (−             ).
+                         𝑅𝑇              𝑅𝑇                            𝑅𝑇
+ Comparing this equation with Arrhenius equation,
+ 𝐴+ = 𝐴2 exp(𝑀 ) and 𝐸a+ = 𝐸a,2 + 𝑁 𝑅 are obtained.
+
+
+ 4 points in total
+ 1 point for the correct expression of 𝑘2
+ 1 point for the correct expression of 𝑘+ with 𝐸a,2 , 𝐴2 , 𝑀 and 𝑁
+ 1 point for the correct expression of 𝐴+
+ 1 point for the correct expression of 𝐸a+
+
+
+ 5.3 (2.0 pt)
+ Calculation:
+                                      𝑘+ (𝑇2 )  𝐸    1  1
+ According to Arrhenius equation, ln           = a+ ( − ) is obtained.
+                                      𝑘+ (𝑇1 )   𝑅   𝑇1 𝑇2
+                                     −2    −1
+ Thus, 𝑘+ (700 K) = 6.86 × 105 L2 mol min
+
+
+ 2 points in total
+ If 𝑘+ (700 K) is incorrect due to miscalculation, 1 point will be deducted.

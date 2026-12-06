@@ -1,0 +1,37 @@
+                                  31st International Chemistry Olympiad Preparatory Problems
+
+
+
+
+                       2d sin θ         = n λ
+                       d                 = nλ / 2sin θ
+                                         = (1)(1.542) / (2)(0.1870)
+                                        = 4.123 Å
+
+
+That is the distance between (100)-planes, a, is 4.123 Å.
+For the cubic cell , a = b = c , therefore the volume of the cell      = (4.123 )3
+                                                                       = 70.09 Å3.
+
+       (v)     Density = w / v = Z.M / v
+                       = ( 1 × 168.36 g.mol-1) /[(6.02 × 1023 mol-1)(4.123 × 10-8 cm)3]
+                       = 3.99 g.cm-3
+
+       (vi)    The diagonal plane of the unit cell can be shown below.
+
+
+
+
+                       a2 + (√2.a)2     =   ( 2.rCs + 2.rCl)2
+                       3.a2             =   ( 2.rCs + 2(1.81))2
+                       √3.a             =   2.rCs + 3.62
+                       rCs              =   (√3.a - 3.62) / 2
+                                        =   (√3 × 4.123 - 3.62 ) / 2
+                                        =   1.76 Å.
+Problem 17
+a)
+       (i)     Here, a buffer of H3PO4 and H2PO −4 is present
+
+
+
+Bangkok, Thailand, July 1999                                                              45

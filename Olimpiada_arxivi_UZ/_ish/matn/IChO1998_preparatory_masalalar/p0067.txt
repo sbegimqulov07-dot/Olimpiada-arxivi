@@ -1,0 +1,45 @@
+                            30th International Chemistry Olympiad Preparatory Problems
+      accounts for the observation that B and C produce stereoisomeric products with
+      bromine. By elimination (the deductive process, NOT the organic reaction
+      mechanism!), A is 1-butene.
+•     Cis-2-butene should have a higher boiling point than trans-2-butene by virtue of
+      the latter's zero dipole moment. Since bpt(C) > bpt(B), C is cis-2-butene and B is
+      trans-2-butene.
+
+PROBLEM 7.
+a).   Three isomers:
+                       Cl                Cl       Cl                 H    Cl                  H
+
+                            C        C                 C         C              C         C
+
+                        H                H        H                  Cl   Cl                  H
+                                 I                          II                      III
+
+      I and II are geometric isomers.
+b).
+       Cl                   H            Cl                          Cl        Cl                       H
+            C    C     C                      C        C         C                  C         C     C
+        H                   Cl           H                           H         Cl                       H
+
+                  I                                    II                                     III
+
+      I and II are optical isomers.
+
+c).   Geometric isomers arise if n = even. Optical isomerism requires n = odd.
+      This distinction arises from the planarity of even-n structures, which must
+      therefore all possess a plane of symmetry and which therefore must all be
+      superimposable upon their mirror images. Odd-n structures aren't planar because
+      the two terminal C=C bonds have π clouds which are orthogonal to each other:
+      these structures will not possess planes of symmetry and can therefore possess
+      non-superimposable mirror images (which is the true basis of optical isomerism).
+
+PROBLEM 8.
+a).   The ion at m/z 82 must be 12C35Cl35Cl. The absence of m/z 83 requires an
+      absence of 13C in the sample.
+      The ion at m/z 28 must therefore be 12C12C2H2H. The absence of m/z 27 requires
+      an absence of 1H.
+
+
+
+
+Melbourne, Australia, July 1998                                                                             53

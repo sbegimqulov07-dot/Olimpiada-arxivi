@@ -1,0 +1,21 @@
+32nd IChO • Problem 5                                                Student Code
+
+Aromatic amino acids, tryptophan, tyrosine and phenylalanine absorb UV light of a wavelength
+between 240 nm and 300 nm.
+
+In a protein containing several aromatic amino acids, the sum of the molar absorptivity per amino
+acid amino acid, is approximately equal to the molar absorptivity, protein , for the protein.
+
+The molar absorptivity, amino acid, at 280 nm for tyrosine, tryptophan and phenylalanine is 1400 M–
+1
+  cm–1, 5600 M–1 cm–1 and 5 M–1 cm–1, respectively. The absorbance of a 10 µM solution of PNK is
+0.644 at 280 nm and with 1.00 cm light path. The amino acid sequence of PNK contains 14
+tyrosines and 9 phenylalanines.
+
+
+2-13 Calculate the number of tryptophan residues in a PNK molecule.
+
+
+
+
+Final version 17/09/09-13:21                                                               25 of 56

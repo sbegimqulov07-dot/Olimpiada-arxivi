@@ -1,0 +1,49 @@
+                                                         Student Code:
+
+PROBLEM 33: Peptides (11 points)
+Racemization of -aminoacids and peptides can occur by an -enolization mechanism
+and both heat and the presence of strong bases greatly accelerate the process:
+
+                H   R                                                  H
+                                                              R
+                            X + OH-                                            X   OH-
+           N                                             N
+           H                                             H
+                        O
+                I                                                 II       O
+
+
+
+                                           R
+                                                     X
+                                      N                  H2O
+                                      H
+                                                O_
+
+                                      intermediate
+
+1. Draw stereochemical formulas I and II (with bold and dashed bonds) for the
+aminoacid components of the mixture that has reached equilibrium through the -
+enolization mechanism described above operating on each of the following
+hydroxyaminoacids A and B:
+
+Α: serine (R = CH2OH)
+                                  OH
+B: (2S,3R)-threonine (R =           H )
+                                  CH3
+
+
+
+
+       A
+            I                                            II
+
+
+
+
+       B    I                                            II
+
+
+
+
+                                          21

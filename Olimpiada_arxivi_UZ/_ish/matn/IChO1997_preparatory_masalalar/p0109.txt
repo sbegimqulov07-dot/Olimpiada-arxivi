@@ -1,0 +1,44 @@
+                 29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 36
+  a)
+                                                3σ∗
+
+                             2po, 2p±1         1π ∗        2po, 2p±1
+                                               1π
+
+                                                3σ
+
+                                               2σ*
+                                    2s                     2s
+                                               2σ
+                                               1σ*
+                                     1s                    1s
+                                                1σ
+  b)    H2:    1σ2            Bond order 1
+        H2-:   1σ21σ*1        Bond order 0.5
+        He2: 1σ21σ*2     Bond order 0
+           -    2   2  1
+        He2 : 1σ 1σ* 2σ Bond order 0.5
+
+
+  c)    From the bond orders in (b) it is apparent that H2- and He2- have the same stability.
+
+  d)    O2 has 16 electrons and an MO description of: 1σ21σ*22σ22σ*23σ21π41π*2
+
+
+        The 1π* orbital is doubly degenerate and thus from Hund’s Rule 1π*+(↑) 1π*-(↑) giving
+        two unpaired electrons and thus a biradical, paramagnetic species.
+
+  e)    The electronic configuration of Hg is [Xe]5d106s2 and therefore Hg+ will have a
+        configuration of [Xe]5d106s1. All electrons are paired up except for the valence 6s
+        electron. In the monomeric species there is a single unpaired electron and no bond. On
+        the other hand in the dimeric species the inner electrons can all still be paired and the
+        new σ6s MO (6sa + 6sb combination) will gain one electron from each of the Hg+ ions to
+        provide stability with the net formation of a single bond. Thus the dimer is more stable
+        than the monomer.
+
+
+
+
+  Montréal Canada, July 1997                                                                        87

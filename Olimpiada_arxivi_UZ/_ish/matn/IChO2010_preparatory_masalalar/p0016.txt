@@ -1,0 +1,42 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+c) Draw the highest occupied molecular orbital (HOMO) and the lowest unoccupied
+  molecular orbital (LUMO) of 1,3-butadiene on the basis of the example for ethylene
+  shown in Fig. 2, i.e., draw four 2pz orbitals perpendicular to a horizontal line and indicate
+  the sign for each orbital in black and white. Further, represent nodes by using solid circles.
+  Note that you do not need to consider the differences in the contribution of each 2pz
+  orbital to the molecular orbitals.
+
+
+Next, consider the behavior of π electrons in a system where the number of carbon atoms is
+extremely large, i.e., polyacetylene. Consider a one-dimensional (1D) chain of a certain
+number (N) of 2pz orbitals that are aligned perpendicular to the chain with a spacing of a. If
+we assume a periodic boundary condition of Na along the chain, the energy state of the π
+electrons can be described by the following equation:
+                                            2πp                   ⎛ π      π⎞
+              E k = α + 2β cos ka      k=       , p = 0, ±1, ±2,… ⎜ − ≤ k < ⎟      (6)
+                                            Na                    ⎝ a      a⎠
+d) Calculate the energy width between the maximum and the minimum π-electron energy
+   levels.
+e) Since the energy-level spacing of the 1D chain is extremely small, the energy levels form
+  continuum states. Therefore, thermal excitation from HOMO to LUMO is easily induced
+  at room temperature. Although such thermally excited electrons are mobile in the chain
+  and can contribute to electric conductivity,
+  pure polyacetylene is a poor conductor of
+  electricity. This is because the carbon atoms
+  in polyacetylene are not arranged with a
+  periodicity of a; instead, these atoms are
+  arranged with a periodicity of 2a because of
+  the alternating arrangement of single and
+  double bonds. If the HOMO and LUMO of
+  the 1D chain with periodicities of a and 2a
+  are assumed as shown in Fig. 3(a) and (b),
+  respectively, how do the energy levels of the
+  HOMO and LUMO alter when the periodicity
+  changes from a to 2a? Choose the correct               Fig. 3：Illustration for the LUMO and
+                                                         the HOMO of the 1D chain with a
+  answer from the following choices.                     periodicity of a (upper) and 2a (lower).
+
+
+Preparatory Problems                                                                           15

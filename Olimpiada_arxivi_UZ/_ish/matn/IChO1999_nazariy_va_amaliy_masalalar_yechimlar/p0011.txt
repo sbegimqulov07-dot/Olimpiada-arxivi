@@ -1,0 +1,29 @@
+                                                                            Problem 6
+Table 2: pKa of some important groups in amino acids
+
+
+       Groups                              Equilibrium                      pKa
+
+  Terminal            -CO2H                -CO2- + H+                       3.1
+  carboxyl
+  Asp /or Glu side-   -CO2H                -CO2- + H+                       4.4
+  chain carboxyl
+  His side-chain                                                            6.5
+                                N H                                   +
+                                                            N H    + H
+                            N
+                        H                               N
+
+  Terminal amino      -NH3+               -NH2 + H+                         8.0
+  Cys side-chain      -SH              -S- + H+                             8.5
+  Tyr side-chain                                                            10.0
+                                                                   + H+
+                                  OH                          O-
+  Lys side-chain      -NH3+               -NH2 + H+                         10.0
+  amino
+  Arg side-chain      -NH(NH2)C=NH2+                    -NH(NH2)C=NH + H+   12.0
+
+
+
+
+Version 19.45                                                                Page 11 of 9

@@ -1,0 +1,40 @@
+Problem 6. Bread is the stuff of life
+(8 points)
+                                                           Question             1      2     3    Total
+                                                           Marks                28     4     8     40
+
+
+     When you pass by the bakery, you are stopped
+by the smell of freshly baked bread. The hero of one
+of the novels said on a similar occasion: "If you tell
+me that this is not perfect, you are my enemy forever."
+The principle bread flavour component was identified
+in 1969 as compound X which occurs in equilibrium
+with its tautomer Y in a 2:1 ratio. Unfortunately, both
+forms are labile, and after some hours bread has no the same nice smell.
+         This tautomeric mixture of X and Y was synthesized in 1993 from piperidine by the
+reaction sequence given in Scheme 1. It is noteworthy that the initial ratio of X and Y was 1:4; on
+standing this ratio gradually changed to an equilibrium one.
+Scheme 1.
+
+                             B + C
+
+
+             1) (CH3)3COCl                        1) (CH3)3COCl          1) CH3MgI (1 eq)
+             (C2H5)2O, 0 C           NaCN         (C2H5)2O, 0 C          (C2H5)2O, -20 C
+                              A               D                      E                           X + Y
+     N
+               2) base,              H+, rt         2) base, rt                2) H3O+, rt
+     H         rt, then                                           N = 25.90%
+
+
+     Compound B which is characterized by 3-fold axis of symmetry (i.e., rotation by 120° results
+in a molecule indistinguishable from the original) occurs in equilibrium with its diastereomer C.
+The interconversion of these two forms proceeds via intermediate A which is also intermediate in B
+and C formation as well as their transformation to D. Compounds A, B, and C have the same
+elemental composition: ωC = 72.24%, ωH = 10.91%, ωN = 16.85%.
+
+
+
+
+                                                  29

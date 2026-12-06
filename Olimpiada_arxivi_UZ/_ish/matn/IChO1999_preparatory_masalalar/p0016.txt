@@ -1,0 +1,53 @@
+31st International Chemistry Olympiad Preparatory Problems
+        (iv)   the length of column (L) required to achieve a resolution of 1.5.
+
+Problem 20
+a)     The mass spectrum of dichloromethane, CH2Cl2 , has characteristic peaks at m/z 49
+(base peak), 51, 84 (molecular ion), 86 and 88. Predict the relative intensities of these
+peaks.
+       (i)    m/z 49 and 51
+       (ii)   m/z 84, 86 and 88
+
+b)    Calculate the ratios of the isotopic peaks expected in the mass spectrum of a
+compound containing three bromine atoms.
+
+                 Table: Selected Elements and Their Relative Abundances
+
+                  Element              Mass No.              Relative
+                                                          Abundance (%)
+                     H                      1                 99.985
+                                           2                  0.015
+                     C                     12                 98.889
+                                           13                 1.111
+                     N                     14                 99.634
+                                           15                 0.366
+                     O                     16                 99.763
+                                           17                 0.037
+                                           18                 0.200
+                     Cl                    35                 75.77
+                                           37                 24.23
+                     Br                    79                 50.69
+                                           81                 49.31
+
+
+Problem 21
+        Solutions X, Y obey Beer’s Law over a wide concentration range. Spectral data for
+these species in a 1.00-cm cell are as follow:
+
+                 λ (nm)                           Absorbance
+                                       X , 8.00x10-5 M             Y, 2.00x10-4 M
+                   400                       0.077                      0.555
+                   440                       0.096                      0.600
+                   480                       0.106                      0.564
+                   520                       0.113                      0.433
+                   560                       0.126                      0.254
+                   600                       0.264                      0.100
+                   660                       0.373                      0.030
+                   700                       0.346                      0.063
+
+       (i)     Calculate molar absorptivities of X and Y at 440 and 660 nm.
+       (ii)    Calculate the absorbances for a solution that is 3.00x10-5 M in X and
+
+
+
+16                                                             Bangkok, Thailand, July 1999

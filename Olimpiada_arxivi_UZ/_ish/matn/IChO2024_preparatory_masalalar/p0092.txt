@@ -1,0 +1,40 @@
+36. Titrations with hypochlorite
+The hypochlorite ion is a strong oxidant, and reactions involving hypochlorite proceed
+rapidly with a well-defined stoichiometry. Despite these characteristics, direct titrations
+using hypochlorite are not common. In the first part of this task, you will determine the
+hypochlorite concentration by measuring the iodine it generates in acidic conditions. In
+the second part you will explore the reaction between hypochlorite and iodide in alkaline
+conditions, monitoring the temperature changes.
+Use gloves when working with hypochlorite solutions!
+A. Precise determination of the concentration of a hypochlorite solution
+Dilute 20.00 cm3 of the hypochlorite solution to 100.00 cm3 to get a stock solution. Take a
+10.00 cm3 aliquot of the stock solution and add 25 cm3 0.10 mol/dm3 KI solution that you
+mixed with 5 cm3 of 1 mol/dm3 sulfuric acid.
+36.1.   The sulfuric acid is added to the hypochlorite sample together with the KI
+        solution, and not before. Explain the reason for this order.
+The iodine formed must be titrated immediately with the ~0.1 mol/dm3 sodium
+thiosulfate solution. The exact concentration of the solutions can be found on the label.
+When the color of the iodine starts to fade, add 1 cm3 of starch solution and finish the
+titration dropwise. Record the consumed volume of the thiosulfate solution and repeat
+the titration as necessary.
+36.2.   Balance the reaction equations. Calculate the hypochlorite concentration in the
+        original bleach solution.
+              OCl− + H+ +       I− = Cl− + I 2 + H 2 O
+              S 2 O 3 2− + I 2 = I− +   S 4 O 6 2−
+
+
+Investigating the reaction of hypochlorite and iodide in alkaline media
+It is hard to keep track of the reactions of hypochlorite visually if the products are
+colorless. However, there are many instrumental methods to detect the equivalence point.
+One of the easiest procedures is the measurement of the temperature change during the
+reaction. If the reaction is conducted in a thermally well-isolated vessel (in this case a
+foam cup) the evolved heat is assumed to warm only the solution itself.
+For practical reasons it makes sense to keep the volume of the reaction mixture constant.
+We can achieve this by mixing the two solutions in different ratios. A graph like the
+following can be obtained for an exothermic reaction when plotting the maximum
+temperature of the mixture as the function of the mixing ratio.
+
+
+
+
+56th IChO Preparatory Problems                                                        168

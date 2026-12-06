@@ -1,0 +1,52 @@
+                            THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Veszprém 1975, Hungary
+
+
+
+
+PROBLEM 6
+
+     The equilibrium constant of the reaction H2 + I2            2 HI is at 600 °C equal to 70.0 .
+Problems:
+1. How much iodine (in %) is converted till the equilibrium is reached if the reactants are
+    mixed in:
+    a) 1 : 1 molar ratio at 600 °C;
+    b) 2 : 1 molar ratio at 600 °C (the amount of hydro gen is twice as great as that of
+    iodine).
+2. How many moles of hydrogen should be mixed with one mole of iodine when 99 % of
+    iodine is to be converted to hydrogen iodide till the equilibrium is reached at 600 °C?
+
+
+
+
+SOLUTION
+
+
+1a) (two alternative solutions)
+     i)     [H2] = [I2] = c – x
+            [HI] = 2 x
+                    [HI] 2        4 x2
+            K =               =
+                  [H2 ] [I2 ]   (c − x ) 2
+                      2x
+               K =
+                     c−x
+
+                     70 . c            x
+            x =                          = 0.807           80.7 %
+                  2 + 70               c
+
+
+     ii)    [H2] = [I2] = c − cα
+            [HI] = 2 cα
+                    4 α 2 c2        4 α2
+            K =                 =
+                  (1 − α )2 c 2   (1 − α 2 )2
+                      2α
+               K =
+                     1− α
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                     89
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

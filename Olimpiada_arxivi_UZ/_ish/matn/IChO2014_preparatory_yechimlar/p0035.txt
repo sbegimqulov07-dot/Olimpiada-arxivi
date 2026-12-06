@@ -1,0 +1,49 @@
+           46th International Chemistry Olympiad                                 Preparatory Problem
+                Hanoi, Vietnam – 2014                                            Solutions
+4.
+Ea is independent of temperature:
+  k         E  1      1         3.85 ×10−3           Ea
+ln 336.6 K = a     −       ⇒ ln          −
+                                              =                 3.145 ×10−3 − 2.97 ×10−3 
+   k318 K    R  318 336.6       5.02 ×10  4
+                                                8.314 J / mol.K
+
+Ea = 97.46 kJ
+Pre-exponential factor (A):
+k = A. e-Ea/RT at 336.3 K, A = k. eEa/RT = 3.85 × 10-3 e97460/8.3145×336.3 = 5.28 ×1012 s-1.
+
+
+5. The intermediate concentrations can be treated by the steady-state
+approximation:
+         d [ NO ]                                                                    k2 [ NO2 ]
+rNO =             = k 2 [ NO2 ][ NO3 ] − k 3 [ NO ][ NO3 ] = 0 →           [ NO] =                (Eq.1)
+            dt                                                                            k3
+
+Substituting this equation into the below equation:
+         d [ NO3 ]
+rNO3 =             = k1[ N 2O5 ] − k −1[ NO2 ][ NO3 ] − k 2 [ NO2 ][ NO3 ] − k3[ NO][ NO3 ] = 0   (Eq. 2)
+             dt
+                                                                  k [ NO2 ]
+→ k1[ N 2O5 ] − k−1[ NO2 ][ NO3 ] − k2 [ NO2 ][ NO3 ] − k3 2                [ NO3 ] = 0
+                                                                      k3
+
+→ k1[ N 2O5 ] − k−1[ NO2 ][ NO3 ] − 2k2 [ NO2 ][ NO3 ] = 0
+     k1[ N 2O5 ]
+→                = [ NO2 ][ NO3 ]                                                                 (Eq.3)
+     k−1 + 2k2
+
+The reaction rate:
+                  d [ N 2O5 ]
+r2 = rN 2O5 = −               = k1[ N 2O5 ] − k−1[ NO2 ][ NO3 ]
+                      dt
+                             k [N O ]
+          = k1[ N 2O5 ] − k−1 1 2 5
+                             k−1 + 2k2
+
+                2k1k2
+          =              [ N 2O5 ]
+              k−1 + 2k 2
+          = k[ N 2O5 ]
+
+
+Chemistry: The flavor of life                                                                               126

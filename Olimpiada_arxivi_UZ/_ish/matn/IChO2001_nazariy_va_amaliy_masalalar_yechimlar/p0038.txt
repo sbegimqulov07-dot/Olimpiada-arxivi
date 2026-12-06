@@ -1,0 +1,49 @@
+33rd IChO  Problem 7                                     Student code:
+
+
+                                                                           4 marks
+
+
+
+7.9    Calculate the molecular mass of P3 in mass units (Da) from the information
+       given in the Table on page 32.
+
+           Phe – Glu – Ser – Hms
+
+           (165 + 147 + 105 + 119) – 3H2O
+
+           = 536 – 54 = 482 Da
+
+
+       (1 mark : – 3H2O)                                                    1 mark
+
+7.10   The –lactamase active site provides a unique microenvironment that makes
+       the catalytic serine–OH an unusually reactive nucleophile. The first order rate
+       constant for –lactamase catalysed reaction is 350 s–1. For penicillin hydrolysis
+       by free serine–OH (at 1M) in solution, the pseudo first order rate constant is
+       0.5 s–1.
+
+       From the information above, calculate the effective concentration of this
+       nucleophile at the enzyme active site?
+
+
+        700 M
+                                                                             1 mark
+
+7.11   A molecule competing with penicillin for binding to the –lactamase active site
+       can inhibit the enzyme. Dissociation constants (KD) for the inhibitor–lactamase
+       complex for three different inhibitors are given below :
+
+       Inhibitor                   Dissociation constant (KD)
+
+       A                                 2.0 x 10–3
+       B                                 1.0 x 10–6
+       C                                 5.0 x 10–9
+
+       Indicate which of these inhibitors is most effective in protecting penicillin
+       against –lactamase. [Mark X in the correct box]
+
+
+
+
+Official version                                                         Page 38 of 58

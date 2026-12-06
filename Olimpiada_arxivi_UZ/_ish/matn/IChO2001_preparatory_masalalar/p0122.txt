@@ -1,0 +1,47 @@
+     33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+          NOTE: It is desirable to study the amino acid side chains (R-groups) and their
+          ionization properties. The pKa values of these groups significantly determine
+          the pH dependence of enzyme activity.
+
+f.        Answers 2 and 4 are correct. Ionization of −COOH leads to generation of a
+          negatively charged species, −COO−. This charged species is poorly stabilized
+          by diminished polarity and enhanced negative charge. Hence ionization of
+          −COOH group is suppressed and the pKa is elevated.
+
+
+g.        The ratios of pseudo-first order rate constant (at 1M CH3COO−) in (a) to the
+          first order rate constants in (b) and (c) provide the effective local
+          concentrations.
+          For example,             (2)    (0.4) / (0.002) = 200
+                                          i.e the effective concentration = 200 M
+                                   (3)    (20) / (0.002) = 10,000
+                                          i.e. the effective concentration = 10,000 M
+
+
+h.        In addition to the enhanced local concentration effect, the COO− group in (3)
+          is better oriented to act in catalysis. The double bond restricts the motion of
+          COO− and thus reduces the number of unsuitable orientation of −COO−,
+          thereby enhancing the reaction rate.
+
+
+22.       Coenzyme chemistry
+a.        Step 1:          Schiff base formation
+
+                                                                        H
+                                                                                     -
+                                                                  H3C         COO
+
+
+                                                                        N:
+                H                        CHO
+                           -
+          H3C           COO
+                    +
+                               +                                                 +       H2O
+                 NH3
+
+
+
+
+102102                                                                       Mumbai, India, July 2001

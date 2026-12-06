@@ -1,0 +1,55 @@
+                                      THE SIXTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Frankfurt am Main 1984, German Federal Republic
+
+
+d)
+               13.6 × t 1/ 2
+     N=                      = 5.91 × 1010 atoms14C /g carbon
+                  ln2
+
+
+     1 g ≈ 0.989 g                                          C ≈ (0.989/12) × 6.023 ×10
+                             12                            12                               23           12
+                                 C;             0.989 g                                          atoms    C
+
+
+                        0.989 × 6.023 ×1023
+     12
+          C / 14C =                         = 8.40 × 1011 : 1
+                          12 × 5.91× 1010
+
+
+
+
+B)
+                                                                          87
+a)   Equation (2) describes the decay of the                               Rb:
+                        Rbo . exp( -λ t)
+          87           87
+            Rb =
+                            87
+     The symbol              Rb stands for the number of atoms of this nuclide.
+                                                                                 87         87
+     Consequently, one obtains for the formation of                               Sr from    Rb:
+                                                  Rb . exp(λt) –
+      87          87             87              87                  87
+          Sr =     Rbo –          Rb =                                Rb                                      (a)
+
+
+                                                                87
+b)   The formation of the radiogenic                             Sr follows equation (a).
+     One has to take into account that at time t = 0, when the mineral was formed, there
+     was some non-radiogenic strontium in it already:
+                                       Rb . [exp(λt) – 1]
+          87           87             87
+            Sr = ( Sr)o +
+                                           87         86
+     The isotope ratio ( Sr/                           Sr)o follows from the isotope composition of strontium. The
+     time t in this equation corresponds to the age of the gneiss.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                                         298
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

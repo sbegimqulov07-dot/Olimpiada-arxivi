@@ -1,0 +1,57 @@
+                                                                                                                           16
+
+                                                                                            O
+                                                                                                    O
+                                                                                      R                 O
+                         RCOOO           +       RCOOOH                                     O           H
+                                                                                                    O
+
+                                                                                            O           R
+
+The next, rate-determining step is a decomposition of the addition product:
+
+                         O
+                                 O
+                  R                  O
+                         O           H                                     RCOOH        +   RCOO             +   O2
+                                 O
+
+                         O           R
+Applying a quasi-equilibrium approximation, we get:
+                                             r = keff[RCO3H] [RCO3–]
+The concentrations of peroxyacid and its anion are related to the total concentration of peroxy
+compound с(RCO3H) and proton concentration [H+] as follows:
+                       H +                                                                 Ka
+         RCO3H                  c  RCO3H                                  RCO3                  c  RCO3H  ,
+                    Ka   H +                                                           Ka   H + 
+
+where Ka is the acidity constant of peroxyacid. Substituting these concentrations to the rate law
+we obtain:
+                                                 keff K a  H +                              k1  H + 
+                   r  c  RCO3H 
+                             2
+                                                                            c  RCO3H 
+                                                                             2
+
+
+                                                                                           k  H  
+                                                                       2                                         2
+                                                 K a   H +                                 2
+                                                                                                         +
+
+
+
+Note that at given c(RCO3H) the reaction rate is maximum if [RCO3H] = [RCO3–] (and [H+] =
+Ka).
+
+
+
+
+Problem 11. Black box
+
+
+       Since this is a reactor with ideal stirring, the concentrations of substances in the output
+flow are equal to the concentrations inside the reactor. In a stationary state, the concentrations
+and quantities of substances in the reactor are constant. Consider the material balance with
+respect to X, Y and P.
+       Stationary conditions are:

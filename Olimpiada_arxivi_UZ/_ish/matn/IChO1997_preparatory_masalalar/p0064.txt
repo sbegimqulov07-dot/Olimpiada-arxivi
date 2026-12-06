@@ -1,0 +1,50 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+                                ⎛ 2 ∆E F ⎞
+          c'Cu 2 + = c Cu 2+ exp⎜        ⎟ = 0.020 M
+                                ⎝ RT ⎠
+
+          The concentration change upon addition of CuCl2 equals ∆c Cu2 + = 0. 010 M and the
+          respective number of moles of CuCl2 added to the solution is 1. 00 × 10−3 mol .
+
+
+          Finally, one may evaluate the mass of CuCl2 added which is:
+
+          m CuCl 2 = n CuCl 2 × MCuCl 2 = 1.344 g .
+
+
+SOLUTION 5
+  a)   The respective half-reactions and corresponding reduction potentials are:
+
+          Zn2 + + 2 e → Zn                             E oZn2 + / Zn = − 0.762 V
+          Cu2 + + 2 e → Cu                             E oCu2 + / Cu = 0.342 V
+
+
+          Cu has a higher value of the reduction potential than Zn, thus Zn is the anode whereas
+          Cu is the cathode. The above cell may be represented by the following scheme:
+
+          Zn | Zn2 + (c Zn2 + ) || (c Cu2 + ) Cu2 + | Cu where || represents the salt bridge.
+
+
+          The standard potential of the cell is E o = 1.104 V.
+
+
+          The cell potential, E, prior to the galvanostatic discharge is expressed by the Nernst
+          equation:
+
+                     R T cZn2 +
+          E = Eo −      ln
+                     2F    cCu2 +
+
+
+          Because the concentrations of the cations are the same in both compartments, the cell
+          potential equals the standard one, thus E = 1.104 V .
+
+
+          Galvanostatic discharge of the cell results in cathodic deposition of Cu and in anodic
+          dissolution of Zn causing the concentrations of the cations in the respective
+
+
+
+
+42                                                                                 July 1997, Montréal Canada

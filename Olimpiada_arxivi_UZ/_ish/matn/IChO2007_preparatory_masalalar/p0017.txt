@@ -1,0 +1,37 @@
+Let us see how this principle works. Let a chemical equilibrium be established in the fol-
+lowing reaction between the ideal gases:
+                                3H2 + N2 = 2NH3            (1)
+At the temperature of T = 400 K partial pressures of reactants and product are respec-
+tively: p(H2) = 0.376 bar, p(N2) = 0.125 bar, p(NH3) = 0.499 bar.
+
+
+The equilibrium was disturbed. Let this disturbance be
+      a) increase of the total pressure in the system at constant temperature,
+      b) increase of the amount of NH3 in the system at constant total pressure and tem-
+perature,
+      c) small increase of the amount of N2 in the system at constant total pressure and
+temperature,
+      d) small increase of the amount of H2 in the system at constant total pressure and
+temperature.
+
+
+1. Calculate the standard Gibbs energy for the reaction (1) at T = 400 K.
+
+
+2. Write down the expression for the Gibbs energy of reaction (1) for any pressure of reac-
+tants and product after perturbation. This expression is called the isotherm of chemical re-
+action.
+
+
+3. Using the equation of isotherm from question 2 determine in which direction the reaction
+(1) will predominantly proceed after the disturbance of equilibrium as indicated in (a)-(d).
+
+
+4. Will the answers to question 3 change, if the initial equilibrium partial pressures in the
+system are: p(H2) = 0.111 bar, p(N2) = 0.700 bar, p(NH3) = 0.189 bar? Assume that tem-
+perature and total pressure in the system are the same as in questions 1–3.
+
+
+
+
+                                              17

@@ -1,0 +1,52 @@
+                            THE FIFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Sofia 1973, Bulgaria
+
+
+PROBLEM 4
+      When solutions of two unknown substances are mixed together in stoichiometric ratio,
+1.25 g of a precipitate are formed which contain a salt of a bivalent metal M. The precipitate
+when heated to 1100 °C is decomposed to 0.70 g of a solid metal oxide MO and another
+gaseous oxide. After evaporation of the filtrate, a dry residue with a mass of 2.0 g remains
+which yields two products by thermal decomposition at 215 °C: a gaseous oxide and 0.90 g
+                                                                          3
+of water vapour. The total volume of the gaseous mixture is 1.68 dm (at STP).
+
+
+Problem:
+
+1. Determine the unknown compounds and write chemical equations for the above
+     mentioned reactions.
+
+
+
+SOLUTION
+a)    Dry residue: 2.0 g
+      H2O: 0.90 g, i. e. 0.05 mol
+      Gaseous oxide AxOy: 1.1 g
+                          1.68 dm 3
+      n(mixture ) =                       = 0.075 mol
+                       22.4 dm 3 mol −1
+      n(AxOy) = n(mixture) – n(H2O) = 0.025 mol
+                        1 .1 g
+      M(A xO y ) =              = 44 g mol −1
+                      0.025 mol
+      x M(A) = M(AxOy) – y M(O)
+      Solution 1:
+                                                                              -1     -1
+      If x = 1 and y = 1, then M(A) = M(AxOy) – M(O) = (44 – 16) g mol = 28 g mol
+      A = Si. It does not satisfy the requirements of the task.
+      Solution 2:
+                                                 -1
+      If x = 2 and y = 1 then M(A) = 14 g mol
+      A = N and the gaseous oxide is N2O.
+
+
+      Solution 3:
+                                                 -1
+      If x = 1 and y = 2 then M(A) = 12 g mol
+      A = C and the gaseous oxide is CO2.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                55
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

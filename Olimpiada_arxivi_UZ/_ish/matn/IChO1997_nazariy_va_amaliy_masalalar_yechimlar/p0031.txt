@@ -1,0 +1,47 @@
+                                            SOLUTION 1
+Compound X is a trisaccharide which does not react with Benedict’s solution nor does it mutarotate.
+This shows that X is a non-reducing sugar and therefore only acetal or ketal linkages exist at all of the
+anomeric carbons. Of the three monosaccharides, A and B give the same osazone and therefore have
+identical stereochemistry at C-3, C-4, and C-5 (and C-6). A and B are also different from compound 1
+(i.e. D-mannose) yet give the same osazone, and thus one of them must be the C-2 epimer of D-
+mannose (i.e. D-glucose) and the other must be the corresponding keto sugar at C-2 (i.e. D-fructose).
+(This deduction is confirmed later in the oxidative cleavage reactions.) Compound C, after reaction
+with nitric acid, gives an optically inactive aldaric acid D. The two possible aldaric acids which could
+be D are thus:
+                                       CO2 H                     CO2 H
+                                  H         OH               H      OH
+                                HO          H                H      OH
+                                HO          H                H      OH
+                                  H         OH               H      OH
+                                       CO2 H                     CO2 H
+                                         AA1 (=D)                AA2
+The aldotetrose which is the precursor of C (and thus also of D) does not give a meso compound after
+reaction with nitric acid and therefore must be the D-threose:
+
+
+                                                   CHO                        CO 2 H
+                                             H        OH                  H       OH meso;
+                                                                                     thus not
+                                             H        OH                 H        OH part of C
+                 CHO
+                                                   CH 2 OH                    CO 2 H
+           H        OH
+                                                   CHO                        CO 2 H
+                 CH 2 OH                                                              chiral;
+                                            HO           H               HO       H    thus
+       D-Glyceraldehyde
+                                             H           OH              H        OH part of C
+                                                   CH2 OH                     CO 2 H
+                                                 (D-threose)
+
+It follows from this that the aldaric acid D produced from C above is AA1 and thus that C must be D-
+galactose. Compound A reacts with 5 moles of HI to give 5 moles of methanoic (formic) acid and one
+mole of methanal (formaldehyde) suggesting that it is an aldohexose while B reacts with 5 moles of HI
+to give 4 moles of methanoic (formic) acid, one mole of methanal (formaldehyde) and one mole of
+CO2 suggesting that it is a ketohexose.
+Compounds A and B are related to the same tetrose which is not the same as that of C (i.e.
+
+
+
+
+                                                   -2-

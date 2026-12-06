@@ -1,0 +1,62 @@
+                                                                             XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+P3.4 Write down the equations for the ion exchange reactions. Monovalent and divalent ions should
+     be abbreviated M+ and M2+, respectively.
+
+          Ion exchange from the sample
+
+                    R–H + M+ ⇆ R–M + H+
+                    2 R–H + M2+ ⇆ R2 –M + 2 H+
+
+          2 points – 1 point for each correct equation or 2 points for the correct general equation with Mn+
+
+
+
+P3.5 Enter the experimental and accepted values from Step 2 into the table.
+       (You do not need to fill in all the rows.)
+
+                             Catex                                         NaOH
+         Analysis                             Sample volume
+                            volume                                      consumption
+           No.                                   V4 [cm3]
+                            V3 [cm3]                                      V5 [cm3]
+
+              1                                                          e.g. 13.00
+
+              2                 5.00                50.00                e.g. 13.20
+
+              3                                                          e.g. 13.10
+
+                                          Accepted value V5
+                                                                         e.g. 13.10
+                                          4 significant figures
+
+Maximum 16 points based on the agreement between the master and accepted values V5 (specified in Marking
+notes; the number of replications is not evaluated).
+
+
+P3.6 Consider that all the ions in your solution are M+ ions. For the accepted value of V5, calculate
+     the total amount of cations (as M+ molar concentration) in 1 dm3 of mineral water. Show the
+     calculation of the total equivalent concentration of cations, c*(M+) in mmol dm−3.
+
+        Calculation:
+
+                        *   +       V3 × Qv (H+ )ionex – V5 × c(NaOH)
+                       c (M ) =
+                                                   V4
+                                    5.00 cm3 × 1.032 mol dm–3 – 13.10 cm3 × 0.2660 mol dm–3
+                       c* (M+ ) =
+                                                           50.00 cm3
+                       c* (M+ ) = 33.51 mmol dm–3
+        3 points for the correct calculation procedure
+        1 point for correct result including unit
+
+
+
+       If you cannot find the c*(M+) value, use 35.00 mmol dm−3 for further procedure.
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                               25

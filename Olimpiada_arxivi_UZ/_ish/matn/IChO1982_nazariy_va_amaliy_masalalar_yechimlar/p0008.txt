@@ -1,0 +1,69 @@
+                                    THE FOURTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                 Stockholm 1984, Sweden
+
+
+
+                                                                              3
+The other sample is mixed with 50.00 cm of iodine solution and treated as in II. Excess
+                                                 3
+iodine consumes 16.50 cm of thiosulphate solution.
+c) Give balanced equations for the reactions and calculate the contents of methanol and
+                                                                                                      -3
+     formaldehyde in the solution. Give your answer in g dm .
+
+
+
+
+SOLUTION
+a)    Amounts of substance:
+      methanol                                       1.56 mol
+      dichromate ions                                3.00 mol
+      iron(II) ions                                  8.70 mol
+
+
+      Molar ratio methanol/dichromate:                                        1 mol CH3OH ⇒ 1 mol Cr2O72-
+      Amounts of substance:
+      formaldehyde                                   1.67 mol
+      iodine                                         5.00 mol
+      thiosulphate ions                              6.66 mol
+
+
+      Molar ratio formaldehyde/iodine:                                        1 mol HCHO ⇒ 1 mol I2
+
+
+b)    Chemical equations:
+      CH3OH + Cr2O72- + 8 H → CO2 + 2 Cr
+                                                      +                           3+
+                                                                                       + 6 H2O
+
+                                    + 14 H → 2 Cr
+                               2+                     +             3+                 3+
+      Cr2O72- + 6 Fe                                                     + 6 Fe             + 7 H2O
+
+      I2 + 2 OH → IO + I + H2O
+                   -                 -           -
+
+
+      HCHO + IO + OH → HCOO + I + H2O
+                       -                 -                      -    -
+
+
+      IO + I + 2 H → I2 + H2O
+        -      -           +
+
+
+      I2 + 2 S2O32- → 2 I + S4O2-
+                                             -
+                               6
+
+
+      In (3), (5), and (6), I3- may participate instead of I2.
+      As an alternative to (4)
+      HCHO + I2 + 2 OH → HCOO + 2 I + H2O is acceptable.
+                                         -                      -         -
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                                 249
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

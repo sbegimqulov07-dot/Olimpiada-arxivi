@@ -1,0 +1,30 @@
+                                                                                 Q2-2
+Theory
+
+
+
+                                                                                             English (Official)
+
+
+
+
+     Figure 1: plot of resistance against time for two possible signal types, (a) and (b).
+
+     Grey bars = air, white bars = air + analyte gas.
+
+
+
+     2.4     Correlate the signal type (a or b) obtained from the X based sensor with the            2 pt
+             analyte gases (H2 S, O3 , NO2 , NH3 ) during their detection at low concentrations.
+
+
+
+The dependence of the specific conductivity (𝜎) of X on temperature is described by the Arrhenius law:
+𝜎(𝘛 ) = 𝜎𝟢 𝘦𝘹 𝘱(−𝘌𝘢 /(𝘙𝘛 )), where 𝘌𝘢 is the activation energy of conductivity. Three types of conductivity
+can be distinguished in different temperature ranges:
+
+
+Ionization (I): 444–570 K, Impurity (II): 585–765 K, and Intrinsic (III): 800–905 K.
+
+
+The sketch below illustrates the conductivity-temperature relation for the three temperature ranges.

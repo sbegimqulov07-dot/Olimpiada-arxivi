@@ -1,0 +1,55 @@
+Laboratory Task I
+B. A kinetic study of acid catalysed reaction between acetone and iodine in aqueous solution
+
+1. Label the stoppered flasks as follows: Flask I, II, III and IV.
+2. To each respective flask add the following volumes of distilled water, 0.100 M
+   hydrochloric acid and 50% acetone: Stopper each flask immediately after addition of the
+   solutions.
+
+                                                 Volume (mL)
+              Flask No.           water          0.100 M HCl         50%acetone
+                    I             5.00               5.00               5.00
+                   II              0.0               5.00               5.00
+                  III              0.0               5.00              10.00
+                  IV               0.0              10.00               5.00
+
+
+3. Measure out 10 mL of 0.50 M aq. CH3COONa into the graduated cylinder.
+4. Set the stop-watch to 0.0000 display.
+5. Pipette 5.00 mL of iodine solution into the stoppered Flask No. I. Start the stop-watch as
+    soon as the first drop of iodine solution is added.
+6. Stopper the flask and swirl continuously.
+7. Just before 7.0 min, remove the stopper, at 7.0 min, immediately pour 10 mL of sodium
+    acetate solution (from step 3) into the reaction flask. Shake well.
+8. Titrate the remaining iodine with standard thiosulphate solution.
+9. Record the volume of the thiosulphate solution.
+10. Repeat the above steps (Steps 3 to 9) for Flask II, III and IV but add in step 5 the I2(aq)
+    solution to each flask as indicated:
+
+         Flask II:      10.00 mL I2 solution
+         Flask III:      5.00 mL I2 solution
+         Flask IV:       5.00 mL I2 solution
+
+Calculations
+
+B-1. Calculate the initial concentrations (M) of iodine, acetone and HCl solutions in Flasks I
+     to IV, assuming volumes are additive.
+B-2. Calculate concentrations of iodine (M) remaining in Flasks I to IV at 7.0 minutes.
+B-3. Calculate the initial reaction rate for Flasks I to IV in M s-1.
+B-4. The rate of reaction has the form
+
+                                         x y + z
+         Rate =   - d[I
+                     dt
+                       2]   = k[CH3COCH3] [I2] [H ]
+
+     Calculate the reaction orders x, y and z from the initial rates and the initial
+     concentrations of acetone, iodine and HCl. The values of x, y and z should be rounded
+     off to the nearest integer and fill in the answer sheet. Write rate equation or rate law.
+B-5. Calculate the rate constant, k, for Flasks I to IV with proper unit.
+B-6. Give the mean value of the rate constant.
+
+
+
+
+Task I                            17/9/09 13:08 AM                          Page 5 of 69

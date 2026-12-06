@@ -1,0 +1,52 @@
+                                THE FOURTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Moscow 1972, Soviet Union
+
+
+                0.96 g                                 0.56 g
+     w (Mg) =          = 0.63               w (Si) =          = 0.37
+                1.52 g                                 1.52 g
+
+
+               0.63 0.37
+      x:y =        :     = 2 :1
+                24   28
+     silicide: Mg2Si
+
+
+d)   Reaction of the silicide with acid:
+     Mg2Si + 4 HCl → 2 MgCl2 + SiH4
+                           1.52 g
+      n(Mg 2 Si) =                   = 0.02 mol
+                         76 g mol −1
+
+
+                          0.448 dm 3
+      n(SiH 4 ) =                        = 0.02 mol
+                        22.4 dm 3 mol −1
+
+
+e)   Reaction of silane with oxygen:
+     SiH4 + 2 O2 → SiO2 + 2 H2O
+                    3
+     V = 1 dm
+                                                             n2
+     On the assumption that T = const:                p2 =      p1
+                                                             n1
+
+                      1 dm 3
+      n1 (O 2 ) =                  = 0.0446 mol
+                  22.4 dm 3 mol −1
+
+     Consumption of oxygen in the reaction:             n(O2) = 0.04 mol
+     The remainder of oxygen in the closed vessel:
+     n2(O2) = 0.0446 mol – 0.04 mol = 0.0046 mol
+             0.0046 mol
+      p2 =              × p1 ≈ 0.1 p1
+             0.0446 mol
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,   37
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

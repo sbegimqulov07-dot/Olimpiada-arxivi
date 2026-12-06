@@ -1,0 +1,46 @@
+     3.9n − 3.8n 0.1
+                =     = 0.0256 .
+        3.9n      3.9
+     So 2.56 % of the bonds are Si-Si bonds.
+
+d)   In general the required formula can be written as:
+     nSi-Si 2n − nx 1
+           =       = − 0.5 .
+     nSi-O   2nx    x
+                                       nSi-Si
+     The question implies that the            ratio is 1/6. It follows that x is 1.5 in this case.
+                                       nSi-O
+
+
+Problem 5
+a)   The sulfur atoms are coordinated by one sulfur atom and three Fe2+ ions in a
+     distorted tetrahedral arrangement.
+
+b)   The smallest unit cell with a lattice constant of a0 contains 4 Fe and 8 S atoms. This
+     leads to
+          4 ⋅ M (Fe) + 8 ⋅ M (S)
+     ρ=                          = 5.011 g/cm3
+                  NA a03
+     From this equation we obtain a0 = 541.8 pm.
+
+c)   For varying iron content the calculations can be done as follows:
+     One mole of the crystal contains 8 mol S and 8/y mol Fe. Hence the relationship
+     between the density of the crystal and the composition in the case of varying iron
+     content is:
+          8 ⋅ M (S) + 8 ⋅ M (Fe) y ⎛          4.667 ⎞
+     ρ=                  3
+                                  = ⎜ 2.679 +       ⎟ g/cm
+                                                           3
+
+                    NA a0           ⎝           y   ⎠
+     For varying S content: one mole of the crystal contains 4 mol Fe and 4y mol S. Thus
+     the dependence of density on y is:
+          4 ⋅ M (Fe) + 4 y ⋅ M (S)
+     ρ=                3
+                                   = ( 2.332 + 1.339 y ) g/cm3
+                   NA a0
+
+
+
+
+54

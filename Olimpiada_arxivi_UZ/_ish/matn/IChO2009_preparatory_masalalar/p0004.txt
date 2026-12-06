@@ -1,0 +1,48 @@
+                                                              Preparatory Problems
+
+
+
+Theoretical problems
+
+Problem 1          Dating moon rock
+The age of rocks collected from the moon on the Apollo 16 mission has been
+determined from the 87Rb / 86Sr and 87Sr / 86Sr ratios of different minerals found in the
+sample.
+
+                                       87
+   Mineral                               Rb / 86Sr                 87
+                                                                     Sr / 86Sr
+
+   A (Plagioclase)                          0.004                       0.699
+
+   B (Quintessence)                         0.180                       0.709
+
+   a) 87Rb is a β– emitter, write down the equation of nuclear decay. The half-life for
+      this decay is 4.8 × 1010 years.
+
+   b) Calculate the age of the rock. You can assume that the initial 87Sr / 86Sr is the
+      same in A and B and that 87Sr and 86Sr are stable.
+
+
+Problem 2          Snorkelling
+The pressure of a gas may be thought of as the force the gas exerts per unit area on
+the walls of its container, or on an imaginary surface of unit area placed somewhere
+within the gas. The force arises from collisions between the particles in the gas and
+the surface. In an ideal gas, the collision frequency (number of collisions per second)
+with a surface of unit area is given by:
+
+                                                  p
+                                 Z surface =
+                                               2π m k BT
+
+Where p is the pressure and T the temperature of the gas, m is the mass of the gas
+particles, and kB is the Boltzmann’s constant (kB = 1.38×10–23 J K–1).
+
+At sea level, atmospheric pressure is generally around 101.3 kPa, and the average
+temperature on a typical British summer day is 15°C.
+
+   a) Using the approximation that air consists of 79% nitrogen and 21% oxygen,
+
+
+
+                                               3

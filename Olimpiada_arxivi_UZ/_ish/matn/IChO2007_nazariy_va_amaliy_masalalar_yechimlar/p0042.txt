@@ -1,0 +1,54 @@
+                                  *                         f         4 marks
+                                           Cl
+                              H        H
+16.5 marks maximum
+
+8.3.2 Determination of molar fractions of units C and D and molecular weights of P1 and P2.
+Intensity of multiplets b and g is 40.2, so intensity per 1 proton is 40.2/4/58=0.173 for both
+copolymer spectra                                                                        2 marks
+Intensity of multiplet с is 13.0, which is equivalent to 13.0/0.173=75 protons. Taking into account
+that each styrene ring has 5 aromatic protons, DP of styrene block is 75/5=15.           2 marks
+Molar fraction of styrene units in P1 is 15/(15+58) = 20.5%                              1 mark
+Intensity of multiplet d is 10.4, which is equivalent to 10.4/0.173=60 protons. Since each monomer
+unit of p-chloromethylstyrene has 4 protons, DP of PCS is 60/4=15.                       2 marks
+Molar fraction of D is 15/(15+58) = 20.5%                                                1 mark
+M(P1) = 15.03+58x44.05+72.06+15x104.15+35.45 = 4240                                      2 marks
+M(P2) = 15.03+58 x44.05+72.06+15x152.62+35.45 = 4967                                     2 marks
+M(P1) = 4240                                         M(P2) = 4967
+n(C) = 20.5%                                         n(D) = 20.5%
+12 marks maximum
+
+8.3.3 All possible reactions of activation occurring during the synthesis of P1 and P2.
+10 marks maximum
+P1:                                                                               (1.5+2) marks
+                  O                                                                 O
+      O                     CH3                                       O
+H3C          O
+             58
+                                  +      Cu(+)Cl(Ligand)k       H3C            O
+                                                                               58
+                                                                                        CH       +     Cu(+2)Cl2(Ligand)k
+                       Cl                                                               CH3
+
+
+
+
+            R                                                         R
+                  Cl
+                                                                          CH
+                             +        Cu(+)Cl(Ligand)k                          +       Cu(+2)Cl2(Ligand)k
+
+
+
+
+Here R is used for the macroinitiator fragment with one or several styrene units attached.
+
+
+
+
+P2:                                                                                               (1.5+2+3) marks
+
+
+
+
+                                                                                                                        42

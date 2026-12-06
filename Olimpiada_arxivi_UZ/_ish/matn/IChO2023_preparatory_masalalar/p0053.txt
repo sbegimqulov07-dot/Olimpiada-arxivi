@@ -1,0 +1,39 @@
+                                                                      Q12-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+From Curves to Straight Lines
+The first train in Switzerland ran from Zurich to Baden (16 km) in 1847. First-constructed railways could
+become curved because of the heat stress caused by temperature expansion of the steel. And it was
+not possible to return it to the initial linear form. Later some engineering solutions were developed to
+prevent this issue.
+
+
+
+
+In mathematics this isn’t a problem as even extremely curved graphs can sometimes be presented in
+linear form. Mathematical linearization is useful for analyzing big data sets in STEM as linear graphs
+only require two points to be defined uniquely. By linearization simple relationships can be found for
+even complicated equations.
+
+A. Ideal gas law
+
+    12.1    Obtain a linearized equation for the ideal gas law by choosing variables composed of
+            pressure (𝑃 ) and volume (𝑉 ) functions at a constant temperature.
+
+
+    12.2    Find the values of the slope and the 𝑥- and 𝑦-intercepts in this case. State in which direc-
+            tion is this graph displaced when the temperature rises.
+
+
+    12.3    Explain why deviations from the linear plot are experimentally observed at high pres-
+            sures.
+
+
+B. Equilibrium constant
+
+    12.4    State which set of axes should we use to obtain a linear plot for the equilibrium constant
+            as a function of temperature 𝐾 = 𝑓(𝑇 ).

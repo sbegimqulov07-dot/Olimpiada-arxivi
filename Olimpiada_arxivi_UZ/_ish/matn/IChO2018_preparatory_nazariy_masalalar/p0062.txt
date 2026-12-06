@@ -1,0 +1,44 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+28.3 Calculate the unknown concentration of adenine in sample 1. Neglect any absorption at
+     260 nm by the other nucleobases and assume that both measurements were performed
+     under identical experimental conditions (cuvette length, buffer composition, temperature,
+     etc.).
+Spectrophotometry in the near-UV region is a useful tool to monitor the hybridization of DNA as the
+temperature changes. Melting temperature Tm is defined as the temperature at which 50% of the
+original amount of DNA double helices are dissociated into separated strands. Nucleobases within
+dsDNA absorb less strongly than those in ssDNA, thus the dissociation of dsDNA manifests itself
+by an increase of absorbance. The plot below shows the absorbance at 260 nm as a function of
+temperature for two different DNA species (DNA1 and DNA2). Assume that both DNA species
+have equal molar absorption coefficients and that all the measurements were performed under
+otherwise identical conditions using identical equipment (initial concentrations, buffers, cuvette,
+etc.).
+
+
+
+
+28.4 Considering the plot shown above, decide whether the following statements are true or false
+     or whether that cannot be answered based only on the plot.
+     a) At 320 K, the concentration of dsDNA1 is lower than the concentration of dsDNA2.
+         True         False           Cannot be answered
+     b) The melting temperature Tm of DNA1 is higher than the melting temperature of DNA2.
+          True        False           Cannot be answered
+     c) dsDNA of the species DNA1 is more thermodynamically stable than that of the DNA2
+        with respect to their single-stranded forms.
+          True        False           Cannot be answered
+     d) dsDNA1 is composed of a larger number of nucleobase pairs than dsDNA2
+          True        False           Cannot be answered
+
+The Rous sarcoma virus is a retrovirus. Its genetic information is stored in a single strand of
+RNA rather than in dsDNA; recall that RNA contains uracil instead of thymine (Figure 1). The
+virus uses an enzyme, reverse transcriptase, to synthesize its complementary DNA (cDNA)
+strand, which is then transcribed to messenger RNA (mRNA). Finally, the mRNA is translated to
+a polypeptide strand in the ribosome of the infected cell.
+The following fragment of 8 nucleotides was identified in the RNA of the virus: 5′-CCCCAGGU-
+3′.
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu         61

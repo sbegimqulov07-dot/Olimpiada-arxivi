@@ -1,0 +1,24 @@
+Let m(60) equal the number of moles of water required to dilute 1 mol of H2SO4 to 60%:
+                                            98
+                                                         = 0.60
+                                   18 × 𝑚(60) + 98
+m(60) = 3.63 mol
+In this dilution process, the heat of dilution Q2 [J] is calculated as follows:
+                                7.47 × 10& × 3.63
+                         𝑄( =                            = 4.99 × 10& [J]
+                                     3.63 + 1.80
+From the values shown above, the heat of dilution when 98% sulfuric acid containing 1 mol of
+H2SO4 is diluted to 60% sulfuric acid can be calculated as:
+Q2 – Q1 = 45600 [J]
+8.0 kg of 98% sulfuric acid contain 8.0×103 × 0.98 / 98 = 80.0 mol of H2SO4. Thus, the heat of
+dilution when 8.0 kg of 98% sulfuric acid is diluted from 98% to 60% is Q = 45600 × 80.0 =
+3.65×106 [J].
+Answer: 3.7×106 J
+The produced heat Q [J] can raise the temperature of 10 kg of water (0 °C) by:
+3.65×106 / (10.0×103 × 4.18) = 87.3
+Answer：87 ºC
+
+
+
+
+                                            30

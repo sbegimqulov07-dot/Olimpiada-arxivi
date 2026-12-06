@@ -1,0 +1,55 @@
+                          Problem 8. ATRP allows new polymers
+
+8.1.1 Expressions for the rates of ATRP elementary stages: activation (vact), deactivation (vdeact),
+propagation (vp) and termination (vt)
+       vact = kact·[R-Hal]·[CuHal(Ligand)k]     2 marks
+       vdeact = kdeact·[R·]·[CuHal2(Ligand)k]   2 marks
+                   ·
+       vp = kp·[R ]·[M]                         2 marks
+       vt = 2kt·[R·]2                           2 marks (no penalty for missing 2)
+                                                8 marks maximum
+
+8.1.2 Comparison of rates of ATRP elementary stages
+Since all the chains grow with equal rate, the process proceeds as living polymerization. Living
+radical polymerization is possible only if concentration of active radicals is low to prevent chain
+transfer and termination. So:
+                                             vdeact >> vact
+The portion of active radicals must be small, so the equilibrium is shifted towards dormant species.
+                                              vdeact >> vp
+Propagation rate should be much slower than that of deactivation to make chains propagate with
+equal rate.
+                                              vdeact >> vt
+Termination does not occur since the total number of polymer chains is equal to a certain constant
+number – number of initiator molecules.
+                                   vdeact >> vact           3 marks
+                                   vdeact >> vp             3 marks
+                                   vdeact >> vt             3 marks
+                                             9 marks maximum
+
+8.2.1 Calculation of mass (m) of the obtained polymer.
+1st variant
+[ M ] = [ M ]0 exp(kP [ R]t ) or n(MMA)  n0 (MMA) exp( k P [ R]t )                      1 mark
+Quantity of MMA monomer remaining after polymerization during 1400 s is
+31.0  exp( 1616  1.76  107  1400)  20.8 mmol.                                         2 marks
+Quantity of monomer consumed during polymerization: 31-20.8=10.2 mmol                        1 mark
+Mass of the obtained polymer is m = n( MMA)  M ( MMA) = (10.2 /1000) 100.1 = 1.03 g 1 mark
+2nd variant
+[ M ] = [ M ]0 exp(kP [ R]t ) or n( MMA) = n0 ( MMA) exp(kP [ R]t )                      1 mark
+Quantity of MMA monomer consumed during 1400 seconds of polymerization is
+n(MMA) = n0 (MMA)(1  exp(k p  [ R ]  t )) = 31.0  (1 1616 1.76 107 1400) = 10.2 mmol
+         3 marks
+Mass of the obtained polymer is m = n( MMA)  M ( MMA) = (10.2 /1000) 100.1 = 1.03 g 1 mark
+3rd variant
+    [M ]                                      7
+ln          =  kP [ R]t =  1616 1.76 10 1400 =  0.398                               1 mark
+    [ M ]0 
+
+ [M ]
+        = e 0.398 = 0.672                                                                   1 mark
+[ M ]0
+ [M ]       n( MMA)
+        =
+[ M ]0      n0 ( MMA)
+n(MMA) = 0.672  n0 ( MMA) = 20.8 mmol                                                       1 mark
+
+                                                                                                       40

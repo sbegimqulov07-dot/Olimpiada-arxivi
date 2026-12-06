@@ -1,0 +1,52 @@
+Problem 10. The Yamada universal indicator
+
+In this problem, assume that the optical path length of the cell is 1.0 cm. Ignore the absorption of the
+cell and the solvent.
+
+1.   The acid dissociation constant of bromothymol blue (BTB) is 10–7.10. The absorbance values of
+     200 μmol L–1 BTB aqueous solutions with different pH values (2.00, 12.00) were measured, and
+     the results are shown in Table 1.
+
+Table 1. Absorbance values of 200 μmol L–1 BTB solutions
+ Wavelength            420 nm                501 nm                      520 nm
+ pH = 2.00             1.74                  0.70                        0.36
+ pH = 12.00            0.60                  0.70                        1.06
+
+1-1. Calculate the molar absorption coefficients of the protonated/deprotonated forms of BTB at 420
+     nm, 501 nm, and 520 nm.
+
+1-2. At a certain pH value, the absorbance values of an aqueous solution containing a small amount of
+     BTB at 420 nm and 520 nm were 1.13 and 0.52, respectively. Calculate the pH of this aqueous
+     solution.
+
+1-3. The aqueous solution used in Q1-2 was diluted 5 times using hydrochloric acid with pH = 1.
+     Calculate the absorbance value of the diluted solution at 501 nm.
+
+1-4. The aqueous solution used in Q1-2 was diluted 5 times using aqueous sodium hydroxide with pH
+     = 12. Calculate the absorbance value of the diluted solution at 501 nm.
+
+To estimate the pH of a solution using indicators, appropriate indicators that show a clear color change
+in the target pH region should be used. Universal indicators have been developed as easy-to-use
+indicators. Universal indicators can be prepared by mixing several kinds of indicators so that the
+resulting mixture shows color changes over a wide pH region. As a representative universal indicator,
+let us consider the Yamada universal indicator, which was developed by a Japanese researcher,
+Shinobu Yamada, in 1933.
+The components of the Yamada universal indicator, its color under various pH conditions, the molar
+absorption coefficients of each indicator, and the acid dissociation constants of each indicator are
+summarized in Tables 2, 3, 4, and 5, respectively.
+
+Table 2. Components of the Yamada universal indicator dissolved in 100 mL ethanol
+ Indicators                  Molecular weight                Weight [mg]
+ Thymol blue (TB)            466.6                           5.00
+ Methyl red (MR)             269.3                           12.5
+ Bromothymol blue (BTB)      624.4                           50.0
+ Phenolphthalein (PP)        318.3                           100.0
+
+Table 3. Color of the Yamada universal indicator under various pH conditions
+ pH             –3            3–6              6–8            8 – 11         11 –
+ Color          Red           Yellow           Green          Blue           Purple
+
+
+
+
+                                                  42

@@ -1,0 +1,44 @@
+       46th International Chemistry Olympiad                             Preparatory Problem
+            Hanoi, Vietnam – 2014                                        Solutions
+
+Problem 9. Lead compounds
+
+
+1.
+                                                                                      X
+       (I)                         (II)                       (III)                  (IV)
+
+
+
+
+2.
+       X
+       (I)                        (II)                           (III)                Other
+3.
+3.1 Condition for precipitation of:
+                                 10-7.66
+             PbSO4 : CPb2+ (1) ≥         = 1.09 × 10-6 (M)
+                                  0.02
+                                          10-10.05
+             PbC2O4 : CPb2+ (2) ≥                   −3
+                                                          = 1.78 × 10-8 (M)
+                                         5.0 × 10
+                                     10-7.86
+             PbI2 : CPb2+ (3) ≥                 −3 2
+                                                         = 1.47 × 10-4 (M)
+                                  (9.7 × 10 )
+                                         10-12.61
+             Pb(IO3)2: CPb2+ (4) ≥                 2
+                                                         = 2.45 × 10-7 (M)
+                                         (0.001)
+                                    10-4.8
+             PbCl2: CPb2+ (5) ≥             2
+                                                 = 6.34 × 10-3 (M)
+                                   (0.05)
+
+
+CPb 2+ (2) < CPb2+ (4) < CPb 2+ (1) < CPb 2+ (3) < CPb 2+ (5) → The order of precipitation:
+PbC2O4, Pb(IO3)2, PbSO4, PbI2 and PbCl2.
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                          115

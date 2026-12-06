@@ -1,0 +1,47 @@
+                               OH
+                                     V                                          V
+                               OH                  HO          OCH3
+                      OCH3                        CH3O         OH
+
+
+                      OCH3
+                                                            OH
+
+
+                      OH                                    OH
+                      OH
+
+
+
+
+Each correct choice                                                                 2p
+Penalty for every wrongly ticked box                                                -2p
+
+                                                                           Total: 6p
+
+
+4. Enantiomeric excess, ee, is used to characterize the enantiomeric purity of the
+substance. This quantity equals ratio of the difference of concentrations of enantiomers R
+and S to their sum:
+       [ R]  [ S ]
+ee 
+       [ R]  [ S ]
+Enantiomeric excess of the pure R isomer is unity, ee of the racemic mixture is zero.
+
+When using the enantiomerically pure (BINOL)Al(OiPr) as a catalyst for reduction of
+α-bromoacetophenone, the ee of the product equals 81%. What is the ee of the product if
+the catalyst ee equals 50%? Provide your calculation with an illustration or derivation of
+the final formula.
+
+Solution 1
+
+The total kinetic scheme is:
+                      k
+(S) catalyst                        (S) product
+                     k'
+
+                       k'
+
+(R) catalyst                        (R) product
+                           k                                                         4p
+                                             16

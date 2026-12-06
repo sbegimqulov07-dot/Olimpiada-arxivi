@@ -1,0 +1,53 @@
+Problem 7. Molecular vibrations and infrared spectroscopy
+
+Consider the molecular vibration of hydrogen fluoride (HF). When HF diluted with a large excess of
+argon (Ar) is sprayed onto a cold cesium iodide (CsI) substrate at 12 K, the gas mixture condenses to
+generate a thin film on the substrate, which is known as the ‘Ar matrix’. In this matrix, the rotation of
+HF can be ignored, and vibrational interactions between Ar and HF are also negligible. As a result, the
+molecular vibration of an isolated HF molecule can be measured independently using infrared (IR)
+spectroscopy, which quantitatively reveals molecular vibrations. Since CsI does not absorb IR
+irradiation, the spectrum of HF in the Ar matrix film can be readily measured using IR spectroscopy,
+and a strong IR absorption peak appears at 3953.8 cm-1 in the spectrum.
+
+The frequency of the molecular vibration of HF, n HF , is given by:
+               1    k
+     n HF =
+              2p   µHF .
+Here, k denotes the spring constant of the chemical bond between H and F, which increases with
+increasing bond order. The reduced mass, µHF , is defined by:
+               mH mF
+     µHF =
+              mH + mF ,
+where mH and mF are the atomic masses of H and F, respectively.
+
+1.   Calculate the wavenumber of the absorption peak of deuterium fluoride (DF) in an IR spectrum
+     recorded using the Ar matrix technique. Let the spring constant of D–F be the same as that of H–
+     F. The atomic masses of F, H, and D are 18.998, 1.0079, and 2.0141, respectively.
+
+The quantized energy levels of molecular vibration, Ev , are defined by:
+          æ    1ö
+     Ev = ç v + ÷ hn       ( v = 0, 1, 2, ! ).
+          è    2ø
+Here, v is the quantum number of vibration.
+The molecular vibrational energy is distributed over the quantized energy levels, and the distribution
+ratio is proportional to the following factor:
+         æ E ö
+     exp ç - v ÷
+         è kBT ø .
+This factor is known as the Boltzmann factor. Here, kB and T are the Boltzmann constant and absolute
+temperature, respectively. Although this factor is proportional to the distribution ratio, it is not equal
+to the probability for each level. Therefore, when all the Boltzmann factors are summed up, the sum
+is not unity, but instead yields qvib , i.e., the ‘distribution function’. The actual distribution ratio at each
+level can be determined using the distribution function as the normalization constant.
+
+2.   Write the equation for the distribution function at a temperature, T, as the summation of a
+     geometric series using the vibrational temperature, q , which is defined as q = hn kB .
+
+3.   Calculate the vibrational temperature of HF.
+
+When the substrate temperature is raised to 26 K, the HF molecules begin to move in the Ar matrix,
+which yields a molecular associate of two HF molecules, (HF)2, via hydrogen bonding as observed via
+a hydrogen-bonding-specific absorption peak in the IR spectrum. The hydrogen bond is generated from
+the overlapping wave functions of the electron of a lone pair and of a hydrogen atom. The molecule
+
+                                                      33

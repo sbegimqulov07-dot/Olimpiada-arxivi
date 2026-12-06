@@ -1,0 +1,79 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+       The lowest excitation energy
+
+       E3 – E2 = 6.10 × 10 –19 J
+
+
+c.     The condition that ψ(φ) is single valued demands that
+
+            % (φ) = % (φ + 2π)
+       eiλφ = eiλ(φ+2π)
+
+       ei 2πλ =1
+
+       i.e. λ =m, where m = 0, ±1, ±2, ±3,…….
+
+       This shows that angular momentum projection (Lz) cannot be an arbitrary real
+       number but can have only discrete values: m!, where m is a positive or
+       negative integer (including zero).
+
+
+6.     Atomic and molecular orbitals
+
+A.     Atomic orbitals
+
+a.                                              r
+                                           −
+       i.
+                     %   N
+                         1s   =       Ne       ao
+
+
+
+                                      ∫ % 1s        dv = 4  a 3o N 2
+                                               2
+                         1    =           N
+
+
+
+                                                    a 3o
+                              = 4  N2 x                 =  a 3o N 2   (N chosen to be real)
+                                                     4
+
+                                       [D ]
+                                                1
+                                             3 −2
+                ∴            N =             o
+                                                         r
+
+                              [ ]
+                                         1          −
+                %   N
+                    1s    =
+                                       −
+                                   a 3o 2      e        ao
+
+
+
+       ii.       Probability of finding an electron between r and r + dr
+                                                             2r
+
+                                       [D ] e
+                                                         −
+                                           3 −1
+                 = 4 r
+                              2                              a0
+                                  x        0                      dr
+
+                 This is a maximum at r = rmax , given by
+
+
+                 d  2 − a 0 
+                           2r
+
+                       r e                          =        0
+                 dr          
+                                r =rmax
+6666                                                                      Mumbai, India, July 2001

@@ -1,0 +1,58 @@
+33rd IChO  Problem 7                                                       Student code:
+
+lactam ring. The mechanism for this –lactam ring opening involves the nucleophilic
+attack by serine–OH at the active site of the enzyme as shown below.
+
+        R                                             R
+                      S                                           S
+
+                  N                                   -O      N                    -
+                                    -                                        COO
+         O                    COO
+                                               Enz - Ser - OH
+             ..                                            +
+ Enz - Ser - OH
+
+
+
+
+                                                          R
+                                                                        S
+
+                                                               N-
+                                                                                    -
+                                                      H O+    O                  COO
+
+
+                                                 Enz - Ser          H
+                                                                            OH
+
+
+
+
+            R
+                          S                               R
+                                                                      S
+                                        H 2O
+An attempt HN
+      H O was
+           O
+              made COO
+                   to characterize
+                       -           the –lactamase
+                                             HN
+                                                          +   H2O
+                                                   from Staphylococcus
+                                                        -              aureus.
+                                                        O     O                  COO
+When the pure enzyme was treated with a radiolabelled [ 32P] phosphorylating agent,
+  Enz - Ser - OH
+only the active site serine got labelled.EnzOn
+                                             - Ser
+                                                analysis, this serine {molecular mass =
+105 mass units (Da)} constituted 0.35% by weight of the –lactamase.
+
+
+
+
+Official version                                                                        Page 36 of 58

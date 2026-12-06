@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 5. Ultrafast reactions
+                           The rate of true neutralization reactions has proved to be immeasurably fast.
+                                                       Eucken’s Lehrbuch der Chemischen Physik, 1949
+
+The main problem with studying ultrafast reactions is mixing the reactants. A smart way to
+circumvent this problem is the so-called relaxation technique.
+Neutralization is a good example of an ultrafast reaction:
+
+
+
+Here, k1 and k2 are the rate constants for the forward and backward reaction, respectively. The
+mean enthalpy for this reaction is −49.65 kJ mol−1 in the temperature range 298–373 K. The
+density of water is 1.000 g cm−3.
+                                                                                         2       [H O]
+5.1   Water has pH = 7.00 at 298 K. Calculate the apparent equilibrium constant 𝐾 = [H+ ][OH −]
+
+      of the neutralization reaction shown above. Calculate also the entropy change for the
+      reaction.
+5.2   Estimate the pH of boiling water (T = 373 K).
+Heavy water undergoes an analogous neutralization reaction, yet it is less dissociated than light
+water at the given temperature: Kw(D2O) = 1.35 × 10−15 at 298 K.
+
+
+
+5.3   What is pD of heavy water at 298 K?
+5.4   Write the rate law for the change of the concentration of D2O in terms of the
+      concentrations of D+, OD− and D2O.
+The composition of the equilibrium system depends on temperature. If we apply an external
+stimulus, for example a very fast heat pulse on the system, we disturb the equilibrium and
+observe a subsequent relaxation to the equilibrium composition. We can describe the relaxation
+with
+a new quantity x, a deviation from the equilibrium concentrations:
+                    𝑥 = [D2 O]eq − [D2 O] = [OD− ] − [OD− ]eq = [D+ ] − [D+ ]eq
+                                d𝑥
+5.5   Express the time change d𝑡 in terms of x. Give both the exact equation and the equation
+      in which you neglect the small terms of x2.
+Solving the equation derived in 5.5, we get:
+                       𝑥 = 𝑥(0) × exp(−𝑡 × (𝑘1 [D+ ]eq + 𝑘1 [OD− ]eq + 𝑘2 ))
+
+where 𝑥(0) is the deviation from equilibrium at the moment of perturbation.
+5.6   For heavy water at 298 K, the relaxation time 𝜏 (time at which the deviation from
+                           1
+      equilibrium drops to 𝑒 of the initial value) was measured to be 162 µs. Calculate the rate
+      constant for the forward and backward reaction. The density of heavy water is ρ = 1.107 g
+      cm−3 and molar mass is Mr = 20.03.
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu             15

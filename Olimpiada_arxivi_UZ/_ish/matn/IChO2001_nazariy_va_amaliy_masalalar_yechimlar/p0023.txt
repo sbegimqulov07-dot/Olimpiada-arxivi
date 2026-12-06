@@ -1,0 +1,52 @@
+     33rd IChO  Problem 5                                       Student code:
+                                                                                        1 mark
+
+     5.10 The oxidation state(s) of chlorine in bleach is (are):
+
+             –1       and   +1                                                          1 mark
+
+     (C)     Alkali metal halides and X–ray crystallography
+
+     X–ray crystallography reveals many aspects of the structure of metal halides. The
+     radius ratio (r+/r) is a useful parameter to rationalize their structure and stability. A
+     table of radius ratio (r+/r) for some alkali halides is given below. The variation of the
+     electrostatic component of lattice energy of alkali halides with radius ratio (r  kept
+     constant) is shown schematically for NaCl–type and CsCl–type crystal structures.
+
+
+                                                         Li+       Na+    K+     Rb+     Cs+
+
+Energy                                             Cl   0.33      0.52   0.74   0.82    0.93
+                                     CsCl type
+
+                                     NaCl          Br   0.31      0.49   0.68   0.76    0.87
+                                     type
+                                                   I    0.28      0.44   0.62   0.69    0.78
+                        r /r
+     1.0
+      5.11   For a given +anion, the graph for
+             NaCl–type structure levels off at low r+/r values because of
+
+             (a)     cation–cation contact along the face diagonal.
+
+             (b)     anion–anion contact along the face diagonal.
+
+             (c)     cation–anion contact along the cell edge.
+
+             [Mark X in the correct box.]                                               1 mark
+
+     5.12    Which among the halides LiBr, NaBr and RbBr is likely to undergo phase
+             transition from NaCl–type to CsCl–type structure with change of temperature
+             and /or pressure?
+
+                   RbBr                                                                0.5 mark
+
+
+
+     5.13    Show by calculation the radius ratio (r+/r) at which the energy of CsCl–type
+             structure levels off.
+
+               In CsCl–type structure,
+               Cell edge, a = 2r–                                                   (0.5)
+     Official version                                                            Page 23 of 58
+               Body diagonal, 3a  2 (r  r )                                     (0.5)

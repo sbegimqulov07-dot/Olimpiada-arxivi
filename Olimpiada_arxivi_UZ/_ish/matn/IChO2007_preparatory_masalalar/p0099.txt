@@ -1,0 +1,55 @@
+nanotube (about 1 nm), smaller by an order of magnitude for H2 and is very small for the
+carbon nucleus, so that DVmin increases in the following order: (d) < (b) < (c).
+
+
+Consider now localization of an electron in a H2 molecule. Electron mass is approximately
+2000 smaller than that of proton, hence DVmin for the electron is larger than in cases (b)
+and (d). But the size of the carbon nucleus is by 100 thousand times (5 orders of magni-
+tude) smaller than diameter of H2, therefore DVmin for the proton in the carbon nucleus is
+larger than that for the electron in H2.
+
+
+The final sequence is as follows: (e) < (d) < (b) < (a) < (c).
+
+
+2. For O2 molecule in a room of 5 m width we get:
+
+                             1.05 ×10-34
+                    DVmin =                   = 2.0 ×10-10 m/s = 2.0 Å/s.
+                                0.032
+                            2×             ×5
+                               6.0 × 10 23
+
+
+In the carbon nucleus the size of the proton localization area is equal to the nucleus di-
+ameter – about 4×10–15 m.
+
+                             1.05 × 10 -34
+                DVmin =                             = 7.9 × 106 m/s » 8000 km/s.
+                            0.001
+                        2×             × 4 × 10 -15
+                           6.0 × 10 23
+
+
+
+
+Problem 4. QUANTUM CHEMISTRY OF VISION
+
+
+1. Reaction proceeds by rotation of a part of the molecule about the C11–C12 bond:
+
+
+
+                             H3C     CH3         CH3
+
+
+
+
+                                           CH3         H3C
+
+                                                                 O
+
+
+
+
+                                                 99

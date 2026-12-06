@@ -1,0 +1,50 @@
+Among the copolymers that consist of two types of monomers (M1 and M2), those in which the
+sequences of M1 and M2 are not ordered are called ‘random copolymers’, while those in which the two
+types of monomers are arranged alternately are called ‘alternating copolymers’. When the monomers
+M1 and M2 are copolymerized, the composition and arrangement of the polymer are determined by the
+(relative) reactivity of M1 and M2. When the polymerization proceeds via a radical reaction, two active
+species at the growth end of the polymer chain and two monomer species reacting with the active
+species can be considered. There are four types of monomer-addition reactions to the growth end of
+the polymer as shown in Eqs. 3.1 – 3.4. Here, it is assumed that the reaction between the growth end
+of polymer and the monomers M1 and M2 depends on the radical species (M1· and M2·) at the growth
+end of the polymer. When the concentrations of the radically active species of M1 or M2 at the polymer
+growth end and monomers M1 and M2 are expressed by [M1·], [M2·], [M1], and [M2], respectively, the
+reaction rates of reactions 3.1 – 3.4 are expressed as follows:
+                                                                           Reaction rate
+                                           k11
+                      M1 • + M 1                            M1 •           k11 [M1•] [M1]    (Eq. 3.1)
+                                           k12
+                      M1 • + M 2                            M2 •           k12 [M1•] [M2]    (Eq. 3.2)
+                                           k21
+                      M2 • + M 1                            M1 •           k21 [M2•] [M1]    (Eq. 3.3)
+                                           k22
+                      M2 • + M 2                            M2 •           k22 [M2•] [M2]    (Eq. 3.4)
+
+These reactions take place at the reactive chain end terminating in either monomer (M1· and M2·) with
+their reaction rate constants k. The consumption rates of M1 and M2 are expressed according to Eqs.
+4.1 and 4.2:
+
+                              d [M1]
+                          –            = k11 [M1•] [M1] + k21 [M2•] [M1]         (Eq. 4.1)
+                                dt
+                              d [M2]
+                          –            = k12 [M1•] [M2] + k22 [M2•] [M2]         (Eq. 4.2)
+                                dt
+
+In a steady state, where the radical concentration is constant during polymerization, the rate at which
+the active species M1· at the polymer growth end changes to M2· and the rate at which M2· changes to
+M1· are equal. The ratio of the consumption rates of M1 and M2 under such conditions are shown in
+Eq. 5 when k11 / k12 = r1 and k22 / k21 = r2. The reactivity ratio (r1 or r2) for each propagating chain end
+is defined as the ratio of the rate constant for addition of a monomer of the species already at the chain
+end to the rate constant for addition of the other monomer. These ratios are a measure of the tendency
+for one of the two monomers to show a preference for insertion into a growing chain in which the last
+inserted unit was the same, rather than the other monomer.
+
+                              d [M1]         [M1] r1 [M1] + [M2]
+                                       =         •                               (Eq. 5)
+                              d [M2]         [M2] [M1] + r2 [M2]
+
+
+
+
+                                                       98

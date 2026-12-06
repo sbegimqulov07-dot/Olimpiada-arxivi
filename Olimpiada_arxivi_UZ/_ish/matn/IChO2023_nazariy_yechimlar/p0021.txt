@@ -1,0 +1,48 @@
+                                                                                 S3-2
+Theory - SOLUTIONS
+
+
+                                                                                         English (Official)
+
+
+
+    3.2     Calculate (a) the water splitting reaction entropy Δ𝑆R∘ at 25 ∘ C of 1 mol of H2 O   4pt
+            and (b) the voltage at which water splitting is thermoneutral.
+
+            −1.23 V = +237 kJ mol−1 (ΔG∘ (H2 O)) 1pt
+            ΔG∘ (H2 O) = ΔH∘ −T⋅ΔS∘
+
+            −TΔS∘ equals the lost heat that must be compensated
+            −TΔS∘ = (237 − 285) kJ mol−1 = −48 kJ mol−1 and ΔS∘𝑅 = 161 J mol−1 K−1 2pt
+             −48000 J mol−1
+             2⋅96500 C mol−1
+                             = 0.25 V 1pt
+
+            To be thermoneutral, the cell voltage needs to be 1.23 V + 0.25 V = 1.48 V which
+            corresponds to ΔH∘𝑅 .
+
+
+
+
+Catalysts
+
+Cobalt-salen (salcomin) type complexes are potential catalysts for H2 formation from protons and elec-
+trons. The structure of salcomin is given below:
+
+
+
+
+                                     Figure 1. The structure of salcomin.
+
+
+    3.3        • Determine the oxidation state of the cobalt atom in salcomin.                   3pt
+               • Determine the geometric structure around the cobalt center of salcomin,
+                 choosing from these three possibilities: tetrahedral, square planar or oc-
+                 tahedral. Fill in the corresponding checkbox on the answer sheet.
+            Oxidation number: +II 1pt
+            Geometric structure: square planar (the ligand is a conjugated system) 2pt
+
+
+
+In solution, salcomin can bind O2 ; that links two salcomin moieties by coordinating to the two Co centres.
+The oxidation state of both Co centres is then +III.

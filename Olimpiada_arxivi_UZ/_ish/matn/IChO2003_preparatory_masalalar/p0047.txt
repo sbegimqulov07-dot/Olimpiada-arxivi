@@ -1,0 +1,46 @@
+Problem 21: Br2 + CH4 reaction mechanism
+1 The rate of formation of CH3Br is given by the equation:
+                                      d[CH 3 Br]
+                             v=+                    = k 3 [CH 3 ][Br2 ] (1)
+                                           dt
+The “steady state” approximations for CH3 and Br are given by the equations:
+                d[CH 3 ]
+                          = k 2 [Br][CH 4 ] − [CH 3 ](k 3 [Br2 ] + k 4 [HBr]) = 0 (2)
+                   dt
+ d[Br ]
+        = 2k 1 [Br2 ][M ] − k 2 [Br ][CH 4 ] + [CH 3 ](k 3 [Br2 ] + k 4 [HBr ]) − 2k 5 [Br ] [M ] = 0 (3)
+                                                                                            2
+
+  dt
+From equation (2):
+                                 [CH 3 ]st = k 2 [Br ][CH 4 ]            (4)
+                                              k 3 [Br2 ] + k 4 [HBr ]
+From equations (3) and (4):
+                                                              1
+                                                      2
+                                [Br]st =  k 1 [Br2 ] (5)
+                                           k5         
+By combining equations (1), (4) and (5) the expression for the rate of formation of
+CH3Br as a function of the concentrations of the stable species that are involved in the
+reaction is given by equation (6):
+                                          1             1
+                                     k 2      [Br ]2 [CH 4 ]
+                               v =  1  k 2 ⋅ 2                    (6)
+                                     k5        k 4 [HBr ]
+                                                            +1
+                                                 k 3 [Br2 ]
+2
+                         Start of the reaction               II
+                      Steady state condition                 I
+              Near to the end of the reaction               III
+3
+                  Start of the reaction [Br2] >> [HBr] and since k3 ≈ k4:
+                                        k3 [Br2] >> k4[HBr], so k4[HBr] / k3 [Br2] << 1
+               Steady state condition                          -
+       Near to the end of the reaction [Br2] << [HBr] and since k3 ≈ k4:
+                                        k3 [Br2] << k4[HBr], so k4[HBr] / k3 [Br2] >> 1
+
+
+
+
+                                                   53

@@ -1,0 +1,43 @@
+                                                                Preparatory Problems
+
+chemical reactions.
+
+
+
+
+Biochemistry textbooks often represent this reaction as:
+
+                         ATP + H2O               ADP + Pi + H+
+
+In order to simplify free-energy calculations for biochemical reactions the standard
+free-energy change at pH 7.0, typically denoted ΔrG°′, is used. The equilibrium
+constant at pH 7.0 is denoted K′. For the ATP hydrolysis reaction the relation
+between ΔrG′ and the concentration of species present will therefore be:
+
+                                                   ⎛ [ADP][Pi ] ⎞
+                          Δ r G' = Δ r G °' + RT ln⎜            ⎟
+                                                   ⎝ [ATP] ⎠
+
+At 37 °C the value of K′ for the hydrolysis of ATP to ADP is 138000.
+
+   a) A 10 mM solution of ATP is prepared in a solution buffered at pH 7.0 at 37 °C.
+      What are the concentrations of ATP, ADP and Pi at equilibrium?
+
+   b) What is the value of ΔrG°′ at 37 °C?
+
+One hypothesis for exhaustion after exercise is that an increase in the concentration
+of ADP relative to ATP could occur, leading to an increase in the value of ΔrG′ for
+ATP hydrolysis below that required for normal cellular metabolism.
+
+The in vivo concentration of ATP and Pi can be measured using 31P NMR.
+Unfortunately the concentration of ADP is too low to be measured using 31P NMR.
+Instead the concentration of ADP has to be determined indirectly from the 31P NMR
+measured concentration of phosphocreatine and the value of K’ for the enzyme
+creatine kinase. Creatine kinase catalyses the reaction:
+
+                creatine + ATP             ADP + phosphocreatine + H+
+
+To a good approximation this reaction is at equilibrium in the cell with a K′ value of
+0.006. It is also known that ([creatine] + [phosphocreatine]) is maintained at
+
+                                            39

@@ -1,0 +1,52 @@
+31st International Chemistry Olympiad Preparatory Problems
+
+
+        (i)    Provide reasonable structures for cis-2-aminocyclohexane-1-carboxylic acid
+               and 2-aminobenzoic acid at acidic, neutral and basic pH.
+        (ii)   If isoelectric point is defined as a pH at which the molecule have zero net
+               charge, calculate the approximate isoelectric point of cis-2-
+               aminocyclohexane-1-carboxylic acid.
+
+Problem 11
+a)      Absorption data for benzene and some derivatives is shown in the table.
+
+    Compound     Solvent     λmax      εmax      λmax       εmax     λmax         εmax
+                             (nm)                (nm)                (nm)
+benzene       hexane          184     68000       204      8800       254          250
+              water           180     55000       203.5    7000       254          205
+phenol        water                               211      6200       270         1450
+phenolate ion aq NaOH                             236      9400       287         2600
+aniline       water                               230      8600       280         1400
+              methanol                            230      7000       280         1300
+anilinium ion Aq acid                             203      7500       254          160
+
+Compare and explain the differences in the absorption of each of the following pairs.
+     (i)     benzene and phenol
+     (ii)    phenol and phenolate ion
+     (iii) aniline and anilinium ion
+
+b)    Hydrolysis of compound (I), C13H11N, yielded two compounds (II), C7H6O, and (III)
+C7H6N. These three compounds showed the ir absorptions as follow.
+      Compound (I), C13H11N: 3060, 2870, 1627, 1593, 1579, 1487, 1452, 759 and
+                                  692 cm-1.
+      Compound (II), C7H6O : 2810, 2750, 1700, 1600, 1500, 1480 and 750 cm-1.
+      Compound (III), C7H6N: 3480, 3430, 3052, 3030, 1620, 1600, 1500, 1460, 1280,
+                                  760 and 700 cm-1.
+      Propose the structures of compound (I)-(III).
+
+c)    Careful hydrolysis of compound (IV), C8H7NO, gives compound (V), C8H9NO2.
+Determine the structures of compounds (IV) and (V) from the following ir spectral data.
+      Compound (IV), C8H7NO: 3020, 3000, 2900, 2210, 1600, 1500, 1470, 1450, 1384,
+                                  1280, 1020 and 820 cm-1.
+      Compound (V), C8H9NO2: 3400, 3330, 3000, 2900, 1650, 1600, 1550, 1500, 1470,
+                                  1450, 1380, 1250, 1010 and 820 cm-1.
+
+d)      How would you expect the proton signals (chemical shift, multiplicity) in NMR
+spectra of isomers of alcohol C3H5OH.
+
+e)      Compound (VI) reacts with 2,4-dinitrophenylhydrazine giving a solid which has the
+        following NMR spectrum. Identify the product and structure of compound (VI).
+
+
+
+8                                                             Bangkok, Thailand, July 1999

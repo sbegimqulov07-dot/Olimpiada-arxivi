@@ -1,0 +1,52 @@
+IChO-2015
+
+
+5.      Why are the ice-cooled water and concentrated hydrochloric acid added to the mixture once
+the reaction is complete?
+
+
+6.      Why aluminum chloride is taken in the two-fold excess?
+
+
+
+
+Problem 31. Synthesis of 4-(4-methylphenyl)-4-hydroxybutanoic acid
+
+
+The intermediate oxidation state of carbon in carbonyl compounds specifies its ability to take part in
+oxidation-reduction reactions. Depending on the selected reaction conditions the reduction of a
+carbonyl group can lead either to alcohols (primary in the case of aldehydes and secondary in the
+case of ketones) or saturated hydrocarbons. The latter are typically formed as a result of
+hydrogenation at elevated temperature and high pressure, still can also be obtained under relatively
+mild conditions (e.g. via Clemmensen or Wolff-Kischner reactions).
+
+
+Reduction of carbonyl compounds to alcohols can be successfully carried out by catalytic
+hydrogenation. Still, the preference is nowadays given to other chemical processes due to the
+simplicity of experimental procedures and accessibility of reagents. Hydride complexes of
+aluminum (or boron) and alkaline metals are indispensable in organic synthesis due to their high
+reducing ability in a wide range of temperatures and the possibility of choosing appropriate
+complexes applicable in solvents with different polarity. In this task you will get acquainted with
+one of such reagents, sodium borohydride.
+
+
+              O                                                                  OH
+                                                               O
+                            O 1) NaOH                              1) NaOH                     O
+                                                           O
+                              2) NaBH4                              2) HCl
+                      OH                                                                  OH
+H3C                                      H3C                           H3C
+
+
+
+Chemicals and reagents
+     β-(4-methylbenzoyl)-propionic acid, 4 g
+     Sodium borohydride, 0.8 g
+     Sodium hydroxide, 2.5 M aqueous solution, 24 mL
+     Hydrochloric acid, 6 М aqueous solution, 20 mL
+     Distilled water, 100 mL
+
+         Substance                             Name                State         GHS Hazard
+
+                                                      58

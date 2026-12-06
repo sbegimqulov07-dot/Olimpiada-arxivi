@@ -1,0 +1,40 @@
+Problem 32. DETERMINATION OF THE ACIDITY CONSTANT OF BROMOCRESOL
+BLUE (3′,3′′,5′,5′′-TETRABROMO-M-CRESOLSULFONEPHTHALEIN, BCB)
+
+
+Bromocresol blue (BCB)
+
+
+
+
+is an organic dye, an acid-base indicator, a weak diprotic acid (H2A). In aqueous solutions
+in the pH range of 3-6 BCB changes its color from yellow to blue due to dissociation of the
+second proton:
+                             HA– (yellow)  A2– (blue) + H+
+On the base of the absorbance of BCB solution measured as a function of the pH one can
+calculate the second acidity constant of BCB, pKa2.
+
+
+Reagents and solutions required
+
+
+Bromocresol blue, 0.25% solution in 50% aqueous ethanol (R11, S2, S7, S16).
+Mixture of acids for preparation of buffer solutions: an aqueous solution containing H3PO4
+(R34, S1/2, S26, S45), CH3COOH (R10, R35, S1/2, S23, S26, S45) and H3BO3 (S22, S26,
+S36/37, S38, S45), 0.04 M each.
+NaOH (R35, S1/2, S26, S37/39, S45), 0.2 M and 2 M solutions.
+HCl (R34, R37, S26, S36, S45), 2 M solution.
+
+
+1. Choice of the wavelength for the Ka2 determination
+
+
+1.1. Into each of two 50.0 mL volumetric flasks place 1.00 mL of the BCB solution and
+10.00 mL of the mixture of acids (see reagent list). Then add 1.00 mL of 0.2 M NaOH into
+the first and 6.00 mL of 2 M NaOH into the second flask. Dilute the solutions to the mark
+with water and mix.
+
+
+1.2. Measure the pH of the solutions prepared. The first one must have the pH in the range
+of 2-3, the second – within 7-8. Under such conditions all BCB is in the form of either HA–
+                                            73

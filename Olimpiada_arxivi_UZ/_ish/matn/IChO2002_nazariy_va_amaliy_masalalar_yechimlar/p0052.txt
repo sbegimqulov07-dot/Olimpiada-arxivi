@@ -1,0 +1,36 @@
+Name:                                                                   Student Code:
+
+II-3-4 Another type of aramid can be produced from 4-aminobenzoic acid (4-aminobenzene-
+carboxylic acid) by heating.
+        (a) Give the structure of this aramid (n = 4)
+
+
+                                         O
+                 N                                              O
+             H                           N                                           O
+                                     H                          N                             O
+                                                            H                        N
+                                                                                 H
+                 10
+
+        (b) Calculate the average chain length at equilibrium (reaction is carried out in a closed
+            vessel). The equilibrium constant K = 576.
+
+        Answer: Pn = 25
+
+        Calculation:
+         K = 576
+                     [Am] [H2O]               p U0 × p U0                 p2
+         K=                              =                          =            = 576   p = 0.96
+                      [C] x [A]               (1-p)2 U02                (1-p)2
+
+                  1                   1
+         Pn =             =                  = 25
+                 1-p              1 - 0.96
+
+                 K correct 10 points, Pn correct 5 points
+
+
+
+
+Unofficial Version - Answers and grading                                                            15

@@ -1,0 +1,50 @@
+Name:                                                        Student Code:
+
+For a polymerisation of equimolar amounts of two monomers the average chain length is Pn , the
+degree of conversion is p, which equals the fraction of functional groups that have reacted, the total
+number of chains is Nt and the total initial number of monomers is U0.
+
+Assuming that the polymerization equilibrium can fully be described by:
+
+          C + A                    Am + H2O
+
+Where C stands for any –CO2 group, A stands for any –NH2 group and Am stands for any amide
+group.
+
+II-3-2 Calculate the degree of conversion needed to obtain an average chain length of 500.
+
+Answer:
+
+Calculation:
+
+
+
+
+II-3-3 For the synthesis of PPTA the following possibilities are considered. Which of the following
+       reactions will work? Mark the correct answer(s).
+                                                                                25 °C
+                   HO2C              CO2H     +    H2N               NH2                     PPTA
+                                                                             diethyl ether
+
+
+                     O                 O
+                                                                                 base
+                                              +    H2N               NH2                     PPTA
+                                                                                 polar
+                    Cl                  Cl                                      solvent
+
+                    O                  O
+                                                                              (120 °C)
+                                              +    H2N               NH2                     PPTA
+                                                                                 polar
+                   MeO                 OMe                                      solvent
+
+                    O                  O                                       30 °C
+                                                                                             PPTA
+                                              +    H2N               NH2        polar
+               Me3CO                   OCMe3                                   solvent
+
+
+
+
+Official Version                                                                                    14

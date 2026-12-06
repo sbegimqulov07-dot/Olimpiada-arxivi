@@ -1,0 +1,39 @@
+Task 4. Hinokitine: synthesis of a deep-red-colored natural product
+
+Non-benzenoid aromatic compounds based on seven-membered ring systems have been widely
+investigated for many years both with respect to fundamental and applied chemistry. One such
+compound, 4-isopropyltropolone, is known as ‘hinokitiol’, as it had originally been isolated from an
+essential oil of the Chamaecyparis obtuse var. formosana (Taiwan Hinoki) tree. Hinokitiol is used in
+e.g. cosmetics, sunscreens, and oral care products. Recently, it has also been reported that hinokitiol
+can restore iron transport into, within, and/or out of cells, and thus may have potential in treating some
+genetic diseases.
+
+                                                   O
+                                                          OH
+
+
+
+
+                                                  Hinokitiol
+
+The iron complex of hinokitiol, which is known as ‘hinokitine’, is found in the heartwood of Taiwan
+Hinoki, Thuja dolabrata, and Thujopsis dolabrata. In this task, you will synthesize hinokitine starting
+from hinokitiol and iron(III) nitrate nonahydrate.
+
+
+
+
+Chemicals
+ Substance           Name                State         GHS Codes
+ C10H12O2            Hinokitiol          Solid         H302, H361
+ Fe(NO3)3·9H2O       Iron(III) nitrate   Solid         H272, H315, H319, H402, H412
+                     nonahydrate
+ C2H5OH              Ethanol             Liquid        H225, H320
+ CH3COOC2H5          Ethyl acetate       Liquid        H225, H320, H332, H335, H336
+ SiO2                Silica gel          Solid         H351, H402
+                     Sea sand            Solid
+
+
+
+
+                                                    120

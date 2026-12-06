@@ -1,0 +1,51 @@
+                              THE FIFTEENTH INTERNATIONALCHEMISTRY OLYMPIAD
+                                           Timisoara 1983, Romania
+
+
+
+
+5. If the levorotatory isomer is also used in reaction b, what optical rotation will be exhibited
+     by 3-methyl-3-hexanol formed in the hydrolysis reaction?
+6. Why is the rate of reaction c much faster than that of reaction b when both reactions are
+     of the same type and occur under the same temperature and concentration conditions?
+
+
+
+
+SOLUTION
+1.    For reaction a the reaction order is estimated as follows:
+      •     assuming the first-order reaction:
+                  1    a
+            k =     ln
+                  t a-x
+             t (°C)                 10        20      30      45       60        80        100
+                      2
+             k . 10             1.625         1.505   1.436   1.288   1.189     1.084     1.022
+            k is not constant, hence the reaction is not of the first-order.
+      •     for the second-order reaction (with reactant concentrations equal at time zero):
+                  1 a    1
+            k =         − 
+                  t  a-x a
+
+             t (°C)                 10        20      30      45       60        80        100
+             k                  0.176         0.176   0.179   0.175   0.173     0.173     0.178
+
+
+             As k has almost a constant value the condition for a second-order reaction is
+             fulfilled.
+      The half-life of reaction b is independent on the initial concentrations, i. e. it is a first-
+      order reaction:
+            1    a   1     a      1
+      k =     ln   =    ln     =      ln 2
+            t a - x t1/2 a - a   t1/2
+                             2
+      Reaction c has the same mechanism as reaction b. Therefore, it will also be a first-
+      order reaction.
+2.    The rate constant of reaction a is an average of the above calculated values.
+                          3    -1        -1
+      k = 0.176 dm mol min
+3.    In order to determine the activation energy, the rate constant, k', at 35 °C is to be
+      calculated.
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                      277
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,44 @@
+          46th International Chemistry Olympiad                      Preparatory Problem
+               Hanoi, Vietnam – 2014                                 Solutions
+       ( P + 0.056) 2 0.028
+                            = 0.047524
+           ( P − 0.056) 2
+
+      ( P + 0.056) 2
+→                    = 1.6973
+      ( P − 0.056) 2
+
+      ( P + 0.056)
+→                  = 1.303         → P + 0.056 = 1.303P - 0.073
+      ( P − 0.056)
+
+→ 0.303P = 0.12896                 → P = 0.425 atm
+      Equilibrium constant for (3)           2 FeSO4 (s)          Fe2O3 (s) + SO3 (g) + SO2 (g)
+      Kp3 = PSO3PSO2 = (P-a)(P+a) = (0.425 - 0.056)(0.425 + 0.056) = 0.177
+
+
+5. Calculate the percent of FeSO4 decomposed?
+Mole number of SO3 = SO2 comes from the decomposition of FeSO4:
+PV = nRT, n = PV/PT = (0.425)1 /(0.082×924.33) = 5.6×10-3 moles
+Molar number of FeSO4 decomposed = 2nSO3 = 0.0112 mol
+Mass of FeSO4 decomposed = 0.0112 ×151.91 = 1.70 grams
+Percent of FeSO4 decomposed = 1.70/15.19 = 11.21 %.
+
+
+
+
+Problem 6. Radiochemistry
+
+
+1.
+                 204              206                      207                 208
+                       Pb               Pb                   Pb                      Pb
+                       x
+
+
+2. Assume that the mineral initially contained n1,0 moles of 238U, n2,0 moles of
+206
+     Pb, and n3 moles of 204Pb; and at present, it contains n1 moles of 238U, n2 moles
+
+
+Chemistry: The flavor of life                                                               106

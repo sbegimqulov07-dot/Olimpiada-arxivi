@@ -1,0 +1,46 @@
+The lattice enthalpy of an ionic crystal can be calculated theoretically (ΔHLcalc) from the sum of the
+Coulomb energies between the constituent ions as point charges. The Coulomb energy E between ions
+is expressed by the following equation:
+
+                                      1 𝑍4 𝑍/ 𝑒 /
+                                  𝐸=                             (2)
+                                     4𝜋𝜀( 𝑟
+
+where ε0 is the permittivity of the vacuum, e the elementary charge, Z1 and Z2 the charge numbers of
+the ions, and r the distance between the ions. E is attractive (i.e., negative) between an anion and a
+cation, while E is repulsive (i.e., positive) between two anions or two cations.
+Ca2+ is surrounded by six O2– in an octahedral arrangement (Figure 4).
+
+
+
+
+          Figure 4. A unit cell of a rock salt structure to calculate the Madelung constant.
+
+For a distance d between Ca2+ and O2– in the rock salt structure depicted in Figure 4, the Coulomb
+energy (E1) between a Ca2+ and six O2– is formulated as follows:
+
+
+                                                           (3)
+
+
+In the structure depicted in Figure 4, twelve Ca2+ are located at a distance of √2d from a given Ca2+.
+The Coulomb energy (E2) between the Ca2+ and the twelve surrounding Ca2+ is formulated as follows:
+
+
+                                                           (4)
+
+
+Similarly, for any given Ca2+, there are 8 O2–, 6 Ca2+, 24 O2–, and 24 Ca2+ at distances of √3d, √4d,
+√5d, and √6d, respectively. The overall Coulomb energy Eall, obtained by the summation of En
+converges to the following equation:
+
+                                        𝑁< 𝑍 3 𝑍 . 𝑒 /
+                                 𝐸Udd =                𝑀          (5)
+                                          4𝜋𝜀( 𝑑
+
+where Z+ and Z– are the charge numbers of the cation and anion, respectively; NA is Avogadro’s
+constant, and M is the Madelung constant, which is 1.748 for the rock salt structure. The theoretical
+lattice enthalpy ΔHLcalc is calculated using the Born–Mayer equation below, which takes into account
+the electron–electron and nucleus–nucleus repulsion of nearby ions:
+
+                                                   61

@@ -1,0 +1,58 @@
+                          THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Veszprém 1975, Hungary
+
+
+
+
+PROBLEM 4
+      The pH value of a solution containing 3 % by mass of formic acid (ρ = 1.0049 g cm )
+                                                                                       -3
+
+
+is equal to 1.97.
+Problem:
+1. How many times should the solution be diluted to attain a tenfold increase in the value
+     of ionisation degree?
+     Relative atomic masses: Ar(H) = 1.01; Ar(C) = 12.01;         Ar(O) = 16.
+
+
+
+
+SOLUTION
+               1004.9 g × 0.03
+           n    45.03 g mol-1
+1.    c1 = 1 =          3
+                               = 6.55 ×10-1 mol dm-3
+           V       1 dm
+      pH = 1.97; [H ] = 1.0715 × 10
+                      +                -2            -3
+                                            mol dm
+             [H+ ]
+      α1 =         = 0.01636                (1.636 %)
+              c1
+
+
+      Calculation of c2 after dilution (two alternative solutions):
+
+
+a)    α1 – before dilution;        α2 – after dilution
+
+
+             α1 c1
+      Ka =                                                       (1)
+             1 − c1
+
+             α 22 c2   (10 α1 )2 c2
+      Ka =           =                                           (2)
+             1 − α2     1 − 10 α1
+      From equations (1) and (2):
+      c1   100 (1 − α1 )
+         =               = 117.6
+      c2    1 − 10 α1
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,            85
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

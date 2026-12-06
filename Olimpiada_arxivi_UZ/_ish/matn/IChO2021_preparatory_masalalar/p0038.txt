@@ -1,0 +1,43 @@
+Problem 8. Quantum chemistry of aromatic molecules
+
+The behavior of π-electrons is of paramount importance for understanding the reactivity and
+photophysical properties of aromatic compounds. In the electronic theory of organic chemistry, the
+electronic structure is considered to be a superposition of several ‘resonating’ electronic states.
+
+1.   Following the example below, draw all possible resonance structures for the compounds listed
+     below. It should be noted that the positions of the atoms (nuclei) must remain unchanged. As only
+     the skeletons of the structures are shown, add bonds as appropriate according to the chemical
+     formulae. Do not include resonance structures with separated charges or unpaired electrons.
+
+
+
+
+                      (a)                                (b)
+
+
+
+
+                                 C10H8                               C14H10
+
+
+
+                      (c)                                (d)
+
+
+
+
+                                 C14H10                               C8H6
+
+
+2.   In real benzene, all carbon–carbon bonds have the same bond length (1.399 Å), which means that
+     the two cyclohexatriene resonance structures are extremes, and their superposition represents the
+     real molecule. With this in mind, we will consider the bond lengths R1, R2, and R3 in anthracene.
+     Assuming that RS is the typical length of a carbon–carbon single bond (1.53 Å) and RD that of a
+     typical C=C double bond (1.34 Å), arrange RS, RD, R1, R2, and R3 in order of length.
+
+                                               R1          R2   R3
+
+
+
+
+                                                    35

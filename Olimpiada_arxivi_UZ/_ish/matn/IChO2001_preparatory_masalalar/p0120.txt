@@ -1,0 +1,44 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+21.      Amino acids and enzymes
+
+a.       The protonated amino group has an electron withdrawing effect. This
+         enhances the release of proton from the neighboring –COOH, by stabilizing
+         the conjugate base –COO-. This effect is greater when the –COO- is
+         physically closer to −NH3+. As −NH3+ group is present on the α-carbon, the
+         effect is greater on α-COOH than on the γ-COOH. So the pKa value of α-
+         COOH is lower than that of γ-COOH.
+
+b.       The ratio of ionized to unionized γ-COOH group is obtained by using
+         Henderson-Hasselbalch equation,
+
+                           [COO − ]
+         pH = pK a + log
+                           [COOH]
+
+
+         The pH = 6.3 and pKa of γ-COOH group is 4.3. Substituting these values in
+         the above equation we get,
+
+                           [COO − ]
+         6.3 = 4.3 + log
+                           [COOH]
+
+
+                           100
+         ∴ [COOH] =            = 0.99% at pH 6.3
+                           101
+c.       Glutamic acid has two pKa values lower than 7.0 and one pKa value higher
+         than 7.0. Thus, the isoelectric point (pI) for glutamic acid will lie between the
+         two acidic pKa values.
+
+         pI = (2.2 + 4.3)/ 2          = 3.25
+
+         At pH = 3.25, net charge on glutamic acid will be zero since this pH coincides
+         with pI of glutamic acid. Hence, glutamic acid will be stationary at pH 3.25.
+
+
+
+
+100100                                                              Mumbai, India, July 2001

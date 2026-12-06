@@ -1,0 +1,49 @@
+                                             33rd International Chemistry Olympiad ∗ Preparatory Problems
+the observed rate law is
+     d [H2 ]
+−                 = k [H2 ] [I2 ]
+       dt
+For a long time it was believed that the above reaction took place as it was written
+down; that is, it was a bimolecular elementary reaction. It is now considered that
+several mechanisms compete. Below a certain temperature, two alternative
+mechanisms have been proposed :
+
+     (1)         I2          =       2I               K : equilibrium constant
+                 I + I + H2          →
+                                      k1
+                                                   2HI
+     (2)         I2          =       (I2)d            K' : equilibrium constant
+                 (I2)d + H2          →
+                                      k1
+                                         2HI
+
+where (I2)d represents a dissociative state of I2. The first step in each mechanism is
+fast and the second slow.
+
+a.         Show that both mechanisms are consistent with the observed rate law.
+
+b.         The values of the rate constant k for the reaction at two different temperatures
+           are given in the table :
+
+                                              T(K)            k (L mol−1 s−1)
+                                             373.15            8.74 × 10−15
+                                             473.15            9.53 × 10−10
+
+
+
+           i.         Determine the activation energy Ea.
+           ii.        The bond dissociation energy of I2 is 151 kJ mol−1. Justify why the
+                      second step in each mechanism is rate determining.
+
+c.         The change in internal energy (∆U) for the reaction is − 8.2 kJ mol-1.
+           Determine the activation energy for the reverse reaction.
+
+d.         The activation energy for a reaction can even be negative. An example is the
+           gas phase recombination of iodine atoms in the presence of argon:
+
+                I + I + Ar       →     I2 + Ar ,
+
+
+
+ Mumbai, India, July
+                                                                                                      55

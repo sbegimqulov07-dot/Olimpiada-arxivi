@@ -1,0 +1,40 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+X-based units can be used as building blocks of 1D quantum magnet chains via the formation of
+stable radical centres:
+
+
+
+
+3.   Draw the structures of compounds F–I, based on the following information about compound
+     F:
+     • A peak with m/z 411.89 was registered as the main peak in the mass spectrum;
+     • Only 4 types of protons exist in F;
+     • Compound F has a twofold symmetry axis.
+
+The beauty of such systems is that for finite chains like these, the lowest spin excitation energy,
+ΔLEE, is inversely proportional to L:
+
+                                                     2𝜋 2 𝑆 2
+                                         ΔLEE ≤ 𝐽
+                                                       𝐿
+where J is an exchange coupling parameter between the nearest neighbours, S is a spin number,
+and L is the number of repeating units in the quantum chain. Therefore, for a considerably large L,
+we can design spin fluids with a very low excitation gap, which can be considered gapless.
+
+4.   Calculate the value of L for which the quantum chain H becomes gapless at room temperature
+     (T = 298 K), i.e. ΔLEE becomes comparable with the average thermal energy kBT. Use
+     J = 38 meV and S = 1.
+
+AFM can be used to study the transformation of individual molecules during complex
+transformations. AFM was performed for the products of the thermally induced isomerisation
+reaction of Q. It is known that compound S has a twofold symmetry axis, R and T contain only 5-
+and 6-membered fused rings.
+
+
+
+
+5.   Draw the structures of R–T.
+
+                                                59

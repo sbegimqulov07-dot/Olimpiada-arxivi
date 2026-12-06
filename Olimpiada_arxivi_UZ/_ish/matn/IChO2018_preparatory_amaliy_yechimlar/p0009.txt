@@ -1,0 +1,38 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+P3.10 In an acidic solution, thiosulfate undergoes an undesired side reaction (elemental sulfur
+      can be observed):
+                                   H+ + S2O32− → S0 + HSO3−
+       Thiosulfate must be added as last, when the concentration of H+ is decreased due to the
+       reaction with the mixture iodate/iodide
+P3.11 Calculation when weak acid (for example acetic acid) is determined – Procedure c.
+       There are two sources of iodine in the titration flask: the added I2 solution (n1(I2)) and I2
+       formed in reaction of H+ with the mixture iodate/iodide (n2(I2)).
+       Total amount of iodine in the titration flask:
+       n(I2) = n1(I2) + n2(I2)
+       The iodine reacts with the thiosulfate added by the pipette n1(S2O32−) and by the burette
+       n2(S2O32−).
+       n(S2O32−) = n1(S2O32−) + n2(S2O32−) = (V23 + V8) × c(S2O32−)
+       The corresponding amount of iodine: n(S2O32−) / n(I2) = 2/1
+       n(I2) = (1/2) × n(S2O32−) = (1/2) × (V23 + V8) × c(S2O32−)
+       Iodine originated from the reaction of the acid sample
+       n2(I2) = n(I2) − n1(I2) = 1/2 × (V23 + V8) × c1 − c(I2) × V33
+       The corresponding acid:
+       n(H+) / n2(I2) = 6/3 = 2
+       n(H+) = 2 × n2(I2)
+       c(HAc) = n(H+) / V13
+       Justification: Weak acid must be determined by back titration, when equilibrium is shifted
+       due to the iodine consumption by the reaction with added thiosulfate.
+
+III. Identification of an unknown hydroxy carboxylic acid in the sample
+P3.13 For example, when the acids are neutralized to 50%, the values of pH are 3.71 for tartaric
+      acid, 3.86 for lactic acid, 4.28 for malic acid, and 4.78 for citric acid.
+       Other points of titration curves can be used for this purpose from the region of partially
+       neutralized acid with NaOH solution.
+
+
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                       www.50icho.eu        8

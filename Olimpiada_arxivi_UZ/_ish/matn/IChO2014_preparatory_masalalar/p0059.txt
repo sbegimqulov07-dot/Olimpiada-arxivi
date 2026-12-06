@@ -1,0 +1,35 @@
+        46th International Chemistry Olympiad             Preparatory Problems
+             Hanoi, Vietnam - 2014
+
+Problem 28. NMR Spectra
+
+1. At room temperature, the NMR spectrum of cyclohexane shows only a single
+resonance signal. As the temperature of the sample is lowered, the sharp single
+signal broadens until at -61.0 °C it begins to split into two broaden signals. As the
+temperature is lowered further to -90 °C, each of the two signals begins to give a
+splitting pattern of its own. Explain the origin of these two families of signals.
+
+
+
+
+    H               H
+        H
+H               H       H
+
+    H       H               H
+                    H
+        H               H
+
+
+
+
+2. In cis-1-bromo-4-tert-butylcyclohexane, the proton on carbon-1 is found to give
+resonance at 4.33 ppm. In the trans isomer, the resonance of the C1 hydrogen is at
+3.63 ppm. Why do these compounds have different chemical shift values for the
+C1 hydrogen? Justify why this difference cannot be observed in the 4-
+bromomethylcyclohexanes except at very low temperatures.
+
+
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                           59

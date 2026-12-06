@@ -1,0 +1,51 @@
+31st International Chemistry Olympiad Preparatory Problems
+
+
+Problem 2
+a)      Acetone (denoted as A) and chloroform (denoted as C) are miscible at all
+proportions. The partial pressure of acetone and chloroform have been measured at 35oC
+for the following solutions:
+        Xc             0.00 0.20 0.40 0.60 0.80 1.00
+       Pc (torr)      0.00 35        82     142 219 293
+       PA (torr)      347 270 185 102 37                   0.00
+       where Xc is the mole fraction of chloroform in the solution.
+
+       (i)     Show that the solutions are non-ideal solutions.
+       (ii)    The deviation from ideal behavior can be expressed as being positive or
+               negative deviation. Which deviation do the solutions exhibit?
+
+       (iii)   Non-ideal behaviour can be expressed quantitively in terms of activity of
+each
+               component in the solution. Activity (a) may be found from the following
+               equation (taking chloroform as an example):
+               a c = Pc /Pcο , where a c is the activity of chloroform and Pcο is the vapour
+               pressure of pure chloroform.
+
+               Calculate the acitivity of chloroform and acetone for each solution.
+
+b)
+       (i)     Find the value of Kf (the freezing-point depression or cryoscopic constant)
+               for the solvent, p-dichlorobenzene, from the following data:
+
+                                      Molar Mass       Melting Point (K)       ∆H ofus (kJ mol-1)
+
+               p-dichlorobenzene       147.01             326.28                  17.88
+
+       (ii)    A solution contains 1.50 g of nonvolatile solute in 30.0 g p-dichlorobenzene
+               and its freezing point is 323.78 K. Calculate the molar mass of the solute.
+       (iii)   Calculate the solubility for the ideal solution of of p-dichlorobenzene at
+               298.15 K.
+
+Problem 3
+a)     The natural decay chain 238   92 U    > 20682 Pb consists of several alpha and beta
+decays in a series of consecutive steps.
+       (i)     The first two steps involve 234   90Th (t1/2 = 24.10 days) and
+                                                                                234
+                                                                                 91 Pa (t1/2 =
+               6.66 hours). Write nuclear equations for the first two steps in the decay
+               of 238 U and find the total kinetic energy in MeV carried off by the decay
+               products. The atomic masses are : 238 U = 238.05079 u, 234 Th =
+
+
+
+2                                                                  Bangkok, Thailand, July 1999

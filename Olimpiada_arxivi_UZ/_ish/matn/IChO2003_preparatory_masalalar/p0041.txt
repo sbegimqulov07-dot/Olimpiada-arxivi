@@ -1,0 +1,52 @@
+shaded in the figure.
+Let a be the length of the cubic unit cell edge. Then, from previous data for α-Fe: a =
+      !                                                         a
+2.87 A , so the distance between adjacent (200) planes is: d =    = 1.44 Å Therefore,
+                                                                2
+from Bragg's law: λ = 2d sinθ = 2×1.44×sin(32.6o) ⇒ λ ≈ 1.55 Å
+This value corresponds to the Kα1 transition of iron.
+Problem 9: Cyclodextrine
+a) V = a x c . b = a b c sin(β) = 7474 Å3, Vm= 7474 Å3 /4 = 1868 Å3
+b) FW = 1535.4 g mol-1, ρ = FW 4/(V NA), hence ρ = 1.3646 g cm-3
+Problem 10: Infrared spectroscopy
+1. The number of vibrational modes is given by 3N-6 for non-linear and 3N-5 for
+linear molecules, where N is the number of atoms in the molecule. Hence
+CO: 1, H2O: 3, C6H6: 30, C60: 174
+2. The fact that the molecules have a vibrational infra red absorption implies that the
+molecules have a permanent dipole moment, hence these diatomic molecules must be
+heteronuclear.
+For a simple harmonic oscillator-type diatomic molecule, the eigen frequency is given
+                       1 k
+by the equation ν =          , where k is the force constant and μ the reduced mass of
+                      2π µ
+the molecule. In the absence of any further information, nothing can be said about the
+reduce masses or the force constants (though bond strength is not related to k, but
+more likely to bond dissociation energy). The eigen frequency is equal to the
+frequency of the absorbed photons because the vibrational energy is given by Ev =
+(v+½) h ν and the energy for the resonance transition is ΔE = Ev=1 – Ev=0 = h ν.
+Problem 11: Radioactivity and chemical reactivity
+1.   γ-rays are a form of high energy electromagnetic radiation.
+2.   There are no stable (non-radioactive) isotopes beyond Bi.
+3.   There are numerous light isotopes that are radioactive.
+4.   Xe compounds such as XeF2 are commercially available.
+5.   Cs is the element with the lowest ionization potential (3.89 eV).
+Problem 12: Carbon dating
+a) Let N0 be the 14C/12C ratio in living systems and N the same ratio found in a
+   sample coming from a system that died t years ago. Then, the following relation
+   between them is true: N = N 0 e − λt , where λ (= ln 2 / t½) the disintegration constant
+   for 14C. The above equation becomes
+                 N
+           − ln
+                N0      t     N                 ln 0.25
+        t=         = − ½ ln        = −5700 y            = 11400 y
+               λ       ln 2 N 0                   ln 2
+b) The β decay scheme is based on the nuclear reaction n → p + β + ν e , where p is a
+   proton and ν e an electron antineutrino. In the case of 14C we have
+                                 14
+                                   C → 14N + β- + ν
+   hence C becomes a (common) 14N atom.
+c) If an organic molecule contains 14C, the consequence of its disintegration can be
+   grave for the structure of the molecule, causing great damage to the molecule in
+
+
+                                            47

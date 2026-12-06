@@ -1,0 +1,48 @@
+                                                                             Q5-1
+Preparatory Problems (Practical)
+
+
+
+                                                                                        English (Official)
+
+Synthesis of Lidocaine
+Chemicals:
+
+
+   Chemical                 State & Properties       Comment               GHS Statements
+   Diethylamine             Liquid, b.p. 55.5 °C,    Flammable,   corro-   H225, H302+H332, H311,
+                            𝜌    0.706     g/mL,     sive                  H314,   H335;    P210,
+                            MW 73.14 g/mol                                 P280,       P301+P312,
+                                                                           P303+P361+P353,
+                                                                           P304+P340+P310,
+                                                                           P305+P351+P338
+   Ethanol (EtOH)           Liquid, b.p. 78.2 °C,    Flammable             H225, H319; P210, P233,
+                            MW 46.07 g/mol                                 P240, P241, P242, P305,
+                                                                           P351+P338
+   Ethyl acetate (EtOAc)    Liquid, b.p. 77.1 °C,    Flammable             H225,   H319,   H336;
+                            MW 88.11 g/mol                                 P210,   P233,   P240,
+                                                                           P305+P351+P338,
+                                                                           P403+P235
+   Hexane                   Liquid, b.p. 68.73 °C,   Flammable             H225, H304, H315, H336,
+                            MW 86.18 g/mol                                 H361f, H373, H411; P201,
+                                                                           P210, P273, P301+P310,
+                                                                           P303+P361+P353, P331
+   Hydrochloric      acid   Liquid                   Corrosive             H290, H314, H335, P260,
+   (HCl, 3 M in H2 O)                                                      P280, P303+P361+P353,
+                                                                           P305+P351+P338
+   N-(2,6-                  Solid,                                         H315,   H319,   H335;
+   Dimethylphenyl)-         MW 197.66 g/mol                                P261,   P264,   P271,
+   chloroacetamide                                                         P280,      P302+P352,
+                                                                           P305+P351+P338
+   Sodium     hydroxide     Solid,                   Corrosive             H290, H314; P234, P260,
+   (NaOH)                   MW 40.00 g/mol                                 P280, P303+P361+P355,
+                                                                           P304+P340+P310,
+                                                                           P305+P351+P338
+   Toluene (PhMe)           Liquid, b.p. 110.6 °C,   Flammable             H225, H304, H315, H336,
+                            MW 92.14 g/mol                                 H361d, H373, H412; P202,
+                                                                           P210, P273, P301+P310,
+                                                                           P303+P361+P353, P331
+   Water (de-ionized)       Liquid, b.p. 100 °C,                           Not a hazardous sub-
+                            MW 18.02 g/mol                                 stance or mixture accord-
+                                                                           ing to Regulation (EC) No.
+                                                                           1272/2008

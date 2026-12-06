@@ -1,0 +1,50 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY     Preparatory problems: THEORETICAL
+
+
+
+ Solution:
+
+
+24.1.
+                     𝐴260
+𝐶DNA =
+         13,200 mol dm−3 cm−1 1.0 𝑐𝑚
+
+24.2. 𝐶AO = [AO] + [AO − DNA]
+
+24.3. 𝐹 = 𝜑𝐴𝑂 [𝐴𝑂] + 𝜑𝐴𝑂−𝐷𝑁𝐴 [𝐴𝑂 − 𝐷𝑁𝐴]
+
+24.4.
+
+𝐹 = 𝜑𝐴𝑂 [𝐴𝑂] + 𝜑𝐴𝑂−𝐷𝑁𝐴 [𝐴𝑂 − 𝐷𝑁𝐴]
+
+𝐹 = 𝜑𝐴𝑂 (𝐶𝐴𝑂 − [𝐴𝑂 − 𝐷𝑁𝐴]) + 𝜑𝐴𝑂−𝐷𝑁𝐴 [𝐴𝑂 − 𝐷𝑁𝐴]
+
+𝐹 = 𝜑𝐴𝑂 𝐶𝐴𝑂 − 𝜑𝐴𝑂 [𝐴𝑂 − 𝐷𝑁𝐴] + 𝜑𝐴𝑂−𝐷𝑁𝐴 [𝐴𝑂 − 𝐷𝑁𝐴]
+
+𝐹 − 𝜑𝐴𝑂 𝐶𝐴𝑂 = [𝐴𝑂 − 𝐷𝑁𝐴](𝜑𝐴𝑂−𝐷𝑁𝐴 − 𝜑𝐴𝑂 )
+
+𝛥𝐹 = [𝐴𝑂 − 𝐷𝑁𝐴] 𝛥𝜑
+
+24.5.
+
+1 (𝐶AO – [AO − DNA])[DNA]
+  =
+K        [AO − DNA]
+
+    𝐶AO            1
+           = 1+
+[𝐴𝑂 − 𝐷𝑁𝐴]      𝐾[𝐷𝑁𝐴]
+
+                 ΔF
+[AO − DNA] =
+                 Δφ
+
+𝐶AO    1   1   1
+    =    +
+ΔF    𝛥φ 𝛥φ𝐾 [𝐷𝑁𝐴]
+
+24.6. A plot of CAO/F vs. 1/[DNA] is a straight line whose slope and intercept are equal to
+1/φK and 1/φ, respectively. Therefore, K is obtained as the intercept/slope ratio, whereas φ
+is the intercept reciprocal.
+                                                                                           157

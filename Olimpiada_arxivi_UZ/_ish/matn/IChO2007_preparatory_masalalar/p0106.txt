@@ -1,0 +1,51 @@
+The apostrophe ‘ denotes the partial pressures at the non-equilibrium state. The sign of
+DG (positive or negative) determines the direction in which the equilibrium shifts after per-
+turbation.
+
+
+3., 4. Let us determine the sign of DG in all the considered cases. From equations (2) and
+(3), we get:
+               DG       p '(NH 3 )       p '(H 2 )      p '(N 2 )
+                  = 2ln            - 3ln           - ln                              (4)
+               RT       p(NH3 )          p (H 2 )       p(N 2 )
+
+
+Reactants and product are ideal gases, so we can use the Dalton law. Molar fractions x
+can be calculated from the partial pressures:
+               p (NH 3 ) = xNH3 P, p(H 2 ) = xH2 P, p(N 2 ) = xN2 P
+                                                                                     (5)
+               xNH3 + xH2 + xN2 = 1
+P is the total pressure in the system. Taking into account (5), equation (4) can be written in
+a form:
+
+               DG
+                         '
+                        xNH         xH' 2      xN' 2       P'
+                  = 2ln     3
+                              - 3ln       - ln       - 2ln                           (6)
+               RT       xNH3        xH 2       xN2         P
+
+
+In the case (a), only the last term in the right hand side of the equation (6) is non-zero.
+Since the total pressure is increased P¢ > P, the right side of equation (6) is negative, DG <
+0. The increase of the total pressure will push the reaction towards formation of additional
+amounts of ammonia. The reaction will proceed predominantly in the forward direction (a
+product-favored reaction).
+
+
+In the case (b), only the last term on the right side of (6) is equal to zero. Molar fraction of
+ammonia increases, whereas molar fractions of hydrogen and nitrogen decrease:
+                                   '
+                                  xNH               xH' 2             xN' 2
+                             ln       3
+                                          > 0, ln           < 0, ln           < 0.
+                                  xNH3              xH 2              xN 2
+
+
+The right side of (6) is positive and DG > 0. In the case b), the reaction will proceed pre-
+dominantly in the reverse direction towards formation of additional amounts of reactants.
+
+
+
+
+                                                    106

@@ -1,0 +1,40 @@
+            46th International Chemistry Olympiad              Preparatory Problem
+                 Hanoi, Vietnam – 2014                         Solutions
+                     2(1.82 Å) + 2r = 5.14 Å → r = 0.75 Å (radius of Li+)
+5.2 Based on the experimental and theoretical data for the radii of Li+ and Cl- ions,
+it is realized that:
+♦ Both calculated radii of lithium and chloride ions are close to the
+experimental values.
+
+
+♦ Only the calculated radius of lithium ion is close to the experimental value.
+
+
+♦ Only the calculated radius of chloride ion is close to the experimental value.   ×
+
+
+Problem 3. A frog in a well
+1.
+     1.1 The general expression is given by:
+
+                     h2  N   N  h2
+                                2     2
+                                                              E5        LUMO
+      ∆ELUMO−HOMO =        +1 −   =      ( N+1)              ∆E
+                    8mL2  2   2   8mL2                E4        HOMO
+                                    h2
+                     ∆ELUMO−HOMO =      ( N+1)   (1)          E3
+                                   8mL2
+     1.2 From Planck’s quantum theory:                        E2
+                hc
+       ∆E =            (2) λ can be given by:                 E1
+                 λ
+       hc        h2                 8mc      L2
+            =        ( N + 1) → λ =     ×              ( 3)
+       λ        8mL2                 h    ( N + 1)
+2.
+2.1
+           For BD: L = (2×2 +1)0.140 nm = 5×0.140×10-9 m = 7×10-10 m = 7.0 Å
+           For HT: L = (2×3 +1)0.140 nm = 7×0.140×10-9 m = 9.8×10-10 m = 9.8 Å
+
+Chemistry: The flavor of life                                                      98

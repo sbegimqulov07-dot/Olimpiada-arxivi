@@ -1,0 +1,60 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+                                         3RT
+  This equation is solved for v: v =
+                                          M
+                               3RT
+                          v=
+                                M
+
+
+b) From the solution to problem a), v, and therefore, vs should be proportional to M –1/2.
+    Therefore, the speed of sound in Ne can be estimated as
+    vs(Ne) = 1007 × (20.18/4.003)–1/2 = 448 m·s–1
+    or, vs(Ne) = 319 × (20.18/39.95)–1/2 = 449 m·s–1
+           vs(Ne) = 448 [449] m·s–1
+
+
+Problem 3
+a) The areas of the hexagon and pentagon (S6 and S5) in the fullerenes are
+                                   ⎛ 180 − 360 / 6 ⎞
+    S6 = 0.14 × 0.14 / 2[nm] × tan ⎜               ⎟ / 2 = 0.0509[nm ]
+                                                                    2
+
+                                   ⎝       2       ⎠
+                                   ⎛ 180 − 360 / 5 ⎞
+    S5 = 0.14 × 0.14 / 2[nm] × tan ⎜               ⎟ / 2 = 0.0337[nm ]
+                                                                    2
+
+                                   ⎝       2       ⎠
+    respectively. Therefore, the total area of a fullerene with n carbon atoms is
+                                     ⎛n      ⎞
+     Stotal = 0.0337 ×12 + 0.0509 × ⎜ − 10 ⎟ = 0.0255n − 0.1046[nm 2 ] .
+                                     ⎝2      ⎠
+
+b) Since the total area of a perfect sphere is
+     S sphre = 4π r 2 ,
+    and this area is equal to the area of the fullerene, the radius of the fullerene would be
+         0.0255n − 0.1046
+    r=                    [nm] .
+                4π
+
+c) The weight of the fullerene with n carbon atoms is
+    m = 12.01/ N A n .
+    Since the volume of a sphere with radius r is
+             4
+    Vsphre = π r 3
+             3
+    which is also the volume of the fullerene, the density would be
+               12.01/ N A n                         12.0 π
+    d=                             =                                       × 10−23 [g ⋅ nm −3 ]
+          4 ⎛ 0.0255n − 0.1046 ⎞ 2 ⎛⎜ 0.0255 −        ⎞
+                                 3
+                                               0.1046
+            π⎜                                        ⎟ × 0.0255n − 0.1046
+                               ⎟     ⎝            n ⎠
+          3 ⎝       4π         ⎠
+
+Preparatory Problems                                                                              2
+Solutions

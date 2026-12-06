@@ -1,0 +1,50 @@
+       100-cm3, and (b) four 25-cm3 portions of chloroform, calculated the
+       percentage of S which is finally extracted in each case.
+3      What is the minimum number of extractions required for the removal of at
+       least 99% of substance X from 100 cm3 of an aqueous solution containing
+       0.500 g of X, if each extraction is carried out with 25.0 cm3 of hexane and the
+       distribution coefficient is 9.5?
+4      The weak organic acid HA with dissociation constant Ka (in water) is
+       distributed between an organic solvent and water. If the only extractable
+       species is the undissociated species HA with a distribution coefficient KD and
+       this is the only existing form of the acid in the organic phase, derive an
+       expression showing the dependence of the distribution ratio D on [H+] of the
+       aqueous phase and draw conclusions from the expression.
+5      Benzoic acid and phenol are weak monoprotic organic acids with dissociation
+       consntants 6.6×10−5 and 1×10−10, respectively. Only the undissociated form of
+       both compounds can be extracted from an aqueous solution with diethylether.
+       (a) Draw a plot showing how the ratio D/KD depends on pH for each
+       compound, and (b) based on these plots propose a method for the separation of
+       a mixture of these two compounds.
+6      8-Hydroxyquinoline, C9H6(OH)N (symbolized as: OxH), known also as
+       “oxine”, forms in acidic solutions the cation C9H6(OH)NH+ (OxH2+) and in
+       alkaline solutions the anion C9H6(O−)N (Ox−). If chloroform extracts only the
+       neutral molecule of oxine with a distribution coefficient KD = 720,
+       (a) derive an expression showing the dependence of the distribution ratio, D,
+           of 8-hydroxyquinoline on [H+] of the aqueous phase,
+       (b) draw a plot showing the dependence of D on pH of the aqueous phase, and
+       (c) calculate the pH at which D is maximized.
+       The consecutive dissociation constants of the cationic acid C9H6(OH)NH+ are:
+           K1 = 1×10−5, and K2 = 2×10−10 (see equilibrium reactions below).
+
+
+
+
+Problem 25: Mass Spectroscopy
+Μass spectrometry is based on the formation of a beam of ionic fragments by
+bombardment of test molecules usually with energetic electrons. The generated
+fragments are then separated by application of electrostatic or magnetic fields or by a
+combination of both. This separation depends on the mass-to-charge ratio (m/z) of
+each ionic fragment. In most cases fragments are singly charged (z=1), therefore the
+separation depends on the mass of each ion.
+The capability of a mass spectrometer to differentiate between masses is usually
+expressed in terms of its resolution, which is defined as R = m/∆m, where ∆m is the
+mass difference between two adjacent peaks that are just resolved and m is the
+nominal mass of the first peak. For example, in order to discriminate the ionic species
+C2H4+ and CH2N+, which have the same nominal mass (m = 28), but different exact
+masses (28.0313 and 28.0187, respectively), an instrument with a resolution of at least
+R = 28/(28.0313-28.0187) ≈ 2200 is required. Less expensive low resolution mass
+
+
+
+                                          17

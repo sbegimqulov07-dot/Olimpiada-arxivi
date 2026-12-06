@@ -1,0 +1,54 @@
+                                                                  Preparatory Problems
+
+7.     Once the measurements have been made, remove the electrode, discard the
+solution and clean the electrode as in step 1.
+
+8.     Make the measurements for the 0.15 mol dm–3 solution of DABCO, and then
+for the 0.20 and 0.25 mol dm–3 solutions.
+
+Data Analysis
+For each run determine kapp using the Guggenheim method – three minutes is about
+right for the fixed interval Δ. Then plot ln kapp against ln [DABCO] and hence
+determine the order with respect to DABCO.
+
+
+Substance                                            R phrases            S phrases
+
+
+                    0.15, 0.20 and 0.25 M
+DABCO                                            11-22-36/37/38             26-37
+                    solutions in ethanol
+
+
+                    0.6 M solution in
+benzyl bromide                                       36/37/38               26-39
+                    ethanol
+
+
+Supplementary information
+
+The key to this experiment is how to use the measured conductance of the reaction
+mixture to determine the first order rate constant, kapp. The first stage is simply to
+integrate the rate law; to do this we note that for each benzyl bromide molecule that
+reacts one bromide ion is generated so that at any time [Br–] = [RBr]init – [RBr], where
+[RBr]init is the initial concentration of benzyl bromide. Thus the rate equation can be
+written in terms of [Br–] by putting [RBr] = [RBr]init – [Br–]; integration is then
+straightforward:
+
+                           d[Br - ]
+                             dt
+                                           (                  )
+                                    = k app [RBr]init − [Br - ]
+
+                                    d[Br - ]
+                           ∫ [RBr]init − [Br - ] = ∫ kapp dt
+                             (                   )
+                    i.e.         (                   )
+                            − ln [RBr]init − [Br - ] = kappt + const.
+
+The constant can be found by saying that at time zero, [Br–] = 0, hence
+
+                                 − ln ([RBr]init ) = const.
+
+
+                                           P13

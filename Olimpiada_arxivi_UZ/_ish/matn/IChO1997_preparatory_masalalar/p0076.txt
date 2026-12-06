@@ -1,0 +1,46 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 18
+  a)   In the first step, the tert-butyl alcohol is converted to the corresponding carbocation. The
+          latter can lose a proton to yield 2-methylpropene or can abstract a hydride ion from the
+          isopropyl group of the starting material. This reaction is feasible because the new
+          carbocation generated is more stable that the tert-butylcarbocation since it is also tertiary
+          and furthermore is stabilized by resonance with the aromatic ring. The new carbocation
+          can react with the electron-rich 2-methylpropene to yield yet another carbocationic
+          intermediate which can perform an intramolecular electrophilic substitution on the
+          aromatic ring to give the final product.
+                                 H2SO 4                    CH 3        H
+                                                      -H +
+              (CH 3) 3C-OH                  (CH 3) 3C            C C
+                                                           CH3          H
+
+
+                       H
+                H3C        CH 3                             H3C          CH 3
+
+
+                                  (CH 3) 3C                                     + (CH 3) 3CH
+
+
+                       CH 3                                        CH 3
+                 H3C       CH3
+                                                                     H3C             CH3   CH3
+                                   CH3           H                                CH 2 C
+                                           C C                                             CH3
+                                    CH 3         H
+
+                       CH3
+                                                                                CH3
+                                                  H3C
+
+                                               H3C                CH 3
+                                                               CH3
+                                                                                 +
+                                                                          + H
+
+                                                     CH 3
+
+
+
+
+54                                                                        July 1997, Montréal Canada

@@ -1,0 +1,59 @@
+                                                                                     Candidate: AAA-1
+
+
+5.    The 1H NMR spectrum of copolymer 3 (in DMSO-d6, at 60 °C, 500 MHz) is reported in Fig. 1.
+      Using some or all of the NMR signals, the areas of which are reported in Table 2, calculate its
+      number average molar mass Mn, considering n from question 2. For your calculations, draw a
+      circle around the group(s) of atoms you used and give their corresponding symbol(s) (α,β …).
+
+
+                                                                                          Table 2
+
+                                                                                    Peak       Area
+
+                                                                                      α        22.4
+
+                                                                                      ß         119
+
+                                                                                      γ        23.8
+
+                                                                                      δ        47.6
+
+                                                                                      ε         622
+
+
+
+       Fig. 1 – signals marked with * correspond to the solvent and water.
+
+                                                                ε, 4H
+
+
+
+
+                                                α, 1H
+
+
+                                                                        β, 5H
+                            γ, 1H
+                                                        δ, 2H
+
+
+     (3 points for the choice and identification of ε (1 point) and at least one of the signals α, β, γ
+                                                                                      or δ (2 points))
+       N.B.: attributing the carbamate signal to an amide and vice versa will also be accepted and
+                                                                                      given full mark
+
+Calculations for n:
+n is the same as in question 2, which allows to calculate the conversion factor χ between the
+relative number of protons in the molecule and the area of the NMR peak (peak that has the
+same chemical shift as signal d in question 1).
+n = 111, Aε = 622, → χ = 622/(4×111) = 1.4 (χ = 1.6 for n = 100)
+ (2 points, 0 if the conversion factor (or equivalent) is assumed to be 1 or if conversion factors
+                                                                       from question 1 are used)
+Calculation of m:
+For example: m = Aβ/5χ = 17 (for n = 111), m = 14.9 (for n = 100)
+                                                                                        (3 points)
+Calculation of Mn:
+
+
+51st IChO – Theoretical Exam                                                                          40

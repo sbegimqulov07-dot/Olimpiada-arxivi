@@ -1,0 +1,43 @@
+Name:                                                      Code:
+
+
+b. Thermochemistry of Boron Compounds
+Estimate the B-B single bond dissociation enthalpy in B2Cl4(g) using the following
+information:
+   Bond                         Bond Dissociation Enthalpy (kJ/mol)
+   B–Cl                         443
+   Cl–Cl                        242
+
+  Compound                      fH° (kJ/mol)
+  BCl3(g)                       –403
+  B2Cl4(g)                      –489
+
+
+
+
+A Born-Haber cycle gives a B-B bond dissociation enthalpy of 327 kJ/mol
+                        2B + 6Cl
+
+
+
+                                                   rHo = -4 x 443 - 242 kJ - BB
+        rHo = 6 x 443 kJ
+
+
+
+
+                            2BCl3                              B2Cl4 + Cl2
+
+                                    rHo = +317 kJ
+
+
+
+
+2 points
+
+
+
+
+                                                                                     7
+        th
+The 44 IChO – Theoretical Examination. The official English version

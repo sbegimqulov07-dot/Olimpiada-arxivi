@@ -1,0 +1,44 @@
+                                                                              S2-8
+Practical - SOLUTIONS
+
+
+                                                                                      English (Official)
+
+
+
+  2.6   The solution you were given simulates the digestion of iron ore with concen-          2pt
+        trated HCl. Which of the following mixtures could be analyzed by the same
+        procedure?
+
+        Identify the correct answer among the four choices below and fill in the cor-
+        responding checkbox in your Answer Sheet.
+             □ Hematite (Fe2 O3 ) + Limestone (CaCO3 )
+             □ Magnetite (Fe3 O4 ) + Chalcopyrite (CuFeS2 )
+             □ Ilmenite (FeTiO3 ) + Goethite (FeO(OH))
+             □ Siderite (FeCO3 ) + Dolomite (CaMg(CO3 )2 )
+        Both Magnetite and Siderite contain Iron(II), which first needs to be fully oxi-
+        dised to Iron(III) to be able to quantify it with the given method. Using the indi-
+        rect titration to determine the amount of bivalent cations, any bivalent cations,
+        which form stronger EDTA complexes than Ca2+ can be determined. This is the
+        case for Cu2+ , TiO2+ and Zn2+ but not for Mg2+ . The titanium content will not
+        dissolve. Thus, the correct choice is Hematite + Limestone.
+
+
+  2.7   Why does the sample for the indirect titration show a color change from blue          2pt
+        to red regardless of the progress of the titration?
+
+        Identify the correct answer among the four choices below and fill in the cor-
+        responding checkbox in your Answer Sheet.
+            □ Reduction of Fe3+ EDTA complex by ethanol
+            □ Hydrolysis of Eriochrome® Black T under basic conditions
+            □ Irreversible ligand exchange of Fe3+ EDTA complex by Eriochrome® Black
+        T
+            □ Eriochrome® Black T adsorption onto precipitated CaCO3
+        Reduction of Fe3+ EDTA complex by ethanol can be excluded since ethanol is
+        not easily oxidized. Hydrolysis of Eriochrome® Black T under basic conditions
+        can be excluded from the observations in the standardization procedure. Eri-
+        ochrome® Black T adsorption onto precipitated CaCO3 can be excluded since
+        the samples are free of CO2 and the absorption from air is slow. This leaves
+        only one option. In fact, Eriochrome® Black T builds a strong enough complex
+        with Fe3+ to complete with EDTA. The addition of an organic solvent kinetically
+        inhibits this competition.

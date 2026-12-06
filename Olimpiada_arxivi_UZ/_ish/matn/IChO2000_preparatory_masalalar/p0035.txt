@@ -1,0 +1,60 @@
+                                             32nd International Chemistry Olympiad  Preparatory Problems
+
+
+Problem 19 Proteins, UV Spectra and Light Absorption
+The protein lysozyme, found in egg white, is composed of 129 amino acids. It has a
+molar mass of 14,313 g mol1 and has the following amino acid composition:
+
+                       Amino acid                                      Number
+
+                       Ala = Alanine 1                                     2
+                       Cys = Cysteine                                       8
+                       Asp = Aspartic acid                                 7
+                       Glu = Glutamic acid                                  2
+                       Phe = Phenylalanine                                  3
+                       Gly = Glycine                                        1
+                       His = Histidine                                      1
+                       Ile = Isoleucine                                     6
+                       Lys = Lysine                                         6
+                       Leu = Leucine                                        8
+                       Met = Methionine                                     2
+                       Asn = Asparagine                                    14
+                       Pro = Proline                                        2
+                       Gln = Glutamine                                      3
+                       Arg = Arginine                                      11
+                       Ser = Serine                                        10
+                       Thr = Threonine                                      7
+                       Val = Valine                                         6
+                       Trp = Tryptophan                                     6
+                       Tyr = Tyrosine                                       3
+
+
+The aromatic amino acids absorb UV radiation. Thus, it is the amino acids tryptophan,
+tyrosine and phenylalanine that are responsible for the fact that proteins absorb light
+with wavelengths between 240 nm and 300 nm.
+
+
+
+
+                                                                     Trp
+                     Molar absorptivity, e
+
+
+
+
+                                                                    Tyr
+
+
+
+
+                                                              Phe
+
+
+
+
+                                                       Wavelength/nm
+
+
+Figure 8 Ultraviolet absorption spectra of the aromatic amino acids at neutral pH
+
+Copenhagen, Denmark, July 2000                                                                        21

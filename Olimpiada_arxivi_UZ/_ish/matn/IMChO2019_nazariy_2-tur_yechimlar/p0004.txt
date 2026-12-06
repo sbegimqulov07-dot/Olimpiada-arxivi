@@ -1,0 +1,26 @@
+53rd International Mendeleev Olympiad, 2019                                            Saint Petersburg
+2nd theoretical tour                                                                          Solutions
+                            PS             3.35 × 101325 × π × (0.2 / 2) 2
+                 I = νS =          =                                                 = 19.1 g/s .
+                          2πmk BT     2 ⋅ π ⋅ 44 ⋅1.66 ⋅10 − 27 ⋅1.38 ⋅10 − 23 ⋅ 263
+7.    Living quarters are never hermetic, so heating the air in the room does not change the pressure
+in it. It follows that the amount of air in the volume of the room when heated decreases, as its
+excess goes through the cracks to the outside. The initial thermal energy of the air was equal to
+U0 = n0CV,mT0, where n0 – number of moles of air in a cold room. In the heated room U = nCV,mT.
+From these equalities we find:
+                                            U      n T
+                                                =       .
+                                           U 0 n0 T0
+On the other hand PV = n0RT0 = nRT, from where n/n0 = T0/T. Finally
+                                          U     T T
+                                              = 0      = 1.
+                                          U 0 T T0
+In this way, U = U0 and ∆U = 0, that is, the internal energy of the air in the room will not change.
+The heat released during the combustion of propane was spent on increasing the internal energy of
+all the air released through the gaps and to work W to expand the air against atmospheric pressure:
+Q = ∆U0 + W (4 points)
+
+
+
+
+                                                -4-

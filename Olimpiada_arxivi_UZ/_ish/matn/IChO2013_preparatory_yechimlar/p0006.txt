@@ -1,0 +1,38 @@
+                                                                                              6
+
+
+Problem 6. Transition metal compounds
+
+
+1.     Anhydrous salt D is the main constituent of compound B. We may suppose that B is a
+hydrate of D. The Na : X molar ratio in D is 3:1. D is not a binary compound Na3X as in this
+case МХ = (29.3·69/70.7) = 28.6. There is no such element. So, D contains some other
+element(s) too. Oxygen is the most probable element, i.e., D is Na3XOn (salt D cannot have
+formulae of Na3НmXOn type as all volatiles should be removed under reaction conditions used
+for synthesis of D (heating at 800ºС)). High content of Х in compound С allows one to suppose
+that C is a binary compound, i.e., it is an oxide of Х. Now we can determine Х.
+
+             Oxide    Х2О      ХО     Х2О3    ХО2     Х2О5   ХО3     Х2О7    ХО4
+
+              МХ     13.74 27.48 41.22 54.96 68.70 82.43 96.17 109.91
+
+Therefore, Х is Mn and С is MnO2. From the content of Mn in D we derive its formula,
+Na3MnO4. The manganese oxidation state in this compound is +5. Under heating or cooling, the
+alkaline solution of D disproportionates, giving solid MnO2 and a green solution. Solutions of
+manganese(VII) derivatives are usually purple but not green. Therefore, the solution contains a
+salt of manganese (VI). The analogous green solution is formed in the last procedure. We may
+conclude that this procedure leads to manganate, K2MnO4. Indeed, the content of Mn in K2MnO4
+(compound E) is 27.9%.
+       Compound В (a Mn(V) derivative)is obtained by the reaction of А with sodium sulfite
+which is a well-known reducing agent. Heating of the alkaline solution of A affords K2MnO4. It
+is possible only if A is a Mn(VII) derivative. Indeed, the Mn content in A corresponds to the
+formula of KMnO4. The remaining unknown compound is B. Above we supposed that B is a
+hydrate of D. Calculations using the formula of Na3MnO4·nH2O lead to МВ = 413.5. It
+corresponds to n = 12.5. However, МВ = 381.2 from the Na content. In other words, Na : Mn
+ratio in В is not 3 : 1 but 3.25 : 1. This additional sodium appears due to the presence of some
+other Na compound(s) in the solvate. To determine this compound, the analysis of the synthetic
+procedure is required. During the synthesis of B solvate is washed with NaOH solution. So, the
+possible formula of B is Na3MnO4·0.25NaOH·nH2O. From Na and Mn content we conclude that
+n = 12. Finally, В is [4Na3MnO4·NaOH·48H2O].
+
+2.     Four reactions are discussed in the text. They are:

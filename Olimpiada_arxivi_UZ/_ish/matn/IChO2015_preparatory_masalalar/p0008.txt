@@ -1,0 +1,48 @@
+IChO-2015
+
+
+
+
+In fact, Peltier elements also consume electric energy during the cooling stage. Assume that they
+consume as much energy as is removed from the gas.
+
+
+6. What is the maximum possible efficiency of the considered cycle, taking into account energy
+consumption during cooling?
+
+
+Hint: in reversible adiabatic process for helium pV 5/ 3  const . Isochoric molar heat capacity of
+helium is 3/2R.
+
+
+
+
+Problem 2. Liquefied natural gas
+
+
+Liquefied natural gas (LNG) is being produced in the world in increasing amounts. It has a high
+energy density in comparison with the compressed natural gas, so that liquefaction is advantageous
+for transportation over long distances, especially by sea. The main component of LNG (> 95%) is
+methane. The dependence of the boiling point of methane on pressure is well described by the
+empirical equation:
+                                log (p/bar) = 3.99 – 443 / (T/K – 0.49)
+
+
+1. What is the boiling point of methane at atmospheric pressure?
+
+
+A typical cryogenic tank for marine transportation of the LNG has a volume of 40 000 m3, in which
+it is stored at –159 °C. This tank has no external cooling, and the pressure inside it is kept constant.
+Initially the tank is fully loaded with 16 800 tons of liquid methane, but during the sailing time it
+partially evaporates. The evaporated gas can be used as a fuel in the engine of the marine vessel.
+
+
+2. Estimate how many times larger is the energy density per unit volume of liquefied methane than
+that of gaseous methane in cylinders under 300 bar pressure at room temperature (298 K). (The
+compressibility factor of methane at these conditions is close to 1, and thus the ideal gas law can be
+applied.)
+
+
+
+
+                                                   8

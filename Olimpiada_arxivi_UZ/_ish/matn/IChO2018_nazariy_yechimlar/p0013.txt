@@ -1,0 +1,60 @@
+                                                                                   XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                                                                       cinit,2
+                                          ∆H° – Tm2 ∆S° = RTm2 ln (2           )
+                                                                        c0
+       may be solved for 2 unknowns, ΔH° and ΔS°.
+       For instance, multiplication of the equations with Tm2 and Tm1, respectively, followed by the
+       subtraction of equations leads to
+                                                       Tm1Tm2     cinit,1
+                                            ∆H° = R            ln
+                                                      Tm2 – Tm1 cinit,2
+       and a plain subtraction of equations leads to
+                                                       c                cinit,2
+                                              Tm1 ln (2 init,1
+                                                         c ) – Tm2 ln (2 c )
+                                      °                    0                       0
+                                   ∆S = R
+                                                          Tm2 – Tm1
+       Or, ΔS° may be obtained by casting ΔH° into one of the equations being solved:
+
+                                                     ∆H°          cinit,1
+                                             ∆S° =       + R ln 2
+                                                     Tm1           c0
+       The desired quantities follow as ΔH° = −420 kJ mol−1 and ΔS° = −1.2 kJ mol−1 K−1.
+
+
+       24 points in total
+       15 points for the symbolic derivations
+       3 points for the combination of the expressions for ΔG°
+       3 points for the rearrangement to yield the linear relationship between T m and Km
+       3 points for the concentrations of the dsDNA and ssDNA at T m
+       3 points for the expression of Km in terms of cinit for a palindromic sequence
+       3 points for the linear relationship between Tm and ln 2cinit
+
+       9 points for the numerical calculations
+       Note: the least-squares linear fit to the data series leads to the following results including the
+       standard deviations: slope = (−19.97 ± 0.08) × 10−6, intercept = (2.845 ± 0.001) × 10−3.
+       Method 1:
+       Perform a least-squares linear fit on the pocket calculator, or
+       read-off of the slope & intercept for the linear dependence (ref.: least-sq. linear fit)
+       6 points within a margin of 5σ (i.e., −20.39 < 106 slope < −19.55 & 2.840 < 103 intercept < 2.850)
+       3 points within a margin of 10σ (i.e., −20.81 < 106 slope < −19.13 & 2.835 < 103 intercept < 2.855)
+       partial marks will be scored in case the slope & intercept are given with different
+       deviations or if one is missing
+       3 points for the calculation of ΔH° & ΔS° from the slope & intercept
+       Method 2:
+       3 points for the setup of the system of two equations
+       up to 6 points for the calculation of ΔH° and ΔS°, considering the accuracy requirements given
+       above
+
+       Alternative route – symbolic derivations up to 18 points, numerical calculations up to 6 points
+       Symbolic derivations:
+       3 points for the combination of the expressions for ΔG° (a)
+       3 points for the concentrations of the dsDNA and ssDNA at the melting temperature (b)
+       3 points for the expression of Km in terms of cinit for a palindromic sequence (c)
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                    12

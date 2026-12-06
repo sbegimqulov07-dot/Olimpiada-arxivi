@@ -1,0 +1,49 @@
+53rd International Mendeleev Olympiad, 2019                                                          Saint Petersburg
+1st theoretical tour                                                                                        Problems
+Problem 6
+      In the 1970s, a carbon chain building method was developed, consisting of the interaction of
+various electrophilic reagents (halogen derivatives, carbonyl compounds) with the nucleophile C (which
+corresponds to a particular case of the synthon S); the structure of its carbanion can be represented
+as two resonant structures C1 and C2, and its synthesis is conducted according to the scheme:
+                                              sec-BuLi                         R-I             H2O/H+
+       C2H5ONa     +     A           B                            C1     C2              D                    E
+                                                                              (- LiI)         (- C2H5OH)
+                       C3H5Cl       C5H10O                         LiC5H9O
+1.    Determine the structural formulas of A, B, C1, C2, RI, D and E if D is the main product
+(79%) of C alkylation with unbranched alkyl iodide R-I, and according to 1H NMR, in D the ratio
+of nH at C(sp3) to nH at C(sp2) is 10.0.
+2.    Select from the range of synthons 1 – 4 the one that corresponds to synthon S and determine
+X in the case of using reagent B.
+                       X                          X                X                     X
+                   O                          O                          O                       O
+                          1                           2                       3                       4
+      An alternative method of carbon chain building by S is possible when using nucleophile I
+(which corresponds to another special case of synthon S):
+
+                                     BuLi             BuLi                O          H2O/H+
+                          HBr
+                 F                G               H              I             J                K
+              C3 H4 O 2         C3H5BrO2                     Li2C3H4O2                        C6H10O2
+3.    Determine the structures of F – K if the IR spectrum of F contains a wide band in the region
+3300–2500 см–1 and a strong absorption band at 1710 cm–1, G is optically inactive, and K does not
+discolor bromine water.
+      It was found that I predominantly exists in the form of a tautomer Ia, although for the system
+I     Ia a reactive species is I.
+4.    Propose the structure of Ia if there is only one singlet in its 1H NMR spectrum.
+      Counter synthesis of K using nucleophile N (which also corresponds to synthon S) was
+carried out according to the scheme:
+                                                                                     O
+                           Na, Me3SiCl                    TiCl4          1.               t
+              L                             M                        N               O                    K
+                                                                                  +
+           C5H9ClO2                      C8H18SiO2            C5H9Cl3TiO2 2. H2O/H C8H16O3
+
+5.    Determine the structural formulas of L – O, taking into account that the stage O → K is a
+transesterification reaction, M is the analog of form Ia, and N is that of form I, and the coordination
+number of Ti in N is 5.
+Problem 7
+      Organometallic compounds containing a metal–carbon bond are widely used in catalysis. At
+the moment the catalysts based on transition metals of all the groups of d-block elements are
+known. Organometallic compounds I – X are the examples of these complexes (all of them contain
+
+                                                           -6-

@@ -1,0 +1,45 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.               ABC-1
+
+Problem 2. Coupling of chemical reactions
+(7 points)
+                                                                 1                    2
+                                              Question                                          3     Total
+                                                           1.1   1.2    1.3     2.1       2.2
+                                               Marks       4     6      4       3         6     2      25
+
+
+
+
+       I.Prigogine (left)                    N. Shilov                        W. Ostwald
+
+When in the system one reaction allows another one to proceed they say that these two reactions are
+coupled. Ilya Prigogine, Nobel prize winner in chemistry (1977) in his books widely used the
+concept of “coupled reactions”. Coupling of reactions is an essential feature of living systems,
+including human body.
+
+
+How one reaction makes another one to occur? In this problem we are going to discuss several
+possible mechanisms of coupling.
+
+
+(I) “Chemical coupling”
+
+“On Chemical coupling” was the title of the dissertation defended by Russian chemist N.Shilov in
+1905. N. Shilov was the graduate student of famous professor W. Ostwald. Dr. Shilov described the
+following set of reactions.
+The substance А does not react with Ac. In the presence of the third reagent (called inductor), In,
+however, the reaction of А with Ac takes place:
+
+                In the absence of In
+        A + Aс                 → no reaction!               (1)
+                In the presence of In
+        A + Ас                 → Р1                        (2)
+
+
+In is not a catalyst! Its concentration decreases in the course of the reactions.
+
+According to the scheme proposed by Shilov, Ас reacts not with A itself, but with the intermediate
+product R of the reaction of А with In. There is another, competing reaction of R that forms P2.
+
+
+                                                      12

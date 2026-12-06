@@ -1,0 +1,48 @@
+     nd
+52 International Mendeleev Olympiad, 2018                                                         Minsk
+ st
+1 theoretical tour                                                                             Problems
+Problem 4
+          Until the middle of the XIX century, kindling the fire was very tedious. Radical changes
+occurred with the discovery of substances that can ignite at fairly low temperatures. The first step to
+creating the prototypes of modern matches was made in 1805. The head of the first matches was
+covered with a mixture of substances A, B, C, powdered sugar and resin extracted from the acacia.
+However, they were ignited not from friction, but when the match was immersed in concentrated
+H2SO4. The matches made in 1826 become more convenient in use. The heads of these matches
+consisted of substances A, D and also acacia resin. The disadvantage of this option was the
+allocation of a large amount of gas E with an unpleasant odor. In order to eliminate this
+disadvantage, in 1830 matches were proposed that ignited with reaction A and poisonous substance
+F, which was initiated even by the slightest friction. To reduce the risk of autoignition, in 1836
+substance A was replaced by G. To create "safe matches" F was replaced by a non-toxic substance
+J, formed by slow heating of F in a sealed vessel. By the beginning of the XX century, matches
+were being made, based on substances A and H, which was obtained by heating F and B above
+100°C.
+1.        Determine the substances A – J, L. If it is known that:
+1) gas E is formed by burning in a oxygen of B, C, D, H and L.
+2) the mass fraction of B in the substance H is 43.6%.
+3) at a reaction between G and 0.80 g of B 690 mL of gas E (400°C, 1 atm) are released and 2.99 g
+of a black solid L are formed (G + 2B → E + L) which oxidizes in an oxygen flow at 1200°C and
+1 atm pressure, also with an E release of 1.51 L (2L + 3O2 → 2E + …).
+4) C is reduced by iron to the metal which exists in the liquid aggregate state at the normal
+condition.
+5) the unit cell of D has the following parameters: a = 1.131, b = 0.3837, c = 1.123 nm, α= β = γ =
+90о, number of formula units z = 4. The calculated density of D is 4.63 g/cm3.
+6) substance A was first obtained in just 19 years before its application in the production of matches
+when passing chlorine through a hot KOH solution.
+7) F has a high reactivity, burns in Br2 and Cl2, is easily oxidized by air oxygen. Directly does not
+interact with hydrogen, but hydride of F can be obtained by its interaction with a solution of alkali.
+2.        Write the reaction equations:
+
+          a) A + C12H22O11 ¾¾ ¾4 ®
+                               H SO                       friction                    friction
+                            2
+                                                c) A + J ¾¾   ¾¾®           e) A + H ¾¾   ¾¾®
+                    friction
+          b) А + D ¾¾                                     friction
+                                                d) G + J ¾¾
+                        ¾¾®                                   ¾¾®
+
+
+
+
+                                                    -4-

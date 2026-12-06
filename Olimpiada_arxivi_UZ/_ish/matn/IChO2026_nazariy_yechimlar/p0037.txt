@@ -1,0 +1,38 @@
+                                                                              Q5-5
+Theory
+
+
+
+                                                                                         English (Official)
+
+
+    5.3    Determine the molecular formula of the fatty acid (RCOOH), if the non-ionised         4.0 pt
+           form of PL1 contains 255 𝜎 and 𝜋 bonds between atoms in total. Support your
+           answer with calculations.
+           If you were unable to find the structural formula of PL1, you can use a-d fragments
+           from 5.1.
+           SOLUTION:
+           Correct scheme of reductive ozonolysis of RCOOH is as follows:
+
+
+
+
+           So, 𝑁𝐶=𝐶 = 2.
+           If we take R as 𝐶𝑥 𝐻𝑦 , then:
+           y=(2x+1)-𝑁𝐶=𝐶 ∙2=2x-3.(eq.3.1)
+
+           Then the formula for calculating the number of bonds in PL1 can be written as
+           follows:
+           0.5∙1+5∙2+11.5∙3+4∙(3+2x+0.5y)=255,
+           4x+y=99.(eq.3.2)
+           Combining eq.3.1 and eq.3.2:
+           4x+y=4x+2x-3=6x-3=99 ⟹ x=17, y=31.
+
+           RCOOH − C17 H31 COOH or C18 H32 O2
+           For correct eq.3.2: 2 points.
+           For correct number of double bonds: 1 point.
+           For correct formula of C17 H31 COOH: 1 point.
+
+
+100 g of RCOOH reacts with 181.0 g of iodine. RCOOH also reacts in similar way with X and forms an
+adduct with an iodine mass fraction of 36.57%.

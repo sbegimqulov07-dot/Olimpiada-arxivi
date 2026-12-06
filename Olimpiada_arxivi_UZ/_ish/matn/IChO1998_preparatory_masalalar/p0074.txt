@@ -1,0 +1,43 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+      so at 20 K, ∆G° = -3.52 kJ mol-1; at 1000 K, ∆G° = -7.91 kJ mol-1.
+      The reaction is spontaneous in the forward direction at both temperatures. [In
+      fact, since ∆H° is negative and ∆S° is positive, the forward reaction should be
+      spontaneous at all temperatures.]
+b).   ∆H° is negative in the forward direction: thus the bond strength of HD exceeds
+      that of H2. This is in accordance with the general trend, mentioned above, for
+      light-isotope species to have slightly weaker bonds.
+      ∆S° is positive in the forward direction, indicating that the products are less
+      ordered than the reactants. The increase in disorder can be understood as arising
+      from the possibility of forming either of two identical HD molecules (involving
+      one or other of the two identical H atoms) from the one possible H2 molecule.
+c).   The conversion of HD to D2 should be associated with a negative enthalpy
+      change, since the bond strength of D2 should exceed that of HD (heavier isotopes
+      give stronger bonds). The entropy change in the forward direction will also be
+      negative, since (by analogy with the arguments raised above) HD is more
+      disordered than D2. Assuming the magnitudes of ∆H° and ∆S° are equal to those
+      in a) [i.e. ∆H° = -3.43 kJ mol-1; ∆S° = -4.48 J mol-1 K-1], we get
+      ∆G° = -3.34 kJ mol-1 at 20 K, ∆G° = +1.05 kJ mol-1 at 1000 K.
+
+      Thus the forward reaction is spontaneous at 20 K, but the reverse reaction
+      becomes spontaneous at 1000 K.
+d).   I). Since equilibrium (1) always lies towards the right hand side regardless of
+      temperature, it is plain that atomic D cannot be the most abundant form of
+      deuterium. Intuition would suggest that HD will predominate over D2 if the
+      overall deuterium abundance is low, but a more rigorous examination is possible:
+      If the equilibrium (2) is reversed, then in combination with (1) this yields
+               H2 + D + D2 + H                     2HD + H + D
+
+      or, with cancellations,
+               H2 + D2                  2HD                        (3).
+
+      The free-energy change for this equilibrium is ∆G°(3) = ∆G°(1) – ∆G°(2); from
+      the calculations in a) and c), we can estimate this to be ∆G°(3) = -0.18 kJ mol-1.
+      Since ∆G°(3) is negative, the equilibrium must lie towards the right-hand side:
+      therefore HD will indeed predominate over D2.
+
+      ii). The above argument also applies to the case where n(D) = n(H), so HD will
+      still predominate over D2. Also, since equilibrium (3) lies towards the right-hand
+      side, HD will also be the dominant form of hydrogen.
+
+60                                                        Melbourne, Australia, July 1998

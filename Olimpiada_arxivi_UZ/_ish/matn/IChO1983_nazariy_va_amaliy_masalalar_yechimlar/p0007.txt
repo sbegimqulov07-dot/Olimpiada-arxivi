@@ -1,0 +1,51 @@
+                        THE FIFTEENTH INTERNATIONALCHEMISTRY OLYMPIAD
+                                     Timisoara 1983, Romania
+
+
+
+
+PROBLEM 2
+      In a gaseous mixture of CO and CO2, a mass ratio of carbon : oxygen = 1 : 2 was
+determined.
+
+a) Calculate the mass percent composition.
+b) Calculate the volume percent composition.
+c) Indicate values of the carbon: oxygen ratios for which both gases cannot be present
+     simultaneously.
+
+
+
+
+SOLUTION
+
+Write x = number of moles of CO in 100 g
+      y = number of moles of CO2 in 100 g
+28 x + 44 y = 100
+12 (x + y) 1
+          =
+16(x +2y) 2
+x = 1.389 mol CO
+y = 1,389 mol CO2
+
+
+      1.389 × 44
+a)               × 100 = 61.11 % CO2
+         100
+      1.389 × 28
+                 × 100 = 38.89 % CO
+         100
+b)    X=y        50 % CO2 + 50 % CO (by volume)
+c)    The two gases cannot be simultaneously present in the mixture if:
+      carbon mass 12
+                 =   which correspeonds to pure CO
+      oxygen mass 16
+                        12
+                           which correspeonds to pure CO2
+                        32
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             273
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,42 @@
+          47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.       ABC-1
+
+   -   Do not unplug ANY device from the USB slot while carrying out the measurements. If it still
+       happens, you will see a warning on the screen. Quit and re-launch the program.
+   -   If your Netbook falls asleep, click the «Setup» button in the Measurements window on the
+       absorbance plot pattern when reverting to the measurements.
+   -   In case you see chaotic temperature changes on the screen, stop and re-start the measurement.
+
+
+       Part B. Plotting of the calibration curve
+All measurements needed to plot the calibration curve are carried out at 30 °C with constant KMnO4 and
+H2SO4 initial concentrations. The DCF concentration is varied by using 4 different aliquots (of 0.2, 0.4,
+0.6, and 0.8 mL) of the DCF stock solution.
+
+
+   1) Transfer 5 mL of 1M H2SO4 solution using the graduated cylinder and 0.2 mL of DCF stock
+       solution using the 2 mL pipette into the 100 mL volumetric flask, dilute to the mark with
+       distilled water, stopper the flask and mix thoroughly.
+   2) Carry over the flask contents into the cuvette, put the medium-size stir-bar and switch on the
+       magnetic stirrer. Adjust the stirring speed regulator to the mark shown on Fig. 5a to provide for
+       intensive mixing.
+   3) Launch the «Chemistry-Practicum» software on the Netbook. The software will detect the
+       external devices (sensors) automatically. You will see two plot patterns (that of
+       absorbance/extinction/optical density, D vs. t, s; and that of temperature, T °C vs. t, s) on the
+       display.
+   4) Set the following parameters in the Menu bars of the corresponding plot patterns (Fig. 6):
+
+   -   Click the        icon next to the         button («Fixes X-axis maximum on screen») on the
+       absorbance plot pattern. The entire plot will always fit to the screen;
+
+   -   Click the      button («Sets the Y range») on the absorbance plot pattern and set the absorbance
+       range (the ordinate axis) from -0.1 to 1.1.
+   -   Type “2” (instead of “1”) in the box of the measurements interval on the absorbance plot pattern.
+   -   Choose «Precisely» in the «Precisely/Roughly» window on the temperature plot pattern, then
+       click on the «T = X» button and set the required temperature of 30 °C in the pop-up window.
+   -   Calibrate the photometer by clicking the «Setup» button in the Measurements window on the
+       absorbance plot pattern.
+
+
+
+                                                     22
+                                                          Practical examination. Official English version.

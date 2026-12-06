@@ -1,0 +1,57 @@
+IChO-2015                                                             Solutions to Preparatory Problems
+
+        [τ1] is the average time necessary to form a single molecule B on a single Au nanoparticle.
+The number of catalytic sites occupied by substrate A is
+                                                              K ads [A]
+                                                   A m                  m
+                                                            1  K ads [A]
+All these sites equally participate in catalytic formation of a single B on a single Au nanoparticle,
+                                kcat m Kads [A]
+                       rcat                     [1 ]1 {molecules of B formed / time}
+                                 1  Kads [A]
+
+where kcat is the rate constant for one catalytic site.
+
+
+5.
+
+                                    11 , 2 1
+
+                                                        2 1
+
+                                                      ( 11 )  10
+
+
+
+
+                                                                               [A]
+
+
+                                      Fig. 3. [  2 ]1 , [ 1 ]1 vs [A]
+[τ2]–1 is independent of [A], [τ1]–1 increases with the increase of [A] and approaches constant value
+when Kad[A] >> 1 (see Answer 4)
+
+
+6. [τ2]–1 does not vary. [τ1]–1 is proportional to the number of catalytic cites, m, which is in turn
+proportional to the area of the surface of Au nanoparticle. [τ1]–1 varies as the square of diameter i.e.
+in our case increases by a factor of 4. (See Answer 4).
+
+
+
+
+Problem 7. Esterification of a dicarboxylic acid
+
+
+Denote A = acid, E = ethanol, M = monoester, D = diester. Consider two equilibria:
+
+             M + H2 O                                          [M][H 2O]
+        A+E 
+                                                      K1 =                = 20
+                                                                  [A][E]
+
+             D + H2 O                                          [D][H 2O]
+        M+E 
+                                                      K2 =                = 20
+                                                                  [M][E]
+
+                                                                12

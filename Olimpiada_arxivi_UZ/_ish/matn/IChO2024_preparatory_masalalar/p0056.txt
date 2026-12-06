@@ -1,0 +1,52 @@
+23. NMR clue
+In the following reactions all the steps are routinely used basic transformations, so only
+the end product X was isolated, and the intermediates were not. Unfortunately, the 1H
+NMR spectrum of X proved to be too complicated, so compound 7 was also investigated.
+This spectrum was also too crowded but contained a characteristic signal corresponding
+to an amide-type NH showing triplet multiplicity.
+                                                                                                         O
+
+                                  O                                                                      N K
+
+                OH           Cl       OBn                           MsCl                                 O
+    H 2N
+             CF3
+                                                       1                                2
+                                                   C11H12F3NO3                  C12H14F3NO5S
+
+
+
+                     NH2NH2
+           3                            4
+                                                    Boc2O
+                                                                    5           H2, Pd/C
+                                                                                               6
+   C19H15F3N2O4                                                                             MW = 228.2
+                                  C11H13F3N2O2               C16H21F3N2O4
+
+
+
+                             O                                                   O
+    acylation           Ph                         dil. HCl (aq.)       Ph
+                             NC8H13F3NO2                                         NC3H5F3N
+                        Ph
+                             O    7                                     Ph
+                                                                                 O      X
+
+                   Bn                       MsCl                        Boc2O
+                                            O                           O       O
+                                            S Cl
+                                            O                       O       O       O
+
+
+
+23.1.      Determine the structures of compounds 1-7 and X.
+Y, a constitutional isomer of X has also been prepared. The aliphatic part of its 1H NMR is
+listed: 2.02 (2H, d), 3.65 (1H, m), 4.11 (1H, dd), 4.18 (1H, dd) ppm.
+23.2.      What is the structure of Y? How can we explain that only X and not Y is formed
+           in the first synthesis?
+
+
+
+
+56th IChO Preparatory Problems                                                                                 108

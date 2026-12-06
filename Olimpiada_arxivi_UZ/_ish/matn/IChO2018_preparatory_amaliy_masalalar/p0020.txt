@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P5. Kinetics of a chemical wave front propagation
+We usually tend to think of synthesis as of making substances. In this task, however, you will
+use chemical reagents to synthesize patterns.
+When a BZ oscillating reaction solution is poured onto a Petri dish, the interaction between an
+autocatalytic reaction and diffusion has the ability to transform the solution, initially
+homogeneous, into a beautifully self-ordered sea of chemical waves. This phenomenon is not
+only pretty, but the movement of the structures can also be used to study the kinetics of the
+underlying reactions.
+If we have an autocatalytic reaction producing autocatalytic species X, the simplest form of
+autocatalysis is described by a simple reaction rate equation:
+                                          d[X]
+                                               = k' [X]                                   (1)
+                                           dt
+An interesting thing happens when we have a medium capable of undergoing such an
+autocatalytic reaction, but X is initially present only in a selected region. As expected from an
+autocatalytic reaction, wherever X is available, a burst of production of even more X occurs. In
+addition, if diffusion can take place, the diffused X can trigger the autocatalytic production of X
+in the adjacent regions, too. This spreads like fire and we observe a chemical trigger wave. If D
+is the diffusion coefficient of X, the velocity v of the trigger wave is:
+
+                                           v = 2√k' D                                     (2)
+In the BZ oscillator the rate of the autocatalytic step was found to depend on acidity and on the
+concentration of bromate(V) in the following way:
+
+                                  k' = 20 M-2 s-1 [H+ ][BrO–3 ]                           (3)
+Your task is to validate this relationship experimentally, by measuring the velocity of the wave
+fronts at various concentrations.
+
+    Chemicals and Reagents
+       1.50 M sulfuric acid solution, 150 cm 3
+       Malonic acid, 5.203 g
+       Cerium(III) sulfate tetrahydrate, 0.801 g
+       25 mM ferroin sulfate solution, 25 cm 3
+       Sodium bromate(V), 7.545 g
+Note: The chemicals and reagents are the same as in Problem P4, except that the ferroin sulfate solution
+is now more concentrated, 25 mM. All safety information and all notes regarding handling and storage
+apply as in Problem P4.
+
+    Equipment and Glassware
+       Digital stop-watch
+       Petri dish, 14 cm diameter, with lid
+       Millimeter graph paper
+       Beaker, 100 cm3
+       Graduated pipettes, 10 cm 3 and 5 cm3
+       Wash-bottle with deionized water
+
+
+PREPARATORY PROBLEMS: PRACTICAL                                      www.50icho.eu              19

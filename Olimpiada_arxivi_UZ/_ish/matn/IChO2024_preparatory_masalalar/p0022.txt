@@ -1,0 +1,44 @@
+6. Nanoparticles
+Nanoparticles have attracted growing scientific interest in recent decades. Physical,
+optical and electronic properties of nanoparticles in comparison with bulk phases of
+similar chemical composition are fundamentally determined by their size. However, this
+size is never uniform, as particles of varying sizes are present in any real sample. As a
+result, the size cannot be characterized by a simple number, not even by an average.
+Typically, the size distribution of nanoparticles needs to be determined experimentally.
+A simplified model of nanoparticle size distribution is the following. Monomer unit M 1 is
+assumed to be engaged in a series of equilibrium reactions in which growing
+nanoparticles are produced. M i denotes the particle with exactly i monomeric units in it.
+The equilibria are described by the following general reaction:
+        M𝑖𝑖 + M1 ⇌ M𝑖𝑖+1
+As a first approach, the equilibrium constants (K) of all such processes are assumed to be
+equal, so independent of the value of i.
+         [M𝑖𝑖+1 ]
+                    = 𝐾𝐾
+        [M𝑖𝑖 ][M1 ]
+Imagine an experiment in which initial concentration of M 1 (before the formation of any
+nanoparticles) was T, and the molar mass M 1 is W.
+6.1.    Derive a formula that gives the average molar mass of the nanoparticles formed
+        as a function of T, W, and K.
+Hint: you might need the formula to sum an infinite geometric series:
+         ∞
+                           𝑎𝑎
+        � 𝑎𝑎 𝑟𝑟 𝑘𝑘 =              for |𝑟𝑟| < 1
+                         1 − 𝑟𝑟
+        𝑘𝑘=0
+
+The size of the individual nanoparticles is not proportional to their mass. If the particle
+shape is assumed to be approximately spherical, then the size of a particle (d i ) is
+proportional to the cube root of the molar mass, which is directly proportional to i, the
+number of monomeric units in it. So overall:
+                  3
+        𝑟𝑟𝑖𝑖 = 𝑟𝑟0 √𝑖𝑖
+Here, r 0 is a constant representing the hypothetical size of the 'nanoparticle' containing a
+single monomeric unit.
+Distributions are frequently illustrated using histograms, which are bar diagrams. The x-
+axis of the histogram displays ranges of the property of interest, while the height of the
+bars is proportionate to the probability of finding the property within the specified range.
+
+
+
+
+56th IChO Preparatory Problems                                                           36

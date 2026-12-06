@@ -1,0 +1,53 @@
+             42nd International Chemistry Olympiad
+                    Tokyo, July 19-28, 2010
+
+
+
+
+Problem 2                                               6% of the total
+        2a     2b    2c    2d    2e     Task 2
+         4      4    4      3     5       20
+
+
+Crystal structure of alkali metal halide
+In crystals of ionic compounds, cations are generally arranged in the interstices of the
+closest packed lattice of anions. The structure of an ionic crystal such as sodium chloride
+becomes stable when the cations are in contact with the nearest anions.
+
+a)      In the crystal of sodium chloride, both Na+ and Cl- ions form a face-centered cubic
+        lattice. Give the numbers of Na+ and Cl- ions in a unit cell and the coordination
+        numbers of Na+ and Cl- ions in sodium chloride crystal.
+
+ Number of ions                  Na+:      4             Cl-:      4
+
+
+ Coordination number             Na+:      6             Cl-:      6
+
+       [Total 4 pts]
+       [2 pt] Both number of Na+ and Cl- ions are correct.
+       [1 pt] Each coordination number of Na+ and Cl- ions is correct.
+
+b)      The ionic radii of Na+ and Cl- ions in the crystal of sodium chloride are 0.102 nm and
+        0.181 nm, respectively. Calculate the density [kg m-3] of the sodium chloride crystal.
+
+
+       [Total 4 pts]
+
+       Length of lattice l: l = 0.102 × 2 + 0.181 × 2 = 0.566 nm [2 pt]
+
+       Density ρ:
+                   ( 22.99 + 35.45) × 4
+         ρ=               −9 3
+                                            = 2.1408 × 10 6 g m −3 = 2.14 × 10 3 kg m −3
+             ( 0.566 × 10 ) × 6.022 × 10 23
+
+
+        [1 pt for the equation of density, 1 pt for final answer.]
+
+
+     Density of NaCl crystal (kg m-3): 2.14 × 103 kg m-3
+
+
+
+
+Theoretical Problems                                                                       9/32

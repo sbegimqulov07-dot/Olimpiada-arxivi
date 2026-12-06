@@ -1,0 +1,54 @@
+          46th International Chemistry Olympiad                                  Preparatory Problem
+               Hanoi, Vietnam – 2014                                             Solutions
+
+
+3.2 When PbI2 begins to precipitate (assume I- has not reacted)
+         K s(PbSO4 )     10-7.66
+   2-
+[SO4 ] =             =              = 1.49 × 10-4 (M)
+         CPb2+ (3)     1.47 × 10 -4
+
+
+           = K s(PbSO4 ) = 1.48 × 10-4 (M) = SPbSO4
+
+(S is the solubility of PbSO4 in saturated solution). Hence PbC2O4, Pb(IO3)2 and
+
+PbSO4 have precipitated completely.
+→ 21.60 × CPb(NO3 )2 = 20.00 × ( CC O2- + 2× CIO- + CSO2- )
+                                                     2   4                   3     4
+                                                             −3
+                      = 20.00(5.0 × 10 + 2 × 0.0010 + 0.020)
+→ CPb(NO3 )2 = 0.025 (M)
+
+
+4.                                   PbCrO4                   Pb2+ + CrO 2-4           Ksp
+                                     C                            S          S
+                             CH3COOH                     CH3COO− + H+                   Ka = 10−4.76
+                  Pb2+ + CH3COO−                         Pb(CH3COO)+                   β1 = 102.68
+                    Pb2+ + 2CH3COO−                          Pb(CH3COO)2               β2 = 104.08
+                           Pb2+ + H2O                         PbOH+ + H+               *
+                                                                                        β = 10−7.8
+                                             +
+                               CrO 2-4 + H                    HCrO -4                      Ka-1 = 106.5
+
+                      2 CrO 2-4 + 2H+
+                                                                        2-
+                                            Cr2O7 + H2O                                    K-1 = 1014.64
+Let h be [H+], a conservation of mass requires that:
+S = CCrO = [CrO 2-4 ] + [HCrO-4 ] + 2.[Cr2O72- ] = [CrO 2-4 ](1 + K -1a . h) + 2 . K −1. h 2 . [CrO 2-4 ]2
+           2-
+           4
+                                                                                                             (1)
+
+S = CPb = [Pb 2+ ] + [PbOH + ] + [Pb(CH 3COO)+ ] + [Pb(CH3COO) 2 ]
+          2+
+
+
+
+
+                 = [Pb 2+ ](1 + ∗ β h −1 + β1[CH 3COO − ] + β 2 [CH 3COO − ]2 )
+
+
+
+
+Chemistry: The flavor of life                                                                                 116

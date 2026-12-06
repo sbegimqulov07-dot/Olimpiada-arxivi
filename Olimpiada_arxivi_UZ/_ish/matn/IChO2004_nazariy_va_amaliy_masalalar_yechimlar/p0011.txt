@@ -1,0 +1,64 @@
+Problem 5: Biochemistry with Thermodynamics                                                (18 points)
+
+Structure of ATP4 –
+
+
+                                                                                 NH2
+
+
+                                                                           N
+                                                                                       N
+
+
+                                                                           N
+                     O           O           O                                   N
+
+               -
+                O    P       O   P       O   P       O
+                                                                  O
+
+                     O   -
+                                 O   -
+                                             O   -           H        H
+
+                                                         H                 H
+                                                             OH       OH
+
+
+
+
+Shifting chemical equilibria with ATP:
+
+Animals use free energy from the oxidation of their food to maintain concentrations of ATP,
+ADP, and phosphate far from equilibrium. In red blood cells the following concentrations
+have been measured:
+                              c(ATP4-) = 2.25 mmol L-1
+                              c(ADP3-) = 0.25 mmol L-1
+                              c(HPO42-) = 1.65 mmol L-1
+
+Free energy stored in ATP can be released according to the following reaction:
+
+               →
+ATP4- + H2O ← ADP3- + HPO42- + H+                                 ∆G°’= -30.5 kJ mol-1           (1)
+
+As the pH is close to 7 in most living cells, biochemists use ∆G°’ instead of ∆G°. The
+standard state of ∆G°’ is defined as having a constant pH of 7. In equations with ∆G°’ and K’
+for reactions at pH=7 the concentration of H+ is therefore omitted. Standard concentration is
+1 mol L-1.
+
+5.1     Calculate the actual ∆G’ of reaction (1) in the red blood cell at 25°C and pH = 7.
+
+
+
+
+In living cells many so-called “anabolic” reactions take place, which are at first sight
+thermodynamically unfavourable because of a positive ∆G. The phosphorylation of glucose is
+an example:
+
+                    →
+glucose + HPO42- ← glucose 6-phosphate2- + H2O                   ∆G°’= +13.8 kJ mol-1            (2)
+
+
+
+
+final                                                                                                   11

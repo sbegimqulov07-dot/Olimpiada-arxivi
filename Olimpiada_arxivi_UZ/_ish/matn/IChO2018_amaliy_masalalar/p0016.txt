@@ -1,0 +1,50 @@
+                                                                        XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                              Volume in the black test tube             In the centrifuge tube
+
+                        Water      Luminol in NaOH       Cys dil.        Cu         H2O2 dil.
+
+      Conc. set #1     3.00 cm3        2.50 cm3          3.30 cm3      0.50 cm3      0.70 cm3
+
+      Conc. set #2     3.30 cm3        2.50 cm3          3.30 cm3      0.50 cm3      0.40 cm3
+
+
+It is recommended that before you start measuring the data to be graded, you should get familiar
+with the procedure in a trial run.
+Because the reaction rate depends on temperature, you must record the actual temperatures in all
+replicates. The temperatures in the reaction mixtures should be measured IMMEDIATELY AFTER
+you have recorded the reaction time required to produce the blue flash.
+In data evaluation, each temperature recorded from the thermometer’s display must be corrected by
+summing it with the thermometer’s calibration constant. This constant is printed on a piece of paper
+in the basket for Problem 2.
+Then, each reaction time t(x °C) observed at x °C (corrected) must be converted to the time t(25 °C)
+that would be observed at 25 °C. This normalization of reaction times to 25 °C is a simple
+multiplication of t(x °C) with a normalization coefficient nx→25:
+                                       t(25 °C) = nx→25 t(x °C)
+The values of the normalization coefficients nx→25 corresponding to various temperatures are listed
+in Table P2 at the end of this task.
+
+I. Dilution of the concentrated stock solutions
+Solutions of H2O2 (2.00 mol dm−3) and cysteine (0.100 mol dm−3) are provided as concentrates,
+labelled H2O2 conc. and Cys conc. Using the 5 cm3 bulb pipette and the 50 cm3 volumetric flask,
+dilute 5.00 cm3 of each to 50.00 cm3 with deionized water and store the diluted solution in the bottles
+labelled H2O2 dil. and Cys dil.
+For measuring the solution volumes in the following steps, assign one graduated pipette for each of
+the bottles. The 5 cm3 pipettes are for Luminol in NaOH, Cys dil., and Water. The 1 cm3 pipettes
+are for Cu (2.00 mmol dm−3) and H2O2 dil.
+
+II. The clock reaction procedure
+Note: Read the entire Section II carefully before starting the experiment.
+1. Place the black test tube inside the Erlenmeyer flask serving as a stand. Using the assigned
+   pipettes, charge the test tube with the prescribed volumes of Water, Luminol in NaOH and
+   Cys dil. solution.
+2. Place the small centrifuge tube inside the small plastic beaker and charge it with the prescribed
+   volumes of Cu solution and H2O2 dil. solution.
+3. Without delay, insert the small centrifuge tube inside the black test tube – gently, without
+   mixing the two solutions!
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                       15

@@ -1,0 +1,38 @@
+9. Statin drugs
+Statins are the drugs of first choice for management of many lipid disorders. All statins
+interfere with the conversion of 3-hydroxi-3-methyl-glutaryl coenzyme A (HMG-CoA) to
+the cholesterol precursor mevalonate by HMG-CoA reductase, an early and rate-limiting
+step in cholesterol synthesis. Statins competitively inhibit HMG-CoA reductase by binding
+to the enzyme and sterically inhibiting substrate binding.
+The family of statins contains some very effective pharmaceutical compounds, a few of
+which are shown in the drawing below.
+
+
+
+
+              fluvastatin                              cerivastatin
+
+
+
+
+             atorvastatin                                pravastatin
+
+
+
+
+             rosuvastatin
+
+             Table 1. Thermodynamic properties of the substrates at 37 °C.
+                                                 ΔrH /
+                                 K I / nM                       Δ r H / kJ/mol
+                                                kcal/mol
+               Atorvastatin        14             −4.3             −18.1
+               Cerivastatin        5.7            −3.3             −13.9
+               Fluvastatin         256             -                   -
+               Pravastatin         103            −2.5             −10.5
+               Rosuvastatin        2.3            −9.3             −39.1
+
+
+
+
+56th IChO Preparatory Problems                                                       49

@@ -1,0 +1,50 @@
+52nd International Mendeleev Olympiad, 2018                                                                      Minsk
+2nd theoretical tour                                                                                          Solutions
+
+
+               SECTION I. LIFE SCIENCES AND POLYMERS
+Problem 1 (author Garifullin B.N.)
+1.    The net formula of A is:
+                                                        w(C) w(H) w(N) w(O)
+                               n(C):n(H):n(N):n(O) = Ar(C):Ar(H):Ar(N):Ar(O) = 3:7:1:2
+
+      Only α-amino acid alanine is possible if the net and molecular formulas coincide. However,
+L-alanine is a canonical amino acid, which is in contradiction to the data given. Still, it is impossible
+to suggest any canonical acid B affording A in one step without any other reagents, if the molecular
+formula is given as (C3H7NO2)n with n≥2. Thus, deciphering A as D-alanine is the only reasonable
+option. Then, B is L-alanine, which undergoes racemization affording D-alanine in alkaline medium
+(1.25 point for each structure, 2.5 points in total).
+                                        COOH                                   COOH
+
+                                      NH2   A                                NH2    B
+2.    Based on the molar fractions of the elements, the net (as well as molecular) formula of C is
+found as C6H14N2O3 (two atoms not mentioned in the text are nitrogens, since a dipeptide is
+considered). For an acyclic dipeptide, the sum of molecular formulas of amino acids forming it
+equals C6H14N2O3 + H2O = C6H16N2O4. Subtracting the formula of D-alanine, one gets that of the
+second amino acid as C3H7NO2, that is alanine again. The data given in the text do not allow
+distinguishing between L-alanine and D-alanine, since both are found in bacterial cells. Thus, the
+possible structures of C are:
+                     O                                  O                                   O
+                         (S)                      (R)       (R)                       (S)       (S)
+               (R)
+                         N      COOH                        N      COOH                         N      COOH
+                         H                                  H                                   H
+               NH2              (1)                NH2            (2)                 NH2             (3)
+      Hydrolysis of any of these dipeptides under extreme conditions leads to the racemic mixture,
+containing equivalent amounts of both alanine stereoisomers (the compound D).
+      For your information: C is the D-Ala-D-Ala dipeptide formed in an ATP-dependent process
+catalyzed by D-Ala-D-Ala ligase (0.75 point for each variant, 3 points in total).
+3.    The net formula of Y is:
+                                                        w(C) w(H) w(N) w(O)
+                               n(C):n(H):n(N):n(O) = Ar(C):Ar(H):Ar(N):Ar(O) = 3:5:1:2
+
+      Since Y is an α-amino acid (neither imino nor β-amino acids are considered), the only
+hereunder structure is valid for Y:
+                                                COOH
+                                                                Y, dehydroalanine
+                                            NH2
+
+
+
+
+                                                            -1-

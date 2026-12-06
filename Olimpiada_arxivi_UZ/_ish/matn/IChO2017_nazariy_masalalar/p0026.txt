@@ -1,0 +1,28 @@
+Part B. Determination of available PO43- in acid extract
+       Phosphate can be analyzed by using molybdenum blue method. One mole of phosphate
+is converted into one mole of molybdenum blue compound. This method is used for
+determination of phosphate in the acid extract. Absorbance (A) and transmittance (T) are
+recorded at 800 nm. The molar absorptivity of the molybdenum blue compound is 6720 dm3
+mol-1 cm-1 and all measurement is carried out in a 1.00-cm cuvette.
+          Transmittance and absorbance are given by the following equations:
+                                                T = I / Io
+                                                A = log (Io / I)
+          where I is the intensity of the transmitted light and Io is the intensity of the incident
+light.
+5-B1) When the sample containing high concentration of phosphate is analyzed, a reference
+solution of 7.5 x 10-5 mol dm-3 of molybdenum blue compound is used for adjusting zero
+absorbance. The transmittance of the sample solution is then measured to be 0.55. Calculate
+the concentration of phosphate (mol dm-3) in the sample solution.
+
+
+ Calculations
+
+
+
+
+          concentration of an unknown sample =                            mol dm-3
+
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand                       26

@@ -1,0 +1,54 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Problem 10
+a) Methane                  ： C + 2H2 → CH4                            ∆H°f = -74.82kJ/mol
+
+
+       Carbon dioxide                      ： C + O2 → CO2 ∆H°f = -393.5kJ/mol
+
+
+       Water                ： H2 + 1/2O2 → H2O                         ∆H°f = -285.8kJ/mol
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+                 CH4+ 2O2 → CO2 + 2H2O                                 ∆H°f = -890.28 kJ/mol
+
+
+∆H°=-890.3 kJ/mol
+
+
+b) CaCO3（ M=100.1）                       10.0g/100.1＝0.100mol
+       HCl                               1.00mol/L×50.0mL＝0.0500mol
+
+       CaCO3 + 2HCl → CaCl2 + H2O + CO2
+
+       The amount of generated carbon dioxide： 0.0250mol
+       Calculation by use of an equation of state for ideal gas, V=nRT/p
+
+
+                                 8.31(J ⋅ K -1 ⋅ mol −1 = N ⋅ m ⋅ K -1 ⋅ mol −1 ) × ( 298) (K )
+       V = 0.0250 (mol ) ⋅
+                                                 1013 × 100 (Pa = N ⋅ m - 2 )
+           = 6.11 × 10 − 4 (m 3 ) = 611(mL )
+
+
+       V=611mL
+
+
+
+
+Problem 11
+a) CO2 (M=44.0): face-centered cubic lattice, 4 molecules per one unit lattice:
+
+
+               44.0 g
+                      ×4
+        6 .02 × 10 23                44.0 × 4                   176
+    ρ=             −9   3
+                          =              3     ( 23 −27 )
+                                                          =            −4
+                                                                          = 1.67 × 10 6 g / m 3
+       (0.56 × 10 m)        6.02 × (0.56) × 10              1.057 × 10
+
+Preparatory Problems                                                                                                       7
+Solutions

@@ -1,0 +1,48 @@
+                           THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Torun 1978, Poland
+
+
+2. Write the calorimetric equation in its general form by means of which the neutralisation
+     heat can be calculated. Calculate the thermal effect for each neutralisation reaction
+     under investigation and give the value in relation to one mole of the water formed.
+
+
+     Densities of the solutions are as follows:
+      ρ(HCl) = 1.02 g cm-3
+      ρ(NaOH) = 1.04 g cm-3
+      ρ(NH3) = 0.99 g cm-3
+      ρ(CH3COOH) = 1.01 g cm-3
+     In the calculations consider the specific heat capacity value for the solutions equal to
+             -1   -1
+     4.19 J g K whereas the heat capacity of glass and thermometer may be neglected.
+3. Have you obtained equal results in all four cases? If not, order the particular reaction
+     systems according to the decreasing value of reaction heat. What reactions cause the
+     above mentioned differences? Express the reactions by means of chemical equations.
+4. The exact methods showed that neutralisation heat in the reaction of the strong acid
+                                                                                          +
+     with a strong base (i. e. the reaction heat when 1 mole of water is formed from H and
+        -                                 -1
+     OH ions) is equal to 57.57 kJ mol . Calculate the relative error of your determination.
+
+
+
+
+SOLUTION
+1.    In titrating a strong acid with a strong base, both phenolphthalein and methyl orange
+      can be used as acid-base indicators. The drop on the titration curve covers the colour
+      changes of both indicators (pH values from 4 – 10).
+      Only phenolphthalein can be used in the case when a weak acid is titrated with a
+      strong base because the neutralisation occurs at higher pH values (the colour
+      transition of phenolphthalein is in the region of pH = 8 – 10). A salt formed undergoes
+      hydrolysis (more precisely its anion) and the solution exhibits a basic reaction:
+                       -                                   -
+            CH3COO + H2O               CH3COOH + OH
+      In titrating a strong acid with a weak base or vice versa, methyl orange is used (pH =
+      3 – 4.5) and due to hydrolysis the resulting solution shows an acidic reaction:
+                                                      +
+            NH+4 + 2 H2O           NH3 . H2O + H3O
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                   165
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

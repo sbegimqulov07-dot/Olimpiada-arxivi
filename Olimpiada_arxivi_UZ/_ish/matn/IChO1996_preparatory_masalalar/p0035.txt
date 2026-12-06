@@ -1,0 +1,56 @@
+28a. Olimpiada Internacional de Química - Problemas preparatorios                             www.haibinh.tk
+
+
+
+3.- Estime la temperatura a la cual la concentración de bromo atómico en vapor de bromo saturado es 10-6% de la
+          concentración de bromo molecular. Evalúe la presión total y el número de átomos de bromo bajo tales
+          condiciones.
+
+
+          El cambio de entropía estándar en la reacción Br2 → 2Br es ∆S°dis = 104.5 J⋅mol-1.K-1. La temperatura
+crítica del bromo es de 311°C. Los vapores de bromo a todas las temperaturas y presiones usadas en este problema
+pueden ser tratados como gases ideales. La dependencia de temperatura de la entalpía y entropía pueden ser
+despreciada. Constante de los gases R = 8.31 J⋅mol-1.K-1 = 0.0821 l⋅atm⋅mol-1.K-1.
+
+
+
+
+          PROBLEMA 48.
+
+          La irradiación ultravioleta de un ámpula de cuarzo sellada que contiene una solución de
+perdeiterionaftaleno a la temperatura del nitrógeno líquido (77 K) permite la formación de tripletes de moléculas
+excitadas. Triplete significa tener dos electrones no apareados con spines paralelos. La formación de tripletes puede
+ser fácilmente observada visualmente, ya que si se desconecta la luz UV, un resplandor verde del ámpula es
+claramente visible en la obscuridad. Esta radiación, la cual continúa después de cortar la fuente de luz se llama
+fosforescencia, y sucede porque las moléculas inicialmente excitadas en el estado de singulete experimentan una
+transformación espontánea al estado basal vía algún estado intermediario triplete que se encuentra más bajo. La
+energía de fosforescencia es siempre más baja, y en algunos casos considerablemente más baja que la energía de la
+radiación primaria. En este caso, la fosforescencia de los tripletes de perdeiterionaftaleno ocurre en la parte visual
+del espectro alrededor de los 470 nm.
+
+
+1.- Calcule la energía del cuanto de fosforescencia J⋅mol-1.
+
+
+          El decaimiento de los tripletes ocurre de acuerdo a la ecuación de rapidez de reacción de primer orden con
+vida media t1/2 = 22 s. Durante un experimento típico el número estacionario de moléculas triplete en una muestra
+fue igual a 1⋅1017 .
+
+
+2.- Evalúe la intensidad (en cuantos⋅s-1) de la radiación ultravioleta que fue absorbida por la muestra en este
+          experimento. El rendimiento cuántico de la formación de tripletes (la proporción de el número de tripletes
+          formados al número de cuantos absorbidos) _T = 0.7.
+
+
+3.- ¿Cuánto tiempo puede ser visible la fosforescencia en este experimento después de cortar la irradiación UV? La
+          sensibilidad del ojo humano adaptado a la obscuridad es 5⋅10-17 J⋅s-1. Considerar que solamente el 0.1% de
+          todo los cuantos emitidos logran llegar al ojo. El rendimiento cuántico de fosforescencia (la proporción
+          de el número de cuantos emitidos al número de cuantos absorbidos) _P = 0.05.
+
+
+          Hay una forma alternativa y muy sensible para estudiar tripletes y especies similares que posean un
+momento magnético debido a electrones de spines no apareados. Tales especies son fácilmente registradas por
+
+
+
+                                                  Page 35 of 37

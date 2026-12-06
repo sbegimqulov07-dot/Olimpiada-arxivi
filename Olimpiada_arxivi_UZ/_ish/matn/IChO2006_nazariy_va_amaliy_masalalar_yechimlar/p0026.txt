@@ -1,0 +1,45 @@
+MHz): 203, 178, 173, 132 (for two identical carbons), 127 (for two identical
+carbons), 65, 49, 48.
+
+
+, chemical shift; H, integrals; d, doublet; dd, doublet of doublet; J, coupling
+constant; t, triplet; s, singlet
+
+
+
+
+Chorismate mutase is believed to stabilize the transition state of Claisen
+rearrangement. Thus it is an interesting target for inhibitor design. Inhibitors,
+called transition state analog (TSA)s that resemble the transition state (TS,
+e.g., the species in brackets “[ ]” above) of the reaction are designed to
+occupy the active site. Several inhibitors were designed and synthesized,
+and among them eight turned out to be potent inhibitors of the enzyme. The
+lower the IC50 (inhibitor concentration of 50% of the enzymatic activity) value,
+the better the inhibitor.
+                          CO2H                CO2H            CO2H
+         CO2H                                                                   CO2H
+
+
+
+           CO2H                  CO2H                CO2H                              CO2H
+                                                                         HO
+    OH                 OH                    OH              OH
+         1                 2                   3                 4                 5
+   IC50 = 2.5 mM     IC50 = 1.3 mM       IC50 = 0.78 mM     IC50 = 1.1 mM     IC50 = 5.3 mM
+                     HO2C                    CO2H                  Ha
+
+                                        Ha                  HO2C
+                       O                      O                      O
+                             CO2H                    CO2H                CO2H
+
+
+
+                     OH                      OH                    OH
+
+                        6                      7                     8
+                   IC50 = 0.017 mM      IC50 =0.0059 mM      IC50 = 0.00015 mM
+
+
+
+
+                                                                                              22

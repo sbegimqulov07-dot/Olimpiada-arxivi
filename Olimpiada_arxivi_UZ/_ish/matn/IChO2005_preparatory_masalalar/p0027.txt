@@ -1,0 +1,46 @@
+Problem 11: Electrochemistry of Inorganic Compounds
+
+Some inorganic compounds exhibit a variety of oxidation states, for example, many Mn
+compounds are known with oxidation states ranging from 0 to +7.                             The standard reduction
+potential of a half reaction is measured against the hydrogen electrode. In this problem, the
+              2+       -                                                        2+
+reduction Mn       + 2 e → Mn, E° = -1.18V is expressed as Mn                        (-1.18) Mn.     For Mn in acidic
+                                       3+            2+
+solution the reduction series: Mn               Mn        Mn can be represented as follows:
+                                                3+          2+
+                                            Mn       (1.5) Mn    (-1.18) Mn
+
+A redox reaction takes place spontaneously if the redox potential is positive. A Frost diagram, a
+plot of nE° (n is the number of electron transferred in the half reaction) of the reduction couple
+X(N) / X(0) against the oxidation number, N, of the element, is used to indicate the most stable
+                                                                                                      3+      2+
+species of the compounds in different oxidation states.                The Frost diagram of Mn             / Mn    / Mn is
+shown below.
+
+
+
+
+11-1    The reduction potential depends on the concentration of the species in solution.                          The Ksp
+                                -11
+        of MnCO3 is 1.8×10 .            Use the Nernst equation to determine the potential at 25°C for
+                                                                2+                   2+
+        the voltaic cell consisting of Mn(s) | Mn                 (aq) (1M)   || Mn    (aq) /   MnCO3 | Mn(s), if the
+                                2+                                                       -8
+        concentration of Mn          in the right hand side of the cell is 1.0 10 M.
+
+
+11-2    For oxygen, the standard reduction potential in acidic solution can be represented as:
+        O2 (0.70) H2O2 (1.76) H2O.               Construct the Frost diagram for oxygen, and use the
+        information contained in the diagram to calculate the reduction potential of the half
+        reaction for reduction of O2 to H2O.                        Could H2O2 undergo disproportionation
+        spontaneously?
+
+
+Xenon difluoride can be made by placing a vigorously dried flask containing xenon gas and
+fluorine gas in the sunlight.    The half-reaction for the reduction of XeF2 is shown below:
+                            +               -
+               XeF2(aq) + 2H (aq) + 2e → Xe(g) + 2HF(aq)             E° = 2.32V
+
+11-3    Use the VSEPR model to predict the number of electron-pairs and molecular geometry of
+
+                                                           15

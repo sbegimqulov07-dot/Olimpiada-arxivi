@@ -1,0 +1,38 @@
+                                                                                                  65
+
+
+
+
+                                                                              Fig. 2. Typical plots
+                                                                              of potentiometric
+                                                                              titration:
+                                                                              (a) titration curve of
+                                                                              an acid with a base;
+                                                                              (b) curve of the first
+                                                                              derivative;
+                                                                              (c) curve of the
+                                                                              second derivative.
+
+
+
+5.      (a) Calculation of phosphate amount
+With VNaOH,1 designating the volume of sodium hydroxide used in titration A, the amount needed
+to neutralize hydrochloric acid and the first proton of phosphoric acid is:
+                              nPO4 + nHCl (titrated) = cNaOH × VNaOH,1
+At the same time,
+     cHCl × VHCl (added) = nHCl (titrated) + 2nPO4 (HCl spent for the reaction with (NH4)2HPO4)
+Then,
+                            nPO4 = cHCl × VHCl (added) – cNaOH × VNaOH,1
+Since n(NH4)2HPO4 = nPO4, one finally gets:
+                           ω(NH4)2HPO4 = 10 × nPO4 × M(NH4)2HPO4 / mmixture
+
+(b) Calculation of the total amount of diammonium hydrophosphate and ammonium chloride
+With VNaOH,2 designating the volume of sodium hydroxide used in titration B (that is, spent for
+the neutralization of hexamethylene tetrammonium cation (CH2)6(NH+)4 obtained from the
+ammonium salts), one gets:
+                                  nNH4Cl + 2nPO4 = cNaOH × VNaOH,2
+The amount of phosphate n(NH4)2H3PO4 was determined in experiment A, which allows calculating
+the amount of NH4Cl
+                    nNH4Cl = cNaOH × VNaOH,2 – 2·(cHCl × VHCl – cNaOH × VNaOH,1)
+and its content in the mixture:
+                             ωNH4Cl = 10 × nNH4Cl × MNH4Cl / mmixture

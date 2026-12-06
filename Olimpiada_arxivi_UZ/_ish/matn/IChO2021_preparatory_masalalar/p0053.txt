@@ -1,0 +1,52 @@
+Problem 13. How to produce sulfuric acid and dilute it without explosion
+
+Japan is a country rich in sulfur resources. Sulfuric acid can be synthesized from sulfide-based mineral
+resources such as copper sulfide, iron sulfide, and lead sulfide.
+
+1.   When a mixture of chalcopyrite (CuFeS2) and silica sand (SiO2) is melted at high temperature in
+     the presence of oxygen in a blast furnace, sulfur dioxide is generated along with Cu2S and FeSiO3
+     (Reaction 1). The Cu2S obtained in Reaction 1 reacts with oxygen at high temperature to form
+     copper and sulfur dioxide (Reaction 2). Write the reaction formulae for Reaction 1 and Reaction
+     2.
+
+2.   Calculate how many kg of copper and how many liters of sulfur dioxide (at 25 °C, 1.00 bar) will
+     be obtained from 100 kg of pure chalcopyrite by the process described in Q1. Assume that all the
+     reactions proceed completely and that all gases are ideal gases.
+
+3.   Sulfur dioxide is oxidized to sulfur trioxide by air using a catalyst such as vanadium(V) oxide.
+     This oxidation proceeds exothermically, and the reaction reaches an equilibrium state as it is a
+     reversible reaction. Which of the following conditions is most appropriate to increase the
+     production ratio of sulfur trioxide? Choose one option from (1) to (4).
+
+     (1) Low temperature / Low pressure
+     (2) Low temperature / High pressure
+     (3) High temperature / Low pressure
+     (4) High temperature / High pressure
+
+4.   A mixture of sulfur dioxide (7.00 mol) and oxygen (3.00 mol) is placed in a 50.0 L heat- and
+     pressure-resistant container together with a catalyst. When the container is heated to 350 °C, the
+     pressure increases to 8.60 bar. Calculate how many moles of sulfur trioxide are generated in this
+     reaction.
+
+5.   The absorption of sulfur trioxide by concentrated sulfuric acid produces fuming sulfuric acid.
+     Subsequent dilution of the fuming sulfuric acid with dilute sulfuric acid can afford the desired
+     concentration of sulfuric acid. Calculate how many kg of 60% sulfuric acid are needed to dilute
+     20.0 kg of 32% fuming sulfuric acid (32% by weight SO3, 68% H2SO4) to obtain 98% sulfuric
+     acid. Assume that the volatilization of the components during the dilution is negligible.
+
+6.   8.0 kg of 98% sulfuric acid is diluted with water to give 60% sulfuric acid. Calculate the heat of
+     dilution Q [J] released by this dilution process. Note that when 1 mol of H2SO4 is diluted with n
+     mol of H2O, the heat of dilution Q0 [J] is expressed by the following formula:
+
+                                               7.47 × 108 × 𝑛
+                                      𝑄( [𝐽] =
+                                                   𝑛 + 1.80
+
+     The amount of heat required to raise the temperature of 1 g of water by 1 °C is 4.18 J (1 cal).
+     Calculate the increase in temperature that the released heat of dilution Q [J] would cause in 10 kg
+     of water (0 °C).
+
+
+
+
+                                                  50

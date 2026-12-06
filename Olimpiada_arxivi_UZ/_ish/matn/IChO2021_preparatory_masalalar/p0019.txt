@@ -1,0 +1,52 @@
+Part 3. Removal of dissolved oxygen
+3-1. A container (2.0 L) filled with water (1.0 L) has been left exposed to air for a long time at 1.0 bar
+     and 25 ∘ C. Calculate the mole fraction and mass of oxygen [mg] dissolved in the water. Here,
+     assume that the atmosphere contains 21% oxygen.
+
+3-2. The atmosphere in contact with this water is replaced with 1.0 bar argon and sealed, and the
+     mixture is stirred sufficiently for the gas–liquid equilibrium to be established at 25 °C. Calculate
+     the mole fraction of oxygen dissolved in the water. Here, the evaporation of water can be ignored
+     during the gas replacement.
+
+3-3. Calculate how many times the above operation must be repeated to reduce the mole fraction of
+     dissolved oxygen to 1 ppt (= 10-12) or less.
+
+Part 4. Complex formation in water
+Consider a mixture of two different gases (A and B) for which Henry's law holds. When gas molecules
+A and B do not interact with each other in either the gas phase or in water, the amount of each that will
+be dissolved in water is determined only by its partial pressure and does not depend on the partial
+pressure of the other gas. However, let us now consider the case in which A and B form a complex AB
+when they are dissolved in water:
+     A (l) + B (l) = AB (l)
+Let xi (i = A, B, AB) be the mole fraction of the dissolved species, and let KAB be the equilibrium
+constant for the above equation:
+     𝐾<= = 𝑥<= /𝑥< 𝑥= .
+Suppose that water (Vl =1.00 L) and a gas mixture are filled into a container (V = 2.00 L) at 25∘ C. The
+Henry coefficients of A and B are 1.0×104, and 2.0×104 bar, respectively, and KAB= 500. Answer the
+following questions:
+
+4-1. The initial partial pressures of each gas, 𝑃<( and 𝑃=( , are both 2 bar. Calculate the pressure of each
+     gas and the mole fractions of the dissolved gas molecules after the equilibrium is established.
+
+4-2. Calculate the percentage of the mole fraction of dissolved gas B relative to that found in Q4-1
+     when the initial partial pressure of gas A is increased to 10 bar.
+
+II. Adsorption of molecules on a metal surface
+Let us consider the adsorption of gas molecules on a metal surface under the following assumptions:
+(1) There are specific sites on the metal surface where the gas molecules are adsorbed; (2) when a gas
+molecule occupies an adsorption site, the site is blocked so that other molecules cannot be adsorbed at
+the occupied site; (3) the probability of the adsorption of a molecule onto an empty site does not depend
+on whether or not a molecule is adsorbed at the neighboring sites; i.e., molecules adsorbed on the metal
+surface do not interact with each other. Here, we define parameters relevant to the adsorption: 𝑆( [mol
+m-2] is the density of adsorption sites; 𝜃 = 𝑎/𝑆( is the coverage, where 𝑎 [mol m-2] is the number of
+adsorbed molecules per unit surface area; 𝑆 [mol m-2] is the number of empty sites per unit area.
+Answer the following questions:
+
+Part 5. Adsorption isotherm
+5-1. The surface is exposed to a gas at a pressure P. Let the reaction rate constants of adsorption and
+     desorption be 𝑘& and 𝑘% , respectively. Write an expression for the rates of adsorption and
+     desorption in terms of 𝑃, 𝑘& , 𝑘% , 𝑎, 𝑎𝑛𝑑 𝑆.
+
+5-2.Adsorption–desorption equilibrium is achieved when the adsorption and desorption rates are equal.
+
+                                                    16

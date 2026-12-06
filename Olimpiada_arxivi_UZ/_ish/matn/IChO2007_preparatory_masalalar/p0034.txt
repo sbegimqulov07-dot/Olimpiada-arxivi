@@ -1,0 +1,44 @@
+     b) Calculate the wavelength of light if the first reflection is observed for 2θ = 60°. The
+     radius of SiO2 microspheres is equal to 450 nm. The dispersion of SiO2 refraction in-
+     dex (that is, its dependence on wavelength) can be neglected.
+
+
+
+
+Problem 17. CHAMELEONIC COBALT
+
+
+Information was always regarded as the most valuable product resulting from mankind ac-
+tivity. It is not striking that recognition of this fact was followed by numerous efforts aimed
+at information safety. Cryptography seemed to be a convenient way to reach such safety
+from unrecorded time. Cryptography cannot be detached from sympathetic ink that be-
+comes visible only after special treatment, for instance, heating. History knows a number
+of recipes of such ink, among them that based on salts of cobalt(II). Being pale-pink in
+color, cobalt ink is virtually invisible when dried on paper. However, once heated with a
+candle flame, a letter written with such ink reveals hidden text colored in bright-blue.
+
+
+We know other applications of cobalt(II) salts, less secret, but dependent on the color tran-
+sition described above. Blue granules of silica-gel doped with Co(II) salt and placed into a
+desiccators to dry some product, become pink at last. This is the signal to regenerate sil-
+ica-gel (just to dry, since it accumulates too much water). Similarly, a paper soaked with
+saturated solution of CoCl2 turns blue in dry air due to formation of CoCl2·4H2O, and
+changes its color back to pink CoCl2·6H2O in a humid environment. Apparently, the paper
+works as a humidity meter, hygrometer.
+
+
+1. Using the thermodynamic data below, determine the threshold of air humidity (in %)
+specific to the response of such a hygrometer.
+
+
+                   Compound                o , kJ mol–1 S o , J mol–1 K–1
+                                    -D f H 298           298
+
+                   CoCl2·6H2O(cr)         2113.0               346.0
+                   CoCl2·4H2O(cr)         1538.6               211.4
+                   H2O(lq)                285.8                70.1
+                   H2O(g)                 241.8                188.7
+
+
+
+                                              34

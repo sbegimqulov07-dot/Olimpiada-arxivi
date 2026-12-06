@@ -1,0 +1,34 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: PRACTICAL
+
+
+
+
+ Solution:
+
+
+    Solutions used:
+     0.050 M pyr in cyclohexane
+     0.010 M I2 in cyclohexane
+    Path length (l): 1 cm
+    Total volume is 25 mL
+
+    Flask       Volume of pyr stock     Volume of I2 stock      [pyr], M          [I2], M
+                   solution/mL            solution/mL
+     F-0                0.0                    1.0                 0            4.0 × 10–4
+     F-1                1.0                    1.0             2.0 × 10–3       4.0 × 10–4
+     F-2                2.0                    1.0             4.0 × 10–3       4.0 × 10–4
+     F-3                3.0                    1.0             6.0 × 10–3       4.0 × 10–4
+     F-4                4.0                    1.0             8.0 × 10–3       4.0 × 10–4
+     F-5                5.0                    1.0             1.0 × 10–2       4.0 × 10–4
+
+I2 shows a band at 520 nm. A band at 420 nm arises by the formation of I2.pyr complex, while
+absorbance of the band at 520 nm decreases with the addition of pyr. Depending on the
+Scatchard equation, the following Scatchard plot has been obtained.
+
+           ∆𝐴
+P3.1. [𝑓𝑟𝑒𝑒 𝑝𝑦𝑟] = 𝐾∆𝜀𝐼2(0) − 𝐾∆𝐴
+
+
+
+
+                                                                                             187

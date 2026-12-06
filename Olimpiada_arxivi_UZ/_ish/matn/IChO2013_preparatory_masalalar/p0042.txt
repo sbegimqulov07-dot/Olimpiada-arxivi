@@ -1,0 +1,50 @@
+IChO-2013                                                                Preparatory Problems
+
+
+A and B are stable α-amino acids found in nature. Residue of one of these compounds is detected
+in proteins. Information about A, B, and С is summed up in the table below:
+
+                         Content, mass %
+                                                           Number of elements    Number of chiral
+Compound
+                                                          forming the compound      atoms
+                  С        Н               О
+
+     A          31.09     5.74            16.57                     5                    1
+
+     B          26.67     5.04            17.77                     5                    1
+
+     C          9.24      3.10      Is found in C                   4                    0
+
+It is also known that:
+•    A, B and С have molecular weight of less than 250 g/mole each;
+•    A, B and С contain C, H, N and O (not obligatory all these elements) in usual (native)
+     isotopic ratios;
+•    The number of nitrogen atoms obeys the following inequality: Nnitrogen (B)≥Nnitrogen(A).
+
+1.    Considering all possibilities for the number of nitrogen atoms in A and B, determine their
+elemental composition.
+
+2.    If you failed to get the answer in i. 1, take advantage of an additional hint: A and B contain
+the same number of nitrogen atoms.
+
+3.    Draw all possible structures of B (without stereochemical details).
+
+4.    If the provided data is sufficient, indicate the absolute configuration (R or S) at the
+stereocenters of the structures in i.3.
+
+During the experiment, samples of air exhaled by test animals were collected at definite time
+intervals. The following substances (in addition to other metabolites) were detected:
+
+              Detected gaseous compound           Density rel. H2   Precursor compound
+
+                            А1                           53                 A
+
+                            B1                           53.5               B
+
+                            C1                           56                 C
+
+5.    Draw the structures of A1 and B1, if it is known that A1 has only identical atoms of
+hydrogen and does not contain π-bonds.
+
+                                                    42

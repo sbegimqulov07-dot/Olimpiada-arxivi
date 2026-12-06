@@ -1,0 +1,47 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY        Preparatory problems: PRACTICAL
+
+
+      1 Pipette, 10 mL
+      1 Pipetting bulb
+
+Reagent and Standard Solutions
+
+1. 0.050 M pyr in cyclohexane (50 mL for each student, concentrations must be known
+accurately).
+2. 0.010 M I2 in cyclohexane (25 mL for each student, concentrations must be known
+accurately).
+
+Procedure
+
+1. Pipette the following volumes of stock solutions into six 25-mL volumetric flasks labeled as
+F-0, F-1, F-2, F-3, F-4, and F-5; dilute to the mark with cyclohexane; and mix them well.
+
+                 Flask           Volume of pyr stock           Volume of 𝐼2 stock
+                                    solution/mL                   solution/mL
+                  F-0                    0.0                           1.0
+                  F-1                    1.0                           1.0
+                  F-2                    2.0                           1.0
+                  F-3                    3.0                           1.0
+                  F-4                    4.0                           1.0
+                  F-5                    5.0                           1.0
+
+2. Use two glass absorption cells with solvent in both the sample and the reference cells and
+scan the wavelength between 350 and 800 nm to record a baseline.
+
+3. Record all spectra for the samples using this background.
+
+4. Measure the absorbance values at the wavelengths of the two maxima in each spectrum by
+subtracting the absorbance of the blank from each.
+
+Depending on the complexation reaction,
+
+                                               [𝐼2 . 𝑝𝑦𝑟]
+                                          𝐾=
+                                               [𝐼2 ][𝑝𝑦𝑟]
+
+Consider a series of solutions in which increments of pyr are added to a constant amount of I2.
+Letting I2(0) be the total concentration of I2 (in the forms I2 and I2.pyr), we can write
+
+
+
+                                                                                            109

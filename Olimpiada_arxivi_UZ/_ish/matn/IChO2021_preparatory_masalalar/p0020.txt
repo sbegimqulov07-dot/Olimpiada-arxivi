@@ -1,0 +1,51 @@
+    Let the equilibrium constant be 𝐾 = 𝑘& /𝑘% . Write an expression for the coverage θ at equilibrium
+    in terms of K and P.
+
+5-3. Express P in terms of 𝜃 and 𝐾 for the case of extremely low coverage (𝜃 ≪ 1).
+
+5-4. Metal particles (𝑚 = 100 g) are placed in a container (𝑉 = 1.00 m3) and a gas A is introduced into
+     the container at an initial pressure of 𝑃( = 100 Pa. The gas pressure decreases and then reaches a
+     constant value. Calculate the pressure of the gas [Pa] in the container and the amount of gas
+     molecules [mol] adsorbed on the surface of the metal particles. Here, assume that the surface area
+     of the metal particles per unit mass is 𝐴 = 10.0 m2 g-1; 𝑆( = 1.66 × 10-5 mol m-2; 𝐾 = 10.0 Pa-1;
+     the temperature of the system is constant at T = 300 K and the volume of the metal particles is
+     negligible.
+
+Part 6. Adsorption of mixed gas
+6-1. Consider the case in which two gases (A and B) are adsorbed on the metal surface. Assume that
+     these gases do not interact or react with each other (neither in the gas phase nor on the surface
+     after adsorption), and that an adsorption site can be occupied by either A or B. Express the
+     coverage of A and B (𝜃< and 𝜃= ) in terms of the partial pressures of the gases (𝑃< and 𝑃= ) as well
+     as the adsorption and desorption equilibrium constants (𝐾< and 𝐾= ).
+
+6-2. When gases A and B are filled into the same container as in Q5-4, the partial pressures of each
+     gas after reaching equilibrium are measured to be 𝑃< = 70.0 Pa and 𝑃= = 30.0 Pa. Calculate the
+     coverage of each gas adsorbed on the surface of the metal particles. Let the adsorption and
+     desorption equilibrium constants of gases A and B be 𝐾< = 10.0 Pa-1 and 𝐾= = 20.0 Pa-1,
+     respectively.
+
+6-3. Under the conditions where 𝐾< 𝑃< ≪ 1 and 𝐾= 𝑃= ≪ 1 , how can the coverage 𝜃< and 𝜃= be
+     approximated? Write approximate expressions in terms of 𝑃< , 𝑃= , 𝐾< , and 𝐾= .
+
+6-4. Gases A and B are introduced into the container described in Q5-4 and the system reaches
+     adsorption–desorption equilibrium. The partial pressure of gas A is found to be 70.0 Pa, which is
+     the same as in Q6-2, whereas the partial pressure of gas B is 60.0 Pa, which is twice that in Q6-2.
+     Calculate the percentage of coverage of gas A compared to that under the conditions of Q6-2.
+
+III. Note
+Comparing Part 4 and 6, we understand the following difference between gas dissolution in liquid and
+adsorption on metal surface. Under conditions where Henry's law holds, the dissolution of molecules
+into a liquid depends only on the partial pressure of the gas of interest. The same applies to adsorption
+onto a metal surface when the coverage is sufficiently low. However, even under conditions where
+Henry's law holds, if there is interaction and association between the molecules of the different species
+in the liquid, the amount of each species dissolved will depend not only on the partial pressure of the
+gas, but also on the partial pressure of the molecules of the other species. In contrast, as the coverage
+increases in the case of adsorption, the amount of adsorption for a given species will depend on the
+partial pressure of the molecules of the other species even if there is no interaction between the
+molecules of the different species. This is due to the finite number of sites where the molecules can be
+adsorbed on the metal surface.
+
+
+
+
+                                                   17

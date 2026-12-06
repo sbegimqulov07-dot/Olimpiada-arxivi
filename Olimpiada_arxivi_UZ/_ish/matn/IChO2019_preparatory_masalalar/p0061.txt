@@ -1,0 +1,52 @@
+Problem 21. Catalysis and stereoselective synthesis of
+cobalt glycocomplexes
+    Stereoselective synthesis of coordination compounds with chiral ligands is a blossoming field. This
+is mainly due to their potential applications in asymmetric catalysis and drug design. One strategy takes
+advantage of the sugar scaffold diversity by appending Lewis bases at selected positions around the
+sugar cycle (F. Cisnetti et al., Dalton Trans., 2007 and F. Bellot et al., Chem. Commun., 2005).
+
+Stereoselective synthesis of cobalt complexes
+
+Glycoligand L and its epimer L’ (on the C3 carbon) were first synthesized. Then, their
+corresponding cobalt complexes P and P’ were prepared:
+           O
+
+        N O        O O
+                    3               +   Co(ClO4)2.6H2O      +   NH4PF6                   P    +   salts
+           N                  O
+                          O
+               N
+
+                      L
+
+Below are gathered some results concerning physical and chemical studies on P and P’
+complexes.
+ Elemental analysis of a neutral salt of P Crystal structure of P (X-ray diffraction)
+                                                     Counter-ions have been deleted
+ C: 38.50%; H: 3.71%; N: 4.99%;
+ Co: 7.00 %; P: 7.35 %.
+
+ Visible spectrum of P (*)
+ λmax = 515 nm (ε = 50 L mol‒1 cm‒1)
+ (*) cP = 10‒2 mol L‒1 in an ethanol/acetone
+ (1/1) mixture
+
+ Spin state of P                                                                    Scheme of the
+ S = 3/2                                                                         coordination sphere
+
+
+1. Draw L’, the epimer of glycoligand L on C3, using the Cram representation.
+2. Thanks to the elemental analysis of a neutral salt of P, give the oxidation number of cobalt
+   in P. Deduce the electronic configuration of the corersponding free ion.
+3. Name the type of transition observed in the visible spectra of P.
+4. Draw and fill the d orbital diagram of P consistent with the measured spin state. Name the
+   type of field created by the ligand L (Low field/High field).
+5. Draw the coordination sphere of P’ (as shown in the inset).
+
+SOD-like activity
+
+Cobalt complex C’’ synthesized from glycoligand L’’ was tested for its potential superoxide
+dismutase-like (SOD-like) activity as this activity presents a pharmaceutical interest to protect
+
+
+51st IChO – Preparatory problems                                                                       61

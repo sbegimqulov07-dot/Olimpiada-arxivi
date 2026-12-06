@@ -1,0 +1,58 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY                                  Preparatory problems: THEORETICAL
+
+
+
+ Solution:
+
+
+17.1. a) working electrode / reference electrode
+
+17.2. c) 𝐻 +
+
+17.3. b) reversible
+
+17.4. Because the totally scanned potential window is 0.80 𝑉 − 0.00 𝑉 = 0.80 𝑉 × 2 =
+ 1.60 𝑉 = 1600 𝑚𝑉 and the scan rate is 100 𝑚𝑉/𝑠, the scanning time of each CV is calculated
+as 1600 𝑚𝑉/100 𝑚𝑉/𝑠 = 16 𝑠.
+
+17.5. Transferred electron number of the following possible electrochemical reaction of rutin
+can be found depending on the Nernst equation:
+
+                                                     (2−𝑛)
+𝑅𝑢𝑡𝑖𝑛 + 2𝐻 + + 𝑛𝑒 − → 𝑅𝑢𝑡𝑖𝑛𝐻2
+
+                                                    (2−𝑛)
+         0.0592     [𝑅𝑢𝑡𝑖𝑛𝐻2      ]
+𝐸 = 𝐸𝑜 −        𝑙𝑜𝑔
+            𝑛       [𝑅𝑢𝑡𝑖𝑛][𝐻 + ]2
+
+                                                     (2−𝑛)
+         0.0592      [𝑅𝑢𝑡𝑖𝑛𝐻2                                   ]
+𝐸 = 𝐸𝑜 −        (𝑙𝑜𝑔                                                + log[𝐻 + ]−2 )
+            𝑛           [𝑅𝑢𝑡𝑖𝑛]
+
+
+                                                    (2−𝑛)
+      0.0592     [𝑅𝑢𝑡𝑖𝑛𝐻2                                   ]       0.0592
+       𝑜
+𝐸=𝐸 −        𝑙𝑜𝑔                                                −          log[𝐻 + ]−2
+         𝑛          [𝑅𝑢𝑡𝑖𝑛]                                            𝑛
+
+                      (2−𝑛)
+           [𝑅𝑢𝑡𝑖𝑛𝐻2           ]
+Because          [𝑅𝑢𝑡𝑖𝑛]
+                                  is constant, we can assume that
+
+                                   (2−𝑛)
+       0.0592         [𝑅𝑢𝑡𝑖𝑛𝐻2             ]
+𝐸𝑜 −            𝑙𝑜𝑔        [𝑅𝑢𝑡𝑖𝑛]
+                                               =a
+           𝑛
+               0.0592 × 2
+𝐸=𝑎−                      pH
+                   𝑛
+
+
+
+
+                                                                                                                      120

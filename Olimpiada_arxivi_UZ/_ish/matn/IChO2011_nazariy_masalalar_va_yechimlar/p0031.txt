@@ -1,0 +1,62 @@
+Name:                                                                                Code:
+ E                                                                F
+                R OH                          S OH                                       OCOCH3
+                               or
+                                              S      OH                                         OCOCH3
+                R        OH
+                                                                                   or
+                               (2 pt)
+                                                                                         OCOCH3
+
+
+                                                                                                 OCOCH3
+
+                                                                                         (1 pt)
+ G1 andG2                                                                   H
+                                                                                                OCOCH3
+
+  Br              OCOCH3                 Br          OCOCH3
+                                                                                                     OCOCH3
+
+ Br                     OCOCH3           Br                OCOCH3                               (2 pt)
+          (1 pt)                        (1 pt)
+
+
+
+
+Reaction of H with singlet oxygen (in situ generated) affords I. Although two isomers are
+theoretically possible, I is formed as the single isomer due to steric hindrance and electronic
+repulsion.
+The reaction of I with excess LiAlH4 results in the formation of J. The C-13 NMR spectrum of J
+shows 8 signals, two in the sp2region.
+Reaction of J with excess acetyl chloride in the presence of pyridine yields K. Subsequent reaction
+of K with OsO4 in the presence of 4-methylmorpholine 4-oxide (NMO) gives stereoisomers L and
+M.
+Upon reduction with excess LiAlH4, L and M give the stereoisomers 1a and 1b, respectively.
+
+       O2(1 g)            LiAlH4                          CH3COCl
+                         (excess)                                               OsO4, NMO
+H                   I                   J (C8H14O4)         (excess)
+                                                                            K                   L+M
+       CH2Cl2            Et2O, 0 C  o                     pyridine, 25 oC        acetone
+         o
+       25 C                                                                     0 oC    25 oC
+                                                                                                  LiAlH4 (excess)
+                                                                                                  in THF
+ O2 (1 g ) = Singlet oxygen                                                                         o
+                                                                                                  25 C
+
+
+                                                                                                OH
+                                                                                        HO           OH
+
+
+                                                                                        HO
+                                                                                                          OH
+                                                                                                OH
+                                                                                         1a and 1b
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                                            28

@@ -1,0 +1,27 @@
+                                                                                             45
+Screenshot of the webpage http://en.wikipedia.org/wiki/Proteinogenic_amino_acid dated
+20.10.2012 is given below. Being irresponsible of these mistakes, authors of the problem
+promise to correct the data after publishing the Solutions to Preparatory problems.
+
+
+
+
+At the same time, the pKa values found at the other webpage
+(http://en.wikipedia.org/wiki/Amino_acid) are correct.
+
+3.      One should analyze all five variants of dipeptides (with no regard to N- and C-termini)
+from i. 2 by calculating masses of corresponding precipitates. Typical procedure is given below
+for the correct answer (Cys-Sec):
+                    C6H12N2O3SSe + 9.5O2 → 6CO2 + SO2 + SeO2 + N2 + 6H2O (1);
+                                    Ca(OH)2 + CO2 → CaCO3↓ + H2O (2);
+                                     Ca(OH)2 + SO2 → CaSO3↓ + H2O (3);
+                                    Ca(OH)2 + SeO2 → CaSeO3↓ + H2O (4).
+Number of moles of dipeptide: 1.000 g 271.19 g/mol = 3.687 ∙ 10−3 mol. Thus, the mass of
+precipitate is:
+        m precipitate = 3.687 ∙ 10−3 mol ∗ 6 ∗ 100.09 + 120.14 + 167.04 g/mol = 3.273 g
+However, further calculations according to the equations of chemical reactions of precipitate
+dissolution in hydrochloric acid
+                                   CaCO3 + 2HCl → CaCl2 + CO2↑+ H2O (5);
+                                   CaSO3 + 2HCl → CaCl2 + SO2↑+ H2O (6),
+provide for contradictory results. Gas volume given in the task is by approx. 15% less than that
+obtained from the calculations. The only reason behind the difference is the deficiency of

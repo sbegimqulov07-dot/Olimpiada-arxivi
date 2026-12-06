@@ -1,0 +1,46 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                      Problems & Solutions
+
+
+
+6.8. Calculate the amount of H2(g) (in moles) produced according to the reaction given at the
+beginning of the task for one cycle of the engine.
+
+Part 2
+Interstellar journeys can be done by using diborane as rocket fuel. Combustion of diborane is
+shown below:
+
+                             B2H6 (g)+ 3O2 (g) → B2O3 (s) + 3H2O (g)
+
+Combustion of diborane is experimented in a 100 L closed container at different temperatures
+and the equilibrium amounts were recorded.
+
+                                                   8930 K                    9005 K
+             B2H6(g)                              0.38 mol                  0.49 mol
+             H2O(g)                               0.20 mol                  0.20 mol
+
+Partial pressure of O2 (g) was stabilized to 1 bar and kept constant at all conditions. Assume
+that in this hypothetical universe; ΔrS° and ΔrH° are independent of temperature, the standard
+molar entropy (S°) of B2O3(s) does not change with pressure, all the gas species behave as an
+ideal gas, and all species remain in the same phase, without any further decomposition before
+or after reaction, at all temperatures then:
+
+6.9. Calculate Kp (pressure based equilibrium constant) at 8930 K and 9005 K.
+
+6.10. Calculate ΔrG° of the reaction in terms of kJ mol-1 at 8930 K and 9005 K. (If you failed
+to find Kp, please use Kp (8930 K) =2, Kp (9005 K) = 0.5)
+
+6.11. Calculate ΔrG°(in terms of kJ mol−1 ), ΔrH° (in terms of kJ mol−1 ), and ΔrS°
+(in terms of J mol−1 K −1)of the combustion reaction at 298 K. (If you failed to find Kp, please
+use Kp (8930 K) =2, Kp (9005 K) = 0.5)
+
+6.12. Tick the correct answer in the table by determining whether combustion reactions are
+favored or not at given T below under standard pressure (1 bar).
+
+                                       favored                      Unfavored
+          298 K                           ☐                            ☐
+         8930 K                           ☐                             ☐
+         9005 K                           ☐                             ☐
+         9100 K                           ☐                             ☐
+
+
+                                                                                                 53

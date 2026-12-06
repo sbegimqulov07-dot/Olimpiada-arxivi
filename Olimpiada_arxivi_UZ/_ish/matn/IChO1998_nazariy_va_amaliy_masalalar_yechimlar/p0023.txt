@@ -1,0 +1,55 @@
+Name:                                                                               Team Code:
+
+
+Problem 1                                                                                        20 points
+1-1. What is the lead compound that precipitates in Step 2?
+         PbCl2 or any hydroxo species etc.
+                                                                         1 mark
+1-2. Write a balanced ionic equation that explains the disappearance of the lead
+     compound that precipitated in Step 3 (at pH 6).
+                                   PbY
+                             2-           2-           +             -
+         PbCl2(s) + H2Y                        + 2 H + 2 Cl                                   or similar
+                                                                                                              4-
+                                                                                      -1/2 mark for H4Y or Y
+                                                                                                     1 mark
+1-3. What is the purpose of the hexamine in Step 5 of this analysis? Tick one.
+                   It complexes the tin
+         3         It forms a pH buffer
+                   It reacts with oxides of nitrogen and chlorine
+                   It is a pH indicator
+                                                                                                     1 mark
+1-4. What is the purpose of the Xylenol Orange in this analysis? Tick one.
+                   It complexes the tin
+                   It acts as a pH buffer
+         3         It is a metallochromic indicator
+                   It is a pH indicator
+                                                                                                     1 mark
+1-5. Write balanced ionic equations for the reactions that occur (i) during the titration
+     and (ii) are responsible for the colour change at the endpoint in Step 6 of the
+     analysis.
+         The standard lead solution is used to complex the excess EDTA from step 5. Some
+                                                                2-
+         of the EDTA is already tied up as stable SnY and PbY complexes. These species
+                                                                    2-
+         are not involved in the titration here. EDTA is mainly H 2Y at pH 6, so in the following
+                        2-
+         equations, H2Y must be used.
+                             PbY
+             2+        2-           2-          +
+         Pb       + H2 Y                 + 2H                   or similar
+                                                           2+
+         At the endpoint, a slight excess of Pb                 forms a red complex with the xylenol orange
+         indicator
+                  + XO (yellow)  PbXO
+             2+                                 2+
+         Pb                                          (red) or similar
+         The titre here allows the calculation of excess EDTA, and therefore the total amounts
+         of Sn+Pb to be determined.
+                                                                                                    2 marks
+1-6. What is the role of the NaF in Step 7 of the analysis? Tick one.
+         3         It complexes the tin
+                   It acts as a pH buffer
+
+
+Official version                                                                                      1 of 17

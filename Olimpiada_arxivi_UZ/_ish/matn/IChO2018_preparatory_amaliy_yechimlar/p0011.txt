@@ -1,0 +1,37 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+P4.5 A typical set of results is as follows:
+       Temperature           Induction                          Periods of oscillation / s
+          / °C               period / s          1st
+                                                                   2nd               3rd           Average
+           25.0               149.78           96.97             94.92              96.69            96.19
+           27.0               124.26           76.92             75.23              77.12            76.42
+           29.0               104.56           61.09             61.18              60.81            61.03
+           31.0                84.92           46.90             45.90              45.78            46.19
+           33.0                76.36           41.30             40.26              40.70            40.75
+
+      This yields the following values of 1/T and natural logarithms:
+
+            T−1 / 10−3 K−1          ln (induction period / s)            ln (period of oscillations / s)
+                3.354                       5.00917                                 4.5664
+                3.332                       4.82238                                 4.3363
+                3.310                       4.64976                                 4.1113
+                3.288                        4.4417                                 3.8328
+                3.267                        4.3355                                 3.7075
+
+      We obtain two graphs that look very similar, but they yield different values of Ea:
+
+
+
+
+      The slope of the graph with the induction periods is 7 890 K, therefore the corresponding
+      activation energy is 7 890 K × R = 65.6 kJ mol−1. The slope of the graph made for the periods
+      of oscillation is 10 140 K, thus the activation energy is 10 140 K × R = 84.3 kJ mol−1. The
+      activation energy determined from the induction periods is closer to the reference value for
+      cerium, whereas the activation energy determined for the periods of oscillation is closer to
+      the reference value for ferroin, despite the fact that cerium is in large excess.
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                            www.50icho.eu                  10

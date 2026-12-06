@@ -1,0 +1,50 @@
+                                                                      Preparatory Problems
+
+      of collisions between the reactants. The collision rate is given by
+                                                                   1/ 2
+                                                  ⎛ 8kT ⎞
+                           ZAB = σ vrel nA nB = σ ⎜     ⎟                 nA nB
+                                                  ⎝ πμ ⎠
+
+      Here, vrel = (8kT/πμ)1/2 is the mean relative velocity of the collision partners
+      and σ is the collision cross section (the effective size of one reactant as
+      ‘viewed’ by the other). Often, σ is set equal to π(rA + rB)2, where rA and rB are
+      the radii of reactants A and B. nA and nB are the number densities of the two
+      reactants.
+
+      The exponential term, exp(-E0/RT), reflects the fact that a collision will only
+      lead to reaction if the collision energy exceeds the activation barrier.
+
+      The overall rate is therefore
+                                        1/ 2
+                              ⎛ 8kT ⎞
+                       rate = ⎜     ⎟          σ exp(-E0/RT) nA nB
+                              ⎝ πμ ⎠
+
+     and we can identify the rate constant as
+                                                   1/ 2
+                                       ⎛ 8kT ⎞
+                                    k= ⎜     ⎟            σ exp(-E0/RT)
+                                       ⎝ πμ ⎠
+
+c)    From part (a), we have A = 3.81 x 10-11 cm3 molecule-1 s-1. We can identify A
+      from the simple collision theory expression as
+                                                     1/ 2
+                                        ⎛ 8kT ⎞
+                                     A= ⎜     ⎟             σ
+                                        ⎝ πμ ⎠
+                         1/ 2
+                 ⎛ πμ ⎞
+     so that σ = ⎜     ⎟        A
+                 ⎝ 8kT ⎠
+
+     The reduced mass of H + C2H4 is
+
+            m ( H ) m (C 2 H 4 )   1 × 28
+      μ=                         =        = 0.9655 g mol −1 = 1.603 × 10 −27 kg
+           m(H) + m(C 2 H 4 ) 1 + 28
+
+     giving
+
+
+                                               7

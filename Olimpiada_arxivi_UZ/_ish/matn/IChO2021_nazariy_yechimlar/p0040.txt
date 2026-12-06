@@ -1,0 +1,59 @@
+                                                                               Q5-7
+IChO
+
+
+
+                                                                                          English (Official)
+
+
+The precipitate of unreacted Na2 SiF6 and NaCl, which was removed by filtration in the initial step (under-
+lined), was completely dissolved in water to give an aqueous solution (solution K; 10.0 L).
+Then, additional precipitation titrations using solution G were carried out, and the endpoints of the titra-
+tions with G were as follows:
+·For solution J (entire amount): 61.6 mL.
+·For 100 mL of solution K: 44.4 mL.
+It should be noted here that the coexistence of NaCl or SiO2 has no effect on the precipitation titration.
+
+    B.2     Calculate the mass of the NaCl produced in the reaction vessel (information           15pt
+            underlined), and calculate the mass (𝑥 [g]) of the Na2 SiF6 used as a starting
+            material.
+
+
+  3 SiF4 + 2 H2 O ⟶ SiO2 + 2 H2 SiF6
+  The ratio of the consumed SiF4 and the generated H2 SiF6 should be 3:2.
+  As Na2 SiF6 reacts with Ce2 (SO4 )3 in a 1:1 ratio, the amount of SiF62– in the aqueous solution J is
+  (6.034 × 10–2 mol L−1 ) × (61.6 × 10−3 L) = 3.717 × 10–3 mol. Considering the equation shown above,
+                                                                 3
+  10 mL of the diluted solution H contains 3.717 × 10–3 mol × = 5.576 × 10−3 mol of SiF4 . Thus, 1.00
+                                                                 2
+                                                          1000
+  L of diluted solution H contains 5.576 × 10–3 mol ×          = 5.576 × 10−1 mol of SiF4 .
+                                                           10
+  The amount of fluorine atoms that replace the chlorine atoms of CCl4 should be twice the amount
+  of SiF4 formed during the reaction. Thus, 2 × 0.5576 = 1.115 mol of F– should replace Cl– to result in
+  the formation of NaCl. 1.115 mol × 58.44 g mol–1 = 65.17 g of NaCl was formed.
+  Ans.: 65.2 g (NaCl)
+  As Na2 SiF6 reacts with Ce2 (SO4 )3 in a 1:1 ratio, the amount of SiF62− in 100 mL of aqueous solution
+  K is 44.4 × 10−3 L × (6.034 × 10−2 mol L−1 ) = 2.679 × 10−3 mol. Accordingly, the residual amount
+                                                                       10.0 L
+  of Na2 SiF6 in 10.0 L of aqueous solution K is 2.679 × 10−3 mol ×            = 0.2679 mol. In total, the
+                                                                      100 mL
+  amount of Na2 SiF6 used as a starting material is (0.2679 mol + 0.5576 mol) × 188.0 g mol–1 = 155.2 g
+  Ans.: 155 g (Na2 SiF6 )
+
+  15 points in total:
+  ·10 points for the correct amount of NaCl:
+  +3 points for the amount of SiF62– in solution J (3.717 × 10–3 mol)
+  +2 point for the amount of SiF4 in 10 mL of the diluted solution H (5.576 × 10−3 mol)
+  +2 point for the amount of SiF4 in 1.00 L of the solution H (5.576 × 10−1 mol)
+  +2 points for the amount of NaCl in mol (1.115mol)
+  +1 point when the amount of NaCl is shown in gram.
+  ·5 points for the correct amount of Na2 SiF6 :
+  +2 points for the amount of SiF62– in solution K (2.68 × 10–3 mol)
+  +1 point for the amount of SiF62– before dilution to prepare solution K (2.68 × 10–1 mol)
+  +1 point for the addition of the amount of SiF4 in solution H (8.26 × 10–1 mol)
+  +1 for answering the initial amount of Na2 SiF6 in [g].
+
+
+    B.3     77.8% of the CCl4 used as a starting material was unreacted. Calculate the mass       8pt
+            of CF3 Cl generated.

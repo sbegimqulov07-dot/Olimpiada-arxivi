@@ -1,0 +1,29 @@
+                                        NAME:
+
+                                        STUDENT CODE:
+
+
+
+At equilibrium, the number of particles per unit volume at different heights may be
+modelled according to a Boltzmann distribution:
+
+                                 nh        ⎡ Eh − Eh0 ⎤
+                                     = exp ⎢ −        ⎥
+                                 nh0       ⎣   RT ⎦
+
+where nh is the number of particles per unit volume at height h,
+
+       nh0 is the number of particles per unit volume at the reference height h0,
+
+       Eh is the gravitational potential energy per mole of particles at height h
+       relative to the particles at the bottom of the tube,
+
+       R is the gas constant, 8.3145 J K–1 mol–1.
+
+A graph of ln(nh / nh0) against (h – h0), based on the data in the table above, is shown
+below. The reference height is taken to be 5 μm from the bottom of the tube.
+
+
+
+
+                                     Page 10 / 15

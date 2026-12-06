@@ -1,0 +1,54 @@
+Name:                                                        Code: XXX-
+
+Problem 8                                            7 % of the
+total
+      8a 8b 8c 8d 8e 8f 8g 8h 8i Task 8
+      3 3 4 2 3 2 7 3 5 32
+
+
+Ms. Z was a bright student, whose research project was to measure the complexation of
+all lanthanide(III) ions with newly designed complexing ligands. One day she monitored the
+UV-vis absorption with Ce(III) and a particularly poor complexing ligand in a
+spectrophotometer. She noticed that some small bubbles had formed in the closed cell by
+the end of the 12-hour experiment. Soon she realized that the presence of the ligand is not
+necessary to see the bubble formation, and continued her experiments with an acidified
+CeCl3 solution. Bubble formation never occurred when she just kept the solution in the
+spectrophotometer without turning on the instrument. Next, Ms. Z used a small quartz
+flask, in which she dipped a chloride ion selective electrode and could also withdraw
+samples regularly for spectrophotometric measurements. She calibrated the chloride ion
+selective electrode using two different NaCl solutions and obtained the following results:
+
+      cNaCl (mol/dm3) E (mV)
+      0.1000          26.9
+      1.000           32.2
+
+a)    Give a formula to calculate the chloride ion concentration of an unknown sample
+      based on the electrode voltage reading (E).
+
+
+[Cl] =      [Cl ]  10( E 32.2mV )/59.1mV
+
+Ms. Z also determined the molar absorption coefficient for Ce3+ (ε = 35.2 dm3mol1cm1) at
+295 nm, and, as a precaution, also for Ce4+ ( = 3967 dm3mol1cm1).
+
+b)    Give a formula to calculate the Ce3+ concentration from an absorbance reading at
+      295 nm (A) measured in a solution containing CeCl3 (cuvette path length: 1.000 cm).
+
+                                 A295 nm
+[Ce3+] =        [Ce3  ] 
+                             35.2 dm3mol1
+
+Ms. Z prepared a solution which contained 0.0100 mol/dm3 CeCl3 and 0.1050 mol/dm3
+HCl, and began her experiment by turning on a quartz lamp. HCl does not absorb at 295
+nm.
+
+c)    What were the expected initial absorbance and voltage readings?
+
+A295nm= [Ce ] = 0.0100 mol/dm  A295nm= 0.352
+           3+                3
+
+
+
+E=         [Cl] = 3·0.0100 mol/dm3 + 0.1050 mol/dm3 = 0.1350 mol/dm3  E = 19.2 mV
+
+40th IChO Theoretical Problems, Official English version                                25

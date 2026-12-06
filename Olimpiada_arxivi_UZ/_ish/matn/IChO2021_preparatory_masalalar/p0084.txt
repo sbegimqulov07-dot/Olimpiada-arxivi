@@ -1,0 +1,51 @@
+Problem 24. E-Z chemistry
+
+Alkenes can undergo trans/cis isomerization upon photoirradiation as shown below, and the
+isomerization process can be accelerated by adding a sensitizer that is excited upon absorption of light
+and subsequently transfers this energy to the alkenes.
+                                              R2       hν
+                                                              R1         R2
+                                         R1
+                                          trans                    cis
+This photo-induced trans/cis isomerization also occurs in certain cycloalkenes, which contain
+connected substituents R1 and R2. In general, trans-cycloalkenes that contain a 7- to 9-membered ring
+are highly reactive due to their intrinsic ring strain. Their two faces of the π-plane can be distinguished
+by the reactivity, as one face is blocked by the carbon chain within the ring, while the other unblocked
+face can engage selectively in chemical reactions.
+Moreover, asymmetric syntheses can be achieved by exposing cycloalkenes to irradiation in the
+presence of a chiral sensitizer. For instance, as shown in the scheme below, photoirradiation of
+cycloheptene (1) at low temperature in the presence of chiral sensitizer 2 generates 3, which undergoes
+a Diels–Alder reaction with 1,3-diphenylisobenzofuran (4) to enantioselectively afford optically active
+5. Under the same photoirradiation conditions, the reaction of 3 with OsO4 (6) results in the formation
+of optically active 7.
+                                                                              Ph
+
+                                                                              O
+                                                                                        Ph
+
+                                                                         4    Ph
+                                                                                         O
+                           hν                                       –70 °C
+                   Chiral sensitizer 2
+                        –70 °C                                                          Ph
+                                                   3                                     5
+
+
+           1                                                        OsO4 (6)
+                                                                                         7
+                                                                     –70 °C
+
+
+                                                                          Me Ph
+                                      RO2C             CO2R              Me
+               Chiral sensitizer 2:
+                                                               R=
+                                      RO2C             CO2R
+                                                                                   Me
+
+1.   Draw the structures of 3 and 7 and clearly identify the stereochemistry where necessary.
+
+
+
+
+                                                        81

@@ -1,0 +1,40 @@
+10.2)
+
+
+
+
+10.3) Given that         H3L2+ : the most acidic form
+                         H2L+ : the first intermediate form
+                         HL : the second intermediate form
+                         L-: the most basic form
+        CH3 L2+ = [H3L2+] + [H2L+] + [HL] + [L-] = 0.1 mol dm-3
+
+        total mol of H3L2+ = (0.100 mol dm-3)(0.1 dm3) = 0.01 mol
+
+        total mol of H3L2+ = (mol H3L2+) + (mol H2L+) + (mol HL) + (mol L-) = 0.01 mol
+
+        At pH = 9.5, [H+] = 10-9.5 mol dm-3
+
+        At pH = 9.5, the equilibrium moles of all forms can be calculated as follow;
+                                                      [𝐻 + ]3
+        mol H3L2+ = total molH3 L2+ ([𝐻+]3 +𝐾 [𝐻+ ]2 +𝐾 𝐾 [𝐻 +]+𝐾 𝐾 𝐾 ) = 1.14 × 10−8 mol (negligible)
+                                               1          1 2        1 2 3
+
+
+
+
+                                                   𝐾 [𝐻 + ]2
+        mol H2L+ = total molH3 L2+ ([𝐻+]3 +𝐾 [𝐻+]21+𝐾 𝐾 [𝐻 +]+𝐾 𝐾 𝐾 ) = 2.497 x 10-3 mol
+                                              1          1 2        1 2 3
+
+
+
+
+                                                   𝐾1 𝐾2 [𝐻 + ]
+        mol HL = total molH3 L2+ (                                            ) = 6.88 x 10-3 mol
+                                   [𝐻 + ]3 +𝐾1 [𝐻 + ]2 +𝐾1 𝐾2 [𝐻 + ]+𝐾1 𝐾2 𝐾3
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                          11

@@ -1,0 +1,48 @@
+     th
+51 International Mendeleev Olympiad, 2017                                                          Astana
+2nd theoretical tour                                                                             Solutions
+miR-122              3'-UGUUUGUGGUAACAGUGUGAGGU-5'
+compl. RNA 3'-UGGA-…-AUUAU-…-CUGUGAGGUGGUACUUAGUGAGGGG-5'
+(1.5 point for each miR-122 molecule, 3 points in total).
+3.        Since thymidine is opposite to adenosine in a DNA-RNA duplex, one needs to find vicinal
+adenosines (AA) in the miR-122 molecule. This is found only once:
+                               3'-UGUUUGUGGUAACAGUGUGAGGU-5'
+                th
+          The 9 adenosine located next by one nucleotide residue to the AA pair allows choosing the
+further direction:
+                               3'-UGUUUGUGGUAACAGUGUGAGGU-5'
+          The DNA analog of miravirsen being anti-parallel to miR-122, its structure is (2 points):
+                                       5'-CCATTGTCACACTCC-3'
+4.        The completely protonated form of adenosine-5'-monophosphate has the molecular formula of
+C10H14N5O7P. Comparison of the latter with that of Z reveals that AMP formally loses one O atom
+and gains С and S atoms as a result of the AMP→Z transformation. Since:
+•         Hydroxyl groups at the 3'- and 5'- С atoms are involved in phosphodiester bonds formation;
+With due account for:
+•         The structure of intermediates in the synthesis of Z;
+•         High resistance of Z-based polymers towards hydrolysis (lacking 2'-OH);
+•         Presence of an additional cycle together with the “extra” carbon atom
+one can conclude that the hydrocarbon moiety should contain the additional methylene bridge
+between 2'- and 4'- C atoms. The corresponding nucleoside is:
+                                                                    NH2
+                                                            N           N
+
+                                            HO              N       N
+                                                    O
+
+
+                                                 OH O
+          The unchanged nitrogenous base residue together with calculation of the molecular formula of
+the phosphoric acid residue reveal that O atom is substituted by S atom in it:
+                                                                        NH2
+                                                                N           N
+                                           S
+                                        HO P O                  N       N
+                                           OH           O
+                                                                                Z
+
+                                                   OH O
+          The tautomeric form with –SH group is also accepted. Phosphorothioate (PS) modification of
+the RNA chain skeleton protects miravirsen from fast nuclease-assisted degradation (3.5 points).
+
+
+                                                    - 16 -

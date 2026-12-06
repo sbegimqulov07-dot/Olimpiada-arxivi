@@ -1,0 +1,37 @@
+                                THE NINTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Bratislava 1977, Czechoslovakia
+
+
+
+
+                   [H+ ][B- ]                [H+ ][B- ]
+      K a (HB) =                 ⇒ [HB] =                                       (5)
+                     [HB]                    K a (HB)
+
+     By substituting (4) and (5) into (1):
+
+                               [H+ ]                   [H+ ] 
+      [Cu + ] = [ A − ] 1 +            + [B − ] 1 +
+                                                  
+                                                                  
+                                                                               (6)
+                             K a (HA )               K a (HB ) 
+
+     By substituting (2) and (3) into (6):
+
+                  K s (CuA )       [H+ ]  K s (CuB)          [H+ ] 
+      [Cu + ] =              1 +            +          1 +                  (7)
+                    [Cu + ]     K a (HA )   [Cu + ]     K a (HB) 
+
+
+                                     [H+ ]                       [H+ ] 
+      [Cu + ] =    K s (CuA ) 1 +             + K s (CuB) 1 +           
+                                   K a (HA )              
+                                                                 K a (HB) 
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,           130
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

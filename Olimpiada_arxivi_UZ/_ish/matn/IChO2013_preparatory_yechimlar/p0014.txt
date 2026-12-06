@@ -1,0 +1,45 @@
+                                                                                                      14
+                                                 r2 = r3
+Applying the rate laws we get:
+
+                                    k1[S2O82–] = k4[CO2–][SO4–]
+
+                               k2[HCOO–][SO4–] = k3[CO2–][S2O82–]
+Hence
+                               [CO2–] = (k1k2)1/2(k3k4)–1/2[HCOO–]1/2
+
+                          [SO4–] = (k1k3)1/2(k2k4)–1/2[S2O82–][HCOO–]–1/2
+The rate of the reaction is equal to the rate of formate consumption:
+r = r2 = k2[HCOO–][SO4–] = (k1k2k3)1/2k4–1/2[HCOO–]1/2[S2O82–] = keff[HCOO–]1/2[S2O82–]
+        A more complex mechanism includes the formation of OH radicals and several chain
+termination reactions. That’s why the given rate law is valid only for a limited range of reactant
+concentrations.
+
+
+4. The rate-determining step is the addition of azide ion to the solvent, carbon disulfide:
+                                                               N
+                                          -                N         -
+                                CS2     N3                          S
+                                                           N
+                                                               S
+
+The oxidation of this ion by iodine is a series of fast reactions. The overall rate of the reaction
+                                        I2 + 2N3– = 3N2 + 2I–
+is half of that of the azide-CS2 reaction:
+                                         r = ½ k[N3–][CS2].
+Introducing the effective constant keff = ½ k[CS2] we get:
+                                              r = keff[N3–].
+
+
+5. The reaction mechanism includes several steps. The first step is the reversible addition of
+DABCO to ester:
+                                                                              O
+
+                   N                  COOR2                                       OR2
+                           +
+                                                                        N
+                   N
+                                                                N
+
+The next two steps are the reversible additions of two molecules of aldehyde to the zwitter ion
+formed in the previous step:

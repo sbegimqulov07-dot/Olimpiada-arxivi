@@ -1,0 +1,56 @@
+                                                                             Student Code:
+
+2. Mark the box that corresponds to the correct definition of the relationship between
+the structures you have drawn in each of the above cases A and B.
+
+                   enantiomeric                             diastereomeric
+A I, II
+
+                   enantiomeric                             diastereomeric
+B I ,II
+
+
+During peptide synthesis, in order to form a new peptide bond the carboxyl group has
+to be activated, that is, it must bear a good leaving group, represented in a simplified
+scheme below:
+
+                                          R2                            O                                O
+      O   X                       H                                                H   R1   H
+               O                                                                            N
+                      +                            O
+    HN                      H2N                                                N                             OR'
+                                               OR'                             H                 2
+          H   R1                                                                        O       R    H
+
+
+It is at this stage of the synthesis that a second racemization mechanism may occur;
+the amidic carbonyl oxygen is five atoms away from the activated carboxyl group and
+can intramolecularly attack the activated carboxyl forming a five membered cyclic
+intermediate (an azalactone) which quickly equilibrates its hydrogen at the
+stereogenic center, represented in a simplified scheme below:
+
+      O   X
+               O                      O                                                              O
+                      -HX                                                                                    O
+    NH                                         O                intermediate
+               H     +HX          N                                 C                           N
+          R
+                                      RH                                                             HR
+
+                                  azalactone                                                    azalactone
+
+
+3. Write a structure for the intermediate C that interconverts the two azalactones and
+thus explains the scrambling of the stereochemistry at the stereogenic center:
+
+                                      Intermediate C
+
+
+
+
+Azalactones are very reactive substances that can still react with the amino group of
+an aminoacid. Therefore, the coupling reaction can proceed to completion albeit
+affording racemized or epimerized products.
+
+
+                                                       22

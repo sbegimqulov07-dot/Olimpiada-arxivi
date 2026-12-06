@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 6. Kinetic isotope effects
+Various isotopes of a given atom obey the same chemical principles, but their different masses
+cause different behaviour in a dynamic sense. The kinetic isotope effect refers to a
+phenomenon wherein isotopically substituted molecules react at different rates. It was
+postulated in 1933 by Eyring and Polanyi and since then kinetic isotope effects have provided
+detailed information about mechanisms of many organic and biochemical reactions.
+Vibrational modes are quantized and we can use the harmonic oscillator approximation for the
+description of the stretching modes. The energy level Ev can be calculated as:
+                                                 1
+                                        𝐸v = (v + ) h𝜈 ,
+                                                 2
+where v = 0, 1, 2, ... is the vibrational quantum number and 𝜈 the frequency which depends on
+the force constant k and the reduced mass µ:
+
+                                                 1 𝑘
+                                           𝜈=     √ .
+                                                2𝜋 𝜇
+
+Note for the following calculations: unless stated otherwise, round the isotopic mass in amu to
+the nearest integer.
+6.1   Let us start with a simple diatomic molecule 1HF. Calculate its harmonic vibrational
+      wavenumber in cm–1 and energies of the first two vibrational levels in J. The value of the
+      harmonic force constant is k = 968 kg s−2.
+6.2   Isotopic substitution does not change the potential energy surface of a molecule.
+      Therefore, k remains unaffected. Given the vibrational wavenumbers of 1HAX (2 439.0
+      cm−1)                                                                          and
+       D X (1 734.8 cm−1), determine the unknown element X.
+      2 A+2
+
+
+6.3   Zero-point vibrational energy is the key contributor to the kinetic isotope effect. If we
+      assume that the bond is fully broken at the transition state and only the ground vibrational
+      state is populated, the difference in activation energies has the same absolute value as
+      the difference in zero-point vibrational energies. The wave numbers of the C−H and C−D
+      stretches are 2 900 cm−1 and 2 100 cm−1, respectively. Calculate the ratio of the rate
+      constants k(C−H)/k(C−D) for the cleavage of the C−H/D bond at 300 K, taking into
+      account only the difference in zero-point vibrational energies.
+6.4   Kinetic isotope effects provide insight into the rate-determining step of a reaction
+      mechanism. The ratio of kH/kD for the formation of propene from 1-bromopropane and
+      1-bromo-2,2-dideuteriopropane in basic solution is 6.5. Does the reaction proceed by E1
+      or E2 mechanism? E1 takes place in two steps: formation of the carbocation intermediate
+      followed by loss of H+. E2 occurs in a single step involving removal of the halide at the
+      same time as the neighbouring hydrogen.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        17

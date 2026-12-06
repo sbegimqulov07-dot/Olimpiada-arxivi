@@ -1,0 +1,45 @@
+                                                                                 Q3-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                            English (Official)
+
+
+
+
+                                      𝑖𝑝 = 2.69 ⋅ 105 ⋅ 𝑛3/2 ⋅ 𝐴 𝑐 𝐷1/2 ⋅ 𝑣1/2
+
+with:
+𝑛 = number of electrons transferred ; 𝐴 = reactive surface area ; 𝑐 = concentration 𝐷 = diffusion coefficient;
+𝑣 = potential sweep rate
+The constant values are:
+                   3
+𝑐 = 5 ⋅ 10−6 mol/cm ; 𝐷 = 5.50 ⋅ 10−6 cm2 /s ; 𝑛 = 1
+                                                                              √
+Putting together the constant values the equation can be simplified to 𝑖𝑝 = 𝑘𝐴 𝑣.
+
+     3.1     Calculate k.
+
+In a run of a silver foam after 20 seconds the following data were obtained:
+
+
+                                     Scan rate (V/s)     Peak current (mA)
+                                     0.005               0.45
+                                     0.01                0.84
+                                     0.025               1.53
+                                     0.05                2.34
+                                     0.1                 4.21
+
+
+     3.2     Plot the graph and draw the fitting line. Then calculate the slope and A in cm2 .
+             Hint: For this calculation you need the slope in A/√V/s instead of mA/√V/s.
+
+
+Potentiostatic (constant electrolysis potential) CO2 electrolysis reactions were carried out over the Ag
+foam and, for comparison purposes, over a planar Ag foil using a CO2 -saturated 0.5 M KHCO3 aqueous
+solution as the electrolyte. Figure 2a-b displays plots of the experimentally determined Faradaic efficien-
+cies (FEs) as function of the electrolysis potential applied to the cathode (potential values are displayed
+versus the Reversible Hydrogen Electrode (RHE)). The comparison of panel a and b clearly demonstrates
+that the resulting CO2 RR product distribution is not only dependent on the chemical nature of the cat-
+alyst material (e.g., Ag) but also on its morphology on various length scales.

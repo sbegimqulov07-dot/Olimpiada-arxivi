@@ -1,0 +1,47 @@
+                                       SOLUTION 5 (continued)
+4.      For a bcc structure, the value of d1 can be expressed as: d1 = [(16r2)/3]1/2
+        so the value of “r” will be: r = (3d12/16)1/2
+        r = [3 (2.867 x 10-8 cm)2/16]1/2
+        r = 1.241 x 10-8 cm
+
+5.      At 1250 K, in the fcc structure, the value of “d2” is given by: d2 = (16r2/2)1/2
+        d2 = [16 (1.241 x 10-8 cm)2/2]1/2
+        d2 = 3.511 x 10-8 cm
+
+6.      V2 = d23 = (3.511 x 10-8 cm)3
+        V2 = 4.327 x 10-23 cm3
+
+7.      The mass “m” of the 4 iron atoms in the fcc unit cell will be:
+        m = (55.847 g mol-1) x (4 atoms/unit cell) / (6.02214 x 1023 atoms mol-1)
+        m = 3.709 x 10-22 g per unit cell
+
+8.      fcc = m/V2 = (3.709 x 10-22 g) / (4.327 x 10-23 cm3)
+        fcc = 8.572 g/cm3
+
+Alternative route to fcc of -iron:
+
+5'.     R1 = [(Va1) / (V1)] x 100% = [(2 Va) / (V1)] x 100%
+        R1 = ([2 x (4/3)  r3] / [(16r2/3)1/2]3) x 100%
+        R1 = ([(8/3)  r3] / [(16/3)3/2 r3]) x 100%
+        R1 = ([(8/3) ] / [(16/3)3/2]) x 100%
+        R1 = [(8.378) / (12.32)] x 100%
+        R1 = 68.02%
+
+6'.     R2 = [(Va2) / (V2)] x 100% = [(4 Va) / (V2)] x 100%
+        R2 = ([4 x (4/3)  r3] / [(16r2/2)1/2]3) x 100%
+        R2 = ([(16/3)  r3] / [83/2 r3]) x 100%
+        R2 = ([(16/3) ] / [83/2]) x 100%
+        R2 = [(16.76) / (22.63)] x 100%
+        R2 = 74.05%
+
+7'.     fcc / bcc = (74.05%) / (68.02%)
+        fcc / bcc = 1.089
+
+8'.     fcc = 1.089 x bcc
+        fcc = 1.089 x 7.874 g cm-3
+        fcc = 8.572 g cm-3
+
+
+
+
+                                                  - 12 -

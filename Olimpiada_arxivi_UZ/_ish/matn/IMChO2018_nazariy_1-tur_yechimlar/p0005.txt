@@ -1,0 +1,45 @@
+52nd International Mendeleev Olympiad, 2018                                                              Minsk
+1st theoretical tour                                                                                  Solutions
+      b) The equilibrium constant of the amide bond formation
+                                                                H2 N                 COCl
+                                      Cl             O
+              H2 N            NH2 +                                                          + HCl
+                                       O             Cl
+                                                                         HN C
+                                                                             O
+     [–NHCO–][HCl]
+K = [–NH2][–COCl] = 106. Denoting the starting quantities of the amine and acyl chloride groups as
+
+x mol (remember that the mixture of B and F is equimolar) and the conversion degree into amide
+                            αx∙αx
+bonds as α, one gets (1 – α)x∙(1 – α)x = 106 ↔ α = 0.999. The conversion degree of 99.9% means that
+
+999 of the formed amide bonds are in equilibrium with a pair of unreacted –NH2 and –COCl
+groups. These groups are found at the termini of the formed macromolecule. Finally, since each
+repeating unit contains two amide bonds, the average polymerization degree of Kevlar (n) is 500
+(1.5 points, 2.5 points in total).
+3.    Mass of the repeating unit of X is 238.25 g/mol. Hence, 2 kg of X are produced from
+2000/238.25 = 8.39 mol of each of B and F. Both B and F are obtained from terephthalate moiety
+of PET, thus must be prepared from different PET batches. B is produced from PET in two steps,
+thus preparation of 8.39 mol of B requires 8.39/0.92 = 10.36 mol of the repeating units of PET.
+Similarly, 8.39 mol of F is prepared in three steps from 8.39/0.93 = 11.51 mol of the repeating units
+of PET. In total, 21.87 mol of PET is needed. Taking into account the mass of the repeating unit of
+PET (192.17 g/mol), one finally gets that 4202 g (about 210 bottles) of PET is required (1 point for
+each of the PET potions, 0.5 point for the recalculation into bottles, 2.5 points in total).
+4.
+
+
+
+
+      Each repeating unit forms 4 hydrogen bonds (1 point for drawing the bonds, 0.5 point for the
+number of bonds, 1.5 points in total).
+5.    The required thickness of the protective elements is equal to the depth of the bullet
+
+                                                     1.35 ×10 -9 × 4.7 ×10 -3 × (247) 2
+penetration. For Kevlar it is calculated as L =                                           = 0.0155m = 1.55cm ;
+                                                                (5 ×10 -3 ) 2
+
+
+
+
+                                                   -5-

@@ -1,0 +1,53 @@
+         46th International Chemistry Olympiad                                   Preparatory Problem
+              Hanoi, Vietnam – 2014                                              Solutions
+
+Assuming that ∆rHo is temperature independent, the slope of this plot is -∆rHo/R,
+so that ∆rnxHo = 90.2 kJ/mol.
+
+
+3.                  2SO3(g)              2SO2 (g) + O2 (g)                                   (2)
+A best-fit equation is lnKp1 = - 10851(1/T) + 10.216 with R-squared value of
+0.9967. We can use this equation to estimate the Kp1 at (651.33 + 273) = 924.33 K
+because ∆rnxHo is temperature independent.
+lnKp1 = -10851(1/924.33) + 10.216 → lnKp1 = -1.523313881 → Kp1 = 0.218
+For reaction (2), the equilibrium constant is expressed as:
+                                                       2
+                                                     PSO   PO2
+                                            K p2 =       2
+                                                           2
+                                                                 = ( K p1 ) 2 = (0.218) 2 = 0.047524
+                                                         PSO 3
+
+
+
+4.      Reaction (3):                            2 FeSO4 (s)               Fe2O3 (s) + SO3 (g) + SO2 (g)
+     Decomposition:                                  -                          -            -
+     Equilibrium:                                                                P-a         P+a
+     Reaction (4):                         2 SO3(g)              2SO2 (g) +         O2 (g)
+     Initial P:                            P                       P                0
+     Change                                -a                      +a               +a/2
+     Equilibrium                           P-a                     P+a              a/2
+     At equilibrium: partial pressure of oxygen = 21.28/760 = 0.028 atm
+     a/2 = 0.028 atm                   →         a = 0.056 atm
+     Equilibrium constant for (4):
+                2
+              PSO   PO2
+     K p4 =       2
+                   2
+                          = ( K p1 ) 2 = (0.218) 2 = 0.047524
+                P SO3
+
+
+
+                              ( P + a) 2 (a / 2) ( P + 0.056)2 0.028
+                2
+              PSO  P
+     K p4 =       2 O2
+                          =                     =                    = 0.047524
+                 2
+               PSO 3
+                                  ( P − a)2          ( P − 0.056)2
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                                     105

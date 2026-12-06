@@ -1,0 +1,54 @@
+     electrons in the two Kekulé structures are the only difference, they are in fact
+     resonance structures.
+
+
+
+
+                    Kekulé (incorrect)                                correct
+
+20.2 Two substituents attached to a benzene ring can be positioned in three different ways:
+                                                                  R
+                                      R                   R
+
+
+                                      R
+                                                  R               R
+                              ortho               meta            para
+20.3 Dewar benzene was one of the structures proposed for benzene in the early days of
+     organic chemistry. There are six different structural isomers of a disubstituted Dewar
+     benzene, three of them are chiral and occur in two enantiomeric forms. Because only
+     three benzene isomers C6H4R2 have been found by experiment, the Dewar benzene
+     structure cannot be correct. However, Dewar benzene can be synthesized but it is
+     much less stable than benzene because of its considerable angle strain and its lack of
+     aromatic stabilization.
+                      R                   R                   R
+
+
+
+                      R                                                   R
+                                               R
+                                          2 enantiomers       2 enantiomers
+                              R           R              R         R
+                                                              R
+
+
+
+                              R                               2 enantiomers
+
+20.4 The missing fourth isomer is an enantiomer of one of the structures that Ladenburg
+     originally suggested. So he did not notice that one of his proposed structures is chiral.
+                                                      R
+
+
+
+                                              R
+20.5 The free enthalpies of reaction ∆rG can be calculated from the equilibrium constant K
+     according to the following equation:
+     ∆rG = -RT·ln K
+     Kb = 4.9 (mol/L)-1                       Kn = 970 (mol/L)-1
+     ∆rGb = -3.964 J·mol-1                    ∆rGn = -17.154 J·mol-1
+
+20.6 ∆rG = ∆rH -T·∆S                          ∆Sb = ∆Sn = -125 J·mol-1·K-1
+     ∆rHb = -41.464 J·mol-1                   ∆rHn = -54.654 J·mol-1
+
+84

@@ -1,0 +1,49 @@
+           46th International Chemistry Olympiad         Preparatory Problem
+                Hanoi, Vietnam – 2014                    Solutions
+
+The equilibrium concentration of UO2(NO3)2 in the organic phase is calculated as
+follows:
+Corg = (Vaq/Vorg)( C0 - x)
+     Corg       2(Co − x)
+D=          =             = 10            (6)
+      x            x
+x : Co = 1 : 6 = 16.67%.
+
+
+5. 500 mL of organic solvent may be divided into n equal portions for extraction.
+Volume ratio of the two phases: Vaq/Vorg = 1000 : (500/n) = 2n
+- After the first extraction:
+     Corg       2n(Co − x1 )
+D=          =                = 10          (7)
+      x1            x1
+
+             2nCo
+→ x1 =                                     (8)
+             D + 2n
+- For the second extraction, the initial concentration of the aqueous phase is x1,
+while the equilibrium concentration is x2. Using equation (8), we replace x2 with
+x1, and x1 with Co to obtain the following expression:
+                                      2
+
+                       = 
+                 2nx1       2n 
+           x2 =                   Co       (9)
+                D + 2 n  D + 2n 
+
+- After n extractions, the concentration of UO2(NO3)2 remaining in the aqueous
+phase is:
+                            n
+
+           xn = 
+                     2n 
+                            Co           (10)
+                   D + 2n 
+% UO2(NO3)2 remaining in the aqueous phase after n extractions is:
+                                  n
+       xn         2n 
+          100% =          100%
+       C0         D + 2n 
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014             109

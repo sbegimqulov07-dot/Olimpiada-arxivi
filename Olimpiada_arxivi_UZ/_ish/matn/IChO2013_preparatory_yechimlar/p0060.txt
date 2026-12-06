@@ -1,0 +1,38 @@
+                                                                                                 60
+Problem 28. Determination of copper and zinc by complexometric titration
+
+
+1.     Cu + 4HNO3 (conc.) = Cu(NO3)2 + 2NO2 + 2H2O
+       Zn + 4HNO3 (conc.) = Zn(NO3)2 + 2NO2 + 2H2O
+
+
+       Cu2+ + Na2H2EDTA = CuH2EDTA + 2Na+
+        Zn2+ + Na2H2EDTA = ZnH2EDTA + 2Na+
+
+2.     Cu2+ ions present in the aqueous solution are reduced to Cu+ by thiosulfate. Moreover, the
+latter forms with Cu+ a soluble complex [Cu(S2O3)3]5–, which is more stable than Cu2H2EDTA:
+                            2Cu2+ + 8S2O32– = 2[Cu(S2O3)3]5– + S4O62–
+
+3.     Metal ions can be titrated with EDTA if the conditional stability constants β’ of the metal
+– EDTA complexes are not less than 108–109. The β’ values are connected with the real
+constants β as
+                                         β’ = αEDTA αM β,
+where αEDTA and αM are molar fractions of H2EDTA2– and free metal ion, respectively. As the
+values of αEDTA and αM significantly depend on pH of the solution, there is an optimal pH range
+for the titration of metals. In the case of Cu2+ and Zn2+, the pH value within 5 to 6 is optimal. In
+such slightly acidic medium both metals do not form hydroxy complexes (αM is high), whilst
+H2EDTA2– is not further protonated (αEDTA is high).
+
+4.     α(H2EDTA2-) = K1K2[H+]2 / (K1K2K3K4 + K1K2K3[H+] + K1K2[H+]2 + K1[H+]3 + [H+]4)
+            [H+] = 10-6 M, K1 = 1.0·10–2, K2 = 2.1·10–3, K3 = 6.9·10–7, K4 = 5.5·10–11
+                                       α(H2EDTA2-) = 0,59
+
+5.     The first titration (B) gives the volume of titrant VCu+Zn, whilst the second one (C) gives
+VZn. Zn2+ concentration is calculated as follows:
+c(Zn2+) = (VZn mL/1000 mL L-1) . cEDTA mol L-1 . 100 mL/10.00 mL . 65.39 g mol-1 / 0.1000 L
+                  c(Zn2+) g L-1 = VZn mL . cEDTA mol L-1 . 65.39 g mol-1 . 0.1 mL-1
+ c(Cu2+) = ((VCu+Zn - VZn ) mL/1000 mL L-1) . cEDTA mol L-1 . 100 mL/10.00 mL . 63.55 g mol-1 /
+                                             0.1000 L
+            c(Cu2+) g L-1 = (VCu+Zn - VZn) mL . cEDTA mol L-1 . 63.55 g mol-1 . 0.1 mL-1
+The mass ratio of the metals in alloy is calculated from c(Cu2+) and c(Zn2+) values in g L-1:
+                                 m(Cu)/m(Zn) = c(Cu2+)/c(Zn2+)

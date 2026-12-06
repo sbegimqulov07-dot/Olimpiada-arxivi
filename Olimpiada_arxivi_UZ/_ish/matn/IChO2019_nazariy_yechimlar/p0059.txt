@@ -1,0 +1,49 @@
+                                                                                           Candidate: AAA-1
+
+
+      Problem     Question        1   2    3    4      5   6    7   8   9   10   11   12    13   Total
+        T9          Points        2   2    4    3      2   17   1   1   2   4    2    2      2    44
+        7%          Score
+
+
+Problem T9: Synthesis of levobupivacaine
+Part I.
+The local anesthetic bupivacaine (marketed as Marcaine) is on the World Health Organization List of
+Essential Medicines. Although the drug is currently used as a racemic mixture, it was demonstrated
+that one enantiomer of bupivacaine, levobupivacaine, is less cardiotoxic and, therefore, safer than the
+racemate. Levobupivacaine can be synthesized from the natural amino acid L-lysine.
+
+
+
+
+Note on grading: unless stated otherwise, ‒1 point for minor mistakes, including wrong valency,
+missing hydrogen atom on a heteroatom or wrong/missing charge.
+1. Assign the absolute configuration of the stereogenic center in L-lysine hydrochloryde and justify
+   your answer by classifying the substituents in order of their priority.
+Configuration:               Priority 1 > 2 > 3 > 4:
+R
+
+S
+
+2 points for both correct answers, no partial points.
+Total: 2 points
+2.   The prefix L in L-lysine refers to relative configuration. Choose all correct statements:
+ All natural L-amino acids are levorotatory.
+ Natural L-amino acids can be levorotatory or dextrorotatory.
+ All natural L-amino acids are (S).
+ All natural L-amino acids are (R).
+
+2 points for the correct answer. 0 points if any incorrect answer.
+Total: 2 points
+
+Often, we want only one of the amino groups in L-lysine to react. A Cu2+ salt with excess aqueous
+hydroxide can selectively mask the reactivity of one of the amino groups. After the complex is formed,
+only the non-complexed NH2 group is available to react.
+
+3.   Considering that L-lysine acts as a bidentate ligand and that two L-lysines coordinate to one Cu2+
+     ion in the presence of aqueous hydroxide, draw the structure of the intermediate complex.
+Complex
+
+
+
+51st IChO – Theoretical Exam                                                                             59

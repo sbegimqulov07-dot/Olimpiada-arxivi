@@ -1,0 +1,42 @@
+IChO-2013                                                                Preparatory Problems
+
+
+                                        Experimental data set A
+
+ADP protein binds with Mg2+ in 1:1 complex (single binding site, one Mg2+ per site). Kb is not
+dependent on 𝑛�. ADP total concentration is kept constant at 80 µM.
+
+                 Mg2+ total concentration, µM       Bound Mg2+ concentration, µM
+
+                                 20.0                             11.6
+
+                                 50.0                             26.0
+
+                                 100                              42.7
+
+                                 150                              52.8
+
+                                 200                              59.0
+
+                                 300                              61.1
+
+                                 400                              69.5
+
+Some antibodies can only bind a single antigen molecule, whereas others bind two (or even
+more) antigen molecules. Maximal number of Ag molecules that can be bound to a single Ab is
+referred to as the Ab valence.
+
+4.     a) Derive an expression to be used for determination of the Ab valence from the plot
+analysis in coordinates [Ab*Ag]/[Ag]vs [Ab*Ag].
+       b) Plot the Experimental data B using the above coordinates. Determine the enzyme
+valence.
+
+                                        Experimental data set B
+
+An enzyme binds with its inhibitor I, the binding to different sites is independent, and Kb is the
+same. Enzyme total concentration is kept constant at 11 µM.
+
+
+
+
+                                                  47

@@ -1,0 +1,40 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 24. Anticancer complexes
+
+The World Health Organisation reports that 20% of population will suffer from cancer in their
+lifetime. Today, cancer treatment is increasingly personalised being a combination of surgery,
+radiation, and chemotherapy with biomarker-guided targeted drugs and immunotherapies that can
+give long-lasting responses for some cancers. In this problem, we will consider some types of
+drugs used in cancer treatment.
+
+Part 1. Platinum complexes
+
+Platinum complexes show antitumor activity by covalently binding to DNA, thus preventing its
+replication. The first-generation platinum drug, cis-diaminedichloroplatinum(II) (cisplatin), is
+efficient against cancer, whereas its trans-isomer (transplatin) is not. One reason for this difference
+is that cisplatin and transplatin form different types of crosslinks with DNA strands.
+
+There are two possibilities for a complex to bind DNA: intrastrand and interstrand crosslinks
+through the N7 position of guanine. Intrastrand crosslinks form between two bases of the same
+DNA strand, while interstrand crosslinks connect one base from one strand to a base on the
+opposite strand.
+
+
+
+
+1.   Using the dot notation shown below, draw the intrastrand and interstrand crosslinks on the
+     given DNA template. State the kind of crosslink that is formed by a) cisplatin; b) transplatin.
+
+
+
+
+2.   Deduce the effect of the formation of intrastrand and interstrand crosslinks on the melting
+     temperature, Tm. Tm is the temperature at which half of DNA duplexes dissociate into single-
+     stranded DNA.
+
+
+
+
+                                                  87

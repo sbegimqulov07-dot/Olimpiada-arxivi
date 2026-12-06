@@ -1,0 +1,41 @@
+H2O           H+ + OH–                         Kw = 1.00 10-14
+and we have:
+[H+] + [HA] + [HB] = [OH–]                                            (Eq. 5)
+In the basic solution, [H+] can be neglected, so:
+[HA] + [HB] = [OH–]                                                   (Eq. 6)
+
+From equilibrium expression:
+
+and        [A–] = 0.06 – [HA]                                                        1 pt
+
+Thus, the equilibrium concentration of HA can be presented as:
+
+
+Similarly, the equilibrium concentration of HB can be presented as:
+
+Substitute equilibrium concentrations of HA and HB into Eq. 6:
+
+                 +                = [OH–]                                       2 points
+
+Assume that Kb,A and Kb,B are much smaller than [OH–] (*), thus:
+[OH–] 2 = 5.75 × 10 –8 × 0.06 + 7.46 × 10 –8 × 0.04
+[OH–] = 8.02 × 10 –5 (the assumption (*) is justified)
+So              pOH = 4.10 and pH = 9.90                                        1 point
+
+
+3. Adding large amounts of distilled water to solution X gives a very (infinitely) dilute
+solution where the total concentrations of the acids are close to zero. Calculate the
+percentage of dissociation of each acid in this dilute solution.
+
+Solution: HA in the dilute solution:
+[A–] = α × [HA]i
+[HA] = (1 - α ) × [HA]i
+[H+] = 10–7
+Substitute these equilibrium concentrations into KHA expression:
+
+                                or                                                    2 pts
+
+Solving the equation gives:  = 0.635
+                                                                                            27
+      th
+The 46 IChO – Theoretical Examination. Official English Version

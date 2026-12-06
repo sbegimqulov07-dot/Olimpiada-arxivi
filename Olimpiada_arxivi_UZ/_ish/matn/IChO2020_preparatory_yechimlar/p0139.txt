@@ -1,0 +1,42 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY                 Preparatory problems: THEORETICAL
+
+
+𝛼 = 5.35 × 10−5, percent degree of dissociation (𝛼%) = 𝟓. 𝟑𝟓 × 𝟏𝟎−𝟑 %
+
+20.6. As the temperature increases, the degree of dissociation increases. As the pressure
+increases, the degree of dissociation decreases.
+
+20.7. Supercooled water at −20 °C (1)  Water at 0 °C (2)  Ice at 0 °C (3)  Ice at −20 °C
+
+          𝑇 𝑑𝑞𝑟𝑒𝑣𝑒𝑟𝑠𝑖𝑏𝑙𝑒       𝑇𝑓 𝐶𝑝,𝑚 𝑑𝑇       273.15 75.3 𝑑𝑇             273.15
+ΔS1 = ∫𝑇 𝑓               =    ∫𝑇            = ∫253.15            = 75.3𝑙𝑛 253.15 = 5.73 J 𝑚𝑜𝑙 −1 𝐾 −1 =
+           𝑖     𝑇                 𝑖   𝑇                  𝑇
+
+          𝑞                  6020
+ΔS2 = − 𝑓𝑟𝑒𝑒𝑧𝑖𝑛𝑔 = − 273.15 = −22.04 J 𝑚𝑜𝑙 −1 𝐾 −1
+           𝑇
+
+
+          𝑇 𝑑𝑞𝑟𝑒𝑣𝑒𝑟𝑠𝑖𝑏𝑙𝑒       𝑇𝑓 𝐶𝑝,𝑚 𝑑𝑇       253.15 37.7 𝑑𝑇            253.15
+ΔS3 = ∫𝑇 𝑓               =   ∫𝑇             = ∫273.15            = 37.7𝑙𝑛 273.15 = −2.87 J 𝑚𝑜𝑙 −1 𝐾 −1
+           𝑖     𝑇                𝑖    𝑇                 𝑇
+
+
+ΔsysS = ΔS1 + ΔS2 + ΔS3 = − 19.18 J mol‐1 K‐1
+
+20.8. The total change in entropy in the surroundings should be found by total heat given off to
+the surroundings
+
+q= ‐ (20K × 75.3 J mol‐1 K‐1) + 6020 J mol‐1 + (20 K × 37.7 J mol‐1 K‐1) = 5268 J mol‐1
+
+      𝑞         5268
+Δ𝑠𝑢𝑟 𝑆 𝑠𝑢𝑟 = 253.15 = 𝟐𝟎. 𝟖𝟏 J mol‐1 K‐1
+       𝑇
+
+
+20.9. ΔuniverseS = ΔsysS + ΔsurS = 1.63 J mol‐1 K‐1
+
+
+
+
+                                                                                                     137

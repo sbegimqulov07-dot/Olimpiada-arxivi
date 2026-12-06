@@ -1,0 +1,44 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+1st theoretical tour                                                                             Solutions
+      Given that in the range of subchlorides F – I the mass fraction of scandium increases,
+therefore, the oxidation state of scandium should decrease. The oxidation state of scandium in F
+                                  12      2
++12/7, then in G it will be: 7 (1 – 30) = 1.6, then G – ScCl1.6 or Sc5Cl8. Similarly, we find the
+oxidation state of scandium in H. Based on the condition, the oxidation state of scandium in H is
+                                                1.6     160    10
+12% higher than in G, then it will be: 1 + 0.12 = 112 = 7 , thus H – Sc7Cl10.
+      Reaction of coproportionation of F and H:
+                                        3Sc7Cl12 + 2Sc7Cl10 = 7Sc5Cl8
+(0.6 points for each subchloride and 0.5 points for each equation of reaction, 3.9 points in total)
+
+
+Problem 2 (author Hvalyuk V.N.)
+1.    When the mole fraction of X is equal 25% the substances A1 – A3 should have the formula
+(XZ3)n, where Z – designation of anion, n = 1, 2, 3 … (formally n can be considered as valency of
+X). Since А1 – А3 have ionic structure, it is very likely the Х is an active metal (alkaline or alkaline
+earth one). The binary substances with ionic structure consisting of non-metal only or containing
+less reactive metal are extremely rare.
+      Let’s analyze the variant Х – alkaline metal (therefore n = 1 and А1 has formula XZ3).
+According to the problem, А1 can be obtained through the reaction of hydroxide ХОН and gaseous
+simple substance at ambient conditions. The following simple substances are gaseous at ambient
+conditions (apart from noble gas) H2, N2, O2, O3, F2 and Cl2. From this list only O3 forms the
+substance with alkaline metals with formula XZ3. Therefore, this gas is ozone О3 and the reaction of
+А1 synthesis (taking into account that the number of Х atoms should be retain) should be:
+                                                XOH + O3 → XO3.
+Denote the molar mass of Х as M(X), then M(XOH) = (M(X) + 17), and M(XO3) = (M(X) + 48).
+                                        1.000                       1.207
+According to the problem from M(X) + 17 mole of XOH M(X) + 48 mole of XO3 should be formed.
+From above noted scheme one can see that from 1 mole XOH the same quantity of (i.e. 1 mole)
+                                1.000           1.207
+XO3 is formed. Therefore, M(X) + 17 = M(X) + 48. Solving this equation, we get M(X) = 132.8 and then
+
+the element Х is caesium Cs. The substance А1 is caesium ozonide CsO3.
+      Due to the problem the mass fraction of caesium in A2 is equal approximately to mole
+fraction, i.e. 25%. It means that the molar mass M(Z) should be close to the molar mass of caesium
+Cs, i.e. to 132.8. Moreover this element should form a binary compound with caesium with formula
+CsZ3. The analysis of molar mass of elements from Periodic Table gives that the most reasonable
+element is iodine – M(Z) = 126.9, formed the compound with caesium CsI3. Therefore, A2 is
+caesium triiodide CsI3.
+
+
+                                                         -2-

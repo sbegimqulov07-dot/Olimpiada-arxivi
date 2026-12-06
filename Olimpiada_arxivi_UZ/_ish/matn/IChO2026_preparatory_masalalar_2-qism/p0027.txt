@@ -1,0 +1,50 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+1.   Draw molecular structures of compounds A–G, G’ and I.
+2.   What is the reason behind the low nucleophilicity of H? Choose the correct answer(s):
+     a) electron delocalisation due to the aromaticity of pyrimidine ring;
+     b) extreme ring strain in cytosine that interrupts the reaction;
+     c) the positive charge due to the formation of ammonium salts that repels other molecules.
+
+The fact that life relies almost exclusively on single molecular handedness (homochirality) is still
+not fully understood. It is well established that, in biological systems, most amino acids in proteins
+occur in the so-called L-configuration, while most sugars adopt the D-configuration.
+
+3.   In the scheme above, glycoaldehyde 2 and formaldehyde 3 react to form glyceraldehyde – the
+     simplest sugar molecule that contains a stereocentre. Depict the structural formulae of L- and
+     D-glyceraldehyde with the shown absolute configuration of the stereocentre.
+
+
+There are several hypotheses about the origin of such a unique property as homochirality. A
+plausible early Earth scenario involves shallow lakes with magnetite deposits. UV light (200-
+300 nm) shining on magnetite can generate spin-polarised electrons – special electrons with
+aligned spins – that act as reducing agents. These electrons interact differently with left- and right-
+handed molecules due to the chiral-induced spin selectivity (CISS) effect, changing reaction rates
+selectively. This spin-based interaction could break chiral symmetry in prebiotic chemistry,
+favouring one enantiomer and possibly leading to life’s homochirality.
+
+In this case, it is useful to present the term of electron helicity, which is a physical property
+describing the direction of the electron’s spin relative to its direction of motion. For example, if
+helicity is right-handed, then the electron’s spin is parallel to its momentum, and vice versa.
+
+Consider a process that occurs in a prebiotic lake of reactants:
+
+                                          LX + De− → LY
+
+                                          DX + De− → DY
+
+The L-/D- isomer of X reacts with a right-handed electron donor De− and produces the L-/D- isomer
+of compound Y. The spin-chirality coupling hypothesis states that the interaction of the L-isomer
+with the D-electron is more kinetically favoured. The amount of this preference can be expressed
+via the rate constant formula:
+
+                                                       (𝐸𝑎 − 𝐻SO )
+                                  𝑘(L) = 𝐴 ⋅ exp (−                ),
+                                                          𝑘B 𝑇
+
+                                                       (𝐸𝑎 + 𝐻𝑆𝑂 )
+                                  𝑘(D) = 𝐴 ⋅ exp (−                ),
+                                                          𝑘B 𝑇
+
+                                                  38

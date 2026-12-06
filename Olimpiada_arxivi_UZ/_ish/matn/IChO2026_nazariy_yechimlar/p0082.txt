@@ -1,0 +1,36 @@
+                                                                            Q9-8
+Theory
+
+
+
+                                                                                     English (Official)
+
+To confirm the positions of debenzylation, L was subjected to the “hexo-5-enose degradation” reaction,
+as shown below. The products were then analysed by mass spectrometry.
+
+
+
+
+    9.7     Calculate the 𝑚/𝑧 value for the two [M + Na]+ peaks that were observed for the   6.0 pt
+            degradation products from L. Use integer values of atomic mass.
+            SOLUTION:
+            Since we know the chemical formula for the units, we can calculate molecu-
+            lar weights of the two products. Each product should have one unit 2 (black
+            sphere) and 2-3 unit 1s (white sphere). Additionally, we should add C2H3O2,
+            which corresponds to the mass of the OAc group. Therefore:
+
+
+             𝑀1 ∶ 2C27 H28 O5 + C22 H25 O4 + C2 H3 O2 = C78 H84 O16         [𝑀1 + Na]+ = 1299
+             𝑀2 ∶ 3C27 H28 O5 + C22 H25 O4 + C2 H3 O2 = C105 H112 O21       [𝑀2 + Na]+ =1731
+
+
+
+
+             [𝑀1 + Na]+ = 1299                          [𝑀2 + Na]+ = 1731
+
+            Each correct answer 3 points, total – 6 points
+            m/z without Na+ 1p each
+            m/z without C2 H2 O2 1p each
+
+Later, Sollogoub et al. applied the ability of alkenes to direct the debenzylation to the “ortho”-
+glucopyranose unit for the synthesis of hexadifferentiated α-CD S:

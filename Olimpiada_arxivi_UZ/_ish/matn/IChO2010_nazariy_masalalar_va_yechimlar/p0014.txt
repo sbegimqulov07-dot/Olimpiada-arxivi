@@ -1,0 +1,57 @@
+           42nd International Chemistry Olympiad
+                  Tokyo, July 19-28, 2010
+
+
+
+Hence, 1 mol of KMnO4 amounts to 1.25 mol of O2.
+     5 × 5.00 × 10-3 (mol L-1) × 10-3 (L) = 4 × X / 32 (mol)      [Underlined (or equivalent)
+     where X is the amount of O2 (g).                              equation: 2 pt]
+
+Thus, X = 2.00 × 10-4 g.           →    2.00 × 10-1 mg            [1 pt]
+                                                                  [Total 3 pts]
+
+
+
+c)     From the following choices, select the most appropriate reason for the removal of
+       chloride ions:
+           [A] Some of the chloride ions react with potassium permanganate, resulting in an
+              error in COD.
+           [B] Some of the chloride ions react with disodium oxalate, resulting in an error in
+              COD.
+           [C] Some of the chloride ions react with organic compounds in the sample solution,
+              resulting in an error in COD.
+           [D] A color is developed during titration, resulting in an error in COD.
+
+     [A]
+                                                                 [Total 1 pt]
+
+
+
+d)     Calculate the COD (mg L-1) of the sample solution described in the analytical
+       operation above.
+
+The amounts of electron used for reduction and oxidation are equal, then
+    5 × 5.00 × 10-3 (mol L-1) × (1.00 × 10-1 + A) (L) =
+      2 × 1.25 × 10-2 (mol L-1) × 1.00 × 10-1 (L) + X         (1) [Underlined (or equivalent)
+   where A (mL) is the amount of potasium permanganate             equation: 2 pt]
+   used for the final titration, and X (mol) is the amount of
+  electron for the oxidizable substance.
+Eq.(1) gives X = 2.50 × 10-2 × A.
+At A = 3.00 ×10-2 (L), X = 7.50 × 10-4 (mol).
+Hence, COD = (32/4) (g mol-1) × 7.50 × 10-4 (mol) × 103(mg/g) × 1/1(L-1)
+              = 6.00 mg L-1.                                                 [1 pt]
+                                                                             [Total 3 pts]
+        or
+
+The amount of potasium permanganate consumed for the oxidizable substance, B (mL), is
+   5 × 5.00 × 10-3 × (1.00× 10-1 + A − B) = 2 × (1.25 ×10-2) × (1.00 × 10-1).        [2 pt]
+                -2                        -2
+At A = 3.00 ×10 L, B equals to 3.00 ×10 L.
+From the solution to question b) above,
+COD = (2.00 ×10-1) / (1.00 ×10-3) (mg/L) × 3.00 × 10-2 (L) × 1/1(L-1) = 6.00 mg L-1. [1 pt]
+                                                                              [Total 3 pts]
+
+
+
+
+Theoretical Problems                                                              13/32

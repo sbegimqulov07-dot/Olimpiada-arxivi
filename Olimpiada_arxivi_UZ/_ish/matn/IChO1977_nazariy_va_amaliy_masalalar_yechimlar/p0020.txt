@@ -1,0 +1,50 @@
+                          THE NINTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                  Bratislava 1977, Czechoslovakia
+
+
+
+
+PROBLEM 8 a
+
+
+                                                                      th
+ Note: The International Jury did not choose Task 8a for the 9 IChO but the alternative
+   Task 8b.
+
+
+                                                                               th
+     Due to the lack of other methods in the middle of the 19                       century a chemist
+determining the molar mass of a new element X chose the following procedure:
+     He succeeded in preparing four compounds A, B, C, and D containing the element X
+and determined its content (in mass %) in each of the compounds. At 250 °C all four
+compounds were in gaseous state. They were individually transferred into previously
+                                                                           5
+evacuated flasks until the pressure reached the value of 1.013 .10 Pa and then the flasks
+were weighed. After subtracting the weight of the empty flask, the mass of the gas inside
+was determined. This procedure was repeated with nitrogen. Thus the following Table of
+data was obtained:
+           Gas     Total mass of gas    Content of element X in gas (mass %)
+           N2           0.652 g                              0
+           A            0.849 g                            97.3
+           B            2.398 g                            68.9
+           C            4.851 g                            85.1
+           D            3.583 g                            92.2
+
+
+Problem:
+1. Determine the probable molar mass of element X.
+
+
+
+
+ SOLUTION
+                 m(N2 )   0.652 g
+      n(N2 ) =          =           = 0.0233 mol
+                 M (N2 ) 28 g mol-1
+At a temperature of 250 °C all the substances A, B, C, and D are considered to behave as
+ideal gases and according to Avogadro's law:
+     n(N2) = n(A) = n(B) = n(C) = n(D)
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                      135
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

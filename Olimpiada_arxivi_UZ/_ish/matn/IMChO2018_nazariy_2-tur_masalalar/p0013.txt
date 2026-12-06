@@ -1,0 +1,40 @@
+52nd International Mendeleev Olympiad, 2018                                                     Minsk
+2nd theoretical tour                                                                         Problems
+
+
+                      SECTION IV. PHYSICAL CHEMISTRY
+Problem 1
+        The binding energy (E) can be calculated in a direct way, using the ΔH°х for the reaction
+M(g) + aL(g) = MLa(g) if enough data is available for the thermodynamic cycle. This is possible
+when calculating the affinity for the proton (Ap).
+1.      Calculate the Ap NH3(g) + H+(g) = NH4+(g) and Еav of the N-H bond in NH4+ if ΔfH0 are as
+follows (kJ/mol): -46.0 (NH3), 664 (NH4+), 218 (H), 473 (N), and the ionization potential
+H = H+ + e- is equal to I = 13.6 eV.
+        The data are also sufficient for Me(g) + aCO(g) = Me(CO)a(g), since ΔfH0(kJ/mol) are
+known: -110 (CO), -732 (Me(CO)a), 424 (Me). For the carbonyl WС = 30.6% by weight.
+2.      Determine Me and carbonyl. Describe the structure of carbonyl by the valence bond method
+(VB).
+3.      Calculate the Еav of the Me–CO bond and explain its difference from the real (251 kJ/mol),
+indicating the process included in the VB method and that was not taken into account during the
+calculation. Calculate its (ΔH0)*.
+        In the case of Me2+(g) cations, the data for the direct
+method are insufficient. Therefore, first ΔH°х of hydration is
+calculated, and from this value ΔH°х for other ligands is              +                 +
+
+obtained. To calculate the ΔH°х of hydration from the
+standpoint of the electrostatic theory, it is considered that it is
+equal to the potential energy (U) of a system containing 6H2O at the vertices of octahedron and
+Me2+ at the center of it. This energy (kJ/mol) includes the cation-dipole attraction (-1395), the
+cation-induced dipole attraction (-897), as well as the dipole-dipole (513) and the cation-dipole
+(407) repulsions.
+4.      Calculate the value of U and the average bond energy Еav for Me-H2O
+        A more accurate calculation of Еav can be performed in a semi-empirical way using the
+experimental enthalpies (kJ/mol): H2O(l) = H2O(g) (ΔH0v = 44.0); Me2+(g) + 6H2O(l) =
+Me(H2O)62+(aq) (ΔH0g = -1958.1) and the calculated Born heat of hydration Me(H2O)62+(g) =
+Me(H2O)62+(aq): ΔH0B = -NAe2z2(1 - 1/ε - T(∂lnε/∂T)P/ε2)/4πε0r = -kz2(1 - 1/ε + 0.356T/ε2)/r,
+where e = 1.602·10-19 C; ε0 = 8.854·10-12 F/m; NA = 6.02·1023; z – cation charge; r – the distance
+between the cations. The entropy is ΔS0B = -0.356kz2/ε2r.
+5.      Calculate ΔH0B, ΔS0B, ΔG0B, if ε = 78 at 298 K, r(Me2+) = 0.83 Å, diameter H2O D = 2.76 Å
+6.      Calculate ΔH0х for Me2+(g) + 6H2O(g) = Me(H2O)62+(g) and Еav for the bond Me-H2O.
+
+                                                    - 13 -

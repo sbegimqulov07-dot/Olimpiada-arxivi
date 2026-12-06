@@ -1,0 +1,44 @@
+Name:                                                                   Code:
+b.   Calculate the initial rate of disappearance of NO, if 2.00×102 torr NO and 1.00×102 torr H2 are
+     mixed at 820 °C. (If you do not have the value for the rate constant then use 2×107 in
+     appropriate unit.)
+
+
+ Rate =             =-1/2         = 1.0 10-7 2002 100 = 0 40 torr·s-1
+
+
+              = 0 80 torr·s-1                                                         (1.5+0.5 pt)
+
+
+
+
+c.   Calculate the time elapsed to reduce the partial pressure of H2 to the half of its initial value, if
+     8.00×102 torr NO and 1.0 torr of H2 are mixed at 820 °C. (If you do not have the value for the
+     rate constant then use 2×107 in appropriate unit.)
+
+
+ Rate = k(PNO)2
+
+ as PNO>>
+
+ Rate = k′          ⇒ k′ = k(PNO)2
+
+ k′ = 1 0x10-7       8 00×102)2 = 0.064 s-1
+
+
+ t1/2 =      = 10.8 s                                                                 (5.5+0.5 pt)
+
+
+
+
+d.   A proposed mechanism for the reaction between NO and H2 is given below:
+
+                        k1
+          2 NO(g)               N2 O2(g)
+                        k-1
+
+
+          N2O2(g) + H2(g) →      N2O(g) + H2O(g)
+
+
+43rd IChO Theoretical Problems, Official English Version                                               2

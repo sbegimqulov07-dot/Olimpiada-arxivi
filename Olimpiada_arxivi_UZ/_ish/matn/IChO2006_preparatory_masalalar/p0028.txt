@@ -1,0 +1,48 @@
+                                38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 16: Catalysts for the synthesis of ammonia
+
+The synthesis of ammonia is a prime example of how chemistry can be used to
+improve human life. Even though primitive living systems had been “fixing” nitrogen to
+make compounds of nitrogen for hundreds of millions of years, human beings learned
+to prepare ammonia only about 100 years ago.
+    Ammonia is a source of nitrogen atom required for all amino acids and is essential
+in the production of fertilizer. Amino groups can be easily transformed into nitro groups
+found commonly in explosives such as TNT. More than 100 million tons of ammonia
+are produced annually worldwide, second only to sulfuric acid. However, Nature
+produces even more ammonia than the chemical industry. Ammonia is synthesized
+from nitrogen and hydrogen, however, the chemical bond of the nitrogen molecule is
+extremely stable, keeping ammonia from being synthesized without proper conditions
+or use of catalyst. In the early 20th century, Haber-Bosch method was developed for
+ammonia synthesis using high pressure and temperature, which is still employed in
+today’s chemical industry. Haber (1918) and Bosch (1931) were awarded the Nobel
+Prize in chemistry for these contributions.
+
+
+16-1. First, let us see if the reaction is feasible from a thermodynamic standpoint.
+    Calculate the standard entropy change of the system in the following reaction:
+
+
+                                N2(g) + 3H2(g) → 2NH3(g)
+
+
+    The standard entropy is 191.6, 130.7, and 192.5 J/(K⋅mol) for N2, H2, and NH3,
+    respectively. Does the entropy of the system increase or decrease? If it decreases,
+    what must be the case for the reaction to proceed spontaneously?
+
+
+16-2. To see if the reaction is likely to be exothermic, consider a similar reaction
+    between oxygen and hydrogen to make water. Is that reaction exothermic? Match
+    the compounds with the standard enthalpy of formation (∆Hfo) in kJ/mol.
+
+
+        H2O(g) •             • - 46.11
+        HF(g) •              • - 241.82
+        NH3(g) •             • - 271.1
+
+
+
+
+                                              28

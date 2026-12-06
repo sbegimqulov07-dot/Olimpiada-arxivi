@@ -1,0 +1,47 @@
+53rd International Mendeleev Olympiad, 2019                                                              Saint Petersburg
+2nd theoretical tour                                                                                            Problems
+2.    Choose the roles (enzyme, amino group acceptor, amino group donor, enzyme-substrate
+complex) specific to particles ES1, ES2, S1, and S2 (scheme (1)).
+3.    Based on the PLP structure, draw the cofactor forms found in particles ES1, E', and E'S2
+(scheme (1)).
+      Kinetics of complicated enzymatic reactions can be described using the King-Altman method
+based on the graph theory. Let us consider the approach using the two-step Michaelis-Menten
+scheme as an example:
+
+                                            k1                k2
+                               E+S                  ES              E+P                (2)
+                                            k-1
+
+      a) First one has to draw a directed graph with the vertices corresponding to all the enzyme
+forms and the directed edges (arrows) reflecting all possible enzyme transformations. An expression
+of the reaction rate is attributed to each edge; all such expressions do not include the enzyme in any
+of its forms (Е and ES are not written in the example under consideration).
+      b) ES transformation into E occurs via two parallel routs: as a result of dissociation (k-1) and the
+product formation (k2). Parallel transformations are summed up (k–1+k2).
+
+                                                   k1[S]
+                                            E                  ES
+                                                                             (3)
+                                                  k-1 + k2
+
+      c) Next, one needs to find spanning trees for each vertex of the constructed graph. A tree is
+defined as a fragment of the initial graph containing all its vertices and a subset of loop-free edges,
+which allows reaching the target vertex starting from any other one. There is only one spanning tree
+for each vertex in scheme (2):
+                     Spanning tree of Е:                             Spanning tree of ES:
+                                                        (4)                                        (5)
+                      E                  ES                                k1[S]
+                                                                       E             ES
+                           k-1 + k2
+
+      d) For each spanning tree, expressions attributed to its edges are multiplied giving the
+product. If a vertex has several spanning trees, the obtained products are summed up. The finally
+obtained expression referred to as determinant is denoted as w(En), where En is the vertex under
+consideration. Thus, for scheme (2) w(E) = k–1+k2, w(ES) = k1[S].
+      e) The expression of the reaction rate is given as the determinant of the enzyme form leading
+to the reaction product multiplied by the rate constant of the step leading to the reaction product and
+the initial enzyme concentration, divided by the sum of determinants of all the enzyme forms:
+                              k k [S][E ]         k [S][E ]                   k +k
+                       ν = k–1 2+ 1k2 + k10[S] = K2M + [S]0        where KM = –1k1 2         (6)
+
+                                                               -7-

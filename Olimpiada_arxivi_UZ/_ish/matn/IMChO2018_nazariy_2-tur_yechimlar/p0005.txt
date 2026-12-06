@@ -1,0 +1,45 @@
+52nd International Mendeleev Olympiad, 2018                                                                Minsk
+2nd theoretical tour                                                                                    Solutions
+carboxylic groups. Since 0.22 mol of protons is released into the solution, whereas polyacrylic acid
+is completely precipitated, the precipitate contains 0.22 mol of Biopag units. Hence, 0.03/0.25 =
+12% of Biopag (with respect to the total amount) was left over in the solution.
+      The precipitate contains 0.22 mol of the Biopag units (142.2 g/mol with regard to release of
+chloride), 0.22 mol of the acrylate units interacting with Biopag (71.01 g/mol with regard to release
+of protons), and 0.03 mol of the polyacrylic acid units not involved in the interaction (72.02 g/mol).
+Mass fraction of the Biopag units in the precipitate is (0.22·142.2)/(0.22·142.2 + 0.22·71.01 +
+0.03·72.02) = 63.8% (1.5 point for the fraction in the solution, 1 point for that in the precipitate, 2.5
+points in total).
+7.    Since the fraction of the interacting acidic groups at the carbonaceous particles is 88%,
+1.000 g of the these contains (2.5+4.2)·0.88 = 5.9 mmol of the groups capable of interaction with
+the polycation. With due account for the molar mass of the Biopag unit (177.7 g/mol), this
+corresponds to binding of 1.0 g of the polycation per 1 g of the particles (2 points)
+
+
+Problem 3 (author Garifullin B.N.)
+1.    The net formula of X is found as:
+                                                            w(C) w(H) w(N)
+                                      n(C):n(H):n(N) = Ar(C):Ar(H):Ar(N) = 2:4:1
+
+      Taking into account the information about A oxidation into B (loss of two H atoms and
+incorporation of one O atom), one can decide in favor of a hydroxyl group transformation into the
+carboxylic one. This is supported by the fact that both groups are elaborated as a result of an ester
+bond hydrolysis (some enzymes in the digestive tract lumen are esterases). Then X is an ester
+containing at least two O atoms with the molecular formal of C4H8O2. Four variants are in
+agreement with the formula:
+                    H       O                 H       O                 O                     O
+
+                        O           (1)           O       (2)       O        (3)          O       (4)
+      Still, only ethyl acetate coincides with A transformation into B (0.75 point for the molecular
+formula, 0.75 point for ethyl acetate, 1.5 points in total; 0.25 point penalty for each extra structure).
+2.    Let us re-write the formula of X as C2nH4nOn. Then the hydrolysis reaction is:
+                                   C2nH4nOn + H2O → CnH2nO0.5n+1 + CnH2n+2O0.5n
+The difference between molar fractions of С and O in B is:
+                                        n               0.5n + 1
+                                n + 2n + 0.5n + 1 – n + 2n + 0.5n + 1 = 0.067, откуда n = 4
+
+      Finally, true molecular formula of X is C8H16O4 (2.5 points).
+3.    B has the molecular formula of C4H8O3, thus being a saturated carboxylic acid. The
+possibility of biological oxidation of B leading to the loss of two hydrogen atoms excludes from
+
+
+                                                            -5-

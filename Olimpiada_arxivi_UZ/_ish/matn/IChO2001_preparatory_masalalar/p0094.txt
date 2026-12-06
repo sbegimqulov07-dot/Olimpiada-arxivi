@@ -1,0 +1,46 @@
+                                    33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+              The over-all reaction is
+
+              2Cu2+ + 4I− → 2CuI(s) + I2                            E° = 0.325 V
+
+              The positive value of effective E° indicates that the reduction reaction is
+              spontaneous. This has come about since in this reaction, I− is not only
+              a reducing agent, but is also a precipitating agent. Precipitation of Cu+
+              as CuI is the key step of the reaction, as it practically removes the
+              product Cu+ from the solution, driving the reaction in the forward
+              direction.
+
+       iii.   û Go = - n F E o
+              Here         n = 1,      E o = 0.325 V
+              û G o = - 31.3 kJ
+              û G o = - RT ln K
+               log K = 5.47
+               K = 2.9 × 10 5
+
+
+
+10.    Solubility of sparingly soluble salts
+
+a.     Ag2C2O4 (s) = 2 Ag+ + C2O42-
+
+       The solubility product Ksp is given by
+
+       Ksp = [Ag+]2 [C2O42−]
+
+       If S is the solubility of Ag2C2O4
+
+       [Ag+] = 2S                                                                  (1)
+
+       The total oxalate concentration, denoted by Cox, is
+
+       Cox = S = [C2O42−] + [HC2O4−] + [H2C2O4]                                    (2)
+
+       The dissociation reactions are:
+
+       H2C2O4 =      H+ + HC2O4−                       K1 = 5.6 × 10−2             (3)
+
+       HC2O4- =      H+ + C2O42−                       K2 = 6.2 × 10−5             (4)
+
+
+74Mumbai, India, July 2001                                                                 74

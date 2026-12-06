@@ -1,0 +1,55 @@
+                                                                                                  Candidate: AAA-1
+
+
+A = A(CMtrans) + A(Mtrans) ‒ A(pure Mtrans solutions):                               (1 point: definition ΔA)
+
+A = εCMtrans.L.[CMtrans] + εMtrans.L.[Mtrans] ‒ εMtrans.L.[Mtrans]0                  (1 point: Beer Lambert)
+
+As    [Mtrans]0 = [CMtrans] + [Mtrans]                                                (1 point : mass balance)
+
+A = εCMtrans. L.[CMtrans] + εMtrans L.([Mtrans]0-[CMtrans]) ‒ εMtrans.L.[Mtrans]0
+       = (εCMtrans ‒ εMtrans).L.[CMtrans]
+
+                                                        =          L (εCMtrans ‒ εMtrans)                  (1 point)
+
+Total: 4 points
+4.   Demonstrate that, when C is in large excess with respect to Mtrans (i.e. [C]0 >> [Mtrans]0), the
+     concentration of C may be considered as constant, [C] ≃ [C]0.
+
+Demonstrations:
+
+[C] = [C]0 – [CMtrans]                                                                                  (1 point)
+
+[CMtrans] < [Mtrans]0, << [C]0, so [C] ≃ [C]0                                                           (1 point)
+
+Total: 2 points
+5.   Demonstrate that, when C is in large excess with respect to Mtrans (i.e. [C]0 >> [Mtrans]0),
+                 𝛽∙[𝐂]0
+     ∆𝐴 = 𝛼 ∙              and express β in terms of constant(s) and initial concentration(s).
+                1+𝐾t ∙[𝐂]0
+
+Demonstration:
+
+      [C𝐌𝐭𝐫𝐚𝐧𝐬]                               [C𝐌𝐭𝐫𝐚𝐧𝐬].c°
+Kt = [𝐌𝐭𝐫𝐚𝐧𝐬].[𝐂]           (Or Kt = [𝐌𝐭𝐫𝐚𝐧𝐬].[𝐂] )                                   (1.5 point: Kt)
+
+[Mtrans]0 = [CMtrans]+[Mtrans]                                                        (0.5 point: mass balance)
+                                               1
+So [Mtrans]0 = [CMtrans](1 + 𝐾 ∙[𝑪] )
+                                           t
+                                    𝐾t ∙[𝑪]
+So [CMtrans] = [Mtrans]0 1+𝐾 ∙[𝑪]
+                                       t
+                                       t    0         𝐾 ∙[𝑪]
+As [C] ≃ [C]0, [CMtrans] = [Mtrans]0 1+𝐾 ∙[𝑪]           t      0
+                     𝐾t ∙[𝑪]0
+∆A=  [Mtrans]0 1+𝐾 ∙[𝑪]
+                        t       0
+                                                                   β = Kt [Mtrans]0                 (3 points)
+Total: 5 points
+6.   Determine Kt using the following experimental curve (Fig. 3).
+
+
+
+
+51st IChO – Theoretical Exam                                                                                        31

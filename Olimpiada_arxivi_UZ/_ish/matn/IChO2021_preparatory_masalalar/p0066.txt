@@ -1,0 +1,57 @@
+Problem 18. Coordination chemistry and its application to solid-state catalysts
+
+Transition-metal complexes are formed by the coordination of ligands (e.g., H2O and NH3) to transition
+metals or their ions. Most transition-metal complexes exhibit beautiful colors that cannot be explained
+by the classical theory of chemical bonding. Therefore, crystal-field theory has been developed; the
+repulsion between the d-electrons and the lone pairs of the ligands as negative point charges splits the
+energy of the five degenerate d-orbitals. Transition-metal complexes exhibit color because this energy
+separation and the corresponding transitions coincide with the energy of visible light.
+Consider an octahedral transition-metal complex with the metal ion at the origin of a three-dimensional
+coordinate system and a total of six ligands as negative point charges equidistant from the origin on
+the x, y, and z axes (Figure 1a). The energies of the five degenerate d-orbitals are split into two groups
+called the eg and t2g orbitals, which are oriented along and between the axes, respectively.
+
+                                      z
+                                                                (-1, -1, 1)
+                           (a)        L                  (b)       L
+                                             L                             (1, 1, 1)
+                                                                                 L
+
+
+                            L        Mn+         L   y                   Mn+
+
+                                                                                       L
+                                 L                                                     (-1, 1, -1)
+                                                          L
+                            x         L                        (1, -1, -1)
+
+
+Figure 1. Arrangement of the metal ion (Mn+) and ligands (L) in (a) octahedral and (b) tetrahedral
+complexes. Blue solid lines represent the coordination bonds. The metal ion is located at the origin (0,
+0, 0) of the three-dimensional coordinate system. The coordinates of the four ligands in the tetrahedral
+complex are indicated for clarity.
+
+1.   Classify the five d-orbitals into eg and t2g orbitals.
+
+Let the energy separation between the eg and t2g orbitals (i.e., the crystal-field splitting parameter) be
+ΔO, where the subscript O signifies an octahedral arrangement. The barycenter of the energies of the
+eg and t2g orbitals is equal to the energy of the five degenerate d-orbitals.
+
+2.   Write the energies of the eg and t2g orbitals relative to the barycenter in units of ΔO.
+
+The energetically split d-orbitals, caused by the repulsion between the transition metal ion and the
+ligands, accommodate electrons according to Hund’s rule. For example, Ti3+ with one d-electron (d1)
+forms an octahedral complex [Ti(H2O)6]3+; this complex is energetically more stable than Ti3+ without
+ligands. This additional stability relative to the barycenter is known as the ‘crystal field stabilization
+energy’ (CFSE). The first through third d-electrons (d1 to d3) are exclusively accommodated in the t2g
+orbitals. However, there are two possible ground-state electron configurations for d4 to d7. Namely,
+Hund’s rule applies when the CFSE is small, resulting in a ‘high-spin’ ground state with a large number
+of unpaired electrons. On the other hand, Hund’s rule does not apply when the CFSE is large, resulting
+in a ‘low-spin’ ground state with a smaller number of unpaired electrons. In general, the CFSE depends
+on the type of ligands (cf. spectrochemical series).
+
+3.   Draw the high-spin electron configurations of octahedral complexes for d4-d7 by referring to the
+     electron configuration of d3 shown below, and calculate each CFSE in units of ΔO.
+
+
+                                                     63

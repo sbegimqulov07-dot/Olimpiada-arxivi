@@ -1,0 +1,54 @@
+40th International Chemistry Olympiad                                     Preparatory Problems
+
+
+Problem 26
+a)   It is the O atom, because its formation is much slower than its removal, which fulfills
+     the condition of being in a quasi steady-state.
+     d[O]                                                 k [NO 2 ]
+          = k1[NO2 ] − k2 [O][O2 ] = 0 , which gives [O] = 1          .
+      dt                                                   k 2 [O 2 ]
+
+b)   Differential:
+     d[O3 ]
+            = k 2 [O][O2 ]
+       dt
+     Since [O] is in quasi steady-state, the problem simplifies to a zeroth order differential
+     equation (the molecular oxygen concentration will stay approximately constant, only
+     a small fraction of it will react). Initially there is no ozone, i.e. [O3]0 = 0.
+     The integral form (i.e. the solution) is:
+     [O3 ] = k2 [O][O2 ]t
+
+c)   Substituting into the integral form for ozone concentration the equation for O atom
+     concentration we get:
+                    k1[NO 2 ]
+     [O 3 ] = k 2               [O 2 ]t = k1[NO 2 ]t
+                     k 2 [O 2 ]
+     and NO2 decays in a first-order process:
+     [NO2 ]t = [NO2 ]0 exp( − k1t ) = 1.64 ⋅ 1012 molecule cm−3
+     The oxygen atoms formed in the first reaction practically all form ozone:
+     [O3 ] = [NO2 ]0 − [NO2 ]t = 8.6 ⋅ 1011molecule cm−3
+
+              ln2
+d)   t1/2 =       = 99 s
+               k1
+
+e)   We have shown that the ozone concentration is a function of NO2 concentration and
+     k1. Since photolysis rates (such as k1) are usually less sensitive to temperatures than
+     thermal processes (such as the bimolecular reaction (2)), only small changes in the
+     ozone concentration are expected.
+
+f)   Equilibrium means no net production or loss for any of the species:
+     d[NO2 ]
+             = −k1[NO2 ] + k3 [NO][O3 ] = 0
+       dt
+     k1[NO 2 ] = k 3 [NO][O 3 ]
+
+      [NO]     k1
+           =         = 0.432
+     [NO2 ] k3 [O3 ]
+
+g)   The ratio will decrease, since according to the Arrhenius expression, k3 increases
+     with temperature.
+
+
+Budapest, Hungary, 12-21 July 2008                                                         87

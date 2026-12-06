@@ -1,0 +1,54 @@
+52nd International Mendeleev Olympiad, 2018                                                                     Minsk
+2nd theoretical tour                                                                                         Solutions
+2.    To find the structure of compound F, we will start with gas E, which has the empirical
+formula CH. This is obviously acetylene C2H2. Surprisingly, substance F can be very symmetrical,
+but is obtained from a low-symmetry C10H12 hydrocarbon. Further, it is necessary to know that the
+starting material is a dimer of C5H6 – cyclopentadiene. Then everything becomes obvious F –
+norbornadiene:
+                                              t                     350 oC
+                        1/2                                +
+                                                        D                            F
+                                                                E
+                                  C10H12               C5H6                         C7 H8
+      Taking into account that the stereoisomers of H contain 21 carbon atoms and 18 hydrogen
+atoms, suggests that there is trimerization of the C7H6 fragment. Compound G is bifunctional,
+respectively, both functions are more likely to be with one double bond (in addition, it corresponds
+to the brute formula). Then this part of the synthesis looks like this, taking into account the fact that
+the minor isomer H1 should have a symmetry similar to that of sumanene.
+
+                                                                O
+                    BuLi, KOtBu                   Br
+                 BrCH2CH2Br, THF                           S    OCu                        +
+             F       Bu3SnCl                  SnBu3
+                                           G                                  H1                         H2
+            C7H8                       C19H33BrSn                            C21H18                     C21H18
+      To reach the Sumanene molecule X, only a symmetric stereoisomer can give us positive
+result, with a metathesis reaction with three equivalents of ethylene first followed by a metathesis
+reaction with the cleavage of three ethylene molecules. Subsequent oxidation of K leads to X:
+
+                 [Ru]=CHPh
+                 CH2=CH2,
+                  toluene                                                            [O]
+
+                                                                                                                  X
+         H1                                                                     I
+        C21H18                                                                C21H18                             C21H12
+
+
+      In his turn the similar transformation of Н2 cannot lead to a triple “exchange” of double
+bonds because of steric conditions and the reaction is finished of J compound (1 point for each
+structure, 8 points in total).
+
+                                 [Ru]=CHPh
+                                 CH2=CH2,
+                                  toluene
+
+                                                                                                J
+                       H2
+                                                                                               C23H22
+                      C21H18
+
+
+
+
+                                                       - 10 -

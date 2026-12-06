@@ -1,0 +1,42 @@
+                  29th International Chemistry Olympiad Preparatory Problems
+
+  b)     With 1,4-dimethylbenzene, only the 2,5-dimethyl-tert-butylbenzene would be obtained
+         via a normal electrophilic substitution since the abstraction of a hydride ion from a
+         methyl group is unfavourable.
+
+
+
+SOLUTION 19
+                                 HO                                  H
+            H3CCH2          O                O   H3C       O   H3C       OH    H       O
+                        C             C                C             C             C
+
+
+
+
+                        1              2               3             4             5
+
+                        D              B               E             A             C
+  i)     Chromate oxidation will identify readily oxidizable groups such as alcohols and
+         aldehydes and thus 4 and 5 must be A and C (although which is which cannot be
+         determined yet).
+
+  ii)    Permanganate oxidation will also identify readily oxidizable groups such as alcohols and
+         aldehydes in addition to alkenes (absent in this case). This test merely confirms the
+         tentative assignment of part (i).
+
+  iii)   Solubility in base and a positive litmus test implies an acidic group. The only acidic
+         system is the carboxylic acid 2 and thus this must be B.
+
+  iv)    The iodoform test will be positive for methyl ketones and for secondary methyl alcohols
+         (which are oxidized to methyl ketones by the reagent) and thus 3 and 4 must be A and E.
+         Since from (i) and (ii) above we know that 4 and 5 must be A and C, it follows that 5 is
+         C, 4 is A and thus 3 must be E. At this point only 1 is unassigned and thus must be D.
+
+  v)     The 2,4-dinitrophenylhydrazine is a test for aldehydes and ketones. Only 1, 3 and 5 will
+         react which serves to confirm the above carbonyl group assignments.
+
+
+
+
+  Montréal Canada, July 1997                                                                        55

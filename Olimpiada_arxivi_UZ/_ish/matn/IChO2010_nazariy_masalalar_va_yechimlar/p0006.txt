@@ -1,0 +1,60 @@
+          42nd International Chemistry Olympiad
+                 Tokyo, July 19-28, 2010
+
+
+
+
+b)    Estimate the mole fraction x of argon in Rayleigh's atmospheric nitrogen, by
+      assuming that argon and nitrogen were the only constituents. Use the mean masses
+      of the atmospheric and chemical nitrogen for the calculation.
+
+
+     The equation for the ratio of the mass of atmospheric nitrogen to the mass of
+     chemical nitrogen is
+      28.02(1 − x ) + 39.95 x 2.3102
+                             =         .                         [or equivalent] (1 pt)
+              28.02            2.2990
+     Transformation gives
+          (2.3102 − 2.2990) / 2.2990
+      x=                               × 28.02                   [or equivalent] (2 pt)
+                39.95 − 28.02
+                 = 1.14 × 10–2 (or 1.14%)                                        (1 pt)
+
+
+                                                           x=
+
+ Ramsay and Clève discovered helium in cleveite (a mineral consisting of uranium oxide
+and oxides of lead, thorium, and rare earths; an impure variety of uraninite) independently
+and virtually simultaneously in 1895. The gas extracted from the rock showed a unique
+spectroscopic line at around 588 nm (indicated by D3 in Figure 1), which was first
+observed in the spectrum of solar prominence during a total eclipse in 1868, near the well-
+known D1 and D2 lines of sodium.
+
+                                     587         588   589         590 nm
+
+
+
+
+                                                D3         D2     D1
+                                                He           Na
+
+                                   Figure 1. Spectral lines around 588 nm
+
+c)    Calculate the energy E [J] of a photon with the wavelength of the D3 line of helium
+      shown in Figure 1.
+
+     According to Figure 1, the wavelength of the D3 line is approximately 587.7 nm (no
+     punishment if 587.8 or 588 is used).
+                                              hc
+     The corresponding photon energy is E =
+                                                       λ
+                       −34                  8
+          6.626 ⋅ 10         × 2.998 ⋅ 10
+      =                                                                          (1 pt)
+              587.7 ⋅ 10−9
+     = 3.380 × 10–19 J.                                                          (1 pt)
+
+                                                           E=                             J
+
+
+Theoretical Problems                                                              5/32

@@ -1,0 +1,43 @@
+IChO-2015                                                Solutions to Preparatory Problems
+
+          Cu2+ + H2EDTA2– → CuEDTA2– + 2H+
+
+
+2.        C(Fe3+) = 10  C(Na2H2EDTA)  V1(Na2H2EDTA) / Va
+          C(Zn2+) = 10  C(Na2H2EDTA)  V2(Na2H2EDTA) / Va
+          C(Cr3+) = 10  [20  C(Na2H2EDTA) – V3(Cu2+)  C(Cu2+)] / Va
+
+
+3.        For pH 1.0 and K1 = 1.010–2, K2 = 2.110–3, K3 = 6.910–7, K4 = 5.510–11:
+α(H2EDTA2–) = K1K2[H+]2 / (K1K2K3K4 + K1K2K3[H+] + K1K2[H+]2 + K1[H+]3 + [H+]4) = 0.002
+
+
+
+
+Problems 30-32. Characteristics and yields of the products
+
+
+ Problem              Product             Appearance       Melting/Boiling    nD20       Yield, %
+     ##                                                       point, °С
+     30        3-(4-Methylbenzoyl)      Beige crystals        126-127           -       6.6 g (68%)
+               propionic acid              (prisms)
+     31        4-(4-Methylphenyl)-      White crystals        97 -99 °С         -       3.0 g (72%)
+               4-hydroxybutanoic
+               acid
+     32        Diethyl    ester    of   Colorless liquid     105°C at 15     1.4256     23 g (87 %)
+               succinic acid                                   mm Hg
+
+
+ Problem                                NMR reference data (CDCl3)
+     ##
+     30        2.42 (s,3H, CH3 ), 2.81 (t, 2H, J=6.6 Hz, CH2COOH), 3.30 (t, 2H, J=6.6 Hz,
+               CH2CO), 7.27 (d, 2H, 2H, J=8.0 Hz), 7.89 (d, 2H, 2H, J=8.1 Hz) [ArH]
+     31        2.07 (m, 2H, CH2), 2.35 (s,3H, CH3 ), 2.48 (t, 2H, J=7.3 Hz, CH2), 4.75(t, 2H,
+               J=7.3 Hz, CHOH), 7.17 (d, 2H, 2H, J=8.0 Hz), 7.24 (d, 2H, 2H, J=8.0 Hz) [ArH]
+     32        1.23 (t, 6H, J=7.1 Hz, CH3), 2.59 (s, 4H, CH2CO ), 4.12 (q, 2H, J=7.1 Hz,
+               CH2CH3)
+
+
+
+
+                                                   55

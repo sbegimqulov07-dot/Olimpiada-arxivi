@@ -1,0 +1,51 @@
+                                                                                             9
+       0.5      0.5
+       A2 + B2 = 2AB
+        y     y       2y
+      0.5–y 0.5–y     2y
+
+               n(AB) 2         (2 y ) 2
+        K=                 =
+             n(A 2 )n(B2 )   (0.5  y ) 2
+                K
+        y=
+             42 K
+                           K
+        neq (AB) =
+                      2 K
+
+
+
+
+Problem 8. Copper sulfate and its hydrates
+
+
+1.     CuSO4·5H2O.
+
+2.     The Clausius-Clapeyron equation for the decomposition of a solid hydrate:
+
+                               CuSO4·5H2O(s) = CuSO4·3H2O(s) + 2H2O(g)
+has the form:
+                                       dph H d  p H
+                                                h 2d ,
+                                       dT T V    2 RT
+where ph is the vapor pressure of water over the hydrate, Hd is the enthalpy of decomposition.
+The solution of this equation is:
+
+                                                   H d  1 1  
+                                    ph  ph 0 exp          ,
+                                                   2 R  T0 T  
+where ph0 = 1047 Pa is the saturated vapor pressure over CuSO4·5H2O and T0 = 298К. Enthalpy
+of decomposition of CuSO4·5H2O is: Hd = 2·(–241.83) – 1688.7 + 2277.4 = 105.04 kJ·mol–1.
+       The similar equation describes the temperature dependence of the vapor pressure of water
+pw:
+
+                                                 H vap  1 1  
+                                   pw  pw0 exp            .
+                                                  R      T0 T  
+The enthalpy of vaporization of water is: Hvap = –241.83 + 285.83 = 44.0 kJ·mol–1. The
+humidity is the ratio of two vapor pressures:
+
+                           ph ph 0      H d / 2  H vap  1 1  
+                                  exp                         0.35 .
+                           pw pw0               R          T0 T  

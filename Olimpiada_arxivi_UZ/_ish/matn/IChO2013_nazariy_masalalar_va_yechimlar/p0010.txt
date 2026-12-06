@@ -1,0 +1,27 @@
+       (Figure 1 from: H. Ehrmantraut, E. Rabinovitch. Kinetics of Hill reaction.
+      – Archives of Biochemistry and Biophysics, 1952, v. 38, pp. 67-84)
+
+ 4    a. Determine the reaction order of a photochemical Hill reaction with respect to
+      light intensity at low and high intensity. For each case choose one of three values:
+
+ Reaction order:
+
+        Low intensity                             High intensity
+
+  0           1          2                   0           1          2
+
+                                                  (0.5 p – for each correct choice, total – 1p)
+
+       b. How many chlorophyll molecules participate in the formation of one oxygen
+ molecule in the saturation limit of the Hill reaction? (The molecular mass of chlorophyll
+ is about 900 Da).
+Calculations
+
+        n(Chl) / n(O2) = 1/900 / [(1210–6(740/760) 101.3)/(8.314283)] = 2200        2p
+(1 p if similar ratio is obtained with other gas conditions, for example 1 atm or
+room temperature, 0.5 p for the correct amount of Chl, 1 p for the correct
+amount of oxygen)
+
+
+
+                                             10

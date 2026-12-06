@@ -1,0 +1,54 @@
+48th International Chemistry Olympiad                               Preparatory Problems
+
+The rate coefficient of reaction (1) is 0.0070 s–1. The initial NO2 concentration is
+2.5·1012 molecule cm–3.
+
+c)   What is the ozone concentration after 1 minute?
+
+d)   What is the half-life of NO2?
+
+e)   What effect does temperature have on the rate of ozone formation? Why?
+Ozone is not only formed but also removed from the troposphere, mainly by its reaction
+with NO:
+     NO + O3 → NO2 + O2              k3             (3)
+Assuming reactions (1-3), O3, NO and NO2 will be in equilibrium.
+k3 = 1.8·10–14 cm3 molecule–1 s–1
+
+f)   What is the [NO]/[NO2] ratio, if the equilibrium ozone concentration is
+     9·1011 molecule cm–3?
+
+g)   Assuming the same equilibrium ozone concentration, how does the above ratio
+     change if we raise the temperature from 10 °C to 25 °C? The activation energy of
+     reaction (3) is 10.8 kJ/mol.
+
+
+Problem 27
+The reaction of acetone with bromine produces bromoacetone.
+
+a)   Give the chemical equation of the reaction assuming that acetone is in excess.
+In a mechanistic study, the reaction was followed in several kinetic experiments at 25 °C in
+aqueous solution by measuring the concentration of Br2 using a spectrophotometric
+method. The following kinetic curve was recorded when the initial concentrations were
+[Br2]0 = 0.520 mmol/dm3, [C3H6O]0 = 0.300 mol/dm3, and [HClO4]0 = 0.050 mol/dm3.
+
+     t (min)           0   2   4   6   8  10 12 14
+     [Br2] (μmol/dm ) 520 471 415 377 322 269 223 173
+                   3
+
+
+
+     t (min)           16      18         20   22   24    26   28    30
+     [Br2] (μmol/dm ) 124
+                   3           69         20   0    0     0    0     0
+
+b)   Which is the limiting reagent in this experiment?
+
+c)   What is the order of reaction with respect to the limiting reagent?
+The time where the characteristic break point occurs on the kinetic curve is called the
+reaction time and was determined in aqueous solution at 25 °C. The following table gives
+the reaction time in several different experiments (′ denotes minutes, ″ denotes seconds):
+
+
+
+
+Tbilisi, Georgia, 23 July – 1 August, 2016                                             37

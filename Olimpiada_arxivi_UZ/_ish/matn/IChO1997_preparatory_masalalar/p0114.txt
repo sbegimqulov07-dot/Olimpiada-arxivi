@@ -1,0 +1,48 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+     b)   Formation constant
+          Stoichiometry where lines intersect indicates the following :
+
+          Co(II) + 3 R ↔ CoR32+
+
+                                   [CoR 3 2 + ]
+          formation constant Kf =               3
+                                  [Co(II)][R]
+
+          at A1, Co(II) = CoR32+ = 2.5 x 10-5 mol/L
+          R = 7.5 x 10-5 mol/L
+
+                                  2.5 x 10-5
+          therefore Kf =                               = 2.37 x 10-12
+                           (2.5 x 10-5 )(7.5 x 10-5 )3
+
+
+SOLUTION 41
+  a)   The solubility product Ksp of lead chromate at 18 ˚C is 1.77 x 10-14.
+          The dissolution of lead chromate is represented by the following equation:
+
+                                        PbCrO4(s) → Pb2+ + CrO42-
+
+
+          Therefore, in pure water, the solubility of lead chromate is equal to the concentration of
+          either the Pb2+ or the CrO42- in a saturated salt solution.
+          Therefore,
+
+          Pb2+ = CrO42- = SPbCrO4 = 1.33 x 10-7 mol/L ( ksp )
+
+
+     b)   In such a solution, the solubility of lead chromate is no longer equal to the concentration
+          of chromate ions since a large part of these ions are provided by potassium chromate.
+          However, its solubility is equal to the concentration of lead ions all provided by lead
+          chromate.
+
+
+          Therefore,
+
+                                 k spPbCrO4        1.77 x 10 -14
+          SPbCrO4 = SPb2+ =                    =                 = 1.77 x 10-13
+                                 [CrO 4 2- ]           0.1
+
+
+
+92                                                                                July 1997, Montréal Canada

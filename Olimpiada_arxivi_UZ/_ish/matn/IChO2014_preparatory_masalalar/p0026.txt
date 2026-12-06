@@ -1,0 +1,46 @@
+          46th International Chemistry Olympiad                  Preparatory Problems
+              Hanoi, Vietnam - 2014
+             0
+Given that: EPb / Pb
+                     = −0.126 V ; EPbO
+                    2+
+                                   0
+                                       / Pb
+                                            = 1.455 V ; pK a ( HSO ) = 2.00; pK s ( PbSO ) = 7.66;
+                                               2+                    −
+                                                                                        4
+                                          2                          4
+
+                  RT
+at 25 oC: 2.303      = 0.0592 V
+                  F
+6. Calculate:
+
+6.1 E 0PbSO 4 /Pb ; E 0PbO 2 /PbSO4
+
+6.2 The potential V of the lead battery if CH 2SO4 ≈ 1.8 M.
+
+
+
+
+Problem 10. Applied electrochemistry
+1. Reduction-oxidation reactions have played an important role in chemistry due to
+their potential to be valuable sources of energy for technology and life. Write down
+chemical equations for the following reactions:
+1.1 Oxidation of glucose (C6H12O6) with KMnO4 solution in the presence of
+    sulfuric acid to form gaseous CO2.
+1.2 Oxidation of FeSO4 with KMnO4 in an acidic medium (sulfuric acid) to form
+    Fe2(SO4)3.
+1.3 Based on the reaction in section 1.2, determine the anodic reaction and
+    cathodic reaction and the relevant cell diagram.
+1.4 Derive the expression for electromotive force E of the cell.
+2. In the thermodynamics point of view, Gibbs free energy ∆G at constant P, T
+condition is closely related to electromotive force E of a redox reaction according
+to below expression:
+                                          ∆G
+                   ∆G = −nFE → E = −
+                                          nF
+where:      n – number of electrons transferred,
+
+
+  Chemistry: The flavor of life                                                                26

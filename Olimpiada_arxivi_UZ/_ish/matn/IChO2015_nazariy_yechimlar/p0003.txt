@@ -1,0 +1,37 @@
+                   Physical Constants, Units, Formulas and Equations
+
+
+          Universal gas constant            R = 8.3145 J·K–1·mol–1
+          Standard pressure                 p° = 1 bar = 105 Pa = 750 mmHg
+          Atmospheric pressure              1 atm = 1.013×105 Pa = 760 mmHg
+          Zero of the Celsius scale         273.15 K
+
+Reversible adiabatic process for an ideal gas          pV 1+ R /CV = const
+Work made on an ideal gas in an adiabatic
+                                                       W = nCV (T2 – T1)
+process
+Dependence of internal energy on temperature           U(T2) = U(T1) + CV (T2 – T1)
+Relation between molar isobaric and isochoric
+                                                       Cp = CV + R
+heat capacities for an ideal gas
+Gibbs energy                                           G = H – TS
+
+Relation between equilibrium constant and                       ∆Go 
+                                                       K = exp  −   
+standard Gibbs energy                                           RT 
+                                                                    
+                                                                                   aprod
+                                                       ∆G = ∆G o + RT ln                   ,
+Dependence of Gibbs energy of reaction on                                          areag
+concentration or pressure
+                                                       a = c / (1 mol/L) for the substances in
+                                                       solution, a = p / (1 bar) for gases
+Change of Gibbs energy per unit volume in time         ∆GSyst
+for the system with two chemical reactions 1 and                = ∆G1r1 + ∆G2 r2
+                                                         ∆t
+2 with rates r1 and r2
+
+
+
+
+                                                3

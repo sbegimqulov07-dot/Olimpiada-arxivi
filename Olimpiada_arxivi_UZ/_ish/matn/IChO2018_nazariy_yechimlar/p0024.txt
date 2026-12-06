@@ -1,0 +1,59 @@
+                                                                               XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+3.3   Calculate the standard electromotive force (EMF) of a fuel cell using gaseous oxygen and
+      hydrogen, both ideal gases at 100 kPa and 323.15 K, to produce liquid water. Use the
+      following entropy data for 323.15 K: S°(H2O,l) = 70 J K−1 mol−1, S°(H2,g) = 131 J K−1 mol−1,
+      S°(O2,g) = 205 J K−1 mol−1.
+
+       Calculations:
+
+       The oxidation of molecular hydrogen requires the transfer of z = 2 electrons according to the
+       equation: H2 + ½ O2 → H2O
+
+                                                           1
+                       Δr S° = S°(H2 O,l) – (S°(H2 ,g) +     S°(O2 ,g)) = – 164 J K–1 mol–1
+                                                           2
+
+                                              Δr G° = Δr H° – TΔr S° =
+
+                  = –285.84 × 103 J mol–1 + 323.15 K × 164 J K–1 mol–1 = – 233 kJ mol–1
+
+                                          Δr G°    – 233 × 103 J mol–1
+                                EMF = –         =–                     = 1.21 V
+                                          |z|F     2 × 96 485 C mol–1
+       EMF =                V
+       7 points in total for the correct result calculated in any correct way. Some of the steps may be
+       condensed or performed implicitly. As long as this is performed correctly, full marks are scored for all
+       of the elementary steps. Zero points will be scored for any numerical (sub)result given with wrong
+       or missing units.
+       1 point for the correct value of z resulting from the correctly written chemical equation
+       1 point for the correct formula for the reaction entropy according to the written chemical equation
+       1 point for the numerically correct value of the reaction entropy
+       1 point for the correct formula for the reaction Gibbs energy
+       1 point for the numerically correct value of the reaction Gibbs energy
+       1 point for the correct formula for the EMF
+       1 point for the numerically correct value of the EMF
+       −1 point for incorrect sign
+
+
+3.4   Determine the ideal thermodynamic efficiency (η) of a fuel cell producing liquid water at
+      353.15 K. At this temperature, the enthalpy of formation of water is ΔfH°(H2O,l) = −281.64 kJ
+      mol−1 and the corresponding reaction Gibbs energy change is ΔrG° = −225.85 kJ mol−1.
+
+                                   Δr G° – 225.85 kJ mol–1
+                                η=      =                  × 100% = 80.19%
+                                   Δf H° – 281.64 kJ mol–1
+
+       η=               %
+
+       3 points in total
+       2 points for the correct way of calculation
+       1 point for the numerically correct result
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                      23

@@ -1,0 +1,37 @@
+                                      Preparatory Problems IChO 2012
+Problem 24. The Diels–Alder Reaction
+
+
+In 1928, Otto Diels and Kurt Alder first reported the reaction that would eventually carry their
+names. The reaction between a conjugated diene and a dienophile provides a cyclohexene, as
+shown in the simplest example below:
+
+
+
+
+When the reaction partners are substituted, the possibilities increase as asymmetric centers are
+formed in the reaction. The Diels–Alder reaction is one of the most useful tools available to a
+synthetic organic chemist.
+a) E. J. Corey, a professor at Harvard University and recipient of the 1990 Nobel Prize in
+   Chemistry, employed the Diels–Alder reaction in his landmark synthesis of the
+   prostaglandins. Draw the product of the following reaction and place a star (*) next to the
+   chiral centres.
+
+
+
+
+   Due to its popularity, many chemists have sought to produce and employ even more useful
+variants of the reaction. Two of the most straightforward are hetero- and retro-Diels–Alder
+reactions. In a hetero reaction, one of the carbons in either the diene or dienophile is replaced
+with a heteroatom (N, O, S, etc.) such that the 6-membered ring of the product is a heterocycle.
+In the retro-Diels–Alder reaction, a cyclohexene transforms to a diene and olefin.
+b) Both of these reactions appear in the following reaction sequence towards pseudotabersonine:
+
+
+
+
+      i. Draw the reactive intermediate D, as well as the final product of the reaction E.
+      ii. Suggest an “electron-pushing” mechanism for both parts of the transformation.
+c) Triazenes are able to provide aromatic rings via a Diels–Alder process. Suggest an electron
+   pushing mechanism for the following reaction. Draw the other two products of the reaction:
+                                              40

@@ -1,0 +1,37 @@
+                              Compounds          ΔHof (kJ·mol–1)
+                              AgIAgIIIO2 (s)         –24.3
+                              CuIIO (s)             –157.3
+
+The relationship between the lattice dissociation energy (Ulat) and the lattice
+dissociation enthalpy (ΔHlat) for monoatomic ion lattices is:                           , where n
+is the number of ions in the formula unit.
+
+2a. Calculate Ulat at 298 K of AgIAgIIIO2 and CuIIO. Assume that they are ionic
+compounds.
+Ulat of AgIAgIIIO2
+Calculations:
+ΔHlat (AgIAgIIIO2)     = 2 ΔHof (O2-) + ΔHof (Ag+) + ΔHof (Ag3+) –ΔHof (AgIAgIIIO2)
+                     = (2×249 – 2 × 141 + 2 × 844) + (284.9 + 737.2) + (284.9 + 737.2
++ 2080.2 + 3367.2 ) – (–24.3)
+                                    = +9419.9 (kJ·mol–1)
+U lat (AgIAgIIIO2)     = ΔHlat (AgIAgIIIO2) – 4RT
+                           = + 9419.9 – 10.0 = + 9409.9 (kJ·mol–1)                       3 points
+                                                                   (no penalty if negative sign)
+
+
+Ulat of CuIIO
+Calculations for: Ulat of CuIIO
+ΔHlat (CuIIO) = ΔHof (O2–) + ΔHof (Cu2+) – ΔHof (CuIIO)
+                = (249 – 141 + 844) + (337.4 + 751.7 + 1964.1) – (–157.3)
+                       = 4162.5 (kJ·mol–1)
+    U lat (CuIIO) = ΔHlat (CuIIO) – 2RT = 4162.5 – 5.0            = 4157.5 (kJ·mol–1)
+                                                                                         3 points
+                                                                   (no penalty if negative sign)
+If you can not calculate the Ulat of AgIAgIIIO2 and CuIIO, use following values for
+further calculations: Ulat of AgIAgIIIO2 = 8310.0 kJ·mol–1; Ulat of CuIIO = 3600.0
+kJ·mol–1.
+
+
+                                                                                              16
+      th
+The 46 IChO – Theoretical Examination. Official English Version

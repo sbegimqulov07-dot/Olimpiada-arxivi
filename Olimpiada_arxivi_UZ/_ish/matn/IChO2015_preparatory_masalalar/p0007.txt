@@ -1,0 +1,44 @@
+IChO-2015
+
+
+                                    Theoretical problems
+
+
+Problem 1. Brayton cycle
+
+
+Students have made a device capable to operate in a mode that is close to the ideal Brayton cycle.
+This thermodynamic cycle has once been proposed for development of internal combustion engines.
+The device consists of a cylinder with 1 mole of helium fitted with a computer-controlled movable
+piston. A Peltier element which can heat or cool the gas is mounted in the cylinder wall. The device
+can operate in the following modes: 1) reversible adiabatic expansion or compression, 2) reversible
+isobaric cooling or heating.
+
+
+Through a number of cooling and compression steps, helium is going from the initial state with the
+pressure of 1 bar and the temperature of 298 K into the final state with the pressure of 8 bar and the
+temperature of 298 K. (The total number of cooling and compression stages can be from two up to
+infinity).
+
+
+1. What is the minimum work that should be done on the gas for this? Compare this value to the
+work during a reversible isothermal compression.
+2. What is the maximum work that can be done on the gas in this process?
+3. Let the process be accomplished in three steps. At each step helium is first cooled and then
+compressed. At the end of each step the pressure increases twice and the temperature returns to the
+value of 298 K. What is the total heat removed from the gas by a Peltier element?
+
+
+Once the gas is compressed, it is returned to the initial state (1 bar and 298 K) in two stages (heating
+and expansion).
+
+
+4. What is the range of possible values of the formal efficiency η for the resulting cycle? η is the
+ratio of the useful work done by the gas to the amount of heat given to the gas during the heating
+stage.
+5. In one of the experiments, the gas has been compressed from 1 bar and 298 K to 8 bar and 298 K
+in several steps (like in question 3). At the end of each step the pressure is increased by x times and
+the temperature returns to 298 K. Then helium has been returned to the initial state in two stages –
+heating and expansion. Theoretical value of η for this cycle is 0.379. How many steps were used?
+
+                                                   7

@@ -1,0 +1,45 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+      Ka(HCO3– (aq)) = 4.67 × 10-11.
+      These Ka values are defined as:
+                                     [HCO3 –] [H+]
+      Ka(CO2 (aq)) = 4.46 × 10-7 =
+                                       [CO2 (aq)]
+
+                                         [CO32–] [H +]
+      Ka(HCO3– (aq)) = 4.67 × 10-11 =
+                                           [HCO3 –]
+
+      Since Ka(CO2 (aq)) >> Ka(HCO3– (aq)), we assume that in acidic solution only the
+      first deprotonation equilibrium is significant (we can test this, once we've found
+      [H+]). Therefore,
+      [H+] = [HCO3–] = (4.46 × 10-7 × 1.187 × 10-5)0.5 = 2.30 × 10-6 mol L-1.
+
+      i.e. pH = 5.64.
+      Now, using [H+] = [HCO3–] = 2.30 × 10-6 mol L-1, we can see [CO32–] ≈ 4.67 ×
+      10-11 mol L-1. Thus, the degree of dissociation of HCO3– to H+ and CO32– is very
+      slight, and our assumption (that the second deprotonation equilibrium is
+      insignificant in this case) is correct.
+e).   It should be intuitively apparent that 1 atm of CO2 (g) will produce a substantially
+      more acidic solution than will 350 ppm CO2 (g): thus, for reasons analogous to
+      those presented in d), we need consider only the equilibria
+               CO2 (g)                          CO2 (aq)
+      and      CO2 (aq) + H2O                   HCO3– (aq) + H+ (aq)
+
+      in solving this problem.
+      [CO2 (aq)] = KH P(CO2) = 3.39 × 10-2 mol L-1,
+      and [H+] = [HCO3–] = (Ka [CO2 (aq)])0.5 = 1.23 × 10-4 mol L-1
+
+      i.e. pH = 3.91.
+f).   This is a weak (diprotic) acid / strong base titration.
+      We need, first, to determine the total [CO2 (aq)]:
+      Total [CO2 (aq)] = [CO2 (aq)] + [HCO3–] + [CO32–]
+
+      = (1.187 × 10-5) + (2.30 × 10-6) + (4.67 × 10-11) mol L-1 = 1.417 × 10-5 mol L-1,
+      and so the 100 mL aliquot contains 1.417 × 10-6 moles of the weak diprotic acid
+      CO2 (aq) and its assorted conjugate bases. This will require 2.834 × 10-6 moles of
+      OH– for complete neutralization, i.e. 28.34 mL of 1.00 × 10-4 mol L-1 NaOH.
+      At the start of the titration, pH = 5.64 from d).
+
+
+68                                                         Melbourne, Australia, July 1998

@@ -1,0 +1,53 @@
+Problem 5: “Green” Chemistry – The Use of Supercritical CO2
+Recently, reactions in supercritical carbon dioxide (critical temperature Tc = 304.3 K; critical
+pressure pc = 72.8·105 Pa) have received significant attention. The density of a liquid can be
+easily tuned near the critical point. Moreover, it can be regarded as a “green” solvent that can
+replace organic solvents. This solvent has actually been used for caffeine extraction for quite
+a long time. The fact, however, that carbon dioxide has to be compressed is one of the few
+disadvantages.
+5.1   Calculate the energy needed to compress carbon dioxide from 1 bar to 50 bar
+      (final volume is 50 ml, 298 K, ideal gas).
+
+Real gases can be described by the van-der-Waals equation (although it is still an
+approximation):
+                                                    constants for CO2:
+                         n 
+                              2
+
+                   p + a  (V − nb) = nRT            a = 3.59 ·105 Pa dm6 mol-2
+                        V                         b = 0.0427 dm3 mol-1
+
+5.2   Calculate the pressures needed to achieve a density of 220 g dm-3, 330 g dm-3,
+      and 440 g dm-3 at temperatures of 305 K and 350 K.
+
+Properties, such as the solvent power of carbon dioxide and the diffusivity of reactants, are
+strongly dependent on the density of the fluid. The calculation in the previous task shows that
+the density can be tuned by pressure variations.
+5.3   In which region can these properties of the fluid be tuned more easily – near the
+      critical point or at higher pressure/temperature (consider the critical constants
+      and the results of 5.2)?
+
+The oxidation of alcohols by molecular oxygen in supercritical carbon dioxide, e.g. the
+oxidation of benzyl alcohol to benzaldehyde, is a supercritical process. The reaction takes
+place in the presence of a Pd/Al2O3 catalyst with a selectivity of 95%.
+5.4   a) Write down the balanced reaction equation of the main reaction path.
+      b) Which reactions can occur during further oxidation (except total oxidation) ?
+
+The use of carbon dioxide both as a solvent and as a reactant instead of phosgene or carbon
+monoxide is another example of supercritical processes. Both the catalytic formation of
+organic carbonates and formamides have already been described.
+5.5   a) Write a balanced equation of the formation of dimethyl carbonate by the
+      reaction of methanol with carbon dioxide. How can dimethyl carbonate form if
+      phosgene is the reactant?
+      b) Formyl-morpholine can be synthesized from carbon dioxide and morpholine
+      using an appropriate catalyst. Which additional reactant is needed? Write down
+      the reaction scheme.
+      How would the scheme change if carbon monoxide was used instead?
+
+5.6   From the point of view of “green chemistry” – why should reactions be carried
+      out in CO2 instead of using carbon monoxide or phosgene (2 reasons)?
+      Apart from the compression of carbon dioxide, what is the main obstacle in
+      using CO2 as a reactant in comparison to CO or COCl2 (1 reason) ?
+
+
+                                                                                              11

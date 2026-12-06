@@ -1,0 +1,43 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+For instance, in eq.(1), starting from each 1.00 mol of bifunctional monomers and reaching
+ｐ ＝ 0.80 after being reacted for a certain period, then 0.80 mol of the ester is obtained.
+  In organic syntheses, ｐ × 100 is equal to the yield (%). If one can achieve ｐ ＝ 0.80,
+it is generally satisfactorily high yield. However, ｐ ＝ 0.80 is not good enough in the step
+polymerization syntheses. As represented below, ｐ ＝ 0.80 means concomitant success
+4 out of 5-times ―― with one failuer, meanwhile.               (●-● and ○-○ represent the
+dicarboxylic acid and diol residues, respectively.). Ｘ is ended with 5.0, in this case.
+
+
+●-●－○-○－●-●－○-○－●-●…×                       or   ○-○－●-●－○-○－●-●－○-○…×
+     ↑       ↑         ↑      ↑      ↑                ↑       ↑      ↑       ↑       ↑
+    OK       OK        OK      OK   fail             OK      OK      OK      OK      fail
+
+
+Consequently, ｐ → １ should be realized to prepare the polymers with large Ｘ .                Dr.
+Wallace H. Carothers (USA) had studied the relationship between Ｘ and ｐ , and
+presented eq.(6) in conclusion.
+
+
+                           Ｘ ＝ 1/(1－ｐ)     ［Carothers eq.］                          (6)
+
+
+  Although even amateurs can easily prepare vinyl polymers, such as polystyrene, with Ｍ
+≧106 (corresponding to Ｘ ≧ 104) by the chain polymerization of α-olefin monomers,
+exquisitely fabricated commercial polycondensation polymers, such as nylon-6,6 or PET
+[=poly(ethylene terephthalate), or poly(oxyethyleneoxyterephthaloyl)], carry Ｍ of merely
+1~8 x 104. Typically, Ｍ of ordinary PET is 4.000 x 104, corresponding to Ｘ ≒ 416.3 (cf.
+Ｍu ＝ 96.09), where the ｐ value of the polycondensation between terephthalic acid and
+1,2-ethanediol should exceed 0.9976         [since 416.3 ≧ 1/(1 － ｐ ) from eq.(6)].         It is
+understood that much effort is necessary for the production of step polymerization polymers
+with high Ｍ or Ｘ.
+   As estimated in a), elaborative work is necessary to accomplish the reaction condition of
+ｐ → １ since Ｋ is relatively small in the case of esterification polycondensation.           The
+by-product removal in accordance with the reaction progress is one of the schemes to
+realize ｐ→１. For easier consideration, let us simplify eq.(2) into eq.(7); starting from
+each (exactly) 1 mol of -COOH (of dicarboxylic acid) and -OH (of diol), ｐ mol of ester
+linkage is formed at the equilibrium, whereas each （１－ｐ） mol of -COOH and -OH groups
+
+
+Preparatory Problems                                                                          35

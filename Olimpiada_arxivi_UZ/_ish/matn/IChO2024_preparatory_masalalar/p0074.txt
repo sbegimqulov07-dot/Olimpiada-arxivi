@@ -1,0 +1,43 @@
+32. Direction of redox processes
+Redox reactions can always be broken down into two half reactions: oxidation and
+reduction. E.g. for the reaction
+        Cu2+ + Zn = Cu + Zn2+
+the two half reactions are:
+        Cu2+ + 2 e– = Cu        and        Zn = Zn2+ + 2 e–
+Each half reaction can be assigned a standard electrode potential value. By comparing
+these values, it is possible to predict the likely redox processes. The fundamental rule is
+that the oxidized form of the system with a higher standard potential oxidizes the reduced
+form of the system with a lower potential.
+        Cu2+ + 2 e– = Cu E° = +0.34 V
+        Zn2+ + 2 e– = Zn E° = –0.76 V
+(By convention, half reactions are written in the direction of reduction.)
+Here, then, Cu2+ can oxidize Zn.
+It is crucial to note that the standard potential is associated with standard conditions
+aligned with the balanced equation of the half reaction, and therefore, it corresponds to
+the unit concentration of each indicated substance. The electrode potential is influenced
+by the concentration of other species, including hydrogen ions. For example, reduction of
+the dichromate ion to the chromium(III) ion:
+
+        Cr2 O2–      +     –      3+
+             7 + 14 H + 6 e = 2 Cr + 7 H2 O       E° = 1.33 V
+In this case, the concentration of hydrogen ions also affects the electrode potential. The
+standard electrode potential given above is valid for [H+] = 1 mol/dm3, i.e., for strongly
+acidic media. If the hydrogen ion concentration is lower, then the electrode potential will
+also be smaller.
+What does that mean? Let's see an example.
+The standard electrode potential of the Br 2 + 2 e– = 2 Br– half reaction E° = +1.09 V.
+Does dichromate oxidize bromide? Based on standard electrode potentials, yes. This
+prediction works well in strongly acidic conditions, where the standard electrode
+potential is around 1.33 V. However, if the pH increases, the potential for the
+dichromate/chromium(III) reaction decreases. Generally, reducing the concentration of
+species on the left side of the reduction equation leads to a decrease in the electrode
+potential.
+Indeed, the following reaction takes place in a strongly acidic medium, but not at a pH
+close to neutral:
+
+                      Cr2 O2–      +      –      3+
+                           7 + 14 H + 6 Br = 2 Cr + 7 H2 O + 3 Br2
+
+
+
+56th IChO Preparatory Problems                                                            140

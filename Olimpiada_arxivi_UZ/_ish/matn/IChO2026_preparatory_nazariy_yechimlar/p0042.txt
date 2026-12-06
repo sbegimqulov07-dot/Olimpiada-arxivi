@@ -1,0 +1,26 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+9.
+
+
+
+
+10. At high temperatures (the blue dashed line), the total decay process of the 𝑇1G state is
+dominated by T-T energy transfer to the polymer matrix (rate constant 𝑘Q ), while at low
+temperatures (the red dashed line) non-radiative decay to the singlet state (rate constant 𝑘N )
+prevails.
+                                                                    E   1
+at low temperature (red dashed line): ln(kN + kQ ) ≈ ln kN = lnAN − N ∙ .
+                                                                    R T
+                                                                     EQ 1
+at high temperature (blue dashed line): ln(kN + kQ ) ≈ lnkQ = lnAQ − R ∙ T.
+                                                             𝐸
+We find the slope of the blue dashed line, which equals to − 𝑅Q :
+           E
+slope = − RQ = −4800 → ∆𝐸 = 𝐸Q = 40 kJ / mol.
+
+
+
+
+                                                42

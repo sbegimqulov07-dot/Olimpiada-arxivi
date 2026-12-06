@@ -1,0 +1,54 @@
+                                                           H
+                                                  R1       N       N
+                                                            HN             HN        R2
+
+
+
+The remaining nitrogen atom can originate from lysine only, since it is connected with two
+CH2-groups (if it were the second arginine, another guanidine group should at least be par-
+tially found in the linker). Finally:
+                                                               malondialdehyde
+                                                       H
+                                             R1        N       N                          lysine
+                                                        HN             HN       R2
+
+                                    arginine
+
+
+
+X unambiguously corresponds to malonic dialdehyde (see the above picture). The other
+product of timnodonic acid ozonolysis, propanal, also contains three carbon atoms. Still, it
+can not be X, since sole carbonyl group is insufficient for cross-linking. Also, propanal is
+not formed by peroxidation of most PUFA.
+                                                   H               H
+                                                                            X
+                                                        O      O
+
+
+
+Structures of L-lysise and L-arginine (L isomers since amino acids found in proteins):
+                                                                                NH2
+                    H2N                        COOH
+                                                                                                      COOH
+                                                                           HN     N
+                                           NH2                                    H
+                                                                                                NH2
+                                  L-lysine                                            L-arginine
+
+
+
+3. Mechanism of the linker formation (for easier representation R1 is substituted by Arg,
+and R2 by Lys):
+                                                  H2O                                                                         H2O
+    H           H                                                                 O                       NH2
+                    +       H2N      Lys                                                     +
+        O   O                                               Lys        N              H              HN       N         Arg
+                                                                       H                                      H
+                                         NH2                                Lys       NH             NH
+             Lys        N            N       N     Arg                                           N        N       Arg
+                        H                                                                                 H
+
+
+
+
+                                                               149

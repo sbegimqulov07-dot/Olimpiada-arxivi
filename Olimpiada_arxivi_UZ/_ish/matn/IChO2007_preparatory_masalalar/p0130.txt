@@ -1,0 +1,50 @@
+Problem 18. THE FORMOSE REACTION
+
+
+The base-catalyzed aldol condensation involves a highly reactive nucleophilic enolate-ion,
+which directly attacks the electrophilic carbonyl carbon of another aldehyde molecule giv-
+ing b-hydroxyaldehyde (aldol).
+                                                                     N    O–                O–
+                       –            –
+                     OH             O           CH3CHO                                             CHO
+        CH3CHO
+                     H2O                                         E        O
+                                                                                         OH–     H2O
+
+                                                                                            OH
+                                                                                                   CHO
+
+
+
+Non-enolizable are aldehydes lacking b-protons, that are those which cannot give enols or
+enolates. Among important non-enolizable aldehydes, besides formaldehyde are benzal-
+dehyde PhCHO, trichloroacetic acid aldehyde (chloral) CCl3CHO, glyoxal OHC-CHO, and
+many others.
+
+
+Formaldehyde is produced by a 3-step process involving a) gasification of coal by the ac-
+tion of steam at high temperature to give the so-called syngas, which is used as feedstock
+for b) methanol synthesis using copper on zinc oxide catalyst at 250 °C and 100 atm pres-
+sure. Methanol is catalytically dehydrogenized into formaldehyde over silver mesh at 650°.
+               C + H2 O                 CO + H 2             CH3OH                         CH 2O
+
+
+
+The main trick in the mechanism of benzoin condensation is the addition of nucleophilic
+catalyst to carbonyl group of a non-enolizable aldehyde. Central carbon of the adduct is no
+more sp2-carbon, but rather sp3-carbon bearing two substituents capable of delocalization
+of negative charge and thus rendering a reasonable CH-acidity. After deprotonation the
+resulting carbanion serves as a nucleophile attacking carbonyl group of the other aldehyde
+molecule. Elimination of nucleophilic catalyst (here, cyanide) regenerates carbonyl group.
+Thus, the net result is the transfer of PhCO (or generally RCO, acyl) residue from alde-
+hyde.
+                                                           E                                           O
+                               CN               N CN     PhCHO       NC       OH
+               CN–                                                                 Ph   – HCN              E Ph
+   PhCHO                  Ph               Ph                        Ph                            Ph N
+                               O–                OH                           OH                           OH
+
+
+
+
+                                                   130

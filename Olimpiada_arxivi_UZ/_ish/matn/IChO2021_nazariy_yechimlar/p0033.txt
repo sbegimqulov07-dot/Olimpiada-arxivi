@@ -1,0 +1,42 @@
+                                                       Q4-7
+IChO
+
+
+
+                                                        English (Official)
+
+
+
+ From (10):
+ Zn2+ + 2e− → Zn, 𝐸 ∘ = −0.77 V
+ Δ𝐺∘ = −2𝐹 × −0.77 (1')
+ = 148.59 kJ mol−1
+ From (8):
+ Zn + 12 O2 → ZnO, 𝐸 ∘ = 1.65 V
+ Δ𝐺∘ = −2𝐹 × 1.65 (2')
+ = −318.40 kJ mol−1
+ From (11):
+ O2 + 4H+ + 4e− → 2H2 O, 𝐸 ∘ = 1.23 V
+ Δ𝐺∘ = −4𝐹 × 1.23 (3')
+ = −474.71 kJ mol−1
+ From (1):
+ Zn2+ + 2OH− → Zn(OH)2 (s), 𝐾sp = 1.74 × 10−17
+ Δ𝐺∘ = −𝑅𝑇 ln𝐾sp  −1
+                      (4')
+ = −95.662 kJ mol−1
+ From (4):
+ H+ + OH− → H2 O, 𝐾w = 1 × 10−14
+ Δ𝐺∘ = −𝑅𝑇 ln𝐾w−1 (5')
+ = −79.912 kJ mol−1
+          ′    ′       ′    ′      ′
+ From (1 )×2+(2 )×2−(32 )−(4 )×2+(5 )×4
+ Zn(OH)2 → ZnO + H2 O, Δ𝐺∘ = 3.0 ∼ 3.4 × 103 J mol−1
+ (distributed depending on the handling of figures)
+
+ 9 points in total:
+ 1 points for correct formulation (1′).
+ 1 points for correct formulation (2′).
+ 1 points for correct formulation (3′).
+ 2 points for correct formulation (4′).
+ 2 points for correct formulation (5′).
+ 2 point for the correct final answer.

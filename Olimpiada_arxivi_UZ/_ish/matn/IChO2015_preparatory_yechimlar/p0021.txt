@@ -1,0 +1,47 @@
+IChO-2015                                                 Solutions to Preparatory Problems
+
+2. To predict the direction of a redox reaction, equilibrium constant must be calculated. As the
+reaction depends on the [H+] concentration, conditional equilibrium constant must be used. If it is
+
+larger than 1, then reaction proceeds and bromine forms. log K’=              , where 10 is the
+
+number of electrons.
+
+       log K’ =                                                                              = 0;
+
+                  log K’=10 * (1.52 – 0.059*1.2*pH – 1.09) / 0.059;        pH = 6.07.
+
+
+3.       Br2 + NaAsO2 + 2H2O = 2HBr + NaH2AsO4
+
+
+4.       ν(KBr) = 0.5950 g / 119.00 g/mol = 5.00 mmol
+ν(KBrO3) = 0.1670 g / 167.00 g/mol = 1.00 mmol → ν(Br2)total = 3.00 mmol in 100.0 mL and
+ν(Br2)total = 0.600 mmol in 20.00 mL.
+ν(NaAsO2) = ν(Br2) = 0.02015 M * 9.93 mL = 0.200 mmol = excess of bromine
+ν(Br2) = 0.600 – 0.200 = 0.400 mmol (bromination of salicylic acid)
+ν(salicylic acid) = 0.400 / 3 in aliquote (25 mL)
+ν(salicylic acid) = 0.400 mmol* 10 / 3 in 250 mL
+m(salicylic acid) = 0.400 mmol*10*138.12 g/mol / 1000 /3 = 0.1842 g
+ω(salicylic acid) = 0.1842 g/ 4.4035 g = 0.0418 (4.18 %).
+
+
+5. Impurity is present at a level greater than allowed.
+
+
+
+
+Problem 15. Chemical dosimeter
+
+
+1.1.     А).
+
+
+1.2.     А) H2O+ + Fe2+  H2O + Fe3+
+         B) ОН· + Fe2+  OH– + Fe3+
+         C) H2O2 + Fe2+  OH– + ОН· + Fe3+
+
+
+2.1.     a) 10FeSO4 + 2KMnO4 + 8H2SO4  5Fe2(SO4)3 + 2MnSO4 + K2SO4 + 8H2O.
+         b) Fe2(SO4)3 + 6KI  2FeI2 + I2 + 3K2SO4.
+                                                    21

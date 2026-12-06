@@ -1,0 +1,42 @@
+53rd International Mendeleev Olympiad, 2019                                                      Saint Petersburg
+2nd theoretical tour                                                                                    Problems
+
+
+                        SECTION I. PHYSICAL CHEMISTRY
+Problem 1
+                                                         «Periodic law is not threatened with destruction
+                                                         but only superstructures and development are promises …»
+                                                                                            D.I. Mendeleev
+                                                     2019 was announced as The International Year of
+                                              the Periodic Table of Chemical Elements and is dedicated
+                                              to its 150th anniversary. The periodicity of properties is
+                                              determined by the charge (Z) of the atomic nuclei,
+                                              which was experimentally determined by Henry Moseley
+                                              in the study of the X-ray spectra of chemical elements.
+                                              He found that an atom of each chemical element emits
+             Figure 1. X-ray spectra          X-rays of strictly defined energies. When an electron gets
+sufficient energy an electron is removed from the inner shell and the atom transitions to an excited
+state. To return to the ground state, the electron from a further shell must go to the released one. In
+this case, the excess energy is released in the form of X-rays. The transition from the L-shell to K
+causes Kα-radiation, the transition M → K gives Kβ-radiation.
+      The wavelength of X-rays emitted during a transition from the energy level m to n is defined as
+                                   1                1   1 
+                                     = R( Z − σ) 2  2 − 2  ,
+                                   λ               n   m 
+where R – Rydberg constant, σ – screening constant, (Z – σ) – effective nuclear charge. In general
+case, the Moseley law can be written as 1 / λ = С (Z − σ )2 .
+1.    Determine the constant C (in R units) for Kα - and Kβ-radiation.
+2.    Figure 1 shows a typical view of the X-ray spectrum. Match peaks 1 and 2 with Kα- and Kβ-
+radiation.
+      Figure 2 shows the dependence of E½ of X-ray Kα-radiation on the atomic number of
+chemical elements. By the dependence linearization, the equation is obtained y = a + bx, where
+а = −3.74; b = 3.22.
+3.    Based on these data and expressions for the Moseley law calculate: a) the screening constant
+σ; b) Rydberg constant (m−1).
+4.    Determine the element A. If you didn’t manage to determine σ and R from previous question,
+accept R = 3.29∙1015 Hz, σ = 1.
+
+
+
+
+                                                   -1-

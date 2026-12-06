@@ -1,0 +1,75 @@
+33rd IChO  Problem 2                                                           Student code:
+2.2    Determine the pH of the cola (ignoring the second and the third dissociation
+       steps for phosphoric acid). Assume that the acidity of the cola arises only from
+       phosphoric acid.
+
+
+                                                      0.5
+          Concentrat ion of H3PO4                         0.0051 M                           (1)
+                                                      98
+
+                                     
+                  H3PO4 + H2O 
+                               H2PO4 + H3O
+                                            +
+
+                  0.0051–x    x    +    x
+
+         pK1a = 2.12 gives K1a = 7.59 x 10–3                                                   (0.5)
+                                
+                         [H PO ][H3O ]       x2
+           7.59  10 3  2 4           
+                             [H3PO4 ]     0.0051  x
+
+                                                                                                (1)
+                x  [H3O ]  3.49  10 3
+
+                                                                                               (1)
+                pH  2.46
+
+                                                                                               (0.5
+
+
+
+
+                                                                             4 marks
+
+2.3    Phosphoric acid is used as a fertiliser for agriculture. 1.00 x 10–3 M phosphoric
+       acid is added to an aqueous soil suspension and the pH is found to be 7.00.
+
+       Determine the fractional concentrations of all the different phosphate species
+       present in the solution. Assume that no component of the soil interacts with
+       any phosphate species.
+
+          Let
+                                      fo 
+                                             H3 X             ,   f1 
+                                                                           [ H2 X  ]
+                                                                                         ,
+                                                 C                            C
+
+                                 HX 2
+        denote the fractional concentrations
+                                      f2 
+                                                          X 3
+                                             of different phosphate
+                                             and     f3 
+                                                                    species. C          
+                                      C of H3X. (X= PO4)
+        is the total initial concentration                                           C
+
+
+
+
+            fo  f1  f2  f3  1
+
+
+            K 1a 
+                     H X H O   f H O 
+                       2
+                            
+                                  3
+                                        
+                                                 1          
+Official version            H3 X               fo
+                                                        3                                    Page 9 of 58

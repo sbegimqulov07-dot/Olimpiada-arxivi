@@ -1,0 +1,55 @@
+     Problem 7. Atherosclerosis and intermediates of cholesterol biosynthesis
+7.1.1 Е2-Е4 catalyze one and the same (and only one) reaction type. The only reaction which can
+be carried out three times in a row is monophosphorylation (all the rest reaction types are not
+consistent with either initial or final products). This is also supported by presence of pyrophosphate
+residue in IPP and liberation of inorganic products (including inorganic phosphate) upon
+spontaneous decomposition of Х1.
+
+Х is a monocarboxylic acid composed of atoms of three elements: carbon, hydrogen and oxygen. It
+can contain neither sulfur which is found in CoA nor phosphorus which is introduced into
+intermediates on the pathway from HMG-CoA towards IPP or present in CoA. Thus, Е1 catalyzes
+non-hydrolytic removal of CoA from HMG-CoA and is not involved in phosphorylation. Since
+water is not a substrate in this reaction, liberation of CoA must be conjugated with another reaction
+which affects the carboxylic group esterified in HMG-CoA. The only possible variant is its 4
+electron reduction towards hydroxyl group. Е1 can not catalyze dehydration because of optical
+activity of Х (removal of water leads to the loss of sole chiral center). Decarboxylation is excluded,
+since Х, being an acid, must contain a carboxylic group. Oxidation of tertiary hydroxyl group in
+HMG-CoA according to β-oxidation mechanism is impossible. Further evidence comes from the
+fact that the carboxylic group initially involved in thioester bond formation is present as the residue
+of hydroxyl group in IPP. So:
+
+Е1          4,   5
+
+Е3           6
+
+12 marks maximum
+E1: 9 marks if 2 variants are given and both are correct.
+4 marks if only one variant is given and it is correct
+4 marks if two correct and one incorrect variants are given
+0 mark if one correct and any number of incorrect variants are given
+0 mark if more than three variants are given.
+Е3: 3 marks if only correct variant is given. Otherwise 0 mark
+
+7.1.2 Based on the reaction types catalyzed by Е1 and configuration of HMG-CoA stereocenter, the
+structure of Х is:
+                                                HO
+                                         HOOC    (R)      OH
+
+                                                           Х, mevalonic acid
+
+Note the absolute configuration of the chiral center is changed as a result of HMG-CoA metabolism
+into mevalonic acid due to alteration of substituents priority.
+                                         CoA         E1            HO
+                            HO       S
+                     HOOC                                   HOOC
+                                                                      (R)      OH
+                               (S)       O
+12 marks maximum
+8 marks for correct structural formula
+4 marks for correct stereochemistry (only in case both the structure is correct and R-isomer is
+indicated; otherwise 0 mark).
+No penalty for incorrect stereochemistry or absence of stereochemical information
+
+
+
+                                                                                                    36

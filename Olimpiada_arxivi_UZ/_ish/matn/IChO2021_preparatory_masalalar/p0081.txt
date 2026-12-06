@@ -1,0 +1,51 @@
+The following scheme shows a synthetic route to (–)-gallocatechin, which is an epimer of (–)-
+epigallocatechin.
+
+                 OH                                   OH                                           OBn
+                      OH            A                       OH            B                               OBn
+
+     HO                                    MeO                                          MeO
+                      OH                                    OH                                            OBn
+          O                                      O                                             O
+                                                                                             (Bn = CH2Ph)
+                                                                     O        O
+                          +         –
+                          NH   ClCrO3                           HO                OEt
+      LiAlH4                                                         pyridine
+                                                 C                                                 D
+                                                                      reflux
+
+                                                                                               C32H30O5
+                                                                                  BnO
+
+                              OBn                          OBn                                OH
+                                    OBn                            OBn
+      i Bu2AlH                                                                    BnO    I
+                                    OBn          HO
+                                                                   OBn          P(n Bu)3
+                                                                                       O
+                     OH                               O                   Me2N    N
+                                                                                     N   NMe2
+                                                                               O
+                                                             OH
+                                                                     OH
+
+                 E                        HO          O
+                                                                     OH
+
+                                                           OH
+          C50H43IO7                             OH
+                                               (–)-gallocatechin
+
+2.   From the following conditions, choose the best for A.
+
+
+     □ MeMgBr, THF
+     □ NaOMe, THF
+     □ NaBH4, MeOH
+     □ HCl, MeOH
+
+
+
+
+                                                      78

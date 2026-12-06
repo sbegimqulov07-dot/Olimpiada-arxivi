@@ -1,0 +1,43 @@
+                                                                                                 54
+6.     The difference in the number of hydrogen atoms in Zstart and Zfinish is:
+             Δ𝑁𝐻 = 𝑁𝐻 𝒁𝐬𝐭𝐚𝐫𝐭 − 𝑁𝐻 𝒁𝐟𝐢𝐧𝐢𝐬𝐡 = 58 ∙ 0.43103 − 55 ∙ 0.41818 = 2
+
+Thereby, two of three atoms appearing in acetyl-CoA from Zstart are hydrogen atoms. Oxygen or
+carbon can be the third atom lost by Zstart. In the former case, Zstart loses H2O, and in the latter
+case CH2-group, which is formally equivalent to substituting a CH3-group with 1 hydrogen atom.
+
+Both variants can be rewritten in a form of equations (4) and (5):
+                      Z-CH3 + CoA-SH + E → Z-H + CH3-CO-SCoA (4);
+                       H-Z-OH + CoA-SH + E → Z + CH3-CO-SCoA (5).
+
+Equation (5) is invalid with any E, whereas equation (4) is correct, if E is carbon monoxide CO
+formed via enzymatic reduction of CO2.
+
+Since bacteria cultivation proceeds in the presence of isotope-labeled CO2, the number and
+isotope distribution of nitrogen atoms in acetyl CoA are not influenced. Thus, the molecular
+mass of acetyl-CoA isotopologues is:
+
+                                             100 ∙ 14.01 ∙ 7
+                     𝑀 𝑙𝑎𝑏𝑒𝑙𝑒𝑑 𝐴𝑐𝐶𝑜𝐴 =                       = 811.8 𝑔/𝑚𝑜𝑙
+                                                 12.08
+
+Molecular mass of unlabeled acetyl-CoA is 809.5. With account of rounding of nitrogen mass
+fractions, the difference is of 2 g/mol. Two hereunder variants are possible:
+1)     CO2 labeled with 13C enters the reaction, thus giving acetyl residue with two 13C atoms;
+2)     CO2 labeled with two 18O enters the reaction, thus giving acetyl residue with 18O atom.
+
+It is impossible to distinguish between D1 and D2 basing on the available data:
+                           D1 – 13CO2 or C18O2; D2 – 13CO2 or C18O2.
+
+The above considered acetyl-CoA biosynthesis is referred to as the Wood-Ljungdahl pathway.
+
+For your information. Exact attributing of D1 and D2 is possible using physico-chemical
+methods of analysis. Both isotopes are stable, which makes the radioactivity based methods
+useless. The suitable methods include mass-spectrometry (different patterns are formed for
+                               13
+molecular fragments) and            C-NMR spectroscopy (18O isotope is not used in NMR
+spectroscopy).
+
+7.     The initial nucleotide ratio is 1:1, thus the probability of finding G or C at any position
+equals ½. Hence, the probability of any of eight possible codons is of 1/2*1/2*1/2=1/8. Four
+amino acids are each encoded by two codons composed of only G and/or C. Thus, the ratio

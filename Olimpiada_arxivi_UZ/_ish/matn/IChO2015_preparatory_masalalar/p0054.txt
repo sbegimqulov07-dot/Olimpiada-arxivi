@@ -1,0 +1,59 @@
+IChO-2015
+
+
+
+
+The Friedel-Crafts acylation allows introducing of an acyl group into the aromatic ring with a
+suitable acylating agent (acyl halide or carboxylic acid anhydride) and a strong Lewis acid as a
+catalyst. Nowadays it is an important synthetic method providing aromatic and alkyl-aromatic
+ketones, which are important intermediates in the production of pharmaceuticals, dyes and other
+valuable compounds.
+
+
+                    O                                                    O
+                                   CH3
+                                             AlCl3
+                                                                                    O
+                     O    +
+                                                                               OH
+                                                     H3C
+                    O
+
+
+
+The Friedel-Crafts alkylation is less sought, since may lead to a mixture of polyalkylated products.
+Remarkably, a solution comes from the Friedel-Crafts acylation, since the acylation products are
+readily reduced to the corresponding alkanes (e.g. via Clemmensen or Wolff-Kishner reactions).
+
+
+Chemicals and reagents
+   Toluene (dry), 25 g
+   Succinic anhydride, 5 g
+   Aluminium chloride anhydrous, 13.3 g
+   Dichloromethane (Methylene chloride), 100 mL
+   Hexane, 75 mL
+   Hydrochloric acid, concentrated, 25 mL
+   Sodium sulfate, calcined, 20 g
+   Distilled water, 100 mL
+
+                                                                                GHS Hazard
+        Substance                      Name                     State
+                                                                                 Statement
+                                                                              H225,H304, H315,
+           C7H8                       Toluene                   liquid
+                                                                              H336, H361, H373
+          C4H4O3                 Succinic anhydride             solid         H302, H319, H335
+                                                                              H315, H319, H335,
+           AlCl3                Aluminium chloride              solid
+                                                                                    H402
+                                                                              H302, H315, H320,
+          CH2Cl2                  Dichloromethane               liquid
+                                                                                    H351
+                                                                              H225, H304, H315,
+           C6H14                     n-Hexane                   liquid        H335, H336,H361,
+                                                                                 H373, H411
+                                                                              H302, H314, H318,
+            HCl                  Hydrochloric acid         aqueous solution
+                                                                                 H335, H402
+
+                                                54

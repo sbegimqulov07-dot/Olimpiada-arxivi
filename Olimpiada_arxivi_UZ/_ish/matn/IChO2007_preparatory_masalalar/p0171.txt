@@ -1,0 +1,51 @@
+and next
+        6Mn3++ CH2(COOH)2 + 2H2O ® 6Mn3+ + HCOOH + 2CO2 + 6H+                                   (5)
+or
+        4Mn3+ + ICH(COOH)2 + 2H2O ® 4Mn3+ + HCOOH + 2CO2 + 5H+ + I–                             (6).
+Co2+ is not oxidized by iodate-ion, Fe3+ is not a strong oxidizing agent and does not oxidize
+malonic acid. Redox process Tl3+ ® Tl+ involves two-electron transfer so it is very slow.
+
+
+
+
+Problem 32. DETERMINATION OF THE ACIDITY CONSTANT OF BROMOCRESOL
+BLUE (3′,3′′,5′,5′′-TETRABROMO-M-CRESOLSULFONEPHTHALEIN, BCB)
+
+
+1.      AHA = e HA lc              AA = e Alc               A = (e HA [HA - ] + e A [A 2- ])l
+
+
+                   [H + ]                                         Ka2
+2.
+             -
+        [HA ] = c +                              [A 2- ] = c       +
+                 [H ] + K a 2                                  [H ] + K a 2
+Therefore (see expressions above)
+
+                                        [H + ]            K
+                               A = AHA +           + AA + a 2
+                                      [H ] + K a 2     [H ] + K a 2
+
+
+                                         Ka2
+3.      A - AHA = ( AA - AHA )
+                                     [H + ] + K a 2
+
+                               [H + ]
+        AA - A = ( AA - AHA ) +
+                             [H ] + K a 2
+Thus,
+                         A - AHA
+        K a 2 = [H + ]
+                         AA - A
+
+
+4. a) No. If eHA = eA (=e), then at any pH A = (e[HA–]+e[A2–])l = elc = AHA = AA. Calculation of
+Ka2 is not possible.
+
+
+b) Total concentration (c) of the dye.
+
+
+
+                                                      171

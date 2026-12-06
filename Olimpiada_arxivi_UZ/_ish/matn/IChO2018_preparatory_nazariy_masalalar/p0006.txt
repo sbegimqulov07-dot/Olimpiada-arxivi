@@ -1,0 +1,58 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Physical Constants, Formulae and Equations
+Avogadro's constant: NA = 6.022 × 1023 mol−1
+Universal gas constant: R = 8.314 J K−1 mol−1
+Speed of light: c = 2.998 × 108 m s−1
+Planck's constant: h = 6.626 × 10−34 J s
+Faraday constant: F = 9.6485 × 104 C
+Standard pressure: p = 1 bar = 105 Pa
+Standard atmospheric pressure: patm = 1.01325 × 105 Pa
+Zero of the Celsius scale: 273.15 K
+Mass of electron: me = 9.109 × 10−31 kg
+1 Å = 10−10 m
+1 eV = 1.602 × 10−19 J
+1 amu = 1.6605 × 10−27 kg
+
+
+Ideal gas equation:     𝑝𝑉 = 𝑛𝑅𝑇
+The first law of thermodynamics:        ∆𝑈 = 𝑞 + 𝑊
+Power input for electrical device:      𝑃 = 𝑈𝐼, where 𝑈 is voltage and 𝐼 electric current
+Enthalpy:               𝐻 = 𝑈 + 𝑝𝑉
+Gibbs free energy:      𝐺 = 𝐻 − 𝑇𝑆
+                        Δ𝐺 = Δ𝐺 𝑜 + 𝑅𝑇ln𝑄
+                                                                                            [C]c [D]d
+                        Reaction quotient 𝑄 for a reaction aA + bB ⇌ cC + dD         𝑄 = [A]a [B]b
+                                            𝑜
+                        Δ𝐺 𝑜 = −𝑅𝑇ln𝐾 = −𝑧𝐹𝐸𝑐𝑒𝑙𝑙
+                         𝑞
+Entropy change: Δ𝑆 = 𝑟𝑒𝑣
+                     𝑇
+                         , where 𝑞𝑟𝑒𝑣 is heat for the reversible process
+
+Heat change for temperature-independent molar heat capacity (𝑐𝑚 ):           Δ𝑞 = 𝑛𝑐𝑚 Δ𝑇
+                        𝑑ln𝐾  Δ 𝐻         𝐾       Δ 𝐻   1  1
+Van ’t Hoff equation:        = 𝑟 2m ⇒ ln ( 2 ) = − 𝑟 m ( − )
+                         𝑑𝑇    𝑅𝑇         𝐾1        𝑅   𝑇2 𝑇1
+
+                                                           [A− ]
+Henderson–Hasselbalch equation:         pH = p𝐾a + log [HA]
+                                             𝑅𝑇   𝑐
+Nernst–Peterson equation:         𝐸 = 𝐸° +      ln 𝑜𝑥
+                                             𝑧𝐹   𝑐𝑟𝑒𝑑
+
+                             ℎ𝑐
+Energy of a photon:     𝐸= λ
+                                                           𝐸 [J]
+Relation between energy in eV and in J:            𝐸 [eV] = 𝑞
+                                                              𝑒
+
+                                  𝐼
+Lambert–Beer law:       𝐴 = log 0 = ε𝑏𝐶
+                                   𝐼
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu              5

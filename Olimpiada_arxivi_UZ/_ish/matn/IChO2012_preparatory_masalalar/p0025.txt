@@ -1,0 +1,38 @@
+                                      Preparatory Problems IChO 2012
+(1 Torr = 1 mm Hg; 1/760th of 1 atm pressure).
+a) What is the total frequency, , of electron-Ar collisions in the tube having volume of
+   4.9·10–3 m3 and concentration of free electrons ne = 5.0·1017 m–3, if the mean collision time
+   of an electron with Ar atoms is = 7.9·10–10 s?
+b) What is total rate of energy transfer from electrons to Ar in the tube, Je-Ar, in Joule·s–1?
+   Assume that only a small fraction of electron’s energy, fe->Ar = 2.5·10–5, is transferred to an
+   Ar atom per single collision, and the average energy of electrons and Ar atoms is              ,
+
+   where kB is the Boltzmann constant and T is the corresponding temperature. Note that in a
+   collision between an electron and Ar atom, the energy is transferred in both directions.
+Assuming a linear drop of temperature from the tube center of the wall, the total thermal
+energy transfer rate from heated Ar gas in the middle to the tube wall is
+                (             )     , where Ar is the thermal conductivity of argon,
+
+Ar = 1.772·10–4 J·s–1·m–1·K–1, Rtube is the tube radius, Rtube = 3.6 cm, and St indicates the total
+area of the tube whose length is 120 cm.
+c) At the steady state, derive an expression for the temperature of the neutral Ar gas in the
+   fluorescent lamp tube, TAr.
+d) Compare the energy loss through the heat transfer by Ar atoms to the tube walls with the
+   total energy input of a 40 W fluorescent lamp (1W = J·s–1 ).
+e) Recalculate TAr for the Ar pressures of 1 and 10 atmospheres, respectively. The only change
+   in the parameters above will be in , which is inversely proportional to the pressure,  ~ P–1.
+   The thermal conductivity of Ar, Ar, is independent of pressure in this regime of pressures.
+
+
+Problem 17. Molecular Motors
+
+
+Molecular motors are ubiquitously used by cells for many purposes, including transporting
+various cargos from one part of the cell to another. One important motor protein is kinesin,
+which walks on filamentous tubes called microtubules made of another protein tubulin. In fact,
+kinesin is an enzyme, an ATPase, powered by hydrolysis of adenosinetriphosphate, ATP.
+
+
+
+
+                                                 25

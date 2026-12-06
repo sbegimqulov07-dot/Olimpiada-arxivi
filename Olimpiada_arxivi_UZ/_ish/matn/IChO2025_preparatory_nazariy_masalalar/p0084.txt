@@ -1,0 +1,49 @@
+                   The catalytic activity of photocatalysts is evaluated by the normalised reaction rates
+
+
+                   measured, e.g., in    μmol·h−1·g−1. However, to estimate the e          ciency of light energy
+
+                   conversion other quantities are used. In homogeneous photochemistry, the quantum
+
+                   yield (QY) is de    ned as the number of product molecules to the number of absorbed
+
+                   photons ratio:
+
+
+
+                                             QY = number of product molecules
+                                                  number of absorbed photons ⋅ 100%
+                   However, in non-homogeneous photocatalytic systems, the actual number of photons
+
+                   absorbed is di      cult to determine due to scattering and re       ection of light. Therefore,
+
+                   the absorbed photon number is replaced by the incident photon number. In addition,
+
+                   the number of product molecules is replaced by the number of electrons transferred.
+
+                   The quantity calculated in this manner is referred to as the "apparent quantum yield"
+
+                   (AQY):
+
+
+
+                                          AQY = number
+                                                  number of incident photons ⋅ 100%
+                                                       of electrons transferred
+
+                   In a recent photocatalytic experiment, the catalyst (0.1 g) was dispersed in an aqueous
+
+                   solution of lactic acid and the solution was irradiated by a laser at 532 nm with a
+
+                   power of 200 mW. Hydrogen evolved from the solution at a normalised rate of
+
+
+                   160   μmol·h−1·g−1.
+
+                   (d) Calculate the apparent quantum yield of water reduction.
+           ffi
+fi
+ffi
+      fl
+                 57th IChO 2025, UAE                                                                   Page 84 of 119
+                 Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

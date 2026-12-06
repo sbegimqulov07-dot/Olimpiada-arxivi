@@ -1,0 +1,56 @@
+           The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+indicating that more gas is formed. Finding its quantity,
+
+                                     (260.63 − 210.14) ∗ 1
+                             𝑛2 =                          = 0.01514 mol
+                                    8.314 ∗ (128 + 273.15)
+
+An increase in moles of gases at 128 ℃ without any reaction indicates that evaporation has
+occurred. This temperature indicates that it was water evaporation.
+      0.01514
+𝑁 = 3.8∗10−3 = 4; the ratio of water to the first gas is 4.
+
+The combustion of a smoldering splinter indicates that there is oxygen in the gas mixture.
+
+Oxygen is formed during the decomposition of ozonide, which is logical, since there are not
+many reactions where oxygen is formed during decomposition.
+
+Then the first gas is oxygen, and during the decomposition of A, mixture of H2O, O2 and B was
+formed.
+
+                     𝑚(𝐁) = 1 − 3.8 ∗ 10−3 ∗ 32 − 0.01514 ∗ 18 = 0.606 g
+
+One can find the amount of gases formed during the decomposition of B:
+
+                               200 + 273.15                 1
+𝑛3 = {396.82 − [260.63 ∗                    ]} ∗                        = 0.02273 mol
+                               128 + 273.15      8.314 ∗ (200 + 273.15)
+                                         0.606𝑦                g                            g
+In reaction: 1B→ 𝑦 ∗ 𝑔𝑎𝑠𝑒𝑠 ; M(B)=0.02273 = 26.66𝑦 mol ; when 𝑦 = 3 , M(B)=80 mol
+
+This molar mass is suitable for NH4NO3 , which decomposes to form 3 moles of gases.
+
+B – NH4NO3
+                                                  0.606
+                               𝑛(NH4 NO3 ) =              = 7.575 ∗ 10−3 mol
+                                                   80
+
+
+   NH4NO3                :                H2O                   :               O2
+
+ 7.575 ∗ 10−3                             0.01514                              3.8 ∗ 10−3
+
+       2                 :                   4                     :             1
+
+
+
+ 1g                                      3.8 ∗ 10−3 mol
+
+ zA    →      2NH4NO3 + 4H2O + 1O2
+
+M(A)*z                                     1
+
+
+                                                        4

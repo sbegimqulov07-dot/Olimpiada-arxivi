@@ -1,0 +1,49 @@
+                           THE SIXTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Bucuresti 1974, Romania
+
+
+PROBLEM 2
+Substance G can be prepared by several methods according to the following scheme:
+
+                                               HOH             HCN
+                                        G               E                D
+                             KOH
+                   Cl2
+                            B                                             NH3 + HCN
+              A
+                             NH3
+                                                       HOH
+                                        C                                F
+
+
+      Compound A is 48.60 mass % carbon, 8.10 % hydrogen, and 43.30 % oxygen. It
+reacts with a freshly prepared silver(I) oxide to form an undissolved salt. An amount of
+1.81 g of silver(I) salt is formed from 0.74 g of compound A.
+      Compound D contains 54.54 mass % of carbon, 9.09 % of hydrogen, and 36.37 % of
+oxygen. It combines with NaHSO3 to produce a compound containing 21.6 % of sulphur.
+Problems:
+1. Write summary as well as structural formulas of substances A and D.
+2. Write structural formulas of substances B, C, E, F, and G.
+3. Classify the reactions in the scheme marked by arrows and discuss more in detail
+     reactions B → G and D → E.
+4. Write structural formulas of possible isomers of substance G and give the type of
+     isomerism.
+Relative atomic masses:
+Ar(C) = 12;   Ar(H) = 1;   Ar (O) = 16;     Ar (Ag) = 108;   Ar (Na) = 23;    Ar (S) = 32.
+
+
+
+
+SOLUTION
+
+1.    Compound A :
+      R-COOH + AgOH → R-COOAg + H2O
+      A : (CxHyOz)n
+                  48.60 8.10 43.30
+      x:y:z =          :    :      = 1 : 2 : 0.67
+                   12     1   16
+      If n = 3, then the summary formula of substance A is: C3H6O2.
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                  66
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

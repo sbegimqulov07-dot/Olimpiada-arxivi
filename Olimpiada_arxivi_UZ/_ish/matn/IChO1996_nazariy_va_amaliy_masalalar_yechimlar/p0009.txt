@@ -1,0 +1,59 @@
+                                      TH
+                            THE 28         INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+                                            -                    +
+2.8 Br2 + HCOOH                   2 Br + CO2 + 2 H
+
+
+2.9 a)
+                -       +
+       IO3- + 5 I + 6 H                3 I2 + 3 H2O
+
+       b)
+                    -   +                                    -
+       BrCN + 2I + H                   I2 + HCN + Br
+
+
+2.10 a)
+       228 moles of thiosulphate correspond to 1 mole of bismuth.
+       b)
+                                                        -3
+       The least mass of bismuth, 1.83·10 mg
+       Solution:
+       a)
+       Titration of iodine by thiosulphate involves the reaction:
+                                  -
+       I2 + 2 S2O32-          2 I + S4O62- .
+
+       Assume that the initial solution contained 1 mole of Bi. In the reaction 5 each mole of
+       Bi leads to the formation of 42 moles of iodide (for convenience divide all coefficients
+       of reaction 4 by 2), of which 6 moles of iodide-ion was consumed in reaction 2.6.
+       Thus, 36 moles of iodide was consumed in reaction 2.7a) to give 36 moles of IO3- ,
+
+       which in reaction 2.9a) gave 36 × 3 = 108 moles of I2, which take 108 × 2 = 216
+       moles of thiosulphate for titration. However, that is not all. Indeed, 6 moles of HCN
+                                                3+
+       are generated per mole of Bi                  according to reactions 2.5 and 2.6. The oxidation of
+       HCN by bromine in reaction 2.7b) gives 6 moles of BrCN, which in its turn in reaction
+       2.9b) gives 6 moles of iodine taking 12 more moles of thiosulphate. Thus, total
+       amount of thiosulphate is 216 + 12 = 228.
+       b)
+       1.00 cm of 0.00200 M thiosulphate solution contains 2.00×10
+                3                                                                                -6
+                                                                                                      mole of Na2S2O3,
+       which corresponds to 209.0 × 2.00×10                               / 228 = 1.83×10        g = 1.83×10
+                                                                     -6                     -6                 -3
+                                                                                                                    mg =
+       = 1.83 µg.
+        Detection limit of gravimetric method
+2.11                                            = 6600
+        Detection limit of multiplicated method
+       The multiplicative method is more sensitive than the gravimetric method by
+       12.1 mg / 1.83×10 mg = 6600 times.
+                             -3
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,                                       600
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

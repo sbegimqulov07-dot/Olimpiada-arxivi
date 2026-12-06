@@ -1,0 +1,41 @@
+51th International Mendeleev Olympiad, 2017                                                                 Astana
+2nd theoretical tour                                                                                      Problems
+
+
+                       SECTION V. PHYSICAL CHEMISTRY
+Problem 1
+      For a great while isomerization of chromium thiocyanates has not been explored because of
+synthesis of one isomer failure.
+1.    Define isomerism type and write down structural formulae of fragments Cr–thiocyanate and
+Cr–isothiocyanate.
+2.    Point more stable isomer, if Cr3+ is a strong acid and thiocyanate (SCN-) is weaker base than
+isothiocyanate (NCS-).
+      In the mid-1960s Haim и Sutin succeeded to synthesize mixture of isothiocyanate (55 mol.%)
+and thiocyanate (45 mol.%) and to study kinetics of parallel running isomerization and aquatation.
+For the synthesis they used transfer of non-symmetrical bridge ligand and electron transfer in the
+reaction [Co(en)2(H2O)NCS]2+ + [Cr(H2O)6]2+.
+3.    Write down the reaction equation of synthesis [Cr(H2O)5SCN]2+ and draw the intermediate
+structure with non-symmetrical bridge –S–C–N–.
+      While studying kinetics they used bands in electronic spectrum λ1 and λ2 nm (initial solution,
+λ3 is absent) and λ1 and λ3 nm (final solution, λ2 is absent), whereby λ2 > λ3 > λ1.
+4.    Define complexes associated with these wave lengths if NCS- is ligand of strong, H2O – of
+middle and SCN- – weak field.
+      As a result of kinetic studies the relation for observed rate constant kobs = f([H+]) was obtained
+and equation kobs = (ki + ka) + [(k′i + k′a)∙Ka]/[H+], where ki, k′i – isomerization constants, ka and k′a –
+aquatation constants, was suggested.
+                        [H+]         4∙10-2           5∙10-2      8∙10-2        10∙10-2
+                       kobs, s-1   4.27∙10-4        3.54∙10-4   2.44∙10-4      2.08∙10-4
+5.    Figure the plot kobs = f(1/[H+]) and define how to obtain (ki + ka) and (k′i∙Ka + k′a∙Ka) from it.
+Calculate these values using [H+] = 5∙10-2 and 10∙10-2.
+6.    Calculate ki, ki∙Ka, ka and ka∙Ka if concentration ratio [Cr(H2O)5NCS]2+ to [Cr(H2O)6]3+ and
+[Cr(H2O)4(OH)NCS]+ to [Cr(H2O)4(OH)]2+ in final system is 2.46 independently from [H+].
+                       k-1                     Ka                               k'1
+ [Cr(H2O)5]3+ + SCN-         [Cr(H2O)5SCN]2+         [Cr(H2O)4(OH)SCN]+ + H+            [Cr(H2O)4(OH)]2+ + SCN-
+                        k1                                                      k'-1
+     k 2 H2O                                                                               k'2 H2O
+ [Cr(H2O)6]3+                                                                          [Cr(H2O)5(OH)]2+
+      In opposition to isomerization, aquatation mechanism of this type of complexes has already
+been known (kobs= ku + ku∙Ka/[H+]).
+7.    Suggest similar to aquatation scheme of isomerization of [Cr(H2O)5SCN]2+ if the first reaction
+in both schemes is equal.
+                                                      - 17 -

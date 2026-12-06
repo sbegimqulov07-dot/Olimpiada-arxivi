@@ -1,0 +1,53 @@
+Name:                                                              Student Code:
+
+Theme IV - Chemistry Related to Light and Energy
+Chemistry plays a major role in meeting our needs of light and energy. Our life is
+unthinkable without artificial light and energy for mobility.
+
+
+Problem IV-1 Lighting Lamps                                                              Score: 7 points
+                                                                                         1   2    3     4       5
+                                                                              Marks      10 25 25 35 5
+
+Since 1891 lighting lamps have been manufactured in The Netherlands. The improvement today in
+comparison to the first lamp is enormous, especially with the introduction of the gas discharge lamps.
+The life-time has increased by orders of magnitude. The colour is also an important aspect. Rare earth
+metal compounds like CeBr3 are now included to reach a colour temperature of 6000 K in the lamp.
+These compounds are ionic solids at room temperature, and upon heating they sublime partially to
+give a vapour of neutral metal halide molecules. To achieve a high vapour pressure, the sublimation
+enthalpy should be as low as possible.
+
+IV-1-1 Give a thermochemical cycle (Law of Hess) for sublimation of CeBr3, via a vapour of
+       mononuclear ions. (Hl = Hlattice ; He = Helectrostatic ; Hs = Hsublimation ;H is not absolute, H means
+       H)
+
+                              - Hl
+          (CeBr3)lattice                    Ce3+ + 3 Br -
+
+
+                                     + He
+          Ce3+ + 3 Br -                         (CeBr3)molecule
+                                                                                                                +
+
+
+                                + Hs
+          (CeBr3)lattice                        (CeBr3)molecule       ; Hs = - Hl + He
+
+10 or 0
+
+
+The lattice energy of the solid can be calculated using the Born–Landé formula:
+                  Z  Z  Ae 2     1
+        Hl = f                 (1 – )
+                   r  r         n
+The factor fe2 (necessary in order to calculate the lattice energy in kJ mol -1) amounts to 139 when the
+ionic radii are substituted in nm. The Madelung constant A for the lattice is 2.985. The Born exponent
+n is 11. The charges of the ions Z+ and Z– are integer numbers (Z– is negative) . For the calculation of
+the energy of gaseous CeBr3 (when formed from ions) the same Born-Landé formula can be used
+without A. The structure of CeBr3 in the gas phase is planar triangular. The radius of Ce3+ is 0.115 nm
+and of Br - is 0.182 nm.
+
+
+
+
+Unofficial Version - Answers and grading                                                                    23

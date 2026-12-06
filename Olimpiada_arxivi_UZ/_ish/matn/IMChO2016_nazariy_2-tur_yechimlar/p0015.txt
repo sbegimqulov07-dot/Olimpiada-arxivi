@@ -1,0 +1,49 @@
+50th International Mendeleev Olympiad, 2016                                                            Moscow
+2nd theoretical tour                                                                                  Solutions
+∆rH°170 is defined in several ways: 1) ∆rH°170 = ∆rH°348 + 2а + e + l – o – n – g; 2) ∆rH°170 =
+∆rH°348 + d + k – n – g. To calculate ∆rH°170 by the first method we need to determine
+                                                T2
+
+Df H   o
+       170   (HCl, l) = D f H   o
+                                298   (HCl, l) + ò D r C p dT . The standard enthalpy of formation of hydrogen
+                                                T1
+
+chloride in liquid state we can determine from the data of paragraph 1 of the problem:
+       SrCO3(s) + 2HCl(l) = SrCl2(l) + CO2(g) + H2O(l) – 69.7 kJ/mol. ∆rH°298(HCl, l) =
+½[∆fHo298(H2О, l) + ∆fHo298(СО2, g) + ∆fHo298(SrCl2, l) – ∆fHo298(SrCO3, s) – ∆rH298] = ½[-285.8 –
+393.5 – 805.4 + 1220 – 69.7] = -167.2 kJ/mol (0.25 points). For the reaction ½H2(g) + ½Cl2(l) =
+HCl(l) ∆rCp = 104.7 J/mol∙K. ∆fH°170(HCl, l) = -167200 + 104.7×(-128) = -180.6 kJ/mol
+(0.5 points). ∆rH°170 = -648.9 + 2×(-92.41) + 4.39 – 92.09 – (-180.6) – (-76.97) – 4.163 =
+-663.9 kJ/mol. Checking the second method: ∆rH°170 = ∆rH°348 + d + k – n – g = -648.9 + 4.171 –
+92.0 – (-76.97) – 4.163 = -663.9 kJ/mol (1 point for one of calculation methods, total 4.5 points).
+
+
+
+
+Problem 3 (author A.V. Yakimov)
+1.     (1 point) A priory yield of product X is the ratio of the amount of X obtained to the
+theoretical amount of X. Taking into account stoichiometry of the reaction, one can equate
+theoretical amount of X to the amount of raw fed. Therefore:
+
+
+
+where Y(X) is yield of X, n(X) – amount of X obtained, n(A) – amount of raw fed and nprod – total
+amount of products obtained. Using the definitions of conversion and selectivity, we get:
+
+
+where S(Х) - selectivity on Х and C – conversion of the raw.
+2.     (1.5 points) Using raw feed rate V, we define linear raw feeding velocity:
+                                            ν = V / S,
+where S - cross-sectional area of the reactor. Using weight m and bulk density ρ of catalyst, we
+define height of catalyst layer h:
+
+
+
+where Vcat - catalyst volume. Then considering evenly raw flow, we define time of passing of
+catalyst layer for raw meaning contact time τ:
+
+
+
+
+                                                          - 15 -

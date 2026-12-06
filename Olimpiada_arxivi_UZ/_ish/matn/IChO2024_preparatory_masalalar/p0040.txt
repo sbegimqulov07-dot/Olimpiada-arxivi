@@ -1,0 +1,44 @@
+                                                                1) LiH     SiF4
+                                          [H]                  2) LiAlH4
+                                   SiO2             SiH4                   SiCl4
+                                                                3) HCl     Mg2Si
+
+15.5.      Write balanced equations for the three numbered reactions of silane formation.
+These reactions can yield Si containing byproducts. From the byproducts, let us consider
+A, B, and C, each unique for one of the three reactions. Their molecular mass increases in
+order: B, C, A. Compound A contains 93.3 % Si by mass. The mass spectrum of compound
+B can be used to obtain an average molar mass of 101 g/mol. Also, B possesses two planes
+of symmetry. Finally, C contains 73.1% halogen by mass.
+15.6.      Identify the unknown compounds A, B and C and assign them to their respective
+           reactions.
+15.7.      Among the SiX 4 molecules (SiH 4 , SiF 4 , SiCl 4 ), determine a) the one with the
+           lowest melting point, and b) the one with the highest Lewis acidity.
+Part III
+SiH 4 is highly flammable in O 2 containing atmospheres. The final product is SiO 2 ,
+however, in a less oxidative atmosphere like N 2 O gas, partial oxidation of silane can yield
+valuable products. Significant elementary reactions of the radical mechanism of this gas-
+phase reaction are below. The 1st and the 6th steps are very slow.
+                 𝑘𝑘1
+           N2 O �⎯⎯⎯� N2 +O
+                       𝑘𝑘2
+           O+SiH4 �⎯⎯⎯� SiH3 +OH
+                         𝑘𝑘3
+           OH+SiH4 �⎯⎯⎯� SiH3 +H2 O
+                             𝑘𝑘4
+           SiH3 +N2 O �⎯⎯⎯� SiH3 O+N2
+                                   𝑘𝑘5
+           SiH3 O+SiH4 �⎯⎯⎯� SiH3 OH+SiH3
+                                   𝑘𝑘6
+           SiH3 +SiH3 O �⎯⎯⎯� H3 SiOSiH3
+15.8.      Categorize steps 1, 4 and 6 with respect to their role in the chain reaction
+           mechanism.
+15.9.      Write the net chemical reaction.
+15.10. Find the kinetic law and reaction orders for the net reaction when N 2 O is in
+       excess. Use the steady-state approximation for the intermediates.
+15.11. Identify the coordinate system that would result in a linear graph:
+a) ln [SiH 4 ] vs. t, b) log[SiH 4 ] vs. t, c) 1/[SiH 4 ] vs. t, d) 1/[SiH 4 ]2 vs. t, e) none of these
+
+
+
+
+56th IChO Preparatory Problems                                                                            76

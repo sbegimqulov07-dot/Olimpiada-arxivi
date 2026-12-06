@@ -1,0 +1,33 @@
+        46th International Chemistry Olympiad                      Preparatory Problems
+            Hanoi, Vietnam - 2014
+1. Prepare (in 100mL beakers) three mixtures of the same volumes of 0.0025 M
+Iron(III) and the 0.0025 M salicylic acid solutions and plus 0.0025 M HCl solution
+to total volume of 20 mL:
+
+
+                  Mixture                      1            2         3
+      VmL 0.0025 M Iron(III)                 5.00          4.00      3.00
+      VmL 0.0025 M salicylic acid            5.00          4.00      3.00
+      VmL 0.0025 M HCl                      10.00          12.00    14.00
+
+
+2. Measure the absorbance of each solution.
+3. Calculate the initial concentration of Fe(III) and H2Sal in each solution.
+4. From the measured absorbance and observed ε value determined in step 2(4)).
+Calculate the concentration of the complex in each solution.
+5. Calculate the equilibrium concentration of Fe(III) and H2Sal. Assume that:
+      [Fe3+]equilibrium = [Fe3+]initial - [Fe3+(H2Sal)n]
+      [H2Sal]equilibrium = [H2Sal]initial – n × [Fe3+(H2Sal)n]
+6. Calculate the equilibrium constants Keq for each solution (using equation 1) and
+determine an average value.
+
+5. Questions and Analysis
+1. What is the empirical formula of the complex?
+2. The above complex is normally reported as [Fe(Sal)]+ in which the salicylic
+ligand is doubly deprotonated.
+2.1 Write the chemical equation in the ionic form to the formation of [Fe(Sal)]+.
+2.2 Let formulate the stability constant of the ion complex [Fe(Sal)]+ from
+observed Keq, [H+], Ka1 and Ka2 of H2Sal.
+
+
+ Chemistry: The flavor of life                                                       88

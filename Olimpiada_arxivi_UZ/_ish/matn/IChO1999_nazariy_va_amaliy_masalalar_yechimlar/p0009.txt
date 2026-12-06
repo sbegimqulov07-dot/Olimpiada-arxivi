@@ -1,0 +1,51 @@
+Problem 6
+
+Peptide A has a molecular weight of 1007. Complete acid hydrolysis gives the following
+amino acids in equimolar amounts: Asp, Cystine, Glu, Gly, Ile, Leu, Pro, and Tyr (see Table
+1). Oxidation of A with HCO2OH gives only B which carries two residues of cysteic acid
+(Cya which is a cysteine derivative with its thiol group oxidized to sulfonic acid).
+
+       6-1. How many sulfonic acid groups are formed from oxidation of a disulfide bond ?
+
+      Partial hydrolysis of B gives a number of di and tri-peptides (B1-B6). The sequence of
+each hydrolysis product is determined in the following ways.
+      The N-terminal amino acid is identified by treating the peptide with 2,4-
+dinitrofluorobenzene (DNFB) to give DNP-peptide. After complete acid hydrolysis of the
+DNP-peptide, a DNP-amino acid is obtained which can be identified readily by comparison
+with standard DNP-amino acids.
+
+       6-2.     B1, on treatment with DNFB followed by acid hydrolysis gives a product,
+                DNP-Asp. This suggests that B1 has aspartic acid at the N-terminus. Write
+                down the complete structure of DNP-Asp at its isoelectric point (no
+                stereochemistry required).
+
+      Next, the C-terminal amino acid is identified by heating the peptide at 100 C with
+hydrazine, which cleave all the peptide bonds and convert all except C-terminal amino acids
+into amino acid hydrazides, leaving the C-terminal carboxyl group intact.
+      In this way N- and C-terminal amino acids are identified and the complete sequences of
+B1-B6 are as shown :
+               B1     Asp-Cya                       B4      Ile-Glu
+               B2     Cya-Tyr                       B5      Cya-Pro-Leu
+               B3     Leu-Gly                       B6      Tyr-Ile-Glu
+      Hydrolysis of B with an enzyme from Bacillus subtilis gives B7-B9 with the following
+compositions:
+               B7     Gly-NH2 (Glycinamide)
+               B8     Cya, Glu, Ile, Tyr
+               B9     Asp, Cya, Leu, Pro
+
+       6-3.     Write down the sequence of B8, if DNP-Cya is obtained on treatment of B8
+                with DNFB followed by complete acid hydrolysis.
+       6-4.     If the N- and C-terminal amino acids of B9 are identified as Asp and Leu
+                respectively, write down the sequence of B9.
+       6-5.     Write down the complete structure of A using abbreviation in Table 1,
+                indicating the position of the disulfide bond.
+
+      However, the calculated molecular weight of A based on the above sequence is 2 mass
+units higher than the experimental value. On careful observation of the mixture from
+complete acid hydrolysis of A, 3 molar equivalents of ammonia are also produced in addition
+to the amino acids detected initially.
+
+
+
+
+Version 19.45                                                                   Page 9 of 9

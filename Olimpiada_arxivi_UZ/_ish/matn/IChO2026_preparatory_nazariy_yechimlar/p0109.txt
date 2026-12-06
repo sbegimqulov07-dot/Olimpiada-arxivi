@@ -1,0 +1,34 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Amino acid X3, repeated four times in A, is glutamic acid. X3 is not present at branch points,
+meaning X5 is lysine. The remaining amino acid, X4, is alanine.
+
+Similar calculations can be performed for the fragment B with the composition of Ala + Glu, Ala
++ Lys + (X1)2X6. Based on the positions of X4 and X5, we can determine that X8 is alanine, and
+X7 is glutamic acid. We were only able to determine the molecular formulae of the amino acid
+monomers; choosing between D- and L-alanine (β-alanine), D- and L-glutamic acids (as well as
+the variant of L-isoglutamic acid) is not possible.
+
+       X3                  X4                   X5                  X7                X8
+
+ C5H9NO4 (Glu)       C3H7NO2 (Ala)      C6H14N2O2 (Lys)      C5H9NO4 (Glu)     C3H7NO2 (Ala)
+
+
+8. Since X1 does not contain phosphorus, there must definitely be one phosphoric acid residue in
+D in order to maintain the balance of phosphate groups. The number of carbon atoms changes
+only at the stage F→G (acetyl group transfer), thus D contains six carbon atoms. Taking into
+account the reference to photosynthesis, D and E are glucose-6-phosphate and fructose-6-
+phosphate, only their correlation with a specific letter is required. We can conclude that the
+transferase transfers an amino group (the molecular masses of glutamine and glutamate differ by
+1), while F must have a free aldehyde group in order to react with the Tollens reagent:
+
+
+
+
+Note that the molecular weights also differ by one in the D-F and E-F pairs.
+
+
+
+
+                                              109

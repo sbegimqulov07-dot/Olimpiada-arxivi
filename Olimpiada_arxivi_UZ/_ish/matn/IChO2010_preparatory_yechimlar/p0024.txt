@@ -1,0 +1,31 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+   assigned to Hout, while the smaller resonance at -3.0 ppm can be assigned to Hin.
+     Thus, A(9.3 ppm)/A(-3.0 ppm) = 12/6 = 2
+
+
+   Note:
+      The ring current from the aromatic 18π system of [18]annulene enhances the
+      magnetic field outside the ring and diminishes the field inside the ring. This
+      phenomenon is also responsible for the clear peak assignments. The downfield
+      peaks (9.3 ppm) and the upfield peaks (-3.0 ppm) are assigned to Hout and Hin,
+      respectively.
+
+
+b) The conformarional mobility of [18]annulene allows the exchange of Hin and Hout by ring
+   inversion. At 213 K, the slow exchange of Hin and Hout does not show any effect on the
+   NMR spectra. Therefore, the Hin and Hout resonances are observed at -3.0 ppm and 9.3
+   ppm, respectively. In contrast, at 383 K, this exchange occurs rapidly and repeatedly;
+   therefore, the resonance is observed at the weighted average of the chemical shifts of
+   Hin and Hout.
+
+
+c) [9.3 ppm × 12 + (-3.0 ppm) × 6 ]/[12 + 6 ] = 5.2 ppm
+   Notice the difference in the numbers of Hin and Hout.
+
+
+
+
+Preparatory Problems                                                                   23
+Solutions

@@ -1,0 +1,50 @@
+                                                                               Q4-6
+IChO
+
+
+
+                                                                                           English (Official)
+
+
+
+ Solution 1:
+ From (9), the air pressure at 3776 m and 𝑇 = −38 ∘ C is
+ 𝑃 = 0.6011 bar (1')
+ From the oxygen content of 21% , the partial pressure of oxygen is:
+ 𝑃O2 = 0.126 bar
+ From the Nernst equation (𝑇 = −38 ∘ C) :
+                                𝑅𝑇       1
+ 𝐸(−38 ∘ C) − 𝐸 ∘ (−38 ∘ C) = −     ln      = −0.01048 V = −0.01 V (2')
+                                 2𝐹 √𝑃O2
+                   Δ𝐺∘ (−38 ∘ C)    326000
+ 𝐸 ∘ (−38 ∘ C) = −                =        = 1.6894 V = 1.69 V (3')
+                        2𝐹             2𝐹
+ From (2') and (3'):
+ 𝐸(−38 ∘ C) = 1.68 V
+
+ Solution 2:
+ From (9), the air pressure at 3776 m and 𝑇 = −38 ∘ C is
+ 𝑃 = 0.6011 bar (1')
+ From the oxygen content of 21% , the partial pressure of oxygen is:
+ 𝑃O2 = 0.126 bar
+                                1
+ Δ𝐺(−38 ∘ C) = Δ𝐺∘ (−38 ∘ C) − 𝑅𝑇 ln 𝑃O2 (2')
+                                2
+ = −3.24 × 102 kJ mol−1
+                Δ𝐺(−38 ∘ C)
+ 𝐸(−38 ∘ C) = −              (3')
+                     2𝐹
+ = 1.68 V
+
+ (∘ is used for 1 bar)
+
+ 5 points in total:
+ 1 point for the correct value of (1′).
+ 2 points for the correct formulation of (2').
+ 1 point for the correct formulation of (3')
+ 1 point for the correct final answer.
+
+
+    B.4     Calculate the Gibbs energy change for reaction (6) at 25 ∘ C. Note that the stan-      9pt
+            dard reduction potentials, 𝐸 ∘ (Zn2+ /Zn) and 𝐸 ∘ (O2 /H2 O) at 25 ∘ C and 1 bar are
+            given as (10) and (11), respectively.

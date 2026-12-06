@@ -1,0 +1,41 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY          Preparatory problems: THEORETICAL
+
+
+𝐶𝐹𝑆𝐸 (𝑀𝑛2+ ) = 0.0
+𝐶𝐹𝑆𝐸 (𝑁𝑖 2+ ) = 6 × (−0.4∆) + 2(0.6∆) = −1.2∆ 𝑓𝑜𝑟 𝑁𝑖 2+ = −1.2 × 11500
+= −13,800𝑐𝑚−1
+
+𝐶𝐹𝑆𝐸 (𝐶𝑜3+ ) = 6 × (−0.4∆) + 2𝑃𝐸 = −2.4∆ + 2𝑃𝐸 𝑓𝑜𝑟 𝐶𝑜3+
+= −2.4 × 20,800 + 2 × 19,500 = −10,920𝑐𝑚−1
+
+Both Mn2+ and Ni2+ ions will replace Zn2+ ions (charge balance), but there will be an
+exchange between Ni2+ and Co3+, because CFSE of Ni2+ is lower than that of Co3+.
+
+Therefore,
+Mn2+ - tetrahedral site in (Zn1-xMnx)tet.(Co2)oct.O4
+Ni2+ - octahedral site in (Zn1-xCox)tet.(Co2-xNix)oct.O4
+
+13.7.
+
+
+
+
+13.8. n = 5 in Mn2+ and 2 in Ni2+ cases and α = 4 for both. Mn2+ electron configuration is (dx2-
+        2               3                             2+                                        6
+y2, dz2) (dxy, dxz, dyz) , a half-filled system and Ni electron configuration is (dxy, dxz, dyz) (dx2-
+        2
+y2, dz2) ), ground state is also nondegenerate.
+
+
+µ𝑒𝑓𝑓 = µ(𝑠𝑝𝑖𝑛 𝑜𝑛𝑙𝑦)(1 − 𝑎 𝜆⁄∆) = (𝑛(𝑛 + 2))1⁄2 (1 − 𝑎 𝜆⁄∆)
+= (5(5 + 2)1⁄2 (1 − 4 × 88⁄5000) = 5.500 µ𝐵 𝑖𝑛 𝑀𝑛2+
+= (2(2 + 2)1⁄2 (1 − 4 × (−315)⁄11,500) = 3.138 µ𝐵 𝑖𝑛 𝑁𝑖 2+
+
+Weight increase:
+25.433 − 24.724 = 0.709 𝑔 𝑖𝑛 𝑀𝑛2+ (0.01 𝑚𝑜𝑙 𝑀𝑛𝑂)
+25.471 − 24.754 = 0.747 𝑔 𝑖𝑛 𝑁𝑖 2+ (0.01 𝑚𝑜𝑙 𝑁𝑖𝑂)
+
+Molar susceptibility:
+𝑋𝑚 = (5.500⁄2.828)2 ⁄298.15 = 0.159 µ𝐵 𝑓𝑜𝑟 𝑀𝑛2+
+
+                                                                                                   93

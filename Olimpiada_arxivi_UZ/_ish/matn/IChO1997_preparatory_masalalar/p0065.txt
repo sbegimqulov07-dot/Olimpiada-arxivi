@@ -1,0 +1,62 @@
+                 29th International Chemistry Olympiad Preparatory Problems
+
+      compartments to change. The total charge of the galvanostatic discharge of the cell
+      equals:
+
+      Q = I × t = 1. 00 × 10−2 × 105 = 1000 C
+
+
+      The amount of the deposited Cu and that of the dissolved Zn are determined on the basis
+      of the Faraday law or on the basis of the reasoning presented below. The number of
+      moles of the deposited Cu, nCu , and of the dissolved Zn, nZn , equals:
+
+                       Q    1000
+      nCu = nZn =         =       = 5.18 × 10−3 mol
+                    2 e NA 2 e NA
+
+
+      The numbers of moles of Cu2+ and Zn2+ in the respective compartments after the
+      galvanostatic discharge are:
+
+          2+ = 1. 00 × 10   − 5.18 × 10−3 = 4.82 × 10−3 mol
+       '                 −2
+      nCu
+
+
+          2 + = 1. 00 × 10   + 5.18 × 10−3 = 1.518 × 10−2 mol
+       '                  −2
+      nZn
+
+
+      The molar concentrations of Cu2+ and Zn2+ in the respective compartments of the cell
+      after the discharge are:
+
+          2+ = 4. 82 × 10
+       '                 −2
+      cCu                   M
+
+
+          2 + = 1.518 × 10
+       '                  −1
+      cZn                    M
+
+
+
+
+b)    The cell potential, E' , after the galvanostatic discharge is expressed by the formula:
+
+                                    R × 298.15 0.1518
+                     '
+               R T c Zn2+
+      E' = E −
+             o
+                  ln '     = 1104
+                              .   −           ln         = 1.089 V
+               2F   cCu 2+              2F       0. 0482
+
+
+      Finally, the potential change cased by the discharge of the cell equals:
+
+      ∆E = E ' − E = − 0. 015 V
+
+Montréal Canada, July 1997                                                                      43

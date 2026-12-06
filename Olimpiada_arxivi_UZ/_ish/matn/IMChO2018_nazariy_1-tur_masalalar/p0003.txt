@@ -1,0 +1,51 @@
+     nd
+52 International Mendeleev Olympiad, 2018                                                        Minsk
+ st
+1 theoretical tour                                                                            Problems
+Problem 3
+          In mid-1960ies, a high-strength fiber based on polymer X (prepared via polycondensation of
+equimolar mixture of monomers B and F) was developed at DuPont laboratories. Owing to the
+formation of intermolecular hydrogen bonds, the fiber is resistant to dynamic stresses (several times
+stronger than steel). The fiber is currently used for manufacturing of light-weight durable parts of
+sport equipment, body armors, ropes, and cables. The fiber retains its excellent mechanical
+properties at temperatures within the range of −196 to 420°C, allowing its applications in the
+development of fire-fighting and cryogenic equipment.
+          B and F can be obtained via recycling of plastic bottles made of polyethylene terephthalate
+(PET).
+
+                       1) NaOH            O                   NH3
+                          toC                                 toC
+              C+A                     O
+                                                                    D+C
+                       2) H2SO4                         O
+                                                                        H2SO4       Ca(OH)2/H2O
+             PCl5                                                                               F
+     B                                              O                              E
+                                              PET                         Cl2         - CaCl2
+
+1.        Identify the transformations involved in PET recycling.
+2.        a) Draw the structure of the repeating unit of Х.
+          b) Determine the average polymerization degree n (number of the repeating units) in the
+polymer prepared from B and F under equilibrium conditions; the equilibrium constant of
+interaction between functional groups of B and F Keq = 106.
+3.        How many bottles (20 g each) should be subjected to recycling to manufacture a body armor
+containing 2 kg of X, if each of the stages on the above scheme proceeds with a 90% yield (consider
+the PET → A transformation as a single stage)?
+4.        Depict the hydrogen bonds formed between polymer chains (draw at least two repeating units
+in each chain). Give the number of hydrogen bonds per one repeating unit.
+          X is stable when in contact with neutral and alkaline media, but is hydrolyzed in acidic
+medium.
+5.        Calculate the masses of 60∙60 cm protective elements of body armors made of steel and of the
+fiber X, both capable of stopping a 4.7 g bullet with 5 mm diameter moving at the velocity of
+247 m/s perpendicular to the armor. ρsteel = 7.7 g/cm3, ρХ = 1.44 g/cm3. Depth of a bullet penetration
+                                               2
+                                     æV ö
+is given by the formula: L = a × m × ç ÷ , where d, V, and m are the bullet diameter, velocity, and
+                                     èd ø
+mass, respectively. The values of parameter α for steel and X are 5.84∙10−10 and 1.35∙10−9 m∙s2/kg,
+respectively.
+
+
+
+
+                                                     -3-

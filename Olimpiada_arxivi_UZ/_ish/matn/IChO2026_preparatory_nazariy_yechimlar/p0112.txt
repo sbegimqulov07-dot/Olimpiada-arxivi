@@ -1,0 +1,42 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+      Therefore, α and γ are both even numbers. The parity of the sum of the atoms in the
+compound F2 (2ε) leads to the conclusion that the last unrecognized coefficient ε is also an even
+number. Therefore this proves the statement completely.
+      b) Note that oxidative ozonolysis of the acyclic compound F yielded only two products in
+an equimolar ratio. This means that F contains one unsaturated bond, which, depending on its
+structure, can cleave to form either a ketone or a carboxylic acid.
+      However, the keto group contains an odd number of oxygen atoms (one), which contradicts
+the conclusions made previously regarding the coefficients α and γ. Therefore, ozonolysis can
+only form carboxylic acids. It should also be remembered that hydrolysis of the amide bond in F
+releases a carboxyl group, which is inherited by one of the ozonolysis products (there are no
+other oxygen-containing groups).
+      The simplest geometric progression consists entirely of even numbers: 2, 4, and 8. The
+next progression is 2, 6, and 18. However, for this progression, the sum of the coefficients in F1
+will be 26, and the set of coefficients for F2 will yield a minimum sum of 4 + 6 + 10 = 20, which
+together equals 46, exceeding the limit set by the condition.
+     It remains to relate the coefficients α, β, and γ to the values 2, 4, and 8. Note that
+ozonolysis breaks all unsaturated bonds, and F1 (the derivative of F) contains no rings.
+Therefore, only one chemical combination is possible: the formula for compound F1 is С4H8O2.
+     Compound F2 contains four oxygen atoms. Similar to F1, we calculate the number of
+carbon atoms in it (δ):
+                                         2δ − 2 = δ + 4
+Solving, we find that δ = 6. Thus the molecular formula of F2 is С6H10O4.
+4. The only possible structures for F1 and F2 given the information in the question is as follows:
+
+
+
+
+5. According to the general combustion equation for E:
+                (E) CxHyNzOw + (x+0.25y–0.5w) O2 → xCO2 + 0.5yH2O + 0.5zN2
+we find that the rounded molecular weight of E can be expressed in terms of the number of
+nitrogen atoms it contains:
+                                        0.0915
+                             𝑛(N2 ) =          = 3.267 × 10−3 mol
+                                        28.02
+
+
+
+
+                                               112

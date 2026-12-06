@@ -1,0 +1,74 @@
+The graphene films are expected to be sensitive gas detectors. If 109 particles of a gas are
+adsorbed on 1 cm2 of a graphene surface this is enough to measure an electrical resistivity
+change of the graphene layer and to detect the presence of a gas in the environment.
+
+     3. Determine the minimal content of ethane, С2Н6, in the air (in mol.%) at
+atmospheric pressure (T = 293K) at which a graphene sensor will detect this gas. The
+known data for the adsorption of alkanes on graphite are shown in Fig 3. Assume that air
+doesn't affect the adsorption properties of ethane.
+
+                                     -7
+                                                                                                             (a)
+                                     -8
+                      ln K
+
+
+
+                                     -9
+
+                                    -10
+
+                                    -11
+
+                                    -12
+
+                                    -13
+
+                                    -14
+
+                                    -15
+                                       2.6      2.8   3.0   3.2   3.4        3.6   3.8    4.0   4.2   4.4
+
+                                                                                         ln M
+                    kJ mol -1
+
+
+
+
+                                     -8                                                                     (b)
+
+                                    -12
+                  
+
+
+
+
+                                    -16
+
+                                    -20
+
+                                    -24
+
+                                    -28
+
+                                    -32
+
+                                    -36
+
+                                    -40
+
+
+                                          2.6   2.8   3.0   3.2   3.4        3.6   3.8    4.0   4.2   4.4
+                                                                                         ln M
+
+Fig. 3. Thermodynamic properties for adsorption of alkanes on a graphite surface. (a) ln
+K {mol/m2/bar} as a function of ln M (M – molecular mass of alkane in g/mol); (b) ΔHo
+of adsorption as a function of ln M. Linear dependences are assumed in both cases
+
+   Your work:
+   The lower limit of detectable concentration of a substance on the graphene surface is
+                  109         
+    n{mol/m2 }            23 
+                                 / 104  1.7  1011                                                              1 pt
+                  6.02  10 
+                                                                        23

@@ -1,0 +1,53 @@
+acids Val, Ala, and Gly (4 points for the correct combination of amino acids, 0.5 point for
+the note about impossibility of unambiguous attributing, 4.5 points in total).
+4.    Biochemical modification of a purine base into a pyrimidine one within nucleic acid
+(transversion) as well as single-step transformations C → T and T → C (transactions) are
+impossible with any reagent (1 point).
+5.    (1 point)                                                                      H
+                                                               N        O         H N
+
+                                                              N             N H    N
+                                                           R
+                                                                                         N cytosine
+                                                         guanine N
+                                                                            N H    O      R
+                                                                        H
+6.    The molecular masses of totally protonated dTMP, dCMP, dAMP и dGMP are 323.2,
+307.2, 331.2, and 347.2 a.m.u., respectively. The average molar mass of dNMP in the
+                                        1913 + 5 ∙ 18
+hexanucleotide is: Mav =                     6        = 333.8 a.m.u. It is seen that hexanucleotide must
+
+contain dGMP. Two equations can be written to decipher the other (pyrimidine) nucleotide.
+Further solution is given for the correct variant (dCMP): 347.2n + 307.6(6 – n) =
+= 1913 + 5 ∙ 18, where n is the number of dGMP residues. Then, hexanucleotide is (n = 4)
+G4C2 (1 point for each choice (G and C), 0.5 point for the correct ratio of G and C, 2.5
+points in total).
+7.    Since there 8 hydrogen bonds in the quadruplex cross-section, each nitrogen base is
+involved into 4 bonds (variants 1 and 2 on the hereunder figure). Asymmetric variant 3 is
+impossible, since one of the bases should be involved into 6 hydrogen bonds in this case.
+
+                                                           1     2           3
+
+      G4 is in agreement with variant 1 (hydrogen bonds are formed between Watson-Crick
+side of one base and Hoogsteen side of the other base).
+               R                H
+                N       N       N
+                                    H
+                                         N        N R
+               N            N
+                                H
+           H            O           O                N
+        H N        H                      N
+                  N                      H           N H
+           N            O           O            H
+                            H                N
+                                N
+        R N         N
+                        H                    N
+                            N       N
+                            H                 R
+
+
+
+
+                                                               - 16 -

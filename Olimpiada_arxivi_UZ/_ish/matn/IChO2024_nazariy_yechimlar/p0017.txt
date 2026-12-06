@@ -1,0 +1,43 @@
+                                                                               Q2-2
+Theory
+
+
+
+                                                                                             English (Official)
+
+
+    2.3     Select on the answer sheet two of the given formulas, which correspond to the            1 pt
+            structure of inverse spinel: Fe3 O4 , NiFe2 O4 , Mn3 O4 , FeCr2 O4 .
+            SOLUTION:
+            Fe3 O4 and NiFe2 O4
+
+
+
+Semiconductors are materials whose orbitals contain a small excess or deficit of electrons, leading to
+negative or positive charges (holes), respectively. These charges can move through the semiconductor
+and allow it to conduct electricity. Chemical reactions can increase or decrease the charge on a semicon-
+ductor, altering its conductivity.
+
+
+X is an example of a semiconductor where electricity is carried by positive charges (holes). For a resistive
+gas sensor based on X, the resistance R is measured over time t, while passing a gas over the sensor.
+This allows redox reactions to occur between the gas and the semiconductor surface, which will change
+the resistance of the sensor depending on the donor/acceptor properties of the gas. Figure 1 shows the
+two different types of signal obtained this way.
+
+
+
+
+     Figure 1: plot of resistance against time for two possible signal types, (a) and (b).
+
+     Grey bars = air, white bars = air + analyte gas.
+
+
+
+    2.4     Correlate the signal type (a or b) obtained from the X based sensor with the             2 pt
+            analyte gases (H2 S, O3 , NO2 , NH3 ) during their detection at low concentrations.
+            SOLUTION:
+            Based on the p-type conductivity of Co3 O4 and the electronic structures of
+            gases, the resistance of the sensor will decrease when the oxide surface inter-
+            acts with electron-acceptor NO2 and O3 (a) and increase in the case of electron-
+            donor H2 S and NH3 (b).

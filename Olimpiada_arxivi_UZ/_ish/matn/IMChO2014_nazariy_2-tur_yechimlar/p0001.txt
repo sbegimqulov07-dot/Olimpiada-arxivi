@@ -1,0 +1,61 @@
+                            SECTION I. PHYSICAL CHEMISTRY
+Problem 1 (authors G.M. Rozantsev, E.N. Shved)
+1.      25                                                                                                                 (2 points)
+                        2
+                 kH∙10
+        20
+
+
+        15
+
+
+        10
+
+
+         5
+                                                                                                                                   +
+                                                                                                                               C(H )
+         0
+             0                               0,5                                 1                           1,5                        2
+
+С(Н+) of the start of achieving the speed limit can be assessed as the abscissa of the point of inter-
+section of tangents on the graph. С(Н+) ≈ 0.83 corresponds to the start (1 point, 3 points in total)
+2.   Electronic spectra at С(Н+) = 0 and С(Н+) = 2 occurred to be the same, that indicates
+the absence of detectable amounts of Fe(bipy)3Н3+ in solution at С = 2 mol/L (2 points).
+3.                          (bipy)2Fe              k1    (bipy)2Fe                k2                          N       N
+                                                                                           (bipy)2Fe
+                                                                                                       +
+                               N         N         k-1         N         N                  (E)
+
+                                   (A)                             (B)
+                                                   (bipy)2Fe         H+ k3
+                                                                                      k4                      N
+                                                           N                               (bipy)2Fe
+                                                                                                       +
+                                                                                             (E)                      HN
+                                                                    HN           (D)
+W = k2CB + k4CD accounts for dual-stream mechanism. Use stationary approximation for В
+        dCD                                                    dCB
+and D: dτ = 0, then k3CBC H+ = k4CD; dτ = 0, then k1CA = k–1CB + k3CBC H+ + k2CB and
+
+             k1                                                                                        k1(k3CH+ + k2)
+CB = k–1 + k3C + k2CA. W = k2CB + k3CBCH+ = CB(k2 + k3CH+) = k–1 + k3C + k2CA (3 points)
+                   +                                                                                              +
+              H                                                       H
+
+                                         k1(k3CH + k2)                       +
+
+                                                        kH =  (2 points, 5 points in total)
+                                        k–1 + k3CH + k2                           +
+
+
+4.   k3CH+ >> k2 and k3CH+ >> k–1 at high CH+, then kH = k1 and W does not depend on CH+
+(the limit rate), k1 = 21.50 (1 point).
+                 k1k2              21.50k2
+5.   kH = k–1 + k2, 3,52 = k–1 + k2 at CH+ = 0; k–1 is proportional to the time of the first bond
+
+Fe–N formation, k2 is proportional to the time of the break of the second bond Fe–N.
+Then k–1 : k2 = 5.11:1 (84%:16%) (1 point).
+
+
+                                                                     -1-

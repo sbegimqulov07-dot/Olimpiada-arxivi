@@ -1,0 +1,54 @@
+         42nd International Chemistry Olympiad
+                Tokyo, July 19-28, 2010
+
+
+
+
+Problem 6                                                6 % of the total
+     6a 6b 6c 6d Task 6
+      5 4 6 11     26
+
+
+
+Read the description of four kinds of isomeric organic compounds of A, B, C, and D. All
+have C8H10O and contain a benzene ring. Answer the questions that follow. If there are
+stereoisomers, give all structural formulas. Note that any wrong isomers will be penalized.
+
+
+z    (1)At room temperature, a piece of sodium metal was added to A, B, and C in test
+     tubes and the evolution of hydrogen gas was observed only in the case of C.
+z    When an iron(III) chloride aqueous solution was added to C and D, no coloration was
+     observed in C, whereas D was colored.
+z    A was oxidized when (2)aqueous potassium permanganate was added to it and the
+     mixture was heated; the acidification of the heated mixture and its isolation afforded
+     benzoic acid.
+z    Let’s imagine that (3)a hydrogen atom in the benzene ring is replaced by a chlorine
+     atom, it is possible to obtain four kinds of monochlorinated structural isomers from B,
+     while only two kinds of such isomers can be obtained from D.
+z    Hydrogenation of the benzene ring in C and D using a catalyst gave saturated
+     alcohol(s). It was found that the saturated alcohol(s) obtained from C has no
+     stereogenic carbons, but the one(s) from D has stereogenic carbon(s).
+
+a)   Among all the isomeric organic compounds of C8H10O having a benzene ring, give
+     the structural formulas of all the isomers that do NOT yield hydrogen gas in the
+     underlined procedure (1), in which a piece of sodium is added to the neat samples in
+     the case of the liquid samples and to the concentrated solution of the samples in an
+     aprotic solvent in the case of the solid ones.
+
+
+          O
+                     O             O             O             O
+
+
+
+
+                                                                   1pt each
+                                                                   wrong isomer: -1pt each
+                                                                   total pts ≥ 0 (not negative)
+
+
+b)   Among all the isomeric organic compounds of C8H10O having a benzene ring, give
+     the structural formulas of all the isomers that yield benzoic acid in the underlined
+     procedure (2).
+
+Theoretical Problems                                                                 20/32

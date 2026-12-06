@@ -1,0 +1,41 @@
+7.3) From the definition of mole fraction X, we say
+
+                                        moles of B in the vapor
+                 X vapor B 
+                               total number of moles in the vapor phase
+
+The number of moles ni are directly proportional to the partial pressure Pi if we assume that each
+vapor behaves as an ideal gas (we assume here that T and V are constant). Accordingly, we say
+                           pressure of B
+               X vapor B 
+                           total pressure
+Substituting numbers from question 7.2:
+                               42.9 kPa
+                 X vapor B              0.554
+                               77.4 kPa
+The mole fraction of B in the vapor is 0.554, so it contains 55.4% B. The remainder of the vapor
+must be C, so the vapor also contains (100-55.4)% = 44.6% of C.
+Note that the liquid phase comprises 43% B and 57% C, but the vapor contains proportionately
+more of the volatile B. We should expect the vapor to be richer in the more volatile component.
+
+
+
+Task 8. Decomposition of Nitrous Oxide
+
+8.1) Because the reaction is second order, therefore
+                   1              1
+                         -                  = (1.10 × 10-3 dm3 mol-1 s-1) (1250 s)
+               [ N 2 O] t 0.108 mol dm   -3
+
+               [N2O]t = 0.0940 mol dm-3
+8.2) Using Arrhenius equation,
+                                   k2                     234  10 3 J mol -1    1     1 
+                ln                                   =-                             -      
+                     1.10  10 -3 dm 3 mol -1 s -1        8.314 J K -1 mol -1  873 K 838 K 
+
+                               k2 = 4.23 × 10-3 dm3 mol-1 s-1
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                  9

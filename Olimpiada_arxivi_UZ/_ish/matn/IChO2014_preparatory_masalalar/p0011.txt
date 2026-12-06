@@ -1,0 +1,35 @@
+         46th International Chemistry Olympiad             Preparatory Problems
+              Hanoi, Vietnam - 2014
+
+where:    ν is the number of ions in the empirical formula of ionic compound,
+   r+ and r- are the radii of the cation and anion, respectively, in Å,
+   Z+ and Z- are cation and anion charges, respectively,
+   U0 is the lattice energy, in kcal· mol-1.
+                                                                            –
+Use the Kapustinskii empirical formula to calculate Uo (in kJ·mol 1) of LiCl
+crystal, given that 1 cal = 4.184 J.
+
+4. Based on the results of two calculation methods in sections 2 and 3, choose the
+appropriate box:
+
+
+ According to the Born-Haber cycle and Kapustinskii empirical formula
+ for lithium chloride crystal structure, both methods are close to the
+ experimental value.
+ Only the calculated result of the Born-Haber cycle is close to the
+ experimental value.
+ Only the calculated result of the Kapustinskii empirical formula is close
+ to the experimental value.
+
+Data: Given the experimental value of lattice energy for LiCl is 849.04 kJ/mol.
+
+
+5. In the formation of LiCl crystal, it is found out that the radius of lithium cation is
+smaller than that of chloride anion. Thus, the lithium ions will occupy the
+octahedral holes among six surrounding chloride ions. Additionally, the body edge
+length of LiCl cubic unit cells is 5.14 Å. Assume that Li+ ions just fit into
+octahedral holes of the closest packed chloride anions.
+5.1 Calculate the ionic radii for the Li+ and Cl- ions.
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                            11

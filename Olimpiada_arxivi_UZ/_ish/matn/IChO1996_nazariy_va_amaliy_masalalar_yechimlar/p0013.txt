@@ -1,0 +1,58 @@
+                                   TH
+                          THE 28        INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+3.5 Correct answer: F.
+     In the beginning helium is formed only from α-particles emitted by radium, but to the
+     end of the experiment α-particles are emitted both by radium and by decay products,
+     the amount of which is four times that of radium.
+
+3.6 Underline the correct answer:
+
+       k = 1 / T1/2            k = ln 2 / T1/2          k = ln 2 ·T1/2         k = π / T1/2
+
+
+
+3.7 a)     Underline the correct answer:
+
+        N’Rn = k1· Nra / k2 N’Rn = k2· NRa /k1          N’Rn = k1· NRa /2k2 N’Rn = k1· NRa /3k2
+
+
+
+     The number of radon atoms reaches a quasi-stationary state, at which the rate of
+     formation is equal to the rate of decay k2N’Rn = k1NRa, whence N’Rn = k1· NRa /k2
+
+
+                              15
+     b)    N’Rn = 3.14×10
+           The rate of radium decay is k1NRa = xm, whence
+                       xm        3.42 ×1010 × 0.192
+           N’Rn =              =                    = 3.14 ×1015
+                       ln2             0.693
+                      T1/2(Rn)    3.83 × 24 × 3600
+
+
+3.8 Underline the correct answer:
+
+       4N’Rn               2N’Rn                5N’Rn            N’Rn              3N’Rn
+
+
+
+                                                                                              17
+3.9 a)     A more accurate estimate of the number of helium atoms: 1.79×10
+                            ' = 1.9×1017 – 3 × 3.14×1015 = 1.79×1017
+           NHe = 4 xmt – 3 NRn
+                                                                          -1               23
+     b)    A more accurate estimate of Avogadro’s number (mol ): 6.09×10
+                   NHe    1.79 ×1017            23
+           NÀ =         =          −6
+                                      = 6.09×10
+                  n(He)   6.58 ×10
+                             22.4
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,                     604
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

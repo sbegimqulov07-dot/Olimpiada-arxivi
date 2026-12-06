@@ -1,0 +1,48 @@
+Two conformations have been proposed: (1) where H2 is parallel to the phosphine ligands
+P(iPr)3, and (2) where H2 is parallel to the CO ligands. Even if steric effects favor conformation
+(2), conformation (1) is actually more stable.
+
+
+
+
+                 (1)                                   (2)
+
+10. Fill in the diagram in figure 1 with electrons.
+11. Knowing that only orbitals with the same symmetry interact, enumerate the possible
+    interactions for each conformation. Which conformation is the most stable one?
+
+Storing hydrogen in form of formic acid
+
+In 2006, a research team of EPFL (Switzerland) (C. Fellay et al., Angew. Chem. Int. Ed., 2008)
+proposed to store H2 in form of formic acid. The main idea is to use formic acid as fuel that can
+be decomposed on a catalyst made of ruthenium to produce dihydrogen and carbon dioxide
+according to the following reaction:
+                           HCOOH(l) → CO2(g) + H2(g)             (R1)
+12. Calculate ρH (the density of hydrogen at 25 °C defined as the mass of hydrogen atoms per
+    volume unit of formic acid). Compare this value to those obtained for gaseous dihydrogen
+    at 500 bar and for liquid dihydrogen.
+13. Calculate the standard enthalpy and entropy of reaction at 20 °C for reaction (R1).
+14. Using the Ellingham approximation (that supposes enthalpy and entropy independent of
+    temperature), calculate the equilibrium constant at 20 °C for reaction (R1).
+
+Formic acid (2.3 g) is added to a 1 L container with 0.1 g of ruthenium catalyst, under constant
+atmospheric pressure and at an initial temperature of 25 °C. The container initially contains
+dinitrogen.
+15. Determine the final composition of the mixture.
+
+Storing hydrogen in metal hydrides
+
+Metal hydrides have also been proposed to store dihydrogen. Compounds with a XxYyHn
+formula can store large amounts of hydrogen in a compact way. Moreover, the adsorption-
+desorption properties of hydrogen can be tailored by choosing an element X from light elements
+(Li, Mg, B,…) or other electropositive elements (lanthanides) that have a good affinity with
+hydride ligands, and an element Y from transition metals that have a low affinity with hydride
+ligands. Among the numerous existing metal hydrides, two of them will be studied in their
+operating conditions: LaNi5H6 (300 K, 2 bar) and Mg2NiH4 (550 K, 4 bar).
+16. Determine ρH (the density of hydrogen, which is defined as the mass of hydrogen atoms
+    per volume for these two compounds in their operating conditions).
+
+
+
+
+51st IChO – Preparatory problems                                                               21

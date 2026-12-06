@@ -1,0 +1,56 @@
+                                          33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+     In the steady-state approximation, d[ES]
+                                              = 0                                         (3)
+                                          dt
+     Eq. (1) then gives [ES] = k1 [E] [S]                                                  (4)
+                                k1' + k 2
+     Now                 [E] = [E] + [ES]                                                 (5)
+                                      0
+
+
+     where [E]0 is the total enzyme concentration. Eqs. (4) and (5) gives
+
+              [E]0 [S]
+     [ES] =                                                                                (6)
+              K m + [S]
+                        k 1' +k 2
+     where K        =               is the Michaelis-Menten constant.
+                m           k1
+
+                                          d[P] k 2 [E]0 [S]
+     From eq. (2),                            =                                            (7)
+                                           dt   K m + [S]
+
+
+
+     Since the backward rate is ignored, our analysis applies to the initial rate of
+     formation of P and not close to equilibrium. Further, since the enzyme
+     concentration is generally much smaller than the substrate concentration, [S]
+     is nearly equal to [S]0 in the initial stage of the reaction.
+
+     Thus, according to the Michaelis-Menten mechanism, the initial rate versus
+     substrate concentration is described by eq. (7), where [S] is replaced by [S]0.
+
+      For [S] << Km,
+
+                        k2
+     Initial rate =        [E]o [S]                                                      (8)
+                        Km
+     i.e., initial rate varies linearly with [S].
+
+     For [S] >> Km,
+
+     Initial rate = k2 [E]0                                                              (9)
+
+     i.e., for large substrate concentration, initial rate approaches a constant
+     value k2 [E]0.
+
+     Thus the indicated features of the graph are consistent with Michaelis-Menten
+     mechanism.
+
+
+
+
+Mumbai, India, July 2001                                                                         59
+                                                                                                  59

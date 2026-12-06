@@ -1,0 +1,54 @@
+                             THE TWENTIETH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                             Espoo 1988, Finland
+
+
+
+
+     - Solution 1 is prepared by pipetting the required amount of the stock solution of
+                                     3
+       NaHX. Add ca. 3 cm of HCl (aq) with the pipette to ensure that the anion is
+                                          -
+       completely in the form HX , before adding the sodium perchlorate solution.
+     - Solution 5 is prepared by pipetting the required amount of the stock solution of
+                                                               3
+       Na2X which is provided for you. Add ca. 3 cm of the NaOH(aq) to ensure that the
+                                                 2-
+       anion is completely in the form X , before adding the sodium perchlorate solution.
+     - The three remaining solutions 2-4 are prepared by pipetting the stock solutions of
+       NaHX and Na2X in the following ratios before adding the sodium perchlorate
+       solution:
+              Solution No.               Ratio NaHX(aq) : Na2X(aq)
+                     2                         7:3
+                     3                         1:1
+                     4                         3:7
+
+
+c)   Take the five volumetric flasks to the service centre where their UV-vis spectra will
+     be recorded in the region 300-500 nm for you. In another service centre the accurate
+     pH of each solution will be recorded. You may observe the measurements.
+d)   From the plot of absorbance vs. wavelength, select the wavelength most appropriate
+     for the determination of pKa2 of H2X, and measure the corresponding absorbance of
+     each solution.
+e)   Calculate the pKa2 of H2X from the pH-absorbance data when the ionic strength
+                                                                      o
+     I = 0.1 and the temperature is assumed to be ambient (25 C). Note that:
+            [H+][ X -] c H + × c X 2 -
+     K a2 =           =
+             [HX -]         c HX -
+                 (A A HX- )[H+]                         [ +]
+     K a2 =                     or A = A x2- - (AA HX- ) H
+                  ( A X2- - A)                          K a2
+
+                 0.509 ×     I
+      pf H + =
+                    1+ I
+
+
+f)   Which of your prepared solutions shows the largest buffer capacity? Calculate this
+     buffer capacity, P, by any suitable method. You may use the equations given:
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,            404
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

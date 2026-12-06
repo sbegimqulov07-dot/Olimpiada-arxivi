@@ -1,0 +1,61 @@
+Problem 3 (author E.A. Karpushkin)
+                                                                                             54.53        9.15    36.32
+1.       The ratio of elements in B is as follows: n(C) : n(H) : n(O) = 12.01 : 1.008 : 16.00 =
+
+= 4.54 : 9.08 : 2.27 = 2 : 4 : 1. It is evident from the formula of the repeating unit (C2H4O)
+that there are no multiple bonds in the polymer. As B is formed as a result of alkaline
+hydrolysis, it is an alcohol, polyvinyl alcohol being the simplest option. As B is formed
+from A alongside with sodium acetate, A is polyvinyl acetate (0.5 point for each structure,
+1 point for the calculation, 2 points in total).
+
+                                                    NaOH
+                                     O
+                                         O       -CH3COONa
+                                                                       HO    B
+                                             A
+2.       Various routes of polyvinyl acetate hydrolysis yielding polyvinyl alcohol are
+described. Acid hydrolysis (a) gives acetic acid, whereas the acetate fragment of A is
+released in the form of ethyl acetate in the presence of ethanol (b) and N,N-diethylacetamide
+is formed in the presence of diethylamine (c) (1 point for each product, 3 points in total).
+3.       The only heteroatom in the structure of C (oxygen) should be located in the polymer
+main chain. Polyethylene glycol (CH2CH2O)n is the most probable choice (1 point).
+4.       Two chains (of four) connected via the linkage are shown hereunder in the structure of
+D, whereas the other two chains are denoted as R (1 point for each of C1, C2, and C4;
+0.5 point for each of C3 and D; 4 points in total).
+                               HO                                  OH         TsO                                OTs
+         HO       OH 200n C 2 4O
+                             H            O 50            O        50
+                                                                         4n TsCl           O 50         O        50
+     n
+         HO       OH     H+               O               O                                O            O
+                                                                       OH                                         OTs
+                O               HO               50 C1             50        TsO                50 C2            50
+     1) NaH /    S
+                            2) H+                                                    H2N          NH2
+              O O O (exc.)               O O                                        1)                  2) OH-
+               S                          S                                                 S
+                                                                                  HS                                  SH
+                     O          O
+                     O          O                                                           O 50            O         50
+
+               S                          S                                                 O               O
+                           C4                                                                                          SH
+                                                                                  HS              50 C3               50
+              O O                        O O
+
+                                                                        RO             S
+                                                     O
+                             C3      ... S                                       O S O ...
+                        C4                          S
+                                                                   O         O
+                                                   O
+                                                                  RO                   D
+5.       Chains of B linked upon treatment with sodium borate (1 point):
+                                                          O O
+                                                           B
+                                                          O O
+
+
+
+
+                                                         - 19 -

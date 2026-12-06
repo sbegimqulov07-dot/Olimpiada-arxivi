@@ -1,0 +1,49 @@
+the reaction entropy is:
+ΔrSo298 = So298(C3H6O) + So298(C6H12O) – So298(C3H8O) – So298(C6H10O) =
+= 200.4 + 203.4 – 180.6 – 229.0 = –5.8 J/(molK)
+
+and the reaction Gibbs energy is:
+ΔrGo298 = ΔrHo298 – T ΔrSo298 = –5.6 kJ/mol                                        2p
+
+The equilibrium constant equals
+K = exp(–ΔrGo298/RT) = 9.6                                                         1p
+
+The expression for equilibrium constant is as follows:
+    x  C3H6O  x  C6 H12O    C3H 6O   C6 H12O 
+K                                                     ,
+    x  C3H8O  x  C6 H10O    C3H8O   C6 H10O 
+where x is the molar fraction of a substance in the equilibrium mixture, ν is an
+amount of a substance in the mixture. Denote the initial amount of cyclohexanone
+as y. 99% of cyclohexanone must react. Hence, in equilibrium the amounts of
+C6H10O and C6H12O are 0.01y and 0.99y, respectively. Denote the initial amount
+of isopropanol z. Due to the reaction stoichiometry the amounts of C3H6O and
+C3H8O in equilibrium are 0.99y and (z – 0.99y), respectively. Substituting these
+amount into the expression for equilibrium constant one gets:
+        0.99 y  0.99 y          98.01
+K                                         9.6
+     0.01 y  ( z  0.99 y )  z         
+                               y  0.99 
+                                        
+The solution is:
+z
+   11.2                                                                           3p
+y
+Hence, the mole ratio ν(C3H8O) : ν(C6H10O) is 11.2. The mass ratio can be
+calculated as follows:
+m(C3H8O) : m(C6H10O) = ν(C3H8O) ∙ M(C3H8O) / (ν(C6H10O) ∙ M(C6H10O)) =
+                                                                          1p
+= 11.2 ∙ 60 / 98 = 6.9
+
+Answer:
+m(C3H8O) : m(C6H10O) = 6.9
+                                                                          Total: 7p
+
+1b. Choose the appropriate way(s) to increase the cyclohexanol yield.
+Warning: erroneously ticked boxes will result in penalty points
+Increase the temperature up to 50оC using a reflux
+
+Increase the temperature up to 60оС, evaporating (distilling)             V
+the acetone
+Add some ethanol to the reaction mixture                                  V
+
+                                                   13

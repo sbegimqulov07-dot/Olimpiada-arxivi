@@ -1,0 +1,59 @@
+          d [ B]
+                 = k1 [ A]
+           dt              ………….. (1)
+
+          d [C ]
+                 = k 2 [ A]
+            dt              ………….. (2)
+
+        (1) divided by (2) gives
+
+
+             d [ B ] k1                        B k1   1
+                    =                           =   =     = 10
+             d [C ] k 2                        C k 2 0 .1
+21-2   When the reaction is complete, the system reaches thermal equilibrium.
+
+
+              [ B ] k1            [C ] k 2
+                   =                  =
+              [ A] k −1           [ A] k − 2
+
+
+             [ B] k1 k −1     1 0.01    100 1
+                 =         =          =    =
+             [C ] k 2 k − 2 0.1 0.0005 200 2
+
+
+21-3   A→C thermodynamic- controlled reaction process is favored when temperature increases.
+       The system will reach thermal equilibrium more rapidly.
+
+
+
+Answer 22: Phase Diagram
+
+22-1   A: solid; B: solid, liquid, and gas states coexist; C: liquid and gas states coexist.
+
+22-2   The negative slope of the solid/liquid line indicates the liquid state of water is denser than
+       its solid state.   Therefore, ice may not sink in its own liquid.
+
+22-3   Clapeyron equation is expressed as
+
+       dP ∆H
+         =    ,
+       dT T∆V
+
+       where ∆H is molar enthalpy of water and ∆V is volume change.                The phase diagram
+       shows that the slope of dP/dT for the liquid-solid coexistence region is negative, indicating
+       the volume expands when water freezes.
+
+22-4   As pressure is lowered, liquid phase transforms directly to gas phase at the same
+       temperature.       Thus water may vaporize.       At the same time, the process of water
+       evaporation is endothermic as to make the surrounding cooled.           The left water becomes
+       frozen.   The solid state will sublime until none is left, if the pump is left on.
+                                                                                               o
+22-5   The ice surface, exerted by a pressure more than one atm, turns to liquid state at 0 C.
+
+
+
+                                                   103

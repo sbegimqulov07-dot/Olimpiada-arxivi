@@ -1,0 +1,38 @@
+Solution
+The solutions received by the students contain the following compounds. The country
+colours can be found on the laboratory seating plan.
+
+Country
+              1           2             3          4          5          6          7           8
+ colour
+Blue       AgNO3       KHCO3         NH4ClO4     NaOH       NaHS      Pb(OAc)2     BaI2       MgSO4
+Green     Pb(OAc)2    NH4ClO4         NaOH       NaHS       MgSO4      KHCO3      AgNO3        BaI2
+Ivory     NH4ClO4     Pb(OAc)2        KHCO3       BaI2      AgNO3      MgSO4      NaHS        NaOH
+L.Blue     NaHS        MgSO4           BaI2     NH4ClO4    Pb(OAc)2    AgNO3      NaOH        KHCO3
+L.Green     BaI2       NaHS           MgSO4      AgNO3      NaOH      NH4ClO4     KHCO3      Pb(OAc)2
+Pink       MgSO4       NaOH           AgNO3     Pb(OAc)2    KHCO3       BaI2     NH4ClO4      NaHS
+Red        NaOH         BaI2         Pb(OAc)2    KHCO3     NH4ClO4     NaHS       MgSO4       AgNO3
+Yellow     KHCO3       AgNO3          NaHS       MgSO4       BaI2      NaOH      Pb(OAc)2    NH4ClO4
+
+
+The problem can be approached in many ways. Intuition is very helpful in the tentative
+assignment of some compounds in the early phases of the work. A systematic solution is
+given here for the blue Country colour.
+All solutions are colourless (NaHS may be slightly yellowish because of polysulfide
+impurity). Solutions 1, 3, 6, 7, and 8 are practically neutral (pH paper reading about 5-6).
+Solution 2 is basic (pH = 9) while solutions 4 and 5 are very strongly basic (pH > 11).
+We can exclude all ions that only form coloured compounds in aqueous solutions: Cr 3+,
+Fe2+, Fe3+, Co2+, Ni2+, Cu2+, and MnO4–. (In principle we should also exclude Mn2+ but its
+solutions have a very light pink colour that might be mistaken for colourless. The yellowish
+solution is strongly basic hence its colour cannot be attributed to iron.) The compounds of
+H+, Sn2+, Sn4+, Sb3+, Bi3+, and HSO4– with the possible counter-ions could only exist in
+markedly acidic solutions; therefore they can also be safely excluded.
+Thus the list of possible ions is:
+Cations: NH4+, Li+, Na+, Mg2+, Al3+, K+, Ca2+, Mn2+, Zn2+, Sr2+, Ag+, Ba2+, Pb2+.
+Anions: OH–, CO32–, HCO3–, CH3COO–, C2O42–, NO2–, NO3–, F–, PO43–, HPO42–, H2PO4–,
+SO42–, S2–, HS–, Cl–, ClO4–, Br–, I–.
+
+
+
+
+                                                                                        49

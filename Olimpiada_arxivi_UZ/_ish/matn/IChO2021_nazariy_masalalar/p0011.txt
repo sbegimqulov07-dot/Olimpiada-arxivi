@@ -1,0 +1,32 @@
+                                                                                Q1-4
+IChO
+
+
+
+                                                                                           English (Official)
+
+
+Part B
+The adsorbed hydrogen atoms are then either absorbed into the bulk, or recombine and desorb back
+into the gas phase, as shown in the reactions (1a) and (1b). H(ab) represents a hydrogen atom absorbed
+in the bulk.
+
+
+
+
+The reaction rates per surface site for adsorption, desorption, and absorption are 𝑟1 [s−1 ], 𝑟2 [s−1 ] and
+𝑟3 [s−1 ] , respectively. They are expressed as:
+
+
+
+
+where 𝑘1 [s−1 Pa−1 ], 𝑘2 [s−1 ] and 𝑘3 [s−1 ] are the reaction rate constants and 𝑃H2 is the pressure of H2 .
+Among the sites available on the surface, 𝜃 (0 ≤ 𝜃 ≤ 1) is the fraction occupied by H atoms. It is assumed
+that adsorption and desorption are fast compared to absorption (𝑟1 , 𝑟2 ≫ 𝑟3 ) and that 𝜃 remains constant.
+
+    B.1      𝑟3 can be expressed as:                                                               5pt
+
+
+
+
+             Express 𝐶 using 𝑘1 and 𝑘2 .

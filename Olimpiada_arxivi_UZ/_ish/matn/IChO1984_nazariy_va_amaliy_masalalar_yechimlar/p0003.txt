@@ -1,0 +1,55 @@
+                           THE SIXTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                              Frankfurt am Main 1984, German Federal Republic
+
+
+
+                             12        14
+d) What is the isotope         C/ C ratio of carbon, which takes part in the natural CO2 cycle
+     (1 year = 365 days)?
+
+
+B)
+      The elements strontium and rubidium have the following isotope composition:
+                     84                     86                  87              88
+Strontium: 0.56 %         Sr ; 9.86 %        Sr ; 7.00 %         Sr ; 82.58 %     Sr (these isotopes are all
+stable).
+                                                            Rb (radioactive; t1/2 = 4.7 × 10 years).
+                       85                                  87                                  10
+Rubidium: 72.17 %          Rb (stable) ; 27.83 %
+                              87                    87
+The radioactive decay of          Rb leads to        Sr.
+In Greenland one finds a gneiss (= silicate mineral) containing both strontium and
+rubidium.
+                                                                             87           87
+a) What is the equation rate law describing the formation of                    Sr from    Rb as a function
+     of time?
+                                            87      86
+b) Assume that the isotope ratio                 Sr/ Sr (as determined by mass spectrometry) and the
+                     87           86
+     isotope ratio     Rb :        Sr are known for the gneiss. What is the mathematical
+     relationship with which one can calculate the age of the gneiss?
+
+
+
+
+SOLUTION
+
+
+A)
+a)    The relationship is:
+            ln2
+      α=
+            t 1/ 2
+b)
+            t 1/ 2       N  5730         13.6 
+      t=           × ln  0  =      × ln        = 1035 years
+           ln 2          N  0.6930       12.0 
+
+
+c)    For No/N = 13.6/12.0             t = 1035 years
+      For No/N = 13.6/12.2             t = 898 years
+      For No/N = 13.6/11.8             t = 1174 years
+      Thus, the tree was cut 1035 (+ 139/–137) years ago.
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                             297
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

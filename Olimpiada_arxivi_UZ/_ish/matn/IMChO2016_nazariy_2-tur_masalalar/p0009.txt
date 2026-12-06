@@ -1,0 +1,38 @@
+50th International Mendeleev Olympiad, 2016                                                     Moscow
+2nd theoretical tour                                                                           Problems
+
+
+                      SECTION III. PHYSICAL CHEMISTRY
+Problem1
+      The molecules А2, formed by nuclides with i ≠ 0, have nucleus isomers. The nuclei of atoms
+А with odd number of nucleons are described by Fermi - Dirac statistics and оrthо-isomer (о-А2)
+has odd total spin I (I = Σi), pаrа-isomer (p-A2) – even.
+1.    Give I for о-Н2 and р-Н2. Indicate the orientation of spins by arrows.
+      For the reaction р-Н2⇆о-Н2 the equilibrium constant K = co/cp = f(T) at low Т (see table),
+and at high – K ≠ f(T). K = 2.98 (400 K); 3.00 (500 K); 3.00 (600 K).
+2.    Derivate the equation lnK = A + B/T if ΔG0 = –RTlnK and ΔG0 = ΔH0 – TΔS0. Using χi,
+calculate Аav and Вav and fill the gaps in the table.
+                      Т, K              20          30       40        60        100
+                   χp, mol.%                       97.0               65.8       38.6
+                       K            1.89·10-3               0.127
+
+3.    Calculate ΔH0 and ΔS0, considering, that they are independent of Т.
+      In 2010 J. Ingues proposed three step scheme for the reaction at high Т. At the first step р-Н2
+(1 atm, 600 K, V, χp = 1) transforms to о-Н2 (1 atm, 600 K, V, χo = x) and р-Н2 (1 atm, 600 K, V,
+χp = 1 – x) with entropy ΔSI = 9.2х J/K. At the second step о-Н2 and р-Н2 mix together and entropy
+equals ΔSII = –R[xlnx + (1–x)ln(1–x)]. At the third step – Т changes and ΔSIII = CV×ln(T/600).
+4.    Give the condition, at which K ≠ f(T) if dlnK/dT = ΔH°/RT2.
+5.    Calculate ΔSI+II = ΔSI + ΔSII for х = 0.6, 0.7, 0.8 and 0.85. Build the graph ΔSI+II = f(x),
+determine х for ΔSI+II = max, calculate for it K0 and compare with given in the condition K for high Т.
+6.    Determine the minimal Т, at which the scheme works, if entropy change in the reaction and at
+change of Т are equal and CV = 20.9 J/mol∙K.
+      The nuclei of atoms А with even number of nucleons are described by Bose - Einstein
+statistics and о-А2 has even spin, and p-A2 – odd. The value χi is proportional to the possible
+conditions 2I + 1.
+7.    Give I for оrthо- and pаrа-isomers of deuterium (о-D2 and р-D2).
+8.    Calculate the maximal possible content of isomers for Н2 and D2 and show the stable ones.
+
+
+
+
+                                                   -9-

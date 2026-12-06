@@ -1,0 +1,47 @@
+                                                           Preparatory Problems, Theoretical
+
+
+               h2
+where B               is a characteristic property of the molecule called the “rotational constant”
+              8 2 I
+of the molecule. The expression for B is in SI units; h is Planck’s constant, and I is the
+moment of inertia of the molecule defined by: I = R2, where R is the bond length, and             is
+called the “reduced mass” of the diatomic molecule. The latter quantity is defined in terms of
+the masses, mA and mB, of the atoms in the diatomic molecule AB.
+
+          mAmB
+     
+         mA  mB
+
+Theory indicates that the bond length, R, does not change when either A or B is replaced by
+other isotopes of the atoms A or B.
+
+When a sample of gaseous molecules is exposed to microwave radiation, a molecule in the
+sample that is initially in a rotational energy level with J = Ji may absorb a photon, ending up
+in a higher energy level with J=J f. It may be shown that only those rotational transitions in
+which Jf = Ji+1 can occur in absorption of light that changes the rotational state.
+The rotational constant of the 12C16O molecule has been experimentally determined as B =
+23.115 J·mol-1. The isotopic masses of the two atoms in this molecule are known: mass of
+12
+ C = 12 amu by definition, and that of 16O = 15.994915 amu. The longest wavelength of
+electromagnetic radiation that causes a transition between the rotational levels of 12C16O
+molecule in a sample has been observed to be  = 0.25876 cm.
+
+a) What are the values of Ji and Jf for a molecule that absorbs a photon with a wavelength
+     of 0.25876 cm?
+
+The allowed rotational energies are: Erotation= B J(J+1)
+Possible E values for the Ji Ji+1 transitions are:
+E=B (Ji+1)( Ji+2)  B Ji(Ji+1) = 2 B (Ji+1),           Ji =0, 1, 2, ...
+Only photons with energies h=2B, 4B, 6B, ... can be absorbed. The longest wavelength of
+radiaton absorbed corresponds to a photon with the smallest frequency min=2B/h .
+Hence, radiation with longest=0.25876 cm will be absorbed in the transition Ji=0 to Jf=1
+
+
+
+b) Calculate the moment of inertia and the bond length of the carbon monoxide molecule.
+
+
+
+
+                                                  53

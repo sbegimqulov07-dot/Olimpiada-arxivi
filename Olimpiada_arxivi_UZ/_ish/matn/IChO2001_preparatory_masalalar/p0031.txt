@@ -1,0 +1,55 @@
+                                33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+Problem 6 Atomic and molecular orbitals
+
+Orbitals are one-electron wave functions, whether they refer to electronic motion in
+an atom (atomic orbitals) or in a molecule (molecular orbitals) or a solid. Each orbital
+corresponds to a certain probability distribution of finding an electron in different
+regions of space.
+
+A.     Atomic orbitals
+
+a.     The 1s orbital of hydrogen atom is given by
+
+       %1s = e − r/a$ ,
+
+       where ao        is the Bohr radius (ao = 5.3 × 10−11 m) and r is the radial co-
+       ordinate (distance of a point in space from the centre).
+
+       i.      Normalize the given wave function.
+
+       ii.     At what distance from the nucleus is the electron most likely to be
+               found?
+
+b.     The wave functions for 2s, 2pz and 3dz2 states are given below :
+
+                            r
+                    −
+                 r
+      %2s = (2 − ) e 2a $
+                a$
+                                 r
+               r          −
+      %2p z =     cos  e
+                              2a $
+
+              a 
+               $
+                                           r
+                                      −
+              r2                        3a $
+      %3d =  2  (3 cos2 − 1) e
+         z2   a$ 
+       What are the nodal surfaces of these orbitals?
+
+c.     It turns out that the solution of Schrödinger equation for a one-electron atom
+       yields exactly the ‘good old’ formula of Bohr for quantized energies:
+
+                 (13.6 eV)Z 2
+       En = −
+                      n2
+       where, for convenience, the numerical value of the combination of constants
+       appearing in the formula has been put in units of eV .
+
+ Mumbai, India, July                                                                     11
+                                                                                        11

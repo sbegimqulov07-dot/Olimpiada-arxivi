@@ -1,0 +1,55 @@
+40th International Chemistry Olympiad                                          Preparatory Problems
+
+     b)       The primary step in the process is hydroboration of the olefin. This is a syn-
+     addition and can give rise to two intermediates of which the one shown is favored for
+     steric reasons. Reaction of the intermediate with hydrogen peroxide proceeds with
+     the retention of chirality giving a major product with good diastereoselectivity. A little
+     of the hydroboration might proceed from the other face of the molecule giving rise to
+     a minor product after oxidative work up.
+
+                                               OH       OH                           BH2
+                1, BH3
+                                                                     via
+                2, H2O2
+
+
+                                       major
+
+     The so-called iodolactonization of olefins starts with the activation of the double bond
+     by the electrophilic iodine giving the depicted intermediate. Since the top face of the
+     double bond is sterically more hindered, attack is preferentially from the bottom.
+     Intramolecular nucleophilic attack by the carboxylate ion on the iodonium species
+     leads to diastereoselective formation of the depicted (sole) product.
+
+                         CO2H      I2, KI, NaHCO3                                                  -
+                                                                                                CO2
+                                                                           O   via
+                                                                 O
+                                                                                           I+
+                                                        I
+
+     Epoxidation of the double bond by meta-chloroperbenzoic acid is directed by steric
+     factors. The predominant site of attack is the sterically less hindered side of the
+     double bond giving the “threo” compound as the major product. Attack from the other
+     face is less facile and only small amounts of the „erythro” product are formed.
+           OH                      O                         OH                  OH
+                                        OOH
+                 +
+                                                    O                      O
+
+                         Cl                             major                  minor
+
+     Cis-dihydroxylation of the starting material by osmiumtetroxide gives rise to
+     diastereoselective formation of the depicted product which exists as a mixture of
+     enantiomers.
+               O                                                     O
+
+           N         O        Ph                              N            O   Ph
+                                         + OsO4
+                                                                     OH
+                                                            OH
+
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                                 73

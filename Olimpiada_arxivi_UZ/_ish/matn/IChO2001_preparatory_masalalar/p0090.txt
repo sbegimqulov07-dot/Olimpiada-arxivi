@@ -1,0 +1,59 @@
+                                       33rd International Chemistry Olympiad ∗ Preparatory Problems
+             0.693
+                        N10                 = 3.7 × 10 6
+       5.01 × 24 × 3600
+
+       N10 = 2.31 × 10 12
+
+
+                                                               210
+       Intial mass of 210 Bi = 2.31 × 10 12 ×                            g
+                                                            6.02 × 10 23
+
+       =        8.06 × 10 −10 g
+
+
+b.     Number of atoms of 210Bi at time t is given by
+
+
+         N1 = N10 e− 1t
+
+       The number of atoms of 210Po, N2, is given by equation
+
+
+       dN 2
+            =  1N 1 −  2 N 2
+        dt
+       where  2 is the decay constant of 210 Po.
+
+       dN2
+                   = 1 N10 e- 1t − 2 N2
+        dt
+                                                  2 t
+       Using the integrating factor H
+
+                dN2
+       e  2t       + 2 N2 e  2 t = 1 N10 e( 2 − 1)t
+                 dt
+
+
+       d       2t
+          (N2 e ) = 1 N10 e( 2 − 1)t
+       dt
+       Integrating
+                         1
+       N2 e 2 t =             N10 e( 2 − 1)t + C
+                       2 − 1
+
+       To calculate C, use the condition that at t = 0, N2 = 0
+                      1N 10
+       C        = −
+                     2 − 1
+       This gives
+
+                    1
+       N2 =               N10 (e−1t − e−  2 )
+                                             t
+                  2 − 1
+
+70Mumbai, India, July 2001                                                                    70

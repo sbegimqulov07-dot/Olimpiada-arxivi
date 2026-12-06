@@ -1,0 +1,39 @@
+                          THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Veszprém 1975, Hungary
+
+
+            α = 0.807 , i. e. 80.7 %
+
+
+1b) (two alternative solutions)
+     i)     [H2] = 2 c – x               [I2] = c − x
+            [HI] = 2 x
+                         4 x2
+            K =
+                  ( 2 c − x ) (c − x )
+                               x
+            x = 0.951 c          = 0.951 i. e. 95.1 %
+                               c
+     ii)    [H2] = 2 c − cα              [I2] = c – c α
+            [HI] = 2 c α
+                     4 c2 α 2
+            K =
+                (2 − α ) (1 − α ) c 2
+            α = 0.951       i. e. 95.1 %
+
+
+2.   [H2] = x c – 0.99 c                      [I2] = c – 0.99 c
+     [HI] = 1.98 c
+                     1.98 2 c 2              1.98 2
+      K =                              =
+            c 2 (1 − 0.99) ( x − 0.99)   0.01 ( x − 0.99)
+
+
+     x = 6.59 mol H2
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,   90
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,69 @@
+        46th International Chemistry Olympiad                                                  Preparatory Problem
+             Hanoi, Vietnam – 2014                                                             Solutions
+Problem 25. Cefalotin
+1. Synthetic scheme:
+                               HO2C                                          HO2C                                   MeO2C
+HO2C                                                      tBuOH                                    CH2N2
+                 acetone                                             tBuO                                       tBuO
+  H
+                                  HN             S        COCl2                    N      S                                     N   S
+ H2N        SH
+                                     Me          Me                          O Me         Me                            O Me        Me
+
+                                         B                                       C                                          D
+
+
+MeO2C                               MeO2C
+        N                        MeO2C    N NHCO2Me                                                                 MeO2C           OH
+        N                    tBuO                                                      Pb(OAc) 4                tBuO
+            CO2Me
+                                             N        S                                                                     N       S
+                                                                                 NaOAc, MeOH
+                                     O Me            Me                                                                 O Me        Me
+
+                                                     E                                                                      F
+
+                                                                                                                            O
+                      MeO2C          N3                            MeO2C             NH2                                            NH
+ MeOSO2Cl        tBuO                            Al(Hg)           tBuO                         Al(OiBu)3        tBuO
+                             N       S                                       N       S                                          N   S
+    NaN3
+                       O Me          Me                              O Me            Me                                 O Me        Me
+
+                           G                                                 H                                              I
+
+                                             Cl3CH2CO2C
+                                                 O                        OH
+ OHC                                                                                                                        CO2CH2CCl3
+                                                     N
+           CHCO2CH2CCl3                                                  O                                      O               CHO
+ OHC                                 tBuO                                              CF3CO2H                          N
+                                                      N       S
+                                                                                                        H 2N                S
+                                                 O Me         Me
+
+                                                           K                                                                L
+
+
+                                                          CO2CH2CCl3                                                        CO2CH2CCl3
+                                             O                CHO                                               O               CH2OH
+        CH2COCl                                       N                                                                 N
+   S                                 O                                           B 2H 6                 O
+                                             N            S                                                     N           S
+                         S                   H                                                 S                H
+
+                                                 M                                                                  N
+
+                                                 CO2CH2CCl3                                                             CO2CH2Cl3
+                                 O                   CH2OAc                                             O                   CH2OAc
+                                             N                                                                      N
+ Ac2O                      O                                             Pyridine                   O
+                                 N               S                                                          N           S
+                  S              H                                                         S                H
+
+                                         O                                                                      P
+
+
+
+
+Chemistry: The flavor of life                                                                                                            152

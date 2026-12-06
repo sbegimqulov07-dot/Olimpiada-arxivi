@@ -1,0 +1,56 @@
+                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+       It follows that
+                                                      Ea                  Ea
+                                 ln A = – 9.313 +           = – 4.444 +
+                                                    R × 374             R × 421
+       from which Ea = 136 kJ mol−1.
+       ln A is from the equation at 374 K
+                                                                    Ea
+                                     ln (A[h–1 ]) = – 9.313 +             = 34.4
+                                                                  R × 374
+       For k at 298 K we then have:
+                                                       Ea             136 × 103
+                     ln( k (298 K)[h–1 ]) = ln A –           = 34.4 –           = – 20.5
+                                                     R × 298           R × 298
+                                            k(298 K) = 1.25 × 10–9 h–1
+       It follows from the rate equation that
+                                                          [L]
+                                                     ln        = – kt
+                                                          [L]0
+                                              ln 0.90 = – 1.25 × 10–9 t
+                                          t = 8.42 × 107 h = 9 610 years
+       t=                years
+       2 points for the formulation of the set of two equations
+       2 points for the correct formulae for ln A and EA (1 point each)
+       2 points for the correct numerical values of ln A and EA (1 point each)
+       2 points for the calculation of the rate constant at 298 K (1 point for the formula, 1 point for the
+       numerical value)
+       2 points for the calculation of time
+       Full marks will be given if the time is calculated correctly using a wrong value of k based on the correct
+       formula.
+       Some of the steps may be performed implicitly. As long as the result is correct, full marks are scored
+       for all elementary steps. Full marks will be given for numerical calculations of time and rate constants
+       within margins k(298 K) = 1.25 × 10−9 h−1 ± 0.1 × 10−9 h−1, t = 9 610 years ± 850 years.
+       No points are scored if the calculations are not provided.
+
+
+In fact, the reverse reaction cannot be neglected. The correct kinetic scheme is expressed as
+
+
+
+Let us define the deviation of concentration from its equilibrium value [L]eq
+
+                                                 x = [L] – [L]eq
+
+It is possible to derive that x evolves with time according to the following equation:
+                                               x = x(0) × e – (k1 + k2 )t ,
+where x(0) is the deviation from equilibrium at t = 0 h.
+2.7   Let us boil 1.00 mol dm−3 L-isoleucine solution for 1 943 hours at 374 K. The rate constant for
+      the forward reaction is k1(374 K) = 9.02 × 10−5 h−1, Kep for L-isoleucine epimerization has the
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                        17

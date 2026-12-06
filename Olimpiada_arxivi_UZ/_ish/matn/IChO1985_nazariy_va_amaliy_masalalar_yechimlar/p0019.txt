@@ -1,0 +1,34 @@
+                      THE SEVENTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                 Bratislava 1985, Czechoslovakia
+
+
+2)   It holds for the equilibrium constant of the successive reactions, that
+      Fru-6-P
+              = 19 × 0.5 = 9.5                         (i)
+      Glc-1-P
+     If y mmoles of Glc-6-phosphate are converted into the same number of
+     Glc-1-phosphate and another x mmoles of Glc-6-phosphate are converted into the
+     same number of mmoles of Fru-6-phosphate, then (1 − x − y) mmoles of
+     Glc-6-phosphate remain in the reaction mixture at equilibrium. It follows from
+     relationship (i) that
+     Glc-1-phosphate = y             x/y = 9.5
+     Fru-6-phosphate = x             x = 9.5 y
+     After substituting,
+     Glc-6-phosphate = 1 − x − y = 1 − 10.5y,
+     it is possible to write for the reaction mixture at equilibrium that
+      Glc-6-P   1 − 10.5y
+              =           = 19            1 − 10.5y = 19 y
+      Glc-1-P       y
+                                         y = 1/29.5 = 0.034 mmoles Glc-1-phoshate
+     It is further calculated that
+      x = 9.5y = 9.5 × 0.034 or 9.5/29.5 = 0.322 mmoles of Fru-6-phosphate
+      1 − x − y = 1 − 0.322 − 0.034 = 0.644 mmoles of Glc-6-phosphate
+     At equilibrium the reaction mixture contains 0.034 mmoles Glc-1-phosphate, 0.644
+     mmoles Glc-6-phosphate and 0.322 mmoles Fru-6-phosphate.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         336
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

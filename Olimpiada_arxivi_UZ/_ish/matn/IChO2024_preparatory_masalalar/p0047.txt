@@ -1,0 +1,49 @@
+ML 2 is a square planar complex, where M2+ is coordinated to all 4 sp2-hybridized N atoms.
+Therefore, 8 high lying filled ligand orbitals considered here are the following:
+ Combinations of sp2-hybrid orbitals:
+       N         N             N        N           N        N             N        N
+     N          N           N           N          N         N           N          N
+
+
+
+
+        φ1                         φ2                   φ3                     φ4
+ Combinations of p orbitals:
+      N             N          N        N           N        N            N             N
+     N          N           N           N          N         N           N          N
+
+
+
+
+           φ5                      φ6                   φ7                     φ8
+
+18.7. In the table below:
+      a) Draw each d orbital of the metal (note the coordinate system),
+      b) Indicate the interacting orbital(s) φ i of appropriate symmetry and the type of
+      overlap between these orbitals (σ, π, or δ).
+
+            d orbital      Drawing          Interacting orbital(s) φ i Overlap
+
+
+                 dxy
+
+
+
+                 dxz
+
+
+
+                 dyz
+
+
+
+                 d z2
+
+
+
+                dx2−y2
+
+
+
+
+56th IChO Preparatory Problems                                                              90

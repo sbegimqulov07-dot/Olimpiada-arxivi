@@ -1,0 +1,35 @@
+                                                                             Q5-6
+Theory
+
+
+
+                                                                                     English (Official)
+
+
+    5.4     Determine the molecular formula of X. Support your answer with calculations.     2.0 pt
+            SOLUTION:
+            During determination of the iodine number, the following reaction takes place:
+
+
+
+
+            The iodine number of RCOOH and the iodine mass fraction in the adduct are
+            described as follows:
+                   𝑁C=C ×253.8        𝑀RCOOH
+            181.0 = 𝑀          × 100 ⇒ 𝑁     = 140.2
+                         RCOOH                C=C
+                              𝑁C=C ×126.9
+            0.3657 =                               ⇒ 𝐴Hal = 79.9 g mol−1 .
+                       𝑀RCOOH +𝑁C=C ×(126.9+𝐴Hal )
+            So, X is iodine monobromide, IBr.
+
+            If X was molecular iodine (I2 ), then:
+                      𝑁C=C ×253.8
+            𝜔𝐼 = 𝑀                     = 0.6441
+                    RCOOH +𝑁C=C ×253.8
+            which is incorrect.
+            For correct formula of X: 1 point.
+            For correct calculations: 1 point.
+
+The phase behavior of PL1 depends on pH. In physiological conditions, PL1 is a dianion and it forms a
+lamellar phase.

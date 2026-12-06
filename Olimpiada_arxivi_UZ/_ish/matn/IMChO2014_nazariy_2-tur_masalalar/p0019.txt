@@ -1,0 +1,47 @@
+Problem 2
+     Vinylboronic acids and their derivatives are valuable reagents in organic synthesis.
+These compounds undergo a Pd0-catalyzed cross-coupling with aryl- and vinyl halides
+(Suzuki reaction) whiсh proceeds with retention of configuration at C=C bond.
+Nevertheless, vinylboronic acid derivatives can be utilized for synthesis of vinyl halides,
+notably that process can proceed with either retention and inversion of configuration
+depending on reaction conditions.
+1.   Decipher scheme below accounting for isomers D and E contain 93.3% carbon,
+compound E having one plane of symmetry more than D.
+                                                                                        PhB(OH)2
+                                                    O                           B                   D
+                                                        BH             I2                  i
+                                                    O                   NaOH
+                                                              A       1) Br2
+                                                                                        PhB(OH)2
+                                                              2) NaOMe          C                   E
+                        i = Pd(PPh3)4, NaOMe                                               i
+     Suzuki reaction is intensively utilized for synthesis of natural polyenes. Thus,
+preparations of bombykol (I) and its stereoisomers Ia and Ib are given in scheme below.
+2.   Decipher scheme, write down structural formulae of F – O, Ia, Ib.
+                         H       F           C3H7                                              L
+                  Ia                     i                                          i      J        Ib
+                         i                                        (CH2)9OH                     i
+                                 G                       I                                 K
+                        H2               1) BuLi                            O
+                                                                                          I2/NaOH       L
+                 F                   M                                HB
+                       Lindlar                  O                           O
+                       catalyst       2) Cl B                                            N     1) Br2
+                                                O                                       2) CH3ONa K
+                                  O
+                             HB                     I2/NaOH                 G
+                                  O
+                             O                  J    1) Br2
+                                              2) CH3ONa                     H
+
+
+
+
+Problem 3
+     The large difference in electronegativity of oxygen and carbon leads to significant
+polarization of С=О bond It provides electrophilic properties of carbonyl carbon atom
+versus various nucleophilic agents.
+
+
+
+                                                             - 13 -

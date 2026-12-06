@@ -1,0 +1,44 @@
+                                                                Preparatory Problems, Theoretical
+
+Absorption of the longest  of radiation leads to an excitation from J=0 level to J=1 (see part (a)
+above). With the same numbering of the isotopically substituted molecules as above, one has
+i=hc/(2Bi) or i/1=B1/Bi= i/ 1                      i=( i/ 1) 1      with 1=0.25876 cm
+Reduced masses are given above, in part (c).
+2=(7.1998654/6.8562087) 0.25876 cm = 0.27173 cm
+Similarly, 3=0.28492 cm and 4=0.27069 cm.
+
+
+
+Part B: Rotational plus Vibrational Energies
+Within the harmonic oscillator approximation, the list of allowed vibrational energies of a
+diatomic molecule, AB(g) in the gas phase, are given by:
+
+                  1
+E vibration  (v  ),               v  0, 1, 2 , 
+                  2
+where  is a characteristic vibrational property of the molecule defined by
+
+
+      h k
+
+     2
+
+In this expression h is Planck’s constant, k is called the “force constant “of the molecule, and
+  is the reduced mass of the diatomic molecule. In SI units,  is in joules, k in N·m-1, and          in
+kg. Theory shows that the force constant k is independent of isotopic substitution in the
+molecule. When a sample of gas molecules is exposed to infrared (IR) radiation, a molecule
+in the sample that is initially in a vibrational energy level with v = vi may absorb a photon,
+ending up in a higher energy vibrational level with v = vf. It may be shown that only those
+transitions in which vf = vi+1 can occur in absorption of light that changes the vibrational
+state.
+
+Absorption of light in the IR region changes not only the vibrational state, but also the
+rotational state; i.e., a simultaneous change in v and J is involved now. This is because the
+allowed vibrational plus rotational energies of a molecule are given by
+Erot.+vib.= Erotation + Evibration
+
+a) The force constant of the carbon monoxide molecule is 1901.9 N·m-1. Find  in kJ·mol-1
+     (to 4 significant figures) for each of the following isotopically related CO molecules:
+
+
+                                                        55

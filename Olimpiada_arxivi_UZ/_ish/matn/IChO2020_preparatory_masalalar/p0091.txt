@@ -1,0 +1,47 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY          Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 24. Acridine Orange / DNA Binding Interactions
+
+Acridine orange (AO) is a fluorescent dye that binds to DNA via an intercalative mode of
+binding. AO can insert itself into the DNA base pairs. Interactions of intercalating agents such
+as AO with DNA have been widely studied, and complexation can be followed with
+spectrometric titrations by varying the DNA-to-dye ratio. Stock solutions of DNA can be
+standardized spectrophotometrically ( = 13,200 mol dm–3 cm–1 at 260 nm for a molar DNA
+concentration, CDNA, expressed in base pairs.)
+
+24.1. Give an expression to calculate the pure DNA concentration from an absorbance reading
+at 260 nm from a UV spectrum of solution containing DNA (quartz cuvette length: 1.0 cm).
+
+The interaction between DNA and AO to form the AO–DNA complex can be expressed by the
+following reaction:
+
+                                   𝐴𝑂 + 𝐷𝑁𝐴 ⇌ 𝐴𝑂 − 𝐷𝑁𝐴,
+
+
+whose equilibrium constant is
+
+                                         [AO−DNA]
+                                    K = [AO][DNA]          (1)
+
+
+Where [DNA], [AO] and [AO-DNA] are equilibrium concentrations.
+
+24.2. Provide a mass balance expression for the overall AO concentration (CAO) at equilibrium
+conditions.
+
+Binding of AO to DNA can be followed by recording fluorescence intensity (F). Both AO and
+AO–DNA complex display a maximum emission intensity at em = 520 nm. In dilute solutions,
+concentration is proportional to F. Therefore, quantitative estimation of complexation can be
+determined by using F.
+
+                                          𝐹 = 𝜑𝑖 × 𝐶𝑖
+
+where φi is the fluorescence constant and Ci is the concentration for species i.
+
+24.3. Provide an expression for the overall F in terms of φ and concentrations of AO and of
+DNA at equilibrium.
+
+                                                                                               89

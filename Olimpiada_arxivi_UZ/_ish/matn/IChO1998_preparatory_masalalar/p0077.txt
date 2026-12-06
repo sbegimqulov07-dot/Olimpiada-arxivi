@@ -1,0 +1,42 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+      unambiguously. For example, if all the samples are indeed different, and if the
+      sample labelled 'KBr' is indeed KBr, then sample E must be RbCl. The molar
+      mass of RbCl is significantly above that of KBr, yet sample E has the lower Mr
+      according to the titration results. Note that the near-coincidences in molar mass
+      for two (or even three) alkali halides precludes positive identification of A, B, C,
+      D, or F.
+c).   Watchglasses: Lithium salts are very hygroscopic, so leaving a small amount of
+      (e.g.) 'B' and 'F' on adjacent watchglasses should allow identification of the
+      lithium chloride: it'll form a puddle in a short time (unless the laboratory's
+      atmosphere is very dry).
+      Litmus paper: Fluoride ion is the conjugate base of a weak acid (HF), so fluoride
+      salts form alkaline solutions. Thus, litmus should identify a dilute solution of
+      either 'B' or 'F' as NaF, and 'A' or 'D' as KF.
+      Acidified persulfate + starch: Persulfate oxidizes I– to I2, which forms a dark blue
+      complex with starch solution. Thus, if 'C' is KI, it will give a deep blue starch
+      complex. Persulfate will also oxidize Cl– or Br–, but these won't give the
+      characteristic indication with starch: so this reagent won't distinguish RbBr and
+      CsCl. (However, since the student was able to identify 'C' using the techniques
+      listed, it implies that 'C' was indeed KI).
+      There are no tests here for NaCl: by elimination, whichever of 'A' and 'D' does not
+      turn litmus blue is the NaCl.
+d).   The property which precludes unambiguous identification on the basis of ion
+      exchange is the occurrence of near-coincidences in the molar masses of different
+      alkali halides MX. This arises because these compounds are uni-univalent, and
+      also because the alkali metals are only two atomic numbers higher than the
+      preceding halogen atoms: thus, subtracting a filled shell from a metal (e.g. K →
+      Na) and adding a filled shell to a halogen (e.g. F → Cl) yields a compound having
+      a molar mass nearly identical to the initial compound.
+      Alkaline earth halides won't have this problem (as a general rule), provided both
+      halogen atoms X are the same: subtracting a filled shell from M (e.g. Ca → Mg)
+      and adding a filled shell to each X (eg F → Cl) gives quite different molar masses
+      (78.08 and 95.21 g mol-1 respectively, for CaF2 and MgCl2).
+
+
+PROBLEM 14.
+a).   Cubane appears to possess six rings, corresponding to the six faces of a cube.
+
+
+
+
+Melbourne, Australia, July 1998                                                        63

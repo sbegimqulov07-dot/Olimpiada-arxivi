@@ -1,0 +1,50 @@
+IChO-2015
+
+
+Problem 29. Complexometric determination of iron, chromium, and zinc in an
+alloy
+
+
+Ferrochrome is an alloy of iron and chromium mostly (over 80% of world consumption) used in
+stainless steel production. To improve the corrosion resistance of steel it is often coated with zinc,
+the process being referred to as galvanization. It is of extreme importance to accurately control the
+contents of zinc, iron, and chromium in the resultant galvanized steel. Typically samples of steel are
+dissolved in concentrated nitric acid and the content of major components in the obtained solution is
+determined by different methods.
+
+
+Analysis of multicomponent systems is often hindered by the interference between the components.
+Various separation techniques (precipitation, extraction) or masking are the usual steps towards
+avoiding such interference. Still, nowadays researches are mainly focused at analytical methods
+allowing sequential determination of components in the same solution without any separation
+procedures. These methods are typically based on simple manipulations like changing the pH.
+
+
+In this task you will apply one of such methods for sequential determination of iron(III),
+chromium(III) and zinc(II) simultaneously present in an aqueous solution.
+
+
+Chemicals and reagents:
+    Test solution simulating a digested sample of galvanized steel (a standard solution containing
+     Fe3+, Zn2+ and Cr3+ ions within the concentration range of 0.1–0.3 M)
+    Hydrochloric acid, 1 M
+    Na2H2EDTA standard solution, 0.025 М
+    Acetate buffer solution, pH 5.5–6.0, 1.7 М in acetate
+    Copper(II) sulfate standard solution, 0.025 M
+    Ethanol, 96%
+    Distilled water
+    Indicators:
+      - aqueous solution of 5-sulfosalicylic acid, 5% (w/w)
+      - solution of 1-(2-pyridylazo)-2-naphthol (PAN) in ethanol, 0.1% (w/w)
+      - universal pH indicator paper
+
+                                                                                  GHS Hazard
+      Substance                    Name                       State
+                                                                                   Statement
+                      Ethylenediamine tetraacetate
+                                                                               H302, H315, H319,
+    C10H14N2O8Na2         disodium dihydrate,           aqueous solution
+                                                                                     H335
+                              Na2H2EDTA
+
+                                                 51

@@ -1,0 +1,30 @@
+      The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+13. The maximum chiral asymmetry means the maximal difference between [LL] and [DD]
+   values. On the given graphs, approximate lines corresponding to the maxima can be
+   drawn at 𝜑/𝐶0 𝑘homo = 0.04 for the constructive mechanism and 𝜑/𝐶0 𝑘homo = 0.2 for the
+   destructive mechanism:
+
+
+
+
+14.
+      a) When 𝜑 is small, the system is in equilibrium and it’s predominantly racemic with
+         little noise.
+      b) Here we see symmetry breaking. The LL concentration rockets while the DD
+         concentration falls. For the destructive mechanism, we feed the system with amino
+         acids in the L- and D-form, but we’ve seen that generally D-amino acids get destroyed
+         faster and amplify the 𝑒𝑒, so at some flow rate the difference becomes significant. For
+         the constructive mechanism, we feed the system with ketoacids and expect synthesis
+         of amino acids. The symmetry breaking here is based on the same fact of D-amino
+         acids being destroyed faster and that from insignificant 𝑒𝑒monomer of the initial
+         amino acids we get a larger 𝑒𝑒 of the dipeptides (See Q6).
+      c) If the flow rate becomes too high, the monomers can be washed out from the system,
+         and the dimer concentrations drop to zero. In case of the destructive mechanism, there
+         is a significant excess of L- and D-monomers, so it prevents the appearance of any ee.
+
+
+
+
+                                              40

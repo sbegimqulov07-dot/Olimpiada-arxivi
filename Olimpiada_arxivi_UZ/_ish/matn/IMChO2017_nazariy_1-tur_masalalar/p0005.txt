@@ -1,0 +1,43 @@
+51th International Mendeleev Olympiad, 2017                                                         Astana
+1st theoretical tour                                                                              Problems
+6.    Write down structural formulae of compounds E and F. Point out the absolute configuration
+(R/S) for the chiral centers in molecule of F.
+
+
+Problem 4
+      Oxidation of iodide ion with hydrogen peroxide in acidic medium occurs slowly. When we
+add a compound instantly binding molecular iodine, the iodine color does not appear for a certain
+time (lag period). When 0.125 M H2O2 and 0.05 M KI (concentrations are given in the reaction
+mixture at the start of the reaction) and ascorbic acid (AA, see Fig.; its concentrations at the start of
+the reaction were 1.25∙10–4, 5∙10–4 and 1.25∙10–3 М) were mixed at pH 4.5, the iodine color
+appeared after t = 4, 16 and 40 s, respectively.
+                                                   HO H
+                                                          O    O
+                                              HO
+
+                                                    HO        OH
+1.    Write down:
+a)    Slow reaction (1) of oxidation of iodide ion with hydrogen peroxide in acidic medium;
+b)    Fast reaction (2) that retards the appearance of molecular iodine color (denote
+dehydroascorbic acid as C6H6O6);
+c)    Equation relating the time of appearance of color t with the concentration of ascorbic acid in
+solution (calculate the numerical value of the coefficient of proportionality);
+d)    Kinetic equation of the rate of consumption of H2O2 according to reaction (1) at a constant
+pH, taking into account that it has the first order in iodide ion (denote the rate constant as k1).
+2.    Given that the rates of consumption of AA and reaction (1) are equal, calculate:
+a)    The rate of consumption of AA by reaction (2) in mol/(L·s);
+b)    The value of the rate constant k1 of reaction (1), taking the current concentrations of the
+components equal to the original ones;
+c)    The duration of the lag period t for 0.05 M H2O2, 0.05 M KI and 1.25∙10–3 M AA at pH 4.5,
+assuming current concentrations of the components are equal to their initial concentrations.
+3.    Molybdate ion catalyzes the oxidation of iodide with peroxide, since supramolybdic acid
+H2MoO5 and its anions oxidize iodide faster than H2O2 does.
+a)    Assuming that molybdate is present only in the form of H2MoO5, write down the kinetic
+equation for this reaction in its general form (denote the rate constant as kMo).
+b)    Estimate the value of the constant kMo in presence of 1∙10–4 M MoO42–, if the lag period was
+50 s for the conditions specified in point 2c.
+c)    Calculate the duration of the lag period for 3∙10–4 M molybdate.
+
+
+
+                                                    -5-

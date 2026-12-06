@@ -1,0 +1,52 @@
+                                                                     Preparatory Problems
+
+
+                 ClO − + H 2O + e → 12 Cl2 + 2OH −          –40.5
+
+
+                 HOCl + H + + 2OH − → ClO − + 2H 2 O        –116.8
+
+
+                 2H 2 O → 2H + + 2OH −                      +160.2
+
+
+                 HOCl → H + +ClO−                           +43.4
+
+
+            Ka = 2.4×10–8 and pKa = 7.61
+
+      (iv) With this value of Ka, at pH 7.5 we have the ratio [HOCl]/[OCl−] = 1.29,
+      thus [HOCl] = 0.113 mM and [OCl−] = 0.087 mM.
+
+                      RT ⎛               ⎞              RT ⎛ aCl2 [OH ] ⎞
+                                                                     − 2
+                              a1/Cl22                          1/ 2
+
+             E = E° −   ln ⎜             ⎟ or E = E ° −   ln ⎜           ⎟
+                      F ⎜⎝ [HOCl][H + ] ⎟⎠              F ⎜⎝ [OCl − ] ⎟⎠
+
+     In either case, taking the activity of chlorine as 1, the result is 1.13 V.
+
+
+Problem 13         The solubility of CuBr
+                                         −
+a)    RH: CuBr(s) + e → Cu(s) + Br (aq)
+
+     LH: H + (aq) + e → 12 H 2 (g)
+
+                                     RT ⎛ [H + ][Br − ] ⎞
+                          E = E° −     ln ⎜             ⎟    E° = +0.086 V
+                                     F ⎜⎝     p1/H 22 ⎟⎠
+
+b)   Using ΔG ° = − nE ° F ,
+
+     ΔG° ( CuBr(s) + e → Cu(s) + Br − (aq) ) = −8.3 kJ mol−1
+
+     ΔG° ( Cu + (aq) + e → Cu(s) ) = −50.4 kJ mol −1
+
+     Taking the difference
+
+
+
+
+                                              14

@@ -1,0 +1,43 @@
+7. Adiabatic reactor
+A constant-volume adiabatic reactor is primarily a theoretical construct that helps in
+understanding the concepts of thermodynamics. In a reactor like this no heat exchange is
+possible with the environment, and the overall volume is constant, so if chemical reactions
+occur, other parameters like temperature and pressure change in response. This reactor
+also helps to some extent imagine what happens during gas explosions.
+Imagine the burning of carbon monoxide in a constant-volume adiabatic reactor. The fixed
+volume is 1.00 m3, 50.0 mol carbon monoxide and 50.0 mol oxygen is fed into the reactor
+at the beginning, the initial temperature is 298 K.
+You can assume that all gases and their mixture follow the ideal gas law. Note, that the
+molar entropy of an ideal gas has the following temperature and pressure dependence:
+                                                        𝑇𝑇          𝑝𝑝
+         𝑆𝑆𝑚𝑚 (𝑝𝑝, 𝑇𝑇) = 𝑆𝑆𝑚𝑚 (𝑝𝑝0 , 𝑇𝑇0 ) + 𝐶𝐶𝑝𝑝 ln       − 𝑅𝑅 ln
+                                                       𝑇𝑇0         𝑝𝑝0
+Use the following data:
+                                                    o                    o
+                        C p (Jmol−1K−1)           𝑆𝑆298 (Jmol−1K−1) Δ f𝐻𝐻298 (kJ mol−1)
+       O 2 (g)          29.4                      205.2
+       CO(g)            29.1                      197.7             −110.5
+       CO 2 (g)         37.1                      213.8             −393.5
+
+The constant pressure molar heat capacities are independent of temperature above
+298 K.
+7.1.     Give the balanced chemical equation of the reaction and its standard enthalpy
+         (Δ r H°).
+The amount of carbon dioxide formed in the reaction is n CO2 mol.
+7.2.     Give the stoichiometrically possible maximum value of n CO2 ?
+7.3.     Using n CO2 as an independent variable derive expressions that give certain
+         thermodynamic properties of the system. Where it is not possible to give an
+         expression for the property itself, give the expression for the change in the
+         property relative to the initial conditions.
+         a) the internal energy (U) of the system
+         b) the temperature (T) of the system
+         c) the pressure (p) of the system
+         d) the reaction quotient (Q)
+         e) the enthalpy of the system (H)
+         f) the entropy of the system (S)
+         g) the Gibbs free energy of the system (G)
+         h) the equilibrium constant of the reaction (K) at the given temperature (already
+         obtained as T)
+
+
+56th IChO Preparatory Problems                                                            40

@@ -1,0 +1,52 @@
+50th International Mendeleev Olympiad, 2016                                                    Moscow
+1st theoretical tour                                                                          Solutions
+K3[Mn(C2O4)3]∙xH2O precipitate. Based on the mass fraction of potassium, х = 3. Hence the
+formula of А is K3[Mn(C2O4)3]×3H2O (1 point).
+      In the second stage, the reaction is (1 point):
+            KMnO4 + 4K2[Mn(C2O4)2] + 4H2C2O4 + 3K2C2O4 = 5K3[Mn(C2O4)3] + 4H2O
+3.    The total chemical equation leading to A is (1 point):
+                   KMnO4 + 5H2C2O4 + K2CO3 = K3[Mn(C2O4)3] + 5CO2- + 5H2O
+Overall, 0.0400 + 0.0100 = 0.0500 mol of KMnO4 was used in the synthesis, hence at the end one
+should have 0.0500 mol, or 0.0500 ∙ 490 = 24.5 g of K3[Mn(C2O4)3]∙3H2O. The actual yield is
+12.8
+24.5 = 52% (1 point).
+
+4.    If the second stage of the reaction is conducted in the light, an intermolecular reaction –
+photolysis of A – occurs:        Mn(III) + C(III) = Mn(II) + C(IV)
+The actual products of this reaction are K2[Mn(C2O4)2]∙yH2O and CO2. From the potassium mass
+fraction, у = 2. The chemical equation is (1 point):
+             2K3[Mn(C2O4)3]×3H2O = 2K2[Mn(C2O4)2]×2H2O + K2C2O4 + 2CO2- + 2H2O
+      The formula of B is K2C2O4 (1 point), the formula of C is K2[Mn(C2O4)2]×2H2O (1 point).
+5.    A ligand exchange partially occurs in the solution (1 point):
+
+                         [Mn(C2O4)3]3– + 2H2O ⇄ [Mn(C2O4)2(H2O)2]– + C2O2–
+                                                                        4
+
+      Adding acid to the solution shifts the equilibrium to the right due to the formation of the
+oxalic acid; diluting solution also shifts the equilibrium to the right. The color change is due to the
+formation of [Mn(C2O4)2(H2O)2]– complex (1 point).
+
+
+Problem 6 (author D.V. Kandaskalov)
+1.    We can find Rydberg constant using the first line of the Table as it is only one which is
+completed. As the one wavelength is known approximately we will find approximate value of
+Rydberg constant:
+                                                        -1              -1
+             1     æ 1 1 ö         1 æ 1 1 ö         1 æ1 1ö
+               = Rçç 2 - 2 ÷÷ Þ R = × çç 2 - 2 ÷÷ =     ×ç 2 - 2 ÷           = 0.01125 nm–1
+             l      n
+                   è 1  n2 ø       l    n
+                                       è 1  n2 ø    100  è1 3 ø
+Then we can precise the Rydberg constant using the second line and calculating n2:
+
+                      1     æ 1 1 ö      1              æ1 1 ö
+                        = Rçç 2 - 2 ÷÷ Þ   » 0.01125 × çç 2 - 2 ÷÷ Þ n2 » 1.94 .
+                      l     è n1 n2 ø 121               è 1 n2 ø
+As n2 - natural number, it must be n2 = 2, thus one can calculate precise value of R:
+                                              -1               -1
+                           1 æ1 1ö           1 æ1 1ö
+                        R = × çç 2 - 2 ÷÷ =    × ç - ÷ = 0.01102 nm–1.
+                           l è n1 n2 ø      121 è 12 2 2 ø
+
+
+                                                   -8-

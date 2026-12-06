@@ -1,0 +1,52 @@
+                                                                                   Q3-2
+Theory
+
+
+
+                                                                                            English (Official)
+
+     time          catechol concentration          oxygen concentration       o-quinone concentration
+                             −3
+     (min)         (mmol dm )                               −3
+                                                   (mmol dm )
+                                                                                       −3
+                                                                              (μmol dm )
+     0             2.00                            0.200                      0
+     20.0          1.97                            0.170                      30
+     40.0          1.94                            0.140                      60
+     60.0          1.91                            0.111                      89
+     80.0          1.88                            0.083                      117
+     100.0         1.85                            0.054                      146
+
+
+
+    3.1      Identify the only by-product (which is not one of the molecules shown in the           5.0 pt
+             table above) and write the balanced equation of the process with molecular
+             formulas based on the kinetic data.
+             SOLUTION:
+             From the data, it is seen that the stoichiometry is catechol:oxygen:quinone -1:-
+             1:1. The molecular formula of catechol is C6 H6 O2 , that of o-quinone is C6 H4 O2 .
+             So the stoichiometry with the formation of hydrogen peroxide is:
+             1 C6 H6 O2 + 1 O2 → 1 C6 H4 O2 + 1 H2 O2
+             (1 point for the -1:-1:1 stoichiometry, 2 ponts for recognizing H2 O2 /1 point for a
+             not very unreasonable but incorrect by-product, 1 point for stating a chemical
+             equation with the correct reactants, 1 point for balancing the equation)
+
+
+
+    3.2      Calculate the initial rate (𝘳𝟢 ) of o-quinone formation in this experiment with an     2.0 pt
+             appropriate unit.
+             SOLUTION:
+             In both the first and second 20 minutes of the reaction, the o-quinone concen-
+                                                  −3
+             tration increases by 30 μmol dm . So, the intial rate is:
+                           −3
+             𝑟0 = 30 μmol dm                  −3      −1
+                     20 min   = 1.5 μmol dm min
+             (1 point for calculation, 1 point for unit)
+
+
+
+The rate law of the process was determined by varying the initial concentrations of the reactants. Chang-
+ing the oxygen concentration did not influence the initial rate of the process. Using different catechol
+concentrations gave the following initial rates for o-quinone formation:

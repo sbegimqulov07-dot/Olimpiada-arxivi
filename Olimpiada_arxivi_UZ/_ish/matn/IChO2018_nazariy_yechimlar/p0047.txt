@@ -1,0 +1,39 @@
+                                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                                       14
+                                         N              E 14N − E 15N
+                                      k 12C              ν̃ 12          ν̃ 13
+                                                                 C          C
+                                              = exp (                           ) = 1.1166
+                                       15
+                                         N                       kB T
+                                      k 13C
+
+       2 points for the correct formula for the wavenumber, 2 points for its numerical value
+       2 points for the correct formula for the ZPVE, 1 point for each numerical value
+       2 points for the correct formula for the KIE, 2 points for its numerical value
+
+       Some of the steps in the derivation may be taken implicitly or simultaneously. As long as they are
+       correct, full marks will be scored for each of the partial steps. If the correct KIE (a dimensionless
+       quantity) is provided, full marks will be scored for the whole 6.7 problem. If the calculation of the KIE
+       is not completed or its wrong value is given, 0 points will be scored for any of the numerical results of
+       the partial steps if these are given with wrong units or no units at all.
+
+
+6.8   After making these isotopic changes, the rates of hydrolysis are not significantly different.
+      Which of the following is the most likely the rate determining step?
+         ☒ Nucleophilic attack of water on a protonated amidic moiety
+
+         ☐ C−N bond cleavage
+
+         ☐ Protonation of the gyromitrin molecule
+3 points for the correct answer.
+−3 points for each incorrect answer. The total score in task 6.8 may not be negative.
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                       46

@@ -1,0 +1,45 @@
+16. Boron clusters
+The chemistry of boron-based cluster anions is undergoing a revival thanks to their high
+stability, kinetic inertness, and easy functionalization.
+A synthesis starts by heating NaBH 4 with equimolar amount of B 2 H 6 to produce
+compound A. A reaction was accompanied by the evolution of a combustible gas
+equimolar with A. After that, compound A was heated up to 165 °C in diglyme (bis(2-
+methoxyethyl) ether) with 1.5 equivalent of B 2 H 6 in a sealed air-free reactor to produce
+a salt B containing a doubly charged cluster anion and the same combustible gas.
+Compound B has 1:1 B:H ratio and a 24.5% by weight Na content.
+16.1.     Give the formulas of A and B and the balanced reactions of their formation.
+Functionalizing boron clusters can be done using a wide range of reagents. One of the
+functionalization reactions is halogenation, forming weakly coordinating anions that
+activate their counter cations.
+The cesium salt prepared by ion exchange from compound B was suspended in 1:1 water-
+methanol solvent mixture. Then the suspension was cooled down using an ice bath and
+halogen C was added slowly. After that, the reaction mixture was heated up to 90 °C under
+reflux. After quenching the small excess of halogen using sodium sulfite, the solvent was
+removed using rotary evaporator and product D was recrystallized using hot water,
+which is another cesium salt with a doubly charged anion. It has 19.6% by weight cesium
+and 9.6% by weight boron besides halogen.
+16.2.     Give the formulas of C and D and the balanced reactions of the formation of D and
+          the quenching of excess C.
+These clusters can serve as scaffolds for multifunctional nanomolecules with a well-
+defined structure. Using varied linkers and functional groups, the size and functionality of
+the nanomolecules can be tuned. A recent work showed great promise with covalently
+attached saccharides as functional groups that can bind with proteins.
+The synthesis was pursued according to the synthesis scheme below:
+                                                   1.      OAc
+                                                                                     2- 2K+
+                                                                    O
+                                                   AcO
+                                                    AcO                   SH
+                                                                    OAc
+                       E                                    K3PO4                     linker       HO
+                     1. , base                                                                 S                OH
+[Bu4N]2[B12(OH)12]               [B12(linker)12]                                                                 OH
+                                                                                                      O
+                      2. Fe3+           F               2. deprotection                        G
+                                                                                                               OH
+                                                                               = B-linker-thiosugar       =B
+
+
+
+
+56th IChO Preparatory Problems                                                                                      80

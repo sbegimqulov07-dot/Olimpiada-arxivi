@@ -1,0 +1,55 @@
+The adsorption-desorption equilibrium can be described as a phase change A(g) → A(ads).
+Hence, dihydrogen is considered as an ideal gas and the Clausius-Clapeyron relation for a phase
+transformation from an ideal gas is a rather good approximation. The latent heat can be
+assimilated, in this case, to the adsorption enthalpy. In the following tables, the pressure (MPa)
+is given as a function of the temperature (K).
+
+LaNi5H6
+              P (MPa)           2.15                0.68        0.10            0.07
+               T (K)            370                 333         285             278
+
+Mg2NiH4
+              P (MPa)           1.94                0.71        0.26            0.10
+               T (K)            667                 625         588             555
+
+ Table 1: Van’t Hoff plot data (pressure (MPa) as a function of the temperature (K)) of several metal
+                           hydrides (A. Züttel, Naturwissenschaften, 2004)
+
+17. Using table 1, determine the adsorption enthalpies of LaNi5H6 and Mg2NiH4.
+
+Data:
+                                       𝑛²𝑎
+Van der Waals gas equation: (𝑝 + 𝑉² ) (𝑉 − 𝑛𝑏) = 𝑛R𝑇
+Van der Waals coefficients for dihydrogen:
+a = 0.2476 L2 bar mol‒2
+b = 0.02661 L mol‒1
+Specific latent heat of fusion (at standard pressure):       ΔfusH°m = 58.089 kJ kg‒1
+Specific latent heat of vaporization (at standard pressure): ΔvapH°m = 448.69 kJ kg‒1
+
+Densities
+Gaseous dihydrogen, standard conditions: 0.08988 g L‒1
+Liquid dihydrogen, ‒252.78 °C: 70.849 g L‒1
+          compound      Kubas cplx     formic acid       LaNi5H6                Mg2NiH4
+          conditions         --            25 °C          300 K                  550 K
+              ρ         1.94 g cm‒3     1.22 kg L‒1    8620 kg m‒3             2643 kg m‒3
+
+Thermodynamic data at normal conditions of temperature and pressure (20 °C, 1 atm)
+        compound      HCOOH(g) HCOOH(l) CO2(g)             H2(g)      N2(g)
+                   ‒1
+       ΔfH° kJ mol     ‒378.60      ‒425.09    ‒393.51     0.00       0.00
+      Sm° J mol‒1 K‒1   248.70       131.84     213.79    130.68     191.61
+
+
+
+Problem 6. Deacidification and desulfurization of natural
+gas
+     95% of dihydrogen is produced by steam reforming from natural gas. The corresponding reaction
+is analoguous to the reaction with methane (reaction (1)), which is carried out at about 900 °C in
+presence of a catalyst.
+                                             cat.
+                               CH4 + H2 O →         CO + 3 H2      (1)
+
+
+
+
+51st IChO – Preparatory problems                                                                   22

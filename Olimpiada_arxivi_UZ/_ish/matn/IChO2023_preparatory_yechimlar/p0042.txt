@@ -1,0 +1,58 @@
+                                                       k +k           
+                                                  vmax  −2 3 + 1
+   v=
+                    k3 [ E ]0
+                                           =             k2 cB ,0            =
+                                                                                              vmax
+                                                                                                                     =
+      K1 (k−2 + k3 )  k−2 + k3  K1 (k−2 + k3 )  k−2 + k3  K1 (k−2 + k3 )  k−2 + k3 
+                       +           + 1                 +           + 1                           + 1 + 1
+       k2 [ A]cB ,0        k2 cB ,0        k2 [ A]cB ,0      k2 cB ,0        k2 [ A]cB ,0    k2 cB ,0     
+                 vmax                                      vmax                             vmax                  v
+                                        =                                      =                               = max
+K1 (k−2 + k3 )   k−2 + k3 + k2 cB ,0      K1 (k−2 + k3 )        k2 cB ,0              K1 (k−2 + k3 )            KM
+                                     +1                                    +1                              +1       +1
+ k2 [ A]cB ,0         k2 cB ,0             k2 [ A]cB ,0 k−2 + k3 + k2 cB ,0      (k−2 + k3 + k2 cB ,0 )[ A]     [ A]
+                                                       K1 (k−2 + k3 )
+                                             KM =
+                                                     k−2 + k3 + k2cB,0
+
+14.5
+Substrate inhibition of EA with another molecule of A takes place (equilibrium is also assumed)
+– one additional step:
+                                                     ⎯⎯⎯
+                                              EA + A ⎯→ EA 2
+                                                           ki
+
+                                                           k− i
+
+                                                     k− i [ EA][ A]
+                                              KI =       =
+                                                     ki     [ EA2 ]
+
+14.6
+Derivation of initial rate in case of substrate inhibition:
+                         K1 (k−2 + k3 )                k +k                    [ EA][ A]
+                 [E] =                  [ EAB]; [ EA] = −2 3 [ EAB]; [ EA2 ] =
+                          k2 [ A][ B]                   k2 [ B]                   KI
+
+
+                                                                K (k + k ) k + k  [ A]  
+          [ E ]0 = [ E ] + [ EA] + [ EA2 ] + [ EAB] = [ EAB]  1 −2 3 + −2 3 1 +                   + 1
+                                                                  k 2 [ A][ B ]    k 2 [ B ]  K I  
+                                      [ EAB ]                          1
+                              EAB =           =
+                                        [ E ]0   K1 (k−2 + k3 ) k−2 + k3  [ A] 
+                                                                 +            1 +       +1
+                                                  k2 [ A][ B ]      k2 [ B]       KI 
+
+                                                      k3[ E ]0                          k3[ E ]0
+   v = k3[ EAB ] = k3 EAB [ E ]0 =                                       =
+                                      K1 (k−2 + k3 ) k−2 + k3  [ A]       k−2 + k3  K1        [ A] 
+                                                    +          1 +   +1                  +1+        +1
+                                       k2 [ A][ B]     k2 [ B]  K I        k2 [ B]  [ A]      KI 
+
+In the case of a constant concentration of B ([B]0), the expression for v has a maximum when
+                                       K1 [ A]
+the denominator and, hence,               +    is at a minimum. With a given hint, this happens when:
+                                      [ A] K I

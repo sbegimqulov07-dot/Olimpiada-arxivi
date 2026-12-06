@@ -1,0 +1,61 @@
+      Problem 30: Stereochemistry of the Addition Reactions to Alkenes
+
+                                                        CH3              CH3
+                 H              H
+                                                    H         Br    Br         H
+a)                   C      C
+            (R)                                    Br         H      H         Br
+      Br         C              CH3
+                                                    H         Br     H         Br
+            H        CH3
+                                                        CH3              CH3
+                                                        No               Yes
+
+                                                        CH3              CH3
+             H 3C                   H
+                                                    H          Br    H         Br
+b)                    C         C
+                                     (S)
+                                                    H          Br   Br         H
+                  H                 C         Br
+                           H3C            H         H          Br   Br         H
+
+                                                        CH3              CH3
+
+                                                        No               Yes
+
+
+
+                                                        CH3              CH3
+
+                  H                                Br         H     Br          H
+        Br                 Br        CH3
+     H3C                                            H         Br    Br          H
+                 C         (R) C           H
+           (S)
+c)                   C      C                      Br         H      H          Br
+                 H              H                  Br         H     Br          H
+                                                        CH3              CH3
+
+                                                        Yes              Yes
+
+
+                                                        CH3               CH3
+            H         Br
+                                                   H          Br     H          Br
+     H3C         C (R)          H
+                                                   H          Br    Br          H
+d)                    C     C
+                                    (S)
+                 H              C          Br      H          Br    Br          H
+
+                          H3C         H            H          Br     H          Br
+
+                                                        CH3               CH3
+
+                                                        No               No
+
+
+
+
+                                                              64

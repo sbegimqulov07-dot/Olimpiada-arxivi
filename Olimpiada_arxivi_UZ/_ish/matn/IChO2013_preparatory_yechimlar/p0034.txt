@@ -1,0 +1,38 @@
+                                                                                                             34
+Finally, acid-catalyzed self-condensation of acetone yields 4-methylpent-3-en-2-one (mesityl
+oxide, I). Iodoformic reaction of I produces the salt of the corresponding acid J which is further
+transformed into ethyl ester K. The reaction of K with deprotonated sulfone N results in
+chrysanthemic acid ester F”.
+
+     O                          O                   O                         O
+             H3O+                    I2                       EtOH                        N
+                                                                                                                 OC2H5
+                                    NaOH                ONa    H+                 OC2H5 NaOCH3
+                                                                                                             O
+     B                      I                   J                         K                            F''
+
+
+
+
+2.
+
+
+
+
+3.           The first step is the Diels-Alder reaction. Compound P with tetrasubstituted double bond
+is the most stable isomer of O with the same carbocyclic skeleton. Heating of P with ammonia
+leads to imide R, which further reacts with CH2O giving the target alcohol X.
+                 O                         O                         O                     O                 O
+                        t                      Pd/C                      NH3                    CH2O
+         +          O                      O                         O                     NH                N
+                                                                          t                                        OH
+                 O                         O                         O                     O                 O
+                                     O                         P                       R                 X
+4.           Amides and hydrazides do not easily form esters in reaction with alcohols. Oppositely,
+anhydrides are appropriate reagents for the ester synthesis. Moreover, re-esterification of methyl
+or ethyl esters with high-boiling alcohols is well-known. These reactions are efficient due to
+methanol (ethanol) removal from the reaction mixture via distillation (Le Chatelier’s principle).
+
+5.           Reduction of 3-phenoxybenzaldehyde yields the corresponding benzyl alcohol S, while
+its reaction with NaCN produces cyanohydrin T. Reaction of S or T with 2,2-(dihalovinyl)-3,3-
+dimethylcyclopropane-1-carbonyl chloride affords the target pyrethroids.

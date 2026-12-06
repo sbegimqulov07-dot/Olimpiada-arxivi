@@ -1,0 +1,51 @@
+                                                                      Preparatory Problems
+
+            at 299 nm. The product concentrations at each time point and the initial rate
+            of production at each concentration of GTP are given in the table below:
+
+
+GTP                200 μM     150 μM      100 μM       80 μM        60 μM   40 μM    20 μM
+concentration
+
+
+     Time (s)                            Product concencentration (μM)
+
+
+        6           0.571      0.521       0.494       0.437        0.419   0.288    0.219
+
+
+        7           0.648      0.608       0.530       0.504        0.431   0.281    0.274
+
+
+        8           0.787      0.710       0.631       0.562        0.502   0.343    0.281
+
+
+        9           0.776      0.781       0.710       0.657        0.579   0.361    0.328
+
+
+       10           0.909      0.889       0.788       0.717        0.638   0.430    0.336
+
+
+       11           1.00       0.982       0.836       0.780        0.709   0.494    0.391
+
+
+       12           1.14       1.02        0.943       0.857        0.786   0.550    0.429
+
+
+                                            Initial rate ( μmol dm-3 s-1)
+
+
+                   0.0910     0.0871      0.0755       0.0702      0.0640   0.0464   0.0328
+
+
+f)          There are a number of different linear forms for the equation obtained in part
+            (d). Writing d[P]/dt as V The simplest form is:
+
+                                       1   KM        1
+                                         =         +
+                                       V Vmax [ S ] Vmax
+
+
+
+
+                                                10

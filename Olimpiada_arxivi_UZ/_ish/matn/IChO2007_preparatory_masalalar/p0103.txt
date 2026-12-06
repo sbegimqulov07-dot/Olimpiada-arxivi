@@ -1,0 +1,52 @@
+3. The boiling temperature of the dispersed benzene is T*. At this temperature the satu-
+rated vapor pressure p* is equal to the atmospheric pressure 1 bar. So,
+                                               p * (T *)
+                          ln p * (T *) = ln              + ln p(T *) = 0
+                                                p (T *)
+
+
+From equations (4) and (5)
+
+                                  2sV DH vap
+                                       -     + const = 0
+                                  rRT * RT *
+
+The const can be calculated from the boiling point of bulk benzene:
+                                               DH vap
+                              ln p (Tb ) = -            + const = 0;
+                                                 RTb
+                                        DH vap
+                              const =
+                                         RTb
+So
+
+                                  2sV DH vap DH vap
+                                       -     +      = 0;
+                                  rRT * RT *   RTb
+
+                                           æ                  78           ö
+                   æ                            2 × 0.021 ×          ×10-6 ÷
+                        2sV ö              ç                0.814
+          T * = Tb ç1 -          = 353.3 × ç1 -
+                   ç DH vap r ÷÷                     30720  × 5 × 10 -8    ÷ = 352.4 K
+                   è           ø           ç                               ÷
+                                           è                               ø
+
+
+4. The molar Gibbs energy of liquid A increases when passing from the bulk phase to the
+small droplet (see equation 2).
+
+
+Increase of the molar Gibbs energy leads to the decrease of the boiling temperature at at-
+mospheric pressure and the equilibrium constant of the chemical reaction (A is a product).
+
+
+The decrease of the boiling temperature was demonstrated above.
+
+
+The equilibrium constant K can be calculated from the standard reaction Gibbs energy,
+
+D rGo :
+
+
+                                                 103

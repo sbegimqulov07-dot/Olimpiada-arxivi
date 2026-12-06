@@ -1,0 +1,43 @@
+32nd International Chemistry Olympiad  Preparatory Problems
+
+
+a.    Write the cell diagram for this cell and write the corresponding cell reaction.
+b.   Calculate the electromotive force of the cell and write the reaction which takes
+     place during discharge of the cell.
+Suppose the cell is allowed to discharge completely and that Zn(s) is present in excess.
+c.    Calculate the total transported electric charge (in coulomb) in the course of
+      discharge.
+In another experiment KCl(s) has been added to the AgNO3 solution on the right-hand
+side of the original cell. This is accompanied by precipitation of AgCl(s) and a change
+in electromotive force. After the addition, the electromotive force is 1.04 V and [K+] is
+0.300 M.
+d.    Calculate [Ag+] at equilibrium.
+e.   Calculate [Cl] at equilibrium as well as the solubility product constant of AgCl.
+Standard reduction potentials (at 25 °C) are as follows:
+      Zn2+ (aq) + 2e ® Zn(s)                 E, =     0.76 V
+      Ag+(aq) + e ® Ag(s)                    E, =      0.80 V
+
+
+Problem 9 Cyanide in Waste
+Cadmium is one of the most toxic metals and is found in high concentration in wastes
+from zinc smelting, electroplating, and sewage treatment. Inhalation of cadmium
+particles rapidly affects the respiratory tract and later the kidneys. Cadmium appears to
+compete with zinc at the active sites of enzymes.
+Cadmium forms the slightly insoluble hydroxide, Cd(OH)2.
+a.    Calculate the solubility of Cd(OH)2 in pure water (the autoprotolysis equilibrium
+      can be ignored).
+b.   Calculate the solubility of Cd(OH)2 in a 0.010 M NaOH(aq) solution.
+The Cd2+ ion has a high affinity for CN ions:
+
+      Cd2+(aq)          +   CN (aq) = Cd(CN)+(aq)             K1 = 105.48 M1
+      Cd(CN)+(aq)       +   CN (aq) = Cd(CN)2 (aq)            K2 = 105.12 M1
+      Cd(CN)2(aq)       +   CN (aq) = Cd(CN)3(aq)            K3 = 104.63 M1
+      Cd(CN)3 (aq)     +   CN (aq) = Cd(CN)32(aq)           K4 = 103.65 M1
+c.    Calculate the solubility of Cd(OH)2 in water containing CN ions. The equilibrium
+      concentration is
+      [CN] = 1.00 ´ 103 M
+
+
+
+
+6                                                              Copenhagen, Denmark, July 2000

@@ -1,0 +1,40 @@
+                                 32nd International Chemistry Olympiad  Preparatory Problems
+
+
+b.   The chlorine formed reacts with the hydroxide ions to form chlorate ions.
+     Write the reaction equation.
+c.   Calculate the mass of potassium chloride and the electric charge (in A h) needed to
+     produce 100 g of potassium chlorate.
+
+Problem 3 Sugar Inversion
+Table sugar is pure sucrose, which is found in sugar beets and sugar cane. In solution,
+sucrose is slowly hydrolysed to give a solution of D-glucose and D-fructose. This is
+called invert sugar. The hydrolysis reaction may be followed by polarimetry. The su-
+crose solution is dextrorotatary, ([a ]D20 = +66.53 deg cm3 g1 dm1), whereas the solu-
+tion of invert sugar is laevorotatary ([a ]D20 of glucose = +52.7 deg cm3 g1 dm1 and
+[a ]D20 of fructose = 92.4 deg cm3 g1 dm1). The rate of the hydrolysis is strongly
+dependent on the hydrogen ion concentration.
+
+a.   Write the reaction equation (the reaction scheme) for hydrolysis of sucrose using
+     Haworth formulas for the reactant and the reaction products.
+b.   The inversion of sucrose was followed at 25 °C. The following values of the angle
+     of rotation, a t, as a function of time, t, were found:
+     t/min:      0     10    20     40     80    180    300     ¥
+     a t/ °:     6.60 6.17 5.79 5.00 3.71 1.40 0.241.98
+     a¥ corresponds to complete transformation. Thus a t  a ¥ is a measure of the
+     concentration of sucrose. Use the values given above to show that the reaction is
+     first order in the concentration of sucrose, and calculate the rate constant.
+c.   In 0.1 M HCl the rate is doubled by increasing the temperature from 25 to 30 °C.
+     Calculate the activation energy.
+
+Problem 4 Humus
+In most Danish soils both manganese and iron originate mainly from enzymes in dead
+organic material. Under acidic, reducing conditions these elements are present as MnI I
+and FeI I.
+In places where the ground water comes to the surface as a spring, the ions are oxidized
+by the oxygen of the atmosphere.
+a.   Write the reaction equation for oxidation in manganese(II) to manganese(IV)
+     oxide by dioxygen.
+b.   Calculate DG1, at 25 °C for the reaction in question a using the data given below:
+     2. MnO2(s) + 4 H+(aq) + 2 e ® Mn2+(aq) + 2 H2O(l),                  E2, = 1.21 V
+Copenhagen, Denmark, July 2000                                                             3

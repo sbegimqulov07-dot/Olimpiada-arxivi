@@ -1,0 +1,40 @@
+Name:                                                          Student Code:
+
+Problem III-2 Glutathione, an Essential Mini-Peptide                            Score: 6 points
+                                                                           1a   1b 2a     2b 2c     3
+                                                                    Marks 10 24 18 8 25 15
+Glutathione, abbreviated as GSH, is a small peptide that is present in almost all tissues of animals.
+GSH fulfils important biological functions, such as detoxification of electrophilic chemicals and
+reduction of (organic) peroxides in blood. An electrophilic compound reacts irreversibly with GSH,
+especially in the liver, to give a primary product that is converted by a series of biotransformations
+into a so-called mercapturic acid, which is excreted via the urine. Oxidants react with GSH to give the
+disulfide GSSG, which can be enzymatically reverted to GSH with reductases. The ratio GSH/GSSG
+in most cells is ≥ 500.
+
+                                   NH2                    O
+                                                  H
+                         HO                       N                      OH
+                                                               N
+                                                               H
+                               O              O                      O
+                                                          SH
+                                             GSH
+III-2-1 (a) How many amino acid residues are present in GSH?
+
+
+
+         (b) Draw the structures of the corresponding amino acids and mark the chiral centers with an
+         asterisk.
+
+
+
+
+A mercapturic acid A isolated from urine of a person who has been exposed to acrylonitrile (H2C=CH-
+CN) has the molecular formula C8H12N2O3S. The 1H-NMR spectrum of A in (CD3)2SO is shown in
+Figure 1. When the product is pretreated with D2O, the signals at  12.8 and  6.8 are no longer
+present and the signal 3 is simplified.
+
+
+
+
+Official Version                                                                                   20

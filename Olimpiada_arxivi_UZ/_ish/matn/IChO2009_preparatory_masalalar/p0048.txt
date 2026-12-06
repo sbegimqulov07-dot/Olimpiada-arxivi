@@ -1,0 +1,45 @@
+                                                               Preparatory Problems
+
+Problem 4          Coal gasification
+
+      a)      (1) 2C (s) + O2 (g) → 2 CO (g)            ΔrH° = –221.0 kJ mol–1
+              (2) 2H2 (g) + O2 (g) → 2 H2O (g)          ΔrH° = –483.6 kJ mol–1
+
+              The overall reaction is ½ (E1 – E2)
+
+                       ΔrH° = +131.3 kJ mol–1.
+
+      b)      (3) CO (g) + H2 (g) + O2 (g) → CO2 (g) + H2O (g)
+
+              (4) C (s) + O2 (g) → CO2 (g)              ΔrH° = –393.5 kJ mol–1
+
+              E3 = E4 + ½ E2 – ½ E1
+
+                       ΔrH° = –524.8 kJ mol–1.
+
+      c)      (5) 3H2 (g) + CO (g) → CH4 (g) + H2O (g)
+
+              (6) CH4 (g) + 2O2 (g)       CO2 (g) + 2 H2O (g) ΔrH° = –802.7 kJ mol–1
+
+              E5 = 3E2 – ½ E1 – E6
+
+                       ΔrH° = –205.7 kJ mol–1
+
+
+Problem 5          The industrial preparation of hydrogen
+a)
+
+Δ r H ° = −110.5 − (−74.4) − (−241.8) = 205.7 kJ mol −1
+Δ r S ° = 197.7 + 3 × 130.7 − 186.3 − 188.8 = 214.7 J mol −1 K −1
+Δ r G° = Δ r H ° − TΔ r S ° = 205700 − 298 × 214.7 = 141700 J mol −1 = 141.7 kJ mol −1
+Δ r G° = − RT ln K p
+              Δ r G°             141700
+K p = exp(−          ) = exp(−             ) = 1.44 × 10 −25
+               RT              8.314 × 298
+b)    As the reaction is endothermic increasing the temperature will result in shifting
+the equilibrium towards the products, i.e. increasing the equilibrium constant.
+
+
+
+
+                                             3

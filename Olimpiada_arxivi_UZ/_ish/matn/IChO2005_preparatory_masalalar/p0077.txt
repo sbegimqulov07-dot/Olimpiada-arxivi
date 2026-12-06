@@ -1,0 +1,53 @@
+Answer 9: Crystal Packing
+
+9-1   Simple cubic: 6, body-centered cubic: 8 and face-centered cubic: 12
+
+
+9-2
+
+                                         4 3
+                                          πr
+         For simple cubic, a = 2r, f v = 3 3 = 52.4%
+                                          a
+                                                        4
+                                                     2 × πr 3
+         For body-centered cubic,    3a = 4r , f v =    3     = 68%
+                                                        a3
+                                                        4
+                                                     4 × πr 3
+         For face-centered cubic,   2 a = 4r , f v =    3     = 74%
+                                                        a3
+
+
+9-3        2a = 4r , a = 2 2r = 407 pm
+
+                   107.9
+              4×
+         d=      6.02 × 1023 = 10.6 g/cm3
+               (407 pm)3
+
+
+9-4
+         2d sin θ = λ
+         λ = 2 × 201 × sin 17.34o = 229 pm
+
+
+
+
+Answer 10: Applications of Transition Metals
+
+10-1-1
+
+           2 CrO42− (aq) +     2 H+ (aq)              Cr2O72− (aq)      +     H2O (l)
+
+
+10-1-2    CrO42−: + 6,   Cr2O72−: +6.
+
+
+10-1-3    This is not a redox reaction because the oxidation state in each metal center does not
+          change.
+
+
+10-1-4    Hydrogen ion concentration is the main factor to control the equilibrium position.
+
+                                                 71

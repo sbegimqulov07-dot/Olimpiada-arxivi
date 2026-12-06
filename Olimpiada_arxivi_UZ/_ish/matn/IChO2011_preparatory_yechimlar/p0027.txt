@@ -1,0 +1,47 @@
+                                                       Preparatory Problems, Theoretical
+
+In natural waters, arsenic is present in the form of oxoacids: Arsenous or arsenic acid with
+oxidation states of +3 and +5, respectively. The source of arsenic in natural waters is often of
+geological origin. Arsenous acid and arsenic acid have the following dissociation constants.
+H3AsO3          Ka1 = 5.1×10-10
+
+H3AsO4          Ka1 = 5.8×10-3        Ka2 = 1.1×10-7          Ka3 = 3.2×10-12
+
+In aqueous systems, oxidation state of arsenic is dependent on the presence of oxidants and
+reductants, dissolved oxygen plays an important role. World Health Organization (WHO) has
+established a maximum total arsenic concentration of 10 µg/L in drinking water; this value
+has been adapted by many countries.
+
+In a water sample obtained from a river as a potential source of drinking water, pH value is
+found to be 6.50. Using atomic absorption spectrometry, speciation analysis is also
+performed and arsenic(III) and arsenic(V) concentrations are found to be 10.8 µg/L and 4.3
+µg/L, respectively.
+
+a) Calculate the total molar concentration for arsenic(III) and arsenic(V) inorganic species in
+     the system, assuming that these are the only arsenic species present.
+
+
+ (            ) (      ) (        )                        total As(III) concentration
+
+ (           ) (      ) (         )                       total As(V) concentration
+
+
+
+b) What will be the predominant molecular or ionic species for arsenic(III) at pH = 6.50?
+     Write the formula(s).
+
+
+For H3AsO3, pKa1 9.29
+pH 6.50 is significantly lower than 9.29.
+Predominant species is H3AsO3
+
+
+c) What will be the predominant molecular or ionic species for arsenic(V) at pH = 6.50?
+     Write the formula(s).
+
+
+As(III) will be oxidized to As(V) if oxidants are added. The content will become less toxic, thus
+it is advantageous to have oxidants in the medium.
+
+
+                                                27

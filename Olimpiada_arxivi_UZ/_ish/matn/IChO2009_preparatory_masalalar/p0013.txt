@@ -1,0 +1,49 @@
+                                                              Preparatory Problems
+
+
+
+Problem 10         Enzyme kinetics
+Characterisation of enzyme kinetics can play an important role in drug discovery. A
+good understanding of how the enzyme behaves in the presence of its natural
+substrate is necessary before the effect of potential drugs can be evaluated.
+Enzymes are typically characterised by two parameters, Vmax and Km; these are
+determined by analysing the variation of the initial rate of reaction with substrate
+concentration.
+
+Many enzymatic reactions can be modelled using the scheme:
+
+                         E + S → ES            rate constant k1
+
+                         ES → E + S            rate constant k–1
+
+                         ES → E + P            rate constant k2
+
+where E is the free enzyme, S is the substrate, ES is a complex formed between the
+enzyme and substrate and P is the product.
+
+   a) Assuming that the system is in steady state and that [S] >> [E] obtain an
+      expression
+
+             i) for the rate of production of ES in terms of [E], [S], [ES] and the
+                appropriate rate constants.
+
+             ii) for the rate of production of P in terms of [ES] and the appropriate
+                 rate constants.
+
+When doing the experiment [E] is not known, however the total amount of enzyme
+present is constant throughout the reaction, therefore:
+
+                                    [E]0 = [E] + [ES]
+
+where [E]0 is the initial enzyme concentration.
+
+Also, in enzyme kinetics the Michaelis constant, Km, is defined as:
+
+                                  Km = (k–1 + k2) / k1
+
+   b) Obtain an expression for [ES] in terms of [S], [E]0 and Km.
+
+   c) Hence obtain an expression for the rate of production of P in terms of [E]0, [S]
+
+
+                                          12

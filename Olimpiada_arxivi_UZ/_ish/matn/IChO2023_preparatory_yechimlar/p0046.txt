@@ -1,0 +1,65 @@
+                                          Diffusion of Oxygen Isotopes
+    16.1.
+                             𝑝𝑉        0.52856∗105 𝑃𝑎 ∗0.00150 𝑚³
+Before reaction: n18O2= 𝑅 𝑇 =                          𝐽                = 0.03200 𝑚𝑜𝑙; → 0.06400 mol 18O present
+                                             8.3146        ∗298.0 𝐾
+                                                      𝑚𝑜𝑙 𝐾
+
+
+nSmCoO3 = m / M = 0.4860 g / 257.29 g/mol = 0.001889 mol -> 0.005667 mol Oxygen atoms present
+                           𝑝𝑉         0.5127∗105 𝑃𝑎 ∗0.00150 𝑚³
+After reaction: n18O2= 𝑅 𝑇 =                     𝐽                    = 0.03104 𝑚𝑜𝑙;
+                                         8.3146      ∗298.0 𝐾
+                                                𝑚𝑜𝑙 𝐾
+
+      𝑝𝑉        0.002640∗105 𝑃𝑎 ∗0.00150 𝑚³                                           𝑚   0.02721 𝑔
+n16O2= 𝑅 𝑇 =                  𝐽                   = 0.0001598 𝑚𝑜𝑙; n18O16O= 𝑀 =                  𝑔    = 0.0008003 𝑚𝑜𝑙;
+                    8.3146        ∗298.0 𝐾                                                 34
+                             𝑚𝑜𝑙 𝐾                                                              𝑚𝑜𝑙
+
+
+Number of exchanged oxygen atoms = 0.06400 – 2 * 0.03104 – 0.00080 = 0.00112 mol
+
+Stoichiometric formula: 0.00112 mol / 0.001889 mol = 0.593 → SmCo16O2.40718O0.593
+
+x = 2.407, y = 0.593
+
+    16.2.
+                                                         1
+Diffusion coefficient is proportional to                   , therefore heavier isotopologues have lower diffusion
+                                                        √𝑀
+coefficients.
+
+                ✓ 𝐷(16O2) > 𝐷(16O18O) > 𝐷(18O2).
+                 𝐷(18O2) > 𝐷(16O18O) > 𝐷(16O2).
+                 𝐷(16O2) = 𝐷(16O18O) = 𝐷(18O2).
+    16.3.
+
+                                  3   3𝑉 2                   3   3 ∙ 1.5 ∙ 10−3 2 2
+                  𝐿2             (√      )                  (√                 ) 𝑚
+                                      4𝜋                               4𝜋
+                𝑡= =                       3 =                               3              = 1.96 ∙ 103 𝑠
+                  𝐷
+                                   1      𝑇2                        1     2982
+                             𝐴∙      ∙            2.23 · 10−3         ∙      𝑚2 ∙ 𝑠 −1
+                                  √𝑀 𝑝                             √36 52856
+    16.4.
+                      𝜈          𝜔
+Wavenumber 𝜈̃ = 𝑐 = 2 𝜋 𝑐 , where c is the speed of light and ν the vibrational frequency in Hz
+
+      1     𝑘
+𝜈̃ = 2 𝜋 𝑐 √ µ → with k being equal for vibrations of both 16O2 and 18O2 and π and c being constants, one
+obtains:
+
+                      µ
+𝜈̃18𝑂2 = 𝜈̃16𝑂2 * √µ16𝑂2 = 𝜈̃16𝑂2 * 0.9428
+                          18𝑂2
+
+
+2237 cm-1 -> 2109 cm-1
+
+    16.5.
+                                                                             𝑄
+0.005667 mol O atoms = N (see exercise a). NV = N * exp (− 𝑅 𝑉𝑇) = 3.308 ∗ 104 𝑣𝑎𝑐𝑎𝑛𝑐𝑖𝑒𝑠
+
+    16.6.

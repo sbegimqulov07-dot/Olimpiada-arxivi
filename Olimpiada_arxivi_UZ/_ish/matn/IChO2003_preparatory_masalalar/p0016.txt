@@ -1,0 +1,55 @@
+Problem 28: Synthesis of peptides
+Peptides are linear polyamides formed by end to end linkage of α-aminoacids most
+frequently of the L- (or S) configuration.
+
+1. Which dipeptides could result from condensing L- alanine and L-phenylalanine? Use
+stereo representations in your answer.
+
+2. The stepwise elongation of the peptide chain almost invariably starts from the C terminal
+aminoacid of the desired sequence (employed in the form of ester) to which each successive
+aminoacid unit (employed in the form of N-protected aminoacid derivative) is linked,
+followed by removal of the N-substituent (protecting group) before the next unit is added.
+The substituent most often employed is an alkoxycarbonyl group ROCO- and the derivatives
+are then called carbamates.
+Why does the presence of such a substituent on the amine nitrogen impede that amine from
+forming an amide linkage with a carboxyl group?
+        1- Because the nitrogen has only one H
+        2- Because the group lowers the electron density on nitrogen
+        3- Because the group hinders the approach of the carboxyl
+        4- Because of electrostatic repulsion
+        5- Because it is already an amide
+
+3. Draw the resonance structures for an amide moiety. Use stereo representations and curved
+arrows to show the flow of electron density.
+
+4. Which of the following reagents would you use to prepare the benzyl carbamate of an
+amine (Bergmann-Zervas protecting group)? Write the reaction
+
+1. C6H5CH2OCONH2, 2. C6H5CH2OCO2CH3, 3. C6H5CH2OCO2C(CH3)3,
+4. C6H5CH2OCOCl, 5. C6H5OCOCl
+
+5. The removal of an alkoxycarbonyl protecting group is often accomplished by the action of
+acid that triggers a fragmentation represented schematically below:
+
+                    peptide         H+
+R - OCO NH                                    R+    + CO2 + H2N               peptide
+
+Rank the following carbamates according to increasing lability under acidic conditions:
+                                                                              O
+                          O
+                                                                          O       N
+A.                    O       N                       C.
+                                                                                  O
+       O2N
+                                                                     H   O            N
+                            O
+
+                        O       N
+                                                      D.
+B.     CH3O
+                                                           CH3O
+
+
+
+
+                                             22

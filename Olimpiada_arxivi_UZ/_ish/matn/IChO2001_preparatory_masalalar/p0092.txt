@@ -1,0 +1,67 @@
+                                           33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+       ii.
+                  E° =
+                               0.0592
+                                                   logK
+                                   n
+
+                                   (2 × 0.617)
+                  log K =                      ≅ 20.84
+                                     0.0592
+                                                   20
+                     K = 6.92 × 10
+
+b.     Before the equivalence point, E of the cell is given by following equation
+                                                                                                                2+
+                                                           0.0592                                    [Sn             ]
+       E cell =         o
+                   ox E S.C.E          + red E o 4 + 2 + −                               log                    4+
+                                               Sn   /Sn       2                                      [Sn             ]
+                                                                                                   2+
+                                                            0.0592                        [Sn              ]
+             = − 0.242 + 0.154                          −                          log             4+
+                                                               2                          [Sn              ]
+
+
+       i.     The addition of 5.00 mL of Fe3+ converts 5.00/20.00 of the Sn2+ to
+              Sn4+; thus
+
+                         2+
+                  [Sn          ]       15.0/20.0
+                         4+
+                                   =                        = 3.00
+                  [Sn          ]        5.0/20.0
+
+              Ecell = − 0.102 V.
+
+
+       ii.    At the equivalence point, add the two expressions corresponding to
+              Sn4+/Sn2+ and Fe3+/Fe2+ .
+                                                                                                                             2+
+
+                                         E°                      °                                               [Sn              ]
+                  2 Ecell = 2 ox                +2          red E 4 +                   − 0.0592 log
+                                          S.C.E                    Sn         /Sn 2 +                                        4+
+                                                                                                                 [Sn              ]
+
+                                                                                                                 2+
+
+              1 Ecell = ox E°S.C.E +                     °                                                 [Fe           ]
+                                                    red E 3 +                    − 0.0592 log                    3+
+                                                            Fe     /Fe 2 +
+                                                                                                           [Fe           ]
+              to get
+
+                                                                                                                                                    2+
+                                                                                                                                            2+
+
+                               = 3 ox E°          + 2 redE°                       + red E°
+                                                                                                                                      [Sn        ][Fe ]
+                  3 E                                                                                          − 0.0592 log                 4+      3+
+                        cell              S.C.E              Sn 4 + /Sn 2 +               Fe 3 + /Fe 2 +                              [Sn ][Fe ]
+
+
+
+
+72Mumbai, India, July 2001                                                                                                                  72

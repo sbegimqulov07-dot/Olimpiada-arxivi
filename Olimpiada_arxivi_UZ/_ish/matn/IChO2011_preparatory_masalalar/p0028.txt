@@ -1,0 +1,42 @@
+                                                            Preparatory Problems, Theoretical
+
+lowest energy level, E1, is called the “ground” level, and when M has this lowest possible
+energy, M is said to be in its ground state. All the other, higher energy levels are referred to
+as “excited” levels of M, and if M is in a state with one of these higher energies it is said to be
+in an excited state. There is one and only one ground level whereas there are infinitely many
+excited states of M. Each atom or molecule has its own characteristic set of energy levels.
+
+When a sample of M molecules is exposed to a beam of monochromatic light with
+wavelength  there may be an energy exchange between the light and the M molecules. In
+its interaction with M, the monochromatic light beam is considered to consist of identical
+“photons”, with all photons moving in parallel and along the direction of the beam with the
+speed of light. Each photon carries an energy given by E photon = h, where h is Planck’s
+constant and  is the frequency of the light, related to its wavelength by:  = c/. Since c is a
+constant, a given monochromatic light may be characterized by stating either  or .
+
+A molecule M may take energy from an external source such as light, thereby changing its
+initial energy level Einitial to a final level Efinal. For example, consider a case, where M is initially
+in its ground state with the lowest energy E 1. Its final energy (Efinal) can only be one of E2, E3,
+E4, ... As a consequence, the amount of energy that M can accept from the external source is
+restricted to the values: E = En-E1, where n=2, 3, ... Conservation of total energy requires
+that if M gains energy equal to one of these allowed E values, the external source must
+provide precisely the same amount of energy.
+
+When light is used as the energy source, a photon from the light beam may or may not be
+absorbed by an M molecule in the sample, depending on the frequency  of light used. Only
+when the photon energy is exactly equal to one of the allowed E values of M, the energy of
+the photon may be accepted by M. The fundamental condition for absorption of light by M is
+expressed as h = E. This is a minimum requirement for absorption of light. Depending on
+whether M is an atom or molecule, and the nature of the energy levels involved in the
+transition, additional conditions called “selection rules” may have to be concurrently satisfied.
+
+A closed test tube containing gaseous H atoms is irradiated by monochromatic light. Six
+experiments are done, differing from each other only by the wavelength, , of light employed.
+
+     Experiment No.        1           2            3           4            5           6
+      (nm)                129.6       121.6        101.6       97.25        94.97       94.11
+
+
+
+
+                                                  28

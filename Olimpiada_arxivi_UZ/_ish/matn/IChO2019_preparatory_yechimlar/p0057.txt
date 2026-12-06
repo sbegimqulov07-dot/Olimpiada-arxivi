@@ -1,0 +1,74 @@
+Problem P5: Protecting the vineyard
+A fake Bordeaux mixture can be prepared by mixing the same mass of anhydrous copper sulfate
+CuSO4 and calcium hydroxide Ca(OH)2. The weight percentage of copper in this solid mixture
+is around 20%.
+
+8. Standardization of sodium thiosulfate:
+                               IO−      −     +
+                                  3 + 5I + 6H = 3I2 + 3H2 O
+                                 I2 + 2S2 O2−    −      2−
+                                           3 = 2I + S4 O6
+   or
+                               IO−      −     +    −
+                                 3 + 8I + 6H = 3I3 + 3H2 O
+                                 I3 + 2S2 O3 = 3I + S4 O2−
+                                  −        2−    −
+                                                        6
+
+    Further calculations will be performed considering 𝐼2 .
+
+
+9. Iodate IO3− is the limiting reactant in the comproportionation leading to iodine.
+                                               𝑛I2 = 3𝑛IO−3
+                                          𝑛I2 = 3𝑐IO−3 × 𝑉IO−3
+                                 𝑛I2 = 3 × 0.001600 M × 20.00 mL
+                                         𝑛I2 = 0.09600 mmol
+   Let us take V1 = 9.80 mL as a typical value for V1.
+   At the equivalence point:
+                                              𝑛S2 O2−
+                                                   3
+                                                      = 2𝑛I2
+                                           𝑐S2O−3 × 𝑉1 = 2𝑛I2
+                                                         2𝑛𝐼2
+                                              𝑐S2 O2− =
+                                                   3      𝑉1
+                                                2 × 0.09600 mmol
+                                     𝑐S2 O2−  =
+                                          3            9.80 mL
+                                      𝑐S2 O2−
+                                            3
+                                               =   0.0196  mol L−1
+
+10. Iodometric titration of copper in SBM.
+                                   2Cu2+ + 4I− = I2 + 2CuI (s)
+                                    I2 + 2S2 O2−      −
+                                               3 = 2I + S4 O6
+                                                             2−
+
+    or
+                                   2Cu2+ + 5I− = I3− + 2CuI (s)
+                                    I3− + 2S2 O2−     −
+                                               3 = 3I + S4 O6
+                                                              2−
+
+    or
+                                     2Cu2+ + 6I − = I2 + 2CuI2−
+                                    I2 + 2S2 O2−      −
+                                               3 = 2I + S4 O6
+                                                             2−
+
+    or
+                                    2Cu2+ + 7I − = I3− + 2CuI2−
+                                    I3− + 2S2 O2−     −
+                                               3 = 3I + S4 O6
+                                                              2−
+
+
+    With high iodide concentration copper(I) iodide CuI is dissolved as CuI2− .
+    Further calculations will be performed considering 𝐼2 .
+
+11. The reduction of copper(II) is quantitative:
+                                            𝑛𝐶𝑢2+ = 2𝑛𝐼2
+
+
+51st IChO – Preparatory problems – Solutions                                            57

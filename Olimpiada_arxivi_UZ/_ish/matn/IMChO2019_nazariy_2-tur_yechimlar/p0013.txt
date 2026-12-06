@@ -1,0 +1,45 @@
+53rd International Mendeleev Olympiad, 2019                                                       Saint Petersburg
+2nd theoretical tour                                                                                     Solutions
+                                                                          O           O               O        O
+
+                                                                                                                   O
+                                                                      O       S                            S
+                                                                                      N   O   H   O    N
+                                                                                  S                        S       O
+                                                                      O
+
+                                                                              O       O               O        O
+           A                       B                       E                                  I
+
+
+Problem 2 (author Karpushkin E.A.)
+1.    Molar mass of equivalent of the unknown element in oxide B: E = (100–43.98)/43.98·8 =
+10.2 g/mol. The only possible oxide with the given fraction of oxygen is V2O5. Similarly, for oxide
+C1: E = (100–74.06)/74.06·8 = 2.80 g/mol, and the formula of the oxide is N2O5. Hence,
+compounds C1 – C3 are nitrogen oxides, whereas compounds A1 – A3 contain vanadium, nitrogen,
+and oxygen. Compound A1 prepared from the highest oxides in the absence of any reducing agent
+is a vanadium(V) nitrate. However, V(NO3)5 does not exist; moreover, stoichiometry of a
+hypothetic equation of its formation V2O5 + 5N2O5 → 2V(NO3)5 does not correspond to the data in
+the task. If the V:N stoichiometry is 1:3, V(V) should be assumed in the oxocation form VO3+, and
+A1 is oxovanadium(V) nitrate (another cationic form VO2+ is not also suitable to the given
+stoichiometry too)
+                                       (1) 3N2O5 + V2O5 → 2VO(NO3)3
+Compound A2 is obtained under reducing conditions and, in view of the color, should be
+oxovanadium(IV) (or vanadyl) nitrate:
+                      (2) V2O5 + 4HNO3 + H2C2O4→ 2VO(NO3)2 + 3H2O + 2CO2
+The following exchange reaction is a possible route to vanadyl nitrate:
+                             (3) VOSO4 + Ba(NO3)2 → VO(NO3)2 + BaSO4↓
+A mixture of highest vanadium and nitrogen oxides can be obtained (in the absence of other
+reagents) from another possible form of vanadium(V) nitrate: A3, dioxovanadium(V) nitrate:
+                                       (5) 2VO2NO3 → V2O5 + N2O5.
+Since N2O5 is thermally unstable, the decomposition results in the formation of the solid residue
+V2O5 and mixture of N2O5, NO2, and O2. (decomposition to both N2O5 or NO2+O2 is considered
+correct)
+      Elementary compound D is vanadium (since the reaction of vanadium oxide with nitrogen is
+hardly possible). The interaction of vanadium with nitrogen oxide in the intermediate oxidation
+state (C2) yielding to the formation of a compound of nitrogen(V) and vanadium(V) (A3) must be
+accompanied by the evolution of nitrogen oxide (C3) with lower oxidation state of nitrogen as
+compared with C2 (0.5 point for each compound, 0.75 point for each reaction = 7.25 points):
+                                    (4) V + 2N2O4 → VO2NO3 + 3NO↑
+
+                                                  - 13 -

@@ -1,0 +1,47 @@
+    To determine [𝐴]𝑡 , we express [𝑆] as [𝐴]𝑡 and [𝑅] as [𝐴]0 − [𝐴]𝑡 , so that
+           |[𝑆] − [𝑅]|   |[𝐴]𝑡 − ([𝐴]0 − [𝐴]𝑡 )| |2[𝐴]𝑡 − [𝐴]0 |
+    𝑒𝑒 =               =                        =
+            [𝑆] + [𝑅]      [𝐴]0 − [𝐴]𝑡 + [𝐴]𝑡         [𝐴]0
+
+
+                [𝐴]0
+    ⇔ [𝐴]𝑡 =         (1 + 𝑒𝑒)
+                 2
+    Inserting this into the original expression for the integrated rate law yields
+                              [𝐴]0           1             1
+         [𝐴]𝑡 − [𝐴]∞               (1 + 𝑒𝑒) − [𝐴]0           [𝐴]0 (1 + 𝑒𝑒 − 1)
+    𝑙𝑛 (             ) = 𝑙𝑛 (  2             2     ) = 𝑙𝑛 (2                   )
+         [𝐴]0 − [𝐴]∞                     1                        1
+                                   [𝐴]0 − [𝐴]0                      [𝐴]0
+                                         2                        2
+                      = 𝑙𝑛(𝑒𝑒) = −2 ⋅ 𝑘𝑒𝑛 ⋅ 𝑡𝑒𝑒
+    The rate constant is the same as derived in 2., as the temperature remains constant.
+
+
+    With that, we obtain
+               𝑙𝑛(𝑒𝑒)                 𝑙𝑛(0.9)
+    𝑡𝑒𝑒(%) =            ⇒ 𝑡90 =                       = 4.66 ⋅ 107 s = 539 d = 1.48 a
+               −2 ⋅ 𝑘𝑒𝑛         −2 ⋅ 1.13 ⋅ 10−9 s −1
+    The time required to get to an ee of 90%, therefore, is equal to 539 days. This is in accordance with our
+    previous result in V., as 𝑡90 < 𝑡1/2 .
+
+
+11.5.
+
+
+
+
+11.6.       Two signals for both isomers. However, the relative intensities and multiplicities (if recorded
+    without decoupling) differ.
+
+
+                                                 𝛥𝐺0
+11.7.          𝛥𝐺 0 = −𝑅 ⋅ 𝑇 ⋅ ln(𝐾) ⇔ 𝐾 = 𝑒 − 𝑅⋅𝑇
+    with 𝑇 = 298.15 𝐾 (standard conditions), 𝑅 = 8.314 J mol−1 K −1 andΔG0 = 4.24 kcal mol−1 ⋅
+    4.184 kJ kcal−1 ⋅ 1000 J kJ −1 = 17740 J mol−1 ∶
+            𝛥𝐺 0           17740 J mol−1
+                     −
+    𝐾 = 𝑒 − 𝑅⋅𝑇 = 𝑒 8.314 J mol−1K−1 ⋅298.15 K = 7.80 ⋅ 10−4
+
+
+    The equilibrium constant of such an isomerization process is thus equal to 7.80 ⋅ 10−4 .

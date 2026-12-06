@@ -1,0 +1,63 @@
+                                  Name: ______________________
+        8      1
+                                  Student code:                    ___________                                  8      1
+
+
+
+8.1 pH of solution B:                                                                                              (3 points)
+
+
+        c( HCO3− ) /( 1 mol L−1 ) ⋅ c ( OH − ) /( 1 mol L−1 )                            10 −14
+Kb2 =                                                                   (1)     Kb2 =
+                          c( CO32− ) /( 1 mol L−1 )                                     10 −10.33
+Kb2 = 2.14·10-4                                       Kb1 = 2.34·10-8
+
+Since Kb2 >> Kb1, only one protonation step of the CO32- has to be considered.
+
+c(HCO3-) = c(OH-) = x                                 and               c(CO32-) = c0(CO32-) – x
+               1.700 g L−1
+c0(Na2CO3) =                                                            c0(Na2CO3) = c0(CO32-) = 0.016 mol L-1             (0.5)
+              105.99 g mol -1
+
+
+        x 2 /( 1 mol L−1 )
+Kb2 =               2-
+                                         (1)                            x = c(OH-) = 1.75·10-3 mol L-1
+        (c 0 (CO3        ) - x)
+        Solving equation: 0.5 points
+
+pH = 11.2
+
+8.2 Ca(OH)2 , CaCO3 in the precipitate?                                                                            (6 points)
+
+M(CaCl2) = 110.98 g mol-1                                     pH = 10 , c(OH-) = 10-4 mol L-1                              (0.5)
+
+                              1.700 g L−1                                               1.780 g L−1
+c0(Na2CO3)           =                                        c(CaCl2)          =
+                          105.99 g mol -1 ⋅ 2                                       110.98 g mol -1 ⋅ 2
+
+
+c0(Na2CO3)           = 8.0·10-3 mol L-1         (0.5)         c(CaCl2)          = c0(Ca2+) = 8.0·10-3 mol L-1              (0.5)
+
+Calculations for Ca(OH)2:
+c(OH-)2 ·c0(Ca2+) = 8·10-11 mol3 L-3 < 6.46·10-6 mol3 L-3 = Ksp(Ca(OH)2)                                no precipitate
+       (1)              (0.5)
+Calculations for CaCO3:
+     (regarding proteolysis: 1 point)
+        c( HCO3− ) ⋅ c ( OH − )                                                         K b2
+Kb2 =                              ,                                    c(HCO3-) =                 · c(CO32-)
+              c( CO32− )                                                             c( OH )   −
+
+
+c(HCO3-) = 2.14 · c(CO32-)                            and               c(HCO3-) + c(CO32-) = c0(Na2CO3)
+2.14· c(CO32-) + c(CO32-) = 8.0·10-3 mol L-1                                                                                (1)
+
+
+Initial concentration of CO32- in solution C:   c(CO32-) = 2.55·10-3 mol L-1                                               (0.5)
+Initial concentration of Ca2+ in solution C:     c(Ca2+) = 8.0·10-3 mol L-1
+hence c(CO32-) · c(Ca2+) = 2.04·10-5 mol2 L-2 > 3.31.10-9 mol2 L-2 = Ksp(CaCO3)                          precipitate
+                (0.5)
+Ca(OH)2 will be found in the precipitate         yes              no x
+CaCO3        will be found in the precipitate    yes x             no 
+
+Final                                                                                                                         18

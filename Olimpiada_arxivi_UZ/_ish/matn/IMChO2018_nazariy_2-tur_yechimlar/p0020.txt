@@ -1,0 +1,44 @@
+52nd International Mendeleev Olympiad, 2018                                                                   Minsk
+2nd theoretical tour                                                                                       Solutions
+The second variant suits best of all, so the molecular mass of С can be calculated either by uranium
+or by zinc (the difference arises only because of initial rounding of elements mass fractions):
+                           3 × 238.03                         65.39
+                    M r (C) =         = 1537.99 or M r (C) =        = 1538.59 .
+                            0.4643                           0.0425
+In this case, 1.49% is a mass percentage of metal X1, which allows to evaluate its relative atomic
+mass:
+          Ar ( X1) = 0.0149 ×1537.99 / k = 22.92 / k      or    Ar ( X1) = 0.0149 ×1538.59 = 22.92 / k ,
+
+where k is the number of atoms X1 in С. The only one acceptable variant can be obtained if k = 1 ,
+then X1 is Na, and С contains 3 ions of UO22+, 6 molecules of H2O, and, as reflected by charges
+balance, 9 ions of CH3COO–. Then C has a composition NaZn(UO2)3(CH3COO)9·6H2O, and its
+molecular weight is:
+                  M r = 22.99 + 65.39 + 3 × (238.03 + 32) + 9 × 59.05 + 6 ×18.02 = 1538.04 ,
+that corresponds to the previously obtained results.
+        In such a manner, the right answers in the first part of the problem are: X1 = Na,
+corresponding initial chloride – NaCl (1 point), A = H2[PtCl6] (0.75 points), B = ZnUO2(CH3COO)4
+(0.75 points), C = NaZn(UO2)3(CH3COO)9·6H2O (0.75 points).
+        As it was previously mentioned, precipitate 1 is, probably, a mixture of insoluble
+hexachloroplatinates of metals X2 – X4. Then the metallic precipitate 2 is platinum (Pt), and the
+residual chlorides of corresponding metals passed into solution 2.
+        The complex acid D consists of hydrogen, bismuth and iodine. The right answer could be
+given instantaneously, confirming it with mass fraction verification, but here the detailed solution
+will be given. The formula of D can be presented as Ha[BibIc], where a, b and c are small integer
+numbers, hence a can be expressed as:
+                                      126.90c                         52.49c - 208.98b
+                 w( I )D =                             = 0.7074 Þ a =                  .
+                             1.01a + 208.98b + 126.90c                      1.01
+The numerator of this expression, evidently, must be positive, thus if b = 1 then the value of c must
+be equal to at least 4, but this way we will obtain:
+                                       52.49 × 4 - 208.98
+                                      a=                  = 0.97 » 1 ,
+                                              1.01
+i.e. D is H[BiI4], or hydrogen tetraiodobismuthate (III).
+        Compound E has more complex composition and structure. It is also a complex iodide of
+bismuth, but containing cations of metal X2. The composition of E can be determined by the
+description of its anion structure: the octahedron, which is mentioned in the task, is, obviously,
+[BiI6]3-. Then by combining two such octahedra with vertices (through iodine atom), the anion will
+be [Bi2I11]5–; if there is a common edge – [Bi2I10]4–; through the face – [Bi2I9]3– (see the structure
+
+
+                                                       - 20 -

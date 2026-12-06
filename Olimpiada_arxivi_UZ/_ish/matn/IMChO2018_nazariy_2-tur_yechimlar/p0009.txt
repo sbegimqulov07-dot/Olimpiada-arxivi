@@ -1,0 +1,47 @@
+52nd International Mendeleev Olympiad, 2018                                                                     Minsk
+2nd theoretical tour                                                                                         Solutions
+problem. The olefinating ability of these two reagents with the same reactive intermediate had to
+give an idea that Z contains the double metal-carbon bond.
+      Finally, knowing that the compound V is an olefinating reagent, the last scheme can be
+solved. From all has been said it is clear, that F is corresponding ketone, which was subjected to
+olefination. At the same time, the compound Е is a product of initial ether olefination, i.e.
+corresponding vinyl ether, which gives F as the result of thermal [3+3] Claisen rearrangement.
+Then the scheme can be presented as (1 point for structure, 2 points in total):
+                                                       3eq V
+                                                     THF, Py, rt
+                     O
+                               1eq V            O
+                         O                              220°C                     1eq V
+                             THF, Py, rt                                         THF, Py, rt
+                                                    E                      O F
+Problem 2 (author Kandaskalov D.V.)
+1.    Let’s begin with the fact that sumanene can be considered as a fragment of fullerene, we will
+try to determine its symmetry at first. We know that X contains 21 carbon atoms and 12 hydrogen
+atoms, we come to the conclusion that there is a third-order symmetry axis, since the common
+divisor of the numbers 21 and 12 is the number 3. This is indirectly confirmed by the structure of
+the initial compound for synthesis of substance A. Interpretation of the mass spectrum of substance
+A (gives a quartet in the region of the molecular ion) gives us information that A contains three
+bromine atoms. Then it is logical to assume that the first reaction occurs with three equivalents of
+N-bromosuccinimide, and in the second stage, the elimination of three HBr molecules is expected:
+                                                                   Br
+                                    NBS
+                                                Br
+                                    DMF
+                                                                      A                                  X
+                                                            Br      C21H15Br3                           C21H12
+It is important to note that the CH2 groups (as well as the 3 aromatic rings they connect) come out
+of the plane and are directed only to one side due to steric stresses. The molecule really looks like a
+flower with six petals. Then the substances B and C are "unfinished" sumanenes:
+                                   Br
+
+                Br
+                                                                            +
+
+                                      A                                  B                      C
+                              Br    C21H15Br3                           C21H16                 C21H14
+In this reaction scheme, it is not entirely clear why the bromine atoms have been replaced by
+hydrogen, but given the pyrolysis conditions (850°C), as well as the fact that there is a resource of
+hydrogen atoms in the molecules formed (HBr) or in possible by-products (1 poin for each
+structure, 4 points in total).
+
+                                                           -9-

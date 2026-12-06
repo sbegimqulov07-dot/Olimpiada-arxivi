@@ -1,0 +1,50 @@
+                                                                Preparatory Problems
+
+conductivity as a function of time.
+
+Benzyl bromide is a lacrymator. This experiment should be performed in a
+fume cupboard.
+
+The Method in Principle
+The rate law for the reaction can be written as
+
+                       d[Br - ]
+                                = k[RBr][DABCO]α                 [1]
+                         dt
+
+where we have assumed that the order with respect to the benzyl bromide, RBr, is 1
+and the order with respect to DABCO is α.
+
+        In the experiment, the concentration of DABCO is in excess and so does not
+                                                                                α
+change significantly during the course of the reaction. The term k [DABCO] on the
+right-hand side of Eqn. [1] is thus effectively a constant and so the rate law can be
+written
+
+            d[Br - ]                                                α
+                     = k app [RBr]      where k app = k [DABCO]             [2]
+              dt
+kapp is the apparent first order rate constant under these conditions; it is not really a
+rate "constant", as it depends on the concentration of DABCO.
+
+       To find the order with respect to DABCO we measure kapp for reaction
+mixtures with different excess concentrations of DABCO. From Eqn. [2], and taking
+logs, we find
+
+                       ln k app = ln k + α ln[DABCO]             [3]
+
+So a plot of ln kapp against ln [DABCO] should give a straight line of slope α.
+
+        kapp may be found by measuring the conductance at time t, G(t), and at time
+infinity, G∞. In the supplementary material it is shown that a graph of ln[G∞ –G(t)]
+against t should be a straight line with slope kapp.
+
+       In practice it is rather inconvenient to measure conductance at time infinity but
+this can be avoided by analysing the data using the Guggenheim method. In this
+method each reading of the conductance at time t, is paired up with another at time
+t + Δ, G(t+Δ), where Δ is a fixed time interval that needs to be at least a half-life. As
+shown in the supplementary material, a plot of ln[G(t+Δ)–G(t)] against time should be
+a straight line of slope –kapp. For example, suppose we take measurements at fixed
+regular intervals, say each 30 s and            choose an appropriate value of Δ, say 3
+
+                                           P11

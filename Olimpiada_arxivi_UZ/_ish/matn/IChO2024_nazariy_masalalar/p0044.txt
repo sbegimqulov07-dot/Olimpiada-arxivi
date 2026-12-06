@@ -1,0 +1,45 @@
+                                                                             Q7-3
+Theory
+
+
+
+                                                                                        English (Official)
+
+Part B
+
+
+Vitrimers are adaptive polymers with "reversible" covalent bonds, allowing shape-changing and self-
+healing under specific conditions. This subtask explores the principles of vitrimer chemistry, an impor-
+tant topic in SABIC's polymer research.
+
+
+A recently elucidated fast and reversible reaction involving dioxaborolanes can serve as the chemical
+background for such an adaptable polymer network. The two dioxaborolanes below were prepared
+by the reaction of phenylboronic acid with 1,2-butanediol and 3,5-dimethylphenylboronic acid with 1,2-
+propanediol, respectively.
+
+
+
+
+They participate in a model metathesis (exchange) reaction. The two carefully purified compounds were
+                                                                  ∘
+mixed in the absence of solvent and the mixture was kept at 60 C for two hours. Interestingly, the gas
+chromatograms of the mixture at the start and at the end of the incubation period showed only the peaks
+below, with equimolar quantities of the components. The peaks in this system separate in a way that
+correlates with molar mass: compounds with lower mass appear at earlier elution times.
+
+
+
+
+No catalyst, water, diol or acid was detectable in the mixture.
+
+
+    7.5     Draw the compounds associated with peaks I–IV in the chromatogram.                  2 pt
+
+
+
+Linking functional units to a polymer chain is known as grafting, and the functional units are referred to
+as grafting agents. In this case, the dioxaborolane units are linked to the polymer chains by maleimide
+groups via a radical process, in which one maleimide group is coupling to the polymer chain at a ran-
+dom carbon atom. The scheme below introduces a flexible synthesis route towards the dioxaborolane
+maleimide grafting agent used in the vitrimers.

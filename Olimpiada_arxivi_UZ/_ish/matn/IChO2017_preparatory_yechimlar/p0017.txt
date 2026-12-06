@@ -1,0 +1,40 @@
+14.4)
+        A = ƐbC, therefore C = A/Ɛb = 0.550/12000 = 4.58 x 10-5 mol dm-3
+        The concentration of dialyzable iron is
+        4.58 x 10-5 mol dm-3 x 50.00/5.00          = 4.58 x 10-4 mol dm-3
+        4.58 x 10-4 mol dm-3 x 55.845 g mol-1 x 1000 mg g-1 = 25.58 mg dm-3
+
+
+14.5)
+
+        From 14.4), the concentration of dialyzable iron is 25.58 mg dm-3 which is also equal to the
+        concentration of iron inside the dialysis bag.
+        The total volume is 12.50 cm3 (inside the dialysis bag) + 20.00 cm3 (outside the bag)
+        = 32.50 cm3.
+
+
+        Therefore, the total amount of digestible iron is
+        (25.58 mg dm-3 x 32.50 cm3) / (1000 cm3 dm-3) = 0.8314 mg
+        For the supplement of 0.4215 g, the iron content is 0.8314 mg
+        For the supplement of 1.0000 g, the iron content is 0.8314 mg x 1.0000 g / 0.4215 g
+                                                            = 1.972 mg
+
+
+Task 15. Basic Electrochemistry
+
+15.1)
+Anode: Mn2+ + 4H2O                 MnO4- + 8H+ + 5e-
+Cathode: : 5Ce4+ + 5e-                5Ce3+
+Net : Mn2+ + 4H2O + 5Ce4+                 MnO4- + 8H+ + 5Ce3+
+         Eocell = Eocathode- Eoanode
+         Eocell = 1.70-1.507 = 0.193V
+                    0.05916
+         Eocell =          log K
+                      𝑛
+                    0.05916
+         0.193=               log K
+                       5
+
+         K = 2.051016
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                  17

@@ -1,0 +1,48 @@
+IChO-2015                                               Solutions to Preparatory Problems
+
+             mNi
+                   100%
+             malloy
+
+
+
+
+Problem 28. Titrimetric determination of lead and silver in their mixture
+
+
+1.      Chemical equations:
+        a) Pb2+ + C2O42– = PbC2O4↓,
+        PbC2O4↓ + C2O42– = [Pb(C2O4)2]2– (excess of the precipitant),
+        2Ag+ + C2O42– = Ag2C2O4↓
+
+
+        b) Ag2C2O4↓ + 4NH3 = 2[Ag(NH3)2]+ + C2O42–
+
+
+        c) PbC2O4↓ + 2H+ = H2C2O4 + Pb2+
+
+
+        d) 5H2C2O4 + 2KMnO4 + 3H2SO4 = 10СО₂↑ + 2MnSО₄ + K₂SО₄ + 8H₂O
+
+
+2.      Step D describes the direct titrimetric determination of silver with ammonium thiocyanate.
+Iron(III) is a very sensitive indicator of the excess of thiocyanate ion:
+        Fe3+ + SCN– = FeSCN2+ (reddish-brown; higher complexes are also formed)
+
+
+
+
+Problem 29. Complexometric determination of iron, chromium, and zinc in an
+alloy
+
+
+1.      Chemical equations:
+        a) Zn + 4HNO3(conc.) → Zn(NO3)2 + 2NO2↑ + 2H2O
+        Fe + 6HNO3(conc.) → Fe(NO3)3 + 3NO2↑ + 3H2O
+        Cr + 6HNO3(conc.) → Cr(NO3)3 + 3NO2↑ + 3H2O
+
+
+        b) Zn2+ + H2EDTA2– → ZnEDTA2– + 2H+
+        Fe3++ H2EDTA2– → FeEDTA– + 2H+
+        Cr3+ + H2EDTA2– → CrEDTA– + 2H+
+                                                   54

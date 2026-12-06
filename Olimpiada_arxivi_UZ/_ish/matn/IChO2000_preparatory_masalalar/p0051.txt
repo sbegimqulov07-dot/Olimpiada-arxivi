@@ -1,0 +1,66 @@
+                                      32nd International Chemistry Olympiad  Preparatory Problems
+
+
+
+Worked Solutions to Problems
+
+1 Acid Rain
+
+a.
+
+     i.     pV=nRT
+                 pV             1.00 bar ´ 33.9 L
+            n=          =
+                 RT         0.08314 mol
+                                      L bar
+                                         K
+                                            ´ 298.15 K
+            n = 1.368 mol
+
+            c(SO2) = 1.368 M
+
+     ii.    SO2(aq) + H2O(l) = H+ (aq) + HSO3(aq)
+
+            [H+] = [HSO3] = x
+                x2
+                        = 101.99 M
+            1.368 M  x
+            [H+] = [HSO3] = 0.1224 M
+            0.1224 M
+                     ´ 100 % = 8.95 % as HSO3
+             1.386 M
+     iii.   pH = 0.91
+
+b.   SO32(aq) + H2O(l) = OH (aq) + HSO3(aq)
+
+     [OH] = [HSO3] = x
+         x2       10  14 M2
+                =             = 106.82 M
+     0.01 M  x   10  7.18 M
+     x = [OH] = 3.89 ´ 105 M
+
+     [H+] [OH] = 1014 M2                  [H+] = 2.57 ´ 1010 M
+
+c.
+                 [SO2] [SO32]   [SO2] [SO32] [H+] K
+     i.     K=                 =              ´ + = a2 = 105.26
+                   [HSO3 ]
+                          2
+                                   [HSO3]2    [H ] Ka1
+     ii.    [SO2] + [HSO3] + [SO32] = 0.01 M       and     [SO2] = [SO32]
+                  [SO2]2
+                                = 105.26
+            (0.01 M  2 [SO2])2
+            [SO2] = 2.33 ´ 105 M
+
+d.   M(BaSO3) = 217.39 g mol1
+
+     i.     [Ba2+] = 7.36 ´ 104 M
+
+     ii.    SO32(aq) + H2O(l) = OH (aq) + HSO3(aq)
+
+            [OH] = [HSO3] = x
+
+
+
+Copenhagen, Denmark, July 2000                                                                 37

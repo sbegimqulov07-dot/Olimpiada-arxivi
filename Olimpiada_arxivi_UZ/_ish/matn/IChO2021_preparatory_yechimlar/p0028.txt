@@ -1,0 +1,52 @@
+Problem 12. How does CO2 in the atmosphere affect the pH value of seawater?
+
+1.      [H A ] = [OH ' ] + [HCO* ' ] + 2[CO* (' ]
+     [OH ' ] is negligible because the solution becomes acidic, and žCO* (' Ÿ is also negligible because
+     pH ≪ p𝐾f( . Therefore,
+        [H A ] = [HCO* ' ]
+                  J [0 W; ]
+        [H A ] = 8, .7 /
+                         [0 ]
+             A]       J8, (J9:; [W;. ])
+        [H        =         [07 ]
+                      J8, J9:; (J<8= m>%. )
+        [H A ] =
+                              [07 ]
+        [H = 𝐾f$ 𝐾nop 𝐾gfb 𝑥W;( = 2.5 × 10'N M
+             A]
+
+        pH = 5.60
+                      qJ8, AqJ9:; AqJ<8= 'dcg,) [m>%. ]
+         (pH =                        (
+                                                       )
+
+2.    The total concentration of carbon dioxide-related species is:
+                   [CO( ] + [H( CO* ] + [HCO* ' ] + žCO* (' Ÿ
+     Among these four concentrations, žCO* (' Ÿ is negligible as in Q1. Moreover, [H( CO* ] can also be
+     neglected based on the relationship [H( CO* ]/[CO( ] = 10'(.B! . Therefore, it is sufficient to
+     consider the quantity:
+                   [CO( ] + [HCO* ' ].
+     The relationship between these two concentrations is:
+                               J (J      [W;. ])
+                   [HCO* ' ] = 8, 9:;  7
+                                                 = 10'N.*+Aq0 [CO( ]
+                                              [0 ]
+     Using this relationship, we compare the ratio of the initial and final values of [CO( ] + [HCO* ' ]
+     for the cases where ΔpH = ±1.
+
+     (a) In the case of ΔpH = +1,
+        $!0?./@7?.?) [W;. ]A[W;. ]        $!7)..@ A$   (.B/
+        $!0?./@7@.?) [W;. ]A[W;. ]
+                                      = $!0).A@ A$ = $.$/ = 2.4
+     Because this is more than double, the answer is (1).
+
+     (b) For ΔpH = −1,
+        $!0,.A@ A$        $.!(
+                 = $.$/ = 0.86
+        $!0).A@ A$
+     The answer is (3).
+
+
+
+
+                                                              26

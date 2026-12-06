@@ -1,0 +1,38 @@
+Name:                                                            Code: XXX-
+
+Problem 1                                                 6% of the
+total
+      1a 1b 1c 1d Task 1
+      4 2 8 8 22
+
+
+The label on a bottle containing a dilute aqueous solution of an acid became damaged.
+Only its concentration was readable. A pH meter was nearby, and a quick measurement
+showed that the hydrogen ion concentration is equal to the value on the label.
+
+a)    Give the formulae of four acids that could have been in the solution if the pH changed
+      one unit after a tenfold dilution.
+                                                     Any univalent, strong acid (HCl,
+                                                     HBr, HI, HNO3, HClO4) is
+                                                     acceptable. HF is not!
+
+b)    Could it be possible that the dilute solution contained sulfuric acid?
+      Sulfuric acid: pKa2 = 1.99
+         Yes     No
+If yes, calculate the pH (or at least try to estimate it) and show your work.
+
+      No, the first dissociation step can be regarded as complete in
+      aqueous solutions, thus [H+]>cacid.
+
+      2 points are given for ‗No‘.
+      No text or calculations are needed later, and no pts will be given
+      here.
+
+
+
+pH:
+
+
+
+
+40th IChO Theoretical Problems, Official English version                               6

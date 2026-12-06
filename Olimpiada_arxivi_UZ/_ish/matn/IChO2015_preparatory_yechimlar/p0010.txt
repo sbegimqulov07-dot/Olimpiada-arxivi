@@ -1,0 +1,64 @@
+IChO-2015                                                            Solutions to Preparatory Problems
+
+
+                                                   [HBr]2
+3.1.   (a ') GReaction  G   0
+                               Reaction    RT ln
+                                                  [H 2 ][Br2 ]
+
+                                                     [HBr][Br]
+       (a '') GReaction  GReaction
+                             0
+                                       RT ln
+                                                      [H][Br2 ]
+
+
+       ( a ''') GReaction  GReaction
+                               0
+                                         RT ln[СO2 ]
+
+
+3.2.   Equation (3) may be used only in case (a''). Other two reactions are not elementary ones.
+
+
+4.
+
+                            robs r1  r1      r          r
+                                          1  1  0.5; 1  0.5
+                             r1     r1          r1        r1
+                             r1 k 1 [C]    k    2            k
+                                            1         0.5; 1  0.125 M
+                              r1   k1 [A][B] k1 0.5  1        k1
+                            k1
+                                  K  8 M 1
+                            k 1
+
+5.
+
+
+
+                 robs                                       robs
+                               ΔG=const
+                                                                           r-1=const
+                                                                                       (b)
+                                              (a)
+
+
+
+
+                                                                        r1= r -1
+                                                      r1
+                                                                                       r1
+                                              robs
+                        r1=const
+                                                      (c)
+
+
+
+
+                                                           ΔG
+
+
+
+
+                                                                10

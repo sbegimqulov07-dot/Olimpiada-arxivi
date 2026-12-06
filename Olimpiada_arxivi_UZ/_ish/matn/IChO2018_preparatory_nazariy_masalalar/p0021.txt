@@ -1,0 +1,52 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+7.4   Now, let us consider the electrochemical system of two reactions that can occur in a
+      cooled experimental cell, where one of them is pH-dependent and the other is not:
+
+                         𝐃ox + e− → 𝐃red             𝐸𝐃 = +0.55 V
+                         𝐄ox + e− + H+ → 𝐄red        𝐸𝐄 = +0.95 V
+
+      a)   Calculate the change in potential (in millivolts) as a function of pH for the pH-
+           dependent reaction. The given potentials correspond to pH = 0 and T = 262 K. The
+           only parameter that can be changed during the experiment is the pH value of
+           electrolyte.
+      b)   Draw a straight line plot of the dependence of the reduction potentials (for both D and
+           E) on pH in the range from 0 to 13.
+      c)   Find the value of pH at which the equilibrium constant for the oxidation of substance
+           E is K = 2.56 × 105.
+      d)   Show on the drawn plot the region of pH where D will oxidize E.
+7.5   Calculate the time needed to electrolytically cover a 5 × 10 × 0.5 mm metallic plate fully
+      immersed into 10 cm3 of the solution of a gold precursor with c(Au3+) = 5 mmol dm−3 with
+      5 mg of a gold protective film. Consider that only gold (MAu = 197 g mol−1) is being
+      deposited on the surface of the metallic plate, no side reactions occur, the surface area of
+      the contacts with the electrode is negligible, and there is a constant current of 25 mA
+      during the process.
+Once the substrate for testing electrode is covered with a highly conducting and relatively
+non-reacting coating (e.g. gold), a photocatalyst can be added. Thanks to their chemical stability
+in aqueous environment, metal oxide-based semiconductors are suitable materials for
+photo-electrochemical applications. Recently, titanium dioxide has emerged as an excellent
+photocatalyst. It is an n-type semiconductor and can be used as a material for photoanodes.
+The whole complex mechanism of photoreactions occurring on irradiated n-type semiconductors
+can be simplified as follows. A photon with sufficient energy (wavelength) strikes the surface of
+a semiconductor and an electron from the highest occupied molecular orbital (HOMO) is excited
+to the lowest unoccupied molecular orbital (LUMO), leaving a positively charged hole (h +)
+behind. When applying an external electric field, the excited electrons are driven through the
+system to the counter-electrode where they participate in reduction reactions while
+photogenerated holes participate in oxidation reactions. The observed flow of electrons is called
+net photocurrent.
+Let us call Eg the difference between the energy levels of HOMO and LUMO. It denotes the
+minimum excitation energy (maximum wavelength) of irradiation. To choose the optimal
+photocatalyst for a redox reaction, two main presumptions exist: 1) the Eg of a semiconductor
+has to be “accurately” wider than the potential of a redox reaction; 2) the energy level of HOMO
+has to be below the energy level of the oxidation half-reaction while the energy level of LUMO
+has to be above the energy level of the reduction half-reaction.
+7.6   In the following picture you can see a schematic view of an energy diagram comparing
+      four materials (F–I) by positions of their HOMOs and LUMOs towards the investigated
+      redox reaction.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        20

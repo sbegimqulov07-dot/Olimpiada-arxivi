@@ -1,0 +1,40 @@
+Problem 20. Semiconductors
+
+1.
+
+
+
+
+               Conduction
+ Energy
+
+
+
+
+                 band
+                 Valence
+                  band
+
+
+
+
+2.        As the electron configuration of Si is [Ne]3s23p2, the hole-doping of Si requires elements with a
+          smaller number of valence electrons than Si. Therefore, doping Si with B, which has the electron
+          configuration [He]2s22p1, or Ga, which has the configuration [Ar]3d104s24p1, would result in the
+          appearance of p-type properties.
+
+3-1. The following reaction proceeds under an H2 flow, resulting in the loss of oxide ions from TiO2:
+     TiO2 + x H2 → TiO2-x + x H2O
+     Accordingly, TiO2 is doped with electrons and the resulting TiO2-x exhibits n-type semiconductor
+     properties.
+
+3-2.
+          1.23 V from ΔG = –2FE
+
+3-3.
+          2 H2O + 4 h+ → O2 + 4 H+
+
+
+
+
+                                                      39

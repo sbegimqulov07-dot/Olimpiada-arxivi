@@ -1,0 +1,28 @@
+15. Suggest a structure for the polymer that is finally obtained.
+16. The final product is then fractionated (a fraction of the polymer chains are separated from
+    the sample, according to their length). Associate the SEC experimental curves (1, 2, 3 or
+    4) measured at different stages of the synthesis (figure below) with the corresponding
+    molecules (PS, PS-PDMS precursor, unfractionated product, or fractionated product).
+
+
+
+
+Problem 15. Radical polymerization
+     Radical polymerization is a method of choice for polymer synthesis. Easy to implement and
+compatible with a wide range of functional monomers, this process can be carried out under various
+experimental conditions, including in the presence of water. Typically, radical polymerization is
+composed of three steps: (i) initiation, (ii) propagation and (iii) termination. The initiation step consists
+of the thermal decomposition of an organic compound according to a radical mechanism (first step of
+the kinetic scheme below). This leads to a radical species that further initiates radical polymerization.
+                                                  𝐀𝟐 → 2𝐀∙
+                                                     𝑘d
+                                              𝐀 + 𝐌 → 𝐀𝐌 ∙
+                                                ∙
+
+                                          𝐀𝐌𝒏 ∙ + 𝐌 → 𝐀𝐌𝒏+𝟏 ∙
+                                                      𝑘p
+
+
+
+
+51st IChO – Preparatory problems                                                                          43

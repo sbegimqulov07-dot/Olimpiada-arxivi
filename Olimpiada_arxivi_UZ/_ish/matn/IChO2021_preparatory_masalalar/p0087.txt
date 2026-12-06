@@ -1,0 +1,57 @@
+3.   Draw the structures of 14 and 15 in the following scheme and clearly identify the stereochemistry
+     where necessary.
+
+                                        Ts
+                                        N                                                        K2CO3
+                            O                         MeCO2H                      14             MeOH                   15
+                  NH2 +                                                     (C26H26N2O4S)                         (C27H30N2O5S)
+              N
+              H                                  Me
+                                O        O                    O                                                 contains a
+                                                                                                                tetrahydrofuran ring
+                                        13 ( Ts =             S              Me )
+                                                              O
+
+Compound 15 described above is a precursor for the naturally occurring Aspidophylline A, and 13 can
+be synthesized from 16 as shown below.
+
+                                             O        O           O                                                             Ph
+                                    Ph
+          Ph       O                                                          17                Cu2O, H2O
+                                N                                                                                      O   N
+                                                                         (C23H19NO5)                               O
+                                    O
+                       16
+                                                                                                   Br
+              HC(OMe)3                                                                    NHTs
+              cat. TsOH                                                        MeO                     I   Me
+              MeOH                           18                               MeO                   Cs2CO3
+                                        (C16H19NO3)
+
+                                                                                    MeO     O
+                                                                              Ts
+                                         Pd-catalyst               MeO        N                                   indium
+                19                       base                     MeO                      FeCl3•6H2O             NH4Cl
+           (C21H28INO6S)
+                                                                                     Me
+                                                                      MeO     O
+                    Ts                                                                                             Ts
+                                    LiN(SiMe3)2;
+                    N                                                                                              N
+          O                         then                  I                                             O
+                                                                           21
+                                                                      (C22H27NO5S)                          *
+                            Me                                                                                             Me
+          MeO       O                                                                                       O      O
+                   20                                                                                             13
+
+4.   Draw the structures of 17 and 18 and clearly identify the relative stereochemistry where necessary.
+
+5.   Draw the structure of 19 and clearly identify the stereochemistry where necessary.
+
+6.   In the conversion of 20 to 21, the reaction occurs selectively at the sterically less hindered side,
+     and the stereochemistry with asterisk (*) of 13 is set in this step. Draw the structure of 21 and
+     clearly identify the stereochemistry where necessary.
+
+
+                                                                        84

@@ -1,0 +1,48 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Solutions of Theoretical Problems
+Problem 1
+a)     R: Sn4+ + 2e– → Sn2+ +0.15
+       L: Sn2+ + 2e– → Sn             –0.14
+                               E° =   +0.29 V
+       ln K = –∆rG°/RT = nFE°/RT = 2 × F × 0.29/(R × 298) = 22.59
+            [be (Sn 2+ )] 2
+       K=             4+
+                                 = exp(22.59) = 6.4 × 109.
+             be (Sn        )
+              K=       6.4 × 109
+
+
+b) R: Hg2Cl2 + 2e– → 2Hg + 2Cl– +0.27
+       L: Hg22+ + 2e– → 2Hg +0.79
+                                       E° =     –0.52 V
+       ln K = –∆rG°/RT = nFE°/RT = 2 × F × (–0.52)/(R × 298) = –40.50.
+       K = be(Hg22+) [be(Cl–)]2 = exp(–40.50) = 2.58 × 10–18
+       let x = be(Hg22+), then be(Cl–) = 2x. Therefore, K = x(2x)2 = 4x3
+       Solving this equation for x gives x = (K/4)1/3 = 8.6 × 10–7
+       S = x = 8.6 × 10–7 mol·kg–1.
+              S=       8.6 × 10–7 mol·kg–1
+
+
+c) E° = –∆rG°/nF = –(–237.1 × 1000)/(2F) = 1.23 V.
+              E° =     1.23 V
+
+
+Problem 2
+                                                                         3
+a) Since the flight energy is zero at 0 K and it increases by              R per unit temperature
+                                                                         2
+                                                3
+     (per mol), the energy should be              RT (per mol) at temperature T.
+                                                2
+                                                                  1       3
+     Thus, the total kinetic energy of one mole of gas is           Mv 2 = RT .
+                                                                  2       2
+
+
+
+
+Preparatory Problems                                                                                1
+Solutions

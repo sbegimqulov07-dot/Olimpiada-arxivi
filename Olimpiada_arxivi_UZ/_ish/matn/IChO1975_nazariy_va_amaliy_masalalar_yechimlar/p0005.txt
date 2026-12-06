@@ -1,0 +1,55 @@
+                            THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Veszprém 1975, Hungary
+
+
+
+
+PROBLEM 3
+          A sample of 1500 mg of an alloy that contains silver, copper, and chromium is
+                                                +     2+          3+
+dissolved and the solution containing Ag , Cu , and Cr                 ions, is diluted to exactly 500
+     3
+cm . One tenth of the volume of that solution is taken for further procedure:
+          After elimination of silver and copper, chromium is oxidised in it according to the
+following unbalanced equation:
+          OH- + Cr 3+ + H2O2 → CrO2-
+                                  4 + H2O
+
+                     3
+Then 25.00 cm of a 0.100 molar Fe(II) salt solution are added. The following reaction
+(written in an unbalanced form) is taking place:
+          H + + Fe 2+ + CrO 24− → Fe 3 + + Cr 3 + + H2 O
+According to the unbalanced equation:
+          H + + Fe 2+ + MnO −4 → Fe 3 + + Mn 2+ + H2 O
+                           3
+a volume of 17.20 cm of a 0.020-molar KMnO4 solution is required for an oxidation of the
+Fe(II) salt which remains unoxidized in the solution.
+                                                           3
+          In another experiment, a volume of 200 cm of the initial solution is electrolysed. Due
+to secondary reactions, the efficiency of the electrolysis is 90 % for metals under
+consideration. All three metals are quantitatively deposited in 14.50 minutes by passing a
+current of 2 A through the solution.
+
+
+Problem:
+1. Balance the three chemical equations and calculate the composition of the alloy in %
+         by mass.
+
+         Relative atomic masses: Ar(Cu) = 63.55;           Ar(Ag) = 107.87;     Ar(Cr) = 52.00
+
+
+
+
+SOLUTION
+1.        Equations:
+          10 OH- + 2 Cr 3+ + 3 H2O2 → 2 CrO2-
+                                           4 + 8 H2O
+
+          8 H+ + 3 Fe2+ + CrO2-
+                             4  → 3 Fe3+ + Cr 3+ + 4 H2O
+
+          8 H+ + 5 Fe2+ + MnO-4 → 5 Fe3+ + Mn2+ + 4 H2O
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                        83
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

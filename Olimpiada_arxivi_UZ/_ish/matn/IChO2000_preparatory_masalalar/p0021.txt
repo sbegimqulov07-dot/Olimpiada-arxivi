@@ -1,0 +1,42 @@
+                                 32nd International Chemistry Olympiad  Preparatory Problems
+
+
+d.    Assume that only the complex ion Cd(CN)42 is formed and calculate the
+      percentage deviation of the solubility from the solubility found in c.
+
+
+
+
+                             [Cd(CN)n2 n ]
+The formation constant, bn=             _
+                            [Cd2+][CN ]n
+The solubility product constant of Cd(OH)2(s) is: Ksp = 5.9 ´ 1015 M3.
+
+
+Problem 10 Age of Greenland Rock
+Some of the worlds oldest rock formations are found in the Isua region of Greenland.
+Their age was determined from their content of radioactive and stable isotopes in
+specific mineral grains.
+The radioactive uranium isotope 238U decays with a halflife of 4.468 Ga to the stable
+  Pb isotope through a series of much less stable isotopes. In contrast to 206Pb, the 204Pb
+206
+
+
+isotope is not a product of radioactive decay and, therefore, n(204Pb) can be taken as
+constant with time in a given piece of mineral. At the time (t = 0) when a mineral
+crystallized these isotopes may have been incorporated as pollutants. The initial
+amounts of the isotopes (n0(238U), n0(206Pb) and n(204Pb)) of such incorporation may
+differ for different pieces of mineral. However, the initial ratio of isotopes of the same
+element, e.g. the n0(206Pb)/n(204Pb) ratio, would be expected to be the same for all pieces
+of mineral crystallized as part of the same rock formation.
+a.     Write the relationship expressing nt(206Pb) as a function of nt(238U), n0(206Pb), k and
+       t, with t representing the time elapsed after a given mineral specimen crystallized
+       and k being the radioactive decay constant of 238U.
+Different pieces of mineral contain different initial amounts of the pollutant isotopes
+238
+    U and 206Pb. Therefore, the age of a given piece of mineral cannot be deduced from
+measurements of nt(238U) and nt(206Pb), alone. However, n(204Pb) is proportional to the
+initial amount of lead in a given piece of mineral, and thus also proportional to n0(206Pb).
+
+
+Copenhagen, Denmark, July 2000                                                               7

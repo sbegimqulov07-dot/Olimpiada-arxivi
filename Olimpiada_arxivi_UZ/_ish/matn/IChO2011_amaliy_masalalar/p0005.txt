@@ -1,0 +1,43 @@
+Name:                                                                    Code:
+Risk and Safety Phrases
+R5    Heating may cause an explosion.
+R8    Contact with combustible material may cause fire.
+R10   Flammable.
+R11   Highly flammable.
+R20   Harmful by inhalation.
+R21   Harmful in contact with skin.
+R22   Harmful if swallowed.
+R23   Toxic by inhalation.
+R24   Toxic in contact with skin.
+R26   Very toxic by inhalation.
+R34   Causes burns.
+R35   Causes severe burns.
+R36   Irritating to eyes.
+R37   Irritating to respiratory system.
+R38   Irritating to skin.
+R40   Limited evidence of a carcinogenic effect.
+R48   Danger of serious damage to health by prolonged exposure.
+R50   Very toxic to aquatic organisms.
+R53   May cause long-term adverse effects in the aquatic environment.
+R66   Repeated exposure may cause skin dryness or cracking.
+R67   Vapours may cause drowsiness and dizziness.
+
+S3    Keep in a cool place.
+S9    Keep container in a well-ventilated place.
+S15   Keep away from heat.
+S16   Keep away from sources of ignition.
+S23   Do not breathe vapour.
+S26   In case of contact with eyes, rinse immediately with plenty of water and seek medical advice.
+S29   Do not empty into drains.
+S33   Take precautionary measures against static discharges.
+S36   Wear suitable protective clothing.
+S37   Wear suitable gloves.
+S39   Wear eye / face protection.
+S45   In case of accident or if you feel unwell, seek medical advice immediately (show the label
+      whenever possible.)
+S61   Avoid release to the environment. Refer to special instructions / safety data sheets
+
+
+
+
+43rd IChO Pratical Tasks, Official English version                                                    v

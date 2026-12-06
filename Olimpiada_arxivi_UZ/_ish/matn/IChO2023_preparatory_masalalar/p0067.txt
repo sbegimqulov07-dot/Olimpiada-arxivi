@@ -1,0 +1,40 @@
+                                                                      Q18-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                        English (Official)
+
+Magnets Going Nano
+Magnetic nanoparticles, so-called “nanomagnets”, are unique materials. During their production by
+pyrolysis in a reductive flame, graphite-like carbon can be deposited on the magnetic core giving a
+core/shell architecture. The carbon coating allows for the covalent immobilization of catalysts or drugs.
+As such, functionalized nanomagnets prove useful in a range of applications due to their ease of sepa-
+ration.
+Reductive flame spray pyrolysis of iron and iron carbide uses Fe(2-EHA)3 (2-EHA = 2-ethylhexanoate) as a
+suitable precursor. The precursor solution is dispersed by oxygen from a nozzle and the spray is ignited
+by a secondary flame of stoichiometrically premixed methane and oxygen. To control the reducing con-
+ditions, the combustion takes place in a nitrogen atmosphere. Figure 1 shows a scheme of the process.
+
+
+
+
+     Figure 1: Left: Scheme of reducing flame spray pyrolysis. a: N2 . b: CH4 + O2 . c: 2.7 g/min
+     Fe(2-EHA)3 + 1.8 g/min THF + O2 . Right: Schematic structure of monomeric Fe(2-EHA)3 where
+     Bu = butyl = C4 H9 and Et = ethyl = C2 H5 .
+
+
+    18.1    Write a balanced reaction equation for the following combustion reactions.
+               • Fe(2-ethylhexanoate)3 to CO2 , H2 O, and Fe(0)
+               • tetrahydrofuran (C4 H8 O) to CO2 and H2 O
+
+
+    18.2    Calculate how much O2 (in L/min, at 𝑇 = 298K and 𝑝 = 100000Pa) is required to run
+            these two reactions stoichiometrically. If you could not solve task 1, assume that the
+            combustions of Fe(2-EHA)3 and of THF require 30 and 6 equivalences of O2 , respectively.
+
+
+In reality, the process is run with a substoichiometric amount of O2 to achieve reducing conditions. The
+following reaction shall completely summarize the overall combustion process:
+
+                       C4 H8 OFe0.07 + 3.87 O2 → 𝑎 CO2 + 𝑏 CO + 𝑐 H2 O + 𝑑 FeC0.24

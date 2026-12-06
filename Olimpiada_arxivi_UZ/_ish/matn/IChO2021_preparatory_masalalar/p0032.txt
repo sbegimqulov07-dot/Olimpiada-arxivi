@@ -1,0 +1,63 @@
+                                                                                           /
+                                            𝐸(𝑥, 𝑦) = 5.0”1 − 𝑒 ./.((H.4.() • + 20.0(𝑦 − 2.0)/
+
+
+
+
+                                                Figure 2. Energy surface in two dimensions
+
+0           5.                                                                  4 the horizontal axis and the y axis
+                  Sketch the contour map of this energy surface with the x axis as
+                  as the vertical axis.
+                  5
+
+                  4
+
+                  3
+              y
+                  2
+
+                  1
+
+                  0
+                      0   1    2        3          4            5
+                                    x
+
+
+            The molecular geometry of a triatomic molecule can be determined by specifying three parameters
+            that characterize the structure, such as both internuclear distances and the bond angle. A contour map
+            of the potential energy surface of a typical triatomic molecular reaction A+BC → AB+C is shown in
+            Figure 3.
+ometry of a triatomic molecule                          5.0
+                                                                        5.0
+d by specifying three parameters                        4.0
+
+the structure, such as the inter-                                       4.0
+                                                        3.0
+                                              R (A-B)
+
+
+
+
+                                                                        3.0
+                                                              R (A-B)
+
+
+
+
+and the bond angle. A contour                           2.0
+tial energy surface of a typical                                        2.0
+                                                        1.0
+ar reaction is shown in the fig-                                        1.0
+                                                         0              1.0   2.0 3.0 4.0 5.0
+                                                                          0      R (B-C)
+                                                                                 1.0 2.0 3.0 4.0   5.0
+                                                                                         R (B-C)
+B+ C                                                                      Figure 3
+                                        Figure 3. Contour map of the reaction A+BC → AB+C
+
+
+with a diatomic molecule BC, producing a new diatomic molecule
+                                                       29      AB and a
+suming that the three atoms are always on the same line, two degrees of freedom
+ letely determine the arrangement of the three atoms in the reaction process.

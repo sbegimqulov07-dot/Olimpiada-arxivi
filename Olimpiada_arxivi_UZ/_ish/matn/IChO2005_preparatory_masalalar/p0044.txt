@@ -1,0 +1,57 @@
+                log Kf
+                                                                    O               O
+                  6.0                                                   O       O       O
+                                                  III           O
+                                                                        O
+                  5.0                                               O           O       O
+                                                                            G               H
+                                                                                    O
+                  4.0
+                                             II
+                                                                    O   O
+                  3.0
+
+                                                                    O   O
+                  2.0                I
+                                                                            I
+
+                  1.0
+                            Na           K             Cs   Cation Radius
+
+                Figure 1. Complexation of Crown Ethers with Cations in Methanol
+
+
+
+
+Problem 19: Enzyme Catalysis
+
+In biological systems, oxidases catalyze the following reaction
+                   +        -
+       O2   + 4H         + 4e    → 2H2O
+
+The reaction is the key to respiration in living systems. The electrons come from Cytchrome c,
+which contains an iron center.           The half reaction is
+                                                   -
+       FeIIcyt c → FeIIIcyt c + e
+                                                                                                -1
+The extinction coefficients of FeIIcyt c and FeIIIcyt c at 550 nm are 27.7 and 9.2 mM cm ;
+respectively.
+
+
+The absorbance of cyt c at 550 nm was observed to decrease at a rate of 0.1 A/sec in a 5 mL
+                                -9
+solution containing 2.7 x 10 M oxidase, and sufficient cyt c and oxygen.
+
+
+19-1     How many moles of cyt c were oxidized each second?
+
+
+19-2     How many moles of oxygen were consumed each second?
+
+
+19-3     What is the turnover number for oxidase? (Turnover number: the number of product
+         produced by one catalyst per second)
+
+
+
+                                                               32

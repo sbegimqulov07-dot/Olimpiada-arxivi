@@ -1,0 +1,49 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 3. HIV protease
+3.1   Lopinavir binds most strongly, as illustrated by its smallest dissociation constant KD.
+3.2   Apply ΔG° = −RT lnKD, and consider that the dissociation and the binding are opposite
+      reactions. Thus, ΔG°(bind.) = −ΔG°(dissoc.) = RT lnKD, or in a slightly different way,
+      ΔG°(bind.) = −RT lnKA = −RT ln[1 / KD] = RT lnKD. See below for the numerical results.
+3.3   Consider ΔG° = ΔH° − TΔS°. Thus, perform a linear regression of the temperature
+      dependence of ΔG°. This can be done in at least two simplified ways: (i) Plot the
+      dependence and draw a straight line connecting the four data points in the best way visually.
+      Then, read off the slope and intercept of the straight line, which correspond to −ΔS° and
+      ΔH°, respectively. (ii) Alternatively, choose two data points and set up and solve a set of
+      two equations for two unknowns, which are ΔS° and ΔH°. The most accurate result should
+      be obtained if the points for the lowest and highest temperatures are used. See below for
+      the numerical results.
+
+          Temperature              Amprenavir                 Indinavir               Lopinavir
+         °C           K           KD         ΔG°         KD           ΔG°            KD       ΔG°
+                                  nM       kJ mol−1      nM          kJ mol−1        nM     kJ mol−1
+          5        278.15        1.39       −47.2       3.99          −44.7     0.145        −52.4
+         15        288.15        1.18       −49.3       2.28          −47.7     0.113        −54.9
+         25        298.15        0.725      −52.2       1.68          −50.1     0.101        −57.1
+         35        308.15        0.759      −53.8       1.60          −51.9     0.0842       −59.4
+         ΔS°      kJ K−1 mol−1              0.228                     0.239                  0.233
+         ΔH°      kJ mol  −1
+                                            16.3                      21.5                    12.4
+      coeff. of determin.                   0.990                     0.989                  0.999
+
+
+
+
+          Temperature               Nelfinavir                Ritonavir               Saquinavir
+         °C           K           KD         ΔG°         KD           ΔG°            KD       ΔG°
+                                  nM       kJ mol−1      nM          kJ mol−1        nM     kJ mol−1
+          5        278.15        6.83       −43.5       2.57          −45.7     0.391        −50.1
+         15        288.15        5.99       −45.4       1.24          −49.1     0.320        −52.4
+         25        298.15        3.67       −48.1       0.831         −51.8     0.297        −54.4
+         35        308.15        2.83       −50.4       0.720         −53.9     0.245        −56.7
+         ΔS°      kJ K−1 mol−1              0.236                     0.273                  0.218
+         ΔH°      kJ mol−1                  22.4                      29.8                    10.5
+      coeff. of determin.                   0.995                     0.989                  0.999
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu           6

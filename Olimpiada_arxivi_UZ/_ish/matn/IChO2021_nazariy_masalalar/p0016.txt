@@ -1,0 +1,45 @@
+                                                                                                 Q2-4
+IChO
+
+
+
+                                                                                                     English (Official)
+
+
+In general, the molar ratio of the doubly substituted isotopologue, which contains two heavy isotope
+atoms in one molecule, increases with decreasing temperature. Let us consider the molar ratio of CO2
+molecules with molecular weights of 44 and 47, which are described as CO2 [44] and CO2 [47] below. The
+quantity Δ47 is defined as:
+
+
+
+
+            [CO2 [47]]                          [CO2 [47]]
+𝑅47 refers to          in the sample and 𝑅47
+                                          ∗
+                                             to            at 𝑇 → +∞. The natural abundances of carbon
+            [CO2 [44]]                          [CO2 [44]]
+and oxygen atoms are shown below; ignore isotopes that are not shown here.
+
+
+                                                               12                  13
+                                                                    C                   C
+                                  natural abundance          0.988888            0.011112
+
+
+
+                                                    16                  17                  18
+                                                         O                   O                   O
+                           natural abundance     0.997621        0.0003790              0.0020000
+
+
+The temperature dependence of Δ47 is determined as follows, where 𝑇 is given as the absolute temper-
+ature in units of K:
+
+
+
+
+    A.4         The 𝑅47 of fossil plankton obtained from the Antarctic seabed was 4.50865×10–5 .             9pt
+                Estimate the temperature using this 𝑅47 . This temperature is interpreted as the
+                air temperature during the era in which the plankton lived. Consider only the
+                most common isotopologue of CO2 [47] for the calculation.

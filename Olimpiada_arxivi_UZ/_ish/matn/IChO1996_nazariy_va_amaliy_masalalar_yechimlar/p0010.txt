@@ -1,0 +1,54 @@
+                                    TH
+                           THE 28        INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+ PROBLEM 3
+          In 1908 Rutherford together with H.Geiger measured the rate of emission of α-
+particles (x) by radium (in the nature this element is represented by a single nuclide 226
+                                                                                        88 Ra )
+
+
+and found that 1.00 g of radium emits x = 3.42×10                α - particles per second.
+                                                            10
+
+
+          In 1911 Rutherford and American physical chemist B.Boltwood measured the rate of
+formation of helium from radium. This experiment permits to obtain the most accurate
+value of Avogadro’s number available at that time, given that the value of molar volume of
+ideal gas was well established. To achieve this goal a sample of radium salt purified from
+decay products and containing m = 192 mg of Ra was put into a device and the volume of
+the evolved helium was measured. After 83 days (t = 83.0 days) of the experiment 6.58
+      3                                             3                o
+mm        of He was collected (VHe = 6.58 mm corrected to 0 C and 1 atm).
+          To understand the results of this experiment we shall need the kinetic scheme of
+radioactive decay of Ra which is given below (half-lives are over the arrows, the type of
+decay is below the arrows).
+
+          >1500 years
+  Ra                  Rn 3.83 days RaA 3.05 min RaB 26.8 min RaC 19.7 min
+              α               α            α           β            β
+                  1.63×10-4s                    5 days Po 138 days Pb (stable)
+             RaC'     α      RaD 27.1 yearsRaE
+                                     β            β           α
+
+(RaA -RaE are intermediate products of radon decay).
+3.1 Write the first six radioactive decays using a modern notation showing atomic and
+          mass numbers of all nuclei involved.
+
+
+          As a rough first approximation half-lives of all radium decay products, except those of
+RaD and Po, may be assumed to be negligible compared to the time of measurement t.
+Using this approximation perform the following calculations.
+
+3.2 a)         How many helium atoms were formed from each decayed radium atom after 83
+                      days?
+          b)   How many helium atoms were formed in total during the experiment?
+3.3       Calculate an approximate value of Avogadro’s number from the above data.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,               601
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

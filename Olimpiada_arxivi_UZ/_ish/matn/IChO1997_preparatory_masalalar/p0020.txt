@@ -1,0 +1,50 @@
+ELECTRODE EQUILIBRIA
+294 electromotive force (definition)                                         1
+295 first kind electrodes                                                    1
+296 standard electrode potential                                             1
+297 Nernst equation                                                          2
+298 second kind electrodes                                                   2
+299 relation between ∆G and electromotive force                              3
+KINETICS OF HOMOGENEOUS REACTION
+300 factors influencing reaction rate                                        1
+301 rate equation                                                            1
+302 rate constant                                                            1
+303 order of reaction                                                        2
+304 1st order reactions: time dependence of concentration                    2
+305 - half life                                                              2
+306 - relation between half-life and rate constant                           2
+307   rate-determining step                                                  2
+308 molecularity                                                             2
+309 Arrhenius equation, activation energy (definition)                       2
+310 calculation of rate constant for first order reaction                    2
+311 calculation of rate constant for second, third order reaction            3
+312 calculation of activation energy from experimental data                  3
+313 basic concepts of collision theory                                       3
+314 basic concepts of transition state theory                                3
+315 opposing, parallel and consecutive reactions                             3
+     THERMODYNAMICS
+316 system and its surroundings                                              2
+317 energy, heat and work                                                    2
+318 relation between enthalpy and energy                                     2
+319 heat capacity - definition                                               2
+320 difference between Cp and Cv                                             3
+321 Hess law                                                                 2
+322 Born-Haber cycle for ionic compounds                                     3
+323 lattice energies - approximate calculation (e.g. Kapustinski equation)   3
+324 use of standard formation enthalpies                                     2
+325 heats of solution and solvation                                          2
+326 bond energies - definition and uses                                      2
+SECOND LAW
+327 entropy - definition (q/T)                                               2
+328 entropy and disorder                                                     2
+329 relation S=k ln W                                                        3
+330 relation ∆G = ∆H - T ∆S                                                  2
+331 ∆G and directionality of changes                                         2
+     PHASE SYSTEMS
+332 ideal gas law                                                            1
+333 van der Waals gas law                                                    3
+334 definition of partial pressure                                           1
+335 temperature dependence of the vapour pressure of liquid                  2
+336 Clausius-Clapeyron equation                                              3
+337 reading phase diagram: triple point                                      3
+338 - critical temperature                                                   3

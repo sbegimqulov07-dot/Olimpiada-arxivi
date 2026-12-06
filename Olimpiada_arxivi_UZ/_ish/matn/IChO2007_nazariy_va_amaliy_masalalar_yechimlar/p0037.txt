@@ -1,0 +1,59 @@
+7.2.1 Reaction equation for reductive ozonolysis
+                                                                               O-
+             O   O    O-                                            H              H C   CH3
+               P   P     + O3 + H3C S CH3                   +               O P O+ 3 S
+             O -                                                        O
+                     -O                                O        O         P     O-     O
+               O   O                                                         -
+                                                                         O  O
+5 marks maximum
+4.5 marks for correct products (1.5 marks each), incorrect structures not penalized
+0.5 mark for correct equation coefficients
+
+7.2.2 DAP molecule contains only one carbon atom which can be involved in the formation of С–С
+bond during Y biosynthesis. Irrespective of the way this molecule is incorporated in Y, ozonolysis
+of this fragment will lead to dimethyl ketone (acetone). (See DAP ozonolysis reaction in 7.2.1).
+Thus, acetone can be unambiguously attributed to Y1, since it contains 3 carbon atoms (Y2 and Y3
+contain 5 and 4 carbon atoms, respectively). Taking into account the ratio between ozonolysis
+products, we have:
+                       nY(C)= 2*nY1(C)+4* nY2(C)+ nY3(C)= 2*3 + 4*5 + 4 = 30
+Y is an acyclic molecule, thus DAP residues can be found only at its ends. Y has only two ends,
+since IPP contains only two elongation sites (at least three such sites are needed to get a branched
+molecule). Since reductive ozonolysis of one Y molecule produces two acetone molecules, Y
+contains 30 carbon atoms.
+
+To determine the number of hydrogen atoms double bonds in Y should be counted. Formation of
+each double bond reduces by 2 the number of hydrogen atoms in the coupling product as compared
+to the sum of atoms of starting substances. The ratio of Y to the sum of its ozonolysis products is
+1:7 (2+4+1), which corresponds to 6 double bonds in Y. Then, by using the general formula for
+alkanes we have:
+                               n(H)= 2*nY(C)+2–2*nc=c=30*2 + 2 - 6*2 = 50
+Y (squalene) formula – С30Н50.
+                                           Work:
+Number of carbon atoms 30
+                                            nY(C)= 2*nY1(C)+4*nY2(C)+ nY3(C)= 2*3 + 4*5 + 4 = 30
+                                           Work:
+Number of hydrogen atoms 50
+                                           n(H)= 2*nY(C)+2–2*nc=c=30*2 + 2 - 6*2 = 50
+Gross formula of Y С30Н50
+12 marks maximum
+8 marks for correct justification of molecular formula
+4 marks for correct molecular formula
+
+7.2.3 IPP and DAP are structural isomers containing 5 carbon atoms each. Since all carbon atoms of
+these substances are found in Y, one can calculate the total quantity of IPP and DAP molecules
+needed to synthesize Y:
+                                  n(IPP&DAP)= nY(C)/5=30/5=6
+The number of DAP molecules was determined earlier and is equal to 2. Then, 4 molecules of IPP
+are needed.
+
+n(IPP&DAP)= nY(C)/5=30/5=6
+
+Number of DAP molecules 2                         Number of IPP molecules 4
+7 marks maximum
+3.5 marks for calculation of the total number of DAP and IPP molecules
+    3.5 marks for correct individual numbers of DAP and IPP molecules
+
+
+
+                                                                                                 37

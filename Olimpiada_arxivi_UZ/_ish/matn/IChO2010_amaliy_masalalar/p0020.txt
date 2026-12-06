@@ -1,0 +1,45 @@
+         42nd International Chemistry Olympiad
+                Tokyo, July 19-28, 2010
+
+
+
+
+Task 3
+Polymers in Analysis
+       Polymers can be used in various analyses.            In this task, you are first required to
+analyze a polysaccharide using a polymer-polymer interaction, which will then be utilized to
+identify polymers in the second part.
+
+
+3.1 Analysis of Polysaccharide by Colloid Titration
+       You are provided with a solution of a polysaccharide containing sulfonate (-SO3-) and
+carboxylate (-COO-) groups.        You are asked to determine the concentrations of these two
+groups by colloid titration under the basic and acidic conditions based on the differences in
+the protonation behavior of these acid groups. A back-titration technique is utilized.
+       When these acid groups are ionized, the polysaccharide becomes a polyanion.
+Upon addition of polycation, poly(diallyldimethylammonium) (provided as its chloride salt,
+PDAC), it forms a polyion complex. PDAC solution is standardized using the standard
+solution of potassium poly(vinyl sulfate) (PVSK). At the endpoint of colloid titration, the
+number of anionic groups becomes equal to that of cationic groups.
+
+
+Procedures
+(1) Take precisely 20 mL of the PDAC solution using a volumetric pipette into a 100-mL
+      conical beaker.   Add 2 drops of toluidine blue (TB) into the conical beaker. Titrate the
+      resulting blue solution with the 0.0025 mol L-1 PVSK (monomer unit concentration)
+      standard solution.    At the endpoint, the color turns purple.        Note that the solution
+      becomes gradually turbid as the endpoint approaches.           The endpoint is determined
+      when the color remains purple for 15-20 seconds.         Repeat if necessary.
+
+
+1a)     Report the PVSK solution volume (in mL) consumed in the standardization of PDAC.
+        Record your reading to 0.05 mL.
+
+
+(2) Take precisely 5 mL of the polysaccharide solution and 20 mL of the PDAC solution
+      using volumetric pipettes into another conical beaker.      Add 0.4 mL of 0.5 mol L-1 NaOH
+      and 2 drops of TB to the solution.         Titrate the resulting blue solution with the PVSK
+      standard solution in a similar manner.         Repeat if necessary.     (The appearance of
+
+
+Practical Problems                                                                          19 / 22

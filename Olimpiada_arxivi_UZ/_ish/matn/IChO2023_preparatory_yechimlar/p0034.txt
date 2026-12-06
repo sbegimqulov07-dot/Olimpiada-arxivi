@@ -1,0 +1,50 @@
+                           Solution – From Curves to Straight Lines
+A. Ideal gas law
+
+12.1
+                                                                        1                           1
+Ideal gas law: PV = nRT . Thus, the linear graph would be P = nRT         with coordinates P vs. .
+                                                                        V                          V
+As the other solution, the logarithmic form is also a linear function: ln P = ln(nRT ) − ln V with the
+coordinates ln P vs. lnV .
+12.2
+                                       1
+For the linear equation, P = nRT        the slope is tg = nRT . For abscissa and ordinate, we have
+                                      V
+the interception at (0;0). If T rises, tgα also increases, so the graph keeps the same interception at
+(0;0) while rotating counterclockwise.
+For the logarithmic function, ln P = ln(nRT ) − ln V the slope is tg = −1 . The x- and y-intercepts are
+both ln(nRT ) . At higher temperatures, the slope remains unchanged, while the graph lifts up due
+to higher values of intercepts.
+12.3
+At high pressure, the molecules are close enough to each other, thus, a model of an ideal gas (i.e.,
+non-interacting molecules) is not applicable. And real gas equation cannot be linearized.
+
+                                              a 
+                                          P + 2  (Vm − b) = RT
+                                             Vm 
+
+B. Equilibrium constant
+
+12.4
+
+                                    H o  1  S o
+The Van’t Hoff equation: ln K = −       ·  +      . In short temperature ranges, when enthalpy
+                                     R T      R
+                                                                                            1
+and entropy changes are practically independent of temperature, the linear form is ln K = f   .
+                                                                                            T 
+12.5
+The correct answers are:
+c) Clausius–Clapeyron equation for phase equilibrium (liquid–gas):
+                                     H vap
+                                         o
+                                             1               H vap
+                                                                   o
+
+                            ln P = −        ·  + C , tg = −
+                                        R T                    R
+f) Arrhenius equation:
+                                              E 1           E
+                                ln k = ln A − a ·  , tg = − a
+                                               R T           R

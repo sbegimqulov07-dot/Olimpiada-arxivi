@@ -1,0 +1,49 @@
+IChO-2015                                                  Solutions to Preparatory Problems
+
+
+Problem 9. Simple experiments with copper(II) chloride
+
+
+1. A diluted solution of copper chloride is blue due to [Cu(H2O)6]2+ ions. Upon the concentration of
+the solution its color changes to green, as the substitution of coordinated water molecules by
+chloride-ions occurs:
+                                                    
+                                 [Cu(H2O)6]2+ +4Cl– 
+                                                     [CuCl4]2– + 6H2O.
+
+2.
+                                    2+                                   +
+                  OH 2                                     OH 2
+           H2O            OH 2                  H2O               Cl
+                  Cu                                       Cu
+           H2O            OH 2                  H2O               OH 2
+                  OH 2                                     OH 2
+
+
+                                                                         -
+                   OH 2                                    OH 2
+           H2O            Cl                    H2O               Cl
+                  Cu                                       Cu
+             Cl           OH 2                   Cl               Cl
+                   OH 2                                    OH 2
+
+See: Bernd M. Rode and Saiful M. Islam. Structure of aqueous copper chloride solutions: results
+from Monte Carlo simulations at various concentrations // J. Chem. Soc. Faraday Trans., 1992,
+88(3), 417-422.
+
+
+3.     (a) CuCl2 + Zn = Cu + ZnCl2 (red precipitate – copper),
+       (b) 2CuCl2 + 4NaI = 2CuI + I2 + 4NaCl (grey precipitate – mixture of copper iodide and
+iodine),
+       (c) no noticeable changes,
+       (d) CuCl2 + Na2S = CuS + 2NaCl (black precipitate).
+Copper is completely reduced in (a), and partly reduced in (b) and (d). Surprisingly, copper sulfide
+CuS is a mixed sulfide-disulfide of copper (+1) and copper(+2).
+
+
+4. A possible synthetic route is the reduction of copper by zinc followed by chlorination.
+       CuSO4 + Zn = ZnSO4 + Cu
+       Cu + Cl2 = CuCl2.
+
+
+                                                      15

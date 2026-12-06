@@ -1,0 +1,97 @@
+Theory-Marking Scheme
+
+
+                                                                           M4-5         English (Official)
+
+
+
+ 4.9 (5.0 pt)
+  [Li2 S6 (II)]
+                =0.492, [Li2 S6 (II)] =0.492[Li2 S6 (I)]
+   [Li2 S6 (I)]
+
+
+
+  Li2 S6 ⟶ Li+ + LiS−
+                    6
+        [Li+ ][LiS−6]             [Li+ ][LiS−
+                                            6]
+   −
+   ⊖−
+  𝐾d1 =                =                                                 (1 point)
+          [Li2 S6 ]       [Li2 S6 (I)] + [Li2 S6 (II)]
+          [Li +
+                ][LiS −
+                      6 ]     𝐾 −⊖− (I)
+   −
+   ⊖−
+  𝐾d1 =                     = d1                                         (1 point)
+        1.492[Li2 S6 (I)]       1.492
+
+  or
+             [Li+ ][LiS−
+                       6]     𝐾 −⊖− (II)
+   −
+   ⊖−
+  𝐾d1 =                      = d1
+           3.03[Li2 S6 (II)]   3.03
+  or
+   −
+   ⊖−             [Li+ ][LiS−
+                            6]                        1
+  𝐾d1 =                                 =
+           [Li2 S6 (I)] + [Li2 S6 (II)]       1             1
+                                             −
+                                             ⊖−       +    −
+                                                           ⊖−
+                                            𝐾d1 (I)       𝐾d1 (II)
+
+  Li2 S6 (I) ⟶ Li+ + LiS−
+                        6 , Δ𝐺d1 (I) = −𝑅𝑇 ln 𝐾d1 (I)
+                              −
+                              ⊖−               −
+                                               ⊖−
+                                                                         (1 point)
+                            20.68 kJ mol−1 × 1000
+   −
+   ⊖−
+  𝐾d1 (I) = exp (−                                   ) = 2.37 × 10−4     (1 point)
+                         8.314 J mol−1 K−1 × 298.15K
+  or
+
+  Li2 S6 (II) ⟶ Li+ + LiS−
+                         6 , Δ𝐺d1 (II) = −𝑅𝑇 ln 𝐾d1 (II)
+                               −
+                               ⊖−                −
+                                                 ⊖−
+
+
+                            18.92 kJ mol−1 × 1000
+   −
+   ⊖−
+  𝐾d1 (II) = exp (−                                  ) = 4.84 × 10−4
+                         8.314 J mol−1 K−1 × 298.15K
+
+
+           2.37 × 10−4
+   −
+   ⊖−
+  𝐾d1 =                = 1.59 × 10−4                                     (1 point)
+              1.492
+  or
+   −
+   ⊖−      4.84 × 10−4
+  𝐾d1 =                = 1.59 × 10−4
+               3.03
+  or
+   −
+   ⊖−                1                      1
+  𝐾d1 =                       =                           = 1.59 × 10−4
+              1         1            1             1
+             −⊖
+              −    + −⊖−                    +
+          𝐾d1   (I) 𝐾d1  (II)   2.37 × 10−4   4.84 × 10−4
+ 5 points in total
+ For each calculation, consider whether the logic for solving this question is correctly established;
+ If not, no points will be given.
+ -1 point if the answer is not correct due to miscalculation.

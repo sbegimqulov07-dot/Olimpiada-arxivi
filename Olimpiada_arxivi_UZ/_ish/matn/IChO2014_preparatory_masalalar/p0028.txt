@@ -1,0 +1,55 @@
+        46th International Chemistry Olympiad                                          Preparatory Problems
+            Hanoi, Vietnam - 2014
+and precipitation of NH4MgPO4 is assumed to be the only reaction, given that Ksp =
+2.5×10−13.
+4. Calculate the solubility (mol·L−1) of Ca3(PO4)2, given Ksp = 2.22×10−25.
+(Hint: The hydrolysis of Ca2+ is ignored).
+
+
+
+
+Problem 12. Chemical Kinetics
+
+
+Thermal decomposition of dinitrogen pentoxide (N2O5) in the gas phase has time-
+independent stoichiometry.
+                         2 N2O5 (g) → 4 NO2 (g) + O2 (g)                                    (1)
+A kinetic measurement for N2O5 at 63.3 oC is shown in Figure 1 below.
+
+                                                4.00E-03
+                                                           [N2O5]
+Time     [N2O5]/
+                                                3.50E-03
+                 −3
+ (s)    mol·dm
+                                                3.00E-03
+  0     3.80×10−3
+                         -3
+
+
+
+
+                                                2.50E-03
+                          [N 2 O 5 ]/m ol.d m
+
+
+
+
+ 50     3.24×10−3
+                                                2.00E-03
+100     2.63×10−3
+                                                1.50E-03
+150     2.13×10−3
+225     1.55×10−3                               1.00E-03
+
+350     9.20×10−4                               5.00E-04
+
+510     4.70×10−4                               0.00E+00
+                                                           0   100   200   300   400   500    600   700   800   900
+650     2.61×10−4
+                                                                                  Time/ s
+800     1.39×10−4
+                                                  Figure 1. Concentration of N2O5 versus time.
+
+
+ Chemistry: The flavor of life                                                                                        28

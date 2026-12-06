@@ -1,0 +1,39 @@
+                            30th International Chemistry Olympiad Preparatory Problems
+      clouds. Predict the dominant form of deuterium (ie D, HD or D2) in interstellar
+      clouds, assuming a temperature of 20 K:
+      i). when the cosmic abundance n(D) << n(H) [that is, when the total number of
+      deuterium nuclei, in whatever chemical form, is very much less than the total
+      number of hydrogen nuclei], and
+      ii). when n(D) = n(H). What will be the dominant form of hydrogen under these
+      conditions?
+      Scenario i) is that which applies in the real universe.
+
+PROBLEM 12.
+      Helium is the only member of the periodic table to have been detected within an
+      extraterrestrial object (the solar corona) prior to its isolation within the laboratory.
+      We now know much of the physical and chemical properties of helium; but for
+      almost thirty years, from 1868, the solar spectrum was the sole source of
+      information on this novel element.
+a).   With our current understanding of quantum theory, this spectrum contains much
+      useful data to analyze. For example, the visible spectrum features a series of
+      absorption lines at wavelengths of 4338, 4540, 4858, 5410 and 6558 Å (1 Å =
+      10-10 m). The spacing of these lines indicates that the absorption is due to
+      excitation of a 'hydrogen-like' atom or ion (i.e., one with an electron configuration
+      equivalent to H). Is this species He, He+, or He2+?
+b).   It can be shown that the energy level common to all of the transitions involved in
+      these absorption lines is the lower energy state ni = 4. To what upper energy
+      states nf do the respective absorption features lead to? What is the Rydberg-like
+      constant [i.e., the constant analogous to RH in the atomic hydrogen spectrum] for
+      the absorbing species (Hei+) which exhibits these transitions?
+c).   The ionization energy (IE) of a species is often measured in electronvolts (eV).
+      What is IE(Hei+)?
+d).   From atomic spectroscopy, it is now known that IE(He+) / IE(He) = 2.180. The
+      sum of these two ionization energies gives the appearance energy, AE(He2+), for
+      production of He2+ from He. The quantity AE(He2+) is the minimum quantum of
+      energy which must be deposited into He in order to remove both of its electrons.
+      Calculate the frequency and wavelength of the least energetic photon capable of
+      effecting the double ionization of helium. Is sunlight, at the Earth's surface, an
+      efficient source of such photons?
+      Useful constants:
+
+Melbourne, Australia, July 1998                                                            13

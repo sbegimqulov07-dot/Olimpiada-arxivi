@@ -1,0 +1,37 @@
+                                                                                         Candidate: AAA-1
+
+
+- the new length of the well is L and is located between the abscissa 0 and L;
+- the carbon atoms are located at the abscissas L/8; 3L/8; 5L/8 and 7L/8.
+For each level n, the π wavefunction is:
+                                                   2     𝑛𝜋𝑥
+                                         𝜓n (𝑥) = √ sin (    )
+                                                   𝐿      𝐿
+and the π electron density for a system with N π electrons is:
+                                                     𝑁/2
+
+                                          𝜌(𝑥) = 2 ∑|𝜓𝑖 (𝑥)|2
+                                                     𝑖=1
+The four π wavefunctions, which correspond to the molecular orbitals of the π system, are depicted
+below (arbitrary order).
+
+
+
+
+6.   Sort the energies of the four π wavefunctions (EA, EB, EC and ED).
+
+                               EC    < EA            <     EB     <     ED
+        +1 point if EC is correctly localized
+        +1 point if the order is correct
+Total: 2 points
+7.   Give the labels (A, B, C or D) of the orbitals that are filled with electrons in butadiene.
+
+C and A
+1 point for each orbital found correctly
+−1 if 3 orbitals given; −2 if 4 orbitals.
+Total: 2 points
+8.   Within model 3, give the values of the π wavefunctions 𝜓n for occupied levels at positions 0, L/4
+     and L/2, for n = 1 and n = 2, as a function of L.
+
+
+51st IChO – Theoretical Exam                                                                          10

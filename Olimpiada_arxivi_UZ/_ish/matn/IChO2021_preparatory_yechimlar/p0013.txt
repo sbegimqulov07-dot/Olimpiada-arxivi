@@ -1,0 +1,24 @@
+                                                        𝐸GX
+                                   ln 1.58 = ln 𝐴X −
+                                                     1173.15𝑅
+                                                        𝐸GX
+                                  ln 5.52 = ln 𝐴X −
+                                                     1373.15𝑅
+    From these equations, the values 𝐴X = 8486 and 𝐸GX = 83.8 kJ mol−1 are obtained.
+
+14. At 1000 °C, the condition 𝑟Y = 𝑟X is fulfilled.
+                                              𝐸G\                 𝐸GX
+                            ln 𝐴\,$% −              = ln 𝐴X −
+                                        1273.15𝑅               1273.15𝑅
+    From this equation, the value 𝐴Y,$% = 330 is obtained.
+    The condition that must be satisfied can be expressed as follows:
+                                          𝐸G\                𝐸GX
+                            𝐴Y,$% exp •− € − 𝐴X exp „− … = 0.50
+                                         𝑅𝑇                  𝑅𝑇
+    By substituting in the calculated values above and calculating the left-hand side of the above
+    equation with different T values, T = 900 °C is obtained.
+
+
+
+
+                                               11

@@ -1,0 +1,31 @@
+50th International Mendeleev Olympiad, 2016                                                  Moscow
+1st theoretical tour                                                                        Solutions
+5.    The first value is obtained if one takes into account the number of carbon atoms in the
+polymer structure originating from ethylene glycol:
+                                                     2
+                                         ω(C) = 2 + 8 ∙ 100% = 20%
+
+The second value is obtained if one takes into account the fraction of the ethylene glycol moiety
+–O–CH2–CH2–O– in the structure of the repeating unit of X (based on the esterification mechanism
+elucidated by using alcohols labeled with oxygen isotopes) (1 point for calculation of each value,
+2 points in total):
+                                                      60
+                                     ω(moiety) = 192 ∙ 100% = 31.25%
+
+6.    Taking 0.85 kg/L as oil density (an estimate! The actual values are found between 0.82 and
+0.95 kg/L depending on the brand; any value within 0.6–1 kg/L is accepted) and 85% as the mass
+fraction of carbon in oil (calculated for octane; any value within 83–85% is accepted), one gets the
+mass of carbon in the preserved volume of oil as:
+                         m(C) = 445000 bl ∙ 159 L/bl ∙ 850 g/L ∙ 0.85 ≈ 5∙1010 g
+      As found before, ethylene glycol brings only each fifth carbon atom in the X structure; hence,
+the mass of the produced polymer is
+                                                   5 ×1010 g × 5
+                                        m ( X) =                 » 4 ×1011 g ,
+                                                       0.63
+or about 20 g per bottle (this is close to the mass of a 0.33 L PET bottle, you can double check the
+validity of the value yourself) (1.5 point).
+
+
+
+
+                                                         -6-

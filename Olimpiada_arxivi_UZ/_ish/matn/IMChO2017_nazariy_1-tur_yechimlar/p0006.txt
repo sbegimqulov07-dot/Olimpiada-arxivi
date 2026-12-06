@@ -1,0 +1,48 @@
+51th International Mendeleev Olympiad, 2017                                                                    Astana
+1st theoretical tour                                                                                         Solutions
+DET as a conformation wherein ОН groups have trans-arrangement. This allows to understand that
+the starting alkene had Z-configuration (1 point for the structural formula of II).
+                       CO2Et                       EtO2C    H                              H
+
+                  HO       H                                                       EtO2C       H
+                                               =           OH   OH
+                               CO2Et
+                                                                                        EtO2C II (Z)
+                           H     OH                    EtO2C         H
+5.    The multiplicities and relative intensities of signals in 1Н NMR spectrum are indicative of
+isopropyl group (CH3)2CH. Тherefore, metal alcoholate is – Me(O-i-C3H7)n. If n = 2, Me is Mg.
+However, magnesium is not transition metal. However, if n = 4, Me – Ti, alcoholate is
+Ti(O-i-C3H7)4 (1 point for formula).
+6.    Let us write down structure of Е from its name using the Sharpless rule. This allows to predict
+the stereochemical result of the epoxidation (compound F). In compound F atom С(2) has (R)-
+configuration, атом С(3) has (S)-configuration (structural formula of Е – 0.5 points, structural
+formula of F – 1 point; right indication of the absolute configuration of two chiral centers –
+0.5 points for both centers, 2.5 points in total).
+
+
+
+                                                       t-BuOOH
+                                CH2OH                  Ti(O-i-Pr)4           O CH2OH
+                                                        (-)-DET          S     R
+                       H        H      E                                 H     H    F
+
+
+
+
+Problem 4 (author Beklemishev M.K.)
+      The described reactions with "retardants" are called Landolt type reactions.
+1.    а) H2O2 + 2I– + 2H+ = I2 + 2H2O (1 point)                                                        (1)
+                                           –       +
+b)    С6H8O6 + I2 = C6H6O6 + 2I + 2H (1 point)                                                         (2)
+c)    Judging by the times of appearance of molecular iodine and the concentrations of AA, these values
+are proportional to each other (t = y[AK]) with the proportionality coefficient y = 3.1∙104 (0.5 points).
+d)    The rate of reaction (1) at a constant pH is written as follows, taking into account its first order
+in iodide ion specified by the problem situation: –d[H2O2]/dt = k1[H2O2][I–] (1 point, 3.5 points in total).
+2.    The rate of reaction (1) is substantially lower than that of reaction (2), therefore, all iodine
+evolved reacts instantly with AA. For that reason, the rate of consumption of AA is equal to the rate
+of iodine production, i. e. reaction rate (1): –d[АК]/dt = –d[H2O2]/dt, as noted in point 2 of the
+problem specification. The remaining calculations follow from that.
+а)    The average consuming rate of AA can be assessed as follows: –d[АК]/dt = 1.25·10–3 М/40 s
+= 5·10–4 М/16 s = 1.25·10–4 М/4 s = 3.1·10–5 М/s (1 point).
+
+                                                            -6-

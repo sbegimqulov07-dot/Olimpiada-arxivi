@@ -1,0 +1,66 @@
+                                                                               Q1-1
+Theory
+
+
+
+                                                                                           English (Official)
+
+Problem 1 Ammonia
+
+The Haber–Bosch process to produce ammonia from nitrogen and hydrogen is one of the most impactful
+industrial processes in history and estimated to sustain around half of today’s population. The process
+                                                            ∘
+typically occurs at constant temperature and pressure, 400 C and 100 bar, respectively. Equilibrium be-
+tween the reactants and the product is established over Fe-based catalysts in the reactor.
+
+
+The standard gas phase thermochemistry data of N2 , H2 , and NH3 are shown below. Assume the enthalpy
+and entropy of the reaction are temperature independent.
+
+
+
+                                              N2 (g)              H2 (g)            NH3 (g)
+                                  −1
+                Δ𝑓 𝐻 /(kJ mol )
+                      ∘
+                                                 0                  0                −45.9
+                            −1   −1
+                𝑆 /(J mol
+                  ∘
+                                 K )          191.6               130.7              192.8
+
+
+
+    1.1     Find the molar nitrogen conversion (in percent) to ammonia under the produc-           7 pt
+            tion conditions from a stoichiometric mixture of nitrogen and hydrogen. Show
+            your calculations for partial credit. If you cannot find a result, use 66% in subse-
+            quent calculations.
+
+
+
+One of the reactants in the Haber–Bosch process is hydrogen, mainly produced by steam reforming of
+methane. The two-step process starts with CH4 reacting with water to produce H2 and CO. In a subse-
+quent step, CO reacts with water to form CO2 and additional hydrogen.
+
+
+    1.2     Write the overall reaction equation for the combined process. Give the mass            2 pt
+            of CO2 produced in the reaction per 1.0 kg of H2 (mCO2 ).
+
+
+
+
+In reality, 7.0 kg of carbon dioxide is produced for each 1.0 kg of hydrogen in steam reforming. The
+generated ammonia is classified based on CO2 management. For "gray" ammonia, the CO2 is released in
+the atmosphere; for "blue" ammonia, it is captured and stored. "Green" ammonia is made from hydrogen
+produced without carbon emissions.
+
+
+    1.3     Calculate the mass of the carbon dioxide (mCO2 , blue ) that needs to be captured      3 pt
+            to produce 40,000 kg of “blue” ammonia. Assume that carbon dioxide only
+            comes from a real steam reforming process. Assume further that the ammo-
+            nia is produced at equilibrium from a stoichiometric mixture of nitrogen and
+            hydrogen.
+
+
+
+Using cheap renewable hydrogen, the prospect of converting it with captured CO2 into methanol appears

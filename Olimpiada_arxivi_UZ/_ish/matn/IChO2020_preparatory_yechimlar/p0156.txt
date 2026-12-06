@@ -1,0 +1,40 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY        Preparatory problems: THEORETICAL
+
+
+Consider that initially there is only AO in the measuring cell displaying an emission at em =
+520 nm, and finally at equilibrium both AO and AO–DNA complex have emission at the same
+wavelength. F − φAO 𝐶AO = ΔF, and φAO−DNA φAO = Δφ is given.
+
+24.4. Show that ΔF = [AO − DNA]Δφ.
+
+The binding equilibrium constant for AO intercalation to DNA (ignore AO self-aggregation and
+dimerization) can be determined from the equation:
+
+                                 𝐶AO     1      1    1
+                                     = 𝛥φ + 𝛥φ𝐾 [𝐷𝑁𝐴]          (2)
+                                  ΔF
+
+
+24.5. Derive equation (2) starting from equation (1).
+
+Spectrofluorometric titration is performed by adding increasing amounts of the DNA directly
+into the cell containing the AO. Each time DNA is added, the fluorescence intensity at em =
+520 nm, where only free and bound AO have emission, is recorded.
+
+
+                        CAO (mol dm–3)       CDNA (mol dm–3)   F520 (a.u.)*
+                        1.857 × 10–7         6.535 × 10–6      162
+                        1.832 × 10–7         1.032 × 10–5      188
+                        1.800 × 10–7         1.521 × 10–5      210
+                        1.725 × 10–7         2.671 × 10–5      240
+                        1.604 × 10–7         4.516 × 10–5      260
+                               * a.u. is arbitrary unit
+
+24.6. Calculate the equilibrium binding constant for AO–DNA using the data given in the Table
+above. Assume that there is no AO self-aggregation or dimerization. Take φAO = 5.00 × 108 mol
+dm–3, and [DNA]  CDNA.
+
+
+
+
+                                                                                            154

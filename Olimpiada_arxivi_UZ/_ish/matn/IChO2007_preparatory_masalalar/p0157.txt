@@ -1,0 +1,77 @@
+2.
+                       CH3                                       CH3                                       CH3 CH3
+
+                                                                 C
+                 C
+                       C
+                             CH3
+                                         +                  C          CH3
+                                                                                              N                                N
+
+         N                                           N                                                     CH3 CH3
+
+
+
+
+     N
+                                                                                                           N
+         C
+                 CH3                                                                                           C
+             C                                                                                                         CH3
+ H3C                                                                              CH3                              C
+                           CH3                   CH3                                                       H3C
+                                                                                                                               CH3         CH3
+                                                                                  C
+                     CH2 C         CH2   C                       +           C          CH3                             CH2 C              C       CH3
+                                   n                                    N
+                                                 C         O                                                                         n+1
+                           C
+                                                                                                                               C
+                     O           O           O                                                                           O           O
+                                                                                                                                           N
+                     CH3                          CH3
+                                                                                                                         CH3
+
+
+
+
+                                                                                                   CH3                                   CH3
+                 CH3                                       CH3
+                                                                                       H2C                               H3C
+                                                           C
+                 C                 +
+         C             CH3
+                                             N
+                                                     C           CH3                                               +
+ N
+
+                                                                                                     N                                         N
+
+
+
+
+3. Generation of active radicals:
+
+                                                                 d [P× ]
+                                                                         = 2 × kin × f in × [In]
+                                                                   dt
+Monomer consumption:
+                                                                 d [M]
+                                                                       = - k p × [P× ] × [M]
+                                                                   dt
+Change of concentration of radicals:
+
+                                                         d [P× ]
+                                                                 = 2 × kin × f in × [In] - 2k t × [P× ]2
+                                                           dt
+
+
+4.
+
+                                                  d [P× ]
+                                                          = 2 × kin × fin × [In] - 2k t × [P × ]2 = 0
+                                                    dt
+
+
+
+                                                                                 157

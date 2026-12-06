@@ -1,0 +1,60 @@
+A racemate of tetrabrominated F (rac-F) is transformed into J by applying the reaction conditions
+shown below. Here J is a racemic mixture of (Rp)-J and (Sp)-J. The racemic mixture reacts with
+optically active (-)-camphanic chloride to give a diastereomeric mixture of (Rp)-K and (Sp)-K, which
+can be separated by column chromatography. (Rp)-K and (Sp)-K can be hydrolyzed to give optically
+pure (Rp)-J and (Sp)-J. Here, the definition of (Rp) is the same as in Q1. When there are several kinds
+of substituents on the benzene ring, the definition obeys the Cahn-Ingold-Prelog priority rule.
+
+     Br
+
+
+                  Br   n-BuLi (1 eq)        B(OMe)3    H2O2 aq.        NaOH aq.
+                                                                                      (Rp)-J   + (Sp)-J
+              Br
+
+
+     Br
+          rac-F
+
+                                                 KOH
+                                   (Rp)-J                          (Rp)-K           COCl
+                                                MeOH                                   O
+
+                                                                                           O
+                                                                      +
+                                                                                  pyridine
+                       Rp                                                                                 O
+                                                                                                 O    O
+                                                 KOH
+                                   (Sp)-J                          (Sp)-K              R* =      C
+                                                MeOH
+
+
+
+3.        Draw the structures of (Rp)-J, (Sp)-J, (Rp)-K, and (Sp)-K. You can abbreviate the acyl moiety
+          derived from (-)-camphanic chloride as R*.
+
+The photodimerization of anthracene affords product whose planar chirality is similar to that of
+cyclophanes. As shown below, anthracene undergoes photodimerization under irradiation with
+ultraviolet light.
+
+
+                                                       hν (365 nm)
+
+                                                       hν’ (254 nm)
+
+
+
+4.        Draw all the stereoisomers of photodimerized products of 2-substituted anthracene L. Among
+          these, draw lines between each pair of enantiomers.
+
+
+
+                                       COOH             hν
+                                                                                           M
+                                                        hν’
+                            L
+
+
+
+                                                              87

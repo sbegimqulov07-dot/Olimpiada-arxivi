@@ -1,0 +1,37 @@
+P3.      Enzymatic Protein Digestion
+      1. By following Step 8 in the experiment procedure, the volumes of NaOH consumed in the
+titration (Bn , mL) can be summarized in a table.
+                              Casein A                 Casein B               Casein C
+         Samples
+                          1       2        3       1       2       3       1     2       3
+        Volume of
+         NaOH            BA1     BA2      BA3     BB1     BB2     BB3     BC1   BC2     BC3
+           mL
+      Then the concentration (Cn) of amino acid in each sample is given by
+        Cn = 0.1 × Bn / 15
+    Fill up the table with the concentration calculated
+                               Casein A                 Casein B                       Casein C
+      Samples
+                          1        2        3        1     2      3               1       2        3
+     Amino acid
+   concentration         CA1      CA2      CA3      CB1   CB2    CB3             CC1        CC2   CC3
+             1
+       mol L
+
+      2. The initial velocity of the reaction (v10、v20、v30) of enzymatic protein hydrolysis is given by
+plotting amino acid concentrations against time according to the data in the above table. Take Casein
+A as the example. One should be able to get a plot similar to the following one, where the vertical
+axis is the amino acid concentration (CAn), the horizontal axis is the time of the corresponding sample.
+Please note the line has to pass through (0,0).
+
+
+
+
+      According to the plot, the initial velocity of the reaction of Casein A is given by
+        v10 = y / x / 60
+      Please note that the unit of v10 is mol L1 s1 .
+      Calculate v20, and v30 by following the same method.
+     3. First, calculate the reciprocal of all the casein concentrations and the initial velocity of the
+reaction. Summarize the results in a table.
+
+                                                                                                       32

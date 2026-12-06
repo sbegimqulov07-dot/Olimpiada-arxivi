@@ -1,0 +1,44 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+            ∆H°(i) = 498 kJ mol-1 = 8.27 × 10-19 J molecule-1
+
+            ∆H°(iii) = 106 kJ mol-1 = 1.76 × 10-19 J molecule-1.
+
+      Now, using E = hν = hc/λ (h = 6.626 × 10-34 J s; c = 2.9979 × 108 m s-1), we
+      obtain
+            λ(i) = 2.40 × 10-7 m = 240 nm
+            λ(iii) = 1.129 × 10-6 m = 1129 nm.
+
+      These are the longest-wavelength photons possessing sufficient energy to
+      photolyze O2 and O3, respectively [in practice, the efficient photolysis of ozone
+      requires shorter wavelengths than the value suggested, because production of
+      ground-state products is symmetry-forbidden; but that's beyond the scope of this
+      question.]
+f).   All three of these equilibria involve the formation of a bond of some sort in going
+      from left to right, so the equilibria will lie more to the left at high temperature and
+      more to the right at low temperature.
+g).   Three hypotheses can be rejected as follows:
+      i).   The notion that Northern hemisphere levels of CFC abundance have lagged
+            behind Southern hemisphere levels is counterintuitive: most
+            industrialization, and most CFC release, is in the North. [In fact, the CFC
+            concentrations in the lower atmosphere are fairly similar over the whole
+            globe: they're mixed pretty thoroughly.]
+      iii). While it's likely that an increase in water vapour would increase the
+            probability of PSC formation, there's no suggestion in the 'information
+            supplied above' that increased transport of water vapour to the Arctic
+            stratosphere (rather than to the lower atmosphere) is occurring.
+      iv). The effect of increasing greenhouse gas concentrations (and they are still
+           increasing!) is to decrease the amount of IR reaching the stratosphere.
+           Besides, even though near-infra-red photons possess more energy than the
+           O2–O bond strength, they don't actually photolyse ozone.
+
+            Hypothesis ii) is the answer which makes the most sense - greenhouse gases
+            will warm the lower atmosphere at the expense of the upper atmosphere.
+            [That's not to say, however, that this mechanism is the true cause - natural
+            chemical systems have a tendency to always be more complex than we
+            expect!]
+
+
+
+
+84                                                        Melbourne, Australia, July 1998

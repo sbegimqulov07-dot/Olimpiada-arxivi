@@ -1,0 +1,46 @@
+                                                                                                    39
+Problem 21. Cyclobutanes
+
+
+1.       Hydrocarbon K consists of 90% C and 10% H. Its simplest formula is (C3H4)n, and it has
+a single type of H atoms. So, it is allene, H2C=C=CH2. A has 5 carbon atoms. Therefore, allene
+reacted with CH2=CHCN in a ratio of 1:1 and lost one carbon atom during the following steps.
+Various products can be supposed for this reaction, however, it is known that allene is prone to
+undergo cycloaddition as 2-component. Acrylonitrile undergoes cycloaddition as 2-
+component too. So, the product should be a cyclobutane derivative, which is consistent with the
+next scheme. The C and H content in N and O provides for their molecular formula
+(C5H10Br2O2). In this respect, two sub-processes should proceed: a) acetone is doubly
+brominated; b) ketone is transformed into ketal in the reaction with methanol catalyzed by HBr
+evolved in the bromination step. Two dibromoacetones (1,1- and 1,3-) can be formed. Reaction
+of the latter with dimethyl malonate affords the corresponding cyclobutane derivative. Its
+treatment with hydrochloric acid leads to the hydrolysis of ketal into ketone and esters into an
+acid. So, the product should be 3-oxocyclobutane-1,1-dicarboxylic acid. However, its formula is
+C6H6O5. Therefore, hydrolysis is also accompanied by decarboxylation of the malonic acid
+moiety. So, A is 3-oxocyclobutanecarboxylic acid. Accounting for it, L is the product of [2+2]
+cycloaddition, i.e., 1-cyano-3-methylenecyclobutane. Its hydrolysis followed by oxidation of
+C=C double bond produces A. Finally, the schemes for preparation of A are as follows:
+                                                                   MeO OMe                      O
+     O        Br2         MeO OMe
+                                         MeO OMe CH2(CO2Me)2                    20% HCl
+                        Br        +    Br      Br
+          CH3OH                                                                     t
+                          Br
+           rt                                                    MeO2C CO2Me                    CO2H
+                           N                 O                          P                       A
+
+H2C C CH2                                  1) KOH, t                    OsO4
+    +                     H2C         CN               H2C       CO2H                   O       CO2H
+                    t                      2) H3O+                          NaIO4
+         CN                     L                            M                              A
+
+
+
+
+Reaction of A with SOCl2 furnishes acyl chloride, which reacts with NaN3 affording acyl azide.
+Heating of RCON3 produces isocyanate R-N=C=O, which immediately reacts with t-BuOH
+giving rise to N-Boc-protected 3-aminocyclobutanone B. Reduction of keto group with NaBH4
+leads to cis- and trans-isomers of the corresponding aminocyclobutanol. Further reaction with
+CH3SO2Cl produces mesylates, which undergo SN2 displacement with NaN3 affording
+aminoazides. Reduction of azido group and deprotection of amine furnishes cis-and trans-
+isomers of 1,3-diaminocyclobutane. Therefore, J is cis-1,3-diaminocyclobutane (two planes of
+symmetry), and I is trans-isomer (one plane of symmetry). Similarly, G is trans-, and H is cis-

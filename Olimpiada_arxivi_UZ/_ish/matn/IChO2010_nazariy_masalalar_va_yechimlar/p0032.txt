@@ -1,0 +1,49 @@
+          42nd International Chemistry Olympiad
+                 Tokyo, July 19-28, 2010
+
+
+
+
+ Complexation of αCyD with hexyltrimethylammonium bromide (HTAB) appears in NMR
+ spectra in a way different from the αCyD/BTAD complexation. Figure 3 shows a part of 1H
+ NMR spectra (H-6 signal of HTAB) in αCyD/HTAB solutions. The signal appears as one
+ triplet (not two triplets), which shifts depending on the concentration of αCyD from the
+ position of free HTAB to the position of αCyD/HTAB in proportion to the fraction of the
+ complex in the solution. The H-6 signals from free HTAB and HTAB complexed with αCyD
+ are triplets at 0.740 ppm and 0.860 ppm, respectively.
+
+
+
+
+          HTAB
+
+
+
+
+Figure 3. Expanded 1H NMR
+  spectra (H-6 signal of HTAB)
+  of    solutions    containing
+         -2       -1
+  1.0×10 mol L HTAB and
+  0-3.0×10-2 mol L-1 αCyD.
+
+
+
+ d)    The signal of HTAB in αCyD/HTAB solutions appears as one triplet, which shifts
+       depending on the concentration of αCyD. Choose the rational interpretation(s) just
+       from these spectra.
+
+       hint: When a guest molecule move in and out of αCyD rapidly and repeatedly, only
+             one signal of the guest is observed at the weighted average of the chemical
+             shifts of the free guest and the shift of the guest included in αCyD.
+            a. k1 of αCyD/HTAB > k1 of αCyD/BTAD
+            b. k1 of αCyD/HTAB < k1 of αCyD/BTAD
+            c. K of αCyD/HTAB > K of αCyD/BTAD
+            d. K of αCyD/HTAB < K of αCyD/BTAD
+
+  a    4 pts (additional choice : –2 pts for each)
+
+
+
+
+ Theoretical Problems                                                         31/32

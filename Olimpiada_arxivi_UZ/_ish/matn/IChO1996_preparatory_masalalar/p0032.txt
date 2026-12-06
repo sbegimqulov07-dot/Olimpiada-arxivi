@@ -1,0 +1,61 @@
+  28a. Olimpiada Internacional de Química - Problemas preparatorios                             www.haibinh.tk
+
+
+
+k, 10-5 s-1                       3.85              5.30            6.35           7.10              7.70
+
+
+              Para explicar estos resultados, los investigadores supusieron que además de la descomposición térmica
+  unimolecular espontánea, también se llevaba a cabo la descomposición causada por algún radical libre
+  intermediario (pronto se encontró que, en efecto, eran los radicales difenilhidril los efectivos en este proceso). Un
+  esquema simplificado de descomposición es el siguiente:
+
+
+                       k1
+
+              (PhCOO)2 __________→ 2Ph⋅ + 2CO2
+                        k2
+
+              Ph⋅ + C6H6 __________→ PhC6H6⋅
+                             k3
+
+              PhC6H6⋅ + (PhCOO)2 __________→ PhCOOH + Ph2 + Ph⋅ + CO2
+                       k4
+
+              2PhC6H6⋅ __________→ producto de recombinación
+
+
+  1.- Dibuje la última ecuación usando estructuras químicas.
+
+
+  2.- La descomposición del peróxido de benzoilo, ¿es una reacción en cadena por radicales, o no (coloque una
+              marca en la respuesta correcta)?
+                 Sí, es una reacción en cadena por radicales.
+                 No, no es una reacción en cadena por radicales.
+                 La información es insuficiente para saberlo con certeza.
+
+
+  3.- Demuestre aplicando la aproximación del estado estacionario que la velocidad de reacción 1 es igual a la
+              velocidad de reacción 4, por lo que las especies activas desaparecen tan rápido como son generadas.
+
+
+  4.- Use los datos experimentales dados para evaluar la constante de velocidad k1 de primer orden de la
+              descomposición espontánea.
+
+
+  5.- Señale aquellos de los compuestos dados abajo cuya adición pudiera ser utilizada para evaluar k1 con un solo
+              experimento de cinética.
+                 I2;    CCl4;        n-C6H14;     2,4,6-(t-Bu)3C6H3OH;
+                 Ph2NH;           C2Cl2F4;      C3Cl3F5.
+
+
+  6.- Asumiendo que la recombinación de los radicales libres es un proceso controlado por difusión
+              (k4 = 1.0⋅1010 L⋅mol-1s-1) evalúe lo siguiente:
+  i) la concentración al estado estacionario de los radicales bifenilhidril una solución con concentración inicial de
+                        peróxido de benzoilo igual a 0.1 mol/L.
+  ii) la constante de velocidad k3 para la descomposición inducida del peróxido de benzoilo.
+
+
+
+
+                                                           Page 32 of 37

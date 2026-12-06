@@ -1,0 +1,68 @@
+       46th International Chemistry Olympiad                                                                  Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+1. What is the half-life (t1/2) for the decomposition of N2O5 at 63.3 oC?
+2. The reaction order for the reaction (1) can be determined by plotting of ln
+[N2O5]0/[N2O5]t versus time or {[N2O5]0/[N2O5]t -1} versus time.
+2.1 Plot the graphs into the two figures below to determine the reaction order?
+2.2 Write down the rate law and integrated rate equation.
+
+                                                                4
+
+                                                            3.5
+
+                                                                3
+                                      ln{[N2O5]0/[N2O5]t}
+
+
+
+
+                                                            2.5
+
+                                                                2
+
+                                                            1.5
+
+                                                                1
+
+                                                            0.5
+
+                                                                0
+                                                                    0    100    200   300   400   500   600   700   800    900
+                                                                                             Time/ s
+
+
+
+   Figure 2. A re-plot of the data in Figure 1 as function of ln {[N2O5]0/[N2O5]t} versus time
+
+                                                30
+
+
+                                                25
+                {[N2O5]0/[N2O5]t}-1
+
+
+
+
+                                                20
+
+
+                                                15
+
+
+                                                10
+
+
+                                                            5
+
+
+                                                            0
+                                                                0       100    200    300   400   500   600   700    800    900
+                                                                                             Time/ s
+
+
+
+  Figure 3. A re-plot of the data in Figure 1 as function of {[N2O5]0/[N2O5]t -1} versus time
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                                                                        29

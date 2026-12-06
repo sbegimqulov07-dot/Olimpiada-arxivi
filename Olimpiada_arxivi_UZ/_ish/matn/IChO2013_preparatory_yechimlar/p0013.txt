@@ -1,0 +1,42 @@
+                                                                                                   13
+                                    r = ½ k[H2MnO4Br][H+][Br–]
+in the case (a)
+                     r = ½ k[H2MnO4Br][H+][Br–] ≈ keffс(MnO4–)с2(Br–)с3(H+)
+where keff = ½ kK.
+        In the case (b)
+                     r = ½ k[H2MnO4Br][H+][Br–] ≈ keffс(MnO4–)с(Br–)с(H+)
+where keff = ½ k.
+
+
+2. The catalytic effect of silver is due to formation of silver(II) ions and sulfate ion radicals upon
+reaction of Ag+ with persulfate. The mechanism is:
+
+        Ag+ + S2O82 – → SO4– + SO42– + Ag2+             slow, rate-determining
+
+        SO4– + PhCONH2 → products                       fast
+        Ag2+ + PhCONH2 → products                        fast
+The first reaction is the rate-determining step; therefore the overall oxidation reaction has the
+same order as the rate-determining step:
+                                          r = k[Ag+][S2O82–]
+
+
+3. The minimal mechanism includes the following steps:
+
+        S2O82– → 2SO4–                                  k1       very slow
+
+        HCOO– + SO4– → H+ + CO2– + SO42–               k2       fast
+
+        CO2– + S2O82– → SO4– + CO2 + SO42–             k3       fast
+
+        CO2– + SO4– → SO42– + CO2                      k4       fast
+The second and the third reaction make a chain process involving consumption of
+peroxydisulfate and formate. The first reaction is very slow, so most of peroxydisulfate is
+consumed in the third reaction. Applying the steady-state approximation to SO4– and CO2– we
+get:
+                                         2r1 – r2 + r3 – r4 = 0
+                                            r2 – r3 – r4 = 0
+Hence
+                                                r1 = r4
+                                              r2 – r3 = r1
+Since the rate of the first reaction is very low, then
+                                                r1 = r4

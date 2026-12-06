@@ -1,0 +1,16 @@
+                  The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+So far, we’ve considered a model in which the rate constant is independent of the degree of
+polymerisation (DP). However, reactions are known that don’t conform to this model. Consider
+the more complicated model where every propagation step of the step-growth reaction accelerates
+by a factor ξ.
+
+9.  Sketch qualitatively DP = f(t) curves for ξ = 1 (common case, already done in question 4) and
+    ξ > 1 in one graph.
+10. Derive the relationship DP = f(t) for ξ > 1.
+
+
+
+
+                                               32

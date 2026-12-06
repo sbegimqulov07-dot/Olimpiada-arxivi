@@ -1,0 +1,46 @@
+IChO-2013                                                                Preparatory Problems
+
+
+The equilibrium mixture obtained from the initial mixture A2 : B2 = 2 : 1 was heated so that
+equilibrium constant became K2 = K1 / 2.
+
+3.     How much substance B2 (in percent to the initial amount) should be added to the vessel in
+order to keep the same equilibrium amounts of A2 and AB as at the temperature T1?
+
+Consider the reaction yield η = neq(AB) / nmax(AB) as a function of the initial molar ratio A2 : B2
+= x : 1 at any fixed temperature (nmax is the maximum amount calculated from the reaction
+equation). Answer the following questions qualitatively, without exact equilibrium calculations.
+
+4.     At what x the yield is extremal (minimal or maximal)?
+
+5.     What is the yield at: a) x → ∞; b) x → 0?
+
+6.     Draw the graph of η(x).
+
+Now, consider the variable ratio A2 : B2 = x : 1 at a fixed total pressure.
+
+7.     At what x the equilibrium amount of AB is maximal?
+
+
+
+
+Problem 8. Copper sulfate and its hydrates
+
+
+A British artist Roger Hiorns entirely filled a flat with a
+supersaturated copper sulfate solution. After removal of the
+solution, blue crystals remained on the walls, floor, and
+ceiling.
+
+1.     Write down the formula of these crystals.
+
+2.     Humidity inside this flat has a constant low level.
+Using the Clausius-Clapeyron equation, calculate the
+temperature at which the humidity will be 35% (of the
+saturated vapor pressure of water at the same temperature).
+
+Copper sulfate is often used in laboratories as a drying agent,
+for example, to obtain absolute ethanol.
+
+
+                                                 14

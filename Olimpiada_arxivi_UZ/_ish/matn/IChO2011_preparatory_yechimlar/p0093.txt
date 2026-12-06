@@ -1,0 +1,44 @@
+                                                            Preparatory Problems, Practical
+
+    According to Beer’s Law, A= εbc
+    Since, molar absorbtivity coefficient (ε) and path length (b) are constant during all of the
+    measurements, absorbance is directly proportional to concentration. Thus
+               ε
+    ln     =lnε    = ln
+
+
+
+Problem 32 Analysis of calcium salts
+Several different salts of calcium are available in nature. Carbonate, chloride and sulfate
+salts are among the most common ones. Unlike the carbonate and sulfate salts, calcium
+chloride is soluble in water. Calcium carbonate reacts with Brönsted acids releasing carbon
+dioxide:
+CaCO3(s) + 2 H+(aq) ⟶ Ca2+(aq) + H2O(l) + CO2(g)
+
+In this experiment, the composition of a mixture of calcium salts will be determined based on
+solubility, and reaction of CaCO3 with a strong acid.
+Chemicals and reagents
+
+        A mixture of calcium salts: 40.0% wt CaCO3, 5.0% wt CaCl2 and 55.0% wt CaSO4 (Any
+         mixture can be used. The amount of sample and the hydrochloric acid can be adjusted
+         for a desired volume of carbon dioxide gas.)
+        Hydrochloric acid, HCl(aq) 3.0 mol·L-1
+        Sodium chloride, NaCl
+        Acetone, CH3COCH3
+
+Substance                  Phase                    R Phrase                 S Phrase
+CaCO3                      Solid                    36 37 38                 37 38 41
+CaCl2                      Solid                    36                       22 24
+CaSO4                      Solid                    -                        22 24 25
+HCl(aq)                    3.0 mol·L-1              23 24 25 34 36 37 38     26 36 37 39 45
+NaCl                       Solid                    36                       26 36
+CH3COCH3                   Liquid                   11 36 66 67              2 9 16 26
+
+
+Apparatus and glassware
+
+ Apparatus shown in Figure 32-1
+
+
+
+                                                  93

@@ -1,0 +1,59 @@
+            The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+Problem 35. An unknown salt
+The results and calculations in this solution are based on mexact = 1.0040 g.
+Q1. Table 1 looks as follows:
+
+                      BaCl2                           AgNO3                     NaNO2 + HCl
+
+                                                formation of white
+   𝐂𝐥   −           no changes                      precipitate                  no changes
+                                                     (AgCl↓)
+
+                                              formation of yellowish
+   𝐁𝐫   −           no changes                     precipitate                   no changes
+                                                     (AgBr↓)
+
+                                             formation of bright yellow     coloring the solution
+    𝐈   −           no changes                       precipitate                   brown
+                                                         (AgI↓)                     (I3− )
+
+  𝐍𝐎−
+    𝟑               no changes                      no changes                   no changes
+
+                formation of white              formation of white
+  𝐒𝐎𝟐−              precipitate                     precipitate                  no changes
+    𝟒
+                     (BaSO4 ↓)                      (Ag 2 SO4 ↓)
+
+Q2. Ionic reaction equations as follows:
+                                           Cl− + Ag + = AgCl ↓
+                                           Br − + Ag + = AgBr ↓
+                                            I − + Ag + = AgI ↓
+                             3I − + 2HNO2 + 2H + = I3− + 2NO ↑ +2H2 O
+                                        SO2−
+                                          4 + Ba
+                                                 2+
+                                                    = BaSO4 ↓
+                                       SO2−     +
+                                         4 + 2Ag = Ag 2 SO4 ↓
+
+Q3. During dissolution of AgHal in the ammonia solution following reaction takes place:
+                                 AgHal + 2NH3 = Ag(NH3 )+
+                                                        2 + Hal
+                                                                −
+
+Equilibrium constant of the above reaction can be determined as follows:
+                     [Ag(NH3 )+      −
+                              2 ][Hal ]    [Ag(NH3 )+      +     −
+                                                    2 ] [Ag ][Hal ]
+                  𝐾=                    =                ∙          = 𝛽 ∙ 𝐾𝑠𝑝 .
+                          [NH3 ]2         [Ag + ][NH3 ]2     1
+Total concentration of NH3 in the solution can be calculated as follows:
+                                     ρ ∙ ω ∙ 1000 0.958 ∙ 10 ∙ 1000
+                       c0 (NH3 ) =               =                  = 5.64 M.
+                                       M ∙ 100        17 ∙ 100
+
+
+
+                                                    12

@@ -1,0 +1,46 @@
+                                                                Preparatory Problems, Theoretical
+
+Principle. If the molecule contains N delocalized π electrons, then the levels from n = 1 to n =
+N/2 are occupied in the ground state. Figure given below exhibits the energy levels for a
+conjugated molecule with N = 8.
+
+
+
+
+                                                             n=5
+
+
+
+
+                                                             n = 4 = N/2
+                                       energy
+
+
+
+
+                                                             n=3
+
+
+                                                             n=2
+
+                                                             n=1
+
+
+
+                      The energy levels for a system with 8 free electrons, N=8
+
+The lowest energy electronic transition for such a system involves the excitation of one of the
+electrons in level n = 4 (N/2) to the level n = 5 (N/2 + 1). For this transition to be affected by
+light absorption, the wavelength λ of light must be such that
+
+
+E =       ,   E =         [(   +1)2 - (       )2]=        (N +1)
+       
+
+Cyanine, pinacyanol, and dicarbocyanine shown below, are dye molecules that have a
+conjugated chain between the two ends.
+
+
+
+
+                                                       32

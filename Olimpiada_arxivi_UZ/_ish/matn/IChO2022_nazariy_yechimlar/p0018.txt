@@ -1,0 +1,38 @@
+Theory-Marking Scheme
+
+
+                                                                             M4-8           English (Official)
+
+
+
+ 4.12 (5.0 pt)
+
+
+ Assume [S2−
+           4 ] = 𝑐1 , the original concentration of Li2 S is 𝑐0
+ According to the charge balance:
+                          2−          2−          2−          2−          2−
+  2c0 = 1 × [S•−
+              3 ] + 2 × [S4 ] + 2 × [S5 ] + 2 × [S6 ] + 2 × [S7 ] + 2 × [S8 ]               (1 point)
+
+  2𝑐0 = 17.50𝑐1 + 1.00 × 2𝑐1 + 4.50 × 2𝑐1 + 55.00 × 2𝑐1 + 5.00 × 2𝑐1 + 0.75 × 2𝑐1 = 150𝑐1
+
+  𝑐0 = 75𝑐1                                                                                 (1point)
+
+  According to the material balance:
+                  4.81 mg
+  𝑐0 +
+         32.07 g mol−1 × 10.00 mL
+  = 17.50 × 3𝑐1 + 1.00 × 4𝑐1 + 4.50 × 5𝑐1 + 55.00 × 6𝑐1 + 5.00 × 7𝑐1 + 0.75 × 8𝑐1           (1 point)
+
+  75𝑐1 + 0.0150 mmol mL−1 = 450𝑐1                                                           (1 point)
+
+  𝑐1 = 4.00 × 10−5 mmol mL−1
+
+  𝑚(Li2 S) = 75 × 4.00 × 10−5 mmol mL−1 × 10.00 mL × 45.96 g mol−1 = 1.38 mg                (1 point)
+
+
+ 5 points in total
+ For each calculation, consider whether the logic for solving this question is correctly established.
+ If not, no points will be given.
+ −1 point if the answer is not correct due to miscalculation.

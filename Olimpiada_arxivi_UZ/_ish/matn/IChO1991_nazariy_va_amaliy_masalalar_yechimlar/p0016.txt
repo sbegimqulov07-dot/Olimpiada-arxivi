@@ -1,0 +1,51 @@
+                                 RD
+                        THE 23        INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+PROBLEM 6
+      Sulphuric acid is produced by catalytic oxidation of SO2 to SO3, absorption of SO3 in
+concentrated sulphuric acid forming oleum (containing 20 % SO3 by mass) and ap-
+propriate dilution hereafter. The gas leaving the catalyst chamber contains nitrogen,
+oxygen, a trace of SO2 and 10 % (by volume) of SO3. Sulphur trioxide, SO3, is converted
+into sulphuric acid (98 % by mass) and/or oleum.
+6.1 Assuming that oleum is the only product formed, calculate the mass of water which is
+                            3
+      required for 1000 m of gas leaving the catalyst chamber (273 K, 101.3 kPa).
+6.2 Assuming that only 98 % sulphuric acid is produced, calculate the necessary mass of
+      water and the mass of product produced thereby.
+6.3 In the industry both oleum and 98 % sulphuric acid are produced in a mass ratio of
+      x = m1/m2, where m1 denotes the mass of oleum, m2 the mass of 98 % sulphuric
+      acid. Find an expression y = f(x) to describe the relation between the mass of water
+                                3
+      consumed for 1000 m gas (denoted y) and the value of x. Show that the results of
+      6.1) and 6.2) are in good agreement with your mathematical expression.
+_______________
+
+
+
+SOLUTION
+              3
+6.1 1000 m of gas contain 4.462 kmol SOa
+      100 kg 20 % oleum contain 0.2498 kmol SO3 and 0.8157 kmol H2SO4
+      1.0655 kmol SOa and 0.8157 kmol (14.70 kg) H2O are necessary for production of
+      100 kg 20 % oleum.
+                                                     3
+      61.56 kg H2O are necessary for 1000 m of gas.
+
+
+6.2 Assumption that only 98 % sulphuric acid is produced:
+      100,0 kg 98 % H2SO4 contain 0,9992 kmol H2SO4 and 1,1102 kmol H2O.
+      100,0 kg 98 % H2SO4 contain 0.9992 kmol SO3 and 1,1102 kmol (20,01 kg) H2O.
+                                                         3
+      89.36 kg H2O are necessary for 1000 m of gas and 446.56 kg 98 % H2SO4 are
+      obtained.
+
+
+6.3 To obtain 1 kg 20 % oleum, 0,1470 kg H2O are necessary,
+      To obtain 1 kg 98 % H2SO4, 0,2001 kg H2O are necessary.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2          486
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,65 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 9. Acid-base equilibria in blood
+9.1   CO2 concentration:
+      [CO2 ] = 𝐻 𝑐𝑝 × 𝑝(CO2 )
+      [CO2 ] = 2.3 × 10−7 × 5 300 mol dm−3
+      [CO2 ] = 1.219 × 10−3 mol dm−3
+                                                                                     −
+      The initial concentration of bicarbonate in blood with no acid added, c(HCO3 , 37 °C):
+                       [HCO−3]
+      pH = p𝐾a + log
+                        [CO2 ]
+      log[HCO−
+             3 ] = pH − p𝐾a + log[CO2 ]
+
+      log[HCO−                               −3
+             3 ] = 7.4 − 6.1 + log(1.219 × 10 )
+
+      log[HCO−
+             3 ] = 7.4 − 6.1 − 2.9
+
+      log[HCO−
+             3 ] = −1.6
+
+      [HCO−
+          3 ] = 24 mmol dm
+                           −3
+
+
+      pH after 10 mmol of acids were added to 1 dm3 of the buffer solution:
+                       [HCO−         +
+                            3 ] − [H ]
+      pH = p𝐾a + log
+                        [CO2 ] + [H + ]
+                         0.024 − 0.010
+      pH = 6.1 + log
+                       0.001219 + 0.010
+      pH = 6.21
+9.2
+                       [HCO−        +
+                            3 ] − [H ]
+      pH = p𝐾a + log
+                           [CO2 ]
+                       0.024 − 0.010
+      pH = 6.1 + log
+                         0.001219
+      pH = 7.17
+      The buffering capacity of the bicarbonate buffer is higher when the system is open.
+      However, pH is still outside the physiologic range (pH = 7.36–7.44). Non-bicarbonate
+      buffers (e.g. albumin, phosphate, haemoglobin) that are present in blood additionally
+      increase the overall buffering capacity of blood and help to keep pH within the physiologic
+      range.
+9.3   The van ’t Hoff’s equation will be used:
+          𝑑ln𝐾   Δ𝑟 𝐻
+      −        =− 2
+           𝑑𝑇     𝑇
+      First, the integrated form is applied to calculate the reaction enthalpy from the pKa values
+      at 37 °C and 25 °C.
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        18

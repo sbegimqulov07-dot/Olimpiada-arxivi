@@ -1,0 +1,40 @@
+ Total                            20𝑛/10 = 2𝑛                     1
+Similar to task 3, the product distribution can be calculated by accounting for all recombination
+possibilities:
+
+ Product                              Recombination of                 Probability
+ H2                                   H• + H•                          (4/10) ∗ (4/10) = 16/100
+ CH4                                  H • + CH3•                       2 ∗ (4/10) ∗ (1/10) = 8/100
+ C2 H6                                H • + C2 H5•                     2 ∗ (4/10) ∗ (1/10) = 8/100
+ C3 H8                                H • + 1-C3 H7•                   2 ∗ (4/10) ∗ (3/10) = 24/100
+ C3 H8                                H • + 2-C3 H7•                   2 ∗ (4/10) ∗ (1/10) = 8/100
+ C2 H6                                CH3• + CH3•                      (1/10) ∗ (1/10) = 1/100
+ C3 H8                                CH3• + C2 H5•                    2 ∗ (1/10) ∗ (1/10) = 2/100
+ C4 H10                               CH3• + 1-C3 H7•                  2 ∗ (1/10) ∗ (3/10) = 6/100
+ (CH3 )2 CHCH3                        CH3• + 2-C3 H7•                  2 ∗ (1/10) ∗ (1/10) = 2/100
+ C4 H10                               C2 H5• + C2 H5•                  (1/10) ∗ (1/10) = 1/100
+ C5 H12                               C2 H5• + 1-C3 H7•                2 ∗ (1/10) ∗ (3/10) = 6/100
+ (CH3 )2 CHCH2 CH3                    C2 H5• + 2-C3 H7•                2 ∗ (1/10) ∗ (1/10) = 2/100
+ C6 H14                               1-C3 H7• + 1-C3 H7•              (3/10) ∗ (3/10) = 9/100
+ (CH3 )2 CHCH2 CH2 CH3                1-C3 H7• + 2-C3 H7•              2 ∗ (3/10) ∗ (1/10) = 6/100
+ (CH3 )2 CHCH(CH3 )2                  2-C3 H7• + 2-C3 H7•              (1/10) ∗ (1/10) = 1/100
+ Total                                                                 1
+
+
+ Product                                                Ratio
+ H2                                                     16
+ CH4                                                    8
+ C2 H6                                                  9
+ C3 H8                                                  34
+ C4 H10                                                 7
+ C5 H12                                                 6
+ C6 H14                                                 9
+ (CH3 )2 CHCH3                                          2
+ (CH3 )2 CHCH2 CH3                                      2
+ (CH3 )2 CHCH2 CH2 CH3                                  6
+ (CH3 )2 CHCH(CH3 )2                                    1
+
+
+The formed n-alkanes are in the proportions:
+
+CH4 : C2 H6 : C3 H8 : C4 H10 : C5 H12 : C6 H14 = 8 : 9 : 34 : 7 : 6 : 9.

@@ -1,0 +1,50 @@
+6. Write the equation of the reaction that indicates the completeness of the C(+n) pre-
+   oxidation reaction. Underline the species that allows the detection of the completeness of
+   the reaction.
+7. Why is Fe(NH4)2(SO4)2 often used in redox titrations instead of FeSO4? Choose the correct
+   answer:
+              FeSO4 is not stable and get quickly oxidized by the oxygen in the air.
+              Fe(NH4)2(SO4)2 is more soluble than FeSO4.
+              Fe(NH4)2(SO4)2 is a cheaper reagent than FeSO4.
+
+Data at 298 K:
+
+E°(MnO4‒/Mn2+) = 1.51 V /SHE
+E°(Fe3+/Fe2+) = 0.77 V /SHE
+E°(C(+m)/C(+n)) = 1.33 V /SHE
+
+
+
+Problem 12. Reaction progress kinetics
+     Kinetic investigations of multistep organic reactions are crucial for fundamental mechanistic studies
+and are also necessary for practical applications of organic synthesis. Reaction progress kinetic analysis
+is a methodology that makes use of the voluminous data sets that are now readily obtained from
+continuous monitoring of reactions. The figure below shows a Heck transformation catalyzed by a
+palladium complex together with the sequence of steps in a typical catalytic cycle where the substrate 1
+reacts with the catalyst 4 to form an intermediate 5 (rate constant k1). The reverse reaction is associated
+with a rate constant k‒1. Further reaction of this intermediate with a second substrate 2 delivers the
+product 3 and regenerates the catalyst 4 (rate constant k2). The exact nature of the palladium complexes
+4 and 5 is unknown.
+
+
+
+
+1. Express the rate r of the reaction as a function of the rate constant k2 and the instantaneous
+   concentrations of 2 and 5 ([2] and [5], respectively).
+2. Express the total concentration in catalyst [4]tot as a function of [4] and [5].
+3. Assuming that intermediate 5 is in a steady-state regime, show that the rate r of the reaction
+   can be written as:
+                                              𝑘1 𝑘2 [1][2][4]tot
+                                       𝑟=
+                                            𝑘−1 + 𝑘1 [1] + 𝑘2 [2]
+
+Let us define a parameter called [“excess”], which is equal to the difference in the initial
+concentrations of the two substrates:
+                                    [“excess”] = [2]0 – [1]0
+Hence we can write:
+                           [2] = [2]0 ‒ [1]0 + [1] = [“excess”] + [1]
+
+
+
+
+51st IChO – Preparatory problems                                                                        34

@@ -1,0 +1,48 @@
+Code:                                                           Name:
+
+
+4B-5    Answer for multiple choice question: (b) 40-50%
+
+  Calculation:
+             Method 1:
+                 4/3 × π× rAuNPs3 = 4/3 × π× rAu3 × NAu                       ∴ rAuNPs3 = rAu3 × NAu
+                 Surface area of a gold nanoparticle:                      SAuNPs = 4π rAuNPs2
+                 ∴ SAuNPs = 4π rAu2 NAu2/3
+                 NS ≈ SAuNPs / π rAu2 = 4 NAu2/3
+                 P ≈ NS / NAu = 4/ NAu1/3
+                 NAu ≈ 1000
+                 P ≈ 40%
+
+        or
+             Method 2:
+
+
+
+
+                                                       rAuNPs
+
+                           r ' AuNPs = rAuNPs − 2rAu
+
+
+
+
+                                                            3          3
+                      '
+           VAuNPs VAuNPs         ⎛ rAuNPs ⎞ ⎛ rAuNPs
+                                                   '
+                                                     ⎞   ⎛ °⎞ ⎛
+                                                               3         ° 3
+                                                                          ⎞
+                 −               ⎜        ⎟ ⎜−       ⎟   ⎜15 Α⎟ − ⎜12.12 Α⎟
+                         ×100% = ⎝ Au ⎠ ⎝ 3 Au ⎠ ×100% = ⎝    ⎠ ⎝         ⎠ ×100% ≈ 47%
+            V       VAu             r              r
+       P% ≈ Au
+               VAuNPs                                              ° 3
+                                        ⎛ rAuNPs ⎞             ⎛    ⎞
+                VAu                     ⎜        ⎟             ⎜15 Α⎟
+                                        ⎝ rAu ⎠                ⎝    ⎠
+
+
+
+
+                                                                  10

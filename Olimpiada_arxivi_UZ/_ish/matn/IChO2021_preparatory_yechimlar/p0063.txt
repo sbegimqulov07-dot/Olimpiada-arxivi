@@ -1,0 +1,56 @@
+Task 4. Hinokitine: synthesis of a deep-red-colored natural product
+
+1.     Hinokitine is a 3:1 complex of hinokitiol and iron(III) ion with the molecular formula (MF)
+       C30H33FeO6 and a molecular weight (MW) of 545.43 g mol-1. The theoretical yield of hinokitine
+       can be calculated from the amounts of the reactants hinokitiol (MF = C10H12O2 and MW = 164.20)
+       and iron(III) nitrate nonahydrate (MF = FeH18N3O18 and MW = 403.99) used in the synthesis.
+
+
+
+            O
+                  OH                                                          O
+                                                                          O        O
+        3               + Fe(NO3)3•9H2O                                       Fe
+                                                                          O        O
+                                                                              O
+
+
+
+
+2.     Nitric acid (HNO3)
+
+3.     There are 8 isomers in total, including enantiomers (D and L) of hinokitine, depending on the
+       position of the isopropyl groups (right or left)
+                                 right               left
+
+
+
+                        O                                        O
+                   O         O                              O         O
+                        Fe                                       Fe
+right              O         O                              O         O             left
+                        O                                        O
+
+
+
+                                     right    left
+(right, right, right)                        (left, left, left)
+                                 right               left
+
+
+left                                                                               right
+                        O                                        O
+                   O         O                              O         O
+                        Fe                                       Fe
+                   O         O                              O         O
+                        O                                        O
+
+
+
+                                     right    left
+(right, right, left)                         (left, left, right)
+
+
+
+
+                                                                61

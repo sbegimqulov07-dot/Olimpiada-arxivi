@@ -1,0 +1,42 @@
+                                                                                                12
+spheres are blocked by the red spheres from the top and do not participate in the catalytic
+reaction.
+       Let NAu be the number of the yellow spheres in Fig. 3b. The number of the red spheres in
+Fig. 3a is equal to 1/3 NAu. The total number of Au atoms involved in catalytic reaction in Fig. 3a
+is 1/3 NAu(red) + 1/3 NAu (yellow). The rate of the reaction in case (а) is:
+                                                           1
+                                      r2  4r1  r2 (red)  r1 ,
+                                                           3
+where r2(red) and 1/3r1 are partial rates for the red and yellow spheres, respectively.
+                                        1
+                                  4r1  r1
+                        TOF (a)         3 : r1  3(11 / 3r1 )  11
+       Finally,                 
+                        TOF (b)    1
+                                      N Au N Au      r1
+                                   3
+
+
+Problem 10. Kinetic puzzles
+
+
+Below are given the mechanisms of these reactions, established by various experimental
+methods. However, the limited data given in the text of a problem allow multiple mechanisms.
+Therefore the only two criteria for the correct solutions are: 1) the consistency of the mechanism
+with the rate law; 2) the chemical sense.
+
+
+1. The schematic mechanism is:
+       2H+ + Br– + MnO4– ↔ H2MnO4Br                           K      fast
+       H2MnO4Br + H+ + Br– → H3MnO4 + Br2                     k      limiting
+       H3MnO4 → products                                             fast
+At low concentrations of proton and bromide the equilibrium of the first reaction is shifted to the
+left, hence the concentration of the complex H2MnO4Br is
+                  [H2MnO4Br] = K[MnO4–][Br–][H+]2 ≈ Kс(MnO4–)с(Br–)с2(H+)
+At high concentrations of proton and bromide the equilibrium of the first reaction is shifted to
+the right, hence the concentration of complex H2MnO4Br equals the total concentration of
+permanganate:
+                                      [H2MnO4Br] ≈ с(MnO4–)
+The rate of the reaction
+                           2MnO4– + 10Br– + 16H+ = 2Mn2+ + 5Br2 + 8H2O
+is half of that of the rate-determining step:

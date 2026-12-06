@@ -1,0 +1,52 @@
+Task 1. Analysis of the saponification rate using a pH meter
+
+Purpose
+Although the hydrolysis of esters is very slow in itself, it is significantly accelerated by the presence
+of acids or bases, which act as catalysts. A typical ester hydrolysis reaction is the saponification of fats
+and oils, which produces soap. In the saponification reaction using sodium hydroxide, hydroxide ions
+are consumed because the organic acids produced react with sodium hydroxide. In the saponification
+of ethyl acetate using sodium hydroxide, the reaction rate, v, is proportional to the product of the
+concentration of ethyl acetate, [CHK COOC/ HA ], and the concentration of hydroxide ions, [OH . ] ,
+according to:
+
+                                     𝑣 = 𝑘/ [CHK COOC/ HA ] [OH . ]
+
+where k2 is the rate constant of the second-order reaction.
+When ethyl acetate is present in excess relative to sodium hydroxide, the concentration of ethyl acetate
+can be considered constant during the reaction. The reaction under such conditions is known as a
+pseudo-first-order reaction. By defining the reaction rate constant 𝑘46 as:
+
+                                        𝑘46 = 𝑘/ [CHK COOC/ HA ],
+
+the reaction rate, v, can be expressed as:
+
+                                              𝑣 = 𝑘46 [OH . ]
+
+Therefore, the reaction rate constants 𝑘46 and 𝑘/ can be obtained by examining the change in the
+hydroxide ion concentration over time. In this experiment, the concentration of the hydroxide ion
+during the saponification of ethyl acetate is monitored using a pH meter, and the reaction rate constant
+is determined by analyzing the results.
+
+Chemicals
+ Substance                 Name                                            State    GHS Codes
+ C4H8O2                    Ethyl acetate                                   liquid   H225, H320, H332,
+                                                                                    H335, H336
+ NaOH                     Sodium hydroxide aqueous solution            liquid       H315, H318, H371
+ C6H4(COOH)(COOK) Potassium hydrogen phthalate aqueous                 liquid       Not applicable
+                          solution (pH = 4 standard solution)
+ KH2PO4                   Potassium dihydrogen phosphate aqueous liquid H320
+                          solution (pH = 7 standard solution)
+ Na2HPO4                  Disodium hydrogen phosphate aqueous          liquid H320
+                          solution (pH = 7 standard solution)
+ Na2B4O7・10H2O*           Sodium tetraborate aqueous solution          liquid H360
+                          (pH = 9 standard solution)
+ NaHCO3                   Sodium hydrogen carbonate aqueous            liquid Not applicable
+                          solution (pH = 10 standard solution)
+ Na2CO3                   Sodium carbonate aqueous solution            liquid H318, H332, H335,
+                          (pH = 10 standard solution)                          H336
+*If students use the pH = 9 standard solution, it should be prepared by the mentor. Otherwise, a pH =
+10 standard solution should be used.
+
+
+
+                                                   108

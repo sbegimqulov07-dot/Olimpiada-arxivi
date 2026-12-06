@@ -1,0 +1,55 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P4. A chemical oscillator and its activation energies
+P4.1 The yellow colour observed is due to Br2 formation and its disappearance due to malonic
+     acid bromination:
+                                   –
+                              BrO3 + 5 Br– + 6 H+ → 3 Br2 + 3 H2 O
+              HOOC–CH2 –COOH + Br2 → HOOC–CHBr–COOH + Br– + H+                  / ×3
+     Overall:
+                                     –
+           3 HOOC–CH2 –COOH + BrO3 + 2 Br– + 3 H+ → 3 HOOC–CHBr–COOH + 3 H2 O
+
+P4.2 A typical t = 114.25 s (may depend significantly on the reactor geometry, stirring rate etc.)
+              [Br–] = 5.0 mM, thus d[Br−]/dt = 5.0 / 114.25 mM s−1 = 4.38 × 10−2 mM s−1.
+      The average period of oscillation in the BZ oscillator with the same temperature and the
+      same [Ce(III)] was 96.19 s, consuming 96.19 × 4.38 × 10−2 mM s−1 = 4.21 mM Br−. According
+      to the stoichiometry shown above, this corresponds to 6.32 mM malonic acid. The bromide
+      for each cycle comes from the oxidative degradation of bromomalonic acid.
+
+P4.3 In the list of the bromine-containing species, we need to look at the bromine oxidation states
+     and at the numbers of bromine atoms. Only two of the species can be combined with the
+     one-electron oxidation of Ce3+ to Ce4+ to give the desired 1:1:n stoichiometry for the
+     reactants and an integer stoichiometric coefficient for the reduced bromine-containing
+     product. The two species are BrO3− and BrO2, capable of undergoing one-electron reduction
+     to BrO2 and HBrO2, respectively:
+                                Ce3+ + BrO–3 + 2 H+ → Ce4+ + BrO2 + H2 O
+                                     Ce3+ + BrO2 + H+ → Ce4+ + HBrO2
+      However, the oxidation must proceed with BrO2, because plenty of BrO3− was observed to
+      be present side by side with the reduced Ce3+ during the Br-inhibited reaction in part I.1.
+      BrO2 is produced from BrO3− and HBrO2:
+                                     –
+                                 BrO3 + HBrO2 + H+ → 2 BrO2 + H2 O
+      The equations for Ce3+ oxidation and BrO2 production can be combined in two ways,
+      eliminating either BrO2 or HBrO2. Nevertheless, both results are autocatalytic:
+                       BrO–3 + HBrO2 + 2 Ce3+ + 3 H+ → 2 HBrO2 + 2 Ce4+ + H2 O
+                           BrO–3 + BrO2 + Ce3+ + 2 H+ → 2 BrO2 + Ce4+ + H2 O
+      Bromide ions inhibit the autocatalytic cycle by consuming HBrO2:
+                                     Br– + HBrO2 + H+ → 2 HBrO
+
+P4.4 A typical set of results is as follows:
+                        Induction                      Periods of oscillation / s
+        [Ce] / mM
+                        period / s             1st        2nd               3rd       Average
+            2.5           152.18           88.43         86.55             86.23        87.07
+            5.0           149.78           96.97         94.92             96.69        96.19
+
+      As the concentration of cerium was doubled, the induction period was practically not
+      affected, it decreased only negligibly. On the contrary, the average period of oscillations
+      increased slightly. The increase was, however, only by about 10%. These results suggest
+      that the reactions of cerium are the fast ones, and not rate-determining.
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                     www.50icho.eu         9

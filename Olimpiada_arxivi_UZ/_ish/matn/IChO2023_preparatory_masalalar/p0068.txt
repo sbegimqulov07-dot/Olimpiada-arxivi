@@ -1,0 +1,56 @@
+                                                                           Q18-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                        English (Official)
+
+
+
+    18.3    Calculate the expected CO2 to CO ratio, 𝑎/𝑏, in the exhaust gas.
+
+The binary compound iron carbide has a carbon mass faction of 𝑤𝑡%C = 6.67%. Particles with a lower
+carbon content are comprised of 𝛾-iron and iron carbide while particles with a higher carbon content are
+comprised of iron carbide and elemental carbon.
+
+    18.4    Choose the correct answer for the composition of the particles produced in task 3.
+              □ The particles are comprised of 𝛾-iron and iron carbide.
+              □ The particles are comprised of iron carbide only.
+              □ The particles are comprised of iron carbide and elemental carbon.
+
+Using a co-feed of acetylene (C2 H2 ) in addition to the feed rates in Figure 1, even stronger reducing
+conditions were achieved and nanomagnets with an average carbon mass fraction 𝑤𝑡%C = 9.4% were
+produced. The obtained spherical particles have an iron carbide with a radius of 30.0 nm. The density of
+iron carbide and graphite are 7.69 g cm−3 and 2.26 g cm−3 respectively. In bulk graphite, the distance
+between two graphene layers is 0.335 nm.
+
+    18.5    Calculate the total volume 𝑉𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒 of a particle in nm3 .
+
+
+    18.6    Calculate the average thickness 𝑑𝑠ℎ𝑒𝑙𝑙 of the carbon shell on a particle. Use 𝑉𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒 =
+            137300 nm3 if you could not solve task 5.
+
+
+    18.7    Calculate the number 𝑛𝑙𝑎𝑦𝑒𝑟𝑠 of graphene layers that were on average deposited on the
+            nanoparticles. Use 𝑑𝑠ℎ𝑒𝑙𝑙 = 2.0 nm if you could not solve task 6.
+
+The obtained particles were functionalized to carry amine functional groups. The amine-functionalized
+particles were further reacted with stearoyl chloride, CH3 (CH2 )16 COCl, to demonstrate their surface re-
+activity. Their elemental compositions are reported below.
+
+
+                                   Element i    𝑤𝑡%𝑖,𝑏𝑒𝑓𝑜𝑟𝑒   𝑤𝑡%𝑖,𝑎𝑓𝑡𝑒𝑟
+                                   C            9.38          11.05
+                                   H            0.02          0.31
+                                   N            0.16          0.16
+
+
+    18.8    Write a balanced reaction equation for the amine-functionalized particles with stearoyl
+            chloride. Use R-NH2 to abbreviate an amine functional group on the particles’ surface.
+
+
+    18.9    Calculate the yield for the reaction. The mass increase of a particle due to the occurred
+            reaction can be neglected.
+
+
+    18.10   Calculate the average coverage of amine groups before the reaction in nm−2 .

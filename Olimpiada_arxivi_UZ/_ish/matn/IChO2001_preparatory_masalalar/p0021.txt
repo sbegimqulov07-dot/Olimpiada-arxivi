@@ -1,0 +1,53 @@
+                                            33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+Theoretical Problems
+
+Problem 1 Water
+
+Water, the commonest substance around us, is an excellent system to understand
+many concepts of thermodynamics. It exists in three different phases: solid (ice),
+liquid and vapour. [At high pressures, different solid phases of ice exist, but we do
+not consider them here.] The phase diagram for water, which gives the pressure
+versus temperature curves for its different phases in equilibrium, is shown below :
+
+A.    Phase diagram
+
+
+
+
+                                      223
+              Pressure / bar
+
+
+
+
+                                                 Solid          Liquid
+
+                                     1.01
+
+                               6.11 x 10−
+                                            3
+                                                                         Vapour
+
+
+
+
+                                            0            0.01     100             374
+                                                           Temperature / °C
+                                                Phase diagram of water (not to scale)
+
+a.    At what temperature and pressure do all the three phases of water coexist in
+      equilibrium?
+
+b.    What is the effect of decrease of pressure on boiling point of water and
+      melting point of ice, as seen from the phase diagram?
+
+c.    The liquid-vapour coexistence curve ends at the point Pc = 223 bar and Tc =
+      374oC. What is the significance of this point?
+
+d.    What is the phase of water at T = 300 K, P = 12.0 bar; T = 270 K, P = 1.00
+      bar?
+
+
+ Mumbai, India, July
+                                                                                                     11

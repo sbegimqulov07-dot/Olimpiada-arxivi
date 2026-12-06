@@ -1,0 +1,53 @@
+It is seen that the only possible variant is E1catalyzed transfer of adenosine monophos-
+phate residue on phytanic acid molecule:
+                                                                   NH2
+                                                             N         N
+                                       R      O              N     N
+                                            O P O
+                                       O      O-         O
+
+                                                        OH OH
+
+
+
+4. It is seen from the table in the task that the number of carbon atoms in prystanic acid is:
+4·3 (propionyl CoA) + 3·2 (acetyl CoA) + 1 (formyl CoA) = 19.
+
+
+According to a-cycle reactions, E3 catalyzed stage results in splitting off a monocarbon
+fragment attached to CoA. At the other stages including that catalyzed by E2 no changes
+in the number of carbon atoms in phytanic acid metabolites is observed (note that reaction
+equations are given). Thus, A contains 19+1=20 carbon atoms.
+
+
+For determination of the molecular formula of saturated phytanic acid: hydrogen – 20·2,
+oxygen – 2 (both in one carboxylic group). Finally, C20H40O2. Note that it is given that phy-
+tanic acid can be represented as R-COOH, where R is hydrocarbon residue. Thus, R
+does not contain functional groups (including hydroxyl or carboxylic). Empirical formula:
+C10H20O.
+
+
+5. In the scheme of b–oxidation discussed in question 1, acetyl CoA is the product which is
+finally split off from a fatty acid:
+                      FAD           FADH2                              H20
+          O                                         O                                             OH O
+                             1.3.                                             4.2.
+  R           S CoA                         R            S CoA                              R               S CoA
+
+                                                                                     NAD+
+
+                                                                                                1.1.
+
+                                                                                  NADH + H+
+
+
+                                                    O                      2.3.               O        O
+
+                                                R       S CoA      O                    R                  S CoA
+                                                                              HS-CoA
+                                                             H3C
+                                                                   S CoA
+
+
+
+                                                    139

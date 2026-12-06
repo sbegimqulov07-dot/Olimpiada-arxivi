@@ -1,0 +1,52 @@
+Problem 10. French stone flower
+
+     Laumontite is a natural zeolite, a hydrated
+calcium        aluminosilicate      of      formula
+(CaO)x(A)y(B)z∙yH2O, where A and B are oxides.
+It dehydrates in dry air and becomes then very
+brittle. Due to this property, it was first called
+zéolithe efflorescente (stone flower). But then the
+mineral was named after the French mineralogist
+F. Gillet de Laumont who discovered it in 1785.
+     Laumontite crystallizes into a monoclinic
+crystal system of parameters: a = 1.49 nm,
+b = 1.37 nm, c = 0.76 nm, α = γ = 90°, β = 112°,
+Z = 4. Its density is ρ = 2.17 g cm‒3. After heating
+in dry air, the mineral loses 15.3% of its mass, and
+no further mass change is then observed.               Laumontite from Espira-de-l’Agly deposit,
+                                                           France (© Christian Berbain)
+1. Calculate the stoichiometry y of the
+   water crystallized in laumontite.
+Hint 1: the volume of a monoclinic unit cell is V = abc × sin β.
+Hint 2: the mass m of 4 (CaO)x(A)y(B)z∙yH2O in one unit cell is: m = 4 M/NA, where M is the
+molar mass of the mineral and NA Avogadro’s constant. Also, m = ρV, where ρ is the density
+and V the volume of a unit cell.
+
+To determine the composition of this mineral, 0.500 g of laumontite was placed in a crucible
+and 2 mL of concentrated hydrochloric acid were then added to it and heated up to 90 °C. The
+sample was then washed with distilled water and dried under 120 °C for a few hours. The
+insoluble residue was placed in another crucible (m0 = 14.375 g). It was then calcined at a
+temperature of 900 °C to constant weight. The final mass of the crucible and its content was
+found to be m1 = 14.630 g. The residue is a pure binary compound that does not contain chlorine
+atoms.
+2. Determine the nature of A and B and the values of x and z.
+
+Some samples of laumontite are orange. This coloration is caused by the presence of an
+impurity, an element E that partly substitutes calcium, yielding the compound of formula:
+                                   (EiCa(1‒i)O)x(A)y(B)z∙yH2O
+The dissolution of a 0.500 g sample in nitric acid led to the formation of the same precipitate
+as before. The filtrate was separated. When a few drops of NH4SCN are added to the filtrate,
+the solution turns bright red. The filtrate was then neutralized with an excess of a concentrated
+aqueous solution of ammonia (NH3) until complete formation of a precipitate. The latter was
+filtered, washed with water and redissolved in 1 mol L‒1 sulfuric acid (H2SO4) followed by the
+addition of an excess of zinc powder. The excess of metallic zinc was removed by filtration and
+the solution was then transferred to a 100.0 mL volumetric flask and brought up to volume with
+distilled water.
+A 20.0 mL aliquot was transferred into a titration flask and potentiometrically titrated (using a
+saturated calomel electrode (SCE) as a reference) by 5.15 mL of a 2.00 mmol L‒1 solution of
+Ce(SO4)2 in 1 mol L‒1 of H2SO4.
+3. Identify the impurity E.
+4. Write the equations of the reactions corresponding to the aliquot preparation and titration.
+
+
+51st IChO – Preparatory problems                                                                   31

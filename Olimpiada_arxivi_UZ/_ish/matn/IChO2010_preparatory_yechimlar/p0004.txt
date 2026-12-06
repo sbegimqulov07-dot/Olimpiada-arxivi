@@ -1,0 +1,63 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+    The density of air under standard conditions is
+            M 28.0 × 0.8 + 32.0 × 0.2           28.8          1
+    d air =   =                       =                    ×         = 1.18 × 10−24 [g ⋅ nm −3 ] .
+            V         RT / p            8.314 × 298 /101325 (109 ) 3
+
+
+
+    This air density is larger than that of the fullerene with n carbon atoms, and n should be
+    large enough so that
+     d air > d ⇒
+                                        12.0 π
+    1.18 × 10−24 >                                             ×10−23 ≈ 5.22n −1/2 ×10−20 [g ⋅ nm −3 ]
+                        ⎛          0.1046 ⎞
+                        ⎜ 0.0255 −        ⎟ × 0.0255n − 0.1046
+                        ⎝             n ⎠
+                                2
+           ⎛ 5.22 ×10−20 ⎞
+    ∴n > ⎜            −24 ⎟
+                            = 1.96 × 109.
+           ⎝ 1.18 × 10 ⎠
+    In this case, the minimum radius of the “molecular balloon” is
+             0.0255n − 0.1046   0.0255 ×1.96 × 109 − 0.1046
+    r=                        =                             = 1.99 × 103 [nm] .
+                   4π                      4π
+
+
+Problem 4
+a) From the figure, the interval between the peaks can be determined to be 500[480–550]
+cm–1.
+  The corresponding wavelength λ = 1 × 10–2/500[480–550] = 2.0[1.82–2.08] × 10–5 m
+  Then, the corresponding energy Ev = NAhc/2.0[1.82–2.08] × 10–5 = 6.0[5.7–6.6] kJ·mol–1.
+             Ev =         6.0 [5.7–6.6] kJ·mol–1
+
+
+Problem 5
+          m1m2                                       1× 1 14 ×14 16 × 16
+a) μ =           ; therefore, μ H 2 : μ N 2 : μO 2 =      :       :        = 1 : 14 : 16
+         m1 + m2                                     1 + 1 14 + 14 16 + 16
+
+
+         c       3.0 × 108 ms −1
+b) ν =       =                   = 6.0 × 1014 s −1
+         λ       500 ×10 m −9
+
+
+                       1          1           1
+wavenumber =               =           =              = 2.0 ×10 4 cm −1
+                     500 nm 500 × 10 m 500 × 10 −7 cm
+                                    −9
+
+
+
+
+c) According to the energy-conservation principle, the wavenumber of the Raman
+   scattering light should be 20000 – 4160 = 15840 cm-1. The corresponding wavelength is
+   ~631 nm.
+
+
+Preparatory Problems                                                                                     3
+Solutions

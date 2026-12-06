@@ -1,0 +1,52 @@
+                                                                           Preparatory Problems, Practical
+
+
+B. 1. Plot ln                   versus time.
+
+
+        time               Absorbance       ln(At/Ao)
+              0              1,392              0
+              10             1,379         -0,00938
+              20             1,372         -0,01447
+              30             1,364         -0,02032
+              40              1,36         -0,02326
+              50             1,348           -0,032
+              60             1,343         -0,03584
+              70             1,333         -0,04331
+              80             1,329         -0,04631
+              90             1,321         -0,05235
+
+                   0
+
+          -0.01
+
+          -0.02
+ lin(At/Ao)
+
+
+
+
+          -0.03
+
+          -0.04
+
+                                      y = -0.00056x - 0.00239
+          -0.05
+                                            R² = 0.99291
+
+          -0.06
+                       0             20         40          60        80        100
+                                                  time (min)
+
+
+
+
+Slope gives us the first order rate constant. k = 5.6×10-4 min-1
+
+              2. Estimate the first order rate constant from the plot.
+
+
+              3. Explain why absorbance values can directly be used for concentrations.
+
+
+                                                                 92

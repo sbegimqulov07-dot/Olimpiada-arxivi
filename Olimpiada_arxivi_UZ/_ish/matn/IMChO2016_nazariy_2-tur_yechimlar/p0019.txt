@@ -1,0 +1,36 @@
+50th International Mendeleev Olympiad, 2016                                                    Moscow
+2nd theoretical tour                                                                          Solutions
+molecular mass of A equals 19.3·72.04 = 1390 g/mol (19·72.04 = 1369 g/mol is acceptable)
+(1 point for the gross formula, 2 points for the molecular mass, 3 points in total).
+4.    Synthesis of a salt of phosphoric-molybdanic acid is described. Since this is a non-redox
+reaction, the ammonium salt is produced. Its general formula is (NH4)2z–6y–5PMoyOz (the index for
+ammonium is written accounting for the electric neutrality condition). Then, a set of the equations
+can be written:
+                        0.0165 = 30.97/[18.04(2z–6y–5) + 30.97 + 95.96y + 16z]
+                       0.6136 = 95.96y/[18.04(2z–6y–5) + 30.97 + 95.96y + 16z]
+      Solution of the set gives 30.97/0.0165 = 96.96y/0.6136, and y = 12, z = 40. Finally:
+          12(NH4)2MoO4 + H3PO4 + 21HNO3 → (NH4)3PMo12O40↓ + 21NH4NO3 + 12H2O
+      The stoichiometric complex with chitosan contains 2790/3 = 930 anions of B per the
+polycation macromolecule.
+      Note. The salt B is in fact water-insoluble and thus does not react with chitosan. However, the
+anion of the corresponding acid is bound to chitosan in the above-calculated ratio (1 point for
+reaction scheme, 1 point for the formula, 1 point for the complex composition, 3 points in total).
+5.    а) H3O+ + Br–
+      b) H3O+ + CH3COO–
+Any other pairs coinciding with the answers to i) 1, 2, and 4 are acceptable (0.25 point for each ion,
+1 point in total).
+6.    The entropy decrease due to localization of the components of a polyelectrolyte reaction is
+lower when the polymerization degree of the components is higher. The reason is that the entropy
+of a polymer chain is initially lower than that of the corresponding number of free monomer
+molecules, whereas the entropy of the polyelectrolyte complex in the precipitate is independent of
+the polymerization degree of the components. Then the sequence is C < B < A. When all the three
+mentioned acids are present in chitosan solution, polyacrylic acid is predominantly involved in the
+complex formation. The mass fraction of carbon is the highest of all the elements in both chitosan
+and polyacrylic acid; hence, its fraction will be the highest in the complex as well. (0.75 point for
+the correct order (0.25 point in the case of A↔B displacement, 0.25 point for the choice of the
+element, 1 point in total).
+
+
+
+
+                                                - 19 -

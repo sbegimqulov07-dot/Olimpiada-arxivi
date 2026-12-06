@@ -1,0 +1,44 @@
+Theory IChO 2020
+
+
+
+                                                                            Q5-3        English (Oﬃcial)
+
+
+    5.2     Calculate the energies (in J) of the lowest two energy levels                      13.0pt
+
+
+    5.3     Draw the wavefunctions of the lowest two energy levels with proper labelling       15.0pt
+            the x-axis.
+
+
+    5.4     Sketch the energy level diagram up to n = 4 showing the relative spacing.          8.0pt
+
+
+    5.5     What is the total 𝜋-energy (in J) of the molecule?                                 12.0pt
+
+
+    5.6     Calculate the wavelength (in nm) at which the transition between the highest       10.0pt
+            occupied and lowest unoccupied energy levels occurs.
+
+Use the particle in a two-dimensional box model to answer questions 5.7–5.8.
+
+
+
+
+     Figure 3. Schematic representation of the conjugated carbon atoms of β-carotene in a two-
+     dimensional box.
+
+Assume that the conjugated segment is made up of carbon atoms that are all-trans to each other. The
+motion of the 𝜋-electrons is studied in the two-dimensional rectangular box with the dimensions L𝑥 =
+26.0 Å, L𝑦 = 3.0 Å (Figure 3).
+
+    5.7     Calculate the energies (in J) of the highest occupied and the lowest unoccupied    17.0pt
+            energy levels and the wavelength (in nm) at which the transition between these
+            energy levels occurs.
+
+
+
+    5.8     What should be the L𝑥 value (in Å) in order for the molecule to absorb light at    12.0pt
+            the experimental λ𝑚𝑎𝑥 =455 nm if L𝑦 is kept constant at 3.0 Å. (Assume that the
+            quantum numbers for homo and lumo are the same as in the question 5.7.)

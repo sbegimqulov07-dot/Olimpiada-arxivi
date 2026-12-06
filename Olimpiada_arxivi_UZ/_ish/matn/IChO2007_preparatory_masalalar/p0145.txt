@@ -1,0 +1,44 @@
+   H: n(C): n(H) : n(O) = 75.97/12.01 : 12.78/1.01 : 11.25/16.00 = 9 : 18 : 1;
+   I: n(C) : n(H) : n(O) = 72.42/12.01 : 11.50/1.01 : 16.08/16.00 = 6: 11.33 : 1.
+
+
+Empirical formula of I is C18H34O3. Fatty acid H cannot contain less carbon atoms than its
+metabolite. It should also contain two oxygen atoms (monocarbonic acid). Thus, the mo-
+lecular formula of H is C18H36O2.
+
+
+H is a saturated fatty acid. Formally, one oxygen atom substitutes two hydrogen atoms in
+H to give I. There are several options for such substitution, namely formation of: 1) car-
+bonyl group; 2) epoxide; 3) unsaturated double bond and hydroxyl group at another carbon
+atom; 4) oxygen containing heterocycle. One of singlets corresponds to hydrogen atom of
+a carboxyl group (integral intensity is minimal). Thus, I is free of hydrogen atoms with the
+same intensity, and hydroxyl group, -CH-CH- fragment in epoxide cycle, and -CH- frag-
+ment in heterocycle are impossible. Carbonyl group is the only variant left, aldehyde group
+being impossible, since it produces a singlet with the same integral intensity as carboxyl
+group. Keto group is the final choice. This group should be located at [(ω)-1] carbon atom,
+because only in this case the methyl group would give a singlet with integral intensity three
+times higher than that of the carboxyl group. All multiplets give signals with integral inten-
+sity of 2 (higher than 1 and lower than 3). Thus, H is a linear fatty acid without branching
+(only nonequivalent CH2 groups are present between terminal carbon atoms).
+
+
+Finally,
+
+                                                       COOH                H
+
+                O
+                                                       COOH
+                                                                            I
+5. All reactions of ω-1-pathway are two-electron oxidations of a fatty acid. Reverse analy-
+sis shows that I is formed from the corresponding secondary alcohol.
+                                                                COOH
+                         OH
+
+
+
+This alcohol is formed (do not forget two electrons) directly from stearic acid. (H) by oxy-
+genase reaction Thus, H is converted into I in two steps.
+
+
+
+                                             145

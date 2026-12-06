@@ -1,0 +1,55 @@
+4.      Considering that migration activation energy is three times smaller than vacancy
+activation energy, we obtain DfU 0v = 180.75 kJ∙mol–1, ЕA = 60.25 kJ∙mol–1. As vacancy
+formation energy is supposed to be equal to vacancy formation enthalpy and the entropy is
+neglected, DfG0v = DfU0v = 180.75 kJ∙mol–1. Vacancy concentration at 800K (2 points):
+
+                                      æ 180750 ö               -14
+                             cv = expç -          ÷ = 3.77 ×10
+                                      è 8.31× 800 ø
+5.      The equilibrium concentration is too small (about 10–14) even at high temperatures,
+thus the material with vacancy concentration 1/64 = 1.5∙10–2 does not exist in equilibrium
+conditions (1 point).
+6.      The vacancy (like any atom in the cell) is surrounded by 8 nearest neighbors, thus k = 8.
+                                                    3
+The distance to the neighbor:                  d = 2 ∙ a0. The jump frequency:
+
+     D0 =
+                 (
+          n × 8 × 23 × a0   ) =n × a
+                            2
+                                       2
+                                            Þ n=
+                                                   D0
+                                                        =
+                                                              0.01
+                                                                        = 1.2 ×1013 с -1 = 1.2 ×1013 Hz (2 points)
+                  6
+                                   0
+                                                   a0
+                                                      2
+                                                          (2.87 ×10 )
+                                                                   -8 2
+
+
+7.      At formation of (200) surface each surface atom loses 4 of 8 nearest neighbors (it can
+be seen looking at the central atom in figure). Thereby, the vacancy formation energy on
+(200) surface is twice smaller than inside the metal: DfUv0 (200) = 90.4 kJ∙mol–1. For the
+surface (110) the central surface atom loses 2 of 8 nearest neighbors. Thereby, the vacancy
+formation energy on (110) surface is 25% smaller than inside the metal: DfU 0v (110) =
+= 135.6 kJ∙mol–1 (2 points).
+
+
+Problem 3 (author D.G. Syrlybaeva)
+1.      a) Hydrogen - at the cathode, oxygen - at the anode. Equations of processes (0.5
+points for each equation, 1 point in total):
+                                           C(-):    2Н2О + 2e– = H2 + 2OH–,
+                                           A(+):    4OH– - 4e– = O2 + 2Н2О.
+        b) Let us find the number of g-decays 60Co per time unit (source activity). According
+to the law of radioactive decay N(t) = N0exp(-kt), where N – current number of cobalt nuclei,
+N0 – their initial number, k = ln2 / t½ – decay constant. For the rate of interest we have
+-dN / dt = (ln2 / t½)N0, as the cobalt quantity will change negligibly in 1 hour. The number
+of radioactive nuclei in 2 grams of 60Co is NA / 30. t½ = 5.3∙3600∙24∙365 = 1.67∙108 sec.
+Thus, having regard to the contribution of g-radioactivity, equal 10–3, for the activity of the
+source one obtains (0.5 points):
+
+                                                          -3-

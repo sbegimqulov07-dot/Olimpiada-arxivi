@@ -1,0 +1,37 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: THEORETICAL
+
+
+
+
+Ammonia is a major metabolic compound and the importance of its sensitive detection has been
+emphasized recently because of its correlation with specific diseases. In normal physiological
+conditions, ammonia can be expelled from slightly alkaline blood and emanated through the
+skin or exhaled with the breath. Dysfunction in the kidney or liver that converts ammonia to
+urea can result in an increase in the ammonia concentration in breath or urine. Consequently,
+the detection of the ammonia present in breath or urine can be used for the early diagnostics of
+liver or stomach diseases. The development of sensor devices for measuring ammonia with a
+sensitivity of 50 ppb–2 ppm and with a fast response time is highly desired.
+
+For that purpose, I was used to prepare a fiber-optic ammonia gas sensor. Exposure of this
+sensor to ammonia changes the transmittance of the fiber-optic. By using an appropriate
+spectrometer, ammonia gas in different concentrations was passed through the sensor and the
+change in transmittance was measured. The results of these measurements are listed in the Table
+below.
+
+                                                             [NH3] (ppm)   Sensor response
+                                                                           (%)
+                                                             0.500         –0.2540
+                                                             1.00          –0.7590
+                                                             2.00          –1.354
+                                                             4.00          –1.838
+                                                             7.00          –2.255
+                                                             9.00          –2.500
+                                                             11.0          –2.600
+                                                             20.0          –2.947
+                                                             25.0          –3.152
+                                                             30.0          –3.256
+
+
+
+
+                                                                                             75

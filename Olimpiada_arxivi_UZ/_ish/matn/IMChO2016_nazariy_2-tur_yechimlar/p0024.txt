@@ -1,0 +1,41 @@
+50th International Mendeleev Olympiad, 2016                                                      Moscow
+2nd theoretical tour                                                                            Solutions
+
+
+                        SECTION V. ORGANIC CHEMISTRY
+Problem 1 (author D.V. Kandaskalov)
+1.    Х is the product of the Robinson annulation. In 2-methylcyclohexane-1,3-dione atom C2 is
+the most acidic as the formed anion is stabilized in this case by two carbonyl groups. So, we can
+write down structural formula of the Robinson annulation product.
+
+
+
+
+      According to the problem condition, the second reaction consists of Michael addition but
+annulation product is not formed. From the molecular formula of Y, which has no annulated rings,
+we can conclude that Y formation is accompanied by methanol elimination. This is possible if the
+enolate ion attacks ester moiety producing new five-membered ring. There are two possibilities:
+ester funcation is attacked by either carbon or oxygen atom. In the first case product should have
+three carbonyl groups. This is not consistent with the problem condition. Therefore, Y is formed by
+the oxygen atom attack (structural formulae of X and Y – 1 point for each, 2 points in total)
+
+
+
+
+2.    Molecular formula of В demonstrates that two carbon atoms were introduced into the molecule
+of A during the methylation step. Therefore, molecular formula of A is С11Н16О. This formula
+differs from formula of Х by the absence of one oxygen atom and presence of two hydrogen atoms.
+Indeed, the first step is the Wolff-Kishner reduction. X has two carbonyl groups; unconjugated one
+is the more active. As a result, this group is selectively reduced. Unsaturated ketones under Wolff-
+Kishner conditions are usually transformed into cyclopropanes but this reaction is impossible for X
+due to restrictions by the molecular geometry. Regiochemistry of A methylation can be easily
+determined by comparison with the structure of widdrol. Firstly, two methyl groups in this
+terpenoid are connected to the same carbon atom. Secondly, their position as well as position of
+C=C bond show that deprotonation leads to methylation at the a-position to the carbonyl group
+with the simultaneous C=C bond shift. Then, the second carbonyl group is reduced. However,
+molecular formula of D is the same as that of В. It means that СН2 group in С is oxidized to С=О.
+In this compound allylic carbon atom is oxidized easier than other atoms. Two next steps are the
+
+
+
+                                                - 24 -

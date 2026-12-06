@@ -1,0 +1,64 @@
+                                                                               Q7-2
+Theory
+
+
+
+                                                                                           English (Official)
+
+
+    7.1     Write the rate equations for reactions 1–3 using 𝘬𝟣 , 𝘬𝟤 , and 𝘬𝟥 as the correspond-   1 pt
+            ing rate constants, which are independent of the carbon chain length.
+            SOLUTION:
+            (𝟣) 𝘳𝟣 = 𝘬𝟣 [𝘡 ][=]𝜌   0.5 pt
+            (𝟤) 𝘳𝟤 = 𝘬𝟤 [𝘟 ]     0.25 pt
+            (𝟥) 𝘳𝟥 = 𝘬𝟥 [𝘠 ]     0.25 pt
+
+
+
+Chain termination step, producing the oligomers, is a first order reaction competing with reaction 1.
+
+
+    7.2     Write i) the chemical equation and ii) rate equation of termination. Use 𝘬𝘵 as         2 pt
+            the corresponding rate constant.
+            SOLUTION:
+            𝘡 → 𝘓𝘯 𝘔 + 𝘙 − 𝘊 𝘏 𝟤 − 𝘊 𝘏 𝟤 − 𝘊 𝘏 = 𝘊 𝘏 𝟤   1 pt
+            𝘳𝘵 = 𝘬𝘵 [𝘡 ]  1 pt
+
+
+
+    7.3     Find the value of 𝜌 which ensures that the product mixture of olefins shows            4 pt
+            the required ratio of products in accordance with the Schulz–Flory distribution
+            when the reaction is run in a closed system. Derive a formula for this case that
+            gives 𝛼 as the function of rate constants.
+            SOLUTION:
+            The final product alkene is produced in the termination step. In each cycle, 𝘡
+            can either participate in the chain carrier step (𝟣), or the termination step (𝘵).
+            The probability that a product molecule is formed from 𝘡 is the ratio of the rate
+            of termination and the sum of the rates of carrier step (𝟣) and termination step
+            (𝘵):
+                      𝘬𝘵 [𝘡 ]             𝘬𝘵
+            𝘱 = 𝘬 [𝘡 ]+𝘬           𝜌 = 𝘬 +𝘬 [=]𝜌
+                  𝘵      𝟣 [𝘡 ][=]      𝘵  𝟣
+            In able to obtain the Flory distribution from the mechanism, this probability
+            needs to be independent of the concentrations. This requires 𝜌 = 𝟢, so ze-
+            roth order dependence in chain carrying step (𝟣) on the concentration of free
+            ethene.
+                 2 pt with explanation; only the final value is 0.5 p
+
+            If this is the case, the Flory parameter 𝛼 is the same as the probability of prop-
+            agation.
+            𝛼 = 𝘬 𝘬+𝘬
+                    𝟣
+                            2p
+                 𝘵   𝟣
+
+
+
+
+Aluminum alkyls are used as co-catalysts in the ethene oligomerization process. It was found that they
+also catalyzed the Friedel–Crafts alkylation of the aromatic solvents used for the oligomerization.
+
+
+In a typical oligomerization reaction, an alkylated aromatic compound Q was isolated from the complex
+reaction mixture of ethene oligomerization in toluene as solvent. The alkylated aromatic compound Q
+has the molecular formula C11 H16 and its 1 H NMR spectrum contains the following peaks.

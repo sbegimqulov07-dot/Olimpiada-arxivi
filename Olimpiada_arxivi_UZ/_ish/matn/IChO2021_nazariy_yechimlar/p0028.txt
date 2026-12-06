@@ -1,0 +1,61 @@
+                                                                                Q4-2
+IChO
+
+
+
+                                                                                           English (Official)
+
+
+The solubility, 𝑆, of zinc (concentration of zinc in a saturated aqueous solution) is given in eq. 5.
+
+
+
+
+    A.1      When the equilibria in eq. 1–4 are established, calculate the pH range                6pt
+             in which [Zn(OH)2 (aq)] is the greatest among [Zn2+ (aq)], [Zn(OH)2 (aq)] and
+             [Zn(OH)2−
+                     4 (aq)].
+
+
+
+  Solution 1:
+  From [Zn(OH)2 (aq)] > [Zn2+ ]:
+    𝐾sp
+          < 𝐾1 (1')
+  [OH− ]2
+  Solve this for [OH− ]:
+  pH > 8.4
+  [Zn(OH)2 (aq)] > [Zn(OH)2−
+                          4 ]:
+  𝐾1 > 𝐾2 [OH− ]2 (2')
+  Solve this for [OH− ]:
+  pH < 11.8
+  Thus,
+  8.4 < pH < 11.8
+
+  Solution 2:
+  From (1):
+  log[Zn2+ ][OH− ]2 = log Ksp
+  log[Zn2+ ] = log Ksp − 2 log [OH− ]
+  From (2'):
+  log[Zn(OH)2 (aq)] = log K1
+  [Zn(OH)2 (aq)] > [Zn2+ ]:
+  log Ksp − 2 log [OH− ] < log K1 (1')
+  log Ksp − 2 (pH − 14) < log K1
+  From (3'):
+  log([Zn(OH)2−         − 2
+                4 ]/[OH ] ) = log K2
+               2−
+  log[Zn(OH)4 ] = 2 log[OH− ] + log K2
+  [Zn(OH)2 (aq)] > [Zn(OH)2− 4 ]:
+  log K1 > 2 log[OH− ] + log K2 (2')
+  log K1 > 2 (pH − 14) + log K2
+  Thus,
+  8.4 < pH < 11.8
+
+  6 points in total:
+  3 points for 8.4 < pH
+  3 points for pH < 11.8.
+  Partial point:
+  If correct answers are not obtained;
+  (1′) and (2′): 2 points each.

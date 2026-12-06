@@ -1,0 +1,48 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+                                  𝑘12 [𝐁]0 −𝑘 𝑡 𝑘1 𝑘2 [𝐁]0 −𝑘 𝑡
+                                −         𝑒 1 +           𝑒 2 =0
+                                  𝑘2 − 𝑘1        𝑘2 − 𝑘1
+
+                                            𝑘2 𝑒 −𝑘2 𝑡 = 𝑘1 𝑒 −𝑘1 𝑡
+
+                                                               𝑘1
+                                              𝑒 (𝑘1 −𝑘2 )𝑡 =
+                                                               𝑘2
+
+                                 𝑘1        0.031
+                                  ln   ln (0.0048)
+                                 𝑘2
+                          𝑡=        =               = 71.2 min
+                             𝑘1 − 𝑘2 0.031 − 0.0048
+
+7. For Xe to form because of β− decay, salt F must contain an isotope of iodine:
+
+                                        K 𝑝IE𝑛 →− K + + 𝑝XeE𝑛
+                                                  β
+
+                                            39.1             270.7 − 𝑝
+                         0.1262 =                     → 𝐴E =
+                                       39.1 + 𝑝 + 𝑛𝐴E            𝑛
+
+If we temporarily assume that p = 126.9, we obtain the following:
+
+   n           1          2             3                4             5      6        7            8
+
+   𝐴E        143.8       71.9          47.9           35.9 ⁓ Cl       28.8   23.9   20.5 ⁓ F   17.9 ⁓ O or F
+
+
+
+
+Fluorine is excluded as an element in the problem, and oxygen does not match in valence, which
+means that element E is chlorine and n = 4.
+
+𝑝 = 270.7 − 35.45 ∙ 4 = 129.
+
+So, E is 129XeCl4 and F is K129ICl4.
+
+
+
+
+                                                       12

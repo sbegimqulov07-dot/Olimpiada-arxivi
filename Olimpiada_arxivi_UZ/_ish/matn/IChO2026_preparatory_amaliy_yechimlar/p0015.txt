@@ -1,0 +1,59 @@
+               The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+We can draw the graph of pH = f(VNaOH) function to clearly demonstrate the equivalence points:
+                 12
+
+
+                 10
+
+
+                  8
+
+
+                  6
+
+
+                  4
+
+
+                  2
+
+
+                  0
+                      0                      5                 10                  15               20
+
+
+There are two pH jumps: the first one is big at 6.0-6.5 mL range, the second is smoother at 12.5-13.0
+mL range.
+
+VNaOH    0.0     □    0.5        □   1.0     □   1.5    □    2.0    □    2.5   □    3.0   □   3.5   □    4.0    □   4.5
+
+VNaOH    4.5     □    5.0        □   5.5     □   6.0    X    6.5    □    7.0   □    7.5   □   8.0   □    8.5    □   9.0
+
+VNaOH    9.0     □    9.5        □ 10.0 □ 10.5 □ 11.0 □ 11.5 □ 12.0 □ 12.5 X 13.0 □ 13.5
+
+VNaOH   13.5     □ 14.0 □ 14.5 □ 15.0 □ 15.5 □ 16.0 □ 16.5 □ 17.0                                   □    17.5   □ 18.0
+
+VNaOH   18.0     □ 18.5 □ 19.0 □ 19.5 □ 20.0 □ 20.5 □ 21.0 □ 21.5                                   □    22.0   □ 22.5
+
+Q7. For a more precise titration, it is convenient to select the first jump, as it's more precise than the
+2nd one. Potentiometry results for the 6.0-6.5 mL range of NaOH by adding 0.1 mL probes of the
+titrant are shown below:
+
+VNaOH      6.0            6.1         6.2        6.3        6.4         6.5
+
+  pH      4.36            6.42        6.91       7.15       7.32        7.45
+
+So, the 1st equivalence point is at 6.0-6.1 mL range due to it shows the highest pH change.
+Q8. The salt contains 2 acidic protons.
+Q9-10. Using 6.1 mL volume for the 1st equivalence point, we calculate the molar mass of the salt as
+follows:
+                                            1.0040
+                             𝑀=                            ≈ 181 g/mole.
+                                                   −3 250
+                                   0.182 ∙ 6.1 ∙ 10 ∙
+                                                      50
+This value is sum of different parts of the salt:
+                                     181 = MR + 110.5 + 18m → MR + 18m = 70.5.
+
+                                                             15

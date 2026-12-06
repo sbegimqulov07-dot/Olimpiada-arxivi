@@ -1,0 +1,50 @@
+                                                                                Q1-4
+IChO
+
+
+
+                                                                                           English (Official)
+
+
+
+
+where 𝑘1 [s−1 Pa−1 ], 𝑘2 [s−1 ] and 𝑘3 [s−1 ] are the reaction rate constants and 𝑃H2 is the pressure of H2 .
+Among the sites available on the surface, 𝜃 (0 ≤ 𝜃 ≤ 1) is the fraction occupied by H atoms. It is assumed
+that adsorption and desorption are fast compared to absorption (𝑟1 , 𝑟2 ≫ 𝑟3 ) and that 𝜃 remains constant.
+
+    B.1      𝑟3 can be expressed as:                                                               5pt
+
+
+
+
+             Express 𝐶 using 𝑘1 and 𝑘2 .
+
+
+  From 𝑟1 , 𝑟2 ≫ 𝑟3 and 𝑟1 = 𝑟2 + 𝑟3 ,
+  𝑟1 = 𝑟2 .
+  Then 𝑘1 𝑃H2 (1 − 𝜃)2 = 𝑘2 𝜃2 (1')
+  Solve for 𝜃:
+             1
+  𝜃=                    (2')
+                𝑘2
+      1+√
+              𝑃H2 𝑘1
+  From 𝑟3 = 𝑘3 𝜃 ∶
+             𝑘3
+  𝑟3 =
+                  𝑘
+       1+√ 2
+               𝑃H 2 𝑘 1
+               𝑘
+  Thus, 𝐶 = 1
+               𝑘2
+  5 points in total:
+  5 points for the final correct answer.
+  partial points:
+  (1′) and (2′): 2 points each.
+
+A metal sample with a surface area of 𝑆 = 1.0 × 10−3 m2 was placed in a container (1L = 1.0 × 10−3 m3 )
+with H2 (𝑃H2 = 1.0 × 102 Pa ). The density of hydrogen-atom adsorption sites on the surface was 𝑁 =
+1.3 × 1018 m−2 . The surface temperature was kept at 𝑇 = 400 K. As the reaction (1) proceeded, 𝑃H2
+decreased at a constant rate of 𝑣 = 4.0 × 10−4 Pa s−1 . Assume that H2 is an ideal gas and that the volume
+of the metal sample is negligible.

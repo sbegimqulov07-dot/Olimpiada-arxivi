@@ -1,0 +1,51 @@
+                             RT ln K = - D rG o = - Gprod(
+                                                     o - Go
+                                                          react       )
+ o , Go are molar Gibbs energies for products and reactants, respectively. If Go in-
+Gprod react                                                                    prod
+
+creases, the equilibrium constant K goes down.
+
+
+
+
+Problem 6. IN WHICH DIRECTION DOES A CHEMICAL REACTION PROCEED?
+
+
+1. The standard Gibbs energy of the reaction (1) is equal to the Gibbs energy of formation
+of NiO, multiplied by two:
+                                 o = 2×(–72.1) = – 144.2 kJ/mol
+                               DG1900
+
+
+The equilibrium constant and the equilibrium partial pressure of oxygen at 1900 K are:
+
+                                 æ DG o ö
+                                        ÷ = exp æç -
+                     1                                 144200 ö
+               K=          = exp ç -                              ÷ = 9215 ,
+                  p (O 2 )       ç RT ÷          è   8.314 × 1900 ø
+                                 è      ø
+                                       1
+                         p (O 2 ) =      = 1.085 × 10 -4 atm = 0.0825 Torr.
+                                       K
+
+If the oxygen pressure is above the equilibrium value, the reaction will proceed from the
+left to the right to reach the equilibrium state. So the answer is
+                                 0.0825 Torr < p(O2) < 1.00 Torr.
+
+
+2. The reaction proceeds forward as long as DG, not DG° is negative! The following equa-
+tion is valid for the reaction (2):
+
+                                      DG = DG o + RT ln p (CO) 2
+(solid reactants and products are considered to be pure substances, they do not contribute
+to this equation). The reaction proceeds from the left to the right if DG < 0:
+
+                                       DG o > - RT ln p (CO) 2 ,
+                                                     æ DG o ö
+                                        p (CO) < exp ç -    ÷
+                                                     ç 2 RT ÷
+                                                     è      ø
+
+                                                  104

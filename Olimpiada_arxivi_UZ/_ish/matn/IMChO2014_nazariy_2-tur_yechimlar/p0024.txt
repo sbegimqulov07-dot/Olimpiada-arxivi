@@ -1,0 +1,35 @@
+      Part of iron hydroxide could have reacted with iodide before forming a complex with
+fluoride ions; however, the problem states that this reaction is slower. Answer: the result
+will be underestimated (1 point for at least two of the three reactions listed above, 0.5 points
+for a correct answer – only applies if reactions are also written).
+Problem 3 (author A.V. Garmash)
+1.    Cathode (0.5 points); 2H+ + 2e– → H2 or 2H2O + 2e– → H2 + 2OH– (at the cathode,
+0.5 points);
+      2H2O – 4e– → O2 + 4H+ (at the anode, 0.5 points; 1.5 points in total)
+2.    c(H2SO4) = m(H2SO4) / V(H2SO4) = n(H2SO4)M(H2SO4) / V(H2SO4)
+      n(H2SO4) = ½ n(e–) = ½Q / F              Q = 4.50∙10–3 ∙ (8∙60 + 48.6) = 2.379 C
+      n(H2SO4) = ½ · 2.379 / 96485 = 1.232∙10–5 mol
+      c(H2SO4) = 1.232∙10–5 ∙ 98.079 / 0.00100 = 1.21 g/L (2 points).
+3.    At pH 8.5 the excessive OH– concentration is equal to 108.5–14 = 3.2∙10–6 М
+(0.5 points). The initial H+ concentration in the analyzed solution is 1.232∙10–5 ∙ 2 / 0.026
+(solution total volume in L) = 9.5∙10–4 М. The relative error: 3.2∙10–6 / 9.5∙10–4 =
+= 0.0034 (+0.34%) (1 point, 1.5 points in total).
+4.    a)    Lower (0.5 points); E < E0 + (0.059/2)lg[Ni2+] = –0.228 – 0.059 ∙ 3 / 2 =
+= –0.317 V (1 point for the numerical value, 1.5 points in total).
+      b)    Side reaction: 2H+ + 2e– → H2 (or 2H2O + 2e– = H2 + 2OH–) (1 point).
+5.    For the reaction Ni2+ + 2e– = Ni, 100% current efficiency will be observed until the
+reaction 2H+ + 2e– = H2 begins, i.e. until the equilibrium potentials become equal:
+      E0(Ni2+/Ni) + (0.059/2)lg[Ni2+] = E0(H+/H2) + (0.059/2)lg[H+]2 (2 points), or
+      –0.228 + (0.059/2)lg[Ni2+] = 0 – 0.059 ∙ 2 ∙ 6.0/2.
+      Therefore, at рН 6.0 we have:
+lg[Ni2+] = (–0.059 ∙ 6 + 0.228) ∙ 2/0.059 = –4.27; [Ni2+] = 5.4∙10–5 М (1 point, 3 points in total).
+      5.4∙10–5 М of nickel remains in the solution.
+6.    The prerequisite of 100% current efficiency is the same:
+      E0(Ni2+/Ni) + (0,059/2)lg[Ni2+] = E0(H+/H2) + (0.059/2)lg[H+]2 (1 point)
+[Ni2+] = c(Ni) / (β6[NH3]6) = 1∙10–6 / (2 ∙ 108 ∙ 26) = 7.8∙10–17 M
+      –0.228 + (0.059/2)lg 7.8∙10–17 = 0 – 0.059pH
+      Therefore рH > 11.9 (0.5 points for "higher", 1.5 points for the numerical value;
+3 points in total).
+
+
+                                               - 24 -

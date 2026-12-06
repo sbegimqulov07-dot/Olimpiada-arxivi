@@ -1,0 +1,46 @@
+IChO-2015                                                Solutions to Preparatory Problems
+
+5a.
+                               O      O                                           O        O
+                  F                             H                   F
+                                           O                                                   OH
+B=                                                       C=
+
+                  N            N
+                                       O
+                                           Mn
+                                                O
+                                                                    N             N
+                                                                                       .
+                                     O          OH
+       HN                                                     HN
+                                           O
+
+
+                  d [MnO4 ]     k1K1K2 [NF][MnO4 ]0 [OH  ]
+5b.    rate =               =
+                      dt       1  K1[OH  ]  K1K2 [OH  ][NF]
+(use the quasi-equilibrium approximation for the first two reactions and material balance with
+respect to [MnO4–], for details see Naik et al., Ind. Eng. Chem. Res. 2009, 48, 2548–2555).
+
+
+
+
+Problem 34. Temperature dependence of the reaction rate of disproportionation
+
+
+1.     Plot b.
+
+
+2.     A = [Mn(C2O4)3]3–
+
+
+3.     Mn2+ + 6H2C2O4 + MnO4– = [Mn(C2O4)3]3– + 4H2O + 4H+.
+
+
+4.     2[Mn(C2O4)3]3– + 6H+ = 2MnC2O4 + 2CO2 + 3H2C2O4.
+
+
+
+
+                                                    62

@@ -1,0 +1,58 @@
+                                                                             Q3-4
+IChO
+
+
+
+                                                                                      English (Official)
+
+
+
+   B.1      The absorbance of the gas at 𝜆B1 measured from direction 𝑥 (𝑙 = 𝑙𝑥 ) was 𝐴B1      6pt
+            both at the initial state and after the equilibrium. Determine the ratio 𝜀D /𝜀M
+            at 𝜆B1 , where 𝜀D and 𝜀M represent the absorption coefficients of D and of M,
+            respectively.
+
+
+ Solution 1:
+ The absorbance at the initial state is:
+       𝜀 𝑛
+ 𝐴B1 = D 0 𝑙𝑥
+        𝑉0
+ The absorbance after equilibrium is:
+       𝜀 𝑛 + 𝜀 M 𝑛M
+ 𝐴B1 = D D          𝑙𝑥
+             𝑉
+ From the ideal gas law, the following relationship is obtained:
+ 𝑛0    𝑃     𝑛 + 𝑛M
+    =      = D        (*1)
+ 𝑉0   𝑅𝑇        𝑉
+ From these equations, the following relationship is obtained:
+       𝜀 𝑛        𝜀 (𝑛 + 𝑛M )      𝜀 𝑛 + 𝜀M 𝑛M
+ 𝐴B1 = D 0 𝑙𝑥 = D D           𝑙𝑥 = D D         𝑙𝑥
+        𝑉0            𝑉                 𝑉
+ → 𝜀D 𝑛M = 𝜀M 𝑛M
+ → 0 = (𝜀M − 𝜀D )𝑛M
+ As 𝑛M > 0 after the equilibrium, 𝜀D = 𝜀M holds at 𝜆B1 .
+
+ Solution 2:
+ Using the ideal gas law, the absorbance at the initial state is expressed as:
+       𝜀 𝑛          𝑃
+ 𝐴B1 = D 0 𝑙𝑥 = 𝜀D      𝑙 (*2)
+         𝑉0        𝑅𝑇 𝑥
+ The absorbance after equilibrium is:
+       𝜀 𝑛 + 𝜀 M 𝑛M       𝜀 𝑝 + 𝜀 M 𝑝M
+ 𝐴B1 = D D           𝑙𝑥 = D D          𝑙𝑥 (*3)
+             𝑉                 𝑅𝑇
+ From these equations, the following relationship is obtained:
+          𝑃      𝜀 𝑝 + 𝜀M 𝑝M
+ 𝐴B1 = 𝜀D    𝑙𝑥 = D D         𝑙𝑥
+          𝑅𝑇          𝑅𝑇
+ Using the fact that 𝑝D = 𝑃 − 𝑝M ,
+ 𝜀D 𝑃 = 𝜀D (𝑃 − 𝑝M ) + 𝜀M 𝑝M = 𝜀D 𝑃 + (𝜀M − 𝜀D )𝑝M
+ → 0 = (𝜀M − 𝜀D )𝑝M
+ As 𝑝M > 0 after the equilibrium, 𝜀D /𝜀M = 1 holds at 𝜆B1 .
+
+ 6 points in total:
+ 3 points for showing conversion using ideal gas law (either eq. *1, *2, or *3).
+ Full marks when the correct relationship between 𝜀D and 𝜀M is shown even without any derivation
+ written.

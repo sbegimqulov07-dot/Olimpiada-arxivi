@@ -1,0 +1,44 @@
+                                  32nd International Chemistry Olympiad  Preparatory Problems
+
+
+Problem 7 An Unstable Solid
+Ammonium hydrogen sulphide, NH4HS(s), is an unstable compound which easily
+decomposes to NH3(g) and H2S(g):
+        NH4HS(s) = NH3(g) + H2S(g)
+The following thermodynamic data at 25 °C are given:
+
+
+     Compound                     H,/(kJ mol1)                  S,/(J K1 mol1)
+
+     NH4HS(s)                     156.9                         113.4
+
+     NH3(g)                       45.9                          192.6
+
+     H2S(g)                       20.4                          205.6
+
+
+
+a.      Calculate DH,, DS, and DG, at 25 °C for the above reaction.
+b.      Calculate the equilibrium constant Kp at 25 °C for the above reaction.
+c.    Calculate the equilibrium constant Kp at 35 °C for the above reaction assuming
+      that both DH, and DS, are independent of temperature.
+Suppose an amount of 1.00 mol NH4HS(s) is introduced into an empty 25.00 L
+container.
+d.      Calculate the total pressure in the container when the decomposition reaction has
+        reached equilibrium at 25 °C. The volume of NH4HS(s) may be neglected.
+e.      Calculate the resultant total pressure in the container if the volume of the
+        container is changed to 100.00 L in the above experiment.
+
+Problem 8 Electrochemistry
+Electrochemical techniques are often used to determine solubilities of sparingly soluble
+salts. As the electromotive force is a linear function of the logarithm of the
+concentration, very small concentrations can be determined.
+This problem deals with an electrochemical cell consisting of two half-cells separated
+by a salt bridge. The left-hand side (referring to the cell diagram) is a Zn(s) rod
+immersed in a 0.200 M Zn(NO3)2(aq) solution, and the right-hand side is an Ag(s) rod
+immersed in a 0.100 M AgNO3(aq) solution. Each solution has a volume of 1.00 L and a
+temperature of 25 °C.
+
+
+
+Copenhagen, Denmark, July 2000                                                              5

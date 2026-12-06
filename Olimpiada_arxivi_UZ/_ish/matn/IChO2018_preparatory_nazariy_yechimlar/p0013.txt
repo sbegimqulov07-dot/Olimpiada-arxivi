@@ -1,0 +1,51 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                                             𝑥𝑦
+                                      𝐾a =      = 10−9.12 = 7.59 × 10−10
+                                              𝑐
+     where we assumed 𝑐 − 𝑐 ∗ − 𝑦 ≈ 𝑐 in the denominator of the last equation. These three
+     equations constitute a system of equations from which we get
+                                𝑥 3 + 𝐾a∗ 𝑥 2 − (𝐾a 𝑐 + 𝐾a∗ 𝑐 ∗ )𝑥 − 𝐾a 𝐾a∗ 𝑐 = 0
+     or
+                            𝑥 3 + 0.022𝑥 2 − 1.21 × 10−7 𝑥 − 8.35 × 10−14 = 0
+     We can solve this equation e.g. with any on-line solver of cubic equations
+                                         𝑥 = 6.12 × 10−6 mol dm−3
+     Which corresponds to
+                                      pH = −log (6.12 × 10−6 ) = 5.21
+
+
+     It is possible to avoid solving cubic equations by an iterative solution. In the first step, we
+     assume that 𝑦 ≈ 0. The equation for 𝐾a∗ then transforms to
+                                                      𝑥 𝑦∗     𝑦∗2
+                                             𝐾a∗ =          ≈
+                                                     𝑐∗ − 𝑦∗ 𝑐∗ − 𝑦∗
+     y* can be calculated from the quadratic equation
+                                             𝑦 ∗ 2 + 𝐾a∗ 𝑦 ∗ − 𝐾a∗ 𝑐 ∗ = 0
+                      −0.022 + √0.0222 + 4 × 5.5 × 10−6 × 0.022
+               𝑦∗ =                                             = 5.5 × 10−6 mol dm−3
+                                         2
+     Next, we update the concentration of the anion in the ground state y from the corresponding
+     equilibrium constant
+                                                        (𝑦 ∗ + 𝑦) 𝑦
+                                                 𝐾a =
+                                                             𝑐
+     From which y can be obtained by solving a quadratic equation
+                                               𝑦 2 + 𝑦 𝑦 ∗ − 𝐾a 𝑐 = 0
+     This again leads to the quadratic equation
+                          𝑦 2 + 𝑦 × 5.5 × 10−6 − 7.59 × 10−10 × 5.0 × 10−3 = 0
+                        −5.5 × 10−6 + √(5.5 × 10−6 )2 + 4 × 7.59 × 10−10 × 5 × 10−3
+                   𝑦=
+                                                     2
+                                         𝑦 = 6.2 × 10−7 mol dm−3
+     The concentration of [H + ] is
+                      𝑥 = 𝑦 ∗ + 𝑦 = 5.5 × 10−6 + 6 × 10−7 = 6.1 × 10−6 mol dm−3
+                                       pH = − log(6.1 × 10−6 ) = 5.21
+     We could now repeat the whole cycle: with the first estimate of x, we would get a new value
+     of 𝑦 ∗ and continue with these new values of y and x until convergence is reached. At the
+     level of precision in our calculations, the concentration is already converged in the first
+     iteration. Generally, more iterative cycles would be needed.
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                            www.50icho.eu   12

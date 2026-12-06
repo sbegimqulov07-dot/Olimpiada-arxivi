@@ -1,0 +1,59 @@
+Problem 22: Buffer solutions
+1. The equilibrium, which governs the concentration of H+ within the solution is
+HCOOH!          HCOO− + H+
+               [ H + ][ HCOO − ]
+Hence K a =                       = 2.1× 10 − 4
+                  [ HCOOH]
+and since [HCOOH] ≈ 0.200 M and [HCOO−] ≈ 0.150 M
+                        0.200
+[H + ] = 2.1 × 10 -4 ×         = 2.8 × 10 − 4 M
+                        0.150
+and pH = 3.55.
+2. Since sodium hydroxide reacts with formic acid:
+HCOOH + OH− → HCOO− + H2O
+the concentration of formic acid in the solution is reduced to
+[HCOOH] = 0.200 M – 0.0100 M = 0.190 M
+and the concentration of formate is increased to
+[HCOO−] = 0.150 M + 0.0100 M = 0.160 M
+                                    0.190
+Therefore: [H + ] = 2.1 × 10 -4 ×            = 2.5 × 10 − 4 M
+                                    0.160
+and pH = 3.60
+Note that the addition of sodium hydroxide, which is a strong base, causes a very
+small increase of the pH of the solution.
+3. Let V the volume of the solution of sodium hydroxide. Therefore, the final volume
+of the solution will be (100.0 + V) mL and the number of mmol of CH3COOH and
+OH− which are mixed are 100.0 mL × 0.150 mmol/mL = 15.00 mmol and V mL ×
+0.200 mmol/mL = 0.200×V mmol, respectively. From the reaction:
+CH3COOH + OH− → CH3COO− + H2O
+it is obvious that the amount of acetate produced is 0.200×V mmol and the amount of
+acetic acid which remains unreacted is (15.00 – 0.200×V) mmol. Hence, the concen-
+tration of each constituent in the buffer solution is:
+                   (15.00 - 0.200 × V)
+[CH 3 COOH] =                             M
+                         100.0 + V
+                         0.200 × V
+and [CH 3 COO − ] =                 M
+                        100.0 + V
+From the acid dissociation constant expression of acetic acid
+       [CH 3 COO − ][H + ]
+ Ka =                         = 1.8 × 10 −5
+          [CH 3 COOH]
+                     [CH 3 COO − ]    K
+it can be derived                  = +a
+                     [CH 3 COOH] [H ]
+             0.200 × V
+                       M
+            100.0 + V            1.8 × 10 −5
+and                           =
+       (15.00 - 0.200 × V)           × −5
+                            M 1.0 10
+             100.0 + V
+from which V = 48.21 cm-3.
+4. a
+5. (i) c, (ii) b
+6. (i) b, (ii) d
+7. (i) c, (ii) c
+
+
+                                               54

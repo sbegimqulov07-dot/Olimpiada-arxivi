@@ -1,0 +1,49 @@
+                                                                        Preparatory Problems
+
+
+     ΔG° ( CuBr(s) + e → Cu + (aq) + Br − (aq) ) = +42.1 kJ mol−1 .
+
+     Using ΔG° = − RT ln K s , K s = 4.2 × 10−8
+
+b)   Since [Br–(aq)] = 1.0×10−4 M, [Cu+] = 4.2×10−4 M
+
+                                                     RT ⎛ p1/2 2 ⎞ RT
+c)   Using the Nernst equation, E2 − E1 =              ln ⎜      ⎟=   ln 2 = .0089 V
+                                                     F ⎝ p11/ 2 ⎠ 2 F
+
+
+
+Problem 14           Electrochemical equilibria
+a)   Fe3+ (aq) + e → Fe 2+ (aq) ; E° = +0.770 V ; ΔG° = −74.3 kJ mol−1
+
+     Fe3+ (aq) + 6CN − (aq)           Fe(CN)36− (aq) ; K c = 7.9 × 1043 ; ΔG° = −250.4 kJ mol−1
+
+     Fe2 + (aq) + 6CN − (aq)          Fe(CN)64− (aq) ; K c = 7.9 × 1036 ; ΔG° = −210.5 kJ mol −1
+
+     Hence, from the cycle: Fe(CN)36− (aq) + e → Fe(CN)64− (aq) ; ΔG° = −34.4 kJ mol−1 ;
+     E° = +0.356 V
+
+     (1) In + (aq) + e −      In(s)        E ° = −0.13 V, ΔG° = 12.5 kJ mol−1
+b)
+     (2) In 3+ (aq) + 3e −      In(s)      E ° = −0.34 V, ΔG° = 98.4 kJ mol−1
+
+     To balance 3×(1) – (2).
+
+     3In + (aq) + 3e −       2In(s) + In 3+ (aq)   ΔG° = −60.8 kJ mol−1
+
+     K c = 4.5 × 1010
+
+     (1) Tl+ (aq) + e−        Tl(s)        E ° = −0.34 V, ΔG° = 32.8 kJ mol−1
+     (2) Tl3+ (aq) + 3e −       Tl(s)      E ° = +0.72 V, ΔG° = −208.4 kJ mol −1
+
+     3Tl+ (aq) + 3e −        2Tl(s) + Tl3+ (aq)    ΔG° = +306.8 kJ mol−1
+
+
+Problem 15           Photodissociation of Cl2
+                                                            2
+a)   the kinetic energy of the ions is eV = ½ mv ,
+
+     so v = (2 e V / m)1/2 = 128 600 m s–1.
+
+
+                                                   15

@@ -1,0 +1,54 @@
+                                  ST
+                         THE 21        INTERNATIONAL CHEMISTRY OLYMPIAD, 1989
+
+
+
+
+PROBLEM 3
+      Sulphur dioxide is removed from waste gases of coal power stations by washing with
+aqueous suspensions of calcium carbonate or calcium hydroxide. The residue formed is
+recovered.
+3.1 Write all reactions as balanced equations.
+3.2 How many kilograms of calcium carbonate are daily consumed to remove 95 % of
+                                              3
+      the sulphur dioxide if 10000 m /h of waste gas (corrected to 0 °C and standard
+      pressure) containing 0.15 % sulphur dioxide by volume are processed? How many
+      kilograms of gypsum are recovered thereby?
+3.3 Assuming that the sulphur dioxide is not being removed and equally spread in an
+                                                          3
+      atmospheric liquid water pool of 5000 m and fully returned on earth as rain, what is
+      the expected pH of the condensed water?
+3.4 If a sodium sulphite solution is used for absorption, sulphur dioxide and the sulphite
+      solution can be recovered. Write down the balanced equations and point out
+      possible pathways to increase the recovery of sulphur dioxide from an aqueous
+      solution.
+
+
+Note:
+Protolysis of sulphur dioxide in aqueous solutions can be described by the first step
+                                                                                    -2.25
+dissociation of sulphurous acid. The dissociation constant Ka,1(H2SO3) = 10             .
+Assume ideal gases and a constant temperature of 0 °C at standard pressure.
+                         -1                                   -1
+M(CaCO3) = 100 g mol ; M(CaSO4) = 172 g mol .
+_______________
+
+
+
+SOLUTION
+3.1 SO2 + CaCO3 + ½ O 2 + 2 H2O → CaSO4 . 2 H2O + CO2
+      SO2 + Ca(OH)2 + ½ O 2 + H2O → CaSO4 . 2 H2O
+
+
+3.2 Under given conditions:
+                                                     -1
+      n(SO2)/h = v(SO2/h) / V = 669.34 mol h
+      m(CaCO3/d) = n(SO2/h) × M(CaCO3) × 24 h ⋅ d × 0.95 = 1.53×10 kg/d
+                                                                   -1           3
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2               415
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,49 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Now we can depict the structural formulae of both isomeric salts with tetrahedral anions of
+similar shape:
+                                               2-                        2-
+                                      Se                          S
+                         2Na+                            2Na+
+                                 O    S    O                    O Se O
+                                      O                           O
+                                      X                           Y
+
+Based on the formula of Y, it is easy to determine the products of the reduction reaction: sodium
+hydroselenite NaHSeO3 (Y1) and sodium hydrosulfide NaHS (Y2), simultaneously revealing
+reaction (2):
+
+                      Na2SSeO3 + MKH2 → NaHSeO3 + NaHS + MK (2).
+
+Note that all reactions must occur at a physiological pH close to 7.5, which clearly indicates the
+preferential formation of acidic salts of the corresponding acids.
+
+10. Based on the condition, neither X nor Y are natural substrates for any enzymes. A group of
+compounds found in nature that are structurally similar to them is, of course, the thiosulfates (Z),
+for example, sodium thiosulfate Na2S2O3. The active site of the enzyme thiosulfate reductase
+cannot fundamentally distinguish between metabolites that differ by the replacement of one
+sulfur atom with selenium, due to the similar geometric parameters of the anions. The sulfate ion
+also has a similar structure, but it exhibits chemical properties different from those of X and Y.
+
+11. The known substrates X, Y, and Z must be modified in some way to satisfy the conditional
+criterion. The only possible option is to use isotopically labeled sodium salts to increase Mr(X2)
+by one unit (NaH80Se; 80Se is the most common stable isotope of selenium; W is Na280SeSO3) or
+decrease Mr(X1) by one unit (NaH31SO3 or NaHS15OO2; 31S and 15O are radioactive isotopes
+with short half-lives). The second option is obviously unsuitable, so the only other suitable
+candidate is a combined compound – Na282Se34SO3 –where the 34S isotope is stable, and the 82Se
+isotope has a long half-life and extremely low radioactivity, which does not interfere with the
+biochemical experiment. The correct answer is: Na280SeSO3 and Na282Se34SO3.
+
+12. It is logical to assume that thiosulfate is integrated into the metabolism of sulfur-containing
+compounds in archaea. The interconversion of inorganic sulfur and nitrogen compounds is an
+example of energy metabolism, established at the initial stages of evolution, before the advent of
+photosynthesis and requiring no oxygen (the process of sulfate reduction with the simultaneous
+oxidation of organic compounds during anaerobic respiration). Therefore, these archaea, being
+anaerobes, inhabit bodies of water rich in sulfur compounds (e.g., hydrothermal vents or
+hypersaline environments).
+
+
+
+
+                                                    94

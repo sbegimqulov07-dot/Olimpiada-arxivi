@@ -1,0 +1,49 @@
+31st International Chemistry Olympiad Preparatory Problems
+
+
+b)     The information contained in the table of relationship of wavelengths to colors in
+Problem 14 is useful in working out for the answers.
+
+              Table Rewritten formula and color of complexes.
+
+         Complexes                                    λmax , nm    Color
+         1. [Co(NH3)6]Cl3                             475           Yellowish red
+         Hexaamminecobalt(III) chloride
+         2. [Co(H2O)(NH3)5](NO3)3                     495           Red
+         Aquopentaamminecobalt(III) nitrate
+         3. [Co(CO3)(NH3)5]NO3                        510           Red
+         Carbonatopentaamminecobalt(III) nitrate
+         4. [CoF(NH3)5](NO3)2                         515           Red
+         Fluoropentaamminecobalt(III) nitrate
+         5. [CoCl(NH3)5]Cl2                           534           Reddish violet
+         Chloropentaamminecobalt(III) chloride
+         6. [CoBr(NH3)5]Br2                           552           Violet
+         Bromopentaamminecobalt(III) bromide
+
+       (i)    The IUPAC formula and the complex parts are shown in [ ] in the Table
+              above.
+       (ii)   All these complexes can be written in the general form as
+              [Co(NH3)5X](3-n)+ where n = 0 , 1 or 2 depending on X groups. (X = NH3 ,
+              H2O , CO32- , F- , Cl- , Br-).
+
+
+
+
+        The different in λmax arise from the nature of different X groups which exert
+repulsion on the electrons of the d orbitals. The stronger the X group bonds to the central
+metal atom the stronger repulsion would be, rendering shift of λmax to the lower nm ( higher
+energy) or larger ∆0 as described in a). From the λmax shift, we can arrange the strength of
+X as follows.
+
+                            NH3 > H2O > CO32- > F- > Cl- > Br-
+c)
+       (i)    Referring to the wavelength absorbed and the color, free BBDAB absorbs at
+              428 nm (curve A), so the color of free BBDAB should be yellow. For Co-
+              BBDAB complex (curve B) the absorption appears at 540 nm , so the color
+              of the complex would be red-violet.
+       (ii)   The structure of 3,5-diBr-PAMB is rewritten to expose the lone pair
+              electrons it possesses. The atoms with lone pair electrons are the potential
+              sites that can bond to the metal atom. There are six sites altogether , but only
+
+
+42                                                             Bangkok, Thailand, July 1999

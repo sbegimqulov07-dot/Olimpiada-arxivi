@@ -1,0 +1,37 @@
+53rd International Mendeleev Olympiad, 2019                                              Saint Petersburg
+2nd theoretical tour                                                                            Solutions
+2.    Molecular structure of A1 is as follows:
+
+
+
+
+Depending on the path of heterolytic cleavage of the covalent fragment V–O–N (at the V–O or O–N
+bond), this structure can be represented as the following forms differing, according to the task, in
+the nature of the central atom in the cation (and, respectively, anion): (VO3+)(NO3–)3
+(oxovanadium(V) nitrate) and (NO2+)3(VO43–) (nitronium orthovanadate) (0.5 point for molecular
+form, 0.25 point for each ionic form, 1 point in total).
+3.    Since vanadium is bound only to oxygen in the structure of VO(NO3)3 and nitrate is a
+bidentate ligand the coordination number of vanadium in A1 is seven. The only possibility of
+existence of a mirror plane in such structure is the location of the oxygen atom in the plane of one
+of the nitrates and symmetrical location of the other two nitrates with respect to that plane:
+
+
+
+
+The polyhedron which is the closest to this structure is pentagonal bipyramid. (0.75 point for
+coordination number, 0.5 point for polyhedron, 1.25 point in total)
+4.    Compound F contains fluorine and vanadium (since vanadium is contained in the product of
+the F + G interaction, and it can hardly be contained in the silane derivative G). If a molecule of F
+contained fluorine atom. its molar mass would be 19.00/0.4598 = 41.3 g/mol and it could not
+contain vanadium. If a molecule of F contained two fluorine atoms, its molar mass would be
+38.00/0.4598 = 82.6 g/mol, with no reasonable solution. Finally, with three fluorine atoms per an F
+molecule, its molar mass is 57.00/0.4598 = 124.0 g/mol, corresponding to VOF3. Evidently E =
+VOCl3, and reactions 6 – 7 are as follows:
+                                  (6) V2O5 + 3SOCl2 → 2VOCl3 + 3SO2
+                                    (7) VOCl3 + 3HF → VOF3 + 3HCl
+      Since G is a derivative of silane, it most likely contains one silicon atom. Then its molar mass
+is 28.09/0.2438 = 115.2 g/mol, with 87.1 g/mol available for the substituents. The substituents
+giving the singlet signal in 1H NMR spectrum are methyl groups bonded to silicon (in view of the
+
+
+                                                  - 14 -

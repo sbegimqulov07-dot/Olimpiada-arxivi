@@ -1,0 +1,49 @@
+51th International Mendeleev Olympiad, 2017                                                                        Astana
+1st theoretical tour                                                                                             Problems
+Problem 3
+      Alkene oxidation reactions belong to the most widespread methods of C–C double bond
+functionalization in the organic synthesis.
+                                                             O
+                                                    R           H
+                            KMnO4, H2O                       O O                NaOH / H2O
+                   Ia                                                   A                        Ib
+                               0°C
+1.    Write down structural formulae of compound A and stereoisomers Ia and Ib if both Ia and А
+has a plane of symmetry but compound Ib has not.
+      Stereoselectivity of epoxidation of cyclohexenes bearing a substituent at the allylic position
+depends on the nature of this substituent.
+                                 O            OH                                  O
+                             R      H                                       R        H
+                                 O O               CH3COCl                        O O
+                        B                                           C                        D
+                                                        Py
+2.    Write down structural formulae of compounds B – D if epoxidation is determined by either
+steric factor (for one transformation) of intermolecular hydrogen bond formation wherein
+substituent in the cyclohexene moiety is a hydrogen bond donor (for another one).
+      Sharpless developed an enantioselective epoxidation of allylic alcohols                                   CO2Et
+                                                                                                 EtO2C                  H
+based on the use of t-BuOOH as an oxidant and Me(OR)n as a catalyst. Here,
+Me is a transition metal and OR is a chiral ligand. Namely, this ligand is
+                                                                                                      H              OH
+either (+)- or (–)-diethyl tartrate ((+)-DET and (-)-DET, respectively). The                                    OH
+stereochemical formula of (–)-DET is given below as a Newman projection.
+3.    Write down structural formula of (–)-DET using the Fischer projection. Belong this molecule
+to D- or L-hydroxyacids?
+      Racemic mixture of (+)- and (–)-DET is synthesized from but-2-enedioic acid (II) by reaction
+with RCO3H followed by treatment of product with aq. NaOH.
+4.    Write down structural formula of compound II.
+5.    Determine the formula of alcoholate Me(OR)n if spectrum 1Н NMR contains two signals
+(doublet and septet with the relative intensity of 6:1), and wC = 50.7%.
+      To determine a major enantiomer of oxirane, formed in the above                                            (-)-DET
+
+reaction, the Sharpless rule is applied. According to this rule, molecule of                      R       CH2OH
+allyl alcohol derivative is presented by way given below. If (–)-DET is using
+                                                                                             R'           R''
+for epoxidation, epoxide ring is formed above the alkene plane. If (+)-DET is                                   (+)-DET
+
+using, a new ring is formed below this plane.
+      The oxidation of (Z)-tridec-2-en-1-ol (E) using t-BuOOH/Me(OR)n/(-)-DET system into
+compound F is the key step in one of the synthesis of disparlure (pheromone of gypsy moth
+Lymantria dispar).
+
+                                                    -4-

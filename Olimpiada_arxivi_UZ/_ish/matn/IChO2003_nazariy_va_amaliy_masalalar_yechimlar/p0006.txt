@@ -1,0 +1,49 @@
+                                                            Student Code:
+
+QUESTION 15 (1 point)
+Regarding Beer's law, are the following statements correct (Y) or not (N)?
+(a) The absorbance is proportional to the concentration of the
+absorbing compound.                                                           Y   N
+(b) The absorbance is linearly related to the wavelength of the incident light.
+                                                                              Y   N
+(c) The logarithm of transmittance is proportional to the concentration of the
+absorbing compound.                                                           Y   N
+(d) The transmittance is inversely proportional to the logarithm of absorbance.
+                                                                              Y   N
+(e) The transmittance is inversely proportional to the concentration of the
+absorbing compound.                                                           Y   N
+
+QUESTION 16 (1 point)
+Calculate the corresponding wavelength in nanometers (nm) for monochromatic
+radiation with the following numerical characteristics
+(case a) 3000 Å               150 nm ( ), 300 nm ( ), 600 nm ( ), 5000 nm ( )
+(case b) 51014 Hz            150 nm ( ), 300 nm ( ), 600 nm ( ), 5000 nm ( )
+(case c) 2000 cm1            150 nm ( ), 300 nm ( ), 600 nm ( ), 5000 nm ( )
+                6
+(case d) 210 GHz             150 nm ( ), 300 nm ( ), 600 nm ( ), 5000 nm ( )
+
+QUESTION 17 (2.5 points)
+             Absorbance
+
+
+
+
+                         Total concentration of HX
+The absorbance of solutions of the weak acid HX were obtained. Associate the
+expected form of the resulting working curve with those shown in figure, under the
+following conditions:
+(case a) Pure aqueous solutions of HX were used. Only the undissociated species HX
+absorb.                 Curve A ( ), Curve B ( ), Curve C ( ), Curve D ( )
+(case b) Pure aqueous solutions of HX were used. Only the anionic species X
+absorb.                 Curve A ( ), Curve B ( ), Curve C ( ), Curve D ( )
+(case c) All solutions of HX contain an excess of a strong base. Only the undissociated
+HX species absorb.      Curve A ( ), Curve B ( ), Curve C ( ), Curve D ( )
+(case d) All solutions of HX contain an excess of a strong acid. Only the undissociated
+HX species absorb.      Curve A ( ), Curve B ( ), Curve C ( ), Curve D ( )
+(case e) Pure aqueous solutions of HX were used. Both HX and X absorb.
+Measurements were obtained at a wavelength where the molar absorptivities of X
+and HX are equal and different than zero.
+                        Curve A ( ), Curve B ( ), Curve C ( ), Curve D ( )
+
+
+                                          5

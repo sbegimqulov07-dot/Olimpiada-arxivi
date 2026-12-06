@@ -1,0 +1,59 @@
+                            THE FOURTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Moscow 1972, Soviet Union
+
+
+SOLUTION
+a)   Reaction with hydrochloric acid:
+                                                                     3
+     1.52 g – 0.56 g = 0.96 g of a metal reacted and 0.896 dm of hydrogen (0.04 mol) were
+     formed.
+                                                    0.96
+      combining mass of the metal: 11.2 ×                = 12 g
+                                                   0.896
+
+
+     Possible solutions:
+         Relative
+                         Oxidation         Element        Satisfying?
+       atomic mass
+                          number
+       of the metal
+            12                I               C                No
+
+            24                II              Mg               Yes
+
+            36                III             Cl               No
+
+
+     Reaction: Mg + 2 HCl → MgCl2 + H2
+
+
+b)   Reaction with sodium hydroxide:
+                                                                     3
+     1.52 g – 0.96 g = 0.56 g of an element reacted, 0.896 dm (0.04 mol) of hydrogen were
+     formed.
+                                                    0.56
+      combining mass of the metal: 11.2 ×                =7g
+                                                   0.896
+     Possible solutions:
+         Relative
+       atomic mass       Oxidation         Element        Satisfying?
+          of the          number
+         element
+            7                 I               Li               No
+
+            14                II              N                No
+
+            21                III             Ne               No
+
+            28               IV               Si               Yes
+
+
+     Reaction: Si + 2 NaOH + H2O → Na2SiO3 + 2 H2
+
+
+c)   Combining of both elements:
+     0.96 g Mg + 0.56 g Si = 1.52 g of silicide MgxSiy
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,           36
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

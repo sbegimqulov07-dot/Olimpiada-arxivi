@@ -1,0 +1,45 @@
+Problem 8. DMITRY IVANOVICH MENDELEEV: WHAT BESIDES THE PERIODIC TA-
+BLE?
+
+
+The Russian chemist D. Mendeleev is known for his Periodic
+Table of elements. This discovery made him famous world-
+wide. Dmitry Mendeleev has carried out some other interest-
+ing studies as well. Consider two of them.
+
+
+1. Mendeleev was the first to state that every substance has
+“the temperature of the absolute boiling”. Above this tem-
+perature “the substance will stay in the gas phase no matter
+how high the pressure is”. According to Mendeleev “the tem-
+perature of the absolute boiling of water” is 543 °C.
+
+
+     a) What is “the temperature of the absolute boiling”?
+
+
+     b) Indicate the temperature of the absolute boiling in the P-T phase diagram of water.
+
+
+     c) Calculate the temperature of the absolute boiling of water from the Van der Waals
+     equation of state:
+
+                                  æ     a ö
+                                  ç p + 2 ÷ (V - b ) = RT ,
+                                  è    V ø
+     For H2O, a = 5.464 l2×atm×mol–2, b = 0.03049 l×mol–1.
+
+
+2. In Russia many people believe that D. Mendeleev invented the recipe of the famous
+drink “Russian vodka”. We have a chance to check this legend.
+
+
+The fact is that in his Ph.D. thesis Mendeleev characterized some properties of the binary
+system “ethanol-water”. He measured the density r of a series of binary solutions of vari-
+ous compositions W, where W(%) is the weight percent of ethanol in the mixture. The de-
+rivative dr / dW is presented in Fig.1 as a function of W.
+
+
+
+
+                                              18

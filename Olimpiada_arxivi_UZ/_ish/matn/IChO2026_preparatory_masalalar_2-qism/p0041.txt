@@ -1,0 +1,38 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 13. Interested in micelles?
+
+Part 1. The forms of micelles
+The form of a micelle can be described by the surfactant packing parameter, NS. The packing
+parameter considers the volume and the length of the hydrophobic chain (VC and LC, respectively),
+and the equilibrium hydrophilic area per molecule at the aggregate interface, a0:
+                                                     𝑉C
+                                           𝑁S =
+                                                  𝑎0 × 𝐿C
+The table below shows the relationships between the surfactant packing parameter and the form of
+the structure:
+         Form of micelle            Sphere              Cylinder              Bilayer
+                                       1               1     1             1
+                 NS                  ≤                   <⋯≤                 <⋯≤ 1
+                                       3               3     2             2
+1.   If there are cone (a), rectangular wedge (b) and cylinder-shaped (c) surfactants, match them
+     with their appropriate form of structure. Prove your answers by calculation.
+     Note: It is only an assumption. In fact, surfactants themselves are more complicated structures
+     and can have shapes which are different from these three below.
+
+
+
+
+The phosphorus dendrons G1 and G2 act as charged surface active substances, although their
+structure differs from that of classical surfactants with a well-defined polar head and non-polar
+tail. They aggregate into clear structures and can be synthesised through the scheme below.
+
+
+
+
+A1 is a cyclic compound with a threefold symmetry axis, with mass fractions of P, N, and Cl of
+26.73%, 12.09%, and 61.18%, respectively. With the addition of an appropriate number of
+equivalents of 4-hydroxybenzaldehyde to A1, A2 is produced as the main product with only one Cl
+atom.
+                                                  52

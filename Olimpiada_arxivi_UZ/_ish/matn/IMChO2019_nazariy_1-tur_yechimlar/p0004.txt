@@ -1,0 +1,40 @@
+53rd International Mendeleev Olympiad, 2019                                                    Saint Petersburg
+1st theoretical tour                                                                                  Solutions
+medium, poorly soluble Li2HPO4 can be formed. In alkaline medium, Fe(OH)2 can be formed,
+besides Li3PO4 and Fe3(PO4)2 (for each question a and b: 0.5 point for three phases, 0.4 point for
+two phase, 0.2 point for one phase; 0.1 point penalty for each incorrect phase, 1 point in total).
+3.    1 g of the cathode material contains 1/M mol of its formula units, which corresponds to
+passing x/M mol of electrons through it during the charging. The charge of this amount of electrons
+is   F∙x/M Q,     which     equals     F∙x/M А∙s    or     (1000∙F∙x)/(3600∙M) mА∙h.        Finally    qm       =
+(F∙x)/(3.600∙M) mА∙h/g.
+      For lithium iron phosphate qm = 168 mА∙h/g и M = 157.8 g/mol, and x = 0.99. It is to be seen
+that almost complete reversible charging is possible for LiFePO4 in the battery (1.5 point for the
+equation, 0.5 point for calculation of x, 2 points).
+4.    By analogy with lithium iron phosphate:
+                       LiNi1/3Co1/3Mn1/3O2 → xLi+ + xe– + Li1–xNi1/3Co1/3Mn1/3O2
+      Molar mass of the formula unit M = 96.49 g/mol, and x = 0.58. In is to be seen that the
+cathodic reaction is incomplete, in contrast to the case of LiFePO4. (Notice: in fact, deeper charging
+is possible at higher potential, but this leads to the irreversible transformation of the cathode
+material and damage of the battery. Therefore, modern charging devices include a special
+electronic system controlling the charging potential, to avoid the battery damage, overheating, and
+explosion.)
+      To calculate specific energy density, we should remember that E = U∙I∙t and Em = U∙I∙t/m (m
+being the mass of cathode material). In view of the units for the respective values, qm = I∙t/m, and,
+hence, Em = U∙qm (since qm is in mА∙h/g, and Em is in W∙h/kg, no numerical coefficient is required).
+Then for the modified material Em = 3.8 V∙160 mА∙h/g = 608 W∙h/kg. Now, we only need to calculate
+the average charging potential for the lithium iron phosphate battery to complete the table. The
+calculation gives U = Em/qm = 580 W∙h/kg/168 mА∙h/g = 3.45 V. Therefore, the advantages of the
+modified cathode are the increased charging potential and increase specific energy density. The
+reduced (160 vs 168 mА∙h/g) specific charge capacity cannot be treated as the advantage, and the
+higher conversion in the reaction does not suit the obtained values. In view of the abundance of the
+elements (Fe vs Ni, Co, and Mn), the price of the modified cathode should be higher. Moreover, higher
+toxicity of Ni, Co, and Mn can be expected in comparison with Fe (1 point for the reaction, 0.5 points
+for calculation of x, 1.4 point for calculation of Em, 6∙0.1 = 0.6 point for the table, 3.5 points in total).
+5.    By analogy with the cathodic reactions, the equation of the anodic one is as follows:
+C + xLi+ + xe– → CLix. For carbon, M = 12.01 g/mol, hence, at specific charge capacity
+372 mA·h/g the equation derived in question 3 gives x = 0.167, and the formula of the formed
+compound is CLi0.167 (or C6Li) (1 point for the equation, 0.5 points for the formula = 1.5 points)
+
+
+
+                                                     -4-

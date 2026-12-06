@@ -1,0 +1,42 @@
+                            Fundamental constants
+
+Quantity                      Symbol         Value                        Unit
+
+Speed of light                c              299 792 458                  m s-1
+
+Permeability of vacuum        μ0             4π x 10-7 =                  N A-2
+                                             12.566 370 614…x 10-7
+
+Permittivity of vacuum        ε0             1/μ0c2 =                     C2 m-2 N-1
+                                             8.854 187 817 x 10-12        or F m-1
+
+Planck constant               h              6.626 068 76 x 10-34         Js
+
+Electron charge               e              1.602 176 462 x 10-19        C
+
+Electron mass                 me             9.109 381 88 x 10-31         kg
+
+Proton mass                   mp             1.672 621 58 x 10-27         kg
+
+Avogadro constant             NA             6.022 141 99 x 1023          mol-1
+
+Faraday constant              F              96 485.3415                  C mol-1
+
+Boltzmann constant            k              1.380 650 3 x 10-23          J K-1
+
+molar gas constant            R              8.314 472                    J K-1 mol-1
+
+atomic mass unit              u              1.660 538 73 x 10-27         kg
+
+Source: Physics Today 55 BG6 (2002)
+
+The unit 1 M is commonly used as an abbreviation for 1 mol dm-3.
+1 cal = 4.184 J
+
+The constants listed on this page and the periodic table will be available to students
+during the 35th IChO.
+
+
+
+
+                                            68

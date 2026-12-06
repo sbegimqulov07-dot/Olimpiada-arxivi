@@ -1,0 +1,61 @@
+                                                                                                                     Q4-4
+Theory
+
+
+                                                                      NLD-1 T-4 Q-4
+                                                                                                                                 English (Official)
+
+
+
+    4.8     Using the data from Table 4.1, calculate the equilibrium concentration ratio of                                               4.0 pt
+                                                     [Li S (II)]
+            two conformers in DME (298.15 K, 1 bar), 2 6           .
+                                                      [Li2 S6 (I)]
+
+
+    4.9     Using the data from Table 4.1, calculate the apparent dissociation constant of                                                5.0 pt
+            Li2 S6 ⟶ Li+ + LiS−
+                              6 in DME (298.15 K, 1 bar).
+
+
+
+    4.10    Sort the following equilibrium concentrations in decreasing order: [Li2 S6 ],                                                 4.0 pt
+                       2−
+                6 ], [S6 ], [LiS3 ] in DME.
+            [LiS−               •
+
+
+
+
+    4.11    The standard reduction potential of metallic lithium in water at 298.15 K and                                                 6.0 pt
+            1 bar is:
+                                                                              +
+                                                               𝐸 −⊖− (Li /Li) = −3.040 V
+
+
+                                              The standard solvation Gibbs energies of
+                                        gaseous Li+ (g) to Li+ (sol) in different solvents.
+                                                                               Li+ (H2 O)                      Li+ (DME)
+                         Δ𝐺−⊖− /kJ mol−1                                          −116.9                        −114.6
+
+            Calculate the standard reduction potential of metallic lithium electrode in DME.
+
+
+
+Studies have shown that electromotive force of a lithium-sulfur battery would be increased by replac-
+ing DME with dimethyl sulfoxide (DMSO). Therefore, the forms of polysulfides in DMSO also attract re-
+searchers' attention.
+
+
+In a test, a certain amount of Li2 S and 4.81 mg sulfur powder were added into 10.00 mL DMSO, then
+heated and stirred until completely dissolved (ignoring the change in volume). Suppose that only the
+                                                        2−  2−  2−   2−   2−
+following polysulfides were present in the DMSO: S•−3 ，S4 ，S5 ，S6 ，S7 ，S8 . The equilibrium concen-
+tration ratio of the sulfur containing species was:
+
+
+                         2−             2−             2−             2−             2−
+           [S•−
+             3 ] ∶ [S4        ] ∶ [S5        ] ∶ [S6        ] ∶ [S7        ] ∶ [S8        ] = 17.50 ∶ 1.00 ∶ 4.50 ∶ 55.00 ∶ 5.00 ∶ 0.75
+
+    4.12    Calculate the original mass 𝑚 (in mg) of Li2 S added to DMSO.                                                                 5.0 pt

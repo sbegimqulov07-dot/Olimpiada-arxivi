@@ -1,0 +1,54 @@
+Name:                                                                         Code:
+
+
+i. Draw all possible stereoisomers for square planar platinum(II) compounds with the
+formula Pt(py)(NH3)BrCl (where py = pyridine, C 5H5N).
+
+
+
+                   Cl             Br              Br         Cl               py          Br
+
+                            Pt                          Pt                          Pt
+                       py         NH3              py        NH3              Cl          NH3
+
+
+
+
+4 points. Penalty of -1 for excessive number of structures
+3D perspective structures not required. Need clear indication of relative location of
+ligands.
+
+
+
+ii. Write reaction schemes including intermediate(s), if any, to show the preparation in
+aqueous solution for each of the stereoisomers of [Pt(NH 3)(NO2)Cl2]— using, as
+reagents, PtCl42-, NH3, and NO2-. The reactions are controlled kinetically by the trans
+effect.
+
+
+cis-isomer:
+                  2–
+ Cl          Cl             NH3         Cl        Cl         NO2–       Cl          NO2
+       Pt                                    Pt                               Pt
+  Cl         Cl                         Cl        NH3                   Cl          NH3
+
+2 points
+
+
+
+
+trans-isomer:
+                  2–                                    2-
+ Cl          Cl                   –     Cl        Cl              NH3        H3N          Cl
+                            NO2
+       Pt                                    Pt                                     Pt
+  Cl         Cl                         Cl        NO2                          Cl         NO2
+
+2 points
+
+
+
+
+                                                                                                11
+        th
+The 44 IChO – Theoretical Examination. The official English version

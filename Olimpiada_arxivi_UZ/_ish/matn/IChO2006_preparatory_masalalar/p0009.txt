@@ -1,0 +1,50 @@
+                                  38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+     atoms escape more readily than nitrogen molecules even though the escape
+     velocity is independent of the mass of the escaping object.
+
+
+The chemical composition of the atmosphere of a planet depends on the temperature
+of the planet’s atmosphere (which in turn depends on the distance from the sun,
+internal temperature, etc.), tectonic activity, and the existence of life.
+     As the sun generated heat, light, and solar wind through nuclear fusion of
+hydrogen to helium, the primitive inner planets (Mercury, Venus, Earth, and Mars) lost
+most of their gaseous matter (hydrogen, helium, methane, nitrogen, water, carbon
+monoxide, etc.). As the heavy elements such as iron and nickel were concentrated at
+the core through gravity and radioactive decay produced heat, internal temperature of
+the planets increased. Trapped gases, such as carbon dioxide and water, then
+migrated to the surface. The subsequent escape of gases from the planet with a given
+escape velocity into space depends on the speed distribution. The greater the
+proportion of gas molecules with speed exceeding the escape velocity, the more likely
+the gas is to escape over time.
+
+
+5-5. Circle the planet name where the atmospheric pressure and composition are
+     consistent with the given data. Explain.
+
+
+Average surface temperature and radius of the planet are as follows:
+     Venus: 730 K; 6,052 km         Earth: 288 K; 6,378 km        Mars: 218 K; 3,393 km
+     Jupiter: 165 K; 71,400 km      Pluto: 42 K; 1,160 km
+
+
+     pressure (in atm)    composition (%)                         planet
+
+
+a.      > 100             H2(82); He(17)             (Venus, Earth, Mars, Jupiter, Pluto)
+b.      90                CO2(96.4); N2(3.4)         (Venus, Earth, Mars, Jupiter, Pluto)
+c.      0.007             CO2(95.7); N2(2.7)         (Venus, Earth, Mars, Jupiter, Pluto)
+d.      1                 N2(78); O2(21)             (Venus, Earth, Mars, Jupiter, Pluto)
+             -5
+e.      10                CH4(100)                   (Venus, Earth, Mars, Jupiter, Pluto)
+
+
+5-6. Write the Lewis structure for H2, He, CO2, N2, O2, and CH4. Depict all valence
+     electrons.
+
+
+
+
+                                               9

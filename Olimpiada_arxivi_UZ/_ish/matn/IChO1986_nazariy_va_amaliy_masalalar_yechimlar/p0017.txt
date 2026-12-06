@@ -1,0 +1,39 @@
+                       THE EIGHTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Leiden 1986, Netherlands
+
+
+ SOLUTION
+
+
+a)   5' - pTpApGpCpT \pC
+b)   The probability of the sequence given is (1/4)6 = 1/4096. Thus, this specific sequence
+     may occur in the DNA 105/4096 = 24.4 times on average
+c)   The sequence recognized by Taq I is 2 base pairs, that is 4 bases.
+d)   The sequence is 5' - pTpCpGpA - 3' or 5' - pGpApTpC - 3'
+e)
+
+
+
+
+f)   The reaction has a positive enthalpy, since the hydrogen bonds between the bases
+     G and C in the complementary strands are broken.
+g)   The two relations show the same dependence on temperature. Therefore, the
+     enthalpy of the two reactions is roughly the same. Then the interaction of the double
+     helix must be identical and therefore we must choose TCGA for the first recognition
+     sequence of question d). The cleavage in the two cases mentioned in d) occurs as
+     follows:
+
+
+Cla I: 5' - pApT│pCpGpApT - 3'
+       3' - pTpApGpCp│TpA - 5'
+
+
+Taq I: 5' - pT│pCpGpA - 3'
+       3' - pApGpCp│T - 5'
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIAD Part I,             355
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

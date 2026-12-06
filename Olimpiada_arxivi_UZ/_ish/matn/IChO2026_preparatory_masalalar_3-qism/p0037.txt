@@ -1,0 +1,50 @@
+               The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Closer to the end of this Preparatory Problems set, Khodja Nasreddin wants to inform you
+about an important event happening this year. Khodja Nasreddin loves chemistry and he is
+very good at hiding secrets. Thus, he encrypted the information in solutions I–VIII. The
+solutions I–III contain HCl and the solutions IV–VIII contain NaOH in different
+concentrations. Khodja Nasreddin believes that the talented chemists around the world can
+read his message.
+To decipher the information, he proposes the following experiment:
+   1. Fill all the wells of the microplate with 10 μL of methyl orange (MO) solution.
+   2. Add 100 μL of solution I to the A1 well. Then add 20 μL of 0.05 M NaOH solution.
+      Record the colour of the obtained solution.
+   3. Add 100 μL of solution I to the B1 well. Then add 40 μL of 0.05 M NaOH solution.
+      Record the colour of the solution.
+   4. Continue the procedure as described in steps 2 and 3 by keeping the volume of
+      solution I constant. Increase the volume of the 0.05 M NaOH by 20 μL in each new
+      well until the colour of the solution changes.
+   5. Once you observe the colour change, repeat the addition as in steps 2 and 3 with the
+      next solution.
+      Note: Each new solution is added to the wells column-wise (A1–H1, A2–H2, ….,
+      A12–H12).
+   6. Continue the addition of the solutions until the 96-well plate is filled. The order of
+      adding the solutions is given in Table 1.
+We strongly recommend:
+
+   •   Follow the instructions and follow the specific order given in the task.
+   •   Solutions I–III are to be basified with 0.05 M NaOH solution, while solutions
+       IV–VIII are to be acidified with 0.05 M HCl solution.
+   •   Keep a specific tip for a specific solution.
+   •   See Figures 1–6 on the next pages for visual guidance on performing the experiment.
+
+Table 1. Order of addition of the solutions
+   Order of                       Order of                      Order of
+                   Solution                         Solution                   Solution
+   addition                       addition                      addition
+      1               I             10               VIII         19             VIII
+      2              IV             11                 I          20              II
+      3               II            12                IV          21              IV
+      4              VII            13                III         22               I
+      5               I             14                IV          23             III
+      6              VI             15               VII          24              VI
+      7              IV             16                 II         25              II
+      8               V             17                IV          26              IV
+      9              III            18                 II         27              II
+
+
+
+
+                                              144

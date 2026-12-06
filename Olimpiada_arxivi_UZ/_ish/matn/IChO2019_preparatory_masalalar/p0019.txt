@@ -1,0 +1,44 @@
+Storing H2 as a liquid
+
+Dihydrogen gas is liquefied and kept in a Dewar flask (a thermally insulated container) usually
+under a relatively low pressure (1 to 4 bar). However, the system needs to be kept at very low
+temperatures, because the melting point of H2 at a pressure P = 1 atm is Tm = ‒259.2 °C and its
+boiling point under the same pressure is Tv = ‒252.78 °C. Its critical point is located at:
+Pc = 13.0 bar, Tc = −240.01 °C.
+2. At which temperatures can liquid hydrogen be observed?
+              16 K
+              25 K
+              77 K
+              293 K
+3. Using the Clausius-Clapeyron relation, calculate the pressure needed to liquefy ideal
+   gaseous dihydrogen at 27.15 K.
+
+Storing dihydrogen as a complex
+
+In 1984, using measurements obtained from neutron diffraction, G. J. Kubas and his
+collaborators (G. J. Kubas et al., J. Am. Chem. Soc., 1984) identified a tungsten complex
+[W(CO)3(P(iPr)3)2(η2-H2)] that possesses a H—H bond with a length of 0.82 Å, close to that of
+an isolated H2 molecule (0.74 Å). ((iPr) = iso-propyl). This complex easily dissociates under
+partial vacuum or under argon atmosphere, and it can be regenerated in the presence of
+dihydrogen.
+
+
+
+
+4. Calculate the mass of the dehydrogenated complex needed to store 1 kg of dihydrogen.
+   Calculate ρH (the density of hydrogen in the complex, defined as the mass of hydrogen
+   atoms per volume unit of complex).
+
+The next section will study the binding of a H2 molecule to the dehydrogenated complex within
+the field of other ligands. The dehydrogenated complex is assumed to be a square-based
+pyramid, which the dihydrogen molecule is added to.
+
+Metallic central atom
+5. Give the electronic configuration of atomic tungsten. Specify the number of valence
+   electrons.
+6. Fill in the table with the name of each depicted atomic orbital (s, dyz, dz2, d(x2 – y2), dxz, dxy).
+
+
+
+
+51st IChO – Preparatory problems                                                                          19

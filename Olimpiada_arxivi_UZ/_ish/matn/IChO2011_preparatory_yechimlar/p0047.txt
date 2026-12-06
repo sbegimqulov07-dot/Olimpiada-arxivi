@@ -1,0 +1,50 @@
+                                                                     Preparatory Problems, Theoretical
+
+   In order to determine concentrations of I2 distributed in CH2Cl2 and aqueous phases, a
+   5.00 mL aliquot of the CH2Cl2 phase is diluted to 100.0 mL by addition of the solvent,
+   CH2Cl2. The visible spectrum of I2 in the diluted solution, recorded in a 1.00 cm-cell, had
+   a band with a maximum absorbance of 0.516 at 510.0 nm. The molar absorption
+   coefficient, ε of I2 in CH2Cl2 at 510 nm is 858 L·mol-1·cm-1. Calculate equilibrium
+   concentrations of I2 in CH2Cl2 and aqueous phases.
+
+   I2(aq)                    l2(CH2Cl2)
+      [ ( H      )]
+Kd=                   =150
+       [ ( q)]
+
+A= [I2 (CH2Cl2)] ε
+
+ [I2 (CH2Cl2)] =         
+                               = 6.01              · -1
+
+Before dilution of 5 mL solution to 100 mL
+                                    
+[I2 (CH2Cl2)]eq =                        = 1.20           · -1
+
+                 [ ( H       )]eq
+[I2 (aq)]eq =                       =           =                · -1
+
+
+
+d) In order to determine the equilibrium concentrations of I- and I3-, a 25.0 mL aliquot is
+   taken from the aqueous phase. To this solution, an excess amount of KI, namely 10.0
+   mL of 0.100 M KI solution, is added to avoid evaporation of I 2. Then, the final solution is
+   titrated with a 0.0100 M solution of Na2S2O3. The end point is reached upon addition of
+   3.10 mL of Na2S2O3 solution. Calculate the equilibrium concentrations of I-, and I3- in the
+   aqueous phase and the equilibrium constant at 298 K.
+
+ Aqueous equilibrium process is
+  I2(aq) + I-( aq)                   I3- (aq)
+
+  [ I- ]eq = 0.0100 – [I3-(aq)]eq
+ After the addition of excess KI, all I2(aq) is converted to I3-(aq). Thus,
+ [I3-(aq)]total = [I3-(aq)]eq + [I2 (aq)]eq
+
+ n(I3-) = n(S2O3 2-) =               3.10  0.010 = 1.55        mmol
+
+                        
+ [I3-(aq)]total =              = 6.20              · -1
+
+
+
+                                                             47

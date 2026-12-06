@@ -1,0 +1,45 @@
+The rotation angle is the reaction coordinate.
+
+
+2.
+
+
+                    Energy, eV
+
+
+
+
+                                                     l
+                                                                         Trans
+                                                          Cis
+                                        -1       0        1        2         3        4
+
+                                               Reaction coordinate x, rad
+
+
+
+The energy change is the difference between the lowest energies of the trans- and cis-
+isomers:
+                     Q = Etrans (p) - Ecis (0) = 1.40 - 0 = 1.40 eV = 135 kJ/mol.
+
+
+Transition state of reaction is near the region of curve-crossing:
+                                    1.79 × (1 - cos( x) ) = 1.94 + 0.54 × cos( x) ,
+                                             x = 1.64 = 0.521p = 93.7°.
+
+
+Activation energy (reaction barrier) is defined by the energy difference between the transi-
+tion state and the reagent:
+
+
+                                 E A = Ecis (1.64) - Ecis (0) = 1.91 eV = 184 kJ/mol.
+
+
+This barrier is rather high to be overcome at ambient temperature.
+
+
+3. Maximal wavelength is determined by the energy difference between trans- and cis-
+retinal at x = 0:
+
+
+                                                         100

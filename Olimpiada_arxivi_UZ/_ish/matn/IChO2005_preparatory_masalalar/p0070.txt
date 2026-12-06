@@ -1,0 +1,57 @@
+Answer 2: Preparation and Applications of Radioisotopes
+
+2-1
+
+
+
+
+                                                                             -λt
+2-2-1      A = ε λ N,        Ao = ε λ N o              and        N = No e
+
+                                          -λt
+               A / Ao = N / No = e
+
+                            -λt
+        and     A = Ao e
+
+                      -λt
+2-2-2      N = No e
+
+
+        If N      = 1/2 No,       t=            t1/2
+
+                                    -λt1/2
+        then     1/2 No = No e
+
+           λ = 2.303 log 0.5 / t1/2 = 0.693 / t1/2
+
+                                                                       -4
+        For C-14,     λ = 0.693 / 5730 = 1.2 x 10
+
+                                    -λt
+        Also         A = Ao e
+
+                                          -4
+           10.2 = 16.5 e-1.2 x 10 t
+
+
+        and     t = 4008 years
+
+                                                               -λt                         -λt
+2-3-1      A = Rp – Rd = N                      -N           (e      )=N           (1- e         )
+
+                                                                                         -7
+        and     λ = 0.693 / (14.3 x 24 x 60 x 60) = 5.61 x 10
+
+                       -3                              23                   19
+        N = [(10 x 10 ) / 98] x 6 x 10                      = 6.12 x 10
+
+                                  -λt                         19                   13                -24        -5.61 x 10-7x60x60
+           A=N          (1- e           ) = (6.12 x 10 )(1.00 x 10 )(0.9 x 10 )(1-e                                                  )
+
+                                   6                               6                10                     -5
+        and     A = 1.11 x 10 cps = 1.11 x 10 / (3.7 x 10 ) Ci = 3 x 10 Ci = 0.03 mCi
+
+2-3-2   Total amount of P-32 is constant after and before the injection,
+
+                                                                        64

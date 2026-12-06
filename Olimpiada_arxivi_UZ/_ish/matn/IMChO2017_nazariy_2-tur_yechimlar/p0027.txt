@@ -1,0 +1,48 @@
+51th International Mendeleev Olympiad, 2017                                                                    Astana
+2nd theoretical tour                                                                                         Solutions
+6.     Let us calculate ΔE° for the possible electrolytes:
+V + VIII and VIII + VIV; ΔE° = 0.34 + 0.25 = 0.59 V
+  II
+
+
+VII + VIII and VIV + VV; ΔE° = 1.00 + 0.25 = 1.25 V – the highest voltage
+VIII + VIV and VIV + VV; ΔE° = 1.00 – 0.34 = 0.66 V
+(0.25 point for the calculation + 0.25 point for the correct selection – 1 point in total. Correct
+calculation for no more than 3 pairs is graded).
+7.     V3+ + e– →V2+ and              VO2+ + e– + 2H+ → VO2+ + H2O
+       It is incorrect to give vanadate (VO3–) as the VV compound due to instability in acidic
+medium. From the second equation it follows that the electrons transfer (current in the external
+circuit) during the battery charge/discharge should be compensated by the protons transport through
+the membrane, i. e. it should exhibit proton conductivity. At the same time the membrane should
+not pass through the vanadium containing ions. Development of such selective membranes is a
+complex issue currently run at Chemistry department of MSU (0.5 point for each equation, 0.5 point
+for proton conductivity, 0.25 point for each vanadium-containing cation, 2 points in total).
+       Note: the half reactions can be alternatively written as
+          V2(SO4)3 + 2e– →2VSO4 +SO42–                         and       (VO2)2SO4 + 2e– → 2VOSO4 + SO42–.
+       From this scheme, the membrane should be permeable to sulfate (or hydrosulfate at pH = 0)
+ions. In reality, proton transfer is much easier, but statement of (hydro)sulfate conductivity of the
+membrane is not incorrect.
+8.     For the redox flow battery, ΔE° = 1.25 V (i. 6), ΔG° = 120.6 kJ/mol. In view of the solutions
+concentration and the stated losses, useful energy capacity of 1 L of the anolyte (catholyte) solution
+is 120.6×2×0.9×0.93 = 201.9 kJ. On the other hand, for the commercial UPS, 10 kW×2 h =
+10 kJ/s×7200 s = 72000 kJ. Hence, the UPS can be substituted by a redox flow battery with the
+356 L tanks for anolyte and catholyte. The calculated mass of the electrolytes (without the tanks!) is
+just slightly higher than that of the commercial UPS of the stated capacity (about 200 kg) (2 points
+for correct calculation).
+
+
+Problem 3 (author Borshchevsky A.Ya.)
+1.     Insertion of q = CU in (1), gives
+                CU                U                         U   2000
+         E=             2
+                            =             2
+                                              × 4pe 0 r =     =       -10
+                                                                          = 4 ×1010 V/m .        (1.5 points)
+              4pe 0 r           4pe 0 r                     r 500 ´10
+2.     For lack of the intrinsic dipole moments for hydrogen and oxygen the matter is reduced to
+calculation of P for 1 mol of gaseous water: P = NAd0 = 6.02×1023´6.17×10-30 = 3.714×10-6 C×m.
+With the help of (3) one finds
+
+
+
+                                                                - 27 -

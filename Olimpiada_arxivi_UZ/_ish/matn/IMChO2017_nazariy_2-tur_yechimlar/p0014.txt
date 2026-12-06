@@ -1,0 +1,46 @@
+     th
+51 International Mendeleev Olympiad, 2017                                                           Astana
+2nd theoretical tour                                                                              Solutions
+
+
+                SECTION III. LIFE SCIENCES AND POLYMERS
+Problem 1 (author Golovko Yu.S., Garifullin B.N.)
+1.        Taking into account that the anomeric configuration is not specified, one gets (1 point):
+                                                 CH2OH
+                                                      O
+                                                 OH            R
+                                            OH
+                                                          OH
+2.        The molecular formula of X is C6H10O5, which formally corresponds to a glucose
+"anhydride". The release of the aglycone is possible only as a result of an intramolecular
+nucleophilic attack on the anomeric center. High stability of the compound implies only five- or six-
+membered rings, while the chair form allows excluding 1,4-anhydride. Due to sterical reasons, the
+condensing groups should adopt axial positions. Thus, the structure of levoglucosan X0 is (3
+points):
+
+
+
+
+                                                                                         16.00
+3.        Assuming one oxygen atom in alcohol X, one gets its molecular mass of                 = 122.1.
+                                                                                         0.1310
+This corresponds to the molecular formula of C8H10O, which is in a good correlation with nine
+carbon atoms in phenylalanine and one decarboxylation step. Transamination should be the first
+step (decarboxylation would result in an oxygen free product, whereas reduction would give a chiral
+one). Similarly, decarboxylation is followed by reduction. Finally (1 point for each structure, 3
+points in total):
+
+
+                                              X2                               X
+    X1
+4-5. Three repeating steps of malonyl-CoA addition to the starting molecule lead to Y. Existence
+of the common motif in 4-coumaroyl-CoA (Y) and resveratrol together with the fact that a carbonyl
+and methylene groups are needed for aldol condensation (encircled red) are good hints for the
+folding pattern. The thioester group should be involved in Claisen condensation during naringenin
+(Z) synthesis. Be careful deciding on the sets of six carbon atoms involved in each of Claisen
+condensation and Michael addition (encircled green) (2 points for each structure, 4 points in total).
+
+
+
+
+                                                      - 14 -

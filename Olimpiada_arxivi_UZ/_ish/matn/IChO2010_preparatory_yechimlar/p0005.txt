@@ -1,0 +1,54 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+        kO2          2k H2   1       k H2
+d)             =           =
+        μ O2        16 μ H2 2 2      μ H2
+                                                                    1
+     The vibrational energy of the oxygen molecule is                    of the vibrational energy of the
+                                                                  2 2
+     hydrogen molecule, that is, ~1475 cm-1. According to energy-conservation principle, the
+     wavenumber of Raman scattering light should be 20000 – 1470 = 18530 cm-1.
+     The corresponding wavelength is ~540 nm.
+
+
+Problem 6
+According to the simple model (a rigid rotator model), the allowed frequencies for
+absorption ( J ' = J "+1 ) are
+                    EJ ' − EJ"
+               ν=              =
+                                     h
+                                          [( J "+1)( J "+2) − J " ( J "+1)] = 2h 2 ( J "+1) .
+                         h       8π μRe
+                                   2    2
+                                                                             4π μRe
+Hence, frequency of microwave resonant to the J’=1 ← J”=0 transition is 6.26x1011 s-1. As
+reduced mass of HCl35 is 1.61 × 10 −27 Kg,
+                          h                  6.63 × 10 −34
+               Re =              =                 − 27
+                                                                  = 1.29 × 10 −10 [m]
+                       4π 2 μν       4π × 1.61 × 10 × 6.26 × 10
+                                       2                       11
+
+
+
+
+Problem 7
+a) The upper curve (2) in Fig. 1 shows the energy of the anti-bonding orbital, φ a as a
+      function of the internuclear distance.
+
+
+b) The lower line in Fig. 1 shows the energy of the bonding orbital, φ b . From the minimum
+      of the energy curve, we are able to obtain the internuclear distance of stable H2+ to be
+      0.085 nm.
+
+
+c) The two energy curves in Fig. 1 converge at E1 as the internuclear distance becomes
+      infinity. Here, H2+ is regarded as totally separated one hydrogen atom and one proton.
+      Hence, |E1| is the same as the ionization potential of the hydrogen atom.
+
+
+
+
+Preparatory Problems                                                                                        4
+Solutions

@@ -1,0 +1,53 @@
+                           THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Torun 1978, Poland
+
+
+SOLUTION
+1.    The total electric charge passed through the electrolyte:
+             1500 × 3600 × 10
+      Q=                      = 559.6 F
+                  96500
+
+     Reaction at the cathode:
+     Cr + 6 e− → Cr
+        VI                 0
+                               or
+      CrO 24− + 8 H + 6 e− → Cr + 4 H2O
+                    +
+
+
+     Deposited:
+          679 g
+                     = 13.06 mol of chromium
+      51.996 g mol-1
+     A charge of 78.36 F was required to deposit the above chromium.
+     Current efficiency:
+      78.36 F
+              × 100 = 14.0 %
+      559.6 F
+2.    The simplest assumption: Only hydrogen is evolved at the cathode and at the same
+      time oxygen at the anode. On this assumption the amounts of substances of the
+      evolved oxygen and hydrogen are as follows:
+                 559.6 × 0.86
+      n(H2 ) =                = 240.63 mol
+                      2
+                 559.6
+      n(O2 ) =         = 139.9 mol
+                   4
+     The molar ratio is:
+      n(H2 ) V (H2 ) 240.63 mol
+              =          =           = 1.720
+      n( O 2 ) V ( O 2 )   139.9 mol
+     This value is different from that given in the task. Thus, beyond the mentioned
+     reactions also other processes take place at the electrodes. The current efficiency
+     may be calculated from the volume ratio of gases evolved, without making any
+     investigation of what kind the processes are.
+     Balance of the processes:
+     The main process:              CrO3 → Cr       +   3/2 O2
+                                            cathode      anode
+                                    η1 = 14.0 %
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         151
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

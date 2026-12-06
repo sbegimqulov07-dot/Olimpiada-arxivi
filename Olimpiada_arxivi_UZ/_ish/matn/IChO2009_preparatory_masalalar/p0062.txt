@@ -1,0 +1,51 @@
+                                                                        Preparatory Problems
+
+
+                                            3
+       s = ½, hence h s ( s + 1) = h
+                                           2
+
+e)       For an electron in a p orbital, l = 1, hence h l (l + 1) = h 2
+
+                                             3
+        s = ½, hence h s ( s + 1) = h
+                                            2
+
+f)     j = 1/2 (antiparallel)
+
+       j = 3/2 (parallel)
+
+g)     The first transition was calculated in (b): E = hv = 5.0042 × 10−19 J
+
+       The second transition is E = hc / λ = 5.0484 × 10−19 J
+
+       The energy difference is ΔE = 4.43 × 10−21 J
+
+
+Problem 17              Hydrogen bond strength determination
+a)     δ obs = xhδ h + xf δ f
+
+        where xh and xf are the mole fractions of the hydrogen bonded species and
+        the free species respectively and so xh + xf = 1.
+
+             xh
+b)     K=
+             xf
+
+         δ obs = xhδ h + xf δ f = xhδ h + (1 − xh )δ f ⇒ xh (δ h − δ f ) = δ obs − δ f
+
+also
+
+                      δ obs = (1 − xf )δ h + xf δ f ⇒ xf (δ f − δ h ) = δ obs − δ h
+
+                         xh δ obs − δ f δ f − δ h   δ − δf δh − δf
+                  K=        =          ×           = obs     ×
+                         xf   δ h − δ f δ obs − δ h δ h − δ f δ h − δ obs
+                      δ obs − δ f
+                  =
+                      δ h − δ obs
+
+
+
+
+                                                   17

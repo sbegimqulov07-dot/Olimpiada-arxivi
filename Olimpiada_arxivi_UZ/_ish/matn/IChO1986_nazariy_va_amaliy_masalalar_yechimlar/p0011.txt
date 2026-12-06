@@ -1,0 +1,45 @@
+                         THE EIGHTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Leiden 1986, Netherlands
+
+
+Further observation:
+      Addition of water to the iso-imide C gives a rapid reaction, which initially yields A.
+                                                                                            13
+Subsequently, hydrolysis of A occurs. The amid carbonyl group in A is labelled with              C
+                                                         18
+and the hydrolysis is allowed to take place in H2 O at pH = 2 and 39 °C. The diacid
+formed upon hydrolysis is isolated, converted into a disilver salt and completely decarbo-
+xylated with bromine in a anhydrous reaction medium. The carbon dioxide formed is a
+mixture of particles of masses 44, 45, 46 and 47 which are formed in equal amounts.
+a) Why is the hydrolysis of A so much faster than that of B?
+b) Explain why the rate of hydrolysis of A is independent on pH in the range between
+     pH = 0 to pH = 2.
+c) Why does khyd decrease so rapidly at pH values higher than 3.
+d) Give a detailed reaction mechanism for the hydrolysis of A. Indicate which step in the
+     reaction is rate determining.
+e) Show that the observations further made are consistent with the reaction mechanism
+     given under d.
+
+
+
+
+SOLUTION
+a)    The high rate of hydrolysis of A is caused by intramolecular catalysis of the COOH
+      group in the cis-position. In B the COOH group is situated in the trans-position with
+      respect to the amide group and therefore too far away for intramolecular catalysis.
+b)    For 0 < pH < 2 the COOH group is not ionized and therefore, it can act as an
+      intramolecular catalyser. If the hydrolysis in that pH-range is only the result of
+                                                                       +
+      catalysis by the COOH-group and not competing with H3O the rate constant in that
+      range is pH independent.
+                                                                  -
+c)    At pH > 3 the COOH group deprotonates giving COO . Intramolecular acid catalysis,
+      in which proton transfer plays an important role, is then not possible anymore.
+d)    The mechanism of hydrolysis is indicated below:
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIAD Part I,              349
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

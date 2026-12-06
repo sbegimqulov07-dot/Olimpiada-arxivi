@@ -1,0 +1,45 @@
+30th International Chemistry Olympiad Preparatory Problems
+b).   m = 2(n + 1 – r – d). Cursory inspection of a few simple examples (methane,
+      ethene, ethyne, benzene) should suffice to demonstrate this.
+c).   For n = 8, r = 6, d = 0, a value for m = 6 is returned (i.e. C8H6). However,
+      cubane is clearly C8H8.
+d).   Coronene: n = 24, r = 7, d = 12, yielding m = 12 (i.e. C24H12)
+      Corannulene: n = 20, r = 6, d = 10, yielding m = 10 (i.e. C20H10).
+
+      These values are consistent with the expected structures:
+                          H    H                             H
+                   H                  H               H             H
+
+               H                          H       H                     H
+
+
+
+               H                          H       H                     H
+
+                   H                  H                             H
+                                                      H
+                          H    H                             H
+
+
+e).   Corannulene (C20H10) is not flat. If you consider the bonds which radiate out
+      from the central pentagon as 'spokes', then the preferred angle between two spokes
+      is 60° (as dictated by the geometry of a regular hexagon). However, a 'ring' of
+      five regular hexagons
+
+
+
+
+                                                  a
+                                              a
+
+
+
+      can only subtend an angle of 300°: five hexagons are insufficient to complete the
+      ring in planar space. Joining the sides labelled 'a' achieves closure of the
+      corannulene skeleton, but makes the overall molecule somewhat bowl-shaped.
+f).   Flattened cubane:
+
+
+
+
+64                                                        Melbourne, Australia, July 1998

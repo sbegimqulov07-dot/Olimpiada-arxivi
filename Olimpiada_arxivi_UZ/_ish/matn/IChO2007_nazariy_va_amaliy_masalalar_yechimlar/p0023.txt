@@ -1,0 +1,57 @@
+Problem 2. Nanochemistry
+2.1.1
+        The Gibbs energy and the equilibrium constant of reaction (1)
+        r G500
+            0
+                (1) = G0f ,500 (CoO,s)  G0f ,500 (H2O,g) =  198.4  219.1 = 20.7 kJ/mol               0.5 marks
+                    r G500
+                        0
+                            (1)          20700
+                                    
+         K =e          RT
+                                  = e 8.314500 = 6.88 103                                                    0.5
+marks
+                                                                                                     1 mark maximum
+
+
+2.1.2
+The standard Gibbs energy of the reaction (1) with the spherical cobalt nanoparticles of radius ra is
+              r G500 (1, ra ) = Gbulk
+                                  0
+                                       ,500 (CoO,s)  G500 (H 2 ,g)  G500 (H 2 O,g)  Gsph (Co) =
+                                                       0               0                0
+
+
+                                                                     0             2Co-gasV (Co) 
+                  0
+             = G500 (CoO,s)  G500 0
+                                       (H 2 ,g)  G500
+                                                   0
+                                                       (H 2O,gas)   G500 (Co,s)                 =
+                                                                                         ra       
+                              2Co-gasV (Co)
+             =  r G500 (1)                   ;
+                                     ra
+                                        M Co     106  59.0             m3
+                                         V (Co) =
+                                               =             = 6.6 106     ;
+                                       (Co)       8.90                  mol
+for spherical particles with ra = 10–8, 10–9 m one gets, respectively
+                                  2Co-gasV (Co)
+                                                 = 210 and 2100 J/mol.
+                                        ra
+r G500 (1, ra ) is equal to 20.5 (a), and 18.6 (b) kJ/mol, respectively.
+The equilibrium constant is calculated from the equation
+                                                           G (1, r ) 
+                                        K (1, ra ) = exp   r 500 a  ;
+                                                                RT        
+                                                                          
+                       3           8
+K (1, ra ) = 7.22 10 ; ra = 10 m                           K (1, ra ) = 11.4 103 ;      ra = 109 m
+
+                                                                                                     2 marks maximum
+
+
+
+
+                                                                                                                  23

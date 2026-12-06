@@ -1,0 +1,42 @@
+Problem 6                                                                   20 points
+Unlike carbon, tin can increase its coordination number beyond four. Like carbon, tin
+forms a chloride, SnCl4.
+
+6-1. Draw two alternative geometries for SnCl4.
+
+Lewis acids such as SnCl4 react with Lewis bases such as chloride ion or amines. In the
+case of chloride the following two reactions are observed.
+      SnCl4 + Cl-  SnCl5-
+and
+      SnCl4 + 2Cl-  SnCl62-
+
+6-2. Draw three alternative geometries for SnCl5-.
+
+6-3. Use Valence Shell Electron Pair Repulsion (VSEPR) theory to predict which
+     geometry is likely to be preferred for SnCl5-.
+
+6-4. Draw three alternative geometries for SnCl62-.
+
+6-5. Use VSEPR theory to predict which of these geometries is likely to be preferred
+     for SnCl62-.
+
+A solution containing SnCl62- (as the tetrabutylammonium salt) was examined by
+negative ion electrospray mass spectrometry (ESMS). The spectrum contains a single
+peak at m/z=295.
+You may assume that the only isotopes observed in this species are 120Sn and 35Cl.
+
+6-6. Write the empirical formula for the tin-containing species detected by this
+     technique.
+
+A solution containing SnBr62- (as the tetrabutylammonium salt) was examined by
+negative ion electrospray mass spectrometry (ESMS). The spectrum contains a single
+peak at m/z=515.
+You may assume that the only isotopes observed in this species are 120Sn and 79Br.
+
+6-7. Write the empirical formula for the tin-containing species detected by this
+     technique.
+
+
+
+
+Official Version                                                               16 of 19

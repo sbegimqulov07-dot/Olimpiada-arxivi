@@ -1,0 +1,46 @@
+IChO-2015
+
+
+                                                    K1
+                               MnO4- + OH-                      [MnO4OH] 2-
+
+                                                           K2
+                               NF + [MnO4OH] 2-                     B
+
+                                          k1
+                                 B               C + MnO42- + H2O
+                                       slow
+                                                     k2
+                             C + [MnO4OH]2-                     A + MnO42-
+                                                    fast
+
+5a. Propose the structures of B and C. Note that C is a radical.
+5b. Propose the expression for the rate of Norfloxacin oxidation with permanganate according to
+the above scheme.
+
+
+
+
+Problem 34. Temperature dependence of the reaction rate of disproportionation
+
+
+Autocatalytic reaction is a chemical process in which at least one of the reactants turns out to be
+also a product. The rate equations for autocatalytic reactions are fundamentally nonlinear. Oxidation
+of oxalic acid with permanganate is one of famous examples of such reactions. When no
+manganese(II) ions are added into the system, the reaction initially proceeds slowly. Still, at a
+particular moment the rate gradually increases because the product autocatalyzes the reaction.
+Addition of a few crystals of MnSO4 greatly accelerates the reduction of purple permanganate
+affording a grayish-brown complex ion A. This complex ion is characterized by an extremely low
+stability in water and practically immediately starts decomposing via disproportionation giving
+colorless products.
+
+
+The progress of the disproportionation reaction can be followed photometrically at the wavelength
+of 405 nm corresponding to the maximum absorbance of the trioxalomanganesate ion. Since
+potassium permanganate is rapidly and quantitatively consumed in the reaction and all the rest
+substances found in the reaction mixture are colorless, the measured value of the absorbance (A) is
+proportional to the complex ion concentration (c) according to Beer-Lambert-Bouguer law:
+                                                 A=cl
+where  is the molar extinction coefficient and l is the optical path length.
+
+                                                   71

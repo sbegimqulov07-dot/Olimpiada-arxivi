@@ -1,0 +1,64 @@
+                                                                                                        XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+       Finally, we need to evaluate x in terms of [L]0. We know that x(0) = [D]eq, so
+                                                                                k1
+                                         x = [D]eq × e – t(k1 + k2 ) =                [L]0 × e – t(k1 + k2 )
+                                                                              k1 + k2
+       We can now express de as
+                  k2            k1               k1          –t(k1 + k2)
+                       [L]0 –         [L]0 + 2         [L]0 e                                            –t(k + k
+                                                                                          k2 – k1 + 2k1 e 1 2)
+               k1 + k2        k1 + k2          k1 + k2
+       de =                                                                × 100(%) =                             × 100(%)
+                                         [L]0                                                     k1 + k2
+
+                                                                                  –5 + 6.54 × 10–5 )
+               6.54 × 10–5 – 9.02 × 10–5 + 2 × 9.02 × 10–5 e–1 943 (9.02 × 10
+        de =                                                                                           × 100(%) = 69.8%
+                                           9.02 × 10–5 + 6.54 × 10–5
+
+       (with three significant digits)
+       de =                % (with three significant figures)
+       a)
+       1 point for the mass balance equation
+       2 points for the equation for the equilibrium constant in terms of the rate constants and concentrations
+       2 points for the derivation of the formula for [L]eq in terms of [L]0
+       1 point for the numerical value of k2
+       1 point for the numerical value of [L]eq
+       No points are scored if the calculations are not provided.
+       b)
+       2 points for the correct equation for de in terms of the equilibrium values
+       2 points for the derivation of the formulae for [D]eq in terms of [L]0
+       2 points for the derivation of the formula for x in terms of [L]0
+       2 points for the correct equation for de in terms of [L]0
+       2 points for the correct numerical value of de based on correct formula
+       Some steps in the derivation may be taken implicitly or simultaneously. As long as they are correct,
+       full marks will be scored for each of the partial steps. If the numerical calculation of k 2 in point a) is
+       incorrect but k2 is correctly used in task b), full marks are scored in task b).
+       No points are scored if the calculations are not provided.
+
+Amino acids with a single chiral centre undergo racemization, e.g. L-arginine racemizes:
+
+
+
+The time evolution of concentrations is governed by
+                                                                [D]
+                                                             1+
+                                                                [L]
+                                                          ln        = 2k1 t + C
+                                                                [D]
+                                                             1–
+                                                                [L]
+Here [D] and [L] are concentrations of D- and L-arginine at time t, k1 is the rate constant, and the term
+C is set according to the initial concentrations.
+
+Holy Roman Emperor Lothar III passed away during his journey to Sicily in 1137. To facilitate the
+repatriation of the remains, his body was, immediately after his death, boiled in water (373 K) for
+a certain time. Let us try to estimate the boiling time with the help of chemical kinetics. We know that
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                                               19

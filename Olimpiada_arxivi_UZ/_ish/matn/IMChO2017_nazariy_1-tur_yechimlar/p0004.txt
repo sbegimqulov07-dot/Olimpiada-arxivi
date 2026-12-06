@@ -1,0 +1,52 @@
+51th International Mendeleev Olympiad, 2017                                                                Astana
+1st theoretical tour                                                                                     Solutions
+6.    A contains both amino and acidic groups, which strongly suggests the amino group protection
+at the first step, and formation of the acyl chloride with its subsequent transformation into the amide
+C as the second one. This is followed by deprotection resulting in D, containing amide and amino
+groups. Then D is treated with an acid providing the corresponding salt. Finally, formaldehyde is
+added to the neutralized solution of D leading to taurolidine Х containing aminal (aminoacetal)
+groups. Thus, A is 2-aminoethanesulfonic acid or taurine. М(A) = M(NH2–CH2–CH2–SO3H) = 125
+g/mole, whereas the acidic properties of А are due to the sulfo group. The scheme of taurolidine
+synthesis is (0.5 point for each of А – D, 2 points in total):
+                                           O
+             O                         O       Cl         O                         O
+
+        HO
+             S
+                      NH2                                 S         Cbz 1) PCl5     S             Cbz
+                                                    NaO           N             H2N             N
+              O                 NaOH (excess)             O       H     2) NH3       O          H C
+            A - taurine                                       B
+                                                                                           H2 Pd/C
+                                          N     N
+                                                                                           O
+                                O S                S O             1) H+
+                                     N           N                                         S
+                                 O H             H O          2) HCHO/NaHCO3         H2N           NH2
+                                                                                           O   D
+                                   X - taurolidine
+7.    With due account for the steps of A biosynthesis, the amino acid E should have a sulfur-
+containing group subjected to oxidation and 3 carbon atoms. Cysteine is the only amino acid
+meeting the criteria. The metabolic pathway should include two oxidations (S(II) to S(IV) and
+S(IV) to S(VI)) and decarboxylation Some mammals (e.g. cats) are not capable of the
+decarboxylation, while the biosynthesis is blocked at the second step. Then the sequence of
+reactions is as follows (0.5 point for each structure, 0.5 point for the correct sequence of steps, 2
+points in total):
+                 COOH     [O]         O        COOH                O           [O]       O
+       HS                             S                            S                     S
+                  NH2               HO            NH2 -CO2 HO          NH2            HO            NH2
+                                                                                         O
+        E - cysteine            F - cystein sulfinic acid   G - hypotaurine                    taurine
+8.    Glyco- and taurocholic acids are amides formed by corresponding amino acids and cholic
+acid. Bile acids and conjugates participate in the formation of micelles with food lipids. In this
+case, the non-polar fragments of the conjugates are oriented inside the micelles and contact with
+triacylglycerides, and the ionogenic groups are exposed towards intestinal lumen, leading to fat
+droplets emulsification. The form of emulsion is necessary for effective fat splitting, which is
+carried out by lipase enzyme. Since the conjugates have identical non-polar moiety, the
+effectiveness of fat absorption is determined by dissociation degree of the corresponding acidic
+group. Taurocholic acid possesses a much stronger acidic group, thus being a better fat emulsifier
+(0.25 point for each structure, 0.25 for choosing the compound, 0.25 point for the functional group,
+1 point in total).
+
+
+                                                      -4-

@@ -1,0 +1,34 @@
+                                                             Student Code:
+
+QUESTION 29: Pool (5 points)
+A very large swimming pool filled with water of temperature equal to 20oC is heated
+by a resistor with a heating power of 500 W for 20 minutes. Assuming the water in
+the pool is not in any contact with anything besides the resistor, determine the
+following quantities:
+
+a) The heat delivered to the water
+
+
+
+
+b) Is the change of entropy of the resistor positive, negative, or zero?
+   (i) ΔSres > 0             ( )
+   (ii) ΔSres = 0               ( )
+   (iii) ΔSres < 0              ( )
+
+c) Is the change of entropy of the water positive, negative, or zero?
+   (i) ΔSpool > 0            ( )
+   (ii) ΔSpool = 0              ( )
+   (iii) ΔSpool < 0             ( )
+
+d) Is the change of entropy of the system positive, negative, or zero?
+   (i) ΔStotal > 0           ( )
+   (ii) ΔStotal = 0             ( )
+   (iii) ΔStotal < 0            ( )
+
+e) Is the process reversible?         Y         N
+
+
+
+
+                                           13

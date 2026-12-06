@@ -1,0 +1,47 @@
+                                                          Preparatory Problems, Practical
+
+4.   Rinse the funnel with about 3-4 mL water to get all the sample down to Schlenk tube.
+
+5.   Freeze the water by immersing the bottom of the Schlenk tube into the ice-bath.
+6.   Add 10.0 mL of 3.00 mol·L-1 HCl solution into the Schlenk tube and close the Schlenk
+     tube with a septum.
+7.   By changing the bulb height adjust the water level in the graduated tube to zero.
+
+8.   Open the stopcock connecting the Schlenk tube to the graduated tube and remove the
+     ice bath.
+
+9.   When the ice in the Schlenk tube melts, the acid rapidly reacts with CaCO 3 liberating
+     carbon dioxide gas. Stir the solution vigorously.
+
+10. Wait until no more change in the level of water inside the graduated tube takes place.
+     When no more gas evolution is observed, record the volume of the gas evolved.
+
+11. Open the Schlenk tube and filter the solution. Wash the solid with distilled water and
+     then rinse with acetone. Decant the filtrate into the waste acid container.
+12. Record the mass of calcium sulfate dried.
+Treatment of data
+
+1.   Calculate the number of moles of carbon dioxide gas liberated. (Vapor pressure of the
+     acid solution at the temperature of experiment has to be considered).
+
+In the experiment 1.0 g of calcium salts mixture was used with percentages;
+40.0% CaCO3 400mg
+5.0% CaCl2       50 mg
+
+55.0% CaSO4 550 mg
+10.0 mL 2.0 M HCl was prepared from concentrated HCl solution (12.06 M) by diluting
+1.66 mL of 12.06 M HCl to 10 mL
+
+Atmospheric pressure = 0.908 atm; vapor pressure of HCl(aq)        0.043 atm at 25.0 °C
+
+The volume of CO2 gas evolved =112.3 mL
+CaCO3(g) + 2H+(aq) → Ca+2 (aq) +H20(l) + CO2(g)
+
+PCO2 = Patm – PHCl(aq) = 0.908-0.043 = 0.865 atm
+Assuming ideal behavior for CO2 gas, from PV=n RT
+
+0.865 atm× 0.1123 L = n× 0.082 atm·L·mol-1·K-1 × 298 K,        n = 3.98 mmol CO2
+
+
+
+                                               95

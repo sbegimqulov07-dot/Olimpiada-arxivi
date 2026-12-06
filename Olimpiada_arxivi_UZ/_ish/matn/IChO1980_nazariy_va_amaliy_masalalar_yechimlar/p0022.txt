@@ -1,0 +1,53 @@
+                         THE TWELFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Linz 1980, Austria
+
+
+SOLUTION
+In the four test tubes, pure sodium chloride, D-fructose, palmitic acid (hexadecanoic acid),
+and vanillin were present. D-fructose, as a building block of cane sugar, and palmitic acid,
+as the building block of most animal and plant fats, were identified.
+a)   Fructose
+Melting range: 102 – 105 °C
+Combustion test: Carbonizes during combustion with caramel smell.
+Solubility: Readily soluble in water, insoluble in diethyl ether.
+Identification of the functional groups:
+Aldehydic group:
+1.   With Fehling's reagent
+     The oxidation of the carbonyl group with simultaneous reduction of Cu(II) to Cu(I).
+     –CHO + 2 [Cu(C4H4O6)2] + 5 OH → –COOH + Cu2O ↓ + 3 H2O + 4 C4H4O2-
+                                  2-       -
+                                                                     6
+
+2.   With Tollen's reagent
+     The oxidation to the carboxyl group with simultaneous reduction of Ag(I) to Ag.
+     –CHO + 2 [Ag(NH3)2] + 2 OH → –COOH + 2 Ag + 4 NH3 + H2O
+                             +         -
+
+
+
+
+Osazone formation (indication of monoses)
+
+
+
+CH2OH        HC=O                HN-NH2         HC=N-NH-
+                                                                    +    C6H5NH2 + NH3 + 2 H2O
+C    O   or HC      OH + 3                      HC=N-NH-
+
+R              R                                 R
+
+
+Ketose       Aldose          Phenyl-              Osazone
+                             hydrazine
+
+
+Test for ketohexoses (Saliwanoff's reaction)
+Ketohexoses form, with heating in acidic solution, 5-hydroxy-methylfurfural that condenses
+with resorcinol to red-coloured substances.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                212
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

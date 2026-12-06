@@ -1,0 +1,38 @@
+       46th International Chemistry Olympiad              Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+1. Determine the reaction order with respect to H2O2, and I-, respectively.
+2. Write down the chemical reaction, and determine the rate law.
+3. Calculate the molarity of H2O2 at the beginning of the experiment #4 and after 4 min.
+4. The reaction mechanism involves a series of the following steps:
+      H2O2 + I−         →
+                         k1
+                                  H2O + IO−               (1)
+      IO−    + H2O2 →
+                     k     2
+                                  O2 + I− + H2O           (2)
+Do the two above steps have the same rate or different rates? Which step
+determines the overall rate of the oxygen release? Justify your answer.
+
+
+
+
+Problem 14. Magnetism of transition metal complexes
+
+
+   A transition metal complex containing diamagnetic ligands can be overall
+diamagnetic (all electrons are paired) or paramagnetic (having unpaired
+electron(s)) depending on the electronic configuration of the central metal ion, the
+nature of the ligand, and geometry of the ligand sphere. The magnitude of
+paramagnetism of a metal complex is commonly reported in terms of the effective
+magnetic moment (µeff) which can be obtained from the experimental measurement
+of molar magnetic susceptibility (χm) and is commonly expressed in Bohr
+magneton (BM).
+Theoretically, the magnetic moment is contributed by two components, the spin
+angular momentum and the orbital angular momentum. For many complexes of
+first row d-block metal ions, however, the contribution of the second component
+can be ignored. Thus, the so-called spin only magnetic moment can be determined
+by the number of unpaired electrons, n:
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                           31

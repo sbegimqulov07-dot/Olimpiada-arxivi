@@ -1,0 +1,35 @@
+        42nd International Chemistry Olympiad
+               Tokyo, July 19-28, 2010
+
+
+
+
+Constants and Formulae
+ Avogadro
+                       NA = 6.022 x 1023 mol–1   Ideal gas equation:     pV = nRT
+ constant:
+
+ Gas constant:         R = 8.314 J K–1 mol–1     Gibbs energy:           G = H – TS
+
+ Faraday constant: F = 96485 C mol–1             Δ r G o = −RT log e K = −nFE cell
+                                                                              o
+
+
+
+                                                                                       RT      c
+ Planck constant:      h = 6.626 x 10–34 J s     Nernst equation:         E = Eo +        log e ox
+                                                                                       zF      c red
+                                                 Energy of a                   hc
+ Speed of light:       c = 2.998 x 108 m s–1                              E=         = hν
+                                                 photon:                       λ
+ Zero of the                                                                           I0
+                       273.15 K                  Lambert-Beer law:        A = log 10      = εcl
+ Celsius scale:                                                                        I
+
+In equilibrium constant calculations all concentrations are referenced to a standard
+concentration of 1 mol L-1. Consider all gases ideal throughout the exam.
+
+
+
+
+Theoretical Problems                                                                        2/32

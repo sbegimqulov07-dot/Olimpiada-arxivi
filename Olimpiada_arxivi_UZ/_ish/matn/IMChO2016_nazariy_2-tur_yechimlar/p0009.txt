@@ -1,0 +1,47 @@
+50th International Mendeleev Olympiad, 2016                                                       Moscow
+2nd theoretical tour                                                                             Solutions
+6.    (1 point)                                        H           H              H
+                                                           H          H             H
+                                                  Re               Re            Re
+                                                       H              H             H
+Tree-centered bond Н         H      H, with bond distance l = 0.138 nm, that lies between the distance
+of two Н in hydride (0.160 nm) and bond Н – Н in Н2 (0.084 nm).
+7.
+                                          s*                                +           dp-s*p
+                                                                            -
+
+
+
+                                                                                + +      ds-ss
+                                              s
+
+(0.5 points for each, in total 1.5 points).
+Problem 2 (author D.V. Kandaskalov)
+1.    Let’s start to resolve the problem from compound А. Based on the mass composition we
+could determine the relative molecular mass of А:
+                                    n × Ar ( F ) × 100% n × 19 × 100%
+                         M ( А) =                      =              = 54.5n
+                                            wF               34.86
+Knowing that the fluor in A has molecular weignt 19n g/mol, the other element has molecular mass
+35.5n g/mol, which corresponds to chlorine (when n=1). So А – ClF (0.55 point). Thus, the
+compound В could be ClF3 or ClF5 (the formation of ClF7 is sterically difficult). We should
+determine at first the molecular formula of Y1 to know the molecular formula of В:
+                                    n × Ar ( F ) × 100% n × 19 × 100%
+                        M (Y1 ) =                      =              = 36.17n
+                                            wF               52.53
+      As molecular mass of Y1 should be integer or half-integer number thus n should be multiple
+of 3. If n=3 then M(Y1)=108.5 g/mol. Thus, this compound contains 3 atoms of fluor, odd number
+of Cl atoms (in this case maximum 1 atom) and remaning 16 g/mol corresponds well to one oxygen
+atom. So Y1 – ClOF3 (1 point). The central atom is Cl with oxidation number +5, so В - ClF5:
+                                       ClF5 + HOH → ClOF3 + 2HF
+      The hydrolysis of Y1 gives Y2 which contains fluorine (taking into account the reaction
+D→Y2). As this compound is the product of ClOF3 hydrolysis, only one variant is possible for Y2 –
+ClO2F. In this case D – ClO2 (oxidation number +4):
+               ClF5 + 2HOH → ClO2F + 4HF                         ClOF3 + HOH → ClO2F + 2HF
+                                              2ClO2 + F2 → 2ClO2F
+Thus C, E are also chlorine oxides.
+      Now, we could determine the molecular formula of Х, as we know that it disproportionationes
+on equimolar quantities of ClO2F and ClF. Thus Х – ClOF according to the reaction:
+                                              2ClOF → ClO2F + ClF
+
+                                                           -9-

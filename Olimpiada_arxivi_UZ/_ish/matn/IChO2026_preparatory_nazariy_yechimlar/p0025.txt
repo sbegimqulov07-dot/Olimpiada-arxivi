@@ -1,0 +1,90 @@
+           The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+   2.
+  𝑑[P]        𝑘2 [Urease]total [CO(NH2 )2 ]total
+a) 𝑑𝑡 =                𝑘    +𝑘2      [H+ ] 𝐾𝑎2
+                                                              . So n(Urease) = 1 and n(CO(NH2)2) = 1.
+                   ( −1         )(1+      +    )
+                           𝑘1        𝐾𝑎1 [H+]
+
+  𝑑[P]          𝑘2 [Urease]total [CO(NH2 )2 ]total                   𝑘2 [Urease]total
+b) 𝑑𝑡 =                               [H+ ] 𝐾𝑎2
+                                                               =           [H+ ] 𝐾𝑎2
+                                                                                         . So n(Urease) = 1 and n(CO(NH2)2) = 0.
+                [CO(NH2 )2 ]total (1+      +    )                    (1+        +    )
+                                      𝐾𝑎1 [H+]                             𝐾𝑎1 [H+]
+
+
+   3.
+       𝑑[P]                    𝑘 [Urease]total [CO(NH2 )2 ]total                             const
+𝑟 = 𝑑𝑡 = 𝑘−1+𝑘22                                          [H+ ] 𝐾𝑎2
+                                                                                =       [H+ ] 𝐾𝑎2
+                                                                                                         .
+                   (              +[CO(NH2 )2 ]total )(1+      +    )               (1+      +    )
+                           𝑘1                             𝐾𝑎1 [H+]                      𝐾𝑎1 [H+]
+
+                                                                             ′
+                                                                  [H+] 𝐾𝑎2
+                                                     −const∙(1+       +     )
+                   𝑑𝑟                                             𝐾𝑎1 [H+ ]                      1           𝐾
+At 𝑟max → 𝑑[H+] = 0 → 𝑟 ′ =                                             2           = 0 → 𝐾 − [H𝑎2
+                                                                                                + ]2 = 0
+                                                              [H+] 𝐾𝑎2                           𝑎1
+                                                          (1+     + +)
+                                                              𝐾𝑎1 [H ]
+
+
+Or we can just differentiate the denominator (it should have minimum):
+       [H+] 𝐾𝑎2
+𝑑(1+       +     ))
+       𝐾𝑎1 [H+ ]                            1        𝐾
+                           = 0 → 𝐾 − [H𝑎2
+                                       + ]2 = 0
+       𝑑[H+ ]                               𝑎1
+
+                                                    p𝐾𝑎1 +p𝐾𝑎2        5.62+9.07
+[H + ] = √𝐾𝑎1 𝐾𝑎2 → p𝐻 =                                         =                  = 7.35
+                                                         2                  2
+
+   4.
+          a) Products of decomposition of 0.005 M CO(NH2)2 are 0.005 M CO2 and 0.010 M
+             NH3. Firstly, ammonium bicarbonate is formed, because the equilibrium constant for
+             this reaction is sufficiently large:
+                                   𝐾
+                      −     +
+CO2 + NH3 + H2 O →
+                 ← HCO3 + NH4 ,
+
+       𝐾𝑏 𝐾𝑎1          [NH+     −      −    +
+                          4 ][OH ] [HCO3 ][H ]                         1            [NH+ ][HCO− ]            10−4.75 ∙10−3.75
+𝐾=                =                             ∙             ∙ [H+][OH−] = [NH4 ][CO 3] =                                       = 3.16 ∙ 105 .
+         𝐾𝑤                    [NH3 ]               [CO2 ]                                   3       2            10−14
+
+After this reaction, we can assume that the solution contains 0.005 M HCO−             +
+                                                                         3 , 0.005 M NH4 and
+0.005 M NH3. Residual ammonia can react with bicarbonate to form carbonate as follows:
+                           𝐾
+HCO−       →   2−    +
+   3 + NH3 ← CO3 + NH4 ,
+
+       𝐾𝑏 𝐾𝑎2          [NH+     −     2−   +
+                          4 ][OH ] [CO3 ][H ]                          1            [NH+ ][CO2− ]            10−4.75 ∙10−10.33
+𝐾=                =                             ∙   [HCO−
+                                                              ∙ [H+][OH−] = [NH 4][HCO3 −] =                                     = 8.32 ∙ 10−2.
+         𝐾𝑤                    [NH3 ]                   3]                               3           3            10−14
+
+If x M carbonate is formed:
+                                  𝑥∙(𝑥+0.005)
+8.32 ∙ 10−2 = (0.005−𝑥)∙(0.005−𝑥) → 𝑥 = 3.39 ∙ 10−4
+
+                  𝐾𝑎2 [HCO−
+                          3]                10−10.33 ∙(0.005−3.39∙10−4 )
+So [H + ] =            [CO2−
+                                        =                                       = 6.43 ∙ 10−10 or
+                          3 ]                            3.39∙10−4
+
+
+
+
+                                                                                 25

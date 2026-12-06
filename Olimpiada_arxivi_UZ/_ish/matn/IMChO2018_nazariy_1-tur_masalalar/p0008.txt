@@ -1,0 +1,65 @@
+     nd
+52 International Mendeleev Olympiad, 2018                                                                                          Minsk
+ st
+1 theoretical tour                                                                                                              Problems
+reagents in formaldehyde, which can act as a C1-electrophile, but upon transformation into 1,3-
+dithiane I undergoes a retrosynthetic umpolung to C1-nucleophile. The real nucleophilic reagent in
+the case is organolithium compound II.
+                                                 A
+                                                                                    SH                  n-C4H9Li
+                                                     NaBH4
+                           HO              +
+                                      OH / H                                                       S   THF/-200C
+                                                           2A/ H+                   SH
+                          B                H2C O                            G                                        II
+                                                                                                   S
+                                  EtCHO                1. n-C3H7MgBr         I
+                                  NaOH                     2. H3O+   DMSO,
+                                      C                              (COCl)2
+                                                              D                F
+
+1.        Decipher the substances A, B, C, D, F, G, II.                                                        Br         H3O+/Hg2+
+                                                                                                                      H               F
+          Compound II is successfully applied for the selective                                        -500C
+synthesis of homo- and polyfunctional compounds (see
+                                                                                                         O                H3O+/Hg2+
+scheme at right)                                                                             II                      X                J
+                                                                                                       -200C
+2.        Decipher the substances H, X, J, K, L, if J, L and C
+                                                                                                               O          H3O+/Hg2+
+are isomers, which NMR 1Н spectra possess signals at                                                                  K               L
+                                                                                                       -780C
+~ 10 ppm: doublet (for L and C) or triplet (for J).
+          The using of dithiane I leads to development of effective "short" synthesis of polyfunctional
+natural compounds, for example, an antibiotic, vermiculin (IV), isolated from Talaromyces
+vermiculatus:
+          CH3I            n-C4H9Li
+                    M                  N                   S
+                0
+           -50 C          -200C                                                     S
+                                                       S                                                     DMF     Ph3P   CO2Me
+     II                                                                                     n-C4H9Li                      V
+           Br                                                  IV       OH      S                       P            Q         R
+                                               -200C                                        -200C
+                    III       O                                                                              -700C
+                                  O                                                                                            LiOH
+             -780C
+                                                                                                                          CH3OH/H2O
+                                                                                    O
+                                                                    O
+                                                                                                        H3O+/Hg2+ dimerization
+                                                                                                                T              S
+                                                                        O                                            -2H2O
+                                                                            O
+                                                           O                                O      O
+                                                           Vermiculine                  O         VI
+
+3.        Decipher the substances M, N, O, P, Q, R, S, T from Scheme, if known that MW (IV) less
+than the molar mass of Q by 8.64%. Structures T and III – isocyclic; the molecule T have the
+number of hydrogen atoms is twice as large, and the oxygen atoms are half as much as in
+comparison with VI, and the number of carbon atoms in T is 60% larger than in VI.
+
+
+
+
+                                                                        -8-

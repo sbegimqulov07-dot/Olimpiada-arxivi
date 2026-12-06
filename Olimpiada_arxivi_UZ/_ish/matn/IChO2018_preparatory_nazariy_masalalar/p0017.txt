@@ -1,0 +1,24 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+Ultrafast reactions can also be triggered by a pH jump. Using an ultrafast laser pulse, we can
+induce a pH jump in a system with so-called photoacids. These compounds have dramatically
+different acid-base properties in the ground and excited electronic states. For example, the pKa
+of 6-hydroxynaphthalene-2-sulfonate is 9.12 in the ground state and 1.66 in the excited state.
+
+
+
+
+5.7   1 cm3 of 5.0 × 10−3 mol dm−3 6-hydroxynaphthalene-2-sulfonate solution was irradiated by
+      light with the wavelength of 297 nm. The total absorbed energy was 2.228 × 10−3 J.
+      Calculate the pH before and after irradiation. Neglect the autoprotolysis of water in both
+      cases.
+      Note that the standard state for a solution is defined as c0 = 1 mol dm−3 and assume that
+      the activity coefficient is γi = 1 for all species. It may be of advantage to use an online
+      cubic equation solver.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu       16

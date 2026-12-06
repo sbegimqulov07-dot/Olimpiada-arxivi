@@ -1,0 +1,57 @@
+    According to the laumontite formula, this number corresponds also to the stoichiometry of
+    the oxide A.
+
+2. The mass of the residue can be calculated as the difference of masses of the crucible before
+   and after the calcination. A mass of 0.255 g is obtained: it corresponds to a molar mass for
+   the binary compound of 470 × 0.255 / 0.500 = 240 g mol‒1.
+    This binary compound is either the oxide A or B.
+    Knowing that y = 4 we obtain MA = 60 g mol‒1 which is univocally SiO2 (ScO and CO3 are
+    not relevant): the addition of HCl yielded a SiO2·nH2O precipitate which lost its water
+    molecules during calcination.
+    The hypothesis that precipitate is B with possible values of z = 1, 2, 3, 5, etc. does not lead
+    to satisfying results.
+    The unknown part (CaO)x(B)z still needs to be elucidated. Its molar mass can be calculated
+    as: M(CaO)x(B)z = (470 ‒ 72 ‒ 240) = 158 g mol‒1. It can then be deduced that the value of x
+    cannot exceed 2. If x = 2, Bz has a molar mass M = 46 g mol‒1, which is not possible, since
+    there is no oxide with this molar mass. So, x = 1 and the molar mass of Bz is 102 g mol‒1.
+    For z = 1, we find B = Al2O3.
+
+3. From the qualitative data (formation of a FeSCN2+ red complex) we can deduce that E is
+   Fe (Fe3+ when oxidized and Fe2+ in the crystal).
+
+4. Fe3+(aq) + SCN‒(aq) = Fe(SCN)2+(aq)
+   Fe3+(aq) + 3 NH3(aq) + 3 H2O(l) = Fe(OH)3(s) + 3 NH4+(aq)
+   2 Fe(OH)3(s) + 6 H+(aq) + Zn(s) = 2 Fe2+(aq) + Zn2+(aq) + 6 H2O(l)
+   Fe2+(aq) + Ce4+(aq) = Ce3+(aq) + Fe3+(aq)
+   (several answers and notations are acceptable)
+
+5. Using the titration reaction Fe2+(aq) + Ce4+(aq) = Ce3+(aq) + Fe3+(aq) we find that:
+   n(Fe3+) = 5.15·10‒3 × 2.00·10‒3 = 1.03·10‒5 mol in the titrated solution and thus:
+   n(Fe3+) = 1.03·10‒5 × 100.0/20.0 = 5.15·10‒5 mol in the initial solution which corresponds
+   to n(Fe2+) = 5.15·10‒5 mol in 0.500 g of the solid. In 0.500 g of the pure crystal,
+   n(Ca2+) = 0.500 / 471 = 1.06·10‒3 mol, so the molar percentage of the impurity compared
+   to calcium is 5.15·10‒5 / 1.06·10‒3 = 4.86%.
+
+6. The titration reaction is: Fe2+(aq) + Ce4+(aq) = Ce3+(aq) + Fe3+(aq). Then, at the equivalence
+   point, Fe2+ and Ce4+ have been introduced in equivalent quantities. When the reaction
+   occurs, equal quantities of Fe2+ and Ce4+ are consumed and equal quantities of Fe3+ and
+   Ce3+ are produced. Thus, at equilibrium, the following relationships can be written:
+   [Fe2+] = [Ce4+] and [Fe3+] = [Ce3+].
+   At equilibrium, the potential Ee.p. of the solution can be expressed as a function of each of
+   the redox couples:
+                        3+     2+
+                                     𝑅𝑇      [Fe2+ ]           4+    3+
+                                                                            𝑅𝑇      [Ce3+ ]
+         𝐸e.p. = 𝐸°(Fe /Fe ) −           ln ( 3+ ) = 𝐸°(Ce /Ce ) −              ln ( 4+ )
+                                      𝐹      [Fe ]                          𝐹       [Ce ]
+   The combination of these two expressions leads to:
+            1         3+      2+
+                                    𝑅𝑇      [Fe2+ ]           4+    3+
+                                                                          𝑅𝑇       [Ce3+ ]
+   𝐸e.p. = (𝐸°(Fe /Fe ) −               ln ( 3+ ) + 𝐸°(Ce /Ce ) −             ln ( 4+ ))
+            2                        𝐹      [Fe ]                          𝐹       [Ce ]
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                    18

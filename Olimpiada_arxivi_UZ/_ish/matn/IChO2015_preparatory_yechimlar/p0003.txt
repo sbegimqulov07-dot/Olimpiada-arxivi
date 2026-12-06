@@ -1,0 +1,54 @@
+IChO-2015                                                Solutions to Preparatory Problems
+
+
+                                    Theoretical problems
+
+
+Problem 1. Brayton cycle
+
+
+1. As can be seen from the figure, there are many possible ways to go from point A (1 bar, 298 K)
+to point B (8 bar, 298 K) using only adiabatic and isobaric segments. The work W is equal to the
+area under the path. It is clear that W is minimal if we complete the process in two stages: isobaric
+cooling and then adiabatic compression.
+
+
+                  10
+
+                      8       B
+              p/bar
+
+
+
+
+                      6
+
+                      4
+
+                      2
+
+                      0                                                                   A
+                          0                 10          V/l           20                             30
+
+
+
+We will derive a general formula to calculate the work of transformation from (p1, T1) to (p2, T2) in
+                                                                             5/ 3
+                                                                     RT                            T 5/3
+two stages. If for the reversible adiabatic process pV    5/ 3
+                                                                  p               const , then          const , or
+                                                                     p                             p 2/3
+                                                                                                                   2/ 5
+ T                                                                                                 p1 
+       const . After the isobaric stage, the pressure is still p 1 and the temperature is T  T2                       .
+p 2/5                                                                                              p2 
+
+                                            3      p 2/ 5 
+The work at the adiabatic stage is W2  U  RT2 1   1   , and at the first stage
+                                            2      p2  
+                                                            
+
+
+
+
+                                                    3

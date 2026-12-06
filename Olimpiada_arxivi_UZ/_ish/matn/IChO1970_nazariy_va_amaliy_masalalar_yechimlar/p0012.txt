@@ -1,0 +1,55 @@
+                          THE THIRD INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Budapest 1970, Hungary
+
+
+
+
+PROBLEM 6
+
+Oxide of a certain metal contains 22.55 % of oxygen by mass. Another oxide of the same
+metal contains 50.48 mass % of oxygen.
+
+
+Problem:
+1. What is the relative atomic mass of the metal?
+
+
+
+
+SOLUTION
+
+Oxide 1: M2Ox
+                w (M)   w (O )
+      2:x =           :
+                Ar (M) Ar (O)
+
+                0.7745 0.2255   54.95
+      2:x =             :     =                                  (1)
+                 Ar (M)   16    Ar (M)
+Oxide 2: M2Oy
+
+            w (M)       w ( O)
+      2:y =         :
+            Ar (M) Ar (O)
+            0.4952 0.5048        15.695
+      2:y =           :        =                                 (2)
+             Ar (M)         16    Ar (M)
+When (1) is divided by (2):
+      y    54.95
+        =        = 3 .5
+      x   15.695
+      y   7
+        =
+      x   2
+By substituting x = 2 into equation (1):
+Ar(M) = 54.95
+M = Mn
+Oxide 1 = MnO
+Oxide 2 = Mn2O7
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,        32
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

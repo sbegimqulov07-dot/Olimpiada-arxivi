@@ -1,0 +1,52 @@
+     The pseudo first-order rate constant kobs is practically independent of acidity,
+     therefore the reaction is zeroth-order with respect to H+.
+
+j)   v = kb[C3H6O][Br2]
+
+k)   The rate constant can be determined by dividing the pseudo first-order rate constants
+     calculated in each experiment by the acetone concentration. From the average of the
+     6 measurements shown in the table:
+     kb = 9.82 dm3mol−1s−1 (second-order rate constant with second order unit)
+
+l)   Step 1:
+                                                OH
+            O                    +
+                            k1[H ]
+                                  +
+                            k−1[H ]
+
+     Step 2:
+                                               O
+            OH
+                            k2
+                    + Br2             Br                + Br− + H+
+
+
+     At high initial concentration of bromine, k1 is rate determining, therefore
+     ka = k1
+     At low initial bromine concentrations, step 1 is a rapid pre-equilibrium, therefore
+            k 2k1
+     kb =
+             k −1
+
+
+
+Problem 28
+a)
+
+             Cl
+       O            O
+
+
+b)   NO, NO2
+
+c)   2 ClO2 + I2 + 2 H2O → 2 Cl− + 2 IO3− + 4 H+
+
+d)   The side reaction taking place is the disproportionation of ClO2:
+     6 ClO2 + 3 H2O → Cl− + 5 ClO3− + 6 H+
+     Other possibilities include a different disproportionation of ClO2:
+     8 ClO2 + 4 H2O → 3 Cl− + 5 ClO4− + 8 H+
+     or the formation of periodate ion in the redox reaction:
+
+
+92

@@ -1,0 +1,60 @@
+                                                                                                           Candidate: AAA-1
+
+
+6.   Write balanced equations for the two possible chemical reactions in the aqueous phase during the
+     titration involving iodine species and sodium thiosulphate.
+
+2Na2S2O3 + I2 = 2NaI + Na2S4O6                                                                                 (1 point)
+2Na2S2O3 + I3− = 2NaI + I−+ Na2S4O6                                                                            (1 point)
+
+Total: 2 points
+7.   Calculate the mass of iodine used to prepare the initial solution.
+
+                        n(Na 2S 2 O 3 )    m(Na 2S 2 O 3 )      14.908
+C M (Na 2S 2 O 3 )                                                      0.060 mol L1
+                            V             M (Na 2S 2 O 3 )  V 248.18  1
+
+The concentration of Na2S2O3 solution is then 0.060 mol L−1.                                         (1 point)
+
+                                           V  V2  C M (Na 2S2 O 3 )          16.2  8.0  0.06
+m(I 2 )  M (I 2 )  n(I 2 )  M (I 2 )   1                         254                    0.184 g
+                                           1000          2                    1000  2
+
+
+                                                                                                                 (0.5 point)
+
+                                          m(I2) =                 0.184 g (0.5 point)
+Total: 2 points
+8.   Calculate the equilibrium constant K° for equilibrium of reaction (6).
+
+For the organic phase:
+n( Na 2S2 O3 )  CM ( Na 2S2 O3 )  V  0.06  16.20  10 3  9.72  10 4 mol (1 point)
+Now we can calculate the amount of iodine in aqueous solution using the extraction constant:
+                 n(I 2 ) org
+         I 2 org   Vorg     n(I 2 ) org
+K ex                                    15
+         I 2 aq n(I 2 ) aq n(I 2 ) aq
+                         Vaq
+                  n(I 2 ) org       0.5  n( Na 2 S 2 O 3 ) org       0.5  9.72  10  4
+ n(I 2 ) aq                                                                            3.24  10 5 mol
+                      15                       15                            15
+                                                                                                                  (2 points)
+
+For aqueous phase:
+                             1
+n( I 2 ) aq  n( I 3 ) aq      n( Na2 S 2O3 ) aq
+                              2                                                                      (1 point)
+                                                                        3           4
+n( Na2 S2O3 ) aq  CM ( Na2 S2O3 ) V  0.06  8.00 10                       4.8 10 mol
+                                                                                    (1 point)
+                          1                         1                 3        4
+n( I 2 ) aq  n( I 3 ) aq  CM ( Na2 S 2O3 ) aq  V   0.06  8.00 10  2.4 10 mol
+                           2                         2                                     (1 point)
+     
+                                   
+                                          
+n( I 3 ) aq  n( I 2 ) aq  n( I 3 ) aq  n( I 2 ) aq  2.4 104  3.24 105  2.08 104 mol
+                                                                                                               (1 point)
+
+
+51st IChO – Theoretical Exam                                                                                               27

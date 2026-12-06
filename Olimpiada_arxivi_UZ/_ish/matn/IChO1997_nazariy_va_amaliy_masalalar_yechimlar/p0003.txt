@@ -1,0 +1,47 @@
+                                           Problem 2
+                                              (15 points)
+
+Professor Molina of the Massachusetts Institute of Technology won the 1995 Nobel Prize in
+Chemistry for his work on atmospheric chemistry. One reaction that he has studied in detail is the acid
+rain reaction which produces H2SO4 in the atmosphere. He has proposed two possible stoichiometric
+reactions:
+
+        Proposal A:              H2O(g) + SO3(g)  H2SO4(g)
+
+        Proposal B:             2H2O(g) + SO3(g)  H2SO4(g) + H2O(g)
+
+i)      Using simple collision theory, what reaction orders would be expected for Proposal A and for
+        Proposal B?
+
+
+Proposal B is thought to proceed by the following two-step process:
+                                k1
+
+        SO3 + 2H2O                      SO3•2H2O         (fast)
+                                 k -1
+                  k2
+        SO3•2H2O  H2SO4 + H2O                           (slow)
+
+
+        (SO3•2H2O is a complex which is stabilized by hydrogen bonds and k2 << k1 or k-1)
+
+ii)     By applying the principle of stationary (steady) states, derive the appropriate rate law and
+        hence the reaction order of the two-step mechanism for Proposal B.
+
+iii)    Recent quantum chemical calculations have shown that the overall reaction activation energies
+        for the two proposals are:
+
+        EA = + 80 kJ mol-1 for Proposal A                EB = - 20 kJ mol-1 for Proposal B
+
+        State the relationship between the rate constant and the temperature (Arrhenius relationship)
+        for each proposal and predict the temperature dependence of the rate constants for each
+        proposal.
+
+iv)     The formation of H2SO4 is faster in the upper atmosphere (T = 175 K) than at the earth’s
+        suface (T = 300 K). Which proposed pathway must dominate in the upper atmosphere given
+        the activation energies in part (iii) and your understanding of the Arrhenius equation?
+
+
+
+
+                                                -3-                                                     3

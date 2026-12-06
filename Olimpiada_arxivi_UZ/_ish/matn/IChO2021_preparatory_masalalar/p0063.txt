@@ -1,0 +1,39 @@
+                    Figure 2. Unit cell of SrTiO3 showing only Ti4+ at the center.
+
+Most divalent metal oxides (MO) crystallize in a rock salt structure wherein M2+ occupies the
+octahedral voids created by O2– (Figure 3).
+
+
+
+
+                       Figure 3. Unit cell of CaO. Blue and red spheres
+                       represent Ca2+ and O2–, respectively. (● Ca2+, ● O2–)
+
+The thermodynamic properties of metal oxides can be discussed in terms of the standard molar
+enthalpy change (ΔHLexp) associated with the formation of gaseous ions from the ionic solid:
+
+                              MO(s) → M2+(g) + O2–(g) ΔHLexp        (1)
+
+ΔHLexp is known as the lattice enthalpy; although it cannot be measured directly, it can be determined
+from enthalpy data (Table 1) using a Born–Haber cycle, which is a closed path of steps that includes
+lattice formation as one stage.
+
+    Table 1. Enthalpy changes of reactions involved in the Born–Haber cycle
+    Steps                                                        Enthalpy change [kJ mol–1]
+    Sublimation of Ca(s): Ca(s) → Ca(g)                                     +193
+    Ionization of Ca(g) to Ca+(g): Ca(g) → Ca+(g) + e–(g)                   +590
+                    +         2+       +        2+       –
+    Ionization of Ca (g) to Ca (g): Ca (g) → Ca (g) + e (g)                 +1010
+    Dissociation of O2: O2(g) → 2 O(g)                                      +498
+                                    –        –
+    Electron gain by O(g): O(g) + e (g) → O (g)                             –141
+    Electron gain by O–(g): O–(g) + e–(g) → O2–(g)                          +878
+    Formation of CaO(s): Ca(s) + ½ O2(g) → CaO(s)                           –635
+
+2-1. Calculate the ΔHLexp [kJ mol–1] of CaO using the enthalpy data in Table 1 and the Born–Haber
+     cycle.
+
+
+
+
+                                                 60

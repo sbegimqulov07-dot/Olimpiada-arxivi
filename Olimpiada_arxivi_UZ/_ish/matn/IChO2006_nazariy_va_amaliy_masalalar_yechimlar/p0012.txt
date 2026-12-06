@@ -1,0 +1,39 @@
+5. Acid-Base Chemistry                                                      (5 pts)
+
+  5-1. Calculate [H+], [OH-], [HSO4-], and [SO42-] in a 1.0 x 10-7 M solution of
+    sulfuric acid (Kw = 1.0 x 10-14, K2 = 1.2 x 10-2 at 25oC). In your work you
+    may use mass- and charge-balance equations. Answer with two significant
+    figures.
+
+  5-2. Calculate the volume of 0.80 M NaOH solution that should be added to
+    a 250 mL aqueous solution containing 3.48 mL of concentrated phosphoric
+    acid in order to prepare a pH 7.4 buffer. Answer with three significant
+    figures. (H3PO4 (aq), purity = 85 % wt/wt, density = 1.69 g/mL, FW = 98.00)
+    (pK1 = 2.15, pK2 = 7.20, pK3 = 12.44).
+
+  5-3. The efficacy of a drug is greatly dependent on its ability to be absorbed
+    into the blood stream. Acid-base chemistry plays an important role in drug
+    absorption.
+
+
+                                     Membrane
+
+                       Stomach                       Blood
+                      pH = 2.0                      pH = 7.4
+           +      -                                                  +      -
+         H +A                  HA                 HA               H +A
+
+
+
+
+  Assume that the ionic form (A-) of a weakly acidic drug does not penetrate
+  the membrane, whereas the neutral form (HA) freely crosses the membrane.
+  Also assume that equilibrium is established so that the concentration of HA
+  is the same on both sides. Calculate the ratio of the total concentration
+  ([HA] + [A-]) of aspirin (acetylsalicylic acid, pK = 3.52) in the blood to that in
+  the stomach.
+
+
+
+
+                                                                                  8

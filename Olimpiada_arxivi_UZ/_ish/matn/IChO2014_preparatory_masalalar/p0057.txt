@@ -1,0 +1,57 @@
+          46th International Chemistry Olympiad                              Preparatory Problems
+               Hanoi, Vietnam - 2014
+
+
+
+- The radical cyclization reaction:
+   Radical initiator: AIBN [azobisisobutyronitrile, Me2C(CN)N=NC(CN)Me2]
+   The Pictet-Spengler addition-cyclization (Amé Pictet, Theodor Spengler, 1911): is
+   the condensation reaction and then cyclization between β-arylethylamine and
+   aldehyde or ketone in the presence of acid catalyst with heating. Example:
+
+
+                                                           + o
+                                          NH2      RCHO, H , t
+                                                                                       NH
+                               NH                                            NH
+                                                                                   R
+
+
+
+
+   The reaction scheme for the synthesis of nuciferine is:
+   Step 1: Synthesis of N-methoxycarbonyl amine.
+
+
+                                                                                                  NHCOOMe
+ MeO         CHO                          LiAlH4
+                                                                             MeO
+                   CH3NO2
+                                 A1        THF           A2        (a3)
+                   AcONH4                                                                         (A3)
+                   AcOH
+                            (C10H11O4N)   0 oC       (C10H15O2N)
+ MeO                                                                         MeO
+
+
+
+
+   Step 2: Synthesis of arylacetaldehyde.
+
+
+           CHO
+                 CH3NO2                 NaBH4                         (b3)                       CHO
+                                 B1                B2                                                    (B3)
+                 AcONH4
+                            (C8H6O2NBr) CH2Cl2 (C8H8O2NBr)
+           Br    AcOH                                                                       Br
+
+
+
+
+   Step 3: Synthesis of nuciferine
+
+
+
+
+   46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                                                   57

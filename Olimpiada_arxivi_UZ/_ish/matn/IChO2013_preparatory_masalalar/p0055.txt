@@ -1,0 +1,55 @@
+IChO-2013                                                            Preparatory Problems
+
+
+R 36 Irritating to eyes.
+R 37 Irritating to respiratory system.
+R 38 Irritating to skin.
+R 39 Danger of very serious irreversible effects.
+R 40 Possible risks of irreversible effects.
+R 41 Danger of serious eye damage.
+R 42 May cause sensitization by inhalation.
+R 43 May cause sensitization by skin contact.
+R 44 Risk of explosion if heated by occlusion.
+R 45 May cause cancer.
+R 46 May cause hereditary damage.
+R 47 May cause embryo damage.
+R 48 Danger of chronic damage.
+
+Safety advice (S)
+S 1 Keep locked up.
+S 2 Keep out of reach of children.
+S 3 Keep in a cool place.
+S 4 Keep away from living quarters.
+S 5 Keep contents under .... (appropriate liquid to be specified by the manufacturer).
+S 6 Keep under .... (inert gas to be specified by the manufacturer).
+S 7 Keep container tightly closed.
+S 8 Keep container dry.
+S 9 Keep container in a well ventilated place.
+S 10 Keep contents wet.
+S 11 Avoid contact with air.
+S 12 Do not keep the container sealed.
+S 13 Keep away from food, drink and animal feeding stuffs.
+S 14 Keep away from .... (incompatible materials to be indicated by the manufacturer).
+S 15 Keep away from heat.
+S 16 Keep away from sources of ignition No smoking.
+S 17 Keep away from combustible materials.
+S 18 Handle and open container with care.
+S 20 When using do not eat or drink.
+S 21 When using do not smoke.
+S 22 Do not inhale dust.
+S 23 Do not inhale gas/fumes/vapor/spray.
+S 24 Avoid contact with skin.
+S 25 Avoid contact with eyes.
+S 26 In case of contact with eyes, rinse immediately with plenty of water and seek medical
+advice.
+S 27 Take off immediately all contaminated clothing.
+S 28 After contact with skin, wash immediately with plenty of .... (to be specified by the
+manufacturer).
+S 29 Do not empty into drains.
+S 30 Never add water to this product.
+S 31 Keep away from explosive materials.
+S 33 Take precautionary measures against static discharges.
+S 34 Avoid shock and friction.
+S 35 This material and its container must be disposed of in a safe way.
+
+                                                55

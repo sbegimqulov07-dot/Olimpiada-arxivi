@@ -1,0 +1,58 @@
+                                THE SECOND INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Katowice 1969, Poland
+
+
+
+
+PROBLEM 3
+                   3                                                                      3
+        A 10 cm sample of an unknown gaseous hydrocarbon was mixed with 70 cm of
+oxygen and the mixture was set on fire by means of an electric spark. When the reaction
+was over and water vapours were liquefied, the final volume of gases decreased to 65
+    3
+cm . This mixture then reacted with a potassium hydroxide solution and the volume of
+                                 3
+gases decreased to 45 cm .
+Problem:
+What is the molecular formula of the unknown hydrocarbon if volumes of gases were
+measured at standard temperature and pressure (STP) conditions?
+
+
+
+
+SOLUTION
+The unknown gaseous hydrocarbon has the general formula: CxHy
+                          0.010 dm 3      0.010
+        n(C x H y ) =           3    −1
+                                        =       mol
+                        22.4 dm mol        22.4
+Balance of oxygen:
+                                              3         0.070
+-       Before the reaction:            70 cm , i. e.         mol
+                                                         22.4
+                                         3        0.045
+-       After the reaction:      45 cm , i. e.          mol
+                                                   22.4
+                                     0.025
+Consumed in the reaction:                  mol of O2
+                                      22.4
+
+
+According to the equation:
+               y               y
+CxHy + (x +      ) O2 = x CO2 + H2O
+               4               2
+            0.020                                   0.020
+Hence,            mol of O2 reacted with carbon and       mol of CO2 was formed
+             22.4                                    22.4
+(C + O2 = CO2),
+0.005                                                         0.010
+      mol O2 combined with hydrogen and                             mol of water was obtained
+ 22.4                                                          22.4
+(2 H2 + O2 = 2 H2O).
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                   15
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

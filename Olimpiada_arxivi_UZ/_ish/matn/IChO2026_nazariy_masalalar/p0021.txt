@@ -1,0 +1,33 @@
+                                                                                 Q4-1
+Theory
+
+
+
+                                                                                           English (Official)
+
+T4. The nuclear past of Uzbekistan
+
+                                                      6%
+                   4.1    4.2    4.3    4.4     4.5    4.6     4.7   4.8   4.9      ∑
+                    2      3      3      2       2      2      2     2      4      22
+
+
+Natural uranium consists primarily of two isotopes, 235 U and 238 U. 235 U is responsible for sustaining
+nuclear fission reactions.
+
+    4.1      Calculate the atomic abundance of 235 U in natural uranium, assuming it con-          2.0 pt
+             sists only of isotopes 235 U (235.04 a.u.) and 238 U (238.05 a.u.).
+
+The main reaction occurring in nuclear power plants is the reaction where 235 U absorbs a neutron and
+undergoes fission, releasing energy and producing three additional neutrons, thus sustaining a chain
+reaction.
+
+                                             235 U +1 n → … + 31 n
+                                             92     0          0
+
+Neutrons that induce the chain reaction are produced by several ways:
+a) Reaction of 11 B with 𝛼-particles inside the reactor core
+b) Interaction of 𝛾 rays with 2 D nuclei present in the reactor coolant water
+c) Reaction of 9 Be with 𝛼-particles produced in an externally installed neutron source.
+
+    4.2      Write the nuclear reaction equations for (a), (b), and (c).                           3.0 pt

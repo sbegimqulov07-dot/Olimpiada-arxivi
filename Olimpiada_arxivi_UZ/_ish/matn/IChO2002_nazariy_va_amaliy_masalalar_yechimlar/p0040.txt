@@ -1,0 +1,30 @@
+Name:                                                          Student Code:
+
+I-1-4   Calculate how much oxygen (in mol s-1) can be deposited in tissue by blood with normal Hb
+        (1).
+
+Answer: 2.72 × 10-3 mol s-1
+
+Calculation:
+(4 × 10-4 m3 s-1) × 0.4 × (340 kg m-3) × (3.2 mol O2/ mol Hb) / (64 kg mol-1) = 2.72 × 10-3 mol s-1
+
+
+                -10 points for each missing factor
+
+
+
+
+I-1-5   Calculate the maximum power that the body can produce (assuming it is limited by oxygen
+        transfer).
+
+Answer: 1088 W
+
+Calculation:
+(2.72 × 10-3 mol s-1) × (400 kJ mol-1) = 1088 W
+
+                10 or 5 or 0
+
+
+
+
+Unofficial Version - Answers and grading                                                              3

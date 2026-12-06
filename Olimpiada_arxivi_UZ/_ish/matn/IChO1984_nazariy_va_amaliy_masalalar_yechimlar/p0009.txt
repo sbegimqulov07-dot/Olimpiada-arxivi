@@ -1,0 +1,49 @@
+                        THE SIXTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                           Frankfurt am Main 1984, German Federal Republic
+
+
+
+
+PROBLEM 4
+            3                                                                 3
+      15 cm of a gaseous hydrocarbon CxHy are mixed with 120 cm oxygen and ignited.
+After the reaction the burned gases are shaken with concentrated aqueous KOH solution.
+                                                                 3
+A part of the gases is completely absorbed while 67.5 cm gases remain. It has the same
+temperature and pressure as the original unburned mixture.
+a) What is the composition of the remaining gas? Explain.
+b) How large is the change in the amount of substance per mole of a hydrocarbon CxHy
+     when this is burned completely?
+c) What is the chemical formula of the hydrocarbon used for the experiment?
+     Give the steps of the calculation.
+
+
+
+
+SOLUTION
+a)    The remaining gas is oxygen since the burning products CO2 and H2O are
+      completely absorbed in concentrated KOH solution.
+
+
+b)    The general stoichiometric equation for complete combustion of a hydrocarbon CxHy
+      is as follows:
+      CxHy + (x + y/4) O2 → x CO2 + (y/2) H2O
+      The change in amount of substance per mole of hydrocarbon is
+      [x + (y/2) – (1 + x + y/4)] mol = [(y/4) – 1] mol
+
+
+c)    The equation of chemical conversion at the experimental condition is as follows:
+      15 CxHy + 120 O2 → 15x CO2 + (15/2)y H2O + [(120 – 15x – (15/4)y] O2
+
+
+      For the residual oxygen:
+      (1)        120 /b – 15x – (15/4)y = 67.5
+      and for the total balance of amount of substance:
+      (2)        15x + (15/2)y + 67.5 = 15 + 120 + 15[(y/4) – 1]
+      From equation (1) and (2) follows: x = 2 and y = 6.
+      The hydrocarbon in question is ethane.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              303
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

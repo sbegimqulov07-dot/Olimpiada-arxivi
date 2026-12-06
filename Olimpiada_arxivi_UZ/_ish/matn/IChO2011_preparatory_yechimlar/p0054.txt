@@ -1,0 +1,53 @@
+                                                                         Preparatory Problems, Theoretical
+
+
+                                       h2                 h2
+Moment of inertia, I. B                        or I             B=23.115 Jmol-1 = (23.115/NA) J = 3.8384x10-23 J
+                                      8 2 I             8 2 B
+
+          (6.6261  10 34 ) 2
+I                                     1.4487  10 46 kg  m 2
+      (8 )(3.8384  10
+           2                -23
+                                  )
+
+Bond length in 12C16O,           I= R2 or R=(I/ )1/2
+
+      (12)(15.994915)
+                      6.8562087 g  mol 1  1.1385 1026 kg
+       12  15.994915
+                                        1/ 2
+     1.4487 10 46 kg  m 2 
+R                26
+                                              1.11280 1010 m  0.11280 nm
+      1.1385 10 kg 
+
+
+c) Predict the values of the rotational constants, B, for each of the following three
+     molecules: 12C18O, 13C18O, and 13C16O. (Additional data: masses of 18O=17.999159 and
+     13
+       C=13.003355 amu.)
+
+ Let B1=23.115 Jmol-1 for 12C16O, B2 be the rotational constant of 12C18O, B3 be that for 13C18O,
+and B4 be that for 13C16O. Since R=0.1128 nm has the same value in these 4 molecules and
+I= R2, the B values of these molecules differ only by their reduced masses. One has,
+Bi=( 1/ i)B1,                i=2, 3, 4.
+
+Reduced masses
+            Molecule no.                       1                   2               3              4
+               /amu                   6.8562087              7.1998654        7.5493702      7.1724126
+
+With B1=23.115 Jmol-1 and                  1=6.8562087 amu,
+
+B2=(6.8562087/7.1998654) 23.115 Jmol-1 = 22.012 Jmol-1
+In a similar way, one calculates
+B3=20.993 Jmol-1, and B4=22.096 Jmol-1
+
+
+
+d) Calculate the longest wavelengths of microwave radiation that may be absorbed by each
+     of 12C18O, 13C18O, and 13C16O molecules.
+
+
+
+                                                                  54

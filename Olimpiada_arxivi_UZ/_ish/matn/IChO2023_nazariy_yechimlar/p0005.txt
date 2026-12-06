@@ -1,0 +1,55 @@
+                                                                                G0-5
+Theory
+
+
+                                                                                     English (Official)
+
+
+                                            Equations
+
+
+
+Ideal gas law                                         𝑝𝑉 = 𝑛𝑅𝑇 = 𝑁 𝑘𝐵 𝑇
+                                                      Δ𝐺 = Δ𝐻 − 𝑇 Δ𝑆
+                                                      Δ𝐺∘ = −𝑅𝑇 ln 𝐾 ∘
+Gibbs free energy
+                                                      Δ𝑟 𝐺∘ = −𝑛𝐹 𝐸𝑐𝑒𝑙𝑙
+                                                                    ∘
+
+                                                      where 𝑛 is the number of electrons
+                                                      Δ𝑟 𝐺 = Δ𝑟 𝐺∘ + 𝑅𝑇 ln 𝑄
+                                                              𝑐     𝑑
+Reaction quotient 𝑄 for reaction: 𝑎𝐴 + 𝑏𝐵 ⇌ 𝑐𝐶 + 𝑑𝐷   𝑄 = [𝐶] [𝐷]
+                                                          [𝐴]𝑎 [𝐵]𝑏
+Nernst equation                                                𝑛𝐹 ln 𝑄
+                                                      𝐸 = 𝐸0 − 𝑅𝑇
+Electric current                                      𝐼 = 𝑄/𝑡
+Faraday equation                                      𝐼 ⋅𝑡=𝑛⋅𝑧⋅𝐹
+Energy of charge 𝑞 in electric field                  𝐸 = 𝑘 𝑞1𝑑𝑞2
+Arrhenius law                                         𝑘 = 𝐴 exp ( −𝐸
+                                                                  𝑅𝑇 )
+                                                                    𝐴
+
+
+
+Lambert Beer equation                                 𝐴 = log(𝐼0 /𝐼1 ) = 𝜀 ⋅ 𝑙 ⋅ 𝑐
+                                                                            −
+Henderson-Hasselbalch equation                        pH = pKa + log( [𝐻𝐴]
+                                                                       [𝐴 ]
+                                                                            )
+Energy of a photon                                    𝐸 = ℎ𝜈 = ℎ𝑐
+                                                               𝜆
+Integrated rate laws for ...
+... zeroth order                                      [𝐴] = [𝐴]0 − 𝑘𝑡
+... first order                                       ln[𝐴] = ln[𝐴]0 − 𝑘𝑡
+... second order                                       1      1
+                                                      [𝐴] = [𝐴]0 + 𝑘𝑡
+Half life for a first order reaction                  𝑡1/2 = ln𝑘2
+Half life for a second order process                  𝑡1/2 = [𝐴]1 𝑘
+                                                                 0
+
+Radioactivity                                         𝐴=𝑘⋅𝑁
+Surface area of a sphere with radius 𝑅                𝐴 = 4𝜋𝑅2
+Volume of a sphere with radius 𝑅                      𝑉 = 4𝜋
+                                                           3 𝑅
+                                                               3

@@ -1,0 +1,58 @@
+IChO-2015                                                 Solutions to Preparatory Problems
+
+
+               Am                  Cl                        Thio             Thio
+
+                         Pt                                            Pt              Cl2     + 2Am
+                                           + 4Thio
+               Am                   Cl                       Thio              Thio
+
+
+
+
+               Am                  Cl                        Am               Thio
+
+                         Pt                + 2Thio                     Pt              Cl2
+               Cl                  Am                        Thio             Am
+
+
+
+
+3. The complexes containing groups with high trans-effect (such as alkenes) react with thiourea
+giving tetrathioureates:
+
+         Am               Cl                              Thio          Thio
+
+                    Pt                                            Pt                 Cl2     + Am + CnH2n
+                                         + 4Thio
+                              Cl                          Thio              Thio
+
+
+
+
+          Cl              Am                              Thio          Thio
+                                                                                             + Am + CnH2n
+                    Pt                   + 4Thio                 Pt                  Cl2
+                              Cl                          Thio              Thio
+
+
+
+
+4. Platinum(+2) is a weak oxidizer, hence in the case of platinum only the substitution of chloride
+by iodide ligands occurs. In the case of tetrachloroaurate(+3), the rate of electron transfer exceeds
+the rate of substitution, so the redox process occurs:
+       2[AuCl4]– + 6I– = 2AuI + 2I2 + 8Cl–.
+
+
+
+
+Problem 13. Redox equilibria in aqueous solutions
+
+
+1) The aqua-ion [Au(H2O)6]+ is unstable towards disproportionation, because
+       E([Au(H2O)6]+/Au) > E([Au(H2O)6]3+/[Au(H2O)6]+).
+For the reaction
+       3[Au(H2O)6]+ = 2Au + [Au(H2O)6]3+ + 12H2O,
+E = 1.692 – 1.401 = 0.291 V.
+
+                                                     19

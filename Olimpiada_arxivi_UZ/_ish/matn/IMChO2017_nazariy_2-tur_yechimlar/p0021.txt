@@ -1,0 +1,47 @@
+51th International Mendeleev Olympiad, 2017                                                      Astana
+2nd theoretical tour                                                                           Solutions
+Problem 3 (author Kandaskalov D.V.)
+1.    Correct answers are: could be larger than 100 (b) and always positive (c) (0.25 points for each
+right answer, 1 point in all).
+              I          I        T
+2.     A = log 0 = - log = - log     = 2 - logT (1 point).
+               I        I0       100
+3.    For the oxidation of oxalic acid we use the oxidized form of the coenzyme, NAD+. Oxidation
+of oxalate is possible only to СО2:
+
+
+
+
+      Reaction equation: H2C2O4 + NAD+ → NADH + 2CO2 + H+ (1 point; 0.5 points for reaction
+and coefficients).
+      We should specify that there is no more oxalic acid in the solution, as it was in deficiency and
+thus it was completely oxidized. Carbon dioxide (СО2) is a gas. Thus, we have the final solution
+with only NADH and NAD+.
+4.    The visible region of spectrum begins at 400 nm, but neither form of NAD absorbs in this
+region; thus, the solution is colorless (answer: b) (1 point).
+5.    We have a mixture of two compounds. Taking into account that absorbance is an additive
+quantity, the spectrum is the superposition of the two spectra represented in the figure. The
+maximum value of Т corresponds to minimal value of A (see question 2). Thus, the maximal value
+of T is at 390 nm (1 point).
+6.    Let us write the equation of light absorbance at two wavelengths for solution 2 (1 point):
+                             (                                             )
+                      A260 (2) = e 260 ( NADH ) × c( NADH ) + e 260 ( NAD+ ) × c( NAD+ ) × l
+                     A (2) = (e ( NADH ) × c( NADH ) + e ( NAD ) × c( NAD )) × l
+                       340        340                           340
+                                                                          +            +
+
+
+      Similar equations can be written for solution 3 (pure NADH) (1 point):
+                                A260 (3) = e 260 ( NADH ) × c( NADH ) × l
+                                A340 (3) = e 340 ( NADH ) × c( NADH ) × l
+      Also, we need the equation of material balance in coenzyme:
+                                        с(all) = с(NAD+) +с(NADH)
+(1 point, 3 points in all for writing n equations with n + 1 unknowns).
+      Let us analyze the UV-spectra: NAD+ does not absorb at 340 nm, thus, ε340(NAD+) = 0
+(0.5 points). The second important observation is practical equivalence of extinction coefficients of
+NAD+ and NADH at 260 nm (1 point). Thereby, we obtain a system of n equations with n
+unknowns:
+                                        (                        )
+                             A260 (2) = c( NADH ) + c( NAD+ ) × e 260 ( NADH ) × l
+
+                                                      - 21 -

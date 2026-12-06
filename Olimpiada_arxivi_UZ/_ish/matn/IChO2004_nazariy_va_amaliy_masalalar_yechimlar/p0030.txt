@@ -1,0 +1,38 @@
+                          Name: ______________________
+        5    3
+                          Student code:                  ___________                    5   3
+
+
+
+5.5 a) How many protons are in a spherical mitochondrium with a diameter of 1 µm at pH=7?
+                                                                                    (2 points)
+                                     3
+                         V = 4/3 πr
+                            = 4/3 π (0.5 · 10-6 m)3
+                            = 5.2 · 10-19 m3        = 5.2 · 10-16 L                    (0.5)
+                               c = 10-7 mol L-1                                             (0.5)
+                               n = V · c · NA                                               (0.5)
+                                 = 5.2·10-16 L · 10-7 mol L-1 · 6.022·1023 mol-1 = 31       (0.5)
+    n = 31
+
+5.5 b) How many protons have to enter a mitochondrium?                                  (2 points)
+
+    Number of ATP molecules:
+
+                 m( ATP ) ⋅ N A   0.2 ⋅ 10 −15 g ⋅ 6.022 ⋅ 1023 mol −1
+    n(ATP) =                    =                                      = 239400                 (1)
+                  M ( ATP )                  503 g mol −1
+
+
+    Number of H+ per cell                n(H+per cell) = n(ATP) ·3 = 718300                     (0.5)
+
+
+
+    Number of H+ per mitochondrium: n(H+mit) = n(H+per cell)/ 1000 = 718                    (0.5)
+
+    n(H+mit) = 718
+
+
+
+
+Final                                                                                                 13

@@ -1,0 +1,59 @@
+Problem 2
+         Vinylcyclopropane-to-cyclopentene rearrangement (VCR) as well as the analogous
+reactions of the corresponding heteroatom compounds are considered the important method
+for the synthesis of five-membered carbo- and heterocycles. These rearrangements can be
+performed under thermal, photochemical or catalytic activation. Thermal and photochemical
+reactions proceed via formation of the most stable biradical.
+              R 2                                  R       2                            R   2
+                                5                                                                                        R    2
+                                                                                                                                    5
+                                         t                             5                              5
+                      1                                                                                                                 4
+                                                   3                                    3
+                           4                                                                                                 3
+               3                                           1                                1                                       1
+                                                                   4                              4
+1.       Write down structural formulae for products of two reactions given below accounting
+for facts that: a) both reactions are examples of VCR; b) molecule of Y has symmetry axis
+of the second order.
+                                         O
+
+                                                       t                                                    t
+                                                                   X                                                 Y
+
+         VCR was the first step in the total synthesis of terpene hydrocarbon (±)-zizaene (Z):
+                          450oC              KOH         (CH2=CH)2CuLi       1) LiN(i-Pr)2, THF       NaIO4
+                  O                     A             B                  C                        D
+                                                           Me2S/Et2O            2) PhSSPh            120°C
+                                                   C10H14O            C12H18O                 C18H22OS
+                                                                                                            E
+                                                                            1) B H                     C 12H 16O
+                                                                                                          2 6
+                   Na/Hg                     t-BuOK                    mCPBA                2) H2O2, NaOH                          1) PhSH
+   J                 I                                         H                    G                                F
+ C14H22O2 Na2HPO4 C H O SHMPA                                                                   3) TsCl, Py                       2) (CH2OH)2
+          NaH2PO4 20 26 4                                                                                        C20H26O2S               H+
+
+                                                                                                                                                OH
+         H2C2O4
+                                                                                                                mCPBA =                         O
+                                                                   H                                                         Cl
+         CH3I (2 eq.)               CH3PPh3 I                                                                                               O
+     K                      L                                                                     H
+          C2H5ONa                     BuLi                                                                                   O      N
+                                                                                Z                               HMPA =            P
+                                                                                                                                     N
+                                                                                                                                  N
+2.       Write down extent of unsaturation in zizaene (Z)?
+3.       How many isomers can exist for zizaene?
+4.       Decipher scheme of this synthesis: write down structural formulae of compounds A – L.
+
+
+
+
+Problem 3
+         High C–H acidity of carbonyl compounds is widely using in organic synthesis for the
+preparation of new, more complex compounds. For example:
+
+
+                                                                           - 18 -

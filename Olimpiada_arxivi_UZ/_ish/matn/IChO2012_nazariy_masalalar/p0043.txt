@@ -1,0 +1,53 @@
+Name:                                                                   Code:
+
+
+PROBLEM 8                                                             8.3% of the Total
+    a      b-i      b-ii    b-iii    b-iv   b-v        c-i   c-ii   c-iii       Problem 8
+    2       3        4       6        4      2          5     8      2             36       8.3%
+
+
+Polycyclic aromatic hydrocarbons (PAHs) are atmospheric pollutants, components of
+organic light emitting diodes and components of the interstellar medium. This problem
+deals with so-called linear PAHs, i.e., those being just one benzene ring wide whereas the
+length is varied. Specific examples are benzene, anthracene and pentacene whose
+structures are shown below. Their physical and chemical properties depend on the extent
+to which the  electron cloud is delocalized over the molecule.
+
+                           benzene           anthracene                         pentacene
+y
+
+
+                x
+                             d                    da                               dp
+
+
+a. The distance across the benzene ring is d = 240 pm. Use this information to estimate
+the distances along the horizontal (x) axis for anthracene and pentacene, da and dp,
+respectively.
+
+
+
+        For anthracene, da =
+
+
+        For pentacene, dp =
+
+
+
+
+b. Assume for simplicity that the π electrons of benzene can be modeled as being
+confined to a square. Within this model, the conjugated π electrons of PAHs may be
+considered as free particles in a two dimensional rectangular box in the x-y plane.
+
+           For electrons in a two-dimensional box along the x- and y-axes, the quantized
+           energy states of the electrons are given by
+
+                                                  nx 2 n y 2  h 2
+                                              E  2  2 
+                                                 L     Ly  8me
+                                                  x
+
+
+                                                                                             42
+           th
+The 44 IChO – Theoretical Examination. The official English version

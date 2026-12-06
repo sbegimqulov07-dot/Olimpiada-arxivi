@@ -1,0 +1,37 @@
+                                                                                                    26
+Problem 15. Complexation reactions in the determination of inorganic ions
+
+
+1.     After the endpoint, the excessive Al3+ ions undergo hydrolysis, which makes the medium
+acidic, and the indicator turns red:
+                                Al(H2O)63+ = Al(OH)(H2O)52+ + H+
+
+2.     On heating, the hydrolysis equilibrium shifts rightwards.
+
+3.     Cryolite Na3AlF6 being formed upon the titration is only slightly soluble in water. Hence,
+NaCl was added to further decrease its solubility and shift the equilibrium of complex formation
+rightwards.
+
+4.     Neutralization of the sample solution before titration is missing. This operation is
+mandatory if an acid–base indicator is used to observe the endpoint and the sample is suspected
+to contain acids. Heating makes the endpoint sharper but is not as critical.
+
+5.     In this case a reverse titration was applied. Fluoride precipitates calcium:
+                                        Ca2+ + 2F– = CaF2,
+and the excess of fluoride is titrated with AlCl3:
+                                         6F– + Al3+ = AlF63–
+
+6.     10.25 mL of 0.1000 M AlCl3 gives 1.025 mmol of Al3+, corresponding to 6.15 mmol of
+F–. The initial amount of NaF was 0.500 g, or 11.91 mmol, i.e. 5.76 mmol of F– was spent for the
+precipitation of calcium. The amount of calcium is 2.88·10–3 mol.
+
+7.     Si(OH)4 + 6KF + 4HCl = K2SiF6 + 4KCl + 2H2O
+As can be seen from the equation, HCl is spent in this process, and its excess is titrated with
+NaOH in the presence of an acid-base indicator. (To be more precise, the excess of HCl reacts
+with KF yielding a weak acid HF, which is then titrated with NaOH.)
+
+8.     The solution of free silicic acid (a weak acid with pKa of about 10) will be slightly acidic;
+hence, the indicator used in the neutralization of the sample should change its color in a weakly
+acidic medium (methyl red, pKa  5). In weakly alkaline media (color change range of two other
+indicators), a considerable part of the silicic acid will be present in the form of a silicate ion, the
+buffer solution of which will consume a certain amount of the reacting HCl.

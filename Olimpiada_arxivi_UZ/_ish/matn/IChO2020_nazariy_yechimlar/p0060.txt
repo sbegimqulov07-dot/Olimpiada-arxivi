@@ -1,0 +1,54 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                 Problems & Solutions
+
+
+
+ If any other unit than asked unit is used in the answer, 0.5 points will be deducted.
+
+
+
+6.7. Calculate the ratio of pressure at point A to the pressure at point B in the cycle.
+
+ Calculation:
+
+        𝑑𝑞𝑟𝑒𝑣𝑒𝑟𝑠𝑖𝑏𝑙𝑒        𝑉𝐵
+ ∆𝑆 =                = 𝑛𝑅𝑙𝑛
+            𝑇               𝑉𝐴
+                                           𝑉
+ 0.25 𝐽 𝐾 = 1 𝑚𝑜𝑙 × 8.314 𝐽 𝑚𝑜𝑙 −1 𝐾 −1 𝑙𝑛 𝑉𝐵
+         −1
+                                            𝐴
+    𝑉𝐵                 𝑉𝐵
+ 𝑙𝑛 = 0.03007 →           = 1.03
+    𝑉𝐴                 𝑉𝐴
+ 𝑉𝐵 𝑃𝐴        𝑷𝑨
+    =     →       = 𝟏. 𝟎𝟑
+ 𝑉𝐴 𝑃𝐵        𝑷𝑩
+
+ 5 points.
+                                  𝑉𝐵
+ If student can find up to 𝑙𝑛          with correct value and calculate no further, 3 points will be
+                                  𝑉𝐴
+ deducted
+                                  𝑉𝐵
+ If student can find up to 𝑙𝑛          with incorrect value and calculate no further, 3.5 points will be
+                                  𝑉𝐴
+ deducted
+                             𝑉𝐵
+ If student can find up to        with correct value and calculate no further, 2 points will be
+                             𝑉𝐴
+ deducted
+                             𝑉𝐵
+ If student can find up to        with incorrect value and calculate no further, 2.5 points will be
+                             𝑉𝐴
+ deducted
+                           𝑃
+ If student gets incorrect 𝑃𝐴 due to miscalculation, 1.5 points will be deducted.
+                                  𝐵
+ If student uses incorrect ∆𝑆 obtained from 6.5 or given in the question, no points will be
+ deducted.
+ If any unit is used in the answer, 0.5 points will be deducted.
+
+
+
+
+                                                                                                            58

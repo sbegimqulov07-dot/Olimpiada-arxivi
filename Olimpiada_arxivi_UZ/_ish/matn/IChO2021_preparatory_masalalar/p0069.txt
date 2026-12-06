@@ -1,0 +1,52 @@
+Problem 19. Acids and bases
+
+In 1923, Brønsted and Lowry defined an acid–base reaction as the transfer of a proton (H+) from the
+proton donor (acid) to the proton acceptor (base).
+
+                           HF + H2O ⇌ H3O+ + F–                          (1)
+                           H2O + NH3 ⇌ NH4+ + OH–                        (2)
+
+Hydrogen fluoride (HF) is an example of a Brønsted acid, ammonia (NH3) is an example of a Brønsted
+base, while water (H2O) is amphoteric, i.e., it can behave as both a Brønsted acid and a Brønsted base.
+When acid–base reactions are in chemical equilibrium, the reactions are indicated by two one-sided
+arrows as in (1) and (2). When HF donates a proton to H2O, F– and H3O+ are formed as the conjugate
+base and conjugate acid, respectively. Brønsted acidity can be evaluated quantitatively using the
+acidity constant, or qualitatively using the (a) stability of the conjugated base.
+
+1.   Arrange the following Brønsted acids in order of increasing acidity by referring to the underlined
+     part (a).
+                                  HClO HClO2 HClO3 HClO4
+
+The Brønsted acidity of hydrogen halides (HX, X = F, Cl, Br, I) can be evaluated by the standard
+enthalpy change (ΔHºHX) of the protonation reaction of their conjugate bases (X–):
+
+                       X–(g) + H+(g) → HX(g)                        ΔHºHX (3)
+
+This reaction can be divided into three steps:
+
+               Electron loss from X–: X–(g) → X(g) + e– (g)         ΔHº1       (4)
+               Electron gain by H+: H+ (g) + e– (g) → H(g)          ΔHº2       (5)
+               Combination of H and X: H(g) + X(g) → HX(g)          ΔHº3       (6)
+
+Therefore, ΔHºHX is calculated as ΔHºHX = ΔHº1 + ΔHº2 + ΔHº3.
+
+2.   Calculate the absolute value of ΔHºHF (|ΔHºHF| in kJ mol–1) by drawing a thermodynamic cycle
+     for the protonation reaction of F–. Use the following values if necessary:
+     H–F bond dissociation enthalpy: 567 kJ mol–1; ionization enthalpy of hydrogen: 1312 kJ mol–1;
+     enthalpy of electron gain by fluorine: –328 kJ mol–1.
+
+3.   Calculate the absolute value of ΔHºHI (|ΔHºHI| in kJ mol–1) by drawing a thermodynamic cycle
+     for the protonation reaction of I–. Use the following values if necessary:
+     H–I bond dissociation enthalpy: 298 kJ mol–1; enthalpy of electron gain by iodine: –295 kJ mol–1.
+
+4.   According to Q2 and Q3, |ΔHºHI| (a) |ΔHºHF|; therefore, the Brønsted acidity of hydrogen halides
+     is arranged in the following order, HF (b) HCl (b) HBr (b) HI. Choose which inequality sign,
+     ‘>’ or ‘<’, should be placed in blanks a and b.
+
+Metal ions are hydrated in aqueous solutions, and generally, the first hydration shell of metal ions
+consists of six water molecules. When the oxygen atom of a water molecule is strongly coordinated to
+a metal ion, the coordinated water acts as a proton donor as shown in (7).
+
+                [M(OH2)6]n+(aq) + H2O(l) ⇌ [M(OH2)5(OH)](n-1)+(aq) + H3O+(aq) (7)
+
+                                                  66

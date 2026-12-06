@@ -1,0 +1,57 @@
+52nd International Mendeleev Olympiad, 2018                                                                              Minsk
+1st theoretical tour                                                                                                  Solutions
+                                        O                                                                         O
+         O
+                   BnOH, HCl                        1. PhCH2OCH2CH2CH2CH2MgCl
+
+                                        O                  2.TsOH, C6H6, t
+         OH                                                                                          O
+                                   A                                                         B
+
+
+
+                                                                                                                 H2, Pd/C
+
+                                                                         O                                            OH
+              H2, Pd/C                 TiCl3, Zn/Cu                      CrO3, Py, CH2Cl2
+     I                       H
+
+                                  II                       O        D                                             C
+                                                                                                         OH
+
+4.       Treatment of II with CF3COOH leads to protonation of the =CH atom of the double bond. As
+a result, the tertiary C atom in the head of the bridge will become a carbocation center, that will be
+further stabilized by partial transfer of the H in-atom; a similar carbocation can be generated from
+bicycloalkane I by protonation with a strong acid (0.5 points for each V, Va, Vb and X):
+
+
+                                  CF3COOH                                    CF3SO3H
+                         H                                 H                                     H           H
+                                                                             - H2 (X)
+                             II                                                                          I
+                                                                    V
+
+
+
+                                       H           =           H                        H
+
+                                            V                       Va                      Vb
+
+         The ability to undergo the described transformations is due to the presence of H in-atom,
+which participates in the formation of a bridged two-electron three-center bond. Consequently, a
+similar reactivity should be expected for Ia, but not for Ib (0.5 points, 2.5 points in total).
+
+
+Problem 7 (author Kuzin S.V.)
+1.       Non-monotonic dependence of absorbance on time with the only maximum is only possible
+when at least 2 successive steps are present. The increase of absorbance indicates appearance of
+intermediate substance that absorbs light stronger. Following decrease of absorbance (up to t = ∞)
+corresponds to conversion to the final product (1 point).
+2.       Under the statement of the problem there was only pure substance X in solution at t = 0.
+Using Beer – Lambert – Bouguer law (0.5 points):
+                                                A      0.982
+                                       eX =       =              = 1500 М -1 cm -1
+                                                lc 0.5 × 0.00131
+
+
+                                                           - 10 -

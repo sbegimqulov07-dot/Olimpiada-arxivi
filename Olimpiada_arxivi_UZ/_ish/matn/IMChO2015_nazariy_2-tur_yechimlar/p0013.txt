@@ -1,0 +1,50 @@
+                       2.08∙1010 ∙ T                   2.08∙1010 ∙ 298
+     ΔG# = RT ln             k       = 8.314 ∙ 298 ∙ ln   2.4∙10–4     = 93628 J/mol               (0.5 балла)
+
+          #        #      ΔH# – ΔG# 90344 – 93628
+                            #     #
+     ΔG = ΔH – TΔS ; ΔS =     T    =    298       = –11.02 J/mol∙K                                 (0.5 балла)
+
+(2.5 points in total)
+
+
+Problem 3 (author D.G. Gulevich-Syrlybaeva)
+1.   a)       According to the Raul’s law, partial pressure of the components in the vapor is
+P1 = (1 – x)P01, P2 = xP02, from which we obtain linear dependence (0.75 points):
+                                      P(x) = P1 + P2 = [(1 – r)x + r]P20                                (1)
+     b)       According to Dalton's law P2 = yP. Substituting this in the P(x), we obtain (1 point):
+                                                             x
+                                              y(x) = r + (1 – r)x                                       (2)
+     с)       Solving the equation (2) in terms of x, and substituting in (1), we find (1 point):
+                                                          P01
+                                              P(y) = 1 – (1 – r)y
+2.   At 95°С in point A will be the liquid phase                    The system of toluene – cyclohexane
+                                                    120 tboil, °C
+with molar fractions of 0.6 and the gas phase with 115
+molar fraction 0.4. To determine the composition of 110
+the liquid and the vapor, it is necessary to push 105
+                                                     100                                 A
+through given point a node (in this case isotherm).
+                                                      95                                  c   d
+                                                                                     b
+The intersection of nodes with liquid line shows the 90
+composition of the liquid at this point: 60% toluene 85
+and 40% cyclohexane. The intersection of nodes                      80
+                                                                    75
+with vapor line shows the composition of the gas
+                                                                    70
+phase: 40% toluene and 60% cyclohexane.                                  0   20       40      60     80 100
+                                                                                  ω, mol % toluene
+     According to the lever rule nliq∙cd = ng∙bс, nliq / ng = bс / cd. bd = 0.6 - 0.4 = 0.2, bc =
+= 0.44 - 0.4 = 0.04, cd = 0.6 - 0.44 = 0.16. (nliq / 1 – ng) = 0.04 / 0.16 = 0.25. The relative
+content of the liquid phase is 33%, a pair of 67% respectively (composition of liquid and
+vapor 0.25 points, the relative amounts of the components 0.5 points, 1 point in total).
+3.   It necessary to consider that at P = const phase rule takes the form f = 1 + K – F.
+                 Point                  Aggregate composition                            F    f
+                  A                         melt Ag - Pb                                 1    2
+                  B                    melt Ag - Pb + solid Ag                           2    1
+                  C               melt Ag - Pb + solid Ag + solid Pb                     3    0
+                  D                      solid Ag + solid Pb                             2    1
+(0.5 points for each composition, 0.25 points for each degree of freedom, 3 points in total)
+
+                                                    - 13 -

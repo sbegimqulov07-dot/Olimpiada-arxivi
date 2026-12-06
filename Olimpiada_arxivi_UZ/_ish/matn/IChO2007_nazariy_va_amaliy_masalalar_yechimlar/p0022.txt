@@ -1,0 +1,33 @@
+1.3.3 The time of transfer from one well to another is t =  / .
+              3.14
+        t=             = 4.85 10 12 s.                           2 marks
+            6.48 1011
+
+The proton velocity:
+             0.06 109
+       V =               = 12 m/s.                           2 marks
+             4.85 1012
+                                                                   4 marks maximum
+
+1.3.4
+The uncertainty of proton position is approximately equal to half of the distance between minima,
+that is 0.03 nm (0.06 nm will be also accepted).
+                                                              1 mark
+The minimal uncertainty of velocity can be obtained from the uncertainty relation:
+                              1.055 1034
+         V =         =                              1000 m/s.      3 marks
+               2mx     2
+                             0.001
+                                       0.03 10 9
+
+                           6.02 1023
+Comparing this uncertainty with the velocity 12 m/s we see that the notion of proton velocity during
+transfer from one well to another is senseless. Therefore, proton tunneling is a purely quantum
+phenomenon and cannot be described in classical terms. The second conclusion is correct.
+                                                              2 marks
+                                                                     6 marks maximum
+
+
+
+
+                                                                                                 22

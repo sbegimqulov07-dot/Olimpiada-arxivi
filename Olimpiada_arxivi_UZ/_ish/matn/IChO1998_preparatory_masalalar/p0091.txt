@@ -1,0 +1,40 @@
+                            30th International Chemistry Olympiad Preparatory Problems
+      [A codicil to the above is that, while metallic U is still present, the process
+            U4+ + 3U                  →     4U3+                 E°cell=+1.191 V
+
+      is favourable, but can only occur until the U is exhausted, after which time U(III)
+      will be oxidized to U(IV) as above.]
+c).   Since conditions are standard except for [H+] = 1.0 × 10-6 mol L-1, we can use a
+      simplified form of the Nernst equation as follows, for the relevant equations:
+           2U + 6H+                        → 2U3+ + 3H2             E°cell=+1.798 V
+                  Ecell = E°cell – (RT / 6F) ln([H+]-6) = +1.444V
+            U + 2H+ + 2H2O               → UO22+ + 3H2               E°cell=+1.444 V
+                Ecell = E°cell – (RT / 6F) ln([H+]-2) = +1.326V
+            2U3+ + 2H+                    → 2U4+ + H2                E°cell=+0.607 V
+                 Ecell = E°cell – (RT / 2F) ln([H+]-2) = 0.253V
+            UO22+ + 2H+ + H2              → U4+ + 2H2O               E°cell=+0.327 V
+                 Ecell = E°cell – (RT / 2F) ln([H+]-2) = -0.027V
+            2UO22+ + H2                  → 2UO2+ + 2H+               E°cell=+0.062 V
+                Ecell = E°cell – (RT / 2F) ln([H+]2) = +0.293V
+            2UO2+ + 6H+ + H2             → 2U4+ + 4H2O               E°cell=+0.620 V
+                Ecell = E°cell – (RT / 2F) ln([H+]-6) = -0.444V
+      All of the above processes have positive E°cell values for reaction as written in the
+      forward direction, and so all are spontaneous in this direction at pH = 0. In
+      contrast, U(VI) → U(IV) and U(V) → U(IV) are spontaneous in the reverse
+      direction at pH = 6 (as indicated by the negative Ecell values): U(IV) is now
+      oxidized to U(V) or U(VI). Since U(VI) is now the only oxidation state which
+      will not react spontaneously with either H+ or H2 under these conditions, the
+      dominant species will be UO22+.
+d).   To solve this, we need to consider only those reactions in which UO2+ appears:
+
+            2UO22+ + H2                  → 2UO2+ + 2H+               E°cell=+0.062 V
+                Ecell = E°cell – (RT / 2F) ln([H+]2 P(H2)-2)
+            2UO2+ + 6H+ + H2             → 2U4+ + 4H2O               E°cell=+0.620 V
+                Ecell = E°cell – (RT / 2F) ln([H+]-6 P(H2)-2)
+      At the threshold conditions, Ecell = 0, which corresponds to the following cases:
+            [H+] = {P(H2)2 e(2FE°cell / RT)}1/2 for U(VI)          U(V), and
+            [H+] = {e(-2FE°cell / RT) / P(H2)2}1/6 for U(IV)        U(V).
+
+
+
+Melbourne, Australia, July 1998                                                           77

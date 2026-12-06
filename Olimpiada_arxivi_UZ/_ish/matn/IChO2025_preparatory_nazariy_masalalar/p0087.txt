@@ -1,0 +1,79 @@
+                            Band gap calculation and size e                ect
+
+
+
+                            CdSe QDs have a tunable band gap due to quantum con                             nement. The band gap
+
+                            increases as the size of the QD decreases. The band gap energy (                        Eg) for a quantum
+                            dot     can    be   approximated       using   the    following     equation    for    the   e   ective   mass
+
+                            approximation:
+
+
+
+
+                            Where,        Eg∞
+                                                 is the CdSe bulk band gap (1.74 eV),             R is the QD radius,          me*
+                                                                                                                                      is the
+
+
+                            electron e      ective mass in CdSe (0.13        m0),   mh
+                                                                                     *
+                                                                                         is the hole e    ective mass in CdSe
+
+
+                            (0.45    m0), m0 = 9.11 × 10−31 kg, e = 1.602 × 10−19 C,                ε   0 is the permittivity of free
+
+                            space (8.854 × 10
+                                                   −12 F/m),   ε   is the dielectric constant of CdSe (10).
+
+
+
+                            (h) For a quantum dot with a radius of 2.5 nm, calculate the band gap energy,                             Eg(R).
+
+                            (i) How does this band gap compare to the bulk band gap of CdSe? What does this
+
+                            indicate about the in        uence of size on the optical properties of CdSe quantum
+
+                            dots?
+
+
+
+                            Optical properties and absorption
+
+
+
+                            Quantum dots are known for their strong absorption in the visible spectrum, which
+
+                            makes them attractive for solar cell applications. The absorption wavelength,                               λ, is
+                            related to the band gap by:
+
+
+
+                                                                           λcutoff = Ehc   g
+
+
+
+                            where     Eg is the band gap energy (in Joules).
+
+                            ( j)   Using   the   band   gap    calculated    in   part   (h),   calculate    the    cuto      absorption
+
+                            wavelength for the 2.5 nm CdSe QD.
+
+
+
+                            (k) Compare this absorption wavelength with the peak solar spectrum intensity at
+
+                            550 nm (green light) in the UAE. What does this tell you about the suitability of CdSe
+
+                            QDs for capturing solar energy in the UAE?
+          ff
+                fi
+                     ff
+                          57th IChO 2025, UAE
+ff
+               ff
+                                                                                                                              Page 87 of 119
+     fl
+                          Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+                     ff

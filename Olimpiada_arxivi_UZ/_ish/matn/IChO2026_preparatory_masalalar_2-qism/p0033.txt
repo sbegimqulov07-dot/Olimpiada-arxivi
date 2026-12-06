@@ -1,0 +1,42 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Internal Conversion (IC) is usually more common than Intersystem Crossing (ISC) because it is
+the spin allowed process (singlet → singlet).
+2.   Choose the correct option: “To increase kISC the energy gap between S1 and T1 states should
+     be …”:
+     a) higher
+     b) lower
+To predict light emission (e.g., fluorescence) quantum yield, it is necessary to know the decay
+mechanism of the excited singlet state:
+                Absorption:                     S + hv → S*               rabs = Iabs
+                Fluorescence:                   S* → S + hv               rF = kF[S*]
+                Internal conversion:            S* → S                    rIC = kIC[S*]
+                Intersystem crossing:           S* → T*                   rISC = kISC[S*]
+3.   Find the order of [S*] and the observed rate constant (kobs) for the rate of decay of the excited
+     singlet state, and the emission lifetime (τ0) after the incident light is turned off. Note: Emission
+     lifetime (τ0) is the time required to reduce [S*] by e (≈ 2.72) times.
+Fluorescence quantum yield (φ0) is the fraction of the excited singlet state molecules that emit a
+photon (fluoresce).
+4.   Derive φ0 as a function of the rate constants (kF, kIC, and kISC).
+To control fluorescence efficiency in devices (e.g., LEDs, sensors), quenching is very helpful.
+Fluorescence quenching is the promotion of non-radiative decay of the excited state. In a collision
+quenching, an excited fluorophore collides with a quencher, and due to the energy loss, there is no
+light emission:
+                            S* + Q → S + Q                     rQ = kQ[S*][Q]
+5.   Derive the fluorescence quantum yield (φ) as a function of the quencher concentration.
+6.   In the Stern–Volmer equation, the relationship between φ0/φ and [Q] is linear. Derive this
+     relationship.
+In one experiment, quenching of tryptophan fluorescence in a solution by dissolved O2 gas was
+monitored by measuring emission lifetimes at 348 nm in aqueous solutions.
+
+        [O2] / M           0            2.3 × 10−2         5.5 × 10−2    8 × 10−2       10.8 × 10−2
+          τ0 / s       2.6 × 10−9       1.5 × 10−9        0.92 × 10−9   0.71 × 10−9     0.57 × 10−9
+7.   Determine the quenching rate constant (kQ) for this process.
+8.   Calculate the concentration of O2 at which half of the excited tryptophan molecules are
+     quenched.
+
+
+
+
+                                                     44

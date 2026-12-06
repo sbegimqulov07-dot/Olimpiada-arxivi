@@ -1,0 +1,40 @@
+12.1.   Calculate the initial concentrations of the reactants in each reaction mixture.
+12.2.   Calculate the molar absorption coefficient of CV at 595 nm (you can assume that
+        the products do not absorb at this wavelength).
+12.3.   Determine a and b (the partial orders of the reactants) and give the rate law of
+        the reaction. Calculate the rate constant (k), using the same units as the chart and
+        the table.
+12.4.   Calculate the concentration of CV in experiment #3 at 6 minutes.
+The k rate constant follows the Arrhenius law in this temperature range and its numeric
+value is 22.78 at 45 °C, in the same unit as calculated in Part 3.
+12.5.   Calculate the Arrhenius parameters (pre-exponential factor (A) and activation
+        energy (E a )).
+6 cm3 of 2.75∙10−5 mol/dm3 crystal violet solution is mixed with 14 cm3 of
+3.86∙10−4 mol/dm3 KMnO 4 solution. The optical pathlength of the cell is 0.6 cm,
+ε 595 (KMnO 4 ) = 1875 M−1cm−1. Assume that the volumes are additive, no chemical reaction
+takes place in the cell and the solution is completely homogenized.
+12.6.   Calculate the absorbance of the mixture at 595 nm and the corresponding
+        percentage light absorption.
+Crystal violet belongs to the family of triphenyl-methyl dyes. A study revealed that
+triphenyl-methyl (trityl) radicals react with thiophenol producing triphenyl methane and
+phenyl trityl thioether according to the scheme below: (’I’: hexaphenyl ethane)
+             𝑘𝑘1
+           I ⇌ 2 (C6 H5 )3 C ∙                                               (1)
+            𝑘𝑘−1
+                                   𝑘𝑘2
+           (C6 H5 )3 C ∙ +C6 H5 SH ⇌ (C6 H5 )3 CH + C6 H5 S ∙                (2)
+                                  𝑘𝑘−2
+                                  𝑘𝑘3
+           (C6 H5 )3 C ∙ +C6 H5 S ∙ �� C6 H5 SC(C6 H5 )3                     (3)
+
+
+Substitution of the thiol hydrogen with tritium (3T) in thiophenol leads to a significant
+decrease in the overall reaction rate.
+12.7.   Which elementary step is expected to be most affected by the described isotope
+        exchange? What is expected to happen with the overall reaction rate when one
+        of the carbon atoms in the aromatic ring of thiophenol is changed to 13C?
+
+
+
+
+56th IChO Preparatory Problems                                                            65

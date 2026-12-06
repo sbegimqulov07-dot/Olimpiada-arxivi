@@ -1,0 +1,37 @@
+         46th International Chemistry Olympiad                     Preparatory Problem
+              Hanoi, Vietnam – 2014                                Solutions
+Assume that the hydrolysis of PO43- can be ignored, the solubility So of Ca3(PO4)2
+can be calculated as follows:
+Ksp = [Ca2+]3[PO43-]2 = (3So)3(2So)2 = 108So5 = 2.22 × 10−25
+Solving for So to gives So = 4.6 × 10−6 M
+However, the hydrolysis of PO43- cannot be ignored due to its rather strong basicity
+(pKb = 14 – pKa = 14 – 12.38 = 1.62)
+                                 PO43- + H2O           HPO42- + OH- (1)
+We can ignore the hydrolysis of HPO42- (pKb = 14 – 7.20 = 6.80) and H2PO4- (pKb
+= 14 – 2.14 = 11.86).
+According to (1): [HPO42-] + [PO43-] = 2S (2)
+As [PO43-] is very small (the calculation above), it can be ignored in (2). It can
+alternatively be calculated as follows:
+Let x be the concentrations of HPO42- and OH-, [HPO42-] = [OH-] = x
+                       x2
+We have:                  −6
+                               = 10−1.62 = 0.024
+               2 × 4.6 ×10 − x
+Solving for x gives x = 9.19 × 10-6 → [PO43-] = 0.01 × 10−6 M
+Therefore we can assume that [HPO42-] = [OH-] = 2S and [PO43-] is determined
+based on K3:
+                   [H + ][PO3-4 ] 10−14     [PO3-4 ]
+K 3 = 10−12.38 =                 =        ×
+                    [HPO 2-4 ]     [OH - ] [HPO42- ]
+
+               10−12.38 × 2S? S
+⇒ [PO3-4 ] =                    = 167S2
+                     10−14
+The solubility S of Ca3(PO4)2: Ksp = 2.25 × 10-25 = (3S)3(2 × 167S2)2 = 3012012S7
+⇒ S = 3.6 × 10-5 M.
+We can see that solubility of Ca3(PO4)2 increases about 10 times due to the
+hydrolysis of PO43-.
+Note: Students may use logarithmic concentration diagram to get the relationship
+[HPO42-] = [OH-] = 2S.
+
+Chemistry: The flavor of life                                                       124

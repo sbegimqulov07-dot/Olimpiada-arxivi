@@ -1,0 +1,46 @@
+                                      32nd International Chemistry Olympiad  Preparatory Problems
+
+
+     formation of 0.816 mol KCl gives:       m(KClO3) = 60.83 g
+
+     and requires 6 ´ 0.816 mol electrons
+
+     Q=It           and            Q/F = amount of e in moles
+
+     Q = 6 ´ 0.816 mol ´ 96485 C mol1 = 472390.56 C = 472390.56 A s = 131 A h
+
+
+3    Sugar Inversion
+a.
+
+
+
+
+b.   ln(ata¥) as a function of time is a straight line, i.e. first order reaction
+
+     The slope is  0.0053 min1
+
+     k = 0.0053 min1 = 8.83 ´ 105 s1
+
+c.   k = A exp(Ea/(R ´ 298 K)) and        2 k = A exp(Ea/(R 303 K))
+
+     ln 2 = (1/298 K1  1/303 K1)Ea/R
+
+     Ea = 104 kJ mol1.
+
+
+4    Humus
+a.   2 Mn2+(aq) + O2(g) + 2 H2O(l) ® 2 MnO2(s) + 4 H+(aq)
+
+b.   DG2, =  2 F E2, =  233.5 kJ mol1
+
+     DG3, =  2 F E3, =  474.7 kJ mol1
+
+     DG1, =  2 DG2, + DG3, =  7.7 kJ mol1
+
+c.   DG1, =  RT ln K1
+
+     K1 = 22.4 M2 bar1
+
+
+Copenhagen, Denmark, July 2000                                                                 39

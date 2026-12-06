@@ -1,0 +1,46 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+     When the concentration of dye is decreased to 50%, on the other hand, the
+   absorbance will be decreased to 50%, since absorbance is proportional to the
+   concentration of the species which absorbs the light. Hence, the absorbance will be
+   0.190 and 0.0500 at 545 and 503 nm respectively, and the %T calculated from the
+   absorbance will be 64.6% and 89.1% at 545 and 503 nm, respectively.
+     Thus, by diluting the dye solution by 50%, the intensity of the transmitted light is
+   increased by 1.55-fold and 1.12-fold at 545 nm and 503 nm, respectively. The above
+   results suggest that wavelengths that show larger absorptivity are more sensitive to
+   changes in the concentrations of species that absorb the light.
+
+
+ 3. Since absorbance is proportional to the absorption pass length, when the pass length
+   is increased 3-fold, the absorbance will be increased 3-fold. Hence, the absorbance
+   will be 1.14, and the %T calculated from the absorbance will be 7.24 %.
+
+
+Problem 37
+ 1. Assume the weighed amounts of ZnSO4·7H2O (FW = 287.56 [g mol-1]) and
+   FeSO4·7H2O (FW = 278.01) to be x and y g, respectively.
+   Since all Zn ions are converted to ZnFe2O4 (FW = 241.09 [g mol-1]), the amount of
+                             x
+   ZnFe2O4 produced is            × 241.09 [g].
+                           287.56
+                                                                   2x
+   The amount of Fe consumed in the formation of ZnFe2O4 is             [mol]
+                                                                 287.56
+   The amount of Fe ions converted to Fe3O4 (FW = 231.55 [g mol-1]) is
+    ⎛ y        2x ⎞
+    ⎜       −       ⎟ (mol).
+    ⎝ 278.01 287.56 ⎠
+                                         ⎡⎛ y        2x ⎞ 231.55⎤
+   Thus, the amount of Fe3O4 produced is ⎢⎜       −       ⎟×    ⎥ (g).
+                                         ⎣⎝ 278.01 287.56 ⎠  3 ⎦
+   The total theoretical yield of the ferrites is consequently
+    ⎡⎛ y        2x ⎞ 231.55 ⎛ x              ⎞⎤
+    ⎢⎜       −       ⎟×    +⎜        × 241.09⎟⎥ (g)
+    ⎣⎝ 278.01 287.56 ⎠  3   ⎝ 287.56         ⎠⎦
+
+
+
+
+Preparatory Problems                                                                   27
+Solutions

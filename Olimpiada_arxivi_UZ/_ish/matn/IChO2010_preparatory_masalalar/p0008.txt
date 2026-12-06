@@ -1,0 +1,40 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 2:                    Speed of sound
+The heat capacity, CV, m, of 1 mole of monoatomic gases such as helium at a
+constant-volume condition is expressed by the following equation:
+
+                3
+     CV , m =     R
+                2
+
+Here, R is the gas constant. The CV, m value corresponds to the increase in the energy of
+flying motion of gaseous atoms per unit temperature, and the flight speed of the atoms is
+expected to reduce to zero (0) at 0 K.
+
+a)   Derive the mean flight speed, v, of gaseous atoms with molar mass M at temperature
+     T.
+
+
+
+
+                                                v=
+
+
+The speed of sound, vs, in monoatomic gases is proportional (and roughly equal) to the
+flight speed, v, of the gaseous atoms. The speeds of sound in He (helium) and Ar (argon) at
+room temperature are 1007 m s–1 and 319 m s–1, respectively.
+
+b)   Estimate the speed of sound in Ne (neon), vs(Ne), at room temperature.
+
+
+
+
+                                                vs(Ne) =                           m s–1
+
+
+
+
+Preparatory Problems                                                                        7

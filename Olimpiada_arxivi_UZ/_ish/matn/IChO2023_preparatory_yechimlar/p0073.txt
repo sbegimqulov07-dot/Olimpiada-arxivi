@@ -1,0 +1,28 @@
+            d. cleavage condition: H2 (g), Pd on charcoal, 60 min YES
+
+
+
+
+24.9
+
+
+
+
+24.10
+Δm/z = 1937 – 1881 = 56
+
+The increase in mass by 56 amu corresponds to a tert-butyl group. The tert-butyl carbocation is formed
+as an intermediate during removal of Boc a tBu protecting groups. In the absence of additives, the tert-
+butyl carbocation may react with nucleophilic groups present in the peptide. The most probable sites
+of attachment are aromatic sidechains of Phe and Tyr via electrophilic aromatic substitution.
+Attachment to the N-terminal amino group of the peptide is less likely as this functionality is fully
+protonated under the strongly acidic conditions.
+
+
+
+
+24.11
+General strategy: multiply yields for each step raised to the power corresponding to the
+number of repetitions of this step
+                  𝑌𝑖𝑒𝑙𝑑 = 𝑙𝑜𝑎𝑑𝑖𝑛𝑔 × 𝑑𝑒𝑝𝑟𝑜𝑡𝑒𝑐𝑡𝑖𝑜𝑛17 × 𝑐𝑜𝑢𝑝𝑙𝑖𝑛𝑔16 × 𝑐𝑙𝑒𝑎𝑣𝑎𝑔𝑒
+    a. 𝑌𝑖𝑒𝑙𝑑 = 0.9 × 0.917 × 0.916 × 0.9 = 0.935 = 0.025 ⟹ 𝟐. 𝟓%

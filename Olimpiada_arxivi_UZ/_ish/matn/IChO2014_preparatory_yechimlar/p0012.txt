@@ -1,0 +1,62 @@
+          46th International Chemistry Olympiad                                 Preparatory Problem
+               Hanoi, Vietnam – 2014                                            Solutions
+
+3.
+          (n12 + n22 + n32 )h 2 n 2 h 2
+3.1 E =               2
+                                 =    2
+                                        = 6.173 ×10−21 J
+                8mL                8mL
+                               2
+                        8mL
+                  n2 = 2 E
+                           h
+
+If L3 = 8.00 m3, then L2 = 4.00 m2
+
+           h2      (6.626 ×10−34 )2
+                =                      = 2.582 ×10−43 J
+          8mL 2
+                       0.032      
+                  8            23 
+                                     4
+                    6.022 × 10    
+             6.173 ×10−21
+        n2 =           −43
+                           = 2.39 × 1022 ; n = 1.55 × 1011
+             2.582 ×10
+
+3.2 ∆E = En +1 − En = E1.55×10 +1 − E1.55×10
+                                      11             11
+
+
+
+
+                       h2                          h2
+        ∆E = (2n + 1)     2
+                            = [2(1.55 × 10 ) + 1]
+                                          11
+                                                      2
+                                                        = 8.00 ×10−31 J
+                      8mL                         8mL
+
+4. The energy levels are
+                        (n12 + n22 + n32 )h 2
+        En1 ,n2 ,n3 =               2
+                                              = E1 (n12 + n22 + n32 )
+                              8mL
+where E1 combines all constants besides quantum numbers. The minimum value
+for all quantum numbers is 1, so the lowest energy is
+     E1,1,1 = 3E1
+The question asks about an energy 21/3 times this amount, namely 21E1. This
+energy level can be obtained by any combination of allowed quantum numbers
+such that
+                                                                        2   2    2
+                                           (n12 + n22 + n32 ) = 21 = 4 + 2 + 1
+The degeneracy, then is 6, corresponding to (n1, n2, n3) = (1, 2, 4), (1, 4, 2), (2, 1,
+4), (2, 4, 1), (4, 1, 2), or (4, 2, 1).
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                               103

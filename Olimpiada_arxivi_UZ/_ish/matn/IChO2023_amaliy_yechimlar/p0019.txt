@@ -1,0 +1,38 @@
+                                                                               E0-5
+Practical
+
+
+                                                                                       English (Official)
+
+
+Problem 2: Titration Tango
+
+
+
+ Chemical              State    Comment                           GHS Hazard Statements
+ CaCl2 .2H2 O          Solid    in vial labeled "CaCl2.2H2O +     H319; P264, P280, P305 + P351 +
+                                [student code] + [mass]"          P338, P337 + P313
+ Distilled water       Liquid   In wash bottle labeled "dest.     Not a hazardous substance or mix-
+                                Wasser"                           ture according to Regulation (EC) No.
+                                                                  1272/2008
+ EDTA standard so-     Liquid   500 mL, in PE bottle labeled      H290, H314, H335; P234, P261, P271,
+ lution (10.0 mM)               "EDTA"                            P280, P303 + P361 + P353, P305 +
+                                                                  P351 + P338
+ 0.1 M HCl             Liquid   10 mL, corrosive, in vial la-     H290; P234, P390
+                                beled "0.1 M HCl"
+ Sample (mixture),     Liquid   in vial labeled "Sample +         H290, H319; P234, P264, P280, P305
+ dissolved in HCl,              [student code] + [mass]",         + P351 + P338, P337 + P313, P390
+ pH = 1                         corrosive
+ Eriochrome®           Solid    1 g, indicator, in vial labeled   H319, H411; P264, P273, P280, P305
+ Black T (1 wt. % in            "Erio T"                          + P351 + P338, P337 + P313, P391
+ NaCl)
+ Variamine Blue        Solid    1 g, indicator, in vial labeled   H302, H312, H332; P264, P270, P301
+ (1 wt. % in NaCl)              "Variamine"                       + P312, P330, P501, P280, P302 +
+                                                                  P352, P312, P322, P363, P261, P271,
+                                                                  P304 + P340
+ Schwarzenbach         Liquid   10 mL, containing NH4 Cl and      H302, H314, H319, H335, H410;
+ buffer (pH = 10,               NH3 , in vial labeled "Buffer"    P261, P264, P270, P271, P273, P280,
+ 𝑐HB+ + 𝑐B = 8.8 M)                                               P303 + P361 + P353, P305 + P351 +
+                                                                  P338, P310 + P312, P337 + P313
+ Ethanol               Liquid   200 mL,    flammable,     in      H225, H319; P210, P233, P240, P241,
+                                250 mL bottle labeled "EtOH"      P242, P305 + P351 + P338

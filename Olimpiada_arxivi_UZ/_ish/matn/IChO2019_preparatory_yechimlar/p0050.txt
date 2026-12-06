@@ -1,0 +1,41 @@
+6. H2O2 and dihalogens X2 disproportionate.
+   In the case of H2O2 = 2 H2O + O2, catalytic conditions are required.
+   In the case of dihalogens: 2 X2 + 2 OH‒ = 2 HX + 2 XO‒, basic conditions are required.
+
+7. Cu2O(s) + 2 H+(aq) + 2 e− = 2 Cu(s) + H2O(l)
+
+                                        +
+                                                      10−15
+          𝐸1 = 𝐸1 ° + 0.06 𝑙𝑜𝑔[𝐶𝑢 ] = 0.52 + 0.06 𝑙𝑜𝑔         = 0.46 + 0.06 𝑝𝐻
+                                                      [𝑂𝐻 − ]
+      2 Cu2+(aq) + H2O(l) + 2 e− = Cu2O(s) + 2 H+(aq)
+                             [𝐶𝑢2+ ]                    1.00 · 10−2
+     𝐸2 = 𝐸2 ° + 0.06 𝑙𝑜𝑔             = 0.16 + 0.06 𝑙𝑜𝑔             [𝑂𝐻 − ] = 0.10 + 0.06 𝑝𝐻
+                              [𝐶𝑢+ ]                       10−15
+      Cu2O is stable if E2 > E1 i.e. pH > 3
+
+8. Cu2O can be obtained by the reduction of Cu2+ or of copper (II) complexes in slightly acidic
+   or basic media, e.g. Fehling’s solution or reducing sugars.
+
+9.    [Cu(NH3)2]+: pKD1 = 11
+      At the equilibrium, the following relationships can be written:
+                              [[Cu(NH3 )2 ]+ ]
+      𝐸3 = 𝐸3 ° + 0.06 log        [NH3 ]2
+                                                     [[Cu(NH3 )2 ]+ ]    1
+      and 𝐸1 ° + 0.06 log[Cu+ ] = 𝐸1 ° + 0.06 log                       ×𝐾
+                                                         [NH3 ]2         D1
+      Since the electrode potential of a solution is unique, E1 = E3 and then:
+      E3° = 0.52 – 0.06 pKD1 = ‒0.14 V
+
+10. Standard electrode potential of Cu2+/Cu: (0.52 + 0.16) / 2 = 0.34 V
+    [Cu(NH3)4]2+ / Cu: E4° = 0.34 – 0.03 pKD2 = ‒0.02 V so pKD2 = 12
+
+11. [Cu(NH3)4]2+ / [Cu(NH3)2]+: E5° = 0.16 – 0.06 (pKD2 ‒ pKD1) = 0.10 V
+
+12. Conclusion: No, since E5° > E4°, the [Cu(NH3)2]+ ion does not disproportionate in standard
+    conditions.
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                   50

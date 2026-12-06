@@ -1,0 +1,28 @@
+                                         Preparatory Problems IChO 2012
+The 20 amino acids found in proteins (side chains are shaded in gray).
+
+
+
+
+Problem 21. Substrate Specificity of Subtilisin
+
+
+See the Figure in Problem 20 for the structures and 3-letter abbreviations of amino acids.
+Subtilisin is a serine protease produced by the bacterium Bacillus amyloliquefasciens that
+catalyzes hydrolysis of peptide bonds in proteins:
+                         O       R                         O                    R
+
+                                         + H2O                       +
+                             N                                 O-         +
+                                                                          H3N
+                             H
+                     R                                 R
+
+       More generally, serine proteases catalyze transfer of an acyl group from a donor molecule
+such as an amide or ester RCO-L, to an acceptor nucleophile such as water, Nuc:
+                             O                                 O
+
+                                         + Nuc                            + L
+                         R           L                     R        Nuc
+
+                                                 34

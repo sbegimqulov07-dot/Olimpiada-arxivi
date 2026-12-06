@@ -1,0 +1,59 @@
+                                   THE FIFTEENTH INTERNATIONALCHEMISTRY OLYMPIAD
+                                                Timisoara 1983, Romania
+
+
+     For the second-order reactions the relationship between the rate constants and half-
+     lives is as follows:
+                                     
+         1 a      1   1  1       1   1 1
+      k =        − =       a− =
+         t  a - x a  t1/2  a -   a  t1/2 a
+                                 2   
+                                                                                       -3
+      The half-life at 35 °C and the initial concentratio n, a = 0.1 mol dm , are known. (By
+     mixing equal volumes of the two solutions the concentration of each reacting species
+     is reduced to a half.)
+      Calculation of the rate constant at 35 °C:
+              1   1
+       k' =     ×    = 0.476 dm3 mol-1 min-1
+              21 0.1
+      The activation energy of reaction a will be:
+                    k ' T ' ⋅T           0.476 308 × 298
+      Ea = R ln        ×       = 8314 ln      ×          = 7.592 × 107 J mol-1
+                    k T ' −T             0.176 308 − 298
+      For reaction b that is a first-order reaction, the rate constants at the two
+     temperatures are calculated from the half-lives:
+                                      ln 2
+      at 25 °C:                k =         = 2.166 × 10 −2 min−1
+                                       32
+                                       ln 2
+      at 35 °C:                k' =         = 6.301 × 10 −2 min−1
+                                        11
+      Hence the activation energy is:
+                           6.301× 10 −2 308 × 298
+      Ea = 8314 ln                       ×           = 8.149 × 107 J mol-1
+                           2.166 × 10 −2
+                                           308 − 298
+4.   The product of the hydrolysis reaction a will become dextrorotatory as a result of
+     configuration inversion.
+
+                                                                     (_ )
+                                        (_ )                    CH2COO                           (_ )
+                                   CH2COO                                                   CH2COO
+
+                    (_ )              C          Cl                C        Cl              C
+               OH          +                             OH
+                                                                                                     Cl
+                               H                                                   H
+                                          (_ )                  (_ )
+                                                                       H
+                                                                                              (_ )
+                                       COO                    COO                           COO
+
+
+              As an SN2 type reaction, it involves a transition state in which the inversion of
+     the configuration of the asymmetric carbon atom occurs. Thus, if the substrate is
+     levorotatory, the product will become dextrorotatory.
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                               278
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,50 @@
+     The system of toluene – cyclohexane        respectively, P – the total vapor pressure above the
+ 120 T , °C
+      boil
+ 115                                            solution.
+ 110                                            1.      Based          on   the    Raul’s      and    Dalton's
+ 105                                            (Pi     =      yiP),    laws    obtain   the   dependencies:
+ 100                     A
+                                                a) P from x, b) y from x, c) P from y.
+  95
+  90                                            2.      Using the lever rule, according to the diagram
+  85                                            (see left figure) determine the composition (mol %)
+     80                                         of both phases at the point A and the relative
+     75
+                                                composition of phases of 1 mol of toluene –
+     70
+          0    20       40     60      80 100 cyclohexane mixture at this point.
+                    ω, mol % toluene
+          The Gibbs phase rule determines the number of thermodynamic degrees of freedom (f), i.e.
+the number of variables (pressure, temperature, concentration), which can be changed without
+changing the number of phases (F) in the system: f =                                     Ag – Pb
+                                                                            E         phase diagram T, K
+= 2 + K – F, where K – the number of components. The                                     A
+right figure shows a phase diagram T - x (P = const) of
+Ag – Pb with eutectic point.                                                             B
+
+3.        Determine the nature of the phases and the number of                                             F
+                                                                                                      C
+degrees of freedom at points А – D (see the table in the
+                                                                                         D
+answer sheet).
+                                                                            100% Ag                   100% Pb
+          If in the binary system A - B the liquid phase can be                          ω weight %
+considered as ideal solution, for the construction of the liquidus line (line Е – С – F) you
+                                              dln xA ΔHA           dln xB ΔHB
+can use the Schroeder equation:                 dT = RT2 ,           dT = RT2 ,
+
+where TA, TB; DHA, DHB – temperature and melting enthalpy of the pure components.
+4.        Considering the melt (Ag – Pb) as ideal solution, determine the coordinates of the
+eutectic point (mole fraction of Pb and eutectic temperature TE). The mole fraction of the
+silver is equal to 0.264, the melting point of silver Tm = 1235 K, enthalpy of fusion of silver
+∆Hпл = 11.95 kJ/mol.
+          In the single-component system dependence of vapor pressure on temperature is
+determined by the Clausius – Clapeyron equation
+                                               dlnP ΔHvap
+                                                dT = RT2 ,
+
+where DHvap – heat of vaporization, which is assumed to be constant.
+
+
+                                                      - 11 -

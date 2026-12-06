@@ -1,0 +1,40 @@
+                                 ND
+                        THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+
+                                                                   d ([C6H12 ])
+The differential yield of hydrogenation (Y) is given by Y = −                     .
+                                                                   d ([C6H6 ])
+
+
+The proportion of benzene already hydrogenated is given by p =
+                                                                             [C6H12 ] .
+                                                                         [C6H12 ] + [C6H6 ]
+The relationship between p and Y is shown in Fig. 3.
+
+
+
+
+                                                  Fig. 3
+
+
+The aim is to hydrogenate almost all the benzene, i.e. 0.9 ≤ p ≤ 1 with the best mean yield
+       ∆ [C6H12 ]
+Y= −                .
+       ∆ [C6H6 ]
+
+7.1 What is the value of p in a continuous stirred reactor leading to the maximal mean
+       yield of hydrogenation? What is the maximal value of Y?
+7.2 For a continuous plug flow reactor, give a rough value of Y for 0.9 ≤ p ≤ 1:
+       Y = 0.97, 0.98, 0.99 or 1.00 ?
+7.3 Represent by grey shading in the graph (Fig. 3) the quantities of benzene lost in
+       installation P (plug flow reactor) and installation MP (stirred reactor + plug flow
+       reactor).
+7.4 Give the amount of annual benzene lost in installation P and MP assuming an an-
+       nual consumption of 100 000 tons of benzene.
+_______________
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                 457
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

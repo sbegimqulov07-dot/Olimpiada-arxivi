@@ -1,0 +1,56 @@
+                                 38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 13: Redox potential, Gibbs free energy, and solubility
+
+The proton, neutron, and electron are the three sub-atomic particles important in
+chemistry. These particles occupy two regions. Proton and neutron occupy the central
+place of the nucleus and electron the vast space outside the nucleus.
+    Neutron transfer does not take place in ordinary chemical reactions. Proton
+(hydrogen ion) transfer constitutes acid-base reactions. Electron transfer constitutes
+oxidation-reduction reactions. Oxidation-reduction reactions are essential for life.
+Photosynthesis and respiration are two prime examples. Oxidation-reduction reactions
+also allow key thermodynamics quantities to be measured as demonstrated in this
+problem.
+
+
+Given the following information:
+        Ag+(aq) + e– → Ag(s)                      E° = 0.7996 V
+                    –               –
+        AgBr(s) + e → Ag(s) + Br (aq)             E° = 0.0713 V
+        ∆Gf°(NH3(aq)) = –26.50 kJ/mol
+        ∆Gf°(Ag(NH3)2+(aq)) = –17.12 kJ/mol
+
+
+                                           +1.441 V
+                  +1.491 V                 +1.584 V                  ?
+    BrO3–(aq)  
+                   → HOBr  
+                               → Br2(aq)  
+                                           → Br–(aq)
+
+
+13-1. Calculate ∆Gf°(Ag+(aq)).
+
+
+13-2. Calculate the equilibrium constant for the following reaction at 25°C.
+
+
+                         Ag+(aq) + 2 NH3(aq) → Ag(NH3)2+(aq)
+
+
+13-3. Calculate the KSP value of AgBr(s) at 25°C.
+
+
+13-4. Calculate the solubility of AgBr in a 0.100 M aqueous solution of ammonia at
+    25°C.
+
+
+13-5. A galvanic cell using the standard hydrogen electrode as an anode is constructed
+    in which the overall reaction is
+
+
+
+
+                                             24

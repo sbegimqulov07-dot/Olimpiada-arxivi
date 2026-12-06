@@ -1,0 +1,51 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+   keep the total volume at 30 cm3. Note the colour changes after you start the reaction by
+   adding the bromate(V) solution.
+2. Prepare a BZ oscillator mixture with the same concentrations of sulfuric acid, cerium(III),
+   ferroin and bromate(V) as in Part II, but omit the malonic acid. Instead, add the same volume
+   of the bromide stock solution. As indicated by a thermometer, wait until the solution
+   temperature has stabilized, and record the reading. Finally, once you begin adding 3.0 cm3 of
+   the bromate(V) solution, immediately start the stop-watch. Note how the colour of the
+   reaction mixture develops, and record the time when the colour changes abruptly.
+
+IV. Timing the oscillations for various amounts of cerium(III)
+1. Prepare a BZ oscillator mixture with the same concentrations of sulfuric acid, malonic acid,
+   ferroin and bromate(V) as in Part II, but only half of the volume of cerium(III) solution. Do not
+   add any bromide solution, but increase the volume of water accordingly to keep the total
+   volume of the mixture at 30 cm3. Wait until the solution temperature has stabilized and record
+   the reading.
+2. Finally, once you begin adding 3.0 cm3 of the bromate(V) solution, immediately start the
+   stop-watch. Every time a sudden colour transition occurs, hence indicating a new colour
+   cycle has begun, press the SPLIT button to read the exact time while continuing to time. In
+   this way, record the times of the first four sudden colour transitions.
+3. Repeat the same timing procedure with the original volume of cerium(III) solution, 3.0 cm 3.
+
+V. Temperature dependence
+Repeat the same timing procedure with the same BZ oscillator that you observed in Part IV.3 at
+approximately 25 °C, with 3.0 cm3 of the cerium(III) solution, but increase the temperature
+setting on the thermostat to 27.0 °C, 29.0 °C, 31.0 °C and 33.0 °C. For each temperature,
+record the times of the first four sudden colour changes.
+
+    Data Analysis and Questions
+P4.1 Write a balanced ionic equation for the chemical reaction responsible for the colour
+     observed when bromate(V) and bromide are mixed in an acidic solution. Write a balanced
+     equation for the chemical reaction responsible for the disappearance of this colour in the
+     presence of malonic acid. Sum the two equations appropriately to provide the overall
+     reaction that has taken place in the mixture when the colour has disappeared.
+P4.2 Consider your observation in the reaction in which malonic acid (MA) was replaced with
+     Br−. Provided that the recorded reaction time is proportional to [Br−], calculate the rate at
+     which [Br−] is consumed. Using the average period of oscillation recorded in the BZ
+     oscillator at 25 °C, calculate the concentration [Br−] consumed in each cycle of the BZ
+     oscillator. How much [MA] does this consume? Where does the Br− for each cycle come
+     from?
+P4.3 The most concise version of the BZ oscillations mechanism consist of steps that are all in
+     the form of redox reactions with a simple 1:1:n stoichiometry:
+      oxidizing-agent species + reducing-agent species + n H+ = products (n can be 0, 1, 2, …)
+      Usually, only a single organic step (bromomalonic acid cleavage with Ce4+) is included,
+      and the stoichiometry of its products is traditionally formulated as adjustable. In the
+      inorganic subset, however, all steps are perfectly balanced, and stoichiometric coefficients
+
+PREPARATORY PROBLEMS: PRACTICAL                                      www.50icho.eu          17

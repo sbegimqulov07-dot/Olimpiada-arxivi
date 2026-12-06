@@ -1,0 +1,53 @@
+manufactured by 70 different companies. Every year approximately one-third of the US
+population is expected to use DEET.
+B. THE CHARACTERISTIC FEATURES OF DEET
+● The chemical structure is shown below:
+                                                  O
+
+                                                       N
+
+
+
+
+                                 N,N-diethyl-m-toluamide
+● Some physical properties are shown in the table below:
+                Density (25oC)                  0.996
+                Solubility in water             practically insoluble
+                Solubility in other solvents soluble in ethanol, ether,
+                                                chloroform, benzene
+                Boiling point (at 1 torr)       111oC
+                Vapour pressure (160oC)         19 torr
+                Odour                           odourless
+                Colour                          colourless
+
+C. SYNTHESIS OF DEET
+DEET can be prepared starting from m-methyl-benzoic acid (m-toluic acid). First, m-toluic
+acid is converted to the corresponding chloride. Next, the desired amide is prepared by
+reacting the active chloride with diethylamine in the presence of base (NaOH).
+              O                              O              HN                     O
+
+                  OH   SOCl2                     Cl                                    N
+                                                                NaOH
+
+
+
+The activation step using thionyl chloride can be accomplished in two alternative ways:
+a. By heating the m-toluic acid with thionyl chloride (SOCl2) and
+b. By reacting m-toluic acid at room temperature, with SOCl2 in the presence of a catalytic
+   amount of pyridine.
+With regards to the yield and purity of the final product, procedure b is preferred over
+procedure a since the latter leads to the creation of anhydride 3 as a by-product.
+              O                     O                                  O       O
+                  OH                    Cl            heating              O
+                        +
+
+              1                    2                                       3
+
+
+D. EXPERIMENTAL
+m-Toluic acid (0.5 g, 3.7 mmol), dry ether (0.2 cm3), pyridine (2 drops), and 99.5% SOCl2
+(0.55 cm3, 7.6 mmol) are stirred for 8 minutes at room temperature in loosely stoppered 5-cm3
+round-bottom flask. The reaction is performed in a fume hood; alternatively, the liberated HCl
+gas may be directed to an aspirator. The excess SOCl2 is then removed at room temperature
+
+                                                 31

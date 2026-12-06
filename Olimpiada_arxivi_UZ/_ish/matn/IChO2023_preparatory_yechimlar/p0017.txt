@@ -1,0 +1,44 @@
+                                   Solutions - Useful Radioactivity
+6.1.
+           a)       lnA – ln A0 = –  t
+                    A = 29 MBq
+
+           b)
+                    1.02 MBq
+
+          c)
+                    13:05:20
+
+           d)
+           T1/2 = ln2/           = 0.0001706 s-1
+           A=
+           1g = x N
+
+           1g 68Ga = 8.855*1021 Teile
+           A= 0.0001706 s-1 x 8.855*1021 = 1.51*1018 Bq / gr = 1.51*109 GBq / gr
+
+
+6.2                 (1) -, (2)    +, (3)
+
+
+
+
+6.3.
+           What are the isotopes A and B?
+                    A = U-239        B = Np-239
+
+
+6.4.
+
+           Th-232 (n) → Th-233 ( -) → Pa-233 ( -) → U-233
+
+
+6.5.
+                    N = No e – t                                           (1)
+       No can be replaced when the number of daughter nuclides (D) is taken into account:
+           No = N + D
+
+       Equation (1) can then be written as
+          N = (N + D)  e– t
+          N e t=N+D
+          D = N  (e t – 1) or, D being ND and N = NM , you get the above equation

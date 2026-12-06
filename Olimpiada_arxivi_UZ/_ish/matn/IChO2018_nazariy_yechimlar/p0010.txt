@@ -1,0 +1,25 @@
+                                                                               XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+       2 points for the decision on a palindromic sequence
+       Full marks will be given if palindromic dsDNA is considered correctly. The non-palindromic case is
+       not required explicitly.
+       If only non-palindromic case is considered, 50% of the marks may be scored for the calculation (max.
+       5 points in total)
+       −2 points for the wrong numeric value of np in spite of the correct symbolic result and logics, e.g. due
+       to an improper use of a calculator, or due to a gross rounding error
+
+
+
+Finally, let us leave the simplified idea of base pairs contributing individually to the association
+of DNA strands. The Gibbs energy of this process may be considered explicitly dependent
+on temperature. The dependence of the inverse Tm of the Drew–Dickerson dodecanucleotide (1) on
+the logarithm of the initial duplex concentration cinit is shown below. (Note: a standard concentration
+c0 = 1 mol dm−3 is introduced.)
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                      9

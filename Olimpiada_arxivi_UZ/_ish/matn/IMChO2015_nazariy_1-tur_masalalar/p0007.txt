@@ -1,0 +1,40 @@
+Problem 8
+     Diatomic molecule with masses of atoms m1 and m2 can be considered as a rigid
+rotator, if rotation doesn’t affect the equilibrium internuclear distance re. In quantum
+mechanics rotation energy of а molecule Erot = BeJ(J + 1), where J = 0, 1, 2… – rotational
+quantum numbers, Be = ћ2/2I – rotational constant, I = mr 2e – moment of inertia,
+m = m1m2/(m1 + m2) – the reduced mass of the molecule. In the ideal gas of diatomic molecules
+the occupancies of rotational levels are governed by Boltzmann distribution (NJ – number of
+molecules on the level with rotational number J, N – total number of molecules in the gas):
+                              NJ                é B J ( J + 1) ù
+                                 ~ (2 J + 1) expê- e           ú
+                              N                 ë    k BT û
+1.   Determine the value of J, corresponding to the rotation level most highly occupied by
+the N2 molecules at 298 K? I = 1.401∙10-46 kg∙m2?
+U                                                Lennard-Jones     potential     is   used   for
+                                           description of the potential energy curves of
+                                           diatomic molecules:
+                                                                  éæ r0 ö12 æ r0 ö 6 ù
+                                                      U (r ) = 4e êç ÷ - ç ÷ ú ,
+                                                                  ëêè r ø   è r ø ûú
+0                                          where r – distance between the nuclei, ε and r0 –
+                                       r
+                                           curve parameters. Zero energy level corresponds
+                                           to the total energy of two atoms at infinite distance
+between them.
+2.   a)    On the axes of the graph U(r) mark the points, corresponding to the parameters ε
+and r0.    b)   Find the equilibrium internuclear distance in the units of r0.
+     For gases of polar molecules the pure rotational spectra can be detected.
+3.   Calculate the frequencies (Hz) of the first two lines of the absorption spectrum BrF.
+Be = 7.093∙10-24 J. According to the selection rules only transitions J ® J + 1 are possible at
+absorption.
+     If along with the rotation one takes into account the molecular vibration motion, its
+energy equals to the sum of Erot + Еvib (k – the force constant, n = 0, 1, 2… – the vibration
+quantum number):
+
+                                         æ    1ö     kæ   1ö
+                               Еvib = hw ç n + ÷ = h  çn + ÷
+                                         è    2ø     mè   2ø
+
+
+                                             -7-

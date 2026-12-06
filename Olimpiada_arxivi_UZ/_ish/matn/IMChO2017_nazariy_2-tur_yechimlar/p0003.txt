@@ -1,0 +1,43 @@
+51th International Mendeleev Olympiad, 2017                                                     Astana
+2nd theoretical tour                                                                          Solutions
+2.    In the dodecahydododecaborate (2–) anion there are only two types of bonds: B–H and B–B.
+The number of the former in the anion is 12, as there are 12 hydrogen atoms. As is shown in the
+problem condition there are 20 faces in the icosahedron, which are the equilateral triangles. Each
+side of this triangle is the B–B connection. Since each side of the triangle simultaneously belongs to
+two adjacent triangles, the number of edges in the entire icosahedron (it is equal to the number of
+             20×3
+B–B bonds) is 2 = 30. In the anion there are 12 electrons from 12 hydrogen atoms, 36 electrons
+
+from 12 boron atoms and 2 electron from the total charge of the anion, totally 12 + 36 + 2 = 50
+electrons, or 25 electron pairs. The B–H bond is a conventional two-center two-electron covalent
+bond (2c–2e), which is realized by one common electron pair. Therefore, the multiplicity of this
+connection is 1. (1.5 points)
+      12 pairs of electrons are necessary for the formation of 12 B–H bonds. The bond between the
+boron atoms can not be ordinary (2c–2e), since there is not enough electrons for all the bonds. This
+bond is multicenter (it is characteristic for boron and its hydrides). The formation of 30 such bonds
+                                                                                     13
+remains 25 – 12 = 13 electron pairs. Therefore, the multiplicity of each B-B bond is 30 = 0.433
+
+(2 point, 3.5 points in total)
+      It can not be the acid H2[B12H12], since it is nothing more than B12H14, which, as said in the
+condition, does not exist. (H3O)2[B12H12]×nH2O was isolated from the aqueous solution. In fact, the
+acids with n = 4 and 5 are isolated. The calculation is estimated with any n, or n = 0, i.e.
+(H3O)2[B12H12]. The mass fraction of boron in such an acid is 72.12% (formula 2.0 points, mass
+fraction 1 point, 3 pointsin total).
+3.    Structural formula of octahydrotriborate(2–) anion (1 point):
+                                                       H
+                                              H   H    B H
+                                                B
+                                              H   H    B H
+                                                       H
+4.    Equations of reactions for the preparation of sodium dodecahydododecaborate (2–):
+                                    Na[BH4] + B2H6 = Na[B3H8] + H2;
+               4Na[B3H8] = Na2[B12H12] + 2NaH + 9H2 (1 point each, 2 points in total)
+5.    The carbon atom has 4 electrons, and the boron atom has 3. Replacement of the boron atom
+by the carbon atom leads to the appearance of an additional electron, therefore, to preserve the
+isoelectronicity and aromaticity of the anion, its charge should be equal to 1–. Its formula is
+[CHB11H11]1–. After the cesium salt is chlorinated, the [CHB11Cl11]1– anion is formed. The formula
+of the carborane superacid is H[CHB11Cl11] (2 points).
+6.    When the CH3[CHB11Cl11] salt is washed with hexane, a new salt forms:
+                         C6H12 + CH3[CHB11Cl11] = C6H11[CHB11Cl11] + CH4;
+                                                 -3-

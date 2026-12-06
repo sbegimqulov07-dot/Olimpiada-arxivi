@@ -1,0 +1,56 @@
+                                                                                    Preparatory Problems, Theoretical
+
+
+                 H°
+ ln      =                (       – T ), ln               = 1.4817
+                              T
+
+ (       -               )=(                       ) = 7.945         K-1
+     T           T
+                         8     8
+ ∆H° =                                               kJ
+                     (              )
+
+ At 1100 K
+
+ ln                      =          (                    ), K1100 = 0.0169 = 0.017
+
+  ° = - RTlnK = - 8.314  8.314  ln(0.017) = 37248.8 J
+ G° =H° -TS°
+             (                          8 8)
+ S° =                                         =      . J· -1=         J· -1
+
+
+
+b) Calculate the mole fraction of I(g) in the equilibrium mixture when the numerical value of
+     Kp is the half of the total pressure.
+
+
+     I2(g)                          2I(g)
+
+  P(I2)0 – x                      4x2
+
+ P(I2)e =P(I2)0 – x
+
+ Ptotal= P(I2)0 – x +2x = P(I2)0 + x
+
+                                  = Pt =             [P( )        ]
+             P( )
+
+
+ 8x2 = [P( )                        ] ⨉ [P( )                ] = (P(I2)0)2 – x2
+
+ 9x2 = (P(I2)0)2
+
+ 3x = P(I2)0
+
+ Ptotal= P(I2)0 + x =4x
+
+ P(I2)e =3x – x =2x
+
+ Mole fraction of I2(g) =                            = 0.50
+
+
+
+
+                                                                               44

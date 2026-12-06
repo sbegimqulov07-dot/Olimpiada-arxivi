@@ -1,0 +1,56 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY   Preparatory problems: THEORETICAL
+
+
+
+ Solution:
+
+
+
+20.1. 2ΔrH° = ΔH1 + ΔH2 + (‐ ΔH3 ) + (‐2 ΔH4 ) = 149.70 kj mol−1 . ΔrH° = 74.85 kJ mol‐1
+
+
+20.2. ΔrG° = ΔrH° – TΔrS°
+
+= 74850 J/mol – (298K) × (80 J mol‐1 K‐1)
+ΔrG° = 5.10 × 104 J mol‐1
+
+
+20.3. ΔrG° = ‐ RTlnK
+
+K = e‐ΔrG/RT
+K = 1.14 × 10‐9
+
+20.4.
+   𝐾𝑓     ∆𝑟 𝐻 1 1
+𝑙𝑛    = −     ( − )
+   𝐾𝑖      𝑅 𝑇𝑓 𝑇𝑖
+
+K at 50 °C = 1.20 × 10−8
+
+
+20.5. 𝑋𝑌4 (𝑔) ⇌ 𝑋(𝑠) + 2𝑌2 (𝑔)
+
+                               XY4 (g)           X (s)            Y2 (g)
+   Initial amount                n                −                 −
+  Amount of change              −αn                                2αn
+     Final amount          n − αn = n (1−α)                        2αn
+                                1−𝛼                                2𝛼
+    Mole Fraction
+                                1+𝛼                               1+𝛼
+                             1−𝛼                                2𝛼
+   Partial Pressures              𝑃                                 𝑃
+                             1 + 𝛼 𝑇𝑜𝑡𝑎𝑙                       1 + 𝛼 𝑇𝑜𝑡𝑎𝑙
+
+    (𝑃(𝑌2 )⁄ 2
+              )   4𝛼2   𝑃
+𝐾 = (𝑃(𝑋𝑌4 )𝑃° = 1−𝛼2 × 𝑃°
+            ⁄ )
+             𝑃°
+
+
+1 – α2 = 1 ( α <<1 )
+
+1.14×10‐9 = 4α2×0.1
+
+
+                                                                                       136

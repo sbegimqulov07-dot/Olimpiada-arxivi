@@ -1,0 +1,46 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 35
+  The reaction X + Y + Z →               P + Q was studied using the method of initial rates and the
+     following data were obtained:
+
+                                                                    Initial Rate
+                                                                   d[P]
+                   [X]0 (M)         [Y]0 (M)      [Z]0 (M)               (M h-1)
+                                                                    dt
+                       0.01            0.01          0.01              0.002
+                       0.02            0.02          0.01              0.008
+                       0.02            0.02          0.04              0.016
+                       0.02            0.01          0.04              0.016
+
+     a)     What are the orders of the reaction with respect to X, Y, and Z?
+
+
+     b)     Determine the rate constant and the time it will take for one half of X to be consumed in
+            a reaction mixture that has the initial concentrations:
+                     [X] = 0.01 M       [Y] = 1.00 M          [Z] = 2.00 M
+
+
+
+PROBLEM 36
+  Molecular Orbital (MO) Theory was introduced by Mulliken in the 1940’s and 1950’s for which
+     he won the 1964 Nobel Prize in Chemistry. It allows for the prediction of bond orders and
+     paramagnetism of simple molecules.
+
+     a)     Give a relative energy diagram for the MO’s of diatomic molecules which possess only
+            1s, 2s and 2p electrons.
+
+     b)     Give the MO configurations and bond orders of H2, H2-, He2, and He2-.
+
+
+     c)     Which species in (b) are expected to have the same stability?
+
+     d)     Show that dioxygen, O2, is a biradical species.
+
+
+     e)     In analytical chemistry the Hg2+ ion is identified by reduction to Hg+. However, the
+            actual structure of the latter as determined from X-ray analysis is found to be the
+
+
+
+24                                                                       July 1997, Montréal Canada

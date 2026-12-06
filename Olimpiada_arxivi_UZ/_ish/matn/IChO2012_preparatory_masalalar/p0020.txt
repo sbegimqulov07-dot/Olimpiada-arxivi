@@ -1,0 +1,51 @@
+                                                Preparatory Problems IChO 2012
+Problem 13. Kinetics and Mechanisms of Isomerization of an Octahedral Metal Complex
+
+
+Coordination complexes of the transition metals can undergo a variety of reactions. Among these
+are electron transfer, substitution, rearrangement, and reaction at a coordinated ligand. Some of
+these reactions have been thoroughly studied and their mechanisms are generally well
+understood. This question examines the kinetics of the isomerization of a six-coordinate complex
+and uses the steady state approximation to develop rate laws for two possible pathways of
+reaction.
+       The cis isomer of the cation [Co(en)2Cl2]+ (where en = ethylenediamine) can be
+converted to the trans isomer in the presence of Cl– ion by two possible mechanisms: a)
+Associative and b) Dissociative.
+
+
+            Associative Mechanism
+                      Cl          +                                                       Cl         +
+              NH2            Cl                 k1                         k2   NH2            NH2
+                     Co               + Cl–              [Co(en)2Cl3]                    Co          + Cl–
+              NH2          NH2                  k-1                             NH2
+                    H2N                                 Assoc. Intermed.                  Cl
+                                                                                               NH2
+
+
+                cis isomer                                                            trans isomer
+
+        Dissociative Mechanism
+                      Cl          +                                                       Cl         +
+              NH2            Cl           k1                               k2   NH2            NH2
+                     Co                          [Co(en)2Cl]2+ + Cl–                    Co
+             NH2           NH2            k-1                                   NH2
+                                                Dissoc. Intermed.                              NH2
+                    H2 N                                                                  Cl
+
+                cis isomer                                                            trans isomer
+
+
+        H2N         NH 2 = ethylenediamine, NH 2–CH2CH2–NH2
+
+   
+a) For each of the mechanisms above derive the rate law using the steady state approximation.
+b) Show what happens to each of the rate laws when (i) the first step is rate-limiting and (ii)
+   when the second step is rate-limiting.
+c) Derive an equation for the observed rate constant, kobs, in each of the four cases.
+d) Is it possible to tell which is the rate-determining step in the associative mechanism based on
+   the observed rate law?
+
+
+
+
+                                                            20

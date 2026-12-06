@@ -1,0 +1,44 @@
+                                  33rd International Chemistry Olympiad ∗ Preparatory Problems
+c.     Determine the total entropy change of the universe in the process and assure
+       yourself     that   the   answer   is   consistent   with   the   Second    Law   of
+       Thermodynamics. Take the surroundings to be at −12.0°C.
+
+Problem 2 van der Waals gases
+
+The ideal gas equation PV = nRT implies that the compressibility factor
+      PV
+Z =       = 1
+      nRT
+
+However, the compressibility factor is known to deviate from 1 for real gases. In
+order to account for the behavior of real gases, van der Waals proposed the
+following equation of state :
+     n2 a 
+ P + 2     (V − nb )   =   nRT
+      V 
+
+where a and b are constants, characteristic of the gas. The constant a is a measure
+of the intermolecular force and b that of the size of the molecules.
+
+a.     Show on the basis of van der Waals equation that
+
+       i.      at sufficiently high temperatures, Z is greater than unity for all
+               pressures. At high temperatures and low pressures, Z approaches the
+               value for an ideal gas.
+
+       ii.     at lower temperatures, Z can be less than unity.
+
+       iii.    for a = 0, Z increases linearly with pressure.
+
+b.     At a certain temperature, the variation of Z with P for He and N2 is shown
+       schematically in the following figure.
+
+       For He,         a = 3.46 x 10−2 bar L2 mol−2 and b = 2.38 x 10−2 Lmol−1
+
+       For N2,         a = 1.37 bar L2 mol−2         and b = 3.87 x 10−2 Lmol−1
+
+
+
+
+ Mumbai, India, July
+                                                                                           33

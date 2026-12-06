@@ -1,0 +1,43 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+d).   Stable diatomic dications of the formula XHe2+ are generally only possible when
+      IE(X+) < IE(He): that is, when the energy required to further ionize X+ is less than
+      that needed to ionize He. Without recourse to a table of successive ionization
+      energies, identify which element (called 'Z'), from H to Ar, is most likely to fulfil
+      this criterion.
+
+e).   Which of the immediate neighbours of your identified element Z (ie those
+      elements either 1 left, 1 right, 1 above, or 1 below it in the periodic table) is most
+      likely to also form a stable dication with He? Which of Z's neighbours is least
+      likely to form such a dication?
+
+PROBLEM 5.
+      Benzene is the prototypical aromatic hydrocarbon. Larger hydrocarbons,
+      consisting of a network of benzenoid rings (somewhat like a small section of a
+      graphitic sheet) can also possess aromatic character and are known as 'polycyclic
+      aromatic hydrocarbons' or PAHs. Many structural features of PAHs can be
+      understood by considering them to be comprised of 6π 'benzenoid' aromatic rings
+      (although larger delocalized systems, such as 10π and 14π systems, should also be
+      considered for completeness). In this question, we shall assume that 6π-
+      delocalized orbitals are sufficient to explain the structural features of PAHs. The
+      simplest PAH is naphthalene, C10H8:
+
+
+
+
+      Note that, although naphthalene is generally drawn with both rings fully
+      delocalized, we can expect it to be less aromatic than two separate benzene rings.
+      This is because delocalization in one ring places constraints on the bonding in the
+      other ring:
+
+
+
+
+      Here, delocalization in the ring shown in bold is only possible if the other ring
+      exhibits a formal alternation of single and double C-C bonds. Obviously in a
+      symmetrical molecule such as naphthalene we should not expect the two rings to
+      exhibit different bonding patterns, and instead we should say that each ring has
+
+
+
+
+Melbourne, Australia, July 1998                                                           5

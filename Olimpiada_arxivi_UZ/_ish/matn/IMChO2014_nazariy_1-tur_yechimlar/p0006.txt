@@ -1,0 +1,56 @@
+         Next step is esters hydrolysis affording tetracarboxylic acid Е dehydration of which
+furnishes double anhydride F (C12O6S3):
+           O               O                            O                 O                               O                     O
+     O             S           O     1) LiOH HO                  S                OH 2(CH3CO)2O                        S
+                                                                                                      O                             O
+     O                          O     2) HCl HO                                       OH -4CH3CO2H
+               S       S                                    S         S               E               O           S         S
+     O                         O D                 O                              O                                             F O
+Synthesis was accomplished by transformation of anhydride moieties into imides:
+                       O                 O                                        O                   O
+                               S                          NH2                                 S
+                   O                         O                                N                           N
+
+                           S         S                                                    S       S           G
+                   O                     F O                              O                               O
+(7 structural formulae, 1 point for each, 7 points in total)
+
+
+Problem 5 (author A.Ya. Borschevsky)
+1.       Denote for short m/z = a. Let the charge number of a protonated ion be z. As mass
+spectrometer measures the mass-to-charge ratio, an ion will be registered on the mass scale
+                           M + zmp                               +
+with the value a =            z , where mp – the mass of proton H . Let’s choose two ions (1 and 2)
+
+with the charges, differing by k (whole number). The peak of ion 2 with smaller charge z is
+situated on the right side of the spectrum. Then the charge of ion 1 equals z + k. We then
+have the following set of equations (2 points for the equations):
+                                    M + zmp                          M + (z + k)mp
+                                       z    = a2,                       z+k        = a1, from where
+                                         a1 – mp
+                                     z = a2 – a1 k,                   M = z(a2 – mp).
+
+Let there be, for example, a1 = 939.2, a2 = 1372.5, k = 6, then (2 points for the results):
+            939.2 – 1.0073
+         z = 1372.5 – 939.2 ∙ 6 = 12.99 ≈ 13, M = 13 ∙ (1372.5 – 1.0073) = 17829.4 ≈ 17829 Da
+
+2.       As the charges of the neighboring ions in the mass spectrum differ by 1, sequential
+addition of the unit to z = 13, or subtraction from z = 13, gives the charges for all the series
+(from left to right): 20, 19, 18, 17, 16, 15, 14, 13, 12 (0.5 points).
+3.       A liquid droplet is stable with respect to dividing into two parts, when Uel + Usurf is
+lower than the total energy of the two droplets of smaller size. A droplet of the volume V / 2
+                   3
+has radius r / 2, thereby, taking into account that S = 4pr2, we obtain (4 points):
+
+                             q2                    é (q / 2) 2                             ù
+                                    + 4psr 2 < 2 × ê                   + 4 ps( r / 3
+                                                                                     2 ) 2
+                                                                                           ú , from where
+                            8pe 0 r                ë 8pe 0 ( r / 3
+                                                                   2 )                     û
+                                            21/ 3 - 1
+                                     q2 <              × 64p 2e 0sr 3 = 0.35 × 64p 2e 0 sr 3                          (1)
+                                            2-2   1/ 3
+
+
+                                                                -6-

@@ -1,0 +1,45 @@
+Problem 2 (author I.V. Trushkov)
+1.    Compound B is cyanide of some metal M(CN)x. From the content of nitrogen we can
+calculate the atomic weight of metal as 20х. This is calcium (х = 2), В is calcium cyanide,
+Ca(CN)2. Therefore, А is НСN, С is calcium hydroxide, Ca(OH)2 (1 point for B, 0.5 points
+for each А and С, 2 points in total).
+2.    Chloropicrin is synthesized by chlorination of the one widely used organic solvent and
+by nitration of another one. It is possible to suppose that molecular formula of this
+compound is СCly(NO2)4–y. Only trichloronitromethane, Cl3CNO2 has the chlorine content,
+which satisfies the condition of problem. This compound can be obtained by chlorination of
+nitromethane (F) or nitration of chloroform (E) (1 point for D, 0.5 points for each E and F,
+4 equations 0.5 points for each, 4 points in total).
+                             8P + 3Ca(OH)2 + 6H2O = 2PH3 + 3Ca(H2PO2)2                                          (1)
+          2HOC6H2(NO2)3 + 11Ca(OCl)2 = 6Cl3CNO2 + 6CaCO3 + 3Ca(OH)2 + 2CaCl2                                    (2)
+                             CHCl3 + CH3CO2NO2 = Cl3CNO2 + CH3CO2H                                              (3)
+                     2CH3NO2 + 6Cl2 + 6NaOH = 2Cl3CNO2 + 6NaCl + 6H2O                                           (4)
+3.    From molecular formula of G, we can deduce that this is the product of the attack of
+the Grignard reagent, obtained from 3-bromopyridine, onto the carbonyl group of lactone.
+One equiv of Grignard reagent participates in this reaction. Transformation of G into H
+proceeds with elimination of two hydrogen atoms. It is possible if this is oxidation of the
+alcohol function into aldehyde. Accounting for the structure of nicotine and molecular
+formulae of I and J it is possible to conclude that both aldehyde and ketone function of H
+participate in the reductive condensation with galactosamine producing N-substituted
+2-(3-pyridyl)pyrrolidine           I.    Elimination       of        the     galactose      moiety      leads     to
+NH-2-(3-pyridyl)pyrrolidine J. The last step is the reductive methylation of NH-group
+(structural formulae of G – J, 1 point for each, 4 points in total).
+           1) Mg         O                         O
+     Br                                                                PivO OPiv
+           2)
+                                         (COCl)2                                   O
+          O    O                   OH                           O     PivO
+                                         Me2SO                                            NH2
+ N         3) H3O+       N     G                   N       H                       OPiv
+                                          Et3N                      NaBH3CN
+                                                                     AcOH
+                                                                                     PivO       O       N
+                                        CH2O                               HCl     PivO
+                                        HCOOH                                                        OPiv
+                     N         N                   N            N                      PivO
+                                                   H   J                                                I
+                                                                                                            N
+
+
+
+
+                                                       -2-

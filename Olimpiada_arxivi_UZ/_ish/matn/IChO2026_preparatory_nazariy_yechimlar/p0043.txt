@@ -1,0 +1,50 @@
+      The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 12. Photoacids
+                    5
+  1. 2.1 × 10−3 × 25 = 4.2 × 10−4 mol / L
+                        𝐴
+  2. 𝐴 = 𝜀𝑙𝑐 ⇒ 𝜀 = 𝑙𝑐
+
+                                         0.219
+                             𝜀ArOH =             −4
+                                                    = 521 cm−1 M −1
+                                     1 ⋅ 4.2 ⋅ 10
+                                         0.44
+                            𝜀ArO− =                 = 1048 cm−1 M −1
+                                    1 ⋅ 4.2 ⋅ 10−4
+  3. Let’s determine the pH of solutions 3-5:
+                                    [NH4+ ][OH − ]            𝐾𝑤 [NH3 ]
+                            𝐾𝑏 =                   ⇒ [H + ] =   ×
+                                       [NH3 ]                 𝐾𝑏 [NH4+ ]
+                                                           [NH3 ]
+                                     pH = 14 − p𝐾𝑏 + log
+                                                           [NH4+ ]
+                                                        1
+                                   pH3 = 14 − 4.75 + log  = 8.77
+                                                        3
+                                                        1
+                                   pH4 = 14 − 4.75 + log = 8.95
+                                                        2
+                                       pH5 = 14 − 4.75 = 9.25
+     The log[ArO− ]/[ArOH] values for solutions 3-5 can be found from three systems of
+     linear equations:
+                                   𝜀ArOH 𝑐𝑛,ArOH + 𝜀ArO− 𝑐𝑛,Ar𝑂− = 𝐴𝑛
+                               {
+                                       𝑐𝑛,ArOH + 𝑐𝑛,ArO− = 𝑐total
+     Then:
+                                                                              [ArO− ]
+   Solution     [ArOH]         [ArO− ]        [ArO− ]/[ArOH]            log
+                                                                              [ArOH]
+
+      3       3.49 × 10−4    7.05 × 10−5           0.202                   -0.695
+
+      4       3.20 × 10−4    1.00 × 10−4           0.324                   -0.489
+
+      5       2.66 × 10−4    1.54 × 10−4           0.579                   -0.237
+
+
+
+
+                                              43

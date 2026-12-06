@@ -1,0 +1,60 @@
+                hc
+                   = Etrans (0) - Ecis (0) = 2.48 - 0 = 2.48 eV = 3.97×10–19 J.
+                l
+                   hc   6.63 × 10-34 × 3.00 × 108
+                l=    =                 -19
+                                                  = 5.01 × 10-7 m = 501 nm.
+                   DE         3.97 × 10
+
+
+4. Conjugated electronic system of retinal contains 6 double bonds, that is, 12 p-electrons
+that occupy 6 lowest energy levels.
+
+
+5. Absorption of light causes the transition from the highest occupied to the lowest unoc-
+cupied level:
+
+                                       h2               13h 2
+                            E7 - E6 =
+                                      8ml 2
+                                            ( 7 - 6 ) = 8ml 2 ,
+                                               2   2
+
+
+
+where electron mass is m = 9.11×10–31 kg. Hence,
+
+           13h 2                                 13
+    l=           = 6.63 × 10 -34 ×              -31          -19
+                                                                 = 1.41 × 10-9 m = 1.41 nm.
+          8mDE                     8 × 9.11 × 10 × 3.97 × 10
+
+
+This value correlates well with the sum of bond lengths in the conjugated system – 6 dou-
+ble bonds and 5 ordinary bonds.
+
+
+
+
+Problem 5. NANOPARTICLES AND NANOPHASES
+
+
+1. From equations (1) and (3) one gets
+
+                                      2σV/r = RT ln(p*/p)
+
+                                           æ 2sV ö
+                                p* = p exp ç     ÷          (5)
+                                           è rRT ø
+Knowing p we get p*.
+
+                                            -2  æ 2 × 0.072 × 18 × 10-6 ö            -2
+      For r = 1 μm:         p * = 3.15 × 10 exp ç -6                    ÷ = 3.15 × 10 bar
+                                                è 10 × 8.314 × 298 ø
+
+                                            -2  æ 2 × 0.072 × 18 × 10-6 ö            -2
+      For r = 1 nm:         p * = 3.15 × 10 exp ç -9                    ÷ = 8.97 × 10 bar
+                                                è 10 × 8.314 × 298 ø
+
+
+                                                 101

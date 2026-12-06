@@ -1,0 +1,41 @@
+                       29th International Chemistry Olympiad Preparatory Problems
+
+     Yajima Process:
+                CH3       450 ÞC        CH 3      1) 350 ÞC, air
+                Si                      Si CH 2 n                        nSiC + nCH 4 + nH 2
+                      n     Ar                    2) 1300 ÞC, N2
+                CH3                     H
+
+     The poly(dimethylsilane) used by Yajima has a relatively low solubility. The first step of his
+     process was mostly to transform it into a material that is more soluble so that it can be easily
+     processed. A great improvement of his process would be to start with a polymer that is already
+     soluble so that the first pyrolysis step can be avoided. West and coworkers were able to produce
+     such a polymer by substituting a methyl group with a phenyl group to get a
+     poly(methylphenylsilane) or [(CH3)(C6H5)Si]n. From this material, silicon carbide was
+     obtained after an ultraviolet treatment to cross-link the polymer, then a pyrolysis under vacuum
+     at temperatures above 800 ˚C.
+
+     West Process:
+                           CH3        hν            ∆
+                           Si                                nSiC + nC6H6 + nH 2
+                                 n    UV         vacuum
+
+
+
+
+     The polymers used by Yajima and West are produced by Wurtz coupling reactions where the
+     starting dichlorosilanes react with an active metal such as sodium in refluxing, inert solvents like
+     toluene or xylene. These drastic experimental conditions allow the formation of a range of
+     polymers having relatively high molecular weights.
+
+
+     A new catalytic process has been developed by Harrod and coworkers, then adapted by other
+     teams around the world. The molecular weight of the polysilanes obtained were generally lower
+     (n = ca. 170) than those resulting from the Wurtz reactions (n > 1000). One of these polymers,
+     poly(methylsilane) or [(CH3)(H)Si]n, possesses only one carbon atom bound to each silicon
+     atom in the chain. The formation of SiC by the pyrolysis of poly(methylsilane) is shown below.
+
+
+
+
+16                                                                       July 1997, Montréal Canada

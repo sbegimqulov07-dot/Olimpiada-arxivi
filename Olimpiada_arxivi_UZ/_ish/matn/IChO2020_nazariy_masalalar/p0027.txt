@@ -1,0 +1,44 @@
+Theory IChO 2020
+
+
+
+                                                                                 Q6-1   English (Oﬃcial)
+
+Thermodynamics through an Interstellar Journey
+
+Part 1
+In a hypothetical universe, an unknown amount of diborane participates in the following reaction:
+
+
+                               B2 H6 (g) + 6 H2 O(l) → 2 H3 BO3 (s) + 6 H2 (g)
+
+
+Assume that in this hypothetical universe, H3 BO3 (s) obtained from this reaction was completely sublimed
+at 300 K. The necessary energy for sublimation was obtained through work released by one cycle of an
+ideal heat engine in which one mole of monoatomic perfect gas ﬂows through the cycle described in the
+pressure (p) – volume (V) diagram below:
+   • A→B; isothermal reversible expansion receiving 250 J by heat transfer (q𝐻 ) at a temperature of 1000
+     K (T𝐻 ) from a hot source.
+   • B→D; reversible adiabatic expansion.
+   • D→C; isothermal reversible compression at a temperature of 300 K (T𝐶 ) releasing some amount of
+     heat (q𝐶 ) to a cold sink.
+   • C→A; reversible adiabatic compression.
+
+
+
+
+After heat transfers, the remaining energy is released as work (w). Also, q𝐻 and q𝐶 are related to T𝐶 and
+T𝐻 as follows:
+
+
+                                                 |𝑞𝐻 |
+                                                 |𝑞𝐶 |
+                                                       = 𝑇𝑇𝐻
+                                                           𝐶
+
+
+
+
+The eﬃciency of the cycle can be found by work released by cycle (w) divided by heat absorbed by cycle
+(q𝐻 ).
+You are provided with the change in enthalpies of the following reactions at 300 K.

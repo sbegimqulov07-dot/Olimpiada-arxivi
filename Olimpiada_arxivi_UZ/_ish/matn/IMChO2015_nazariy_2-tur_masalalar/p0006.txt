@@ -1,0 +1,40 @@
+Problem 3
+     Gaseous chlorine was first obtained by the Swedish chemist Carl Scheele in 1774
+when interacting pyrolusite with hydrochloric acid. Currently, chlorine is produced on an
+industrial scale in large quantities.
+1.   Give the equation of the reaction, which allowed K. Scheele first obtain chlorine.
+     Chlorine is a very toxic gas. Several deep breaths of air, in which the chlorine content
+of 1000 ppm, is sufficient for death coming (ppm – one millionth fraction or parts per
+million).
+     The partial pressure of chlorine in the gaseous phase above the solution equilibrium is
+in direct ratio to the molar concentration of these particles in the solution. The value of the
+proportionality coefficient (k(Cl2), atm∙dm3/mol) depends on many factors: temperature,
+ionic strength, presence of other substances. In a first approximation for solutions with zero
+ionic strength its temperature dependence may be written as:
+                                                             3163.7
+                                k(Cl2) = 6.554∙105 ∙ exp(–     T ).
+
+2.   Calculate the mass concentration of molecular chlorine (in mg/dm3) in saturated at
+20.0°С solution, which occurs in equilibrium with air at atmospheric pressure of 750 mm Hg
+and with chlorine content equal to 1000 ppm.
+     The dynamic equilibrium between dissolved chlorine and water in solution is
+established. This equilibrium constant (K, mol2/dm6) and acid dissociation rate constant of
+the weak hypochlorous acid (рKa) for solutions with low ionic strength in the temperature
+range 0 – 45°С depend on the temperature (Т) as follows:
+                       982798 5485.7                      3000.0
+            lg K = –     T2 + T
+                                     – 10.7484;   pKa =     T
+                                                                 – 10.0686 + 0.0253T.
+3.   Calculate the molar concentration of hypochlorous acid and the pH in the solution of
+question 2.
+4.   For the purification of waste water the concentrated solutions obtained by dissolving
+chlorine in water at elevated pressure are used. Calculate solubility of chlorine (in g/dm3) at
+10.0°С and a partial pressure in the gaseous phase equal to 1.50 atm.
+5.   How will the solubility of chlorine change qualitatively in comparison with the
+solubility calculated in question 4, if it is used water with temperature 5оС? Briefly explain
+your answer.
+
+
+
+
+                                               -6-

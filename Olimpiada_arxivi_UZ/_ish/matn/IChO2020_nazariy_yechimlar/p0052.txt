@@ -1,0 +1,31 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                                                   Problems & Solutions
+
+
+
+
+5.8. What should be the Lx value (in Å) in order for the molecule to absorb light at the
+experimental λmax if Ly is kept constant at 3.0 Å. (Assume that the quantum numbers for homo
+and lumo are the same as in the question 5.7.)
+
+ Calculation:
+
+          𝟏𝟐𝟐          𝟏𝟐           𝟏𝟏𝟐          𝟏𝟐             𝒉𝟐          𝟐𝟑                           𝟏.𝟑𝟖𝟔 × 𝟏𝟎−𝟏𝟖
+ 𝜟𝑬 = [        𝟐   +        𝟐   −        𝟐   −        𝟐   ] {𝟖𝒎 } = [            𝟐   ] 6.025 × 10–18 =                   (Lx is in Å)
+          𝑳𝒙           𝑳𝒚           𝑳𝒙           𝑳𝒚                 𝒆       𝑳𝒙                                𝑳𝒙 𝟐
+
+
+                                                 𝟏.𝟑𝟖𝟔 × 𝟏𝟎−𝟏𝟖              𝟔.𝟔𝟐𝟔 × 𝟏𝟎−𝟑𝟒 × 𝟐.𝟗𝟗𝟖 × 𝟏𝟎𝟖
+ ΔE = Ephoton = (hc)/λ →                                        𝟐       =
+                                                           𝑳𝒙                            𝟒𝟓𝟓 × 𝟏𝟎−𝟗
+
+
+ Lx = 1.782 × 10–9 m Lx = 17.82 Å
+
+ 12 points for the correct answer.
+ No partial credit will be given.
+ 1 point will be deducted for incorrect unit.
+
+
+
+
+                                                                                                                                              50

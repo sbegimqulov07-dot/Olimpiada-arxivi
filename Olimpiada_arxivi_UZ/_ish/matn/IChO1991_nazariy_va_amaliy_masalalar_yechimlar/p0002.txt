@@ -1,0 +1,65 @@
+                                              RD
+                                     THE 23        INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+
+THE TWENTY-THIRD
+INTERNATIONAL CHEMISTRY OLYMPIAD
+7–15 JULY 1991, LODZ, POLAND
+_________________________________________________________________________
+
+
+
+                                     THEORETICAL PROBLEMS
+
+
+PROBLEM 1
+1.1 Show that 0.1 mol of Tl2S dissolves in a 1 M solution of any strong monoprotic non-
+      coordinating acid.
+1.2 Show that 0.1 CuS dissolves in a 1 M HNO3 but not in a 1 M HCl solution.
+
+
+Information:
+                           2+
+Assume that Cu                   ions do not form stable complexes with chloride ions in aqueous
+solutions.
+
+
+ 0     2-                                     0
+E (S/S ) = – 0.48 V                       E ( NO3- / NO(aq)) = 0.96 V
+                                                         –
+pKa(H2S) = 7                              pKa(HS ) = 13
+Ksp(Tl2S) = 1×10                          Ksp(CuS) = 1×10
+                       -20                                              -35
+
+
+Solubility of NO in water (298 K): 2.53×10
+                                                                   -2              -3
+                                                                         mol dm
+                                                                              -3
+Solubility of H2S in water (298 K): 0.1 mol dm
+                 -1             -1                                       -1
+R = 8.314 J K mol                         F = 96 487 C mol
+_______________
+
+
+SOLUTION
+1.1 Solubility condition: [Tl ] [S ] ≤ 1×10
+                                              + 2        2-             -20
+
+         +            +                             -3
+      [Tl ] = c(Tl ) = 0.2 mol dm
+                                               H+  H+  
+                                                               2
+
+      c(S ) = [S ] + [HS ] + [H2S] = [S ]  1 +        +          = 0.1 mol dm-3
+            2-        2-              -                       2-
+                                                 K2     K1 K 2 
+                                                                
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2               472
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

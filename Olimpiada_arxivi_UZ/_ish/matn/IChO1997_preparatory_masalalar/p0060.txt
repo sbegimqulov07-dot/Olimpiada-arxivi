@@ -1,0 +1,49 @@
+                        29th International Chemistry Olympiad Preparatory Problems
+
+            The number of Au atoms (the surface atom concentration) within 1. 000 cm2 of the
+            Au(100) surface equals:
+                        n        2
+            σAu (100 ) = u =              = 1.203 × 1015 cm−2
+                        Au 1. 662 × 10−15
+
+
+     ii)    Determination of the number of Cu atoms in the epitaxial layer.
+
+
+            In the case of the epitaxial deposition (growth), the Au(100) substrate acts as a template
+            and the Cu layer has the same structure as the substrate. Thus the number of Cu atoms
+            within one monolayer equals 1. 203 × 1015 and the number of Cu atoms within the Cu
+            epitaxial deposit (layer) equals:
+
+            NCu = 100 × 1.203 × 1015 = 1. 203 × 1017
+
+
+            The number of moles of Cu within the epitaxial layer equals:
+
+                  NCu   1.203 × 1017
+            nCu =     =                 = 1. 999 × 10−7 mol
+                  N A 6. 02214 × 10  23
+
+
+
+
+     iii)   Determination of the number of moles of CuSO4 in the electrolyte after deposition of the
+            epitaxial layer.
+
+            The number of moles of CuSO4 in the electrolyte after the deposition equals the initial
+            number of moles of CuSO4 minus the number of moles of Cu deposited on the Au(100)
+            substrate.
+
+            nCu = 1.000 × 10−4 × 10.000 × 10−3 − 1.999 × 10−7 = 8.001 × 10−7 mol
+
+     iv)    Determination of the concentration of CuSO4 in the electrolyte after deposition of the Cu
+            epitaxial layer
+
+                         8. 001 × 10−7
+            cCuSO 4 =                  = 0. 0800 mM
+                        10. 000 × 10−3
+
+
+
+
+38                                                                      July 1997, Montréal Canada

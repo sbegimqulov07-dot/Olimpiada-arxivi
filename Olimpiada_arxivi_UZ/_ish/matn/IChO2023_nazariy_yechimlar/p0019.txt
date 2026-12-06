@@ -1,0 +1,72 @@
+                                                                                    S2-5
+Theory - SOLUTIONS
+
+
+                                                                                             English (Official)
+
+
+                                                                                                             −1
+cess). A product analysis, carried out after the electrolysis, revealed mass concentrations of 41.3 mg L
+               −1
+and 7.4 mg L for ethanol and n-propanol, respectively. Both alcohols are liquid reaction products and
+accumulate in the electrolyte in the course of the electrolysis reaction. We assume that gaseous hydro-
+gen (H2 ) is formed as the only by-product of the process.
+
+    2.6     Calculate the current densities required for the formation of (a) ethanol                8pt
+                                          −1                                              −1
+            (𝑀 𝑊 ethanol = 46.08 g mol ) and (b) n-propanol (𝑀 𝑊 𝑛-propanol = 60.10 g mol )
+            assuming that the current densities do not change with electrolysis time.
+            𝑄𝐴𝑟𝑒𝑎 = 0.03 A ⋅ cm−2 ⋅ 3600𝑠 = 108 C ⋅ 𝑐𝑚−2 ; assuming a geometric surface area
+            of 1 cm−2 (see X.4)→ 𝑄𝑡𝑜𝑡 = 108 C 1pt
+                                     −1               −1                               −1
+            c(EtOH) = 41.3 mg⋅L =41.3 𝜇g⋅mL                  →   m(EtOH) = 41.3 𝜇g⋅mL        ⋅
+            35 mL = 1445.5 𝜇g = 1.446 mg 1pt
+            n(EtOH) = 46 1.4455𝑚𝑔
+                            g mol
+                                  −1 = 3.14 ⋅ 10
+                                                 −5
+                                                    mol; 1pt
+                                                           −1
+            Q(EtOH) = 3.14 ⋅ 10−5 mol ⋅ 12 ⋅ 96485 C mol 36.355 C, 1pt
+            FE(EtOH) = 36.355  C
+                          108 C ⋅ 100% = 33.6%;1pt
+            j(EtOH) = 0.336 · (-30 mA cm-2 ) = -10.09 mA cm-2 1pt
+
+            FE(EtOH) = 36.355  C
+                         108 C ⋅ 100% = 33.6%
+                                   −1            −1            −1
+            c(PrOH) = 7.4 mg⋅L =7.4 𝜇g⋅mL → m(EtOH) = 7.4 𝜇g⋅mL ⋅ 35 mL = 2.59 ⋅
+            10−4 g
+                              −4
+            n(PrOH) = 2.59⋅10
+                       60 g mol
+                                  g
+                                −1 = 4.3 ⋅ 10
+                                              −6
+                                                 mol; 1pt
+                                                          −1
+            Q(PrOH) = 4.3 ⋅ 10−6 mol ⋅ 18 ⋅ 96485 C mol = 7.468 C,
+                          108 C ⋅ 100% = 6.9% 1pt
+            FE(PrOH) = 7.468   C
+
+            j(PrOH) = 0.069 · (-30 mA·cm-2 ) = -2.07 mA·cm-2 1pt
+            (note the current densities are normalized to geometric surface area of 1 cm2 ).
+
+
+    2.7     Calculate the volume of the formed hydrogen on the 1 cm2 catalyst area at                4pt
+            298.15 K and 1 bar, assuming ideal behavior of the formed hydrogen, and its
+            complete release into the gas phase.
+            If you did not get a result in Task 2.6, continue with 𝐹 𝐸(𝐸𝑡𝑂𝐻) = 45.1% and
+            𝐹 𝐸(𝑃 𝑟𝑂𝐻) = 4.8%.
+            FE(H2 ) = 100% - (33.6% + 6.9%) = 59.5% 1pt
+                       1             1                     1
+            𝑛(𝐻2 ) = 𝑧⋅𝐹 ⋅ 𝑄𝐻2 = 𝑧⋅𝐹     ⋅ 𝑄𝑡𝑜𝑡 ⋅ 0.595 = 𝑧⋅𝐹 ⋅ 𝑡 ⋅ 0.595
+            (note I refers to the current passing through the geometric surface area of 1
+            cm2 ) 1pt
+            𝑛(𝐻2 ) = (0.03𝐴 ⋅ 3600𝑠 ⋅ 0.595 ⋅ 𝑚𝑜𝑙)/(2 ⋅ 96485𝐴 ⋅ 𝑠) = 3.33 ⋅ 10−4 𝑚𝑜𝑙
+            Ideal behavior of the hydrogen gas: 𝑝 ⋅ 𝑉 = 𝑛 ⋅ 𝑅 ⋅ 𝑇 ; 𝑉 = (𝑛 ⋅ 𝑅 ⋅ 𝑇 )/𝑝
+                         −4
+                                    𝑘𝑔⋅𝑚2 ⋅298.15 𝐾⋅𝑚⋅𝑠2
+            𝑉𝐻2 = 3.33⋅10 𝑚𝑜𝑙⋅0.314
+                             105 𝑘𝑔⋅𝑠2 ⋅𝑚𝑜𝑙⋅𝐾            = 8.25 ⋅ 10−6 𝑚3 = 8.25 𝑐𝑚3 = 8.25 𝑚𝑙 2pt
+            If you used FE(H2 ) = 50.1%: n(H2 ) = 2.80 · 10–4 mol and VH2 = 7.00 ml

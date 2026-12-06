@@ -1,0 +1,40 @@
+Name:                                                                          Code:
+ Since ∆G° = -nFE°
+
+ 2(- .37× 05) = -4×96485×E°cell                E°cell = +1.23 V
+
+     . 3 V = E°cathode - (-0.83)               E°cathode = + 0.40 V                      (3 pt)
+
+
+
+
+e.     Calculate the volume of air at 25 C and 1.0 atm needed to generate a constant current of 2.5
+       A for 3.0 h in this fuel cell. Assume that air contains 20% by volume O2(g).
+
+ ( .5 A)×(3.0 h)×(3600 s·h-1) = 27000 C
+
+ n(O2) = ( 7000 C)×(                      ) = 0.070 mol
+                                  ×
+                              ×          · ·   ·      ×
+ V(O2) =                                                          = 1.7 L Vair = 8.6 L   (4 pt)
+
+
+
+
+f.     The efficiency of a fuel cell is given by the ratio of the work produced to the heat dissipated by
+       the cell reaction. Thus, the maximum efficiency for a fuel cell is given by:
+
+       fuel cell =
+
+       Calculate the maximum efficiency for the fuel cell using the data given below at 25 C and
+       standard pressure.
+
+                      S (Jmol-1K-1)
+       H2(g)          130.7
+       O2(g)          205.2
+       H2O(l)         70.0
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                              15

@@ -1,0 +1,40 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 29. Archaea-ology
+1. The formulae for sequences A and B can be represented as follows: (X1)4(X2)2(X3)4(X4)2(X5)2
+and (X1)4(X4)2(X5)2(X6)2(X7)2(X8)2. It is clear that each monomer is present in the biopolymer
+fragments an even number of times (any index can be represented as 2n), so the contribution of
+each to the total molecular mass is also an even number. Moreover, the difference between two
+even numbers is always an even number.
+
+2. To construct the secondary structure of polymers, it is first necessary to correctly
+schematically depict the I-shaped structure:
+
+
+
+                                          A                   B
+
+
+
+
+The figure shows that the four terminal atoms for each structure are represented by the same
+monomer (red, X1); matches in other colours in A and B are random.
+
+Each I-shaped sequence can be divided into two oppositely oriented T-fragments (as shown
+above inside the frames). Then, it is necessary to replicate the I-shaped fragments to construct a
+two-dimensional network. The only feasible way is to match (partially superimpose) the upper
+and lower crossbars of the “letters I” with the corresponding crossbars of the neighboring ones.
+Only alteration of X1 and X6 in the polymer backbone can provide the ratio of the monomers in
+B close to equimolar. So, the biopolymers A and B are the networks built of chains of red (X1)
+and black (X2, X6) monomers linked by palindromic bridges, according to the following
+diagram:
+
+
+
+
+In other words, to form a uniform two-dimensional network, adjacent I-shaped fragments must
+face opposite directions.
+
+
+                                               106

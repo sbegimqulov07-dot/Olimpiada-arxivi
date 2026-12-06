@@ -1,0 +1,55 @@
+                                   surfactant                d                   r
+                                C12H25N(CH3)3Cl           3.80 nm             1.50 nm
+                                C14H25N(CH3)3Cl           4.20 nm             1.80 nm
+                                C16H25N(CH3)3Cl           4.70 nm             2.10 nm
+                                C18H25N(CH3)3Cl           5.00 nm             2.30 nm
+
+34.3 Increasing tail length leads to a) an increase in diameter and b) an increase in pore
+     distance (the same total volume of surfactants but more surfactant molecules per pore,
+     i.e. fewer pores and larger pore distances).
+
+34.4 a) In equilibrium the rate of adsorption (kads(n*-nads)p) is equal to the rate of desorption
+     (kdes nads):
+                              kdes nads = (kads(n*-nads)p)
+       where n* = maximum adsorbable amount (in molL-1)
+       and   nads = adsorbed amount (in molL-1)
+                nads    k                  Vads     k                                                k ads
+                       = ads p  or                 = ads p                        and with                 =K
+             n * −nads  k des            V * −Vads  k des                                            k des
+                      p           1   p
+                            =       +
+                     Vads        KV   V*
+
+
+      b) Linear regression of pVads-1 versus p yields the slope (V*)-1.
+            n * ⋅A(N 2 )Na                     V * p0
+      Asp =                 and       Asp =              A(N2)·Na with                       m(SiO2) = 1 g
+              m(SiO2 )                      RTm(SiO2 )
+
+
+      surfactant                         V* (cm3)-1               Asp (m2g-1)-1                 r (nm) -1
+   C12H25N(CH3)3Cl                         49.0                      747.1                         1.6
+   C14H29N(CH3)3Cl                         67.5                     1029.1                         1.8
+   C16H33N(CH3)3Cl                         77.3                     1178.6                         2.0
+   C18H37N(CH3)3Cl                         86.5                     1318.8                         2.3
+
+                   ρ(surfac.) ⋅ V ( pore)                        V ( pore)          w
+      c) w =                                     ➜                         =                                 (I)
+               m(SiO2 ) + ρ(surfac.) ⋅ V ( pore)                 m(SiO2 )    ρ(surfac.) ⋅ (1 − w )
+                2πrl                                                         2πrl
+       Asp =                                            ➜        m(SiO2) =                                   (II)
+               m(SiO2 )                                                      Asp
+        V ( pore)    πr 2 l                                      V ( pore)   Asp r
+                  =                             and with (II)              =                                 (III)
+        m(SiO2 )    m(SiO2 )                                     m(SiO2 )     2
+                                               2w
+       (I) - (III)              r=                               , values see table above.
+                                     ρ(surfac.) ⋅ (1 − w ) ⋅ Asp
+
+
+      (Note: X-ray scattering is still necessary to detect the hexagonal structure.)
+
+
+
+
+                                                                                                                101

@@ -1,0 +1,37 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 29. Archaea-ology
+
+Structural differences between biopolymers form one of fundamental criteria by which life forms
+are classified into separate domains. Biopolymers A (found in some archaea) and B (found in
+bacteria) have molecular weights over 100 kDa. The biopolymer fragments important for
+formation of spatial structures are shown below as I-shaped sequences of monomers (X1–X8)
+linked by covalent bonds.
+
+
+
+
+Each of the above fragments can be separated from the respective polymers (A or B) by cleaving
+four bonds.
+1.   The molecular masses of all Xi were rounded to the nearest integer. Determine whether the
+     difference between the molecular masses of the fragment from A and the fragment from B is
+     an even or odd number or can be any of these.
+The ratio of all monomers forming the biopolymer B is close to equimolar.
+2.   Propose the regular two-dimensional structures of biopolymers A and B. Note that A and B
+     contain no monomers other than those shown in the figure.
+Hint: It may be useful to redraw the I-shaped fragments with X1–X8 depicted as dots of different
+colours.
+A set of 6 molecular formulae is needed to be able to describe any Xi of X1–X8. Note: the X1–X8
+monomers might be both D- and L-compounds.
+3.   Based only on the information given above, choose the theoretically correct statements from
+     the given hereunder:
+     a) X1–X8 can belong to different classes of biomolecules;
+     b) Some of X1–X8 are isomers;
+     c) Some of X1–X8 contain phosphorus;
+     d) Some of X1–X8 are interclass isomers;
+     e) 50% of X1–X8 are homologs.
+
+
+
+                                              101

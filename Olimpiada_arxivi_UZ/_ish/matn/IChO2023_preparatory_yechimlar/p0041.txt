@@ -1,0 +1,46 @@
+14.3
+Deriving the expressions for vmax:
+    a) If [A] is kept constant (cA,0):
+                                         k3[ E ]0                     k3[ E ]0
+                        v=                                   =
+                             K1 (k−2 + k3 ) k−2 + k3
+                                             +            + 1 k−2 + k3  K1 + 1 + 1
+                              k2 cA,0 [ B]        k2 [ B]      k2 [ B]  cA,0 
+                                         vmax = v([ B] → ) = k3[ E ]0
+
+    b) If [B] is kept constant (cB,0):
+                                                       k3[ E ]0
+                                      v=
+                                           K1 (k−2 + k3 ) k−2 + k3
+                                                           +            +1
+                                            k2 [ A]cB ,0       k2 cB ,0
+                                                                k3[ E ]0
+                                    vmax = v([ A] → ) =
+                                                              k−2 + k3
+                                                                        +1
+                                                               k2 cB ,0
+
+14.4
+Classical Michaelis–Menten equation for a substrate S:
+                                                vmax [ S ]   v
+                                          v=               = max
+                                               K M + [S ] K M + 1
+                                                            [S ]
+    a) Michaelis constant KM if [A] is kept constant (c0):
+                                  k3[ E ]0                       vmax                v
+                     v=                              =                            = max
+                          k−2 + k3  K1               k−2 + k3  K1              K
+                                                                         + 1 + 1 [ B] + 1
+                                                                                      M
+                                         + 1 + 1            
+                           k2 [ B]  c A,0             k2 [ B]  c A,0 
+
+                                                   k +k  K            
+                                           K M = −2 3  1 + 1
+                                                      k2  cA,0 
+
+                                         k +k     
+    b) From 3b follows: k3 [ E ]0 = vmax  −2 3 + 1
+                                          kc      
+                                          2 B ,0  
+Michaelis constant KM if [B] is kept constant (c0):

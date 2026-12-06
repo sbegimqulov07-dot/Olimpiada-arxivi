@@ -1,0 +1,102 @@
+                       (b) If we know that in the complete absense of any impurities, ice clouds are formed at a
+
+                       height      of   12900        metres,      calculate              what        temperature   is   necessary     to    force    the
+
+                       crystallisation of water (i.e. supercooling temperature).
+
+
+
+                       The role of INP compounds is to create nucleation centres to allow supercooled water to
+
+                       start to crystallise and thus precipitate as rain. The most common INP compound is
+
+                       silver iodide, as it has a structure similar to ice and can nucleate ice at temperatures up
+
+                       to   −6 ° C.
+
+
+                                                                Process                                                       Energy (kJ/mol)
+
+
+
+
+                        Sublimation enthalpy of silver (                   Δ
+                                                                           sub
+                                                                                     0
+                                                                                 H (Ag))                                +285
+
+
+
+
+                        Sublimation enthalpy of iodine (                   Δ   sub
+                                                                                      0
+                                                                                    H (I2 ))                            +57
+
+
+
+
+                        Bond dissociation enthalpy of iodine (                        Δ          0
+                                                                                             H (I2 ))
+                                                                                          diss
+                                                                                                                        +150
+
+
+
+
+                        Ionisation enthalpy of silver (                Δ
+                                                                       Ion
+                                                                                0
+                                                                               H (Ag))                                  +731
+
+
+
+
+                        Electron a       nity of iodine (       Δ  a
+                                                                           0
+                                                                       H (I))                                           -295
+
+
+
+
+                        Formation enthalpy (           Δ H (AgI))
+                                                        f
+                                                            0
+                                                                                                                        -62
+
+
+
+
+                       The lattice energy of the INP compound a                                  ects the availability of nucleation sites at the
+
+                       molecular        level.   A    stable      lattice       can       provide      energetically    favourable    sites    for   the
+
+                       alignment of water molecules, promoting the nucleation process. Also, compounds with
+
+                       high lattice energy have more de                             ned     and      stable surfaces, which can facilitate the
+
+                       organised deposition of water molecules necessary for ice formation.
+
+
+
+                       (c) Using a Born-Haber cycle, calculate the lattice energy formation of silver iodide (
+
+                       Δf   H   lattice (AgI)) using the data given above.
+
+
+                       We can evaluate the temperature of supercooling by employing concepts from classical
+
+                       nucleation       theory       and    the     Gibbs       free       energy      change. The      critical   molar   Gibbs     free
+
+                       energy change for nucleation (                      Δ   Gc    ) in the presence of a nucleating particle can be
+
+                       expressed as:
+
+
+
+
+                     57th IChO 2025, UAE                                                                                                   Page 93 of 119
+ffi
+      ff
+                     Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+                ff
+           fi

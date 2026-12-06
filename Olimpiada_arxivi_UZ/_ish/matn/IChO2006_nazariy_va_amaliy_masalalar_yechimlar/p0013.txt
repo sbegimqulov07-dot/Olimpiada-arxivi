@@ -1,0 +1,48 @@
+6. Electrochemistry                                                              (5 pts)
+
+    Water is a very stable molecule, abundant on earth and essential for life. As
+such, water was long thought to be a chemical element. However, soon after
+the invention of a voltaic cell in 1800, Nicholson and Carlyle decomposed water
+into hydrogen and oxygen by electrolysis.
+
+
+   6-1. Water can be thought of as hydrogen oxidized by oxygen. Thus,
+        hydrogen can be recovered by reduction of water, using an aqueous
+        solution of sodium sulfate, at a platinum electrode connected to the
+        negative terminal of a battery. The solution near the electrode becomes
+        basic. Write a balanced half-reaction for the reduction of water.
+
+
+   6-2. Water can also be thought of as oxygen reduced by hydrogen. Thus,
+        oxygen can be recovered by oxidation of water at the Pt electrode
+        connected to the positive terminal. Write a balanced half-reaction for
+        the oxidation of water.
+
+
+   6-3. When copper is used at both electrodes, gas is generated only at one
+        electrode during the initial stage of electrolysis. Write the half-reaction
+        at the electrode that does not generate gas.
+
+
+Another species in solution that can be reduced is sodium ion. The reduction of
+sodium ion to metallic sodium does not occur in aqueous solution, because
+water is reduced first. However, as Humphrey Davy discovered in 1807, sodium
+can be made by electrolysis of fused sodium chloride.
+
+
+   6-4. Based on these observations, connect the half-reactions with the
+        standard reduction potential (in volts).
+
+       Reduction of copper ion (Cu2+)         · -------------------- ·   +0.340
+
+       Reduction of oxygen                    ·                     ·    -2.710
+
+       Reduction of water                     ·                     ·    -0.830
+
+       Reduction of sodium ion (Na+)          ·                     ·    0.000
+
+       Reduction of hydrogen ion              ·                     ·    +1.230
+
+
+
+                                                                                           9

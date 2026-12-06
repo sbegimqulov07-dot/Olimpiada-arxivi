@@ -1,0 +1,46 @@
+                                     Solution to the Tasks
+
+
+Task 1. Dimerization of Acetic Acid
+
+1.1) The reaction can be represented as 2CH3COOH ⇌ (CH3COOH)2.
+If we begin with, say, 100.0 mol CH3COOH and 92.0% dimerizes, then 8.0 mol will be present
+at equilibrium. The 92.0 mol that react give rise to 46.0 mol dimers. The total number of moles
+present is therefore 54.0. Hence using the data at 298 K, the equilibrium constant, Kp, is given by
+        P(CH COOH )           X (CH COOH ) Ptot
+              3         2            3          2         ( 46 .0 / 54 .0)(0.200 )
+Kp                                                                               194
+                         2                          2                           2
+        ( PCH COOH )          ( X CH COOH Ptot )         [(8.0 / 54 .0)(0.200 ]
+              3                      3
+From equation G = -RT ln Kp,
+                  o
+
+At 298 K,      Go = -RT ln Kp
+                    = -(8.314 J K-1mol-1)(298 K) ln (194)
+                    = -13.0 kJ mol-1
+At 318 K,      Go = -RT ln Kp
+                    = -(8.314 J K-1mol-1)(318 K) ln (37.3)
+                    = -9.57 kJ mol-1
+Applying the equation Go = Ho-TSo:
+The method for the calculation is to write the two equations
+               Go(298 K)= -13.0 kJ mol-1 = Ho- (298) So
+               Go(318 K)= -9.57 kJ mol-1 = Ho- (318) So
+and solve the equations simultaneously.
+Then Ho = -64.1 kJ mol-1 and So = -170 J K-1 mol-1.
+
+
+1.2) Applying the Le Chatelier’s principle, an increase of pressure should
+        favor the dimerization.
+       ⃝ not favor the dimerization.
+
+
+
+1.3) The extent of dimerization
+        decreases with increasing the temperature.
+       ⃝ increases with increasing the temperature.
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                   4

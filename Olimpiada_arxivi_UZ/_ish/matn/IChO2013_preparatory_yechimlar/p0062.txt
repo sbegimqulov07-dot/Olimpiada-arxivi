@@ -1,0 +1,48 @@
+                                                                                                                                                                  62
+
+
+
+ Conductivity, mS/cm
+
+
+
+
+                                                                             A           B                   C
+
+
+
+
+                                                                                                                              Titration of NH4NO3 (A), of NH4NO3 in
+                                                                                                                              the presence of an excess of NH3 (B),
+                                                                                                                              and of HNO3 followed by that of
+                       0                         1           2           3           4           5       6       7       8    NH4NO3 (C).
+                                                                 Volume of NaOH added, mL
+
+
+
+
+                                                                 E
+                       Conductivity, mS/cm
+
+
+
+
+                                                         D
+
+
+                                                     C
+                                                                                                                              Titration of solutions of HNO3 and
+                                                                                                                              NH4NO3 diluted with deionized water
+                                                                                                                              (C), distilled water (D), and deionized
+                                             0           1           2           3           4       5       6       7        water containing NaCl (E).
+                                                                 Volume of NaOH added, mL
+
+
+
+The difference between cases C, D, and E is due to various levels of conductivity caused by the
+salts that are not titrated with NaOH.
+
+4.                                           Calculations can be done in the same way as for a regular acid-base titration, using titrant
+volumes in inflection points VNaOH(1), VNaOH(2):
+                                                             cH+Vsample = cNaOHVNaOH(1),                         cNH4+Vsample = cNaOH·(VNaOH(2)– VNaOH(1))
+Examples.

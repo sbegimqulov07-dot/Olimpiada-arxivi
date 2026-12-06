@@ -1,0 +1,39 @@
+                                       Preparatory Problems IChO 2012
+               I       Ala-Ala-Pro-Phe-p-nitroanilide
+               II      Ala-Ala-Pro-Ala-p-nitroanilide
+               III     Ala-Ala-Pro-Glu-p-nitroanilide
+               IV      Ala-Ala-Pro-Tyr-p-nitroanilide
+a) Which peptide would be hydrolyzed most rapidly (highest kcat/Km) by the Gly166Ile mutant
+  enzyme?
+
+
+      In a second experiment, residues in subsites S1, S2, and S4, were changed to aspartate,
+either individually or in combinations. The mutants that were made are:
+       Mutant 1:       Gly166 to Asp
+       Mutant 2:       Gly166 to Asp and Asn62 to Asp
+       Mutant 3:       Gly166 to Asp, Asn62 to Asp, and Tyr104 to Asp
+       The catalytic activity of the mutant enzymes was tested with the following peptide-p-
+nitroanilide substrates:
+               I       Ala-Ala-Pro-Phe-p-nitroanilide
+               V       Ala-Ala-Lys-Phe-p-nitroanilide
+               VI      Arg-Ala-Lys-Arg-p-nitroanilide
+               VII     Arg-Gly-Lys-Glu-p-nitroanilide
+               VIII    Ala-Ala-Pro-Arg-p-nitroanilide
+               IX      Ala-Gly-Glu-Arg-p-nitroanilide
+               X       Phe-Gly-Lys-Arg-p-nitroanilide
+               XI      Leu-Gly-Phe-Arg-p-nitroanilide
+               XII     Ala-Ala-Lys-Arg-p-nitroanilide
+               XIII    Arg-Gly-Ala-Arg-p-nitroanilide
+               XIV     Arg-Gly-Lys-Phe-p-nitroanilide
+b) Which substrate would be hydrolyzed most rapidly by each mutant enzyme?
+
+
+Problem 22. Electro-spray Ionization Mass-spectrometry of Peptides
+
+
+The pioneering work of John Fenn (2002 Nobel Prize) on the use of electrospray ionization (ESI)
+for mass spectrometry opened new possibilities for analyzing biologically important non-volatile
+molecules. ESI has since been used in numerous biological applications, resulting in emergence
+of proteomics that aims at large-scale characterization of proteins in organisms.
+
+                                                36

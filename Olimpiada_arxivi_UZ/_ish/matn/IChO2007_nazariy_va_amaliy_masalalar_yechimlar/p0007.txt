@@ -1,0 +1,51 @@
+2.2.1 At what minimum mole fraction of water (%) in the gas mixture the unwanted
+spontaneous oxidation of the catalyst becomes possible so that solid bulk CoO may appear in the
+system? Assume that cobalt catalyst is in the form of
+       (a) a bulk phase
+       (b) spherical nanoparticles with ra = 1 nm (Fig. 1).
+
+2.2.2 What would you suggest to protect Co nanoparticles from the spontaneous oxidation with
+the formation of bulk CoO at a constant ratio p(H2O) / p(H2 ) and a constant temperature:
+       (a) to increase ra;
+       (b) to decrease ra;
+       (c) change of ra has no effect.
+
+Assume now that solid cobalt oxide forms a spherical layer around a nanoparticle of cobalt. In
+this case the nanoparticle contains both a reactant (Co) and a product (CoO) (fig. 2).
+In the following problems denote surface tensions as CoO-gas, CoO-Co, radii as ra, rb, molar
+volumes as V(Co); V(CoO).
+
+
+2.3.1 Write down the expression for the standard molar Gibbs function of CoO.
+
+2.3.2 Write down the expression for the standard molar Gibbs function of Co.
+
+Hint. If two spherical interfaces surround a nanoparticle, the excess pressure at its centre is given
+by the expression
+                                                                      
+                                Pin  Pex = P = P1  P2 = 2 1  2 2
+                                                                r1     r2
+ri, i are radius and surface tension at the spherical interface i, respectively.
+
+2.3.3 Express the standard Gibbs energy of the reaction (1)  r G 0 (1, ra , rb ) in terms of CoO-gas,
+CoO-Co, ra, rb, V(Co); V(CoO) and  r G 0 (1) .
+
+2.3.4 When spontaneous oxidation of Co begins the radii of two layers in the nanoparticle (Fig.
+2) are almost equal, ra = rb = r0, and  r G 0 (1, ra , rb ) =  r G 0 (1, r0 ) . Assume that CoO-gas = 2CoO-Co
+. Which plot in the Answer Sheet describes correctly the dependence of  r G 0 (1, r0 ) on r0 ?
+
+2.3.5 What would you choose to protect Co nanoparticles from the spontaneous formation of
+the external layer of CoO at a constant ratio p(H2O) / p(H2 ) and a constant temperature:
+    a) increase r0
+    b) decrease r0
+    c) change of r0 has no effect.
+
+    Reference data:
+       Substance                ρ, g/cm3
+                                                   Δf G500 , kJ/mol
+          Co (s)                  8.90
+         CoO (s)                  5.68                  –198.4
+        H2O (gas)                                       –219.1
+
+
+                                                                                     Official English version

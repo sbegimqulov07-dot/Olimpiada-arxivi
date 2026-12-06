@@ -1,0 +1,52 @@
+Problem 22: Buffer solutions
+Buffer solutions are solutions which resist to changes in pH. Usually, buffer solutions
+consist of a weak acid and its conjugate base (for example CH3COOH/CH3COO−) or
+a weak base and its conjugate acid (for example NH3/NH4+). A buffer solution is
+formed by partial neutralization of a weak acid with a strong base or of a weak base
+with a strong acid. Alternatively, buffer solutions can be prepared by mixing the
+precalculated concentrations of each of the constituents.
+The pH of a buffer solution, which is composed of a weak acid HA and its conjugate
+base A− is calculated by the Henderson-Hasselbalch equation:
+                  [A − ]
+ pH = pK + log
+          a       [HA]
+where Ka is the acid dissociation constant of the weak acid HA and [HA] and [A−] are
+the concentrations of HA and A− in the buffer solution, respectively.
+Questions
+1. Calculate the pH of a buffer solution, which contains 0.200 M formic acid (Ka =
+2.1×10−4) and 0.150 M sodium formate.
+2. Calculate the change in pH of the buffer solution in Question 1 when 0.01000 M of
+sodium hydroxide is added to the solution.
+3. Calculate the volume of 0.200 M of sodium hydroxide which must be added to
+100.0 cm3 of 0.150 M of acetic acid (CH3COOH, Ka = 1.8×10-5) in order to prepare a
+buffer solution with pH = 5.00.
+4. The pH of a buffer solution containing 0.0100 M benzoic acid (C6H5COOH, Ka =
+6.6×10−5) and 0.0100 M sodium benzoate is: a. 5.00, b. 4.18, c. 9.82, d. 9.00
+In the problems below equal volumes of the following solutions A and B are mixed:
+5. A: 0.100 M CH3COOH (Ka = 1.8×10−5), B: 0.0500 M NaOH
+(i) The final solution: a. contains a weak acid, b. contains a strong base, c. is a buffer
+solution, d. none of the above
+(ii) The pH of the final solution is: a. 3.02, b. 4.74, c. 3.17, d. 7.00
+6 A: 0.100 M CH3COOH (Ka = 1.8×10−5), B: 0.150 M NaOH
+(i) The final solution: a. contains a weak acid, b. contains a strong base, c. is a buffer
+solution, d. none of the above
+(ii) The pH of the final solution is: a. 12.00, b. 12.70, c. 13.18, d. 12.40
+7. A: 0.150 M CH3COOH, B: 0.100 M NaOH
+(i) The final solution: a. contains a weak acid, b. contains a strong base, c. is a buffer
+solution, d. none of the above
+(ii) The pH of the final solution is: a. 3.17, b. 7.00, c. 5.05, d. 13.00
+8. A: 0.100 M CH3COOH, B: 0.100 M NaOH
+(i) The final solution: a. contains a weak acid, b. contains a strong base, c. is a buffer
+solution, d. none of the above
+(ii) The pH of the final solution is:
+a. 7.00, b. 13.00, c. 8.72, d. 3.02
+Problem 23: Titration of weak acids
+Weak acids are titrated with solutions of strong bases of known concentration
+(standard solutions). The solution of weak acid (analyte) is transferred into a 250-cm3
+conical flask and the solution of strong base (titrant) is delivered from a burette. The
+equivalence point of the titration is reached when the amount of added titrant is
+
+
+
+
+                                           14

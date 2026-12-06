@@ -1,0 +1,43 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 2. Avicenna
+   1. Addition of BaCl2 to Solution 1 leads to the formation of the white precipitate BaSO4,
+meaning that the mineral should contain a sulfur atom(s), and probably an oxygen atom(s). The
+formation of deep-blue Solution 2 when ammonia solution is added to Solution 1, is the
+qualitative reaction for copper (Cu2+) ions, while the brown precipitate indicates the formation of
+iron hydroxide under basic conditions (Fe(OH)3). There are no more qualitative reactions for any
+other ions, so the possible elemental composition would be:
+Fe-Cu-S; Fe-Cu-S-O.
+Both combinations are considered correct.
+   2. Brown gas A, after dissolution of the mineral in concentrated nitric acid, is NO2:
+                                                 1.65
+                                     𝑛(NO2 ) =        = 0.0737 mol
+                                                 22.4
+White precipitate B when Solution 1 reacts with BaCl2, as mentioned above is BaSO4.
+                                               0.929
+                                 𝑛(BaSO4 ) =         = 3.99 ∗ 10−3 mol
+                                                233
+As Solution 1 was divided into two parts:
+                            𝑛(BaSO4 ) = 3.99 ∗ 10−3 ∗ 2 = 7.98 ∗ 10−3 mol
+                                                 1.65
+                                     𝑛(NO2 ) =        = 0.0737 mol
+                                                 22.4
+We can make calculations for both combinations of the mineral:
+Combination Fe-Cu-S:
+                                  𝑚(S) = 7.98 ∗ 10−3 ∗ 32 = 0.255 g
+                                 𝑚(residual) = 1.0 − 0.255 = 0.745 g
+We don’t exactly know the oxidation states of all atoms in the mineral, so let’s consider them as
+0.
+Then,
+                    𝑛(NO2 )metals = 0.0737 − 7.98 ∗ 10−3 ∗ 6 = 2.58 ∗ 10−2 mol
+Then, average equivalent mass of the metals:
+                                          0.745
+                                                   = 28.9 g/mol
+                                       2.58 ∗ 10−2
+As we know that one of the metals is copper, the equivalent mass of the second atom should be
+lower than 28.9 g/mol and it should form a brown precipitate when reacted with an excess of
+ammonia. The only option here is iron – Fe.
+
+
+                                                 6

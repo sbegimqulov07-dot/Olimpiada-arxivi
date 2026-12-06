@@ -1,0 +1,63 @@
+                                                                                          XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+  cinit / 10−6 mol dm−3                0.25           0.50                     1.00       2.0     4.0     8.0
+
+  Tm / K                              319.0          320.4                     321.8     323.3   324.7   326.2
+
+
+1.6   Calculate the standard enthalpy ΔH° and the standard entropy ΔS° of the association of DNA
+      single strands to form the palindromic double-stranded Drew–Dickerson dodecanucleotide (1).
+      Assume that ΔH° and ΔS° do not vary with temperature.
+
+       Calculation:
+       Start from the definition of ΔG° and its relation to the equilibrium constant:
+                                                  °                               °
+                                               ∆G = ∆H° – T∆S
+                                                      °
+                                                ∆G = – RT ln K
+       Combination of the expressions leads to
+                                                                  °
+                                           ∆H° – T∆S = – RT ln K
+       Division by T × ΔH° yields
+                                                          °
+                                              1 ∆S       R
+                                               –    = –     ln K
+                                              T ∆H°     ∆H°
+       so that, specifically for Tm
+                                                              °
+                                           1   ∆S      R
+                                             =    °
+                                                    –     ln Km
+                                          Tm   ∆H     ∆H°
+       where Km is the equilibrium constant at the melting temperature.
+       For the palindromic Drew–Dickerson dodecanucleotide, the concentrations of dsDNA and
+       ssDNA at the melting temperature may be expressed in terms of the initial duplex
+       concentration cinit
+                                               [dsDNA] = 0.5 cinit
+                                                 [ssDNA] = cinit
+       and the equilibrium constant at the melting temperature follows as
+                                                         c
+                                                      0.5 cinit                  1
+                                                                      0
+                                              Km =                     2
+                                                                           =    c
+                                                       c                       2 cinit
+                                                      ( cinit )                    0
+                                                          0
+
+       This may be cast into the equation above for the inverse melting temperature, yielding
+       a linearized concentration dependence (note the “plus” sign), which corresponds to the plot
+       in this task directly:
+
+                                         1   ∆S°    R         cinit
+                                           =   °
+                                                 +    °
+                                                        ln (2       )
+                                        Tm   ∆H    ∆H          c0
+       The slope R/ΔH° and the intercept ΔS°/ΔH° may be obtained
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                           10

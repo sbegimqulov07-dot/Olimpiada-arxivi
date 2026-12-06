@@ -1,0 +1,53 @@
+                                        RD
+                               THE 23        INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+
+      The equilibrium constant of this process can also be written in the form:
+                           2
+               [NO]
+      K=    - 2     8       3
+         [NO3 ] [H+] [S 2-]
+
+                                                                           K [NO3- ]2 [H+ ]8
+      From the above equilibrium follows that [S2- ] = 3
+                                                                               [NO]2
+
+      Since [NO3- ] = [H+ ] = 1
+
+                     K
+      [S2- ] = 3
+                   [NO]2
+                                        -        2-
+      cCuS= [S] + [H2S] + [HS ] + [S ]
+                               cCuS
+      [S2- ] =
+                      [H+ ] [H+ ]2      K
+                 1+        +       +3
+                       K 1 K1 K 2     [NO]2
+      However
+
+         [H+ ] [H+ ]2       K         1 × 10144
+      1+      +       ≪ 3
+                               2
+                                 = 3
+                                                2
+                                                  = 1.16 ×10 49
+          K1 K 1 K 2      [NO]       (0.0253)
+
+                    0.1
+      [S2− ] =              = 8.62 ×10 −51
+                 1.16 ×1049
+      [Cu ] [S ] = 0.1 × 8.62×10                     = 8.62×10         ≪ Ksp(CuS) (= 1×10-35)
+          2+       2-                          -51               -52
+
+
+      Conclusion: CuS dissolves in 1 M solution of HNO3.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                   474
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

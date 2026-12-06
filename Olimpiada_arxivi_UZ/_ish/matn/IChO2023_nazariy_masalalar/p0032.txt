@@ -1,0 +1,61 @@
+                                                                                Q7-1
+Theory
+
+
+                                                                                            English (Official)
+
+Enzyme Kinetics
+
+
+                                                  7% of total
+                        Question      7.1     7.2         7.3      7.4   7.5    Total
+                        Points        3       4           2        8     17     34
+                        Score
+
+
+
+The Michaelis–Menten (MM) mechanism was introduced in 1913 to describe the kinetics of enzyme catal-
+ysis. In this mechanism, enzyme E catalyzes the conversion of substrate S to the product P:
+
+
+                                                     𝑘1       𝑘3
+                                             E + S ⇄ ES → E + P
+                                                     𝑘2
+
+
+
+
+The initial rate for an enzymatic reaction following the MM mechanism is usually given as:
+
+
+
+                                                       𝑣max [S]0
+                                              𝑣0 =                                                         (1)
+                                                      [S]0 + 𝐾𝑀
+
+
+when the initial concentration of E is much lower than the initial concentration of S ([E]0 ≪ [S]0 ). The
+Michaelis constant is defined as 𝐾𝑀 = 𝑘2𝑘+𝑘3 . The initial rate can also be expressed as the product of the
+                                          1
+relative flow 𝑗 and [E]0 :
+
+
+
+                                                    𝑣0 = 𝑗[E]0                                             (2)
+
+
+Note: Questions 7.1 and 7.2 can have one, multiple, or no correct answer(s).
+
+    7.1      Choose the correct alternative form(s) of the initial rate (𝑣0 ) expressions (1) and   3pt
+             (2) on the answer sheet. [ES]max is the maximum concentration of the ES com-
+             plex.
+
+
+    7.2      Choose the pair(s) of axes (𝑦 vs. 𝑥) on the answer sheet that are expected to          4pt
+             give a linear plot.
+
+
+
+Many enzymes catalyze multi- rather than single-substrate transformations. However, if the concentra-
+tion of one of the substrates is much higher than that of the other substrate or it is kept constant, the MM
+kinetics is also valid. Here we will look at two independent enzymatic systems that follow the MM kinetics.

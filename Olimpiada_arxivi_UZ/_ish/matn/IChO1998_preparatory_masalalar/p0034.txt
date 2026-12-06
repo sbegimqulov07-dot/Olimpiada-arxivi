@@ -1,0 +1,42 @@
+30th International Chemistry Olympiad Preparatory Problems
+c).   The content of 4He within Earth's atmosphere is currently 5.240 ± 0.004 ppm by
+      volume. If it is assumed that the partial pressure of 4He within the C60 sample
+      reflects the helium partial pressure in the atmosphere in which the fullerene was
+      formed, and if it is also assumed that the terrestrial atmosphere's helium content
+      has remained essentially unchanged over 2 billion years, is the 4He-release data
+      for the sample consistent with a terrestrial origin of the fullerene cage?
+d).   The 3He/4He ratio in the Earth's atmosphere is 1.3 × 10-6:1; values for this
+      parameter in material from the Earth's crust are typically lower still. Is the
+      observed 3He/4He ratio in the fullerene sample consistent with a terrestrial origin?
+e).   Now for a change of pace. Consider a (purely hypothetical) fullerene with the
+      formula C5.0×109, consisting of a single-layer, spherical, carbon shell, and
+      internally pressurized with 120 kPa of helium. Assuming that the carbon-carbon
+      bond distance is 1.42 Å, and that the surface structure is entirely consistent with a
+      single graphitic sheet, calculate:
+      i).    the surface area, diameter, and interior volume of this giant fullerene,
+      ii).   the density of the helium-filled fullerene, and
+      iii). the density of air at STP (assume Mr(air) = 29.0 g mol-1).
+      iv)    Comment on the implications of ii) and iii) for the physical properties of the
+             fullerene.
+
+PROBLEM 18.
+      The uses of radioisotopes in nuclear medicine are twofold. Radiotherapy involves
+      targetting of sites of active cell division by radionuclides to induce cell death.
+      Nuclear imaging employs radioisotopes to reveal metabolic details of an organ.
+      One such technique involves determination of a patient's blood volume.
+a).   Three radiopharmaceutical compounds contain, respectively, the radioisotopes
+      71Zn (t                    67                           68
+              1/2 = 2.4 minutes), Ga (t1/2 = 78.25 hours), and Ge (t1/2 = 287 days),
+      each with activities of 7.0 × 107 Bq per mL. For each of these compounds
+      i).    calculate the activity per mL after 30 minutes have elapsed, and
+
+      ii).   calculate the activity per mL after 30 minutes and after dilution of 10 mL of
+             the radiopharmaceutical to 25 L.
+
+b).   Ignoring chemical effects, what advantages does 67Ga have over the other two
+      radioisotopes for determination of a patient's blood volume?
+
+
+
+
+20                                                        Melbourne, Australia, July 1998

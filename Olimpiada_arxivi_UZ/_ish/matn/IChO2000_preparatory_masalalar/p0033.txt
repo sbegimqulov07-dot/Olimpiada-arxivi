@@ -1,0 +1,39 @@
+                                 32nd International Chemistry Olympiad  Preparatory Problems
+
+
+Problem 18 DNA  the PCR Method
+
+
+
+
+     Kary B Mullis, 1944 -
+
+In 1993 the Nobel-prize was given to the American molecular biologist Kary B. Mullis
+for his invention of the polymerase chain reaction (PCR), which by using a heat stable
+DNA-polymerase enzyme is able to multiply the number of molecules of a given piece
+of DNA in a cyclic process. Under optimal conditions, the number of double-stranded
+DNA copies doubles in each cycle.
+DNA is composed of 2-deoxy-nucleotides carrying the bases Adenine (A), Guanine
+(G), Cytosine (C) and Thymine (T). The molar mass M of the 2-deoxy-nucleotide-5-
+triphosphates (dNTP) is given in the following table
+
+
+
+                                      dNTP             M /g mol1
+                                      dATP                487
+                                      dGTP                503
+                                      dCTP                463
+                                      dTTP                478
+
+
+
+You are given a piece of DNA of 1000 base pairs with a uniform distribution of bases.
+Using the PCR method you perform 30 cycles.
+a.    How many copies of your DNA do you obtain?
+b.    Imagine that the process is continued for another 30 cycles. How many copies do
+      you now obtain, and what is the mass of this DNA?
+Often, small pieces of single-stranded DNA with a specific sequence are used as so-
+called probes to find DNA with a complementary sequence to the probe. In order to
+
+
+Copenhagen, Denmark, July 2000                                                            19

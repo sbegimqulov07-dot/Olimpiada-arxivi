@@ -1,0 +1,68 @@
+              42nd International Chemistry Olympiad
+                     Tokyo, July 19-28, 2010
+
+
+
+      6 pts. 1 pt each for correct carbon. Deduct 1 pt for each carbon over 6. 0 pts for all
+      carbons circled.
+
+d)    In the 1990s, an alternative biosynthetic pathway of tetrodotoxin was proposed.
+      Condensation between 2-deoxy-3-oxo-D-pentose and guanidine provides
+      intermediate G with cyclic guanidine moiety (molecular formula C6H11N3O3).
+      Tetrodotoxin may be biologically synthesized from intermediate G and isopentenyl
+      diphosphate. Draw a structure of the postulated intermediate G showing the
+      stereochemistry.
+     HO
+                O                        NH2
+                          OH                              G ( C6H11N3O3)
+                                    HN     NH2
+          O
+                                                                                               tetrodotoxin (1)
+2-deoxy-3-oxo-D-pentose                                     O   O
+                                                         –O P O P O
+
+                                                            O–  O–
+     HO
+               OH                                         isopentenyl diphosphate
+                     CHO
+
+          O
+
+      G
+
+
+                 OH
+                          H
+      HO                  N    NH
+
+                              NH
+
+                          OH
+
+
+
+
+5 pts (enantiomer at C4, 3 pts, C4 stereochemistry is unclear, 3 pts).
+
+                                     OH
+          OH                   HO              N    NH         OH
+                H                                                    H
+HO              N     NH                                 HO          N       NH
+                                                   NH         HO
+      HO
+                     NH                                                  N
+                                               OH                                 acceptable
+Each zwitterionic structure (and protonated structure) like below is acceptable.
+          OH
+                H
+HO              N     NH2
+
+                     NH
+
+                O–
+Tautomers concerning guanidine moiety are all acceptable.
+
+
+
+
+Theoretical Problems                                                                             24/32

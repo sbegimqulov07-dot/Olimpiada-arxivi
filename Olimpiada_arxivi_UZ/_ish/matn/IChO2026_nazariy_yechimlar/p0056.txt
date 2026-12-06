@@ -1,0 +1,47 @@
+                                                                                     Q7-3
+Theory
+
+
+
+                                                                                                  English (Official)
+
+
+  7.2    Calculate the mass of CH4 (tons) required annually to produce 660, 000 tons of                    8.0 pt
+         ammonia, if the Navoiazot operates according to the Fig. 1.
+         SOLUTION:
+                         11
+         𝑛(NH3 ) = 6.6⋅10
+                      17
+                            = 3.88 ⋅ 1010 mol
+                                   10
+         𝑛(N2 , init.) = 3.88⋅10
+                           2⋅0.97
+                                        = 2 ⋅ 1010 mol
+
+         𝑛(H2 , init.) = 3 ⋅ 2 ⋅ 1010 = 6 ⋅ 1010 mol
+
+         𝑛(O2 ) = 2 ⋅ 1010 ⋅ 14 = 5 ⋅ 109 mol
+
+
+          1 ⋅ 1010        5 ⋅ 109           1 ⋅ 1010        2 ⋅ 1010
+           2CH4       +       O2        →    2CO        +     4H2
+
+            𝑥                           𝑥          3𝑥
+          CH4     +   H2 O →            CO + 3H2
+
+          𝑥 + 1 ⋅ 1010                                      𝑥 + 1 ⋅ 1010
+                CO        +    H2 O →         CO2       +       H2
+
+         6 ⋅ 1010 = 2 ⋅ 1010 + 3𝑥 + 𝑥 + 1 ⋅ 1010
+
+         𝑥 = 7.5 ⋅ 109
+
+         𝑚(CH4 ) = (7.5 ⋅ 109 + 1 ⋅ 1010 ) ⋅ 0.016 ⋅ 10−3 = 280, 000 tons
+
+
+         m(CH4 )−
+                − 280,000 tons
+
+         For 𝑛(NH3 ): 0.5 pt, for n 𝑛(N2 , 𝑖𝑛𝑖𝑡.): 0.5 pt, for 𝑛(H2 , 𝑖𝑛𝑖𝑡.): 0.5 pt, for 𝑛(O2 , 𝑖𝑛𝑖𝑡.):
+         0.5 pt, for correct equation to calculate 𝑛(CH4 ): 3 pt, for 𝑛(CH4 ) from equation:
+         1 pt, for 𝑚(CH4 ): 2 pt.

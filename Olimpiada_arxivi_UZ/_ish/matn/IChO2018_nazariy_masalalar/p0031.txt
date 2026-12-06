@@ -1,0 +1,40 @@
+                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+5.9   Calculate the percentage of SiIV ions in a sample of schorlomite that must be substituted with
+      FeIII, if we know that 5% of FeIII ions in octahedral position are substituted with TiIV.
+
+
+
+
+       p=              %
+
+
+The colour of the mineral is caused by two chromophores: [FeIIIO6]oct and [FeIIIO4]tet. The central ions
+of both chromophores have equal number of unpaired electrons.
+5.10 Draw the d-orbitals splitting diagrams for both chromophores and fill in the electrons.
+
+       [FeIIIO6]oct:                                    [FeIIIO4]tet:
+
+
+
+
+                                                                               4
+Tetrahedral field causes a smaller splitting than the octahedral field (∆tet = 9 ∆oct). Surprisingly for
+the FeIII ion, the energy of the first d–d transition (although very weak) for the octahedral
+chromophore is smaller (11 000 cm−1) than for the tetrahedral one (22 000 cm−1).
+5.11 Calculate the size of pairing energy (P) and the sizes of Δoct and Δtet splitting. Assume that the
+     pairing energy is equal in both chromophores.
+
+
+
+
+       P=                   cm−1
+       Δoct =               cm−1
+       Δtet =               cm−1
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                               30

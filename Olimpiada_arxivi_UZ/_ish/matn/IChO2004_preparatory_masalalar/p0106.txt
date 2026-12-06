@@ -1,0 +1,59 @@
+Solution problem 38: Recycling of polymethylmetacrylate
+
+38.1 From experiment
+38.2 30 g polymethylmethacrylate = 30 g methyl methacrylate (M = 100 g mol–1)
+     theoretical yield: 30 g (0.3 mol) methyl methacrylate.
+38.3 From experiment
+38.4 Refractive index of methyl methacrylate: nD = 1.4142.
+38.5 Boiling point of methyl methacrylate: b.p. = 100 – 101 °C.
+38.6 Polymerization reaction of methyl methacrylate:
+     1. Initial step: decomposition dibenzoylperoxide
+                            R       R                     R   +       R
+
+                  O O                                                         O
+              C         C                             2                   C                     2
+                  O O                                                                 - CO2
+                                                                              O
+
+
+     2. Chain initiation and chain extension:
+
+                                                                                      CH3
+                                            CH3
+
+              R     +           C       C                         R           C       C
+
+                                            COOCH3                                    COOCH3
+
+
+              CH3                           CH3                                           CH3       CH3
+
+      R   C   C         +       C       C                             R           C       C     C   C
+
+              X                             X                                             X         X
+
+      x = COOCH3
+
+
+     3. Chain termination (other chain terminations are possible):
+
+              CH3               CH3         CH3       CH3                                                 CH3       CH3       CH3         CH3
+
+      R   C   C     C           C     + C         C   C       C       R                         R   C     C     C   C     C   C     C     C     R
+
+               X                X           X         X                                                   X         X     X         X
+                                                                  m                                             n                               m
+                    n
+
+
+
+
+Solution problem 39: Synthesis of para-chlorobenzyl alcohol – an
+                     example of the Cannizzaro Reaction
+39.1 From experiment.
+39.2 Colorless needles from water.
+39.3 Melting point of para-chlorobenzylalcohol: m.p. = 75°C.
+39.4 From experiment.
+39.5 From experiment.
+
+                                                                                                                                    103

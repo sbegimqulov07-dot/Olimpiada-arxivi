@@ -1,0 +1,30 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                         Problems & Solutions
+
+
+
+7.8. Draw the molecule orbital (MO) diagram of the lowest energy singlet state of dioxygen
+(1O2) and calculate bond order.
+
+ MO diagram:
+
+
+
+
+ 9 points for one of the correct MO diagrams (correct number of electrons 3 points, correct number
+ and ordering of energy level of the MOs 3 points, correct arrangement of electrons 3 points).
+
+ Bond order: (8 – 4)/2 = 2
+ 3 points.
+ 0 points if the bond order is not correct.
+
+7.9. If the wavelength of the light needed to excite triplet oxygen into singlet oxygen is 1270
+nm, calculate the energy (in kJ/mole) needed for this transition process.
+
+ Calculation:
+
+ 1 nm = 1 × 10–9 m and 1270 nm = 1.270 × 10–6 m
+ 𝑬=𝒉×𝒄÷𝝀
+
+ E = (6.6261 × 10–34 J s) (2.9979 × 108 ms–1) ÷ 1.270 × 10–6 m = 1.564 × 10–19 J and
+
+                                                                                                     71

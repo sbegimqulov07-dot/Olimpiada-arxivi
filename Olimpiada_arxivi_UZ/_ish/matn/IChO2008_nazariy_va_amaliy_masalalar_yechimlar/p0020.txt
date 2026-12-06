@@ -1,0 +1,44 @@
+Name:                                                             Code: XXX-
+f)    Based on the covalent and nonbonded radii of these atoms estimate lower and
+upper bounds for the average radii of the cavities where possible. Show your reasoning.
+
+
+
+
+     Methane fits in both cavities, its radius is appr. 37 + 77 + 120 pm = 234 pm.     3 pts
+     The chlorine molecule, with a radius of 180 + 99 pm = 279 pm, fits only in B.     3 pts
+     Thus 234 pm < r(A) < 279 pm and 279 pm < r(B)
+                   2 pts 2 pts                   2 pts
+
+
+               < r (A) <                  < r(B)
+
+Let us consider the following processes
+       H2O(l) → H2O(s)                                   (1)
+       x CH4(g) + H2O (l)→ xCH4.1H2O(clathrate)          (2)
+
+g)     What are the signs of the following molar quantities referring to these reactions in the
+       given direction at 4 °C? Mark with a –, 0 or +.
+
+                           sign          +, –, –, –, –, –, –, –,
+       ΔGm(1)                            Under these conditions, methane clathrate
+       ΔGm(2)                            forms, while ice melts to water, so the Gibbs
+       ΔHm(1)                            energy changes are of opposite signs.
+       ΔHm(2)                            Freezing is an exothermic process with an
+       ΔSm(1)                            entropy decrease in both cases.
+       ΔSm(2)                            The entropy decrease of the clathrate
+       ΔSm(2) – ΔSm(1)                   formation is larger in magnitude, as it
+       ΔHm(2) – ΔHm(1)                   involves a gas-solid transition.
+                                         The relation of the reaction enthalpies can be
+                                         inferred from these facts:
+                                         ΔGm(1) > ΔGm(2)
+                                         ΔHm(1) – T ΔSm(1) > ΔHm(2) – T ΔSm(2)
+                                         T (ΔSm(2) – ΔSm(1) ) > ΔHm(2) – ΔHm(1)
+                                         a negative quantity > ΔHm(2) – ΔHm(1)
+
+                                         1 pt each, the last 3 pts.
+
+
+
+
+40th IChO Theoretical Problems, Official English version                                   20

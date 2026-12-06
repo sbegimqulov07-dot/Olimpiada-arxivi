@@ -1,0 +1,62 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+       ii.        The activation energy is greater than the bond dissociation energy of
+               I2. Hence the second step is rate determining in both the mechanisms.
+
+c.     The activation energy Ea’ for the reverse reaction is
+
+        E'a = Ea − û8
+
+             = 170 + 8.2 = 178.2 kJ mol − 1
+
+
+d.      i.
+              d [I2 ]
+                      = k 3 [IAr] [I]
+               dt
+                          [IAr][Ar]
+              K' ' =
+                           [I][Ar]2
+                    d [I2 ]
+              ∴             = K ' ' k 3 [I]2 [Ar]
+                     dt
+                              = k [I]2 [Ar]
+
+
+       ii.     A possible reason why this is negative is that Ea 3 is positive and less in
+               magnitude than ∆H°, while ∆Ho is negative.
+
+               k = k 3K ' '
+                                                          − û*
+                                                                 °
+                            − a3 RT
+                              E
+                   = A 3e                             e              RT
+
+
+                  we know û G° = û þ° − Tû S °
+                                  û6 °           (Ea3 + û þ° )
+                                             −
+               ∴ k = A3 e          R
+                                         e                       RT
+
+
+                  The activation energy for the overall reaction is E a3 + û þ°
+
+
+
+
+4.     Enzyme catalysis
+
+a.     i.      The differential rate equations for the Michaelis-Menten mechanism are
+
+                d [ES]
+                        = k1 [E] [S] - k1' [ES] − k 2 [ES]                                   (1)
+                   dt
+                d[P]
+                      = k 2 [ES]                                                              (2)
+                 dt
+
+
+
+5858                                                                      Mumbai, India, July 2001

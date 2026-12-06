@@ -1,0 +1,42 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 34
+  The gas phase decomposition of ozone (O3) in the presence of dioxygen (O2) at 80 ˚C shows
+   complicated kinetic behaviour that depends on the relative concentrations (or pressures) of O2
+   and O3.
+
+   If [O2]>>[O3] the rate law has the form:
+
+                                       -d[O3 ]                     −1
+                                               = k exp [O3 ] [O2 ]
+                                                            2
+
+                                         dt
+
+   However, if [O2] << [O3], the decomposition follows:
+
+                                           -d[O3 ]
+                                                   = k' exp [O3 ]
+                                             dt
+
+   A proposed mechanism for the reaction is:
+                                                k1
+                                      O3                   O2 + O
+                                                k-1
+                                                      k2
+                                      O3 + O                        2O 2
+
+   where the second step is assumed to be much slower than the first (equilibrium) step.
+
+
+   a)     On the basis of this mechanism, and using the principle of stationary (steady) state for
+          [O], derive the rate equation for the decomposition of O3. Show that this mechanism is
+          consistent with the observed kinetic behaviour at both high and low values of [O2]/[O3].
+
+
+   b)     Evaluate kexp and k'exp in terms of k1, k-1 and k2 for the proposed mechanism.
+
+
+
+
+   Montréal Canada, July 1997                                                                        23

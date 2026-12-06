@@ -1,0 +1,58 @@
+                             Name: ______________________
+         1     1
+                             Student code:                  ___________                           1      1
+
+
+
+1.1 Chemical equations:                                                                               (2 points)
+       a) methane:                    CH4 + 2 O2               →         CO2 + 2 H2O
+       b) ethane:                     2 C2H6 + 7 O2            →         4 CO2 + 6 H2O
+
+Thermodynamic data for the equations:                                                                 (4 points)
+
+                     ∆H0 = [2 · (-241.8) - 393.5 - (-74.6)] kJ mol-1             = -802.5 kJ mol-1
+                     ∆S0 = [2 · (188.8) + 213.8 – 186.3 - 2 · 205.2] J mol-1 K-1 = -5.3 J mol-1 K-1
+                     ∆G0 = -802.5 kJ mol-1 – 298.15 K · (-5.3 J mol-1 K-1)       = -800.9 kJ mol-1
+
+Methane:             ∆H0 = -802.5 kJ mol-1       ∆S0 = -5.3 J mol-1 K-1         ∆G0 = -800.9 kJ mol-1
+
+
+                     ∆H0 = [6 · (-241.8) - 4 · 393.5 - 2 · (-84.0)] kJ mol-1   = -2856.8 kJ mol-1
+                     ∆S0 = [6·188.8 + 4·213.8 – 2·229.2 - 7·205.2] J mol-1 K-1 = +93.2 J mol-1 K-1
+                     ∆G0 = -2856.8 kJ mol-1 – 298.15 K · (93.2 J mol-1 K-1)    = -2884.6 kJ mol-1
+
+Ethane:              ∆H0 = -2856.8 kJ mol-1      ∆S0 = +93.2 J mol-1 K-1        ∆G0 = -2884.6 kJ mol-1
+
+1.2 a) Amount of methane and ethane in 1 m3 natural gas:                                             (7 points)
+                                                                                                (idea 2 points)
+m = ρ · V = 0.740 g L-1 · 1000 L = 740 g                                                              (1 point)
+Mav = ∑ i x ( i )M ( i ) = 0.0024 · 44.01 g mol-1 + 0.0134 · 28.02 g mol-1
+                                                       + 0.9732 · 16.05 g mol-1 + 0.011 · 30.08 g mol-1
+                       -1
+        = 16.43 g mol                                                                                 (2 points)
+
+ntot = m (Mav)-1 = 740 g · (16.43 g/mol)-1 = 45.04 mol                                                  (1 point)
+
+n(i) = x(i) · ntot           n(CH4) = x(CH4) · ntot = 0.9732 · 45.04 mol = 43.83 mol
+                             n(C2H6) = x(C2H6) · ntot = 0.0110 · 45.04 mol = 0.495 mol                (1 point)
+
+1.2 b) Energy of combustion, deviation:                                                               (2 points)
+
+Ecomb.(H2O(g)) = ∑ i n( i )∆ c H °( i ) = 43.83 mol · (-802.5 kJ mol-1) + 0.495 mol · 0.5 · (-2856.8 kJ mol-1)
+                     = -35881 kJ
+
+Ecomb. (H2O(g)) = -35881 kJ                                                                           (1 point)
+
+
+Deviation from PUC
+
+EPUC(H2O(g))         = 9.981 kWh m-3 · 1 m3 · 3600 kJ (kWh)-1 = 35932 kJ
+
+
+deviation: ∆E        = (Ecomb.(H2O(g)) - EPUC(H2O(g)) ·100% · [Ecomb.(H2O(g))]-1
+                     = (35881 kJ - 35932 kJ) · 100% · (35881 kJ)-1 = -0.14%
+
+deviation = -0.14 %                                                                                   (1 point)
+
+
+Final                                                                                                            1

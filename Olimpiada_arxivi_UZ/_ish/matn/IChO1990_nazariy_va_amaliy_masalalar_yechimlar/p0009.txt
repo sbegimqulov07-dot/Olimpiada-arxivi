@@ -1,0 +1,49 @@
+                                          ND
+                                 THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+2.9 The standard emf of a Cu2+/Cu cell is thus: E0 = (0.5 + 0.16)/2 = 0.33 V and
+        0
+      E3 = 0.33 – 0.03 pK2.
+
+
+                                                0
+      Thereout: pK2 = (0.33 – E3 ) / 0.03 = (0.33 – (– 0.02)) / 0.03 = 12
+
+
+                        + 2 e → Cu + 4 NH3 E0 = – 0.02 V
+                   2+             –
+      [Cu(NH3)4]
+      [Cu(NH3)2] + e → Cu + 2 NH3
+                   +         –
+                                                           E0 = – 0.14 V
+     ______________________________________________
+                        + e → [Cu(NH3)2] + 2 NH3
+                   2+        –                        +
+      [Cu(NH3)4]
+
+
+      Since only ∆G is additive and from ∆G = – n F E it follows:
+                         0                                   0         0
+
+
+      Ef2 = 2 × (– 0.02) – (– 0.14) = 0.10 V
+
+
+2.10 [Cu(NH3)2]+ + e– → Cu + 2 NH3                                         Ef1 = – 0.14 V
+                        + e → [Cu(NH3)2] + 2 NH3
+                   2+        –                        +
+      [Cu(NH3)4]                                                           Ef2 = 0.10 V
+
+
+                                                      +
+      Since Ef1 < Ef2 the [Cu(NH3)2] ion doesn't disproportionate (the emf would be
+      – 0.14 – 0.10 = – 0.24 V)
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2               438
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

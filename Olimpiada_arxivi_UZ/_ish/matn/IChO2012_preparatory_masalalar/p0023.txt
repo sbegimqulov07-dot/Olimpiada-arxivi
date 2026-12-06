@@ -1,0 +1,52 @@
+                                    Preparatory Problems IChO 2012
+4-chlorobenzenediazonium ion to form a highly colored azo dye:
+                                   O3S            H/D                        N2
+                                                            OH
+
+                                                                 +                      3
+                             O3S
+
+                                             1                               Cl
+                                                                             2
+
+a) Propose a synthesis of 4-chlorobenzenediazonium ion 2 from benzene.
+b) Propose a structure for compound 3 (with H in 1), and explain the selectivity of the reaction.
+c) The kinetics of the reaction between compound 1H (compound 1 with hydrogen
+  substitution) and compound 2 was studied in buffered aqueous solution (pH = 6.6) in the
+  presence of variable amounts of pyridine. The reaction was found to be first order in both
+  1H and in 2 under all conditions. Describe in detail the experiments by which one could
+  measure the second-order rate constants and determine the order of the reaction in each
+  reagent.
+d) In the absence of pyridine, the reaction between 1H with 2 is faster than the reaction of 1D
+  with 2 (k1H/k1D = 6.55). In contrast, the analogous reaction between 4 and 5 shows no
+  discernible isotope effect (k4H/k4D = 0.97). Explain these results.
+                                             OH
+                                                                        N2
+                                                    H/D
+                                                            CH3O
+                                                        +                         6
+
+
+
+                                             SO3
+                                         4                              5
+
+
+e) The second-order rate constants of reaction of 1H and 1D with 2 are tabulated as a function
+  of pyridine concentration in the table below. Account for the variation of rate and isotope
+  effect with [py], both qualitatively and quantitatively. (The pyridine concentrations listed
+  are those of the free-base form of pyridine, they have been corrected for the protonation of
+  pyridine at pH 6.6).
+             [py], mol L–1    k1H, L mol–1 s–1                       k1D, L mol–1 s–1          kH/kD
+              0.0232            6.01                                  1.00                  6.01
+              0.0467            11.0
+              0.0931            22.4
+              0.140             29.5
+              0.232             46.8
+              0.463             80.1
+              0.576             86.1
+              0.687             102.
+              0.800             106.
+              0.905             110.                                  30.4                  3.62
+
+                                                            23

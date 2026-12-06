@@ -1,0 +1,49 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+From (9) and (10), we get the sequence
+
+Met-Gly-Gln-Asn-Arg-Phe-His-Thr-Ala-Leu-Ser-Cys-Glu                                  …..(11)
+Since the smallest fragment is a dipeptide (Table 1b) and (6) shows that it follows
+Lys, it follows that this will be at the C-terminal end. Therefore, the partial sequence
+shown in (6) will follow the partial sequence shown in (11).Thus, we get
+
+Met-Gly-Gln-Asn-Arg-Phe-His-Thr-Ala-Leu-Ser-Cys-Glu-Met-Arg-Tyr-Pro-His-Asn-
+Trp-Phe-Lys-Gly-Cys                                                                  …..(12)
+
+There is already a Met in position 9 of the polypeptide. The next Met can only come
+earliest at position 17 since CNBr fragment have at least 8 amino acids. Therefore,
+the starting residues of (12) can be assigned position 17.
+
+This leaves positions 15 and 16 which will be filled by the unassigned residues Val
+and Ala in the CNBr fragment at positions 6 and 7 (Table 1a).
+
+c.       The final sequence, therefore, will be
+
+                                              Trypsin               CNBr
+         1     2     3     4     5     6 ↓ 7       8     9 ↓ 10      11
+         Asp - Pro - Tyr - Val - Ile - Arg - Gly - Tyr - Met - Glu - Thr
+
+                                                 CNBr                      Trypsin
+         12    13      14    15    16    17 ↓ 18     19    20    21 ↓ 22
+         Ser - Ile -   Leu - Val - Ala - Met - Gly - Gln - Asn - Arg - Phe
+
+                                                            CNBr Trypsin
+         23    24    25    26    27    28    29    30 ↓ 31 ↓ 32      33
+         His - Thr - Ala - Leu - Ser - Cys - Glu - Met - Arg - Tyr - Pro
+
+                                       Trypsin
+         34    35    36    37    38 ↓ 39     40
+         His - Asn - Trp - Phe - Lys - Gly - Cys
+
+         Arrows (↓) indicate the CNBr and trypsin-labile sites.
+
+d.       There are 6 basic amino acid residues in the polypeptide. 6/40 = 15%
+
+e.       An α helix has 3.6 amino acid residues per turn of 5.4Å.
+         Thus, the length of the polypeptide in α helical conformation will be :
+         40/3.6 × 5.4 = 59.4 Å.
+
+
+
+
+112112                                                              Mumbai, India, July 2001

@@ -1,0 +1,40 @@
+IChO
+
+
+                                                                               G0-4      English (Official)
+
+
+Equations
+
+
+ The ideal gas law          𝑃 𝑉 = 𝑛𝑅𝑇
+                            , where 𝑃 is the pressure, 𝑉 is the volume, 𝑛 is the amount of substance,
+                            𝑇 is the absolute temperature of ideal gas.
+                                   𝑞 𝑞
+ Coulomb's law              𝐹 = 𝑘e 1 2 2
+                                    𝑟
+                            , where 𝐹 is the electrostatic force, 𝑘e (≃ 9.0 × 109 N m2 C−2 ) is Coulomb's
+                            constant, 𝑞1 and 𝑞2 are the magnitudes of the charges, and 𝑟 is the distance
+                            between the charges.
+ The first law of thermo-   Δ𝑈 = 𝑞 + 𝑤
+ dynamics                   , where Δ𝑈 is the change in the internal energy, 𝑞 is the heat supplied, 𝑤
+                            is the work done.
+ Enthalpy 𝐻                 𝐻 = 𝑈 + 𝑃𝑉
+ Entropy based on Boltz-    𝑆 = 𝑘B ln 𝑊
+ mann's principle 𝑆         , where 𝑊 is the number of microstates.
+                                  𝑞
+ The change of entropy      Δ𝑆 = rev
+                                    𝑇
+ Δ𝑆                         , where 𝑞rev is the heat for the reversible process.
+ Gibbs free energy 𝐺        𝐺 = 𝐻 − 𝑇𝑆
+                            Δr 𝐺∘ = −𝑅𝑇 ln 𝐾 = −𝑧𝐹 𝐸 ∘
+                            , where 𝐾 is the equilibrium constant, 𝑧 is the number of electrons, 𝐸 ∘ is
+                            the standard electrode potential.
+ Reaction quotient 𝑄        Δr 𝐺 = Δr 𝐺∘ + 𝑅𝑇 ln 𝑄
+                            For a reaction
+                            𝑎A + 𝑏B ⇌ 𝑐C + 𝑑D
+                                    𝑐   𝑑
+                                 [C] [D]
+                            𝑄=      𝑎    𝑏
+                                 [A] [B]
+                            , where [A] is the concentration of A.

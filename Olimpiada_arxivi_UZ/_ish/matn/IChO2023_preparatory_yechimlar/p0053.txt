@@ -1,0 +1,43 @@
+18.3.       To formulate the solution, four variables 𝛼 = 1, 𝛽 = 0.07, 𝛾 = 3.87, and 𝛿 = 0.24 are
+    introduced:
+
+    𝛼 C4 H8 OFe𝛽 + 𝛾 O2 → 𝑎 CO2 + 𝑏 CO + 𝑐 H2 O + 𝑑 FeC𝛿
+
+    This defines the following systems of equations based on the atom balance and the hint:
+
+    4∗𝛼 = 𝑎+𝑏+𝑑∗𝛿                                                                              C balance
+
+    8∗𝛼 =2∗𝑐                                                                                  H balance
+
+    𝛼+2∗𝛾 =2∗𝑎+𝑏+𝑐                                                                            O balance
+
+    𝛼∗𝛽 =𝑑                                                                                    Fe balance
+
+    The system of equations can unambiguously be solved:
+        8        8
+    𝑐 = ∗𝛼 = ∗1=4                                                                          By H balance
+        2        2
+
+    𝑑 = 𝛼 ∗ 𝛽 = 1 ∗ 0.07 = 0.07                                                           By Fe balance
+
+    𝑎 = −3 ∗ 𝛼 + 2 ∗ 𝛾 − 𝑐 + 𝑑 ∗ 𝛿
+      = −3 ∗ 1 + 2 ∗ 3.87 − 4 + 0.07 ∗ 0.24 = 0.757           By subtracting C balance from O balance
+
+    𝑏 = 4 ∗ 𝛼 − 𝑎 − 𝑑 ∗ 𝛿 = 4 ∗ 1 − 0.757 − 0.07 ∗ 0.24 = 3.23                             By C balance
+
+    The CO2 to CO ratio is then calculated as:
+
+    𝑎/𝑏 = 0.757/3.23 = 0.234
+    which corresponds to CO2 ∶ CO = 19 ∶ 81.
+
+    The same result may be obtained by omitting the particles since their contribution to the C
+    balance (0.07 ∗ 0.24 = 0.02) is negligible.
+
+18.4.        The stoichiometric of the particles produced in task 3 is FeC0.24 . Its carbon mass fraction
+    is calculated as:
+                                                           g
+                        0.24 ∗ 𝑀𝑊C           0.24 ∗ 12.01
+               𝑤𝑡%C =                  =                  mol     = 4.90%
+                      𝑀𝑊Fe + 0.24 ∗ 𝑀𝑊C 55.85 g + 0.24 ∗ 12.01 g
+                                             mol              mol
+    Therefore, the correct answer is: “The particles are comprised of γ-iron and iron carbide.”

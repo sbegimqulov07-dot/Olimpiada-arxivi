@@ -1,0 +1,38 @@
+Constants and formulae
+
+                                                            Zero of the Celsius
+Avogadro constant:             N A = 6.022·1023 mol–1                           273.15 K
+                                                            scale:
+
+Gas constant:                  R = 8.314 J K–1 mol–1        Faraday constant:       F = 96485 C mol–1
+
+Ionic product of
+                    𝐾𝐾𝑤𝑤 = 10−14                            Planck-constant:        h = 6.626·10–34 J s
+water at 298.15 K :
+
+Ideal gas equation:            pV = nRT                     Enthalpy                H = U + pV
+
+                                             𝐼𝐼0
+Beer-Lambert law:              𝐴𝐴 = log          = 𝜀𝜀𝜀𝜀𝜀𝜀   Gibbs energy:           G = H – TS
+                                              𝐼𝐼
+                                            −E              Henderson–                                 [A– ]
+Arrhenius equation: k = A e RTa                                                      pH = pKa + log
+                                                            Hasselbalch equation:                      [AH]
+                                                            Integrated rate laws
+Speed of light:                c = 3.000·108 m s–1                                  [A] = [A] 0 – kt
+                                                            Zeroth order:
+                                  𝑜𝑜
+∆𝑟𝑟 𝐺𝐺 𝑜𝑜 = −𝑅𝑅𝑅𝑅𝑅𝑅𝑅𝑅𝑅𝑅 = −𝑛𝑛𝑛𝑛𝐸𝐸𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐                   First order:            ln[A] = ln[A] 0 – kt
+ ∞
+                 𝑎𝑎                                                                      1   1
+� 𝑎𝑎 𝑟𝑟 𝑘𝑘 =              for |𝑟𝑟| < 1                      Second order:                  =     + kt
+               1 − 𝑟𝑟                                                                   [A] [A]0
+𝑘𝑘=0
+Consider all gases ideal throughout the exam.
+In equilibrium constant calculations all concentrations are referenced to a standard
+concentration of one mol per dm3.
+
+
+
+
+56th IChO Preparatory Problems                                                                         8

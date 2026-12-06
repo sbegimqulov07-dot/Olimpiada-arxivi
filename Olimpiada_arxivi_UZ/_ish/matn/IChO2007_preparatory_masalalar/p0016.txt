@@ -1,0 +1,47 @@
+1. Calculate the equilibrium constant of reaction (1) at 1627 °C. Can the reaction proceed
+predominantly in the forward direction if the initial partial pressure of O2 is below 1.00
+Torr?
+                             2Ni(l) + O2(g) = 2NiO(s)             (1)
+
+
+2. The standard Gibbs energy of the reaction
+                      TiO2(s) + 3C(s) = 2CO(g) + TiC(s)                 (2)
+is positive at 727 °C. Calculate the equilibrium pressure of CO at 727 °C. What should be
+the reaction conditions to allow for the forward reaction to be the predominant process at
+this temperature if this is possible at all?
+
+
+3. Calculate the standard Gibbs energy of the reaction
+                                  3H2 + N2 = 2NH3           (3)
+at 300 K. Can the forward reaction be the predominant process under the following condi-
+tions: p(NH3) = 1.0 atm, p(H2) = 0.50 atm, p(N2) = 3.0 atm?
+
+
+In fact the reaction does not occur at 300 K at a noticeable rate. Why?
+
+
+                                                        Table 1. Gibbs energies of formation*.
+
+                       Substance               t, °C        D f G o , kJ/mol
+                           NiO                 1627               –72.1
+                           TiO2                727                –757.8
+                           TiC                 727                –162.6
+                           CO                  727                –200.2
+                           NH3                 27                 –16.26
+
+
+*The standard pressure – 1atm, JANAF Tables.
+
+
+
+
+Problem 7. LE CHATELIER’S PRINCIPLE
+
+
+Le Chatelier’s principle states that
+
+
+«Every system in the state of equilibrium when subjected to a perturbation responds in a
+way that tends to eliminate the effect» (P.W. Atkins “Physical Chemistry”).
+
+                                                 16

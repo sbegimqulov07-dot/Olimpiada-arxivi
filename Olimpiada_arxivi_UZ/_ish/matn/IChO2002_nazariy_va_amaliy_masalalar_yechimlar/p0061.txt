@@ -1,0 +1,63 @@
+Name:                                                                   Student Code:
+
+IV-1-2 Calculate the enthalpy of sublimation of CeBr3 (in integers; be aware of the signs!)
+
+Answer: Hs = 718 kJ mol-1
+
+Calculation:
+        139  3  1  2.985 10
+Hl = –                      = – 3810 kJ mol-1
+              0.297         11
+
+             139  3  1 10       139  1  1 10
+He = – 3 ×                  +3 ×             = – 3829 kJ mol-1 + 737 kJ mol-1 = – 3092 kJ mol-1
+               0.297      11       0.297 3 11
+
+Hs = 3810 – 3092 = 718 kJ mol-1
+
+                  Hl = 8 points, He = 14 points, Hs = 3 points
+                  Each mistake -3 points
+
+
+
+
+Attempts to make a better lamp have been undertaken by adding a stoichiometric amount of CsBr to
+the CeBr3 in the lamp leading at room temperature to solid CsCeBr4. When the sublimation
+temperature decreases the life time of the lamp will increase likewise. The CsCeBr4 lattice has a NaCl
+                                                   –
+structure with Cs+ as cations and tetrahedral CeBr4 as complex anions. Sublimation of CsCeBr leads
+                                                                                               4
+to a vapour of CsBr and CeBr3 molecules.
+
+IV-1-3 Give the reaction equations of the thermochemical cycle (Law of Hess) for this process in
+                                       –
+       which some steps involve CeBr4 ions, mononuclear ions and/or neutral molecules in the gas
+       phase.
+
+                                             + H1
+                   (CsCeBr4)lattice                          Cs+ + CeBr4-
+        Step 1:
+
+                                      + H2
+                       -
+                   CeBr4                                Ce3+ + 4 Br -
+        Step 2:
+
+                                               + H3
+                   Ce3+ + 3 Br -                            (CeBr3)molecule
+        Step 3:
+
+                                         + H4
+                   Cs+ + Br -                               (CsBr)molecule
+        Step 4:
+                                                                                                    +
+
+                                             + Htotal
+                  (CsCeBr4)lattice                         (CeBr3)molecule + (CsBr)molecule
+        Total:
+25 or 0, all steps are interchangable
+
+
+
+
+Unofficial Version - Answers and grading                                                           24

@@ -1,0 +1,23 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY   Preparatory problems: THEORETICAL
+
+
+
+𝑥̅ = 0.15
+
+
+    ∑𝑁
+     𝑥=1(𝑥𝑖 − 𝑥̅ )
+                   2    0.012 + 0.042 + 0.032
+𝑠= √                 = √                      = 0.036 𝜇𝐴
+       𝑁−1                        2
+
+𝑠𝑏𝑙𝑎𝑛𝑘 is 0.036
+
+        3 × 0.036 μA
+𝐿𝑂𝐷 =                = 0.09 𝑚𝑀
+        1.169 μA/mM
+
+
+
+
+                                                                                       123

@@ -1,0 +1,46 @@
+51th International Mendeleev Olympiad, 2017                                                                  Astana
+2nd theoretical tour                                                                                       Solutions
+
+
+                       SECTION V. PHYSICAL CHEMISTRY
+Problem 1 (authors Shved E.N., Rozantsev G.M.)
+1.    Isomerism of bond – ligand is bonded with central atom by different donor atoms (0.5 points):
+Cr–thiocyanate Cr–S–C≡N (0.5 points), Cr–N=C=S (0.5 points, 1.5 points in total).
+2.    According to Pearson, more stable combination is strong acid – strong base. Therefore
+isothiocyanate is stable and isomerization Cr–SCN → Cr–NCS goes spontaneously (1.5 points).
+3.    [Co(en)2(H2O)–NCS]2+ + [Cr(H2O)6]2+ → [Co(en)2(H2O)2]2+ + [Cr(H2O)5–SCN]2+ (1 point).
+Structure fragment of intermediate: [Co ××× N=C-S ××× Cr]4+ (1 point, 2 points in total)
+4.    Isothiocyanate has the largest splitting parameter Δ = hc/λ (ligand of strong field) and
+thiocyanate has the smallest (ligand of weak field) (0.5 points). λ1 – [Cr(H2O)5NCS]2+, λ2 –
+[Cr(H2O)5SCN]2+, λ3 – [Cr(H2O)6]3+ (1.5 points, total 2 points)
+                                                     5.       Since there is a straight-line equation kobs =
+                                                     a + b/[H+], then а = (ki + ka) – intercept on «у» axis
+                                                     (0.5 points).
+                                                     b = (k′i + k′a)∙Ka = tg φ (0.5 points).
+                                                                        ìï3.54 × 10 -4 = a + 20b
+                                                                         í
+                                                                         ïî2.08 × 10 - 4 = a + 10b
+
+                                                     a = (ki + ka) = 6.20∙10-5 (s-1) (0.5 points)
+                                                     b = (k′i + k′a) ∙ Ka = 1.46∙10-5 (mol∙L-1∙s-1)
+                                                     (0.5 points, total 2 points)
+6.    From the initial mixture there is only [Cr(H2O)5SCN]2+ that reacts. Obtained in the result of
+reaction   [Cr(H2O)5NCS]2+ to          [Cr(H2O)6]3+       ratio   is   equal    to   ratio    ki : ka.   Similarly,
+[Cr(H2O)4(ОН)NCS]+ : [Cr(H2O)5(ОН)]2+ = k′iKa : k′aKa.
+              [(H2O)5Cr-SCN]2+→[(H2O)5Cr-NCS]2+ [(H2O)5Cr-SCN]2+→ [Cr(H2O)6]3+
+        init        0.45              0.55               0.45            0
+       react          х                 х                  у             у
+        fin       0.45 - х          0.55 + х           0.45 - у          у
+      There is no [Cr(H2O)6]3+ in the initial state (λ3 is absent in the spectrum) and
+[Cr(H2O)5SCN]2+ in the final state (λ2 is absent).
+0.55 + х
+         = 2.46         x + y = 0.45     x = 0.161        y = 0.289. Then ki : kH2O = k′iKa/k′aKa
+   y
+x 0.161
+ =      = 0.557 (1 point)
+y 0.289
+
+
+
+
+                                                     - 24 -

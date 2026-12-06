@@ -1,0 +1,46 @@
+Name:                                                                               Code:
+
+Problem 4                                                                    9.0% of the total
+                                                a     b      c     d     e     f       g   Problem 4     x%
+                                                4     3      6     3     4     6       4      30         9.0
+
+
+
+
+For sustainable energy, hydrogen appears to be the best energy carrier. The most efficient way of
+using hydrogen is generation of electrical energy in a fuel cell. However, storing hydrogen in large
+quantities is a challenge in fuel cell applications. Among the chemical hydrides considered as solid
+hydrogen storage materials, sodium borohydride (NaBH4), being nontoxic, stable and
+environmentally benign, appears to be the most promising one. The hydrolysis of sodium
+borohydride that releases H2 gas is a slow reaction at ambient temperature and, therefore, needs
+to be catalyzed.
+
+                                           catalyst
+ NaBH4(aq) + 2 H2O(l)                                 Na+ (aq) + BO2-(aq) + 4 H2 (g)
+
+
+Colloidal ruthenium(0) nanoclusters are the most active catalysts in this hydrolysis even at room
+temperature and lead to a complete H2 release from sodium borohydride. Kinetic studies show that
+the catalytic hydrolysis of NaBH4 is first order with respect to the catalyst, but zero order with
+respect to the substrate. The rate of hydrogen production per mole of ruthenium is 92 mol H2·(mol
+     -1       -1
+Ru) ·min at 25 C.
+
+a.   Calculate the amount of ruthenium catalyst (in mg) which must be added to 0.100 L solution of
+     1.0 mol·L-1 NaBH4 to supply the hydrogen gas at a rate of 0.100 L·min-1 at 25 °C and 1.0 atm,
+     that is required for a portable fuel cell.
+
+                       ×       ·            ×
+          =                                               = 4. × 0-3 mol H2·min-1
+                           · ·         ·
+
+          ×                ·
+                                              = 4.5× 0-5 mol Ru
+                   ·               ·
+
+ (4.5× 0-5 mol Ru)×( 0 .07 g·mol-1) = 4.5× 0-3 g Ru = 4.5 mg Ru                                 (4 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                                       13

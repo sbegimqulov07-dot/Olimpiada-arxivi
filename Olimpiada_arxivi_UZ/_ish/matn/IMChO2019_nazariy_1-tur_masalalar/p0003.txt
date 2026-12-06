@@ -1,0 +1,39 @@
+53rd International Mendeleev Olympiad, 2019                                             Saint Petersburg
+1st theoretical tour                                                                           Problems
+2.    Which admixture insoluble phases can be formed along with LiFePO4 at a) pH < 7 and
+b) pH > 8?
+      The following reaction occurs at the cathode during charging of the battery:
+LiFePO4 → xLi+ + xe– + Li1–xFePO4. Specific charge capacity of such cathode is qm = 168 mA∙h/g,
+which corresponds to specific energy capacity Em = 580 W∙h/kg (in the battery with metal Li as the
+anode). The Faraday constant is F = 96500 Q/mol.
+3.    Write the equation relating the charge capacity of the cathode qm, molar mass of the formula
+unit of the active material M, and degree of conversion in the cathodic reaction x. Determine the
+degree of conversion of the cathodic reaction involving lithium iron phosphate?
+      To improve the operational characteristics of the battery, modified cathode materials, for
+example, LiNi1/3Co1/3Mn1/3O2 are used. For this material, the experimentally determined specific
+charge capacity equals 160 mA∙h/g at average potential of 3.8 V relative to metal lithium.
+4.    For the described modified cathode: write the equation of the reaction occurring during
+charging of the battery and calculate the degree of conversion of the cathodic reaction and specific
+energy capacity. Basing on the obtained data, select the advantage(s) of this cathode material in
+comparison with LiFePO4 (fill in the table in the Answer Sheet).
+      Graphite or carbon black is usually used as anode of lithium-ion battery. Specific charge
+capacity of such anode equals 372 mA∙h/g.
+5.    Determine the formula of the compound formed during charging of the lithium-ion battery.
+Write the equation of the occurring reaction.
+6.    Calculate the total mass of lithium-ion battery (cathode – LiNi1/3Co1/3Mn1/3O2, anode –
+graphite, mass of other components is 20% of the battery mass) which has the capacity sufficient
+for charging three times a typical smartphone (its battery capacity is 3500 mA∙h). Take into account
+that the highest capacity of the battery is achieved when the ratio of the masses of the cathode and
+anode equals the ratio between their reciprocal specific capacities.
+Problem 4
+      In chemical kinetics a notion “rate-determining step” is often used in study of reaction
+mechanisms. This notion relates to the approximation in experimental kinetic curves analysis. It is
+assumed that specific part of the curve or maybe the whole curve corresponds to the particular
+kinetic step which determines the rate of the complex process under consideration in given moment
+of time. It was found that in consecutive reactions the slowest step is rate-determining while in
+parallel reactions the fastest one.
+1.    For the following scheme of obtaining of the substance Z (all steps are elementary and take
+place in solution) find the rate-determining step and prove it via calculation of instantaneous rates,
+where possible. Consider two cases: (a) [X] = 2.0 M, (b) [X] = 0.01 M.
+
+                                                 -3-

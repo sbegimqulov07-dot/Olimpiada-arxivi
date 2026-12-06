@@ -1,0 +1,48 @@
+                                                            Preparatory Problems, Theoretical
+
+Problem 27              Cyclitols
+Cyclitols have recently attracted a great deal of attention due to their diverse biological
+activities and their versatilities as synthetic intermediates. Polyhydroxy cyclohexanes, such
+as inositols, quercitols, and conduritols, belong to the family of cyclitols. These compounds
+can exist in a number of different stereoisomers; inositols, quercitols, and conduritols have 9,
+16, and 6 possible stereoisomers, respectively. Cyclohexa-1,3-diene (1) is an important key
+compound for the synthesis of versatile cyclitol derivatives. The total synthesis of isomeric
+cyclitols having the molecular formula C6H12O4 is shown below.
+
+               O 2( 1g )       LiAlH 4            m-CPBA
+                            A               B                      E   +      F
+                                Ether               CHCl3
+
+         1                                      OsO4, NMO
+                                                Acetone/H 2O               H2 O
+                                                rt                         cat. H2 SO4
+
+
+
+                                        C   +         D                G
+
+   The reaction of cyclohexa-1,3-diene (1) with singlet oxygen O2(1g), generated in situ by
+    irradiation of oxygen molecule in the presence of a sensitizer, yields an unstable bicyclic
+    compound A. The reaction of A with LiAlH4 in ether results in the formation of B, whose
+    13
+     C-NMR spectrum shows 3 resonances. One of them appears in the sp2 region.
+
+   Osmylation of B in the presence of an excess of NMO (N-morpholine oxide) (more than 2
+    equiv.) at room temperature in acetone/H 2O leads to the isomeric mixture of C and D
+    where the compound C is formed as the major product.
+
+   Oxidation of B with m-chloroperbenzoic acid (m-CPBA) gives a diastereomeric mixture of
+    E and F. Treatment of this mixture with H2O in the presence of a catalytic amount of
+    H2SO4 affords only compound G as a racemic mixture having the molecular formula of
+    C6H12O4.
+
+a) Draw the structures of A, B, C, D, E, F, and G using dashed-wedged line notation to
+    indicate the relative configurations.
+b) Osmylation of 1 in the presence of an excess of NMO (N-morpholine oxide) (more than 2
+    equiv.) at room temperature in acetone/H 2O leads to the formation of a diastereomeric
+    mixture of H and D where the compound H is formed as the major product.
+
+
+
+
+                                                    41

@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P6. Separation of acidic, basic and neutral organic
+compounds
+This task is designed to help you understand the chemical basis of separation of up to
+a four-component mixture using extraction techniques and visualizing the separation by
+checking the composition of the organic layer after each extraction. Extraction in an organic
+chemistry laboratory is most often used to isolate organic compounds from reaction mixtures
+after an aqueous work-up. Extraction is a particularly useful method for separating organic
+compounds if one compound in the mixture can be chemically converted to an ionic form. The
+ionic form is often more soluble in an aqueous layer and can be extracted into it. Non-ionic
+organic compounds in the mixture will remain dissolved in the organic layer. The separation of
+the two layers results in the separation of the compounds. The pKa values of the acids provide
+a measure of the acidity of each compound. The extent to which an acidbase reaction
+proceeds to completion depends on the relative acidity of the reactants and products.
+
+      Chemicals and Reagents
+         Unknown solid sample containing 3–4 of these compounds: benzoic acid, 4-nitroaniline,
+          2-naphthol, naphthalene; 750 mg
+         Chloroform, 20 cm3
+         20% hydrochloric acid aqueous solution (w/w), 42 cm3
+         10% sodium bicarbonate aqueous solution (w/w), 24 cm3
+         10% sodium hydroxide aqueous solution (w/w), 24 cm3
+         20% potassium hydroxide aqueous solution (w/w), 30 cm3
+         Anhydrous sodium sulfate, 2 tea spoons
+         Hexanes/ethyl acetate 3:1 mixture (TLC eluent), 5 cm 3
+
+ Substance                      Name                         State          GHS Hazard Statements
+C7H6O2             Benzoic acid                     Solid               H315, H318, H372
+C6H6N2O2           4-Nitroaniline                   Solid               H301, H311, H331, H373, H412
+C10H8O             2-Naphthol                       Solid               H302, H332, H400
+C10H8              Naphthalene                      Solid               H228, H302, H351, H410
+                                                                        H302, H315, H319, H331,
+CHCl3              Chloroform                       Liquid
+                                                                        H336, H351, H361d, H372
+HCl                Hydrochloric acid                Aqueous solution    H290, H314, H335
+NaHCO3             Sodium bicarbonate               Aqueous solution    H319
+NaOH               Sodium hydroxide                 Aqueous solution    H290, H314
+KOH                Potassium hydroxide              Aqueous solution    H290, H302, H314, H315, H319
+C4H8O2             Ethyl acetate                    Liquid              H225, H319, H336
+C6H14              Hexanes (mixture of isomers)     Liquid              H225, H304, H315, H336, H411
+Na2SO4             Sodium sulfate                   Solid               Not hazardous
+
+      Equipment and Glassware
+         Laboratory stand with clamps and metal ring
+         Magnetic hotplate stirrer and a PTFE-coated stir bar
+         Rotary evaporator
+         Water aspirator (or other vacuum source for suction filtration and vacuum rotary evaporator)
+
+PREPARATORY PROBLEMS: PRACTICAL                                         www.50icho.eu              22

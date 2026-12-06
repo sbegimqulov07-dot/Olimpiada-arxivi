@@ -1,0 +1,62 @@
+33rd IChO  Problem 7                                                      Student code:
+
+        Amino Acid                                    Structure                              Molecular
+                                                                                             mass (Da)
+
+                                                 -
+                                              COO
+  Glu     –      Glutamic           +                                                           147
+                                   H3 N       C       CH2       CH2        COOH
+  acid                                        H
+
+
+
+                                                     -
+                                                  COO
+                                     +
+  Hms – Homoserine                  H3N           C       CH2       CH2      OH                 119
+                                                  H
+
+                                                      -
+                                              COO
+                                                                           CH3
+                                    +
+  Leu – Leucine                    H3N        C       CH2           CH                          131
+                                              H                            CH3
+
+
+                                                     -
+  Met – Methionine                                COO                                           149
+                                     +
+                                    H3 N          C       CH2        CH2    S     CH3
+                                                  H
+
+                                             -
+                                          COO
+                               +
+  Lys – Lysine                H3N         C       CH2         CH2    CH2     CH2      NH2       146
+                                          H
+
+                                                     -
+                                                  COO
+                                     +
+  Phe – Phenylalanine               H3N           C       CH2                                   165
+                                                  H
+                                       -
+                                    COO
+                                                                                      NH2
+                             +
+  Arg – Arginine            H3 N    C         CH2         CH2       CH2    NH     C             174
+                                    H                                                   NH
+
+                                                          -
+                                                  COO
+
+  Ser – Serine                       +                                                          105
+                                    H3N           C       CH2        OH
+                                                  H
+
+
+
+
+Official version                                                                             Page 33 of 58

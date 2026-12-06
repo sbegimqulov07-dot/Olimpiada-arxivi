@@ -1,0 +1,58 @@
+                                    ND
+                           THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+
+PROBLEM 4                    (Practical)
+Kinetics of an SN1 Reaction
+      In an aqueous ethanolic solution, tert-butyl chloride (2-chloro-2-methylpropane)
+undergoes an SN1 nucleophilic substitution reaction leading to the formation of
+2-methylpropan-2-ol and hydrochloric acid:
+      tert-BuCl + H2O = tert-BuOH + HCl
+
+
+The rate of the reaction is given by
+      d [HCl]
+              = k1 [tert BuCl]
+         dt
+The aim of this experiment is to determine the rate constant k1 at ambient temperature.
+
+
+Procedure:
+                                                3
+1.    Using a pipette transfer 2.0 cm of tert-butyl chloride (flask 4.1 on the general-use
+                                                    3
+      bench) into a clean and dry 250 cm ground neck Erlenmeyer (conical) flask.
+                                                    3
+2.    As soon as possible add 148 cm (measure with the graduated cylinder) of the
+      aqueous ethanol solution standing on the general-use bench (flask 4.2).
+3.    Stopper the Erlenmeyer flask and stir vigorously using the magnetic stirrer. Start your
+      timer. Note carefully the temperature, T(0), of the solution.
+4.    After approximately 5, 15, 25, 35, 45, 55 min (determined accurately), transfer 10.0
+           3                                                  3
+      cm       samples using a pipette into 20 cm                 of a mixture of ice and acetone
+      (propanone).
+      Add 2 drops of bromothymol blue and titrate the liberated acid with a solution of Y
+                -3
+      mol dm aqueous sodium hydroxide (Y will be shown on the board).
+
+
+Questions:
+4.1 The concentrations of tert-BuCl at time t = 0 and at time t are linked by the following
+      relationship:
+           [tertBuCl]0
+      ln                = k1.t
+           [tertBuCl] t
+
+      Establish the theoretical expression:
+
+      ln    V∞ = k t
+           V∞ − V
+                  1
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                468
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

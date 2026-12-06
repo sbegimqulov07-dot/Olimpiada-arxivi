@@ -1,0 +1,31 @@
+6. Calculate the value of ζ for which a crosslinked network starts to form.
+
+The network becomes dynamic when the chemical bonds interchange constantly. In order to
+reach this state, esterification reactions are essential. The reaction mechanism for acid
+catalyzed-transesterification of ethyl acetate (CH3COOEt) with an unknown alcohol V is
+provided below.
+
+
+
+
+7. Draw the missing structures U, V, W, X.
+
+If transesterification reactions are rapid enough, a vitrimer can easily be deformed. The
+resistance to flow η (viscosity) was measured and 1 / η was shown to follow an Arrhenius law.
+Viscosity η is proportional to the time needed for a material to adjust itself, which is inversely
+proportional to the transesterification reaction rate constant k: 𝜂 ∝ 1/𝑘.
+The plot and table below show that 1 / η follows an Arrhenius law.
+
+
+
+
+        η (Pa s)       6.310·106     3.981·108       3.162·109       7.943·109      3.134·1010
+          ln η           15.66         19.80           21.87           22.80           24.17
+     1000 / T (K−1)       1.8           2.2             2.4             2.5             2.7
+8. Using the data provided in the table, determine the activation energy EA for
+   transesterification in kJ mol‒1.
+The viscosity η of the material can be controlled by changing the reaction conditions.
+
+
+
+51st IChO – Preparatory problems                                                                 49

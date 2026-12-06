@@ -1,0 +1,42 @@
+and they are diastereomers. The question “what is the most likely product” in this
+case relates primarily to constitution and not configuration.
+
+To understand the present reaction in detail one should be aware of the
+conformational equilibria of allylic systems (WHICH IS NOT REQUIRED OF THE
+STUDENTS IN THIS PROBLEM) and some unique properties of the m-
+chloroperbenzoic acid catalyzed oxidation reactions.
+
+Below we present 3 possible favored conformers of the starting allylic alcohol (C1,
+C2 and C3), and the structure of the possible products (P1, P2). Since P1 is the
+preferred product, it is evident that if one starts from conformer C1 (as hinted by
+the setting of the problem), then P1 is formed by the attack of MCPBA on the
+sterically less crowded side of the double bond. If on the other hand one
+assumes that the dominant conformer is C2 (based on knowledge that the
+students are not expected to posses), then the attack of MCPBA occurs on the
+side of the hydroxyl group suggesting that it has a directing effect on the side of
+the epoxidation by MCPBA. If C3 were the dominant conformer one had a great
+difficulty answering the product distribution. It is interesting to note that the minor
+product P2 is preferred by coordination if starting from C1 and preferred by steric
+factors if starting from C2.
+
+           OH               H                       H                          H
+                                 H                           OH
+                                  OH                                                     H
+                        H                       H        H                 H        OH
+                            C1                      C2                         C3
+
+
+
+
+                                     H                                H
+                                 O        H                       O            OH
+                                           OH
+                                 H                                H        H
+                                     P1                               P2
+
+In the everyday practice MOST of the epoxidations by MCPBA occur on the
+sterically less hindered side of the double bond. EXCEPT for allylic alcohols,
+where the hydrogen bonding of MCPBA to the hydroxyl group might alter the
+course of the reaction considerably.
+
+We thank Artiom Cernijenko of Lithuania for pointing out the need of clarification.

@@ -1,0 +1,44 @@
+IChO-2015
+
+
+                                                     [C]
+                  GReaction  GReaction  RT ln          0                                       (2)
+                                                    [A][B]
+where [C], [A], [B] are time variant concentrations inside the reactor in the course of spontaneous
+reaction. Using the law of mass action, relate GReaction to the ratio of rates of forward r1 and reverse
+r–1 reaction (a). Consider both reactions as elementary ones.
+
+
+3.1. Derive the expression (2) for Greaction of the following chemical transformations:
+         (a')     H2(g) + Br2(g) = 2HBr(g)
+         (a'')    H(g) + Br2(g) = Br(g) + HBr(g)
+         (a''')   CaCO3(s) = CaO(s) + CO2(g)
+3.2. For which of these reactions the relation between GReaction and r1, r–1 derived in Problem 2 is
+valid?
+
+
+4. The observed rate of chemical reaction, robs, is defined as robs = r1 – r–1.
+Let reaction (a) proceed spontaneously. At a certain moment
+                  robs / r1 = 0.5,       [A] = 0.5 M, [B] = 1 M, [C] = 2 M.
+Find the equilibrium constant, K, of the reaction (a), T=298K.
+
+
+5. Plot robs as a function of
+         a) r1, at GReaction = const;
+         b) r1, at r–1 = const;
+         c) GReaction, at r1 = const.
+
+
+6. Which thermodynamic and kinetic parameters of a chemical reaction are influenced by a
+catalyst? Put plus (+) into the cell of the Table if a catalyst may cause a change of the corresponding
+parameter, (–) otherwise.
+
+
+Table
+
+         robs                    r1                  r1/r–1         GReaction           robs/r1
+
+
+
+
+                                                        14

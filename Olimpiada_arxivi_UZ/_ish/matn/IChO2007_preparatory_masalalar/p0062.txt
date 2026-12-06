@@ -1,0 +1,38 @@
+                              LIST of R- and S-PHRASES
+                     for the reagents used in Experimental problems
+R-PHRASES
+R5: Heating may cause an explosion
+R8: Contact with combustible material may cause fire
+R9: Explosive when mixed with combustible material
+R10: Flammable
+R11: Highly flammable
+R20: Harmful by inhalation
+R22: Harmful if swallowed
+R23: Toxic by inhalation
+R25: Toxic if swallowed
+R34: Causes burns
+R35: Causes severe burns
+R36: Irritating to eyes
+R37: Irritating to respiratory system
+R40: Limited evidence of a carcinogenic effect
+R43: May cause sensitization by skin contact
+R50: Very toxic to aquatic organisms
+R61: May cause harm to the unborn child
+R20/21/22: Harmful by inhalation, in contact with skin and if swallowed
+R23/24/25: Toxic by inhalation, in contact with skin and if swallowed
+R36/38: Irritating to eyes and skin
+R36/37/38: Irritating to eyes, respiratory system and skin
+R50/53: Very toxic to aquatic organisms, may cause long-term adverse effects in the
+aquatic environment
+
+
+S-PHRASES
+S2: Keep out of the reach of children
+S7: Keep container tightly closed
+S16: Keep away from sources of ignition - No smoking
+S17: Keep away from combustible material
+S22: Do not breathe dust
+
+
+
+                                             62

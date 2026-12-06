@@ -1,0 +1,39 @@
+                             Constants and useful formulas
+Gas constant                R = 8.314 JK–1mol–1
+Avogadro constant           NA = 6.022∙1023 mol–1
+Planck constants            h = 6.626∙10–34 Js
+                               = 1.055∙10–34 Js
+Speed of light              c = 3.00∙108 ms–1
+
+
+Uncertainty relation                        x   p 
+                                                         2
+Gibbs energy of a condensed phase at
+                                            G = pV + const
+pressure p
+Excess pressure caused by surface tension   Pin = 2σ / r
+Relation between equilibrium constant and
+Gibbs energy                                RT ln K =  r G
+Gibbs energy at constant temperature        G = H  T S
+                                            G = G + RT∙ln Q
+Isotherm of a chemical reaction                       product of c(products)
+                                            with Q =
+                                                      product of c(reactants)
+                                                       E 
+Arrhenius equation                          k = A exp   A 
+                                                       RT 
+Osmotic pressure of a solution              p = cRT
+                                                      P0
+Beer- Lambert law                           A = log      = lc
+                                                      P
+
+V(cylinder) = r2h
+S(sphere) = 4r2
+              4 3
+V(sphere) =     r
+              3
+
+
+
+
+                                                                       Official English version

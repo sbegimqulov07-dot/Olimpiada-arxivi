@@ -1,0 +1,47 @@
+    33rd International Chemistry Olympiad ∗ Preparatory Problems
+         whose activation energy is about – 6 kJ mol−1.
+
+         One of the proposed mechanisms of this reaction is :
+
+         I + Ar + Ar = IAr + Ar              K" : equilibrium constant
+
+
+         IAr + I       →
+                        k3
+                                I2 + Ar
+
+
+         where IAr is a very loosely bound species.
+
+         i.     Assume that the second step is rate determining and obtain the rate
+                law for the reaction.
+
+         ii.    Give a possible explanation of why the activation energy for the iodine
+                recombination is negative.
+
+
+Problem 4 Enzyme catalysis
+
+Enzymes play a key role in many chemical reactions in living systems. Some
+enzyme-catalysed reactions are described in a simple way by the Michaelis-Menten
+mechanism, as given below.
+                                  k2
+                k1
+E + S                    ES             E + P
+                k1'
+where E stands for the enzyme, S stands for the substrate on which it acts and P,
+the end product of the reaction. k1 and k1' are the forward and backward rate
+constants for the first step and k2 the forward rate constant for the second step.
+
+Ignore the backward rate for the second step. Also assume that the enzyme
+equilibrates with its substrate very quickly.
+
+a.      In an experiment, the initial rate (of formation of P) is determined for different
+        concentrations of the substrate, keeping the total concentration of enzyme fixed
+        at 1.5 x 10−9 M. The following graph is obtained.
+
+
+
+
+    6                                                               Mumbai, India, July 2001
+6

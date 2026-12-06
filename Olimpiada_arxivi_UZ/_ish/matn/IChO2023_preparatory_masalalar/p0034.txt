@@ -1,0 +1,74 @@
+                                                                                               Q5-3
+Preparatory Problems (Theory)
+
+
+
+                                                                                                English (Official)
+
+
+
+    5.7     Starting from a 1,5 diene, give the product resulting from the flash bishydroxylation.
+            based on the fact that one equivalent of water is released during the reaction.
+
+
+
+
+    5.8     Give the product if a 1,6 diene is used instead (same conditions)?
+
+
+A similar reactivity (but not catalytic) can be observed by the addition of K[MnO4 ] to a basic aqueous
+solution of an alkene. However, permanganate has a high oxidative potential and can lead to over-
+oxidation and oxidative cleavage. Table 1 and 2 show the half-reactions of Mn in H2 O at pH 0 and pH
+14.
+
+
+                           Redox Reactions at pH 0                                    E0 / V
+                           Mn   2+
+                                     + 2e → Mn
+                                           −
+                                                                                      −1.18
+                           Mn   3+
+                                     + e → Mn
+                                       −               2+
+                                                                                      1.51
+                           MnO2 + 4 H3 O + e → Mn  +        −         3+
+                                                                           + 6 H2 O   0.95
+                           H3 MnO4 + H3 O + e → MnO2 + 3H2 O
+                                                   +        −
+                                                                                      2.90
+                           H2 MnO4 + H3 O + e → H3 MnO4 + H2 O
+                                                   +        −
+                                                                                      1.28
+                              4 + 2H3 O + e → H2 MnO4 + 2H2 O
+                           MnO−        +   −
+                                                                                      0.92
+                                                                Table 1
+
+
+
+                          Redox reactions at pH 14                                     E0 / V
+                          Mn(OH)2 + 2e → Mn + 2OH
+                                               −                      −
+                                                                                       −1.56
+                          Mn2 O3 + 3H2 O +2e− → 2Mn(OH)2 + 2OH−                        −0.25
+                          2MnO2 + H2 O + 2e− → Mn2 O3 + 2OH−                           0.15
+                          MnO3−
+                             4 + 2H2 O + e → MnO2 + 4OH
+                                          −             −
+                                                                                       0.97
+                          MnO2−
+                             4 + e → MnO4
+                                  −     3−
+                                                                                       0.27
+                          MnO−
+                             4 + e → MnO4
+                                  −     2−
+                                                                                       0.56
+                                                                Table 2
+
+
+    5.9     Draw the Frost diagram for manganese in H2 O at pH 0 and pH 14 based on the data in
+            Table 1 and 2.
+
+
+    5.10    At what pH does [MnO4 ]− have the lower reduction potential: pH 0 or pH 14?

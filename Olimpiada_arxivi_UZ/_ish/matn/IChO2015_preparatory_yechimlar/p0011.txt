@@ -1,0 +1,49 @@
+IChO-2015                                                      Solutions to Preparatory Problems
+
+6.      Table.
+
+         r                       r1                  r1/r–1               GReaction            r/r1
+
+        +                        +                        –                   –                      –
+
+
+
+
+Problem 6. Catalytic transformation of a single molecule on a single
+nanoparticle
+
+
+1. a) VAu nano = 4/3πR3 = 1.1310–19 cm3, mAu nano =1.1310–19 cm3  19.32 g/cm3 = 2.1810–18 g,
+NAu atoms = 2.1810–18 g / 196.97  6.021023 = 6675 atoms.
+
+
+b) f = Vsurface / VAu nano = (VAu nano – Vcore) / VAu nano = 1 – (r3(core)/r3(Au nano)) = 1 – (3–0.7)3/33 =
+0.55.
+
+
+2. Suppose you detect a signal from a particular 1μm2 area. The probability to have one particle
+within this area is 0.035. For two particles such probability is (0.035)2 and for three it is equal to
+(0.035)3 etc.
+The probability that the detected signal originates from a single Au nanoparticle is:
+                                 0.035                        0.035
+                p                                                     1  0.035  0.965  96.5%
+                     0.035  0.0352  0.0353  ......         1
+                                                                    1
+                                                          1  0.035
+
+
+3. В is the only fluorescent molecule in the system. The fluorescence of B in the solution could not
+be detected under the experimental conditions. Thus the signal is detectable as long as B is seating
+on the Au nanoparticle. The consistent height of the peaks (Fig.2) indicates that each peak comes
+from a single molecule – were it from many molecules, the peaks would have variable heights
+depending on the number of molecules.
+
+
+4. [τ2] is an average time necessary to desorb a single molecule B from a single catalytic site on Au
+nanoparticle. The rate of desorption of B molecules from a single catalytic site of Au nanoparticle is
+                              rdes  [ 2 ]1  kdes {molecules of B desorbed / time}
+
+where kdes is the rate constant for one catalytic site.
+
+
+                                                          11

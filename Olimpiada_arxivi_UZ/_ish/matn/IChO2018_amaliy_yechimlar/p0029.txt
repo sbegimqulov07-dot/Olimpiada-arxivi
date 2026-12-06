@@ -1,0 +1,40 @@
+                                                                                 XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+Marking notes
+
+P3.2   Full points if relative deviation is lower than ±1.5% of the master value.
+       Acquired points are calculated from the following equation:
+       Score = 32.0 – 8.0 × |(V2student – V2master) / V2master| × 100,
+       0 points if relative deviation is higher than ±4.0% of the master value.
+       V2master = 13.10, 17.20, or 20.65 cm3
+
+
+P3.5   Full points if relative deviation is lower than ±4.0% of the master value.
+       Acquired points are calculated from the following equation:
+       Score = 21.81818 – 1.45455 × |(V5student – V5master) / V5master| × 100,
+       0 points if relative deviation is higher than ±15.0% of the master value.
+       V5master = from 7.54 to 16.12 cm3
+
+
+P3.7   Full points if relative deviation is lower than ±0.5% of the master value.
+       Acquired points are calculated from the following equation:
+       Score = 25.0 – 10.0 × |(V7student – V7master) / V7master| × 100,
+       0 points if relative deviation is higher than ±2.5% of the master value.
+       V7master = 17.15 or 18.41 cm3
+
+
+
+Replaced chemicals and equipment
+                                                                               Signature
+             Item or incident                     Penalty
+                                                                     Student          Lab assistant
+
+                                                     0 pt
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                          28

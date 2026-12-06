@@ -1,0 +1,46 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+2nd theoretical tour                                                                          Solutions
+                                [ HA 2 - ] × [OH - ] [ HA 2- ] × [OH - ] × [ H + ] K w
+                         K. =                       =                             =    Þ
+                                      [ A 3- ]             [ A 3- ] × [ H + ]       K3
+                         Kw     [OH - ] 2                   [ A 3- ] 0 - [OH - ]
+                            = 3-              Þ K 3 = K w ×
+                         K 3 [A ] 0 - [OH - ]                    [OH - ] 2
+
+                                    0.1 - 10-1.79
+                            K 3 = 10-14 ×         = 3.18 × 10-12 = pK 3 = 11.50
+                                     (10-1.79 )2
+Thus, we have found the third dissociation constant:
+                                              [A 3- ] × [ H + ]
+                                                K 3. =
+                                                [ HA 2 - ]
+      When two given concentrations are the same, we obtain:
+                            [ A 3- ] = [ HA 2 - ] Þ K 3 = [ H + ] Þ pK 3 = pH
+Graphically, the equality of these concentrations corresponds to the intersection of the third and
+fourth curves. Hence, this intersection point on the graph corresponds to рН 11.50.
+      Regarding the acidic salt, it can be either Na2HA or NaH2A. Graphically pH of acidic salts
+corresponds to the maximum content of a given anion in the solution: HA2– or H2A–. It can be seen
+from the graph that the disubstituted Na2HA salt cannot have a pH of 4.50, since in that case the left
+part of the distribution diagram would go behind pH –20 or even –30. Thus, the acidic salt is
+NaH2A, and the maximum concentration of H2A– corresponds to a pH of 4.50. The same value is
+the arithmetic average of pK1 and pK2, which will allow us to find the maximum of the second
+curve more accurately.
+      Having these two points on the graph (pH 4.50 and 11.50), we can restore the pH scale,
+knowing that each intersection of the two curves gives the corresponding pK (similarly to the
+example above). As a result, we get graphically рК1=2.0, рК2=7.0 and рК3=11.5, thus К1=10–2.0,
+К2=10–7.0, К3=10–11.5 (1 point for each correct answer, 5 points in total).
+6.    The sodium chromate serves as indicator, since a characteristic yellow precipitate of silver
+chromate is formed on the complete precipitation of Ag3A:
+                                            2Ag+ + CrO42– → Ag2CrO4
+Sodium acetate is necessary to neutralize the solution, since a strong acid forms during titration
+(0.75 points for each correct answer, 1.5 points in total):
+                                     AgNO3 + H3A → Ag3A + 3HNO3
+                                       H+ + CH3COO– ® CH3COOH
+7.    Let us calculate the amount of acid H3A·0.5H2O containing in an aliquot, starting from the
+above reaction equation. The average volume of the solution of silver nitrate is 12.175 mL (the third
+titration is not taken into account as outlier). The amount of silver nitrate is:
+
+                   n ( AgNO3 ) = CM ( AgNO3 ) ×V = 0.500× 0.012175 = 6.0875×10-3 mol
+
+
+                                                         - 17 -

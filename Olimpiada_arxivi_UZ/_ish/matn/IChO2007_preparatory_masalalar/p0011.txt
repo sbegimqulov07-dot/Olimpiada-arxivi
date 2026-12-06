@@ -1,0 +1,49 @@
+                                Y HHal = ccov Y H:Hal + cion Y H+ Hal-
+L. Pauling in his famous book «The nature of the chemical bond» (1947) claimed that in
+the HCl molecule the chemical bond is 17% ionic in character. Find the absolute values of
+ccov and cion for HCl.
+
+
+4. One of the benzene wavefunctions can be presented as a linear combination of wave-
+functions that correspond to two Kekule and three Dewar structures:
+
+
+
+              Y = Y + Y + Y + Y + Y
+                  C6H6
+
+
+
+
+What is the total contribution of the Kekule structures to this electronic state of benzene?
+
+
+In chemical reactions molecular structure changes over time so that the electronic state of
+a molecule is a function of time. In some cases structure of a molecule can be presented
+by a superposition of the initial and final states with time-dependent coefficients.
+
+
+Let’s assume that a molecule oscillates between two pure states, one with a wave function
+Y1, and another with a wavefunction Y2, with the frequency w. Initially (t = 0) the molecule
+is in the pure first state and after a half-period (t = p/w) – in the second pure state.
+
+
+5. Find the time-dependent coefficients of the superposition of these states describing the
+electronic structure of the molecule. Write the total wave function at a quarter of a period.
+
+
+
+
+Problem 3. QUANTUM UNCERTAINTY
+
+
+One of the main quantum laws relates the uncertainties of position Dx and momentum Dp
+of quantum particles. The uncertainty product cannot be less than a fixed value – a half of
+Planck’s constant:
+                                                        h
+                                           Dx × Dp ³
+                                                        2
+
+
+
+                                                 11

@@ -1,0 +1,42 @@
+                                                                                Q6-5
+IChO
+
+
+
+                                                                                            English (Official)
+
+
+
+
+                                                    Fig. 1
+
+
+A can be synthesized by thermal decomposition (pyrolysis) of complex B, which is formed by mixing metal
+chlorides in dilute aqueous ammonia solution containing squaric acid C4 H2 O4 , i.e., a diacid. The pyrolysis
+behavior of B in dry air shows a weight loss of 29.1% up to 200 °C due to the loss of crystallization water,
+followed by another weight loss up to 700 °C due to the release of CO2 . The total weight loss during the
+formation of A from B is 63.6%. It should be noted that only water and CO2 are released in the pyrolysis
+reaction.
+
+    B.1      Write the chemical formulae for A and B.                                               6pt
+
+
+  The unit cell shown in Fig. 1 contains four La3+ , two Cu2+ , and eight O2− ions. Therefore, A: La2 CuO4 .
+  As the formula weight of La2 CuO4 is 405.3, that of B should be 1113.5 considering the following
+  equation: 405.3 ÷ (1 – 0.636). Given that the weight loss due to crystallization water is 29.1%, the
+  number of molecules of crystallization water is 18.00 considering the following equation: (1113.5
+  × 0.291) ÷ 18 (18H2 O; M = 324). Complex B is a trinuclear complex that consists of two La3+ and
+  one Cu2+ ions. Considering that the synthetic solution is basic, the squaric acid is deprotonated and
+                                         2−
+  coordinates to the metal ion as C4 O4 . The number of squaric acid molecules is 4.00 based on the
+                                                                     2−
+  following equation: (1113.5 – 138.9 × 2 – 63.5 – 324) ÷ 112 (C4 O4 ; M = 112). B: La2 Cu(C4 O4 )4 (H2 O)18
+  (La2 CuC16 O34 H36 )
+
+  6 points in total (2 and 4 points for A and B, respectively). Partial credit of 2 points for the correct
+  number of crystallization water (La2 Cu(H2 O)18 ) for B. (full marks are also given for A: La4 Cu2 O8 and
+  B: La4 Cu2 (C4 O4 )8 (H2 O)36 (La4 Cu2 C32 O68 H72 ), which correspond to the numbers of elements in the
+  unit cell)
+
+
+    B.2      Calculate 𝑙𝑥 and 𝑙𝑧 using Fig. 1.                                                      4pt

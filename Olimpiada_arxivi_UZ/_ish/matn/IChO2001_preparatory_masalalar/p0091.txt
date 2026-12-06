@@ -1,0 +1,50 @@
+                                33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+      The time t = T when N2 is maximum is given by the condition
+
+
+       dN2
+                 =0
+        dt t = T
+
+      which gives
+
+             1
+             ln
+            2
+      T=          = 24.9 d
+         1 −  2
+      At t = T, N2 can be calculated from above.
+
+      N2 = 2.04 x 1012
+
+      Mass of 210Po at t = T,
+
+      = 7.11 x 10−10 g
+
+c.    α-disintegration rate of 210Po at t = T
+
+      = 1.18 x 105 dps
+
+      At t = T
+
+      β - disintegration rate of 210Bi
+
+      = α-disintegration rate of 210Po = 1.18 x 105 dps
+
+9.    Redox reactions
+
+a.
+      i.     Over-all reaction
+
+              Sn 2 + + 2Fe 3 + → Sn 4 + + 2Fe 2 +            E ° = + 0.617 V
+
+              û G ° = − nFE ° = − 2FE °
+                                 = − 2 × 96485 × 0.617 V
+                                 = − 119 KJ
+
+
+
+
+ Mumbai, India, July 2001                                                              71
+                                                                                        71

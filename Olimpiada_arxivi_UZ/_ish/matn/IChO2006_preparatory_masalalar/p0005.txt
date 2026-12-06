@@ -1,0 +1,47 @@
+                               38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 3: Spectroscopy of interstellar molecules
+
+Atoms in interstellar space seldom meet. When they do (most likely on ice surfaces),
+they produce radicals and molecules. These species, some of which presumably
+played a role in the origin of life, have been identified through the use of different
+spectroscopic methods. Absorption spectra of interstellar species can be observed by
+using the background radiation as the energy of excitation. Emission spectra from
+excited species have also been observed. Simple diatomic fragments such as CH and
+CN were identified in interstellar space over 60 years ago.
+
+
+3-1. The background electromagnetic radiation in the interstellar space has a
+    characteristic energy distribution related to the temperature of a blackbody source.
+    According to Wien’s law, the wavelength (λ) corresponding to the maximum light
+    intensity emitted from a blackbody at temperature T is given by Tλ = 2.9 x 10-3 m K.
+    Let’s consider a region near a star where the temperature is 100 K. What is the
+    energy in joule of a photon corresponding to the peak emission from a blackbody
+    at 100 K?
+
+
+When molecules with non-zero dipole moments rotate, electromagnetic radiation can
+be absorbed or emitted. The spectroscopy related to molecular rotation is called
+microwave spectroscopy, because the electromagnetic radiation involved is in the
+microwave region. The rotational energy level of a diatomic molecule is given by EJ =
+J(J+1)h2/8π2I where J is the rotational quantum number, h is the Planck constant, I is
+the moment of inertia, µR2. The quantum number J is an integer increasing from 0 and
+the reduced mass µ is given by m1m2/(m1+m2) for diatomic molecules (m1 and m2 are
+masses of the two atoms of the molecule). R is the distance between the two bonded
+atoms (bond length).
+
+
+3-2. Carbon monoxide is the second most abundant interstellar molecule after the
+    hydrogen molecule. What is the rotational transition (change of J quantum
+    number) with the minimum transition energy? What is the minimum transition
+    energy of the 12C16O rotation in joule? The bond length of CO is 113 pm. Compare
+    the transition energy of CO with the radiation energy in problem 3-1. What does
+    the result imply? The distribution of molecules in different energy levels is related
+    to the background temperature, which affects the absorption and emission spectra.
+
+
+
+
+                                           5

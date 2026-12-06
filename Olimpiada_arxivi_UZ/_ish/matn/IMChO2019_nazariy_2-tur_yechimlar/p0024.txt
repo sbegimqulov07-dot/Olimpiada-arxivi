@@ -1,0 +1,45 @@
+53rd International Mendeleev Olympiad, 2019                                                Saint Petersburg
+2nd theoretical tour                                                                              Solutions
+                                                      Literature:
+1. Tumlinson, J. H. et al Sex pheromones produced by male boll weevil: isolation, identification,
+and synthesis. Science 1969, 166, 1010. DOI: 10.1126/science.166.3908.1010.
+2. Hibbard, B. E.; Webster, F. X. Enantiomeric composition of grandisol andgrandisal produced by
+Pissodes strobi and P.nemorensis and their electroantennogram response to pure enantiomers. J
+Chem Ecol 1993, 19, 2129. Doi: 10.1007/BF00979652
+3. Rosini, G et al. Stereoselective total synthesis of racemic grandisol via 3-oximino-1.4.4-
+trimethylbicyclo[3.2.0]heptane, an improved practical procedure. Tetrahedron 1986, 42, 6027. doi:
+10.1016/S0040-4020(01)96088-0.
+4. Webster, F. X., Silverstein, R. M. Synthesis of optically pure enantiomers of grandisol. J. Org.
+Chem. 1986, 51, 5226 doi: 10.1021/jo00376a033.
+5. Burckle, A. J.; Vasilev, V. H.; Burns, N. Z. A Unified Approach for the Enantioselective
+Synthesis of the Brominated Chamigrene Sesquiterpenes Angew. Chem. Int. Ed. 2016, 55, 11476.
+doi: 10.1002/anie.201605722
+Problem 3 (author Shved E.N.)
+1.        Determination of the compound’s A formula.
+      М(CxHx+yOy) = 12x + x + y + 16y = 13x + 17y; w(H) = (x + y)·100%/(13x + 17y) = 6.85%;
+x = 1.5y, то есть y = 2, x = 3, the simplest formula of А is С3Н5О2. Since 2 equivalents of alkali are
+used for titration of A and the number of hydrogen atoms in С3Н5О2 is odd, the final formula of A
+is С6Н10О4. Structural formula – HOOC–(C4H8)–COOH. Taking into account the structure of I A is
+HOOC–(CH2)4–COOH. Stage А → В – cyclization. Stage С → D – formation of [2,4]spirocycle.
+Consequently, a [2+1]cycloaddition occurs leading to a structure that has three nonequivalent
+
+                                                                  D
+proton groups:
+Scheme:
+                      O   Ba(OH)2/3000C                     Ph3P CH2        CH2I2/Zn, Cu
+                                              O                                                       D
+     HO
+                          OH                      B         - Ph3PO    C
+          O      A                                                                    H2/PtO2
+
+                                                                                                      I
+
+(1 point for formula and structure А, 0.5 point for each structure, 2.5 points in total)
+2.        Analysis of the structures E and III allows us to conclude that E contains СН3–С–СН3
+fragment, therefore, E – CH3–CO–CH3. A comparison of structures II and G reveals that G
+contains 7 carbon atoms. Taking into account that G is a homologue of A and contains in the 1Н
+NMR spectrum three singlet (3 : 2 : 1), then G is HOOC–CH2–C(CH3)2–CH2–COOH. Structure F
+is determined by comparison with III and E. Since III is formed by condensation with carbonyl
+compound E, then F must contain an active methylene group. Therefore, F is NC–CH2–CONH2.
+The scheme of transformation of E into II (0.5 points for each structure, 3 points in total):
+                                                         - 24 -

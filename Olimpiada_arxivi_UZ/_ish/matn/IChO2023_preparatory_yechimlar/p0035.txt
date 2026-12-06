@@ -1,0 +1,49 @@
+12.6
+                                                                                           dK
+Indeed, as K depends directly on G o which is defined at constant pressure,                   = 0 , thus
+                                                                                            dP
+K = f ( P ) is itself a linear function with the slope tg = 0 . In fact, any other set of axes, where y-
+axis is a function of K and x-axis is the function of P, can be chosen in this case to represent a linear
+graph with the slope 0 as well.
+C. Example mathematical function
+12.7
+The completed table:
+
+                                                                       Horizontal        Vertical
+         No.           Linearized equation                Slope
+                                                                       intercept        intercept
+                           x 1       b
+          1                  = x+                         1/a             –b              b/a
+                           y a       a
+                           1 b 1 1
+          2                  =  +                         b/a            –1/b             1/a
+                           y a x a
+                                   y
+          3                y = −b  + a                    –b              a/b              a
+                                   x
+
+
+D. Helix function
+
+12.8
+
+The helix height is the z value as the initial point of the function has z = 0. When the helix completes
+one turn the length projection on the horizontal XY-plane is a complete circle with the radius r and,
+thus, circumference 2πr. Having the helix angle α as a parameter, we could find the height of one
+turn (known as pitch): p = 2πr·tgα. If the helix has N turns (N = β/2π), the total height is z = N·p =
+β·r·tgα.
+
+12.9
+
+As tgα ≈ α for very small values of α, the height z will be a linear function of α·β at any β values and
+very small values of α.
+
+12.10
+
+The linearization of z as a function of x or y is not possible: z depends linearly on β, while x = r·sinβ
+represents a periodic function (similarly for y). We can write that β = arcsin(x/r) and
+z = arcsin(x/r)·r·tgα, but we will obtain multiple possible values of z for any given value of x ≤ r (or y
+≤ r), which can also be seen directly from the figure. Therefore, we can’t perform this linearization
+as for any linear function, only one value corresponds to one argument (and vice versa).
+
+12.11

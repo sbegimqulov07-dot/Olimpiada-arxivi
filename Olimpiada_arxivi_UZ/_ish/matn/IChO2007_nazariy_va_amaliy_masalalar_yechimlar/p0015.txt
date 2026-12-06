@@ -1,0 +1,66 @@
+Problem 8. ATRP allows new polymers
+
+ATRP (Atom Transfer Radical Polymerization) is one of the most promising novel approaches
+towards polymer synthesis. This modification of radical polymerization is based on a redox
+reaction of organic halides with complexes of transition metals, Cu (I) in particular. The process
+can be described by the following scheme (M – monomer, Hal – halogen):
+
+
+                    R-Hal+Cu(+)Hal(Ligand)k
+                                                  kact
+                                                                      
+                                                                     R +Cu(2+)Hal2(Ligand)k
+                                                  kdeact
+                                                                kP +M
+
+                   R-M-Hal+Cu(+)Hal(Ligand)k
+                                                  kact
+                                                                       
+                                                                 R-M +Cu(2+)Hal2(Ligand)k
+                                                  kdeact
+
+
+
+                                                                 
+
+                                                                          
+                                                                kp     +(n-1)M
+                                                  kact
+                               (+)
+                   R-Mn-Hal+Cu Hal(Ligand)k                          R-Mn +Cu(2+)Hal2(Ligand)k
+                                                  kdeact
+
+
+                                         
+                                     R-My +R-Mx
+                                                           kt
+                                                                          R-M(y+x)R
+
+
+
+
+The reaction rate constants are:
+kact - all activation reactions, kdeact – all reversible deactivation reactions, kp - chain propagation,
+and kt - irreversible termination.
+
+
+8.1.1 Write down expressions for the rates of ATRP elementary stages: activation (vact),
+deactivation (vdeact), propagation (vp) and termination (vt). Write down generalized equation
+assuming just one reacting species R’X, where R’ means any of R- or R-Mn- and X means Hal.
+
+Consider that the total number of polymeric chains is equal to that of initiator molecules.
+Assume that at each moment throughout polymerization all chains are of the same length.
+
+8.1.2 Compare the rate of deactivation to the rates of ATRP elementary stages.
+
+Dependence of monomer concentration ([M]) on reaction time (t) for ATRP is:
+                                      [M ]               
+                                  ln          =  k p [R ]  t ,
+                                      [ M ]0 
+
+[M]0 - initial monomer concentration, kp – rate constant of propagation, [R∙] – concentration of
+active radicals.
+
+To prepare a polymer sample by using ATRP, catalytic amounts of CuCl, organic ligand (L) and
+31.0 mmol of monomer (methylmethacrylate, or MMA) were mixed. The reaction was initiated
+                                                                    Official English version

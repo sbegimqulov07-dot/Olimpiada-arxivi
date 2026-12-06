@@ -1,0 +1,63 @@
+8. (i) b, (ii) c
+Problem 23: Titrations of weak acids
+The titration reaction is
+CH3COOH + OH-           CH3COO- + H2O
+a) Initial pH
+The pH of the solution before the titration begins, is calculated by the acid
+dissociation constant and the initial concentration of CH3COOH:
+CH3COOH          CH3COO- + H+
+From the acid dissociation constant expression:
+      [CH3COO - ][H + ]
+ Ka =                    = 1.8 × 10 -5
+         [CH3COOH]
+the concentration of H+ can be calculated:
+[H + ] = 1.8 × 10 -5 × 0.1000 = 1.34 × 10 −3 M and pH = 2.87
+b) pH after the addition of 10.00 cm3 of titrant
+The solution contains acetic acid and sodium acetate. Therefore it is a buffer solution.
+The concentration of each constituent is calculated:
+                   (50.00 cm 3 × 0.1000 M) - (10.00 cm 3 × 0.1000 M)
+[CH3COOH] =                                                            = 0.0667 M
+                                        60.00 cm 3
+                 10.00 cm 3 × 0.1000 M
+[CH3COO - ] =                              = 0.01667 M
+                         60.00 cm 3
+These concentrations are then substituted into the dissociation constant expression of
+acetic acid for calculating the concentration of [H+]:
+                        0.0667
+[H + ] = 1.8 × 10 −5 ×          = 7.20 × 10 −5 M and pH = 4.14
+                       0.01667
+c) pH at the equivalence point
+At the equivalence point, all acetic acid has been converted to sodium acetate and the
+pH is calculated from the hydrolysis of acetate ions:
+CH3COO- + H2O             CH3COOH + OH-
+The volume of titrant     required for the equivalence point (Vep) is calculated:
+        50.00 cm 3 × 0.1000 M
+Vep =                            = 50.00 cm 3
+               0.1000 M
+and the total volume of solution is 100.0 cm3. Therefore, at this point of the titration
+[CH3COOH] = [OH-] and
+                50.00 cm 3 × 0.1000 M
+[CH3COO - ] =                     3
+                                           − [OH - ] ≈ 0.0500 M
+                      100.0 cm
+      - 2
+  [OH ]       K     1.00 × 10 −14
+                                    = 5.56 × 10 −10
+                w
+           =      =           −5
+ 0.0500 M Ka         1.8 × 10
+[OH - ] = 0.0500 × 5.56 × 10 −10 = 5.27 × 10 −6 M
+pOH = 5.28 and thus pH = 14-5.28 = 8.72
+d) pH after the addition of 50.10 cm3 of titrant
+At this stage, all acetic acid has been converted to sodium acetate and the pH of the
+solution is calculated by the excess of sodium hydroxide, which has been added:
+         (50.10 cm 3 × 0.1000 M) - (50.00 cm 3 × 0.1000 M)
+[OH ] =
+     -
+                                       3
+                                                           = 1.0 × 10 − 4 M
+                              100.1 cm
+Therefore pOH = 4.00 and pH = 10.00
+
+
+                                            55

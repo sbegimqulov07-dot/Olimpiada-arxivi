@@ -1,0 +1,43 @@
+52nd International Mendeleev Olympiad, 2018                                                          Minsk
+2nd theoretical tour                                                                              Solutions
+shows that rubidium is a matching element. The third variant – (X3)Ag2[Bi(NO2)6] – also does not
+fit because in this case:
+               Ar ( X3) = 171.27 - 107.87 = 63.40 or         Ar ( X3) = 170.81 - 107.87 = 62.94
+so, there are not adequate variants for metal X3. That means that the only acceptable variant for X3
+is Rb, then F = Rb2Ag[Bi(NO2)6].
+      Thus, the right answers in the third part of the problem are: X3 – Rb, the corresponding initial
+chloride is RbCl (1 point), F = Rb2Ag[Bi(NO2)6] (0.75 point). Since that moment, the idea of the
+problem – qualitative analysis of the mixture of alkaline metals salts – can be noticed
+      Finally, the last metal X4 can be determined. Reagent F is a complex sodium salt of cobalt. It
+can be clear enough already, that it is sodium hexanitritocobaltate(III), a reagent for potassium
+anions precipitation, which corresponds to the above mentioned idea of the problem. The same
+answer can be obtained using calculations. So, F can be presented as Nax[CoLy], where
+x + 2 = y (complex of Co2+) or x + 3 = y (complex of Co3+), and y = 4 or y = 6 (characteristic
+coordination numbers of cobalt, L is a monodentate anionic ligand). Then the molecular mass of L
+is:
+                                  æ 58.93                    ö 1 344.98 - 22.99 x
+                        M r (L) = ç        - 58.93 - 22.99 x ÷ =
+                                  è 0.1459                   øy         y
+                         F       Na2[CoL4]      Na4[CoL6]      Na[CoL4]     Na3[CoL6]
+                        Mr(L)      74.75          42.17         80.50         46.00
+
+The most probable variant is the last one, because it exactly matches the nitrite ion, i.e. complex G
+is Na3[Co(NO2)6].
+      For determination of H and X4 the attention should be paid on the phrase “in the presence of
+remaining silver nitrate in the solution”, which again points to the presence of Ag+ in H. Then its
+formula can be presented as (X4)Ag[Co(NO2)6], (X4)2Ag[Co(NO2)6] or (X4)Ag2[Co(NO2)6] by
+analogy with variants for F. For the first variant:
+                                                           æ      1       ö
+                   Ar ( X4) = (107.87 + 58.93 + 6 × 46.01) ç           - 1÷ = 78.21 .
+                                                           è 1 - 0.1501 ø
+There are no double charged metals with such a relative atomic mass, that is why this variant does
+not fit. For the second variant Ar(X4) will be 2 times less than for the first one, i.e.
+Ar ( X4) = 78.21/ 2 = 39.11 , that corresponds to potassium and correlates with the idea of the task.
+The third variant also does not match, because in this case:
+                                                                 æ      1       ö
+                     Ar ( X4) = ( 2 ×107.87 + 58.93 + 6 × 46.01) ç           - 1÷ = 97.26 ,
+                                                                 è 1 - 0.1501 ø
+and there are no single charged metals with such a relative atomic mass. Then X4 is K, and H is
+K2Ag[Co(NO2)6].
+
+                                                    - 22 -

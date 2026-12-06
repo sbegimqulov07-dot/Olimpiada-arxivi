@@ -1,0 +1,48 @@
+Problem 5. Count the number of states
+
+Boltzmann defined entropy as a measure of the number of possible microscopic states of a system, W,
+as:
+                                            𝑆 = 𝑘= ln𝑊
+Here, 𝑘= is the Boltzmann constant. Hereafter, it is assumed that neither energy nor particles are
+exchanged between the system of interest and the surrounding environment, and that the system is in
+equilibrium at a constant temperature. In addition, the gas atoms and molecules (henceforth referred
+to as ‘molecules’) are assumed to behave as an ideal gas.
+Now, let us explore the entropy of gas molecules using this definition in Questions 1–7.
+
+Assume that ten molecules are arranged in two chambers separated by a wall, A and B, with four
+molecules in A and six in B. We describe this microscopic state as (4,6).
+
+
+
+
+ Figure 1. Example of a microscopic state in which ten molecules are distributed in two chambers.
+
+The number of cases in which 10 molecules result in a (4,6) arrangement is calculated as:
+                                 𝑊(4,6) = 4( 𝐶8 = 10!/6! 4! = 210
+For (5,5):
+                                 𝑊(5,5) = 4( 𝐶A = 10!/5! 5! = 252
+Thus, W(5,5) is larger than W(4,6). In this system, the number of cases represents the number of states
+for a specific arrangement of gas molecules in the two chambers.
+
+1.   Calculate W(40,60) and W(50,50) with 2 significant digits using the following approximate
+     formula for a factorial:
+                  𝑛 0
+     𝑛! ≃ √2𝜋𝑛 r s
+                  𝑒
+
+Removing the boundary wall that separates the two chambers in Figure 1 allows the molecules to move
+throughout the entire container. Assume that it is possible to measure the arrangement of the molecules
+instantly after the removal of the wall. If this measurement is performed a sufficiently high number of
+times, the probability that a state with an arrangement (n,m) will be found can be calculated.
+
+2.   Calculate the arrangement (𝑛∗ , 𝑁 − 𝑛∗ ) with the highest probability of occurrence for N = 10 and
+     100, as well as the corresponding probability of occurrence for each state. Moreover, calculate
+     the probability of observing a state in which 𝑛∗ is in the range 𝑛∗ – 0.02 N ≤ 𝑛∗ ≤ 𝑛∗ + 0.02 N for
+     N = 10 and N = 100. Here both N and n* are integers.
+
+Let us consider the space inside chamber A, whose volume V1 is composed of small subsections DV.
+As a molecule in the chamber is located in one subsection at any given time, the total number of
+possible locations of the molecule in the chamber WA is given by 𝑊< = 𝑉4 /Δ𝑉. Likewise, the number
+of possible locations for a molecule that can access the whole chamber, whose volume is V2, can be
+
+                                                  23

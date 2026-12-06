@@ -1,0 +1,36 @@
+32nd IChO • Problem 2                                                Student Code
+2-3   Calculate the temperature at which the equilibrium water vapour pressure is 1.00 bar in the
+      system described in problem 2-2. Assume that H and S are temperature independent.
+
+
+
+
+Corrosion of metals is associated with electrochemical reactions. This also applies for the
+formation of rust on iron surfaces, where the initial electrode reactions usually are:
+
+(1)   Fe(s)             Fe2+(aq) + 2e–
+
+(2)   O2(g) + 2H2O(l) + 4e–                     4OH–(aq)
+
+
+An electrochemical cell in which these electrode reactions take place is constructed. The
+temperature is 25 ºC. The cell is represented by the following cell diagram:
+
+      Fe(s)  Fe2+(aq)  OH–(aq), O2(g)  Pt(s)
+
+Standard electrode potentials (at 25 ºC):
+
+        Fe2+(aq) + 2e–                          Fe(s)           E = – 0.44 V
+
+        O2(g) + 2H2O(l) + 4e–                   4OH–(aq)         E = 0.40 V
+
+Nernst factor:           R T ln10 / F = 0.05916 volt (at 25 ºC)
+Faraday constant:        F = 96485 C mol–1
+
+2-4   Calculate the standard electromotive force (the standard cell voltage), E ,
+      at 25 ºC.
+
+
+
+
+17/09/09-13:21                                                                                7 of 56

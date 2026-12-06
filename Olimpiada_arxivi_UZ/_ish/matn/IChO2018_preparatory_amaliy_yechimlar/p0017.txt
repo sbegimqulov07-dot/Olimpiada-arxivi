@@ -1,0 +1,42 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P7. Meerwein–Ponndorf–Verley reduction
+P7.1–P7.4      Characteristics and yield of the product:
+     TLC analysis (silica gel, hexanes/ethyl acetate 6:1): Rf(ketone) = 0.37; Rf(alcohol) = 0.13
+     Product: white crystals, yield after crystallization from hexanes 145 mg (72%), melting point
+     72.0–73.0 °C (hexanes).
+
+
+P7.5 m(iPrOH) = V(iPrOH) x d(iPrOH)
+     m(iPrOH) = 4 cm3 x 0.786 g cm−3 = 3.144 g
+     m(H2O) = m(iPrOH) x w(H2O)
+     m(H2O) = 3.144 g x 0.002 = 6.3 x 10−3 g
+     n(H2O) = m(H2O) / M(H2O)
+     n(H2O) = 6.3 x 10−3 g / 18.01 g mol−1 = 3.5 x 10−4 mol = 0.35 mmol
+     The number of moles of water present in 4 cm3 of isopropyl alcohol is 0.35 mmol.
+
+
+P7.6 The products of aluminium isopropoxide hydrolysis are aluminium hydroxide and isopropyl
+     alcohol.
+                            Al(iPrO)3 + 3 H2O → Al(OH)3 + 3 iPrOH
+
+
+P7.7 The spot of the alcohol product has a lower retention factor (shorter distance of the spot
+     from the start) compared to the starting ketone. This is caused by the higher polarity of the
+     alcohol product and the ability of alcohol to act as a H-bonding donor, resulting in a higher
+     affinity to the stationary phase.
+
+
+P7.8 2-Acetonaphthone can be converted to 1-(2-naphthyl)ethanol by the treatment with hydrides
+     such as LiAlH4, NaBH4 or DIBAL-H. Another method for the reduction of ketones is
+     a transition metal catalyzed hydrogenation. Platinum or ruthenium are common catalysts.
+     Complexes of transition metals (e.g. Wilkinson catalyst) can be used in homogeneous
+     catalysis. Complexes with chiral ligands allow stereoselective reduction of ketones.
+
+
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                     www.50icho.eu        16

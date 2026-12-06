@@ -1,0 +1,30 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                            𝜈    1      𝑘
+Wavenumber:             𝜈̃ = 𝑐 = 2𝜋c √𝜇
+
+                                                  𝑚 ⋅𝑚
+Reduced mass µ, for a molecule AX:            𝜇 = 𝑚 A+𝑚X
+                                                   A     X
+
+
+Integrated rate laws:
+
+Zero order:             [A] = [A]0 − 𝑘𝑡
+
+First order:            ln[A] = ln[A]0 − 𝑘𝑡
+
+                         1     1
+Second order:           [A]
+                            = [A] + 𝑘𝑡
+                                 0
+
+
+Arrhenius equation:     𝑘 = 𝐴𝑒 −𝐸a/𝑅𝑇
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu   6

@@ -1,0 +1,48 @@
+                           THE FIRST INTERNATIONAL CHEMISTRY OLYMPIAD
+                                     Prague 1968, Czechoslovakia
+
+
+
+
+PROBLEM 3
+The gas escaping from a blast furnace has the following composition:
+      12.0 volume % of CO2         28.0 volume % of CO
+       3.0 volume % of H2            0.6 volume % of CH4
+       0.2 volume % of C2H4        56.2 volume % of N2
+Problems:
+1. Calculate the theoretical consumption of air (in m3) which is necessary for a total
+     combustion of 200 m3 of the above gas if both the gas and air are measured at the
+     same temperature. (Oxygen content in the air is about 20 % by volume).
+2. Determine the composition of combustion products if the gas is burned in a 20 %
+     excess of air.
+
+
+
+
+SOLUTION
+                                                     O2
+                                                   ________
+1.    2 CO + O2 → 2 CO2                              14
+      2 H2 + O2 → 2 H2O                               1.5
+      CH4 + 2 O2 → CO2 + 2 H2O                         1.2
+      C2H4 + 3 O2 → 2 CO2 + 2 H2O                      0.6
+                                                   _________
+                                                     17.3 parts x 5 = 86.5 parts of the air
+
+
+      200 m3 of the gas ........ 2 x 86.5 = 173.0 m3 of the air
+                                  + 20 %     34.6 m3
+                                           ________________
+                                          207.6 m3 of the air
+
+
+
+2.    207.6 : 5 = 41.52 parts of O2 : 2 = 20.76 parts of O2 for 100 m3 of the gas
+      20.76 x 4 = 83.04 parts of N2 for 100 m3 of the gas
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                   7
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

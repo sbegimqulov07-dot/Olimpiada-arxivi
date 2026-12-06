@@ -1,0 +1,49 @@
+13.1 What is the percentage of light that is absorbed by the sample after a path length
+     of 1 µm?
+13.2 Calculate the number of photons per second absorbed by the sample.
+
+The absorption cross section of a molecule is the effective area that captures all incoming
+photons under low illumination conditions (like an idealized solar cell that would capture all
+light photons hitting its surface). At room temperature, this corresponds roughly to the
+molecular area exposed to the light beam. If you calculate it from the molar absorptivity,
+imagine that all molecules interacting with the light are arranged periodically in a plane
+perpendicular to the incoming light beam.
+13.3 What area is occupied by each molecule?
+13.4 Calculate the molecular absorption cross section in units of Å 2.
+
+A crucial photochemical reaction for life on our planet is photosynthesis, which converts the
+absorbed light energy into chemical energy. One photon of 680 nm is necessary to produce
+one molecule of ATP. Under physiological conditions, the reaction requires an energy of
+59 kJ per mol of ATP.
+13.5 What is the energy efficiency of photosynthesis?
+
+
+
+Problem 14: Observing Single Molecules
+
+Since pioneering work in the early 1990s, the areas of single molecule detection and
+microscopy have exploded and expanded from chemistry and physics into life sciences.
+Great progress came about with the demonstration of room-temperature imaging (with a
+near-field scanning optical microscope) of the carbocyanine dye 1,1'-didodecyl-3,3,3',3'-
+tetramethylindo-carbocyanine perchlorate (diIC12). In this experiment, dye molecules are
+spread on a sample surface and localized according to their fluorescence signals. The
+structure of diIC12 is shown below.
+
+      H3C     CH3              H3C       CH3
+
+                  CH   CH CH
+            N+                       N
+          ( CH2)11                 ( CH2)11
+            CH3                      CH3
+
+                           -
+                       ClO4
+
+14.1 Indicate which part of the diIC12 molecule is responsible for its fluorescence.
+     Mark the correct answer.
+       (1) The benzene rings
+       (2) The dodecyl side chains
+       (3) The four methyl groups at the heterocyclic rings
+       (4) The C-N chain connecting the two benzene rings
+       (5) The perchlorate ion
+20

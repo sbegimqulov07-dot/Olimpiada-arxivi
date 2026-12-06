@@ -1,0 +1,59 @@
+51th International Mendeleev Olympiad, 2017                                                                            Astana
+2nd theoretical tour                                                                                                 Solutions
+                  ìïk i + k a = 6.2 × 10 -5                              ìïk' i K a + k' a K a = 1.46 × 10 -5
+                   í                                                      í
+                   ïîk i :k a = 0.557                                     ïîk' i K a :k' a K a = 0.557
+ki = 2.22∙10-5 (s-1); ka = 3.98∙10-5 (s-1),            k′aKa = 9.38∙10-6 (M∙s-1); kiKa = 5.22∙10-6 (M∙s-1)
+                       (0.5 points)                                                    (0.5 points)
+
+(2 points in total)
+7.      (1 point)
+                                                       Ka
+                               [Cr(H2O)5SCN]2+               [Cr(H2O)4(OH)SCN]+ + H+
+                                     k-1 k1                          k'-1 k'1
+                                                                                 2+           -
+                               [Cr(H2O)5]3+ + SCN-           [Cr(H2O)4(OH)]           + SCN
+                                     k2 H2O                          k'2 H2O
+
+                               [Cr(H2O)5NCS]2+                [Cr(H2O)5(OH)NCS]+
+8.
+                3+
+ d [Cr(H 2 O) 5 ]                                                          3+                           3+
+                    = 0,       k1 [Cr(H 2 O) 5 SCN 2+ ] = k -1 [Cr(H 2 O) 5 ][SCN - ] + k 2 [Cr(H 2 O) 5 ][SCN - ]
+        dt
+     d [Cr(H 2 O) 4 (OH) 2 + ]
+                               = 0,      k '1 [Cr(H 2 O) 4 (OH)SCN + ] = k ' -1 [Cr(H 2 O) 4 (OH) 2+ ][SCN - ] +
+               dt
+                                         k ' 2 [Cr(H 2 O) 4 (OH) 2+ ][SCN - ]
+                                        3+                   k1
+                            [Cr(H 2 O) 5 ] =                              -
+                                                                              [Cr(H 2 O) 5 SCN 2 + ]
+                                                 (k -1 + k 2 )[SCN ]
+                                                              k '1
+                      [Cr(H 2 O) 4 (OH) 2+ ] =                              -
+                                                                                [Cr(H 2 O) 4 (OH)SCN + ]
+                                                 (k ' -1 + k ' 2 )[SCN ]
+                            k 2 k1                                  k' k'
+                      w=            [Cr(H 2 O) 5 SCN 2 + ] + 2 1 [Cr(H 2 O) 4 (OH)SCN + ]
+                         k -1 + k 2                                k ' -1 + k ' 2
+                        w = k i [Cr(H 2 O) 5 SCN 2+ ] + k 'i [Cr(H 2 O) 4 (OH)SCN + ] (1 point)
+                                                                                                  K a [Cr(H 2 O) 5 SCN 2 + ]
+     C 0 = [Cr(H 2 O) 5 SCN 2 + ] + [Cr(H 2 O) 4 (OH)SCN + ] = [Cr(H 2 O) 5 SCN 2+ ] +
+                                                                                                           [H + ]
+                                    [H + ]C 0                                       [H + ]C 0     KaC 0
+         [Cr(H 2 O) 5 SCN 2+ ] =                ; [Cr(H 2 O) 4 (OH)SCN +
+                                                                         ] = C 0
+                                                                                 -             =
+                                   [H + ] + K a                                    [H + ] + K a [H + ] + K a
+                       k i [H + ]        k' K
+              w=        +
+                                  C 0 + + i a C 0 . If [H+] >> Ka w = ( k i + k 'i K a /[H + ])C 0
+                     [H ] + K a        [H ] + K a
+                                k obs = ki + k 'i K a /[H + ] (1 point, 2 points in total)
+Problem 2 (author Karpushkin E.A.)
+1.      E°(Fe3+/Fe2+) > E°(Cr3+/Cr2+), hence the spontaneous (ΔG° < 0) reaction during the battery
+discharge involves oxidation of chromium and reduction of iron. Then the following reactions
+accompany the battery charging: Cr3+ + e– → Cr2+, Fe2+ → Fe3+ + e– (0.5 point for the half reaction,
+1 point in total).
+
+                                                            - 25 -

@@ -1,0 +1,50 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+27.6 Mechanism 2
+       From a) the KIE is >> 1 which indicates that the C2–H bond is being cleaved during the rate
+       determining step (RDS). For Mechanism 1 the RDS would have to be E → 3, for
+       Mechanism 2 the RDS would be the concerted 2 → 3 transformation.
+       From b) we know that electron withdrawing groups (EWGs) on the heterocyclic core speed
+       up the reaction. This indicates that the RDS involves either buildup of negative charge on
+       the quinoline ring (e.g. by a nucleophilic attack) or loss of positive charge from the ring (e.g.
+       by deprotonation). In Mechanism 1, this is true for the 2 → E step (an electron rich
+       nucleophile adds to the quinoline core) but not for the E → 3 step (expulsion of a hydride
+       nucleophuge is disfavoured in the presence of EWGs). This contradiction disproves
+       Mechanism 1; therefore, the correct answer is Mechanism 2.
+27.7 Hydrogen peroxide (H2O2)
+27.8
+       𝑘H        𝐸0,H − 𝐸0,D
+          = exp (            )
+       𝑘D            𝑘𝐵 𝑇
+                    1
+       𝐸0,H − 𝐸0,D = ℏ(𝜔H − 𝜔D )
+                    2
+
+                𝑘
+       𝜔H/D = √
+               𝜇H/D
+
+                   𝑚H/D/T 𝑚12C
+       𝜇H/D/T =
+                  𝑚H/D/T + 𝑚 12C
+
+                      𝑘
+            2𝑘𝐵 𝑇 ln ( H )              1
+                      𝑘D
+       √𝑘 =                 = 21.105 kg 2 s −1 ⟹ 𝑘 = 445.4 kg s −2
+               1       1
+            ℏ(     −      )
+              √𝜇H √𝜇D
+
+       𝑘H         ℏ√𝑘    1   1
+          = exp (      (   −    )) = 12.2(59)
+       𝑘T         2𝑘𝐵 𝑇 √𝜇H √𝜇T
+
+27.9
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu              53

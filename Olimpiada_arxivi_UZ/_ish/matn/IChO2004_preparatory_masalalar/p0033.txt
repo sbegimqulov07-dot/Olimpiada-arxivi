@@ -1,0 +1,52 @@
+Problem 21: Benzene and Cyclohexane
+
+21.1 How can the enthalpy of the hydrogenation of benzene be calculated from its
+     enthalpy of combustion and the enthalpies of combustion of cyclohexane and
+     hydrogen? Make use of Hess’s law.
+       C6H6 + 7.5 O2          →   6 CO2 + 3 H2O               ∆rH = - 3268 kJ mol-1
+       C6H12 + 9 O2           →   6 CO2 + 6 H2O               ∆rH = - 3920 kJ mol-1
+       H2    + 0.5 O2         →   H2O                         ∆rH = - 289 kJ mol-1
+
+The energy difference between the formula proposed by Kekulé and the real bonding
+situation can be estimated by comparing the theoretically estimated and experimentally
+found enthalpies of hydrogenation for benzene. The enthalpy of hydrogenation of
+cyclohexene is 120 kJ mol-1. This value is the energy of hydrogenation of a double bond.
+21.2 Calculate the expected enthalpy of hydrogenation of a six-membered ring with
+     three double bonds and compare it with the value obtained in 74.1. What is the
+     reason for this difference?
+
+
+
+
+Problem 22: Non-Benzoid Aromatic Systems
+
+Since the discovery of benzene, a lot of compounds have been identified that behave
+similarly. They all have some common features. According to Hückel's rule, an aromatic
+system must have the following properties:
+   •   cyclic
+   •   fully conjugated
+   •   planar
+   •   4n+2 π electrons
+22.1 Write down the number of π-electrons in each of the compounds shown below.
+
+             H                     O                      N      O
+             N            B
+
+
+
+22.2 Which compounds are aromatic?
+
+Let us now consider some examples of how aromaticity influences the chemical properties of
+molecules.
+22.3 Which of the following two compounds would you expect to have a greater
+     dipole moment? Support your answer by writing the corresponding (plausible)
+     resonance structures.
+
+              a)                                     b)
+
+22.4 Which of the following three compounds can be protonated more easily? Assign
+     the three pKb values (8.8, 13.5, 3.1) to these three compounds:
+
+
+
+                                                                                       31

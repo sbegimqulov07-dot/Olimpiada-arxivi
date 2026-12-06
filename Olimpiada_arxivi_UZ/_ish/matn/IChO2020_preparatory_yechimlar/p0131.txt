@@ -1,0 +1,50 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY     Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 19. Harmonic Oscillator and Rigid Rotor Models
+
+Vibration of a diatomic molecule is reminiscent of two masses on a spring with a potential
+energy that is a function of the displacement from equilibrium. Hence, the harmonic oscillator
+model is utilized to compute vibrational frequencies. These frequencies are called harmonic
+vibrational frequencies. The energy of a harmonic oscillator can be written as follows:
+
+                                                     1
+                                        𝐸𝑛 = ℎ 𝜈 (𝑛 + )
+                                                     2
+
+where 𝜈 is the harmonic vibrational frequency, ℎ is the Planck constant, and 𝑛 is a nonnegative
+integer. The harmonic vibrational frequency can be calculated as follows:
+
+
+                                                 1 𝑘
+                                           𝜈=     √
+                                                2𝜋 𝜇
+
+
+where 𝑘 is the force constant and 𝜇 is the reduced mass:
+
+                                                𝑚1 𝑚2
+                                          𝜇=
+                                               𝑚1 + 𝑚2
+
+where 𝑚1 and 𝑚2 are the masses of the first and the second atoms, respectively.
+
+For the 12C16O molecule the value of the force constant is 1902.4 N/m. For this problem, the
+atomic masses of isotopes can be approximated by their mass numbers.
+
+19.1. Calculate the harmonic vibrational frequency of the 12C16O molecule in Hz.
+
+19.2. Express the harmonic vibrational frequency of the 12C16O molecule in cm–1.
+
+19.3. Calculate the zero-point vibrational energy (ZPVE) of the 12C16O molecule in kcal/mol.
+
+19.4. Calculate the harmonic vibrational frequency of the 13C16O molecule in cm–1.
+
+19.5. Calculate the harmonic vibrational frequency of the 12C17O molecule in cm–1.
+
+
+
+
+                                                                                           129

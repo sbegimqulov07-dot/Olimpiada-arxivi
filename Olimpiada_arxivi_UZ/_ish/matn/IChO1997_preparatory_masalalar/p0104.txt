@@ -1,0 +1,53 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 31
+  a)   ∆E = q + w (conservation of energy)
+
+                   dq rev
+     b)   ∆S = ∫          and can only be calculated for a reversible process
+                    T
+
+                   3
+     c)   Since E =  (nRT), it is thus independent of volume.
+                   2
+          Thus ∆E = 0 in this process which is isothermal.
+
+          Since ∆E = 0, thus q = -w and therefore dq = -dw.
+          The only work performed is PV work and since dwrev = -PextdV, thus
+          dq = -dw = +PextdV
+
+                            dq rev              dq
+          From b) ∆ S = ∫          and thus dS = rev ; substituting dwrev = -PextdV we obtain
+                             T                   T
+
+                                                 -dwrev P ext dV
+                                          dS =         =
+                                                   T       T
+
+          Since PV = nRT we can again substitute to obtain
+
+                                       -dwrev P ext dV nRTdV      dV
+                                dS =         =        =      = nR
+                                         T       T       VT        V
+
+          Integrating gives:
+                                                       dV
+                                                        2V
+                                          ∆ S = ∫ dS = ∫V nR
+                                                       V
+                                      = nRln2V − nRlnV
+                                             2V
+                                      = nRln    = nRln2
+                                             V
+          Thus ∆S = nRln2 (which is > 0)
+
+
+          Since G = H - TS it follows that G = (U + PV) - TS and that ∆G = ∆U +∆(PV) - T∆S
+          But ∆E = 0 and PV = nRT which is a constant and thus ∆(PV) = 0.
+          Therefore ∆G = -T∆S and from above ∆S = nRln2 which upon substitution gives
+          ∆G = -nRTln2 (which is < 0)
+
+
+
+
+82                                                                     July 1997, Montréal Canada

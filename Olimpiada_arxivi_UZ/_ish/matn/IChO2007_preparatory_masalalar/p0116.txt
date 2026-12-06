@@ -1,0 +1,54 @@
+     [Fe(OH) 2+ ][H + ]                     3+ K a                         K
+Ka =        3+
+                        Þ [Fe(OH) 2+
+                                    ] = [Fe   ] + = [Fe3+][OH–]b, where b = a =
+         [Fe ]                                 [H ]                        Kw
+
+6.3.1011 and Kw = [H+][OH–] = 1.0.10–14.
+
+
+A cubic equation relative to [OH–] can be obtained from the equations above, which may
+be solved iteratively as follows.
+
+
+Denote [Fe3+] = x, [OH–] = y, then
+                                                            c
+                                    x(1+by) = c Þ x =
+                                                         1 + by
+                                            K sp
+                        Ksp = xy3 Þ y = 3           Þ pH = –logKw + logy.
+                                             x
+
+
+                                            c                     K sp
+Zeroth approximation: y = 0 Þ x =               = 0.010 M Þ y = 3      = 1.85.10–12 M Þ
+                                         1 + by                    x
+
+pH = 2.27;
+                                           c                       K sp
+1st iteration: y = 1.85.10–12 M Þ x =          = 0.00462 M Þ y = 3      = 2.39.10–12 M Þ
+                                        1 + by                      x
+
+pH = 2.38;
+
+                                            c                       K sp
+2nd iteration: y = 2.39.10–12 M Þ x =           = 0.00399 M Þ y = 3      = 2.51.10–12 M Þ
+                                         1 + by                      x
+
+pH = 2.40 ~ 2.4. Accuracy required obtained.
+
+
+c) To be solved in a similar way with c(Fe) = 1.10–6 M.           pH = 4.3 (after 4 iterations).
+
+
+3. Determination of KMnO4 concentration:
+                5 As2O3 + 4 MnO4– + 12 H+ + 9 H2O ® 10 H3AsO4 + 4 Mn2+;
+M.W.(As2O3) = 197.8
+c(As2O3) = 0.2483 / 0.1000 / 197.8 = 0.01255 M
+c(KMnO4) = 0.01255/5 . 10.00/12.79 . 4 = 7.850.10–3 M
+
+
+Determination of Fe(II):
+                      5 Fe2+ + MnO4– + 8 H+ ® 5 Fe3+ + Mn2+ + 4 H2O;
+A.W.(Fe) = 55.85
+                                                   116

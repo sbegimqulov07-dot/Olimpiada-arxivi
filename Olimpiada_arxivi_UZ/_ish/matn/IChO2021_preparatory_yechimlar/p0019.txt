@@ -1,0 +1,59 @@
+Problem 7. Molecular vibrations and infrared spectroscopy
+
+1.   Given that the spring constant is identical in both compounds, n DF can be calculated by:
+               1    k                                     mD mF
+     n DF =              with a reduced mass of µDF =            .
+              2p   µDF                                   mD + mF
+     As the wavenumber, n! , is related to the frequency, n , via n = cn! (c: velocity of light):
+                   µHF
+     n!DF = n!HF       is obtained ( n!HF = 3953.8 cm-1).
+                   µDF
+     Consequently, we can reach the conclusion: n!DF = 2866 cm-1.
+     (cf. experimentally observed position: 2896 cm-1)
+
+2.
+                                                                    æ hn ö              æ q ö
+              ¥                              ¥
+                                                                exp ç -         ÷   exp ç -   ÷
+                     æ Ev ö        æ hn ö             æ v hn ö           2 k  T
+     qvib =   å
+            v =0
+                 exp ç -   ÷ = exp ç -
+                     è kBT ø
+                                          ÷ å
+                                   è 2kBT ø v = 0
+                                                  exp ç -    ÷=
+                                                                    è        B  ø =     è 2T ø
+                                                      è kBT ø 1 - exp æ - hn ö 1 - exp æ - q ö
+                                                                       ç         ÷         ç   ÷
+                                                                       è kBT ø             è Tø
+
+
+3.   When calculating the frequency in wavenumbers using n! = 1 l , take care regarding the unit
+     conversion, especially for cm-1.
+          hn hcn!
+     q=      =    = 5689 K
+          kB   kB
+
+4.   A bent structure as depicted below should be drawn, because the fluorine atom has three lone pairs
+     with an sp3 configuration.
+
+
+
+
+                                 L. Andrews and G.L. Johnson, J. Phys. Chem. 88, 425 (1984).
+
+5.   (2) k becomes smaller and m becomes larger, which results in a shift to a lower wavenumber.
+
+6.   The wavenumber, where a peak appears in an IR spectrum corresponds to the energy gap between
+     the two levels, hn , which can directly be used as DE in the Boltzmann factor.
+     g1       æ DE ö        æ hn ö        æ hcn! ö
+        = exp ç -   ÷ = exp ç -   ÷ = exp ç -    ÷
+     g0       è kBT ø       è kBT ø       è kBT ø
+     At 12 K: g1 g0 = 1.327 ´10-206
+     At 25 °C: g1 g0 = 5.174 ´10-9
+
+
+
+
+                                                         17

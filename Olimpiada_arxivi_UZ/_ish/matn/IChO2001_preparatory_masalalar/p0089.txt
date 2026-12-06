@@ -1,0 +1,50 @@
+                              33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+      where the small energy of the initial thermal neutron has been ignored. (mN
+      denotes the nuclear mass.) Now
+
+      m N( 235 U) = m ( 235 U) − 92m e
+
+      ignoring the small electronic binding energies compared to rest mass energies.
+      Similarly for other nuclear masses.
+
+      Q = [m ( 235 U) − m (94 Zr) − m (140 Ce) − m n ] c 2
+
+      Using the given data,
+
+      Q = 213.3 MeV
+
+c.    1 MWd = 106 Js−1 x 24 x 3600 s = 8.64 x 1010 J
+
+
+                                                   8.64 x 1010
+      No. of atoms of 235 U fissioned =                                 = 2.53 x 10 21
+                                              213.3 x 1.60 x 10 − 13
+
+              235               2.53 x 10 21 x 235
+      Mass of     U fissioned =                    = 0.99 g
+                                   6.02 x 10 23
+
+
+      Mass of 235U in 1 kg uranium removed from the reactor = 7.2 − 0.99 = 6.2 g
+
+      Abundance of 235U is 0.62 %
+
+8.    Radioactive decay
+
+a.    1µCi = 3.7 x 104 disintegrations per second (dps).
+
+      Initial β −activity = 3.7 x 106 dps
+
+
+       − dN1
+                 = N1o 1 = 3.7 × 10 6 dps
+         dt t =0
+      where N1o is the number of atoms of 210 Bi at t = 0 and 1 is its decay
+      constant .
+
+
+
+
+ Mumbai, India, July 2001                                                            69
+                                                                                      69

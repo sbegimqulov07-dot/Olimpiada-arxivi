@@ -1,0 +1,49 @@
+                                                                         Q24-3
+Preparatory Problems (Theory)
+
+
+
+                                                                                            English (Official)
+
+
+For a well-balanced taste of cheese, a small content of bitter molecules is necessary. Nevertheless, exces-
+sive production of bitter peptides in cheese disturbs this balance and may ruin your culinary experience.
+The C-terminal fragment of β-casein (termed β-CN f193-209) is a bitter peptide formed by the action of
+the aspartic protease chymosin on β-casein during cheese production. The sequence of β-CN f193-209
+is shown below.
+                H-Tyr-Gln-Glu-Pro-Val-Leu-Gly-Pro-Val-Arg-Gly-Pro-Phe-Pro-Ile-Ile-Val-OH
+                                              β-CN f193-209
+Bitter peptide β-CN f193-209 can be quantified in cheese by mass spectrometry. For this analysis, an
+internal standard of β-CN f193-209 is required. The peptide standard is most conveniently obtained
+synthetically by solid-phase peptide synthesis (SPPS) via the Fmoc/𝑡 Bu strategy.
+
+    24.2    Polystyrene (PS) resin with the Wang linker is the standard solid phase for SPPS of pep-
+            tides with a C-terminal carboxylic acid. One of the strategies to “load” (i.e., attach the first
+            amino acid to) the Wang linker relies on creating a benzyl halide functionality followed
+            by S𝑁 2 substitution with a protected amino acid. Complete the reaction scheme below
+            depicting Wang resin loading with Fmoc-Val-OH by choosing an appropriate reagent A
+            and drawing the structure of product B.
+            Reactant A:
+               □ AgOH, Br2
+               □ Br2 , h𝜈
+               □ CBr4 , PPh3
+               □ KBr, acetone
+               □ LiBr, H3 PO2
+
+
+
+
+    24.3    Choose the role of CsI in the loading step above from the options below.
+               □ Catalyst – iodide is both a better nucleophile than the carboxylate and a better leaving
+            group than the bromide.
+               □ Increasing ionic strength – the ionic species stabilize the charged intermediate
+            formed during the reaction.
+               □ Inhibitor of undesired side-reactions – the mildly acidic salt buffers the basicity of
+            (iPr)2 NEt and prevents premature cleavage of the Fmoc protecting group.
+               □ Solubilizer – the cesium salt of Fmoc-Val-OH is highly soluble in most organic solvents.
+               □ Swelling agent – the charged species compete with 𝜋 −𝜋 interactions within the resin,
+            improving the accessibility of all linker groups.
+
+After resin loading, SPPS proceeds via an iterative series of Fmoc-deprotection and amino acid coupling
+steps. Protecting groups orthogonal to Fmoc have to be employed for certain amino acids to prevent
+undesired side reactions during these steps.

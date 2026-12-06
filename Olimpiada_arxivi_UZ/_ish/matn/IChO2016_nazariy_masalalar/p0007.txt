@@ -1,0 +1,44 @@
+                                                                           Code: XXX-01
+
+
+Problem 3                                               9% of the total
+Iodine deficiency is of special concern in Georgia because it occupies a region where
+iodine is scarce in soil and water. Iodine deficiency can be effectively and inexpensively
+prevented if salt for human consumption is fortified with small amounts of iodine.
+Methods for analyzing salt for iodine content are thus important. Current regulations in
+Georgia are that iodized salt must contain between 25-55 ppm iodine (1 ppm =
+1 mg iodine/kg salt).
+Most salt is iodized by fortification with potassium iodate (KIO3). Iodate content can be
+determined in salt samples using iodometric titration. In a typical procedure, 10.000 g of
+an iodized salt sample is dissolved in 100 cm3 of 1.0 mol/dm3 aqueous HCl to which
+1.0 g KI has been added. The solution is then titrated with 0.00235 mol/dm3 aqueous
+sodium thiosulfate solution to a starch endpoint; this requires 7.50 cm3 of titrant.
+3.1.1.   Write a balanced net ionic equation for the reaction when iodate reacts with
+         excess iodide in acidic solution.
+3.1.2.   Write a balanced net ionic equation for the reaction taking place during the
+         titration with thiosulfate.
+3.1.3.   Calculate the iodization level, in ppm, of this salt sample.
+
+
+A less common agent for iodizing salt is potassium iodide, which cannot be easily
+measured by iodometric titration.
+One possible method for analyzing iodide in the presence of chloride is potentiometric
+titration. However, this method is not very precise in the presence of large amounts of
+chloride.
+In this method, a silver wire is immersed in the solution (containing iodide and chloride)
+to be analyzed and silver ion is gradually added to the solution. The potential of the
+silver wire is measured relative to a reference electrode consisting of a silver wire in a
+1.000 mol/dm3 solution of AgNO3. The measured potentials are negative and the
+absolute values of these potentials are reported. The solution to be analyzed has a
+volume of 1.000 dm3 (which you may assume does not change as silver ion is added),
+and T = 25.0°C.
+The results of this experiment are governed by three equilibria: the solubility of AgI(s)
+[KspI] and AgCl(s) [KspCl] and the formation of AgCl2−(aq) [Kf]. (Iodide also forms complex
+ions with silver but this may be neglected at the very low concentrations of iodide
+present in this experiment).
+         AgI(s) ⇌ Ag+(aq) + I−(aq)                 KspI
+         AgCl(s) ⇌ Ag+(aq) + Cl−(aq)               KspCl
+         Ag+(aq) + 2 Cl−(aq) ⇌ AgCl2−(aq)          Kf
+
+
+48th IChO Theoretical Problems, Official English version                                  7

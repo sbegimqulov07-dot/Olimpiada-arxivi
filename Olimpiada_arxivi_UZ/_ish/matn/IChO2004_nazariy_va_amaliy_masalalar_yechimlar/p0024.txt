@@ -1,0 +1,43 @@
+                         Name: ______________________
+        3     2
+                         Student code:                 ___________                          3     2
+
+
+
+3.4 b) Empirical formula of the compound formed:                                             (2 points)
+                                                Ca3C3Cl2
+
+Notes: If the ratio of n(Ca):n(Cl) = 1.5 : 1 [or better = 3 : 2 which can be rewritten as CaCl2·2Ca2+ =
+Ca3Cl24+ ] is given and the reduction product must contain a C34- anion which needs two Ca2+ cations
+for electroneutrality, the composition Ca3C3Cl2 will follow.
+
+3.5 a) Structure type CaCl likely to have:                                                    (1 point)
+
+        r(Ca+)/r(Cl-) = 120 pm/167 pm = 0.719
+
+        NaCl             CsCl            ZnS               BN              no decision possible
+         x                                                                     
+
+3.5 b) ∆fH0(CaCl) with a Born-Haber-cycle:                                                   (5 points)
+                                                      ∆LH0
+
+
+
+
+Summing up of all the single steps of the Born-Haber-cycle:
+∆fH0 (CaCl)   = ∆sublH0(Ca) + ∆1. IEH(Ca) + ½ ∆dissH(Cl2) + ∆EAH(Cl) + ∆LH(CaCl)
+              = (159.3        + 589.7      + 120              - 349.0   - 751.9) kJ mol-1
+                   (1)          (0.5)        (1)                 (0.5)     (1)
+
+∆ fH0(CaCl)       = -231.9 kJmol-1                                                                    (1)
+
+3.6 Stability to disproportionation:                                                         (2 points)
+                    2 CaCl     →        CaCl2 + Ca
+∆H = ∆ fH (CaCl2) - 2 ∆ fH (CaCl) = -796.0 kJ mol-1 + 463.8 kJ mol-1 = -332.2 kJ mol-1
+         0                 0
+                                                                                                 (1)
+disproportionation       yes            no           no decision possible, more information needed
+                                       x                                                      (1)
+
+
+Final                                                                                                       7

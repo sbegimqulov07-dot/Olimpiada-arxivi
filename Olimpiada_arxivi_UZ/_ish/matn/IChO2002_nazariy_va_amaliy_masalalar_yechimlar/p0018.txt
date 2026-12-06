@@ -1,0 +1,53 @@
+Name:                                                          Student Code:
+
+Theme III - Chemistry of Functional Molecules in Nature
+A challenge in chemistry is to discover what nature does and how the structures of
+biologically active molecules are related to what they do.
+
+
+Problem III-1 Phospholipids in Membranes                                          Score: 6 points
+                                                                                   1       2   3   4    5
+                                                                          Marks 20 20 20 20 20
+Biological cell membranes are complex, functional, non-covalent molecular assemblies, largely
+consisting of lipids and proteins. Their function is of vital importance for life processes. They separate
+the cell from its environment and also determine the specific flow of information between the cell
+contents and the environment. Phospholipids are among the most important components of cell
+membranes. An example is compound A.
+               R       O
+                   C       CH2
+               R   O O     CH        O
+                   C                         H2        +
+                         H2C         P       C         NMe3        R = n-C17H35
+                   O            O        O        C
+                                     O            H2
+                                    -
+                                         A
+
+Upon dispersion in water (above a low critical concentration) compound A forms closed bilayer
+structures, called liposomes, which are employed as model compounds for aspects of the chemistry of
+the structurally much more complex cell membranes. Liposomes are globular aggregates with the
+polar or ionic head groups in contact with water and with the alkyl tails sequestered in a hydrophobic
+core. The bilayer structure encloses an aqueous inner compartment.
+Double-tailed synthetic surfactants also form closed bilayer assemblies similar to liposomes but now
+called vesicles. An example is di-n-dodecyldimethylammonium chloride (DDAC).
+
+                                                                        -
+                                                                   Cl               counter ion
+
+                                                              H3C + CH3             head group
+                                                                  N
+
+
+
+
+                                                                                    tail
+
+
+
+
+                                                                DDAC
+
+
+
+
+Official Version                                                                                       16

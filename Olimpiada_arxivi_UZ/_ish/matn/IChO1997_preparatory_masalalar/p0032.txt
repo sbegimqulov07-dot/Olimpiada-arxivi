@@ -1,0 +1,47 @@
+                    29th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 21
+  Provide a brief rationale for each of the following observations:
+
+     a)    Under identical conditions, the reaction of NaSCH3 with 1-bromo-2-methylbutane is
+           significantly slower than the corresponding reaction involving 1-bromobutane.
+
+     b)    When enantiomerically pure (S)-2-butanol is treated with a strong base such as LiNH2
+           and then recovered, it retains its optical activity. However, when (S)-2-butanol is
+           treated with warm water in the presence of a small amount of sulfuric acid, it is found
+           that the recovered alcohol has lost its optical activity.
+
+     c)    Reaction of cyclobutene with bromine (Br2, cold, in the dark) yields a racemic product,
+           whereas the reaction with “heavy” hydrogen in the presence of a platinum catalyst (i.e.
+           D2 with Pt) yields a meso compound.
+
+     d)    (S)-2-Butanol was produced when (R)-2-bromobutane was refluxed in a concentrated
+           NaOH solution of aqueous ethanol.
+
+     e)    Racemic 2-butanol was produced when (R)-2-bromobutane was refluxed in a dilute
+           NaOH solution of aqueous ethanol.          What will happen to the rate of the alcohol
+           formation if the alkyl bromide concentration is doubled? If the NaOH concentration is
+           doubled?
+
+     f)    Reaction of the diastereoisomers A and B under identical conditions leads to
+           dramatically different reaction products. Hint: Consider the three-dimensional
+           stereochemical aspects of the problem.
+                              CH3                                             CH3
+                           H                                              H
+                                 CH3          NaOCH 3                               CH3
+                                      Br                                               H    [1]
+                            CH3              CH3OH, ∆                        CH 3
+                                 H                                                  OCH 3
+                          A
+
+                               CH3                                            CH3
+                         H3C
+                                   CH3           NaOCH 3                      CH 3
+                                      Br                                                    [2]
+                               H                CH3OH, ∆
+                                   H
+                           B                                           CH3
+
+
+
+10                                                                     July 1997, Montréal Canada

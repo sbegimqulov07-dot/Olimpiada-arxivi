@@ -1,0 +1,47 @@
+Name:                                                         Student Code:
+
+Relevant data: O2 pressure in lungs is 15 kPa; in the muscles it is 2 kPa. The maximum flow of blood
+through heart and lungs is 4 × 10-4 m3 s-1. The red cells in blood occupy 40% of the blood volume;
+inside the cells the concentration of Hb is 340 kg m-3; Hb has a molar mass of 64 kg mol-1. R = 8.314 J
+mol-1 K-1. T = 298 K.
+
+
+
+I-1-1 Using the relation between K and the standard Gibbs energy G0 for a reaction, calculate the
+difference between the G0 values for the heme reactions (1) and (2).
+
+Answer:
+
+Calculation:
+
+
+
+
+I-1-2   Estimate from Figure 1 (to 2 significant figures) how many moles of O2 are deposited in
+        muscle tissue when one mole of Hb travels from the lungs to the muscles and back again for
+        the three different types of Hb.
+
+Hb type 1:
+
+
+
+
+Hb type 2:
+
+
+
+
+Hb type 3:
+
+
+
+
+I-1-3   The special S-shaped uptake curve 1 is the result of subtle structural features of Hb. The
+        deficient Hb shown in curve 2 is not optimal because:
+         The binding with O2 is too weak.
+         The binding with O2 is too strong.
+         The maximum oxygen capacity is too low.
+         The deficiency is caused by carbon monoxide poisoning.
+
+
+Official Version                                                                                   2

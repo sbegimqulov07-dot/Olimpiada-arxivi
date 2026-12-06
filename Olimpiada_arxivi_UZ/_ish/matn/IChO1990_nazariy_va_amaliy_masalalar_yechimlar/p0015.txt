@@ -1,0 +1,38 @@
+                                   ND
+                          THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+SOLUTION
+4.1 The heat given off heats 1 mol of ZnS, 1.5 mol of O2 and 6 mol of N2. Therefore:
+                      T
+
+     ∆r H
+         0
+         1350
+                = ∫ [c p (ZnS) + 1.5 c p (O2 ) + 6 c p (N2 )] dT = 293.3(T − 298) = 448 980 J mol-1
+                  298
+
+
+      Thus T ≈ 1830 K, which indicates that the reaction is self-sustaining.
+
+
+4.2 If n denotes the quantity (in moles) of SiO2 per mol of ZnS, the heat given off heats
+      1 mol of ZnS, n mol of SiO2, 1.5 mol of O2 and 6 mol of N2 from 298 to 1350 K:
+                1350                     1350
+      ∆ r H o = ∫ ∑ (n i × c p( i ) )dT = ∫ (293.3 + 72.5 n ) dT
+                298                       298
+
+
+      Wherefrom: 448 980 = (293.3 + 72.5 n)(1350 - 298), so n = 1.84 mol
+
+
+4.3 By mass, we have 110.6 g of SiO2 per 97.5 g of ZnS, or 46.9 g of ZnS per 100 g of
+      mineral. Thus, the minimum tolerated ZnS content in the mineral is 46.9 %.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                         444
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

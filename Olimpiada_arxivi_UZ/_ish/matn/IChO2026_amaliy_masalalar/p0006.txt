@@ -1,0 +1,37 @@
+Experiment
+
+
+                                                             G0-6     English (Official)
+
+     Chemicals:
+     Ammonia buffer, pH 10             H314, H335, H412
+     Copper(II) sulfate solution       H319, H411
+     Dichloromethane                   H351
+     Dithizone                         H315, H319, H335
+     Eriochrome Black T indicator      H315, H319, H335, H411, H412
+     Ethanol                           H225
+     Ethylenediaminetetraacetic acid
+                                       H332, H373
+     disodium salt
+     Iron(III) nitrate solution        H314, H318
+     Hydrochloric acid                 H314, H331
+     Pyridine in ethanol solution      H225, H302, H312, H332
+     Sliced red cabbage                no hazards
+     Sodium hydroxide                  H314
+     Solution Y1                       H302, H312, H315, H319, H332, H335
+                                       H301, H302, H311, H312, H314, H315,
+     Solutions E1-E5                   H318, H319, H331, H335, H341, H373,
+                                       H400, H402, H410, H412
+     Solutions M1-M3                   no hazards
+     Solutions S1-S10                  no hazards
+                                       H302, H312, H315, H317, H318, H319,
+     Solutions W1-W7                   H332, H334, H341, H361, H372, H400,
+                                       H410, H411
+     Solutions X3-X6                   H226, H290, H302, H314, H318, H331
+                                       H272, H302, H315, H318, H319, H335,
+     Unknown solution R1
+                                       H400, H410, H411
+                                       H302, H312, H318, H319, H332, H400,
+     Unknown solution R2
+                                       H412
+     Unknown solvent                   H225, H319, H336

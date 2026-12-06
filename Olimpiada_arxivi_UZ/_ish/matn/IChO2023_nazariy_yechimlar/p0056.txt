@@ -1,0 +1,26 @@
+                                                                                S7-8
+Theory - SOLUTIONS
+
+
+                                                                                       English (Official)
+
+
+
+ 7.5 (cont.)
+ The completed table:
+
+
+
+         Number of
+                                  k1                 k2                 k3                  KM
+         active sites
+
+  SA           1                                  102 s−1             908 s−1          5.14⋅10−5 M
+                          1.96⋅107 M−1 s−1
+  SB           1                                  405 s−1             605 s−1          5.14⋅10−5 M
+
+  SC           3          1.57⋅107 M−1 s−1        102 s−1             170 s−1          1.73⋅10−5 M
+
+
+ (1pt for each value in the table + 4pt for 4 intermediate expressions, 17pt in total. If a mistake is
+ made at some step, all the other values are recalculated and awarded with full points if correct)

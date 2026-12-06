@@ -1,0 +1,51 @@
+9-3-1 Previous studies indicate that using a weakly alkaline KHCO3 aqueous solution as the
+electrolyte and a Cu-based catalyst can promote the reduction of CO2 to generate ethylene. Providing
+only ethylene as the product from CO2, write the cathode and anode reactions of the electrolytic cell.
+
+9-3-2 In addition to ethylene, there are gaseous products (e.g., H2, CO, and CH4) and liquid products
+(e.g., formic acid and ethanol) generated in the process of CO2 reduction. Gas chromatography is
+often employed to quantitatively detect the distribution of gaseous products. In a CO2 reduction
+experiment, the electrolysis was conducted by applying a constant current of 10.0 mA for 1.00 h. The
+total amount of gas entering the chromatogram was 90.0 mL as determined from the flowmeter, and
+the volumetric concentration of detected ethylene was 0.519%. Assuming that all produced gases are
+ideal gases in standard conditions, calculate the Faraday efficiency (defined as the percentage of the
+actual product in theoretical value) and the rate (unit mg h−1) of ethylene generation.
+
+     Carbon dioxide is viewed as the primary greenhouse gas emitted through human activities. One
+of the important paths to decrease the concentration of greenhouse gas is the capture and storage of
+CO2.
+
+9-4-1 Assuming 1 mol of CO2 (regarded as an ideal gas) expands isothermally at the temperature (T)
+of 273.15 K, if the expansion process is reversible and known work (W) is 5.23 kJ. Calculate the heat
+(Q), change of internal energy (ΔU), change of enthalpy (ΔH), change of entropy (ΔS), and change
+of Gibbs free energy (ΔG) of this process.
+
+9-4-2 CO2 can be captured by physical sorption in porous materials. Generally, the capacity of
+physical adsorption _____ with increasing temperature.
+
+Which of the following words fits into the blank in the above sentence?
+
+     (a) increases             (b) decreases              (c) does not change
+
+9-4-3 Assume that the physical adsorption of CO2 on activated carbon obeys the Langmuir adsorption
+isotherm equation:
+                                              V     P
+                                          =     =
+                                              Vm 1 +  P
+
+where θ is coverage of single-layer adsorbate on the surface, V is adsorbed amount in volume, Vm is
+saturated adsorbed amount in volume, α is a constant, and P is partial pressure of adsorbate gas.
+
+In two separate tests, the partial pressures of CO2 in the adsorption state are 5.2 kPa and 13.5 kPa at
+298 K, and the corresponding equilibrium adsorption capacities measured after desorption are 0.0692
+m3 kg−1 and 0.0826 m3 kg−1 (already converted to standard conditions), respectively.
+
+(1) Determine the saturated adsorption capacity of the tested activated carbon;
+
+(2) If the dynamic cross-sectional area of a CO2 molecule is 0.32 nm2, determine the specific surface
+area of the tested activated carbon.
+
+
+
+
+   54th IChO – Preparatory Problems                                                              30

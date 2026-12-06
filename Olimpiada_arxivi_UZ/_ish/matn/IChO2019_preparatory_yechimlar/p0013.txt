@@ -1,0 +1,51 @@
+Problem 6. Deacidification and desulfurization of natural
+gas
+1. CnH2n+2 + n H2O = n CO + (2n+1) H2
+
+2. ΔrH° = 205.9 kJ mol‒1; ΔrS° = 214.7 J K‒1 mol‒1; ΔrG° = ‒46 kJ mol‒1 = ‒RT ln(K°) then
+   K° = 112
+
+3. pH > 7: HCO3‒ and CO32‒ can be encountered in solution
+   (i) with amine:
+   A + CO2 + H2O = AH+ + HCO3‒                      102.9
+                 ‒   +
+   A + H2S = HS + AH                                102.5
+
+    (ii) with NaOH:
+    if, for kinetic reasons, CO2 and/or H2S do not react with the amine:
+    CO2 + 2 HO‒ = CO32‒ + H2O (HO‒ in excess)               1011.3
+    H2S + 2 HO‒ = S2‒ + H2O (idem)                          108.0
+    in all cases:
+    CH3SH + HO‒ = CH3S‒ + H2O                               103.7
+
+4. With MEA, case (i) of question 5:
+   HCO3‒: n1; HS‒: n2; MEA: n0 ‒ (n1 + n2); MEAH+: n1 + n2
+
+5. CH3SH
+
+6. A1F1, titration by H+ first:
+   Veq = 24 mL hence 24 mmol = n0 ‒ (n1 + n2)
+   so: n1 + n2 = 26 mmol
+
+    A1F2:
+    between V1 and V2 (4 mL): titration of CH3S‒ (n3) → n3 = 4 mmol
+
+7. A2F1, titration by H+ first:
+   Veq = 36 mL so 36 mmol = n0 ‒ ni (i = 1 or i = 2)
+   so: ni = 14 mmol
+
+8. Two possibilities:
+   - at half-equivalence of last step of A2F2, pH = 6.4. Hence gas 2 contains CO2, so H2S
+      has reacted.
+             n1 = 12 mmol et n2 = 14 mmol
+   - more complete, considering both hypotheses:
+
+
+
+
+          CO2 – H2S – CH3S                  Gas 1               CO2 – H2S – CH3S
+     CO2 has reacted with MDEA            hypothesis       H2S has reacted with MDEA
+     MDEA – MDEAH+ – HCO3‒                   F1             MDEA – MDEAH+ – HS‒
+
+
+51st IChO – Preparatory problems – Solutions                                           13

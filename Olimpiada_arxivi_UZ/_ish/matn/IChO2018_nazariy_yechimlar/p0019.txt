@@ -1,0 +1,60 @@
+                                                                              XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+     value of 1.38 (at 374 K). In the following calculation, shorten the concentration of L-isoleucine
+     to [L] and of D-allo-isoleucine to [D]. Evaluate (with three significant figures) a) [L]eq,
+     b) diastereomeric excess (de) after boiling.
+
+       a) Calculation:
+       From the definition and mass balance we know that
+                                           x = [L] – [L]eq = [D]eq – [D]
+
+       We can derive the formulae for [L]eq (and also for [D]eq) in terms of [L]0
+                                               [L]0 = [L]eq + [D]eq
+
+                                               [D]eq = [L]0 – [L]eq
+
+       We also know that
+                                                          k1 [D]eq
+                                                  Kep =     =
+                                                          k2 [L]eq
+       from which
+                                                                 k1
+                                                      [D]eq =       [L]eq
+                                                                 k2
+
+       The substitution for [D]eq in [D]eq = [L]0 – [L]eq yields
+
+                                                                 k2
+                                                    [L]eq =           [L]0
+                                                              k1 + k2
+       The rate constant k2 is calculated from the epimerization constant Kep as
+
+                                      k1    9.02 × 10–5 h–1
+                                 k2 =     =                 = 6.54 × 10–5 h–1
+                                      Kep        1.38
+       After the substitution of the numerical values, we get (with three significant digits)
+
+                                   6.54 × 10–5 h–1
+                 [L]eq =                                           × 1 mol dm–3 = 0.420 mol dm–3
+                           9.02 × 10–5 h–1 + 6.54 × 10–5 h–1
+       [L]eq =           mol dm−3 (with three significant figures)
+       b) Calculation:
+       de is defined as
+                                                   [L] – [D]
+                                            de =             × 100(%)
+                                                   [L] + [D]
+       We can express de in terms of the equilibrium values as
+                             [L]eq + x – [D]eq + x            [L]eq – [D]eq + 2x
+                     de =                          × 100(%) =                    × 100(%)
+                             [L]eq + x + [D]eq – x                    [L]0
+
+       We already have the formula for [L]eq from task a). [D]eq in terms of [L]0 is then
+                                                  k1            k1
+                                        [D]eq =      [L]eq =         [L]0
+                                                  k2         k1 + k2
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                  18

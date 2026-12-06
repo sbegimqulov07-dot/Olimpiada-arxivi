@@ -1,0 +1,30 @@
+        46th International Chemistry Olympiad                  Preparatory Problem
+             Hanoi, Vietnam – 2014                             Solutions
+4. Among four given below structures, select one for D and give the reasons for
+your selection.
+The structure for D       Reasons for your selection.
+                          D3 derives from C and corresponds with the given 1H NMR
+                          spectrum.
+                          D1 and D4 do not derive from C.
+                          D1 does not correspond with second 1H NMR spectrum (For
+                          example in the spectrum there are not two ethylenic
+                          protons).
+                          D2 and D4 seem corresponding to the given 1H NMR
+                          spectrum, but D2 contains three members and D4 contains
+                          four members cycles, which cannot exist after reflux for 12
+                          h.
+
+
+5. Assign 1H NMR signals in second spectrum to appropriate proton groups of D.
+D                              9.6      8.3    7.6      7.4-    3.0    2.9    2.6
+                               ppm, s   ppm, ppm,       7.3     ppm, t ppm,   ppm,
+                                        d      d        ppm,           dd     dd
+                                                        m
+
+
+                               Hd       2 Hf   2 He     C6H5    Hc     Ha     Hb
+
+
+
+
+Chemistry: The flavor of life                                                       146

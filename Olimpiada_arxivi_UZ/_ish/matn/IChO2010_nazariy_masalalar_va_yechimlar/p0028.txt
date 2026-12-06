@@ -1,0 +1,33 @@
+        42nd International Chemistry Olympiad
+               Tokyo, July 19-28, 2010
+
+
+
+    b-2) Calculate the unknown amount, W (g), to the first decimal place.
+
+Calculation procedures must be shown by suitable equation(s) (otherwise, no
+score will be provided):
+
+  Mw(adipic acid) = 146.16, Mw(Bdiol) = 90.14
+
+  Ans.1 Since X = 11.00, the oligoester contains 5.00 units of adipate and 6.00 units of
+    Bdiol. [cf) 5.00 + 6.00 = 11.00 = X] When pA→1, the initial molar feed ratio of the
+    monomers is equal to the molar composition of the resulting oligoester.
+    [adipic acid]0 / [Bdiol]0 = 5.00 / 6.00, W = 90.14 × (6.00 / 5.00) × (36.54 / 146.16) =
+   27.042 ≒ 27.0 (g)
+
+  Ans.2 From eq.(2), when pA→1, X = (1 + r) / (1 - r). Therefore,
+   11.00 = [1 + {(36.54 / 146.16) / (W / 90.14)}] / [1 - {(36.54 / 146.16) / (W / 90.14)}]
+         = [(W / 90.14) + 0.2500] / [(W / 90.14) - 0.2500]
+   11.00 × [(W / 90.14) - 0.2500] = [(W / 90.14) + 0.2500], 10.00 × (W / 90.14) = 3.000
+   W = 3.000 × 90.14 / 10.00 = 27.042 ≒ 27.0 (g)
+
+    W = 27.0 (g)
+
+  Either calculation procedures are acceptable. Underlined (or equivalent) calculation
+  procedures are required. Total 7 pts, -1 pt for calculation mistakes.
+
+
+
+
+Theoretical Problems                                                              27/32

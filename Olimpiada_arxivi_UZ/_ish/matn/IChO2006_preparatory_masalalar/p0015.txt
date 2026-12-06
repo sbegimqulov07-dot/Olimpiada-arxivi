@@ -1,0 +1,49 @@
+                               38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 8: Physical methods for determination of Avogadro’s number
+
+Avogadro's number is a fundamental constant in chemistry. However, an accurate
+determination of this value took a long time. Avogadro (1776-1856) himself did not
+know Avogadro's number as it is known today. At about the time of his death,
+Avogadro's number determined from gas properties, such as diffusion coefficient and
+viscosity, approached 5 x 1022. Avogadro's number as we know it today (6.02 x 1023)
+became available only in the early 20th century. Let's consider three separate
+approaches.
+
+
+8-1. At thermal equilibrium, the probability of finding a molecule with a mass m at
+    height h is proportional to the Boltzmann factor, exp(-E(h)/kBT), where E(h) is the
+    gravitational potential energy (mgh, where g is 9.81 m/s2) and kB is the Boltzmann
+    constant. Thus, the number density at h follows "barometric" distribution:
+
+
+                             ρ ( h)         − mg (h − ho )
+                                     = exp                     
+                             ρ (h0 )      
+                                                          k B 
+                                                              T 
+
+
+  (a) Spherical particles of diameter 0.5 µm and density 1.10 g/cm3 are suspended in
+     water (density 1.00 g/cm3) at 20°C. Calculate the effective mass m of the particles
+     corrected for buoyancy.
+  (b) Now the number density of the particles with effective mass will follow barometric
+     distribution. In an experiment where a vertical distribution of such particles was
+     measured, it was observed that the number density at h decreased to 1/e times
+     the number density at ho over a vertical distance of 6.40×10-3 cm. Calculate
+     Boltzmann’s constant.
+  (c) Calculate Avogadro's number using Boltzmann’s constant and the gas constant.
+     (R = 8.314 J/mol⋅K)
+
+
+8-2. Avogadro's number can also be determined by single crystal X-ray crystallography.
+    The density of sodium chloride crystal is 2.165 g/cm3. The sodium chloride lattice
+    is shown below (Figure 8-1). The distance between the centers of adjacent Na+
+    and Cl- ions was determined to be 2.819 x 10-8 cm. Calculate Avogadro's number.
+
+
+
+
+                                             15

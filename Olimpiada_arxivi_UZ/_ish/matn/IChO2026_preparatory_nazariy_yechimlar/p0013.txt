@@ -1,0 +1,49 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 4. Nanozymes
+   1. From the co-precipitation method, X has multiple oxidation states and is a transition
+      metal. We can start with the fact that the cation and the anion from S1 have a common
+      halogen. We can also see that the charge of metal X is 3+ in S1. By using m/z numbers of
+      the cation and the anion we form the following equations:
+                                    𝑥 + Hal × 2 + 18 × 4 = 198
+                                  {
+                                        x + Hal × 4 = 196
+From here Hal = 35 and x = 56, which are most abundant isotopes for Cl and Fe. So, X is Fe, S1
+is the hydrated crystal of FeCl3.
+For S2, the mass losses to turn from green to white indicates the loss of all water from it. If S2
+contains only one atom of X, its molar mass and number of hydrated water molecules are as
+follows:
+                           55.85         g            278 × 0.4536
+                   𝑀𝐒𝟐 =          = 278     → 𝑁H2 O =              = 7.
+                           0.2009       mol              18.016
+The residual molar mass for the anion of S2 is 278 − 55.85 − 7 × 18.016 = 96.038, which
+corresponds to the SO2−
+                     4 anion. So, S2 is 𝐅𝐞𝐒𝐎𝟒 ⋅ 𝟕𝐇𝟐 𝐎.
+
+Finally, we need to determine the amount of water molecules of hydration in S1. We can assume
+that the co-precipitation reaction is the following two parallel reactions:
+Fe2+ + 2OH − → FeO + H2 O (1)
+2Fe3+ + 6OH − → Fe2 O3 + 3H2 O (2)
+Salts S1 and S2 precipitate through reactions (1) and (2) respectively. The mass of FeO formed
+through reaction (1) is as follows:
+                                 1.3901
+                        𝑚FeO =          × (55.85 + 16.00) = 0.3593 g
+                                  278
+Through the mass of Fe2O3, we can calculate the number of water molecules in S1:
+                                  2.7025
+     𝑁H2 O × 18.016 =                              − (55.85 + 3 × 35.46) → 𝑁H2 O = 6
+                               1.1578 − 0.3593
+                        2×
+                           (2 × 55.85 + 3 × 16.00)
+So, S1 is 𝐅𝐞𝐂𝐥𝟑 ⋅ 𝟔𝐇𝟐 𝐎.
+   2. The molar ratio of FeII to FeIII shows the stochiometric relationship for Fe3O4. The values
+      for n and m are 3 and 4 respectively.
+   3. Fe2+ + 2Fe3+ + 8OH − → Fe3 O4 + 4H2 O.
+   4. So, n = 3 and 𝐗 (𝑛−1)+ is Fe2+ , 𝐗 𝑛+ is Fe3+ . The absence of catalytic activity means that
+      there is no Fe2+ ion. So, that oxide is Fe2O3, in which the mass fraction of Fe is smaller
+      than in Fe3O4.
+
+
+
+                                               13

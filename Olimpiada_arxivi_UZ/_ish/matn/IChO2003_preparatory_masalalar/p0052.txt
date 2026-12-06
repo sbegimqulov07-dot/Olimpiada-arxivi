@@ -1,0 +1,48 @@
+6. (a) The equilibria involved are represented schematically as follows:
+
+
+
+
+We have the expressions
+     (C OxH ) o             [OxH]o
+D=              =       +
+     (C OxH ) w [OxH 2 ] w + [OxH]w + [Ox − ] w
+KD = [OxH]o / [OxH]w = 720
+      [OxH]w [H + ] w
+K1 =            +
+                      = 1×10−5
+        [OxH 2 ] w
+      [Ox − ] w [H + ] w
+K2 =                      = 2×10−10
+        [OxH]w
+Combining all four equations, we have the sought-for expression
+                           [OxH]o
+D=          +        +
+     [OxH ] w [H ] w                   K [OxH]w
+                           + [OxH]w + 2 +
+              K1                         [H ] w
+   [OxH]o                 1                     KD
+=           ⋅ +                      =    +
+  [OxH]w [H ] w                 K      [H ] w        K2
+                        + 1 + +2              +1+
+                K1            [H ] w     K1        [H + ] w
+(b) Using last equation we obtain the following D-pH plot:
+
+
+
+
+(c) We calculate the 1st and 2nd derivative of the denominator, i.e.,
+             [H + ] w        K
+     +
+F([H ]w) =            + 1 + +2
+               K1          [H ] w
+                                                    1     K
+whereupon we have the 1st derivative F'([H+]w) =       − +2 2
+                                                    K 1 [H ] w
+                                         2K2
+and for the 2nd derivative F''([H+]w) =
+                                        [H + ]3w
+
+
+
+                                           58

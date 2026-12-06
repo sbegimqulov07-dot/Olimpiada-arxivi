@@ -1,0 +1,85 @@
+          PQ1
+
+
+               1.4
+
+
+
+
+                 There are 2 pt available for each of the nine accepted absorption results. Values
+
+                 of accepted absorption results will be calcaluted from the row(s) selected by the
+
+                 students.   Any   wells   crossed       out   by   the   students       will   be     removed     from      this
+
+                 calculation. If the student has not ticked any rows, then an average will be taken
+
+                 from all wells containing solution.
+
+
+
+                 An   average    value    for   background          absorbance        will   be   subtracted       from      the
+
+                 student's absorbance values and these corrected student values compared with
+
+                 the background corrected master values. The master values for each column also
+
+                 account for the time between when the student submitted the plate and the plate
+
+                 was analysed.
+
+
+
+                 The scoring for each absorbance value will be determined as follows:
+
+
+
+                 Values within +/- 5% of master value 2 pt
+
+
+
+                 Values more than +/- 15% of master value 0 pt
+
+
+
+                 Between     +5%   and    +15%,   and     between         -5%   and     -15%,     there    will   be   a   linear
+
+                 decrease from 2 pt to 0 pt
+
+
+
+                 However, any student value that falls within two "machine standard deviations" of
+
+                 the master value will be given 2 pt to account for random error on the machine.
+
+                 The machine standard deviation is calculated from the background readings.
+
+
+
+                 These two criteria are used as depending on the column, the relative size of these
+
+                 two factors is di   erent.
+
+
+
+                 Absorbance      values    decrease       slightly    over      time,    due      to   a   presumed         slow
+
+                 decomposition of the complex. To account for this, master values will be analysed
+
+                 covering up to and over the maximum time period that the student samples had
+
+                 to wait for analysis. This decrease di         ers for each point, but is linear over the time
+
+                 period. This analysis will be used to determine the time-dependent master values.
+
+
+
+                 (18 pt)
+
+
+
+
+          57th IChO 2025, UAE                                                                                              Page 3 of 18
+          Practical Marking Scheme, English (Official)
+ff
+     ff

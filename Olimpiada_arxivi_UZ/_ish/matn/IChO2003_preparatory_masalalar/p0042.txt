@@ -1,0 +1,57 @@
+   the vicinity of the 14C atom. At least the chemical bond is raptured since 14N is a
+   chemically different atom than 14C. Free radicals may also be created.
+d) The total carbon inside a human body of 75 Kg is 75 kg x 0.185 = 13.9 kg. The
+   total radioactivity (R) is R = 0.277 Bq / g x13.9 kg = 3850 Bq
+The amount of 14C present is estimated from the total radioactivity as follow:
+                      dN
+                R≡−       = λN
+                       dt
+Then
+     A       t              5700 y 60 x 60 x 24 x 365.25 s
+N = = A ½ = 3850s −1                                       = 1.00 x1015 atoms = 1.66 nmol
+     λ      ln 2             0.693            y
+Problem 13: Uranium
+a) alpha decay:         X(A,Z) → X(A-4, Z-2) + 4He2+(2p+2n)           (ΔΑ = -4, ΔΖ= -2)
+   beta decay:          X(A,Z) → X(A, Z+1) + β + ν e                  (ΔΑ = 0, ΔΖ = +1)
+   Since changes in the mass number (ΔA) are due to the emission of alpha particles
+   only, in each series we have:
+                            total alpha particles emitted = ΔAtotal/4
+   Alpha emission also changes the atomic number (Z) (ΔZ = -2), so the total
+   decrease in Z due to the total alpha particles emitted would be twice their total
+   number. But Z of the final (stable) element of the radioactive series is higher than
+   the expected Z based on alpha emission. This difference in Z is due to the number
+   of beta particle emitted. Thus
+   238
+       U → 206Pb, α = ΔA/4 = (238-206)/4 = 32/4 = 8, β = 2α - ΔΖ = 18 -(92-82) = 6
+   235
+       U → 207Pb, α = ΔA/4 = (235-207)/4 = 28/4 = 7, β = 2α - ΔΖ = 14-(92-82) = 4
+b) This occurs when an alpha decay (ΔZ = -2) is followed by two successive beta
+   decays (ΔZ = +2).
+c) For each radioisotope of uranium we can write
+   235
+       Ν = 235Ν0 exp(-λ235 t) and 238Ν = 238Ν0 exp(-λ238 t)
+   where N the number of nuclei at time t, N0 at time t = 0 and λ = ln 2 / t½ = 0.693 /
+   t½ the disintegration constant.
+   At t = 0, 235N0 = 238N0, then
+                               exp(− λ 238 t ) 238 N 99.3
+                                              =      =       = 142
+                               exp(− λ 235 t ) 235 N 0.7
+   Thus
+        λ235 t - λ238 t = ln 142 = 4.95
+        λ238 = 0.693/t½ = 0.693/4.5x109 = 1.54x10-10 y-1
+        λ235 = 0.693/t½ = 0.693/7.1x108 = 9.76x10-10 y-1
+                        4.95              4.95x1010 y
+        t=                             =              = 6.0 x10 9 y
+            (9.76 − 1.54)x10 −10 y −1         8.22
+d) The energy released by the complete fission of 1g 235U is
+        E = (1/235) x 6.022 x 1023 x 200 MeV = 5.13 x1023 MeV
+   and the energy released upon combustion of 1 g C is
+        E = (1/12) x 6.022 x 1023 x 4.1 eV = 2.06 x 1023 eV = 2.06x1017 MeV
+   Hence the amount of carbon that would release the same amount of energy as the
+   fission of 1 g 235U is
+        m = (5.13x1023)/(2.06x1017) = 2.49 x 103 kg C
+
+
+
+
+                                           48

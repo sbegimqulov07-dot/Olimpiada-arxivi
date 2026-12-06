@@ -1,0 +1,36 @@
+Problem 5                                                                   15 points
+Metallic gold frequently is found in aluminosilicate rocks and it is finely dispersed
+among other minerals. It may be extracted by treating the crushed rock with aerated
+sodium cyanide solution. During this process metallic gold is slowly converted to
+[Au(CN)2]–, which is soluble in water (reaction 1).
+After equilibrium has been reached, the aqueous phase is pumped off and the metallic
+gold is recovered from it by reacting the gold complex with zinc, which is converted to
+[Zn(CN)4]2– (reaction 2).
+
+5-1. Write balanced ionic equations for reactions (1) and (2).
+
+Gold in nature is frequently alloyed with silver which is also oxidized by aerated
+sodium cyanide solution.
+
+5-2. Five hundred litres (500 L) of a solution 0.0100 M in [Au(CN)2]– and 0.0030 M
+     in [Ag(CN)2]– was evaporated to one third of the original volume and was treated
+     with zinc (40 g). Assuming that deviation from standard conditions is
+     unimportant and that all these redox reactions go essentially to completion,
+     calculate the concentrations of [Au(CN)2]– and of [Ag(CN)2]– after reaction has
+     ceased.
+     [Zn(CN)4]2- + 2e–  Zn + 4CN–                  E° = -1.26 V
+     [Au(CN)2]- + e–  Au + 2CN–                    E° = -0.60 V
+     [Ag(CN)2]- + e–  Ag + 2CN–                    E° = -0.31 V
+
+5-3. [Au(CN)2] – is a very stable complex under certain conditions. What
+     concentration of cyanide ion is required to keep 99 mol% of the gold in solution
+     in the form of the cyanide complex ? {[Au(CN)2] – : Kf = 4 x 1028}
+
+5-4. There have been several efforts to develop alternative gold extraction processes
+     which could replace this one. Why? Choose one of the options on the answer
+     sheet.
+
+
+
+
+Official Version                                                               15 of 19

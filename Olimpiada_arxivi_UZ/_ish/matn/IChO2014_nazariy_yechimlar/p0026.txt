@@ -1,0 +1,42 @@
+Similarly, the equilibrium concentration of [B–] can be presented as:
+
+
+
+
+Substitute equilibrium concentrations of [A–] and [B–] into Eq.2:
+
+                                                                                 2 pts
+
+Since KHA, KHB are much smaller than [H+], thus:
+
+
+
+
+or   1.74 × 10–7 × [HA]i + 1.34 × 10–7 × [HB]i = [H+]2 = (10–3.75 )2
+1.74 × [HA]i + 1.34 × [HB]i = 0.316                                 (Eq. 3)
+Neutralization reactions show:
+                       HA + NaOH                   NaA + H2O
+
+                       HB + NaOH                   NaB + H2O
+
+nHA + nHB = nNaOH
+or ([HA]i + [HB]i) × 0.1 L = 0.220 M × 0.1 L                                    2 pts
+[HA]i + [HB]i = 0.220 M                                             (Eq. 4)
+Solving Eq.3 and Eq.4 gives:              [HA]i = 0.053 M and [HB]i = 0.167 M
+Concentration of HA =           0.053 M
+Concentration of HB =          0.167 M                                          2 pts
+
+
+2. Calculate the pH of the solution Y which initially contains 6.00×10-2 M of NaA and
+4.00×10-2 M of NaB.
+
+Solution:
+Solution Y contains NaA 0.06 M and NaB 0.04 M. The solution is basic, OH – was
+produced from the reactions:
+NaA + H2O            HA + OH–                  Kb,A = Kw/KHA = 5.75 ×10-8
+NaB + H2O            HB + OH–                  Kb,B = Kw/KHB = 7.46 10-8
+
+
+                                                                                    26
+      th
+The 46 IChO – Theoretical Examination. Official English Version

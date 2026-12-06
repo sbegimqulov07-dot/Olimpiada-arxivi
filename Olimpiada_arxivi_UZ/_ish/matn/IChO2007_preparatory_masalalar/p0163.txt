@@ -1,0 +1,50 @@
+Thus, Anionic polymerization is possible for compounds a, d, f, g, k,
+Cationic polymerization is possible for compounds d, h, j.
+
+
+                 d [M]
+2. a)   rP = -         = kp × [M - ] × [M]
+                   dt
+
+
+2. b) All chains of monodisperse polymer are of equal length, which is possible if all the
+chains are initiated at one and the same time and then propagate simultaneously. Thus,
+initiation must occur much faster than propagation, kin >> kp.
+
+
+2. c) Interaction of naphthalene and sodium in dioxane gives rise to anion-radical of so-
+dium naphthalenide, which further produces styrene anion due to one-electron reduction of
+styrene:
+
+
+
+                                         Na
+Na +                                                                                     Na
+                                                                 +
+
+
+
+
+This process initiates anionic polymerization of styrene. To find the relationship between
+the degree of polymerization (Pn) and the fraction of a monomer consumed (q), one needs
+to write the balance equation for the monomer (express the total monomer concentration
+via current concentrations of the monomer, macroanions and initiator):
+
+                         [M]0 = [M] + Pn ([M - ] + [In]) = [M] + Pn[In]0
+[In]0 is the initial concentration of sodium naphthalenide.
+
+
+Now one can express [M] as a function of q:
+        [M]0 - [M]       [M]
+   q=              = 1-      => [M] = [M]0 (1 - q ) => [M]0 = [M]0 (1 - q ) + Pn [In]0
+          [M]0          [M]0
+                    [M]0 q
+And finally, Pn =
+                     [In]0
+
+
+                                      100
+Monomer concentration [M]0 =                   = 1.60 mol/l.
+                                   0.600 × 104
+
+                                                 163

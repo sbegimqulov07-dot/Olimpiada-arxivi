@@ -1,0 +1,37 @@
+    The equilibrium composition could be calculated starting from only the preferred isomer:
+
+          Isomer                    Major                    Minor
+
+          Initial                   1                        0
+          Final                     1-x                      x
+
+
+    With the definition 𝐾 = [minor]/[major], it follows that:
+          𝑥            𝐾
+    𝐾=         →𝑥 =         ≅ 𝐾 = 7.80 ⋅ 10−4 . Given the small K, the minor isomer makes up for only 0.08
+         1−𝑥          1+𝐾
+    mol% in equilibrium under standard conditions.
+
+
+                                                                                       𝐸𝑎
+11.8.          For the Arrhenius treatment, we use the relation 𝑙𝑛(𝑘) = 𝑙𝑛(𝐴) −             , where 𝐸𝑎 = 𝛥𝐺 ‡ .
+                                                                                       𝑅𝑇
+
+    With two data points accessible, we can describe the difference as
+
+                            𝑘1     𝛥𝐺 ‡ 1 1
+    𝑙𝑛(𝑘1 ) − 𝑙𝑛(𝑘2 ) = 𝑙𝑛 ( ) = −     ( − )
+                            𝑘2      𝑅 𝑇1 𝑇2
+    and thus
+
+                       𝑘1 1  1 −1
+    𝛥𝐺 ‡ = −𝑅 ⋅ 𝑙𝑛 (     )( − )
+                       𝑘2 𝑇1 𝑇2
+                                                      1.78 10−5 s −1    1     1 −1
+                       = −8.314 J mol−1 K −1 ⋅ 𝑙𝑛 (       ⋅ −5 −1 ) (      −     )
+                                                      5.47 10 s       333 K 363 K
+                       = 37.6 kJ mol−1
+    As the rate constant is expressed in units of s −1 , the reaction follows a first-order rate law.
+
+
+11.9.          Diastereoisomers

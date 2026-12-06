@@ -1,0 +1,39 @@
+         The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Using equations (1) and (2) with T = 6763.24 K → x = 0.9614.
+Composition of mixture: 0.9614 H2 : 0.0386 H2O : 0.4807 O2, that corresponds to
+χ(H2) = 0.6493; χ(H2O) = 0.0261; χ(O2) = 0.3246.
+    c) One can construct a simple thermodynamic cycle for the combustion process:
+
+
+
+
+                                                                29.4
+     241800 × (1 − 𝑥) = [(1 − 𝑥) × 37.4 + 𝑥 × 28.8 + 𝑥 ×             ] (𝑇f − 298)
+                                                                 2
+                                         241800 × (1 − 𝑥)
+                        𝑇f =                                            + 298   (3)
+                                                                29.4
+                               ((1 − 𝑥) × 37.4 + 𝑥 × 28.8 + 𝑥 ×     )
+                                                                 2
+     For x = 0.9614, Tf = 513.73 K. This value is not even near to 6763.24 K because the
+     composition of the mixtures is very different.
+d) The composition of the gas mixture at the final temperature is initially unknown, which is
+required to determine the final temperature, while simultaneously, the final temperature is
+unknown for calculating the mixture composition. Therefore, an iterative procedure is necessary,
+adjusting the temperature until it is consistent with all other parameters. The iteration can be
+performed as follows:
+1. Determine the composition of the gas mixture at a given temperature
+2. Calculate the final temperature using the energy balance based on the determined
+   composition.
+3. Compare the calculated temperature with the given temperature: if the given temperature is
+   lower than the calculated value, increase it; if it is higher, decrease it.
+4. Repeat steps 1–3 until the given and calculated temperatures converge.
+The iterative procedure using equations (1), (2) and (3):
+First iteration step:
+
+
+
+
+                                                  20

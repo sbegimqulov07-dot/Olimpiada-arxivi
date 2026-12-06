@@ -1,0 +1,46 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+                                  Ｋ
+ｎ･HOOC-R1-COOH + ｎ･HO-R2-OH ⇆ HO-[COR1CO-OR2O]n-H + (2n-1)･H2O                    (2)
+(dicarboxylic acid)     (diol)              (polyester)
+
+
+  The length of polymer chain is very important in respect to material chemistry. The long
+chain polymers may provide enough mechanical strength to fabricate textiles and thin films.
+In turn, the shorter ones are useful as adhesives, coatings, detergents, etc. In order to
+discuss on the polymer length, it is easier to think about the degree of polymerization
+(abb. Ｘ)*1) rather than the molecular weight of which calculation is dependent on the
+structures of R1 and R2. For instance in eq.(2), Ｘ is equal to １ for the dicarboxylic acid
+or the diol, whereas it is 2n for the polyester (note that the structure in the brackets is
+already “dimer”)*2).   Because a polymer is a mixture of long, middle and short chain
+molecules, Ｘ is the averaged number*1). The HO- and -H groups attached out of the
+brackets in eq.(2) are known as the end groups, and the -COR1CO-OR2O- group is known
+as the repeating unit of which the structure is already a dimeric conjunction as described.
+Therefore, the unit molecular weight, Ｍu, in the case of eq.(2) is defined as follows ;
+
+
+       Ｍu ＝ molecular weight of the repeating unit ÷ ２                            (3)
+
+
+When the average molecular weight of a polymer is represented by Ｍ*3), the relationship
+among Ｘ, Ｍ and Ｍu is given as follows ;
+
+
+       Ｘ ＝ （Ｍ－ weight of end groups）/Ｍu                                           (4)
+
+
+   As understood from the calculation in a), when the equilibrium constant of the
+designated reaction is relatively small, considerable amounts of starting materials remain
+unreacted even at the equilibrium state. The quantity of product can be determined by the
+analysis of the consumption of functional groups. Before making discussions, we define
+“the degree (extent) of reaction“, ｐ, as follows ;
+
+
+  degree of reaction ＝ ｐ （ ≦ １） ＝
+[amount of unreacted functional groups]÷[amount of initial functional groups]     (5)
+
+
+
+
+Preparatory Problems                                                                      34

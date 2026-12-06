@@ -1,0 +1,57 @@
+Quantity of monomer consumed during polymerization is 31-20.8=10.2 mmol               1 mark
+Mass of the obtained polymer is m = n( MMA)  M ( MMA) = (10.2 /1000) 100.1 = 1.03 g 1 mark
+m = 1.03 g                                                                    5 marks maximum
+
+8.2.2 Calculation of degree of polymerization (DP) of the obtained polymer.
+The number of growing chains is equal to the number of TsCl molecules (0.12 mmol) 2 marks
+At the first stage, 7.3 mmol of MMA was consumed (0.73/100.1).
+The total quantity of monomers at the beginning of the 2nd stage is 23.7 + 23.7 = 47.4 mmol.
+                                                                                                  2 marks
+Since the monomers have the same reactivity, they will be involved in polymerization with the
+same rate.
+Quantity of monomers consumed during the second stage is
+n  n0 (1  exp( k P [ R]t ))  47.4(1  exp( 1616  1.76  10 7  1295))  14.6 mmol.       4 marks
+Totally 7.3+14.6 = 21.9 mmol of monomers was polymerized during two stages.                       2 marks
+DP = 21.9/0.12 = 182.5                                                                            1 mark
+DP = 182-183 (all answers within this range are credited)                            11 marks maximum
+
+8.2.3 Structure of the obtained polymer.
+The product of polymerization is a block copolymer because it was obtained by sequential
+polymerization on living chains.
+The first block is built of MMA units solely. The DP is 7.3/0.12 = 60.8 ≈ 61 monomer units.
+The second block is obtained by copolymerization of two competing monomers with the same
+reactivity. So, it is a statistical copolymer. Fractions of A and B in the 2nd block are equal because
+their concentrations in the reaction mixture at the beginning of the 2nd stage were equal. The DP of
+the 2nd block is 183-61 = 122 monomer units (121 is also correct if the total DP in 8.2.2 is 182).
+Ts-A61-block-(A-stat-B)61-Cl or Ts-A61-block-(A61-stat-B61)-Cl
+14 marks maximum
+4 marks for block copolymer with blocks A and co-AB
+4 marks for an indication of the statistic character of the 2nd block
+1 mark for equal fractions of A and B in the 2nd block
+2 marks for correct DPs of each block
+1 mark for indication of terminal groups
+
+8.3.1 Assignment of NMR signals to substructures given in the Answer Sheet.
+                       *          CH2        * a, b, g 3x1.5 marks
+                               O            CH2
+                                *
+                                                    c         2 marks
+                          H             H
+
+
+                          H             H
+                                H
+                                *
+                                                    d         2 marks
+                          H             H
+
+
+                          H             H
+                                *
+                           *                        e         4 marks
+                                    *
+                          H    Cl
+
+
+
+                                                                                                      41

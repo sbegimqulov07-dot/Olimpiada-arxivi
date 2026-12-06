@@ -1,0 +1,50 @@
+IChO-2015                                                       Solutions to Preparatory Problems
+
+In 15 minutes,
+                    15  60  1017  9  1019 atoms/cm 2  1.5  10 4 mol /cm 2 = 0.029 g/cm2
+will be gasified.
+
+
+
+
+Problem 5. The Second Law of thermodynamics applied to a chemical reaction
+
+
+1.1.      nH 2O  nCO2  6nC6 H12O6  nO2
+
+
+1.2. If spontaneous chemical reaction is the only process in the reactor, ΔGsystem < 0.
+The value of   for spontaneous reaction is positive, Δni are positive for the products and are
+negative for the reactants (minus sign makes them positive!). Thus,
+                                                           GSystem
+                                            GReaction                0.
+                                                               
+
+
+2. Since both forward and reversed reactions are elementary ones, the following equality may be
+written at equilibrium:
+                                       r1  k1[A]eq [B]eq  r1  k 1[C]eq
+
+and
+                                             k1    [C]eq
+                                                            K
+                                             k1 [A]eq [B]eq
+
+[C]eq, [B]eq, [A]eq are concentrations at equilibrium, K is the equilibrium constant of the reaction.
+Making use of the well-known formula
+                                               G 0   RT ln K
+from equation (2) one gets
+                                                  [C]
+                          G   RT ln K  RT ln        
+                                                 [A][B]
+                                 k            [C]
+                           RT ln 1  RT ln                                     (3)
+                                  k1         [A][B]
+                                  k    [C]            r1
+                           RT ln  1          RT ln
+                                   k1 [A][B]           r1
+
+
+
+
+                                                           9

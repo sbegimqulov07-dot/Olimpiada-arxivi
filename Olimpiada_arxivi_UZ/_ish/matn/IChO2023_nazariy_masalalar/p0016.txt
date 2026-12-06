@@ -1,0 +1,55 @@
+                                                                                         Q3-1
+Theory
+
+
+                                                                                                  English (Official)
+
+Artificial Photosynthesis
+
+
+                                                     6% of total
+                     Question 3.1      3.2   3.3      3.4   3.5    3.6       3.7   3.8    Total
+                     Points      3     4     3        2     6      6         1     4      29
+                     Score
+
+
+
+The field of artificial photosynthesis research aims at storing solar energy in chemical bonds. Photons
+are absorbed by exciting sensitizers, thereby producing a charge-separated state. The excited electron
+is transferred to a catalyst (hydrogen evolving catalyst, HER), which is reduced twice and then produces
+H2 . The photosensitizer or light absorber is often [Ru(bpy)3 ]2+ (bpy=2,2'-bipyridine), and the HERs are
+often cobalt complexes.
+
+
+
+Energetics of Water Splitting
+
+     3.1
+                                                                         +
+             Calculate the enthalpy of the reaction H2 (g) ⟶ 2H (aq) + 2e− .                              3pt
+                                                                   +                      −1
+                        Solvation enthalpy of proton: ΔH𝑎𝑞 (H ) = −1190 kJ mol
+
+                               Ionization energy of hydrogen: IE1 = 13.6 eV
+                                                                                         −1
+                          Dissociation enthalpy of H2 : ΔHdiss (H2 ) = 432 kJ mol
+
+
+
+Ideally, electrochemical water splitting into O2 and H2 runs at 1.23 V at 25 ∘ C. Since 𝑇 Δ𝑆 for this pro-
+cess is > 0, heat from the environment is needed. If additional voltage produces the heat required to
+compensate the decrease in temperature the process is called thermoneutral.
+
+                                                 ∘                       −1
+The enthalpy of H2 O(l) formation at 25 ∘ C, ΔHH2 O , is -285 kJ mol
+
+     3.2     Calculate (a) the water splitting reaction entropy Δ𝑆R∘ at 25 ∘ C of 1 mol of H2 O           4pt
+             and (b) the voltage at which water splitting is thermoneutral.
+
+
+
+
+Catalysts
+
+Cobalt-salen (salcomin) type complexes are potential catalysts for H2 formation from protons and elec-
+trons. The structure of salcomin is given below:

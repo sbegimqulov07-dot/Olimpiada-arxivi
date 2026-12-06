@@ -1,0 +1,50 @@
+Equations
+The ideal gas law:                          PV = nRT
+                                            , where P is the pressure, V is the volume,
+                                            n is the amount of substance, T is the
+                                            absolute temperature of ideal gas.
+
+The first law of thermodynamics:            ΔU = q + w
+                                            , where ΔU is the change in the internal
+                                            energy, q is the heat supplied, w is the
+                                            work done.
+
+Enthalpy H:                                 H = U + PV
+Entropy based on Boltzmann's principle S:   S = kB lnW
+                                            , where W is the number of microstates.
+
+The change of entropy ΔS:                         𝑞!"#
+                                            ∆𝑆 =
+                                                   𝑇
+                                            , where qrev is the heat for the reversible
+                                            process.
+
+Gibbs free energy G:                        G = H – TS
+                                            ΔrG 0 = –RT lnK = –zFE 0
+                                            , where K is the equilibrium constant, z is
+                                            the number of electrons, E 0 is the standard
+                                            electrode potential.
+
+Reaction quotient Q:                        ΔrG = ΔrG 0 + RT lnQ
+                                            For a reaction
+                                            aA+bB⇌cC+dD
+                                                 [𝐶]$ [𝐷]%
+                                            𝑄=
+                                                 [𝐴]& [𝐵]'
+                                            , where [A] is the concentration of A.
+
+Heat change Δq:                             Δq = ncmΔT
+                                            , where cm is the temperature-independent
+                                            molar heat capacity.
+
+Nernst equation for redox reaction:                    𝑅𝑇        𝐶)*
+                                            𝐸 = 𝐸( +        ln Q      R
+                                                       𝑧𝐹        𝐶+,-
+                                            , where Cox is the concentration of oxidized
+                                            substance, Cred is the concentration of
+                                            reduced substance.
+
+
+
+
+                                               5

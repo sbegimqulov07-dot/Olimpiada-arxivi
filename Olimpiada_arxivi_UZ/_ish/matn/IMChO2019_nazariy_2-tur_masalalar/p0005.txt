@@ -1,0 +1,44 @@
+53rd International Mendeleev Olympiad, 2019                                                 Saint Petersburg
+2nd theoretical tour                                                                               Problems
+
+
+                 SECTION II. LIFE SCIENCES AND POLYMERS
+Problem 1
+      Isomeric α-amino or imino acids А, В, С, D, and E are found in a number of natural peptides
+revealing antimicrobial activity. Being mostly unstable in a free state, А – Е determine to a large
+extent the properties of biomolecules, if present as residues in their structure. Thus, A and B
+residues are found in aciculitins, antifungal cyclic peptides synthesized by sea sponge Aciculites
+orientalis. The hereunder signals in the 1H-NMR spectrum of aciculitins are attributed to those from
+H atoms in the A and B residues (consider that all atoms of the peptide chain are involved in
+multiplet splitting):
+                 Amino acid residue A                      Amino acid residue B
+        Chemical shift, ppm      Multiplicity     Chemical shift, ppm     Multiplicity
+                1.83                  d                   1.81                  d
+                6.26                  q                   5.90                  q
+                9.24                  s                   9.74                  s
+1.    Analyze the above data and draw a peptide chain fragment showing the amino acid A (or B)
+residue in a general form. Indicate, which of the signals in the 1H-NMR spectrum supports the
+proposed structure.
+      The compound C unstable in a free state contains 47.51 % С and 6.98 % H by mass. It is
+found as a residue in microcystins, cyclic hepatotoxic heptapeptides produced by cyanobacteria.
+2.    Deduce the molecular formula of C. Show your calculations.
+3.    Draw structures of A and B with stereochemical details. Give all isomers, if any of the
+structures can exist in a number of isomeric forms.
+      The integral intensities of the signals in the 1H-NMR spectrum of С either coincide or obey
+the 3:1 ratio.
+4.    Draw the structure of С with stereochemical details.
+      D is found in many living things can be obtained in to steps starting from methyl ester of L-
+methionine (Cbz-Cl is BnOC(O)Cl):
+                        NH2
+        H3C                   OCH3 1. Cbz-Cl, K2CO3                       1. pyrolysis (148°C)
+              S                                         D1 (C14H19NO5S)                          D
+                                    2. NaIO4, 0°C                              2. 6M HCl
+                         O
+5.    Draw the structures of D1 and D with stereochemical details.
+      E produced by fungi Rhodophyllus nidorosus.
+6.    Draw the structure of E.
+7.    What compound (А, В, С, or D) is used in Rhodophyllus nidorosus to form E, if the process
+is catalyzed by one enzyme, whereas the substrate does not leave the active site until the
+transformation into the product is complete? Write down the reaction equation.
+
+                                                  -5-

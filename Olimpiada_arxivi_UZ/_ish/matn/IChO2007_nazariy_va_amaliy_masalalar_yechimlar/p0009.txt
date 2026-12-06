@@ -1,0 +1,51 @@
+Problem 4. Determination of water by Fischer titration
+Determination of water by the classical Fischer method involves titration of a sample solution (or
+suspension) in methanol by a methanolic iodine solution, containing also an excess of SO2 and
+pyridine (C5H5N, Py) – Fischer reagent. The following reactions occur during the titration:
+
+       SO2 + CH3OH + H2O + I2 = 2HI + CH3OSO3H
+       Py + HI = PyH+I-
+       Py + CH3OSO3H = PyH+CH3OSO3-
+
+Iodine content is usually expressed in mg of water reacting with 1 mL of the titrant solution
+(hereunder T, mg/mL), which equals the mass of water (mg) reacting with 1.00 mL of the iodine
+solution. T is determined experimentally by titration of a sample with a known water content.
+The sample may be, for example, a hydrated compound or a standard solution of water in
+methanol. In the latter case it should be taken into account that methanol itself can contain
+certain amount of water.
+In all calculations please use the atomic masses accurate to 2 decimal points.
+
+4.1. Sometimes titration of water is performed in pyridine medium without methanol. How would
+the reaction of I2 with SO2 and H2O occur in this case? Write down balanced reaction equation.
+
+Calculate the T values of iodine solution in each of the following cases:
+
+4.2.1. 12.20 mL of Fischer reagent solution were used for titration of 1.352 g of sodium tartrate
+dihydrate Na2C4H4O6.2H2O.
+
+4.2.2. A known amount of water (21.537 g) was placed into a 1.000 L volumetric flask which
+was filled by methanol up to the mark. For titration of 10.00 mL of the obtained solution, 22.70
+mL of Fischer reagent solution were needed, whereas 2.20 mL of Fisher regent solution were
+used for titration of 25.00 mL of methanol.
+
+4.2.3. 5.624 g of water were diluted by methanol up to a total volume of 1.000 L (solution A);
+22.45 mL of this solution were used for titration of 15.00 mL of a Fischer reagent (solution B).
+Then 25.00 mL of methanol (of the same batch as used for the preparation of solution A) and
+10.00 mL of solution B were mixed, and the mixture was titrated by the solution A. 10.79 mL of
+the latter solution were spent.
+
+4.3. An inexperienced analyst tried to determine water content in a sample of CaO using Fischer
+reagent. Write down the equation(s) of reaction(s) demonstrating possible sources of errors.
+
+For the titration of 0.6387 g of a hydrated compound Fe2(SO4)3·xH2O, 10.59 mL of iodine
+solution (T = 15.46 mg/mL) were consumed.
+
+4.4.1. What other reaction(s), beside those given in the problem, can occur during the titration?
+Write down the equations of two such processes.
+
+4.4.2. Write down an equation of the overall reaction of Fe2(SO4)3·xH2O with the Fischer
+reagent.
+
+4.4.3. Calculate the composition of the hydrate Fe2(SO4)3·xH2O (x = integer).
+
+                                                                            Official English version

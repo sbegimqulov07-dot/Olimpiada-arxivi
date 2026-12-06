@@ -1,0 +1,56 @@
+                                 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+                 This gives
+                              rmax = a0
+
+                 The 1s electron is most likely to be found in the neighborhood of r = a0.
+
+
+b.    % 2s       =0        at r = 2a0
+
+      Nodal surface is a sphere of radius 2a0
+                                    
+      %2p z = 0            at  =
+                                    2
+
+      Nodal surface is the xy plane.
+                                                                    1 
+      %3d 2 = 0           at 3cos2 − 1 = 0,       i.e.,  = cos−1  ±  
+             z                                                        3
+
+      Nodal surfaces are cones with these values of half-angle, one above the xy
+      plane and the other below it.
+
+      (Note: all three wave functions vanish as r → ∞. At r = 0, ψls does not vanish,
+      but the other two wave functions vanish.)
+
+c.    Each electron in n = 1 shell of helium atom has energy − Z2eff × 13.6 eV
+
+      Helium ground state energy = − Z2eff × 27.2 eV
+
+      Energy of He+ ground state = − 4 × 13.6 = − 54.4 eV
+
+      Ionization energy = (− 54.4 + Z2eff × 27.2) eV = 24.46 eV
+
+      This gives Zeff = 1.70
+
+B.    Molecular orbitals
+
+
+a.    %1 and % 2 are bonding orbitals
+      ~ and %
+      %     ~ are antibonding orbitals
+        1     2
+
+
+      Bonding orbital
+      No nodal surface between the nuclei. Electronic energy has a minimum at a
+      certain internuclear distance. Qualitative reason: electron has considerable
+      probability of being between the nuclei and thus has attractive potential
+      energy due to both the nuclei.
+
+
+
+
+ Mumbai, India, July 2001                                                               67
+                                                                                         67

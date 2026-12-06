@@ -1,0 +1,57 @@
+                          THE THIRD INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Budapest 1970, Hungary
+
+
+
+
+PROBLEM 3
+
+Carbon monoxide was mixed with 1.5 times greater volume of water vapours.
+What will be the composition (in mass as well as in volume %) of the gaseous mixture in the
+equilibrium state if 80 % of carbon monoxide is converted to carbon dioxide?
+
+
+
+
+SOLUTION
+
+
+CO + H2O            CO2 + H2
+Assumption:
+n(CO) = 1 mol
+n(H2O) = 1.5 mol
+
+
+After reaction:
+n(CO) = 0.2 mol
+n(H2O) = 0.7 mol
+n(CO2) = 0.8 mol
+n(H2)   = 0.8 mol
+
+
+             V (CO)   0.2 mol
+ϕ (CO) =            =         = 0.08 i.e. 8 vol. % of CO
+                V     2.5 mol
+              V (H2O)   0.7 mol
+ϕ (H2O) =             =         = 0.28 i.e. 2 8 vol. % of H2O
+                 V      2.5 mol
+             V (CO2 )   0.8 mol
+ϕ (CO2 ) =            =         = 0.32 i.e. 32 vol. % of CO2
+                V       2.5 mol
+            V (H2 )   0.8 mol
+ϕ (H2 ) =           =         = 0.32 i.e. 32 vol. % of H2
+              V       2.5 mol
+Before reaction:
+m(CO) = n(CO) × M(CO) = 1 mol × 28 g mol = 28 g
+                                                   -1
+
+
+m(H2O) = 1.5 mol × 18 g mol = 27 g
+                                -1
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             26
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

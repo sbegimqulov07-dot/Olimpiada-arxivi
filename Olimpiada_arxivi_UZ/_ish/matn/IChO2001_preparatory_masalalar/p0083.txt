@@ -1,0 +1,55 @@
+                                 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+            Eliminating [E] and [EI] from eqs. (18) to (20) gives :
+                                     [E]0 [S]
+            [ES]        =                                                              (21)
+                                                 [I] 
+                            [S] + K m  1 +            
+                                             K I (1M) 
+
+             d[P]                  k 2 [E]0 [S]
+                        =                                                              (22)
+              dt                                 [I] 
+                            [S] + K m  1 +            
+                                             K I (1M) 
+
+                                 k |3
+            Here, K I (1M) =          is the equilibrium constant for the dissociation of EI
+                                 k3
+            to E and I.
+
+                                                                r
+            The degree of inhibition is              i = 1−
+                                                               r0
+
+                                                      Km      [I]
+                                                      KI     (1M)
+            Using eq. (22), i         =                                                (23)
+                                                               [I] 
+                                            [S] + K m 1 +          
+                                                           K I (1M)  
+
+            For fixed [I], i        decreases with increase in [S] (competitive inhibition).
+
+
+            and for large [S],        i → 0,         i.e., the inhibitor ceases to play any role.
+
+                                               [I]
+     ii.    For small [S]       i =
+                                          KI (1M) + [I]
+
+                            1                    3
+            If    r     =     r0,          i =
+                            4                    4
+
+
+            i.e., [I]   =     3 KI x (1M)            =     1.5 x 10−4 M
+
+            The inhibitor concentration required to reduce the rate of inactivation by
+            a factor of 4 is 1.5 x 10−4 M; i.e., 0.15 µmol in a volume of 1.00 mL.
+
+
+
+
+Mumbai, India, July 2001                                                                       63
+                                                                                                63

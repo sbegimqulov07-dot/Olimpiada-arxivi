@@ -1,0 +1,35 @@
+                  The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 9. Host-guest chemistry of cucurbiturils as Uzbek hospitality
+
+The cucurbiturils are a family of macrocyclic compounds, which, incidentally, resemble pumpkins.
+They are doughnut-shaped molecules with functional groups within their voids that can bind small
+guest molecules.
+
+Fortunately, the synthesis of cucurbiturils is extremely simple. The scheme below shows the
+synthesis of cucurbit[6]uril (X), the [6] indicating a macrocycle with six repeating units.
+
+                                      Сucurbit[6]uril (X)
+
+
+
+
+                  Top view                                        Side view
+
+
+
+
+Hints:
+   • A is obtained by heating an inorganic salt of Y, which happens without mass loss;
+   • In the mass spectrum, B has peaks at m/z 58 and 29. B gives a positive Tollens reaction
+       and has only one type of hydrogen atoms and one type of carbon atoms;
+   • Compound C is not polymeric, and C is the main building block for constructing
+       cucurbiturils.
+
+1.   Draw structures A–C and the repeating unit of X. Determine Y.
+
+
+
+
+                                              33

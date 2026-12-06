@@ -1,0 +1,44 @@
+52nd International Mendeleev Olympiad, 2018                                                            Minsk
+2nd theoretical tour                                                                                Solutions
+below). Then E can be presented by the formula (X2)3[Bi2I9]d, where d – valency of X2. In this
+way:
+                          w( X2)E     A ( X2) × 3   1
+                                   = r            =      Þ Ar ( X2) = 132.88d .
+                           w( I )E   126.90 × 9d 2.865
+If d = 1 , we obtain that X2 is Cs, then E – Cs3[Bi2I9].
+       In such a manner, the right answers in the second part of the problem are: X2 = Cs, the
+corresponding initial chloride – CsCl (1 point), D = H[BiI4] (0.75 points), E = Cs3[Bi2I9] (0.75
+points).
+       The evaporation of solution 3 with nitric acid, which contains, probably, the chlorides of only
+metals X3 and X4, converts these chlorides into nitrates, i.e. solution 4 is a solution of nitrates of
+X3 and X4. The addition of NaNO2, Bi(NO3)3 and AgNO3 to it results in precipitation of complex
+salt of bismuth F. As there are only nitrate and nitrite anions in the system, one of them serves as a
+ligand. Most likely is the formation of nitrite complex, i.e. the anion of F will have the composition
+[Bi(NO2)6]3–. This can be confirmed by the ratio of mass fractions of nitrogen and oxygen in F:
+                                        11.00 25.14
+                                  N:O =       :      = 1: 2.00 = 6 :12 ,
+                                        14.01 16.00
+so, the suggestion is correct. This ratio of elements excludes the variant of composition of F with
+crystallization water. Now the molecular mass of F can be found, by using the mass fraction of
+nitrogen or oxygen and on the assumption that F contains just one anion [Bi(NO2)6]3–:
+                           6 ×14.01                        12 ×16.00
+                     M r (F ) =     = 764.18 or M r (F) =             = 763.72 .
+                           0.1100                            0.2514
+       Now we can consider the reagents added to solution 4 at the following step: Bi(NO3)3 is the
+source of bismuth ions containing in anion F, NaNO2 is the source of nitrite ions, forming the
+complex with bismuth, then AgNO3 should also contribute to the composition of F. This can be
+explained only by the presence of Ag+ ions in F, beside the metal X3 cations. Then the possible
+variants    are:    (X3)Ag[Bi(NO2)6]          (X3   is   double       charged),     (X3)2Ag[Bi(NO2)6]   and
+(X3)Ag2[Bi(NO2)6] (X3 is single charged).
+       Subtracting the mass corresponding to [Bi(NO2)6]3– from the molecular mass of F, we can
+obtain the molecular mass corresponding to cations:
+            764.18 - 208.98 - 46.01 × 6 = 279.14 or 763.72 - 208.98 - 46.01 × 6 = 278.68 .
+The relative atomic mass of Ag can be subtracted:
+                     279.14 - 107.87 = 171.27 or 278.68 - 107.87 = 170.81 .
+There are no metals with such an atomic mass, so the variant (X3)Ag[Bi(NO2)6] does not match the
+task. Checking the second variant, (X3)2Ag[Bi(NO2)6]:
+                     Ar ( X3) = 171.27 / 2 = 85.64 or         Ar ( X3) = 170.81/ 2 = 85.41 ,
+
+
+
+                                                     - 21 -

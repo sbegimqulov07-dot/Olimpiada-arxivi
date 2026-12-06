@@ -1,0 +1,51 @@
+                       The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 7. 150 Years of Urease
+
+Urease is an important enzyme because of its role in the nitrogen cycle as a key catalyst in the
+reaction converting urea to NH3 and CO2:
+                                                         Urease
+                                 CO(NH2)2 + H2O →                 CO2 + 2NH3
+Urease activity as a soluble enzyme was first identified in 1876 by Frédéric Alphonse Musculus.
+Urease was the first enzyme crystallised in 1926 by James Batcheller Sumner. For his discovery
+that enzymes could be crystallised, Sumner was awarded the Nobel Prize in Chemistry in 1946.
+The active centre of Urease behaves as a diprotic acid both in the free state and the substrate-bound
+state, with the following equilibrium constants at 25 ℃:
+                                      𝐾𝑎1
+                               H2U →←        HU− + H+,              pKa1 = 5.62
+                                      𝐾𝑎2
+                               HU− →←        U2− + H+,              pKa2 = 9.07
+
+Only the HU− form exhibits enzymatic activity, which obeys Michaelis–Menten kinetics as shown
+below:
+                                        𝑘1                           𝑘2
+                  Urease + CO(NH2)2 →← [Urease·CO(NH2)2] → Urease + CO2 + 2NH3
+                                       𝑘−1
+
+
+1.   Using the steady-state approximation, derive the dependence of the rate of the above
+     enzymatic reaction on the total concentrations of Urease, CO(NH2)2 and H+. Note:
+     [CO(NH2)2]total ≫ [Urease]total.
+2.   Determine the reaction orders with respect to Urease and CO(NH2)2 in the buffer solutions
+     when:
+       𝑘   +𝑘2
+     a) −1𝑘       ≫ [CO(NH2)2]total
+              1
+       𝑘   +𝑘2
+     b) −1𝑘       ≪ [CO(NH2)2]total
+              1
+3.   The dependence of the rate of these enzymatic reactions on pH forms bell-shaped graphs with
+     the maximum rate when the total concentrations of Urease and CO(NH2)2 are unchanged.
+     Calculate the pH value when Urease demonstrates the maximum rate.
+4.   In the absence of any buffer, the decomposition products of CO(NH2)2 change the pH of the
+     solution, thereby reducing the activity of Urease. Calculate:
+     a) The pH of the solution after decomposition of 0.005 M CO(NH2)2. Neglect the contribution
+        of Urease to the acid-base equilibrium and the dissolution of atmospheric CO2.
+        pKb(NH3) = 4.75; pKa1(H2CO3) = 3.75; pKa2(HCO3−) = 10.33 at 25 ℃.
+     b) The factor by which the rate of the enzymatic reaction decreases when the pH of the
+        solution changes from neutral to the value obtained in question 4-a), if the total
+        concentrations of Urease and CO(NH2)2 are the same in both conditions.
+
+
+                                                         27

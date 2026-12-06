@@ -1,0 +1,52 @@
+                           THE SIXTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                              Frankfurt am Main 1984, German Federal Republic
+
+
+
+THE SIXTEENTH
+INTERNATIONAL CHEMISTRY OLYMPIAD
+
+FRANKFURT AM MAIN 1984
+GERMAN FEDERAL REPUBLIC
+_______________________________________________________________________
+
+THEORETICAL PROBLEMS
+
+
+PROBLEM 1
+A)
+                                                                    12
+      The element carbon consists of the stable isotopes             C (98.90 percent of atoms) and
+13
+ C (1.10 percent of atoms). In addition, carbon contains a small fraction of the
+                14
+radioisotope      C (t1/2= 5730 years), which is continuously formed in the atmosphere by
+                       14                               12          13
+cosmic rays as CO2.         C mixes with the isotopes    C and           C via the natural CO2 cycle.
+                                                                         C atoms; t = time; λ = decay
+                      14                                            14
+The decay rate of       C is described by (N = number of
+constant):
+                       dN
+      decay rate = −      =λN                                (1)
+                       dt
+Integration of (1) leads to the well-known rate law (2) for the radioactive decay:
+      N = N0 e − λt                                           (2)
+                       14
+      No = number of       C atoms at t = 0
+a) What is the mathematical relationship between the parameters α and t1/2 (= half life)?
+b) The decay rate of carbon, which is a part of the natural CO2 cycle, is found to be 13.6
+     disintegrations per minute and gram of carbon. When a plant (e. g. a tree) dies, it no
+     longer takes part in the CO2 cycle. As a consequence, the decay rate of carbon
+     decreases.
+     In 1983, a decay rate of 12.0 disintegrations per minute and gram of carbon was
+     measured for a piece of wood which belongs to a ship of the Vikings. In which year
+     was cut the tree from which this piece of wood originated?
+c) Assume that the error of the decay rate of 12.0 disintegrations per minute and gram of
+     carbon is 0.2 disintegrations per minute and gram of carbon. What is the
+     corresponding error in the age of the wood in question b)?
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                             296
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

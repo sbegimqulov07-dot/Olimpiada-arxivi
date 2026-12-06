@@ -1,0 +1,42 @@
+                                  d [P]
+                                        = k ([A]0 + [P]0 - [P] )[P]
+                                   dt
+
+At early stages the rate of P formation increases, but after some accumulation of the prod-
+uct reaction becomes more slow and finally its rate approaches zero.
+
+                       [P]
+
+
+
+
+                          0
+
+                                                    t
+
+
+b) The open system. The kinetic equation:
+                                         d [P]
+                                               = k [A]0 [P]
+                                          dt
+
+
+Both the rate of reaction and concentration [P] increase with time:
+                                     [P] = [P]0 exp ( k [A]0 t )
+
+                         [P]
+
+
+
+
+                              0
+
+                                                    t
+
+
+2. Diisopropylzinc is added across the C=O bond. Subsequent hydrolysis leads to a mix-
+ture of enantiomeric secondary alcohols:
+
+
+
+                                                112

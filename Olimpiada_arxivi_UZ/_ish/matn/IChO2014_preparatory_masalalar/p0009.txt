@@ -1,0 +1,33 @@
+       46th International Chemistry Olympiad                 Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+For a non-linear molecule with three atoms, ABC, the net dipole moment µ can be
+calculated by adding vectors in which µ 1 and µ 2 are the bond moments for AB and
+AC bonds, and α is the bond angle. Determine the general equation for calculating
+the net dipole moment.
+
+2. The directions of the individual bond moments should be considered.
+2.1 The molecule of CO2 is linear. Calculate the net dipole moment µ of the
+   molecule.
+2.2 A non-linear molecule of A2B such as H2S has the net dipole moment µ ≠ 0.
+   Determine µ for H2S if µSH = 2.61×10–30 C·m and the bond angle α = 92.0o.
+
+3. The bond angle HCH in the formaldehyde molecule is determined
+experimentally to be approximately 120o; the bond moments for C-H and C-O
+bonds are µ C−H = 0.4 D and µ C=O = 2.3 D, respectively.
+3.1 Determine the orbital hybridization of C and O atoms, and plot the overlaps of
+   orbitals in the formaldehyde molecule.
+3.2 Calculate the net dipole moment (µ) of the formaldehyde (D), given the order
+   of the electronegativity as χ O > χ C > χ H . (Hints: Electronegativity is the ability of
+   an atom in a molecule to attract shared electrons to itself).
+
+4. The dipole moments of water and dimethylether in gaseous state are determined
+as 1.84 D, and 1.29 D, respectively. The bond angle formed by two bond moments
+of O-H in the water molecule is 105o. The bond angle formed by two bond
+moments of O-C in the ether molecule is 110o.
+Estimate the bond angle formed by the bond moments of O-H and C-O in the
+methanol molecule, given that the dipole moment of methanol molecule is 1.69 D.
+Assume that individual bond moments are unchanged in different molecules.
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                                9

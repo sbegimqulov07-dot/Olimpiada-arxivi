@@ -1,0 +1,51 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                       Problems & Solutions
+
+
+
+9.6. Write net ionic equations for the complexation and the back titration reaction of step 7 in
+your answer sheet.
+
+ Complexation: 𝑁𝑖 2+ (𝑎𝑞) + 𝑌 4− (𝑎𝑞) → 𝑁𝑖𝑌 2− (𝑎𝑞) or
+                   𝑁𝑖 2+ (𝑎𝑞) + 𝐻𝑌 3− (𝑎𝑞) → 𝑁𝑖𝐻𝑌 − (𝑎𝑞)
+ Back titration: 𝑁𝑖 2+ (𝑎𝑞) + 𝑌 4− (𝑎𝑞) → 𝑁𝑖𝑌 2− (𝑎𝑞) or
+                  𝑁𝑖 2+ (𝑎𝑞) + 𝐻𝑌 3− (𝑎𝑞) → 𝑁𝑖𝐻𝑌 − (𝑎𝑞)
+ 3 points for each correct answer.
+
+
+
+9.7. Calculate Ni2+ concentration as mg/L in the wastewater of the factory. Note: You must
+show all works.
+ Calculation:
+ 5 pieces of 10-mL samples were collected and the total sample volume is 50-mL. 10-mL of
+ the part was taken from this 50-mL sample. (2 point)
+
+ EDTA titration; 3.85 mg BaCO3/mL EDTA
+ 𝐵𝑎2+ (𝑎𝑞) + 𝑌 4− (𝑎𝑞) → 𝐵𝑎𝑌 2− (𝑎𝑞)
+
+              3.85 𝑚𝑔 𝐵𝑎𝐶𝑂3 1 𝑚𝑚𝑜𝑙 𝐸𝐷𝑇𝐴
+              197 𝑚𝑔 𝐵𝑎𝐶𝑂3 ×1 𝑚𝑚𝑜𝑙 𝐵𝑎𝐶𝑂3
+              1 𝑚𝑚𝑜𝑙 𝐵𝑎𝐶𝑂3
+ [𝐸𝐷𝑇𝐴] =                                     = 0.01954 𝑀 𝐸𝐷𝑇𝐴 (8 points)
+                       1 𝑚𝐿 𝐸𝐷𝑇𝐴
+
+
+ 𝑁𝑖 +2 (𝑎𝑞) + 𝑌 −4 (𝑎𝑞) → 𝑁𝑖𝑌 −2 (𝑎𝑞)
+                   0.01954 𝑚𝑚𝑜𝑙 𝐸𝐷𝑇𝐴                                   0.0010 𝑚𝑚𝑜𝑙 𝑁𝑖 2+
+ 𝑚𝑚𝑜𝑙𝑁𝑖 +2 = [(                            × 5.00 𝑚𝐿 𝐸𝐷𝑇𝐴) − (                             ×
+                        1 𝑚𝐿 𝐸𝐷𝑇𝐴                                         1 𝑚𝐿 𝑁𝑖 2+
+                       1 𝑚𝑚𝑜𝑙 𝐸𝐷𝑇𝐴             1 𝑚𝑚𝑜𝑙 𝑁𝑖 2+
+ 95.60 𝑚𝐿 𝑁𝑖 2+ × 1 𝑚𝑚𝑜𝑙 𝑁𝑖 2+ )] × 1 𝑚𝑚𝑜𝑙 𝐸𝐷𝑇𝐴 = 0.0021 𝑚𝑚𝑜𝑙 𝑁𝑖 2+ (12 points)
+
+                                   58.7 𝑚𝑔 𝑁𝑖2+    50 𝑚𝐿
+            (0.0021 𝑚𝑚𝑜𝑙 𝑁𝑖 2+ ×                )×
+                                   1 𝑚𝑚𝑜𝑙 𝑁𝑖2+     10 𝑚𝐿
+ 𝐶𝑁𝑖 2+ =                                                  = 12.33 𝑚𝑔/𝐿 (3 points)
+                        0.05 𝐿 𝑠𝑎𝑚𝑝𝑙𝑒
+ –3 points for each calculation error.
+ –3 points for each wrong unit.
+ –3 points for each wrong conversion factor.
+
+
+
+
+                                                                                                                  89

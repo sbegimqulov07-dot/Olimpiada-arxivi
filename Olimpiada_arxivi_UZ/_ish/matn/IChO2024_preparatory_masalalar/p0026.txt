@@ -1,0 +1,39 @@
+8. Nitrogen oxides
+The nitrogen oxides stand out among non-metal oxides, as there is at least one binary
+molecular oxide corresponding to each oxidation state between +1 and +5.
+8.1.       Give a molecular formula and a Lewis structure (one resonance structure is
+           sufficient) of the simplest oxide for each oxidation state.
+For some oxidation states, multiple oxides are possible. For example, when brown gas A
+is cooled down, a colorless liquid of compound B is formed, which is a dimer of A. For
+practical calculations, the volume of the liquid is negligible as compared to the volume of
+the gas.
+8.2.       Determine A and B. Give the molecular formula and a Lewis structure of B.
+Let us consider the chemical equilibrium 2 A(g) ⇌ B(g) (reaction 1) and the following
+data (assume them to be independent of temperature):
+
+                                    Δ f Ho / kJ/mol   So / J/(mol⋅K)
+
+                          B(g)      9.16              304.29
+                          A(g)      33.18             219.85
+
+8.3.       Calculate the equilibrium constant of reaction 1 at 25 °C.
+1 mol of A is put into an empty container, it is closed with a fixed volume of 25 dm3 and
+thermostated at 25 °C.
+8.4.       Calculate the equilibrium pressure of the system.
+The standard atmospheric boiling point of B is at 21.69 °C. Δ𝐻𝐻𝑣𝑣𝑣𝑣𝑣𝑣 = 22.96 kJ/mol, Δ𝑆𝑆𝑣𝑣𝑣𝑣𝑣𝑣 =
+       J
+77.9 mol⋅K for the evaporation of B. Assume them to be independent of temperature.
+
+8.5.       Calculate the enthalpy of formation of B(l).
+8.6.       Calculate the entropy change of the reaction 2 A (g) = B (l) (reaction 2).
+We can assume that the entropy change of reaction 2 is independent of temperature
+between −10 and 22 °C.
+8.7.       Calculate the equilibrium constant of reaction 2 at 0 °C.
+1 mol of A is put into an empty container, it is closed with a fixed volume of 25 dm3 and
+thermostated at 0 °C.
+8.8.       Calculate the equilibrium pressure of the cooled system.
+
+
+
+
+56th IChO Preparatory Problems                                                               46

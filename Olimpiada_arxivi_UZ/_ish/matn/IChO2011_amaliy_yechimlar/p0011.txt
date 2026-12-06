@@ -1,0 +1,33 @@
+Name:                                                                Code:
+
+
+
+
+If 20.0 mL ≤ volume 0.0 point                   If 80.0 mL ≤ volume 0.0 points
+If 20.0 mL ≤ volume < 30.0 mL, 0.0-3.0 points   If 80.0 mL < volume ≤100.0 mL, 0.0-3.0 points
+If 30.0 mL ≤ volume < 45.0 mL, 3.0 points       If 100.0 ≤ volume < 140.0 mL, 3.0 points
+If 45.0 ≤ volume < 55.0 mL, 3.0-0.0 points      If 140.0 ≤ volume < 150.0 mL, 3.0-0.0 points
+If 55.0 ≤ volume 0.0 points                     If volume ≥ 150.0 mL, 0.0 points
+
+
+
+
+If absorbance < 0.30, 0 points                  If absorbance < 0.45, 0 points
+If 0,30 ≤ absorbance < 0.40, 0-3 point          If 0.45 ≤ absorbance < 0.55, 0-3 point
+If 0,40 ≤ absorbance < 0.60, 3.0 points         If 0.55 ≤ absorbance < 0.70, 3.0 points
+If 0,60≤ absorbance < 0.70, 3-0 points          If 0,70 ≤ absorbance < 0.80, 3.0-0.0 points
+If absorbance ≥ 0.75, 0 points                  If absorbance ≥ 0.8, 0.0 points
+
+
+
+
+If %yield < 35, 0.0 points                      If %yield < 23, 0.0 points
+If 35.0 ≤ %yield < 45.0, 0-6 points             If 23.0 ≤ %yield < 33.0, 0-6 points
+If 45.0 ≤ %yield < 53.0, 6 points               If 33.0 ≤ %yield < 41.0, 6 points
+If 53.0 ≤ %yield < 56.0, 6-0 points             If 41.0 ≤ %yield < 44, 6-0 points
+If %yield ≥ 56, 0 points                        If %yield ≥ 45, 0 point
+
+
+
+
+43rd IChO Practical Tasks Answer Sheets, Official English version                             10

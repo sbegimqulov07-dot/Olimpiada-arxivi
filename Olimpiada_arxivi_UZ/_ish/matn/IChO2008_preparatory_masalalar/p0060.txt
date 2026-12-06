@@ -1,0 +1,56 @@
+     [F–] + [HF2–] = [H3O+] (charge balance)
+     From the charge balance: [F–] = [H3O+] – [HF2–].
+     Substituting into the fluorine balance: [HF] = [HF]total – [H3O+] – [HF2–].
+     The equilibrium constants:
+                                   +
+                                       (
+         [H O+ ][F− ] [H3O ] [H3O ] − [HF2 ]
+     K1 = 3          =
+                                             +   −
+                                                     )
+            [HF]               [HF]
+           [HF2− ]            [HF2− ]
+     K2 =          =
+          [HF][F− ] [HF] ⋅ ([H3O+ ] − [HF2− ])
+     [H3O+] = 0.01 mol/dm3
+     Solving the equations we obtain: [HF] = 0.0889 mol/dm3, [HF]total = 0.0991 mol/dm3.
+
+d)   Expressing the equilibrium constant for (1) as a function of [H3O+], [HF]total, and [HF2–]
+     gives:
+              [H3O+ ]([H3O+ ] − [HF2− ])
+     K1 =
+             [HF]total − [H3O+ ] − [HF2− ]
+     Not considering equilibrium (2) the calculation goes as:
+                 [H3O+ ]2
+     K1′ =
+             [HF]total − [H3O+ ]
+     Clearly, the two expressions will be equal only in very special cases, i.e. the
+     measurements can indeed indicate non-constant K1'.
+
+e)   The two values for the equilibrium constant were found to be the same:
+      [H3O+ ]([H3O+ ] − [HF2− ])       [H3O+ ]2
+                                  =
+     [HF]total − [H3O+ ] − [HF2− ] [HF]total − [H3O+ ]
+     From this equation [HF]total = 2[H3O+]
+     Substituting this into the expressions for K1, we obtain K1 = [H3O+].
+     That is, [HF]total = 2K1 = 0.0022 mol/dm3.
+
+f)   K = K1·K2=2.86.10–4.
+
+g)   E.g. NaOH, CaCl2, Na2CO3, FeCl3, AlCl3, etc.
+
+h)   2 HF + SbF5 = SbF6− + H2F+
+
+i)   The weaker the solvation the greater the acidity.
+
+j)   CH4 + HSbF6 = [CH5+ ][SbF6− ] → [CH3+ ][SbF6− ] + H2
+                CH3                                                CH3
+                                                               +
+     H3C               CH3    + HSbF6                    H3C   C         SbF6
+                                                                                −
+                                                                                    + CH4
+                CH3                                                CH3
+
+
+
+60

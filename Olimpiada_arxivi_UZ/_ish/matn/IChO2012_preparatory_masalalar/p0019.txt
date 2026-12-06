@@ -1,0 +1,42 @@
+                                         Preparatory Problems IChO 2012
+
+
+       Quantities in parentheses () below are concentrations in mol·L–1. Assume that activity
+       coefficients of all dissolved species equal 1.00 and therefore can be ignored.
+                                                                (        )(           )
+                (     )(      )
+                                                                     (            )
+                      (       )
+                                                            (       )(        )
+                    ( ) (         )
+b) A toxicologist wishes to know at what total dissolved chromium concentration (CrT) the
+   equilibrium concentration of HCrO4– equals that of Cr2O72– in the human stomach. Supposing
+   that stomach fluid can be represented as a dilute solution with pH = 3.00, calculate CrT.
+
+
+Problem 12. First Order Rate Processes and Radioactivity
+
+
+In nature, the long-lived radioactive elements, Th and U, give rise to sequences of shorter-lived
+radioactive isotopes. If nuclear decay occurs in closed systems, activities of daughter nuclides
+become equal to parent activities on a time scale related to the daughter’s half-life. Departures
+from this rule indicate that other processes in addition to radioactive decay are affecting the
+daughter’s abundance. Opportunities to identify and study the rates of these processes arise.
+   In water from a lake, the rate of radioactive decay of dissolved 222Rn (half-life, t½, 3.8 d) is
+found to be 4.2 atoms·min–1·(100 L)–1. All of this 222Rn is produced by decay of dissolved 226Ra
+(t½ 1600 y), which has an activity of 6.7 atoms min–1 (100 L)–1. These activities do not change
+measurably with time. Because every atom of 226Ra that decays produces an atom of 222Rn, the
+deficit in 222Rn activity implies that 222Rn is being lost from the lake by an unknown process in
+addition to radioactive decay.
+a) Calculate the concentration of 222Rn in the lake in units of both atoms (100L)–1 and moles L–1.
+b) Supposing that the unknown process obeys a first order rate law, calculate the rate constant
+   for this process in units of min–1.
+c) Based on periodic properties of elements, is the unknown process most likely a biological,
+   chemical or physical process?
+d) 222Rn decays exclusively by alpha emission. Identify its radioactive decay product (including
+   the mass).
+
+
+
+
+                                                 19

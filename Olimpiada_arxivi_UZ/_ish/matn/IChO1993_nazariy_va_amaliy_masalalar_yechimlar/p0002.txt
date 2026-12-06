@@ -1,0 +1,65 @@
+                                                TH
+                                       THE 25        INTERNATIONAL CHEMISTRY OLYMPIAD, 1993
+
+
+
+
+THE TWENTY-FIFTH
+INTERNATIONAL CHEMISTRY OLYMPIAD
+11–22 JULY 1993, PERUGIA, ITALY
+___________________________________________
+_________________________________________________________________________
+   ______________________________________________________________________
+
+
+
+                                       THEORETICAL PROBLEMS
+
+PROBLEM 1
+131                                                                   –
+      I is a radioactive isotope of iodine (e emitter) used in nuclear medicine for analytical
+procedures to determine thyroid endocrine disorders by scintigraphy. The decay rate
+                                I is 9.93×10 s .
+                          131                    -7    -1
+constant, k, of
+Questions:
+                                                           131
+1.1 Write the decay reaction of                                  I.
+                                                     131
+1.2 Calculate the half-life of                             I expressed in days.
+                                                                                                        131
+1.3 Calculate the time necessary (expressed in days) for a sample of                                          I to reduce its
+         activity to 30 % of the original value.
+1.4 Knowing that a Geiger counter detects activities of the order of 10 µc , calculate the
+                                                                                                   -4
+
+                                           131
+         minimum amount of                       I (in grams) which could be detected by this counter.
+        1 Curie (c) is the amount of a radioisotope that produces 3.7×10
+                                                                                              10                          1
+                                                                                                   disintegrations s .
+_______________
+
+
+
+SOLUTION
+         131        131
+1.1            I=         Xe + e
+1.2 Decay reactions are first order reactions. Then:
+                ln 2                                       ln 2
+         k =                               t1/2 =
+                 t1/2                                       k
+
+                            0.693
+         t1/2 =                   −7
+                                          = 8.08 d
+                    9.93 ×10 × 86400 sd-1
+
+
+1.3 For a first order reaction:
+           c
+         ln 0 = k t
+            c
+ THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                           525
+ Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

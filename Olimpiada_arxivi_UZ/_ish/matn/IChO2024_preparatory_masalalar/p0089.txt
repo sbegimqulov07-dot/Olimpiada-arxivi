@@ -1,0 +1,41 @@
+35. Analysis of a copper alloy
+Brass and cupronickel are widely used copper alloys, e.g., in door handles and coins. You
+will analyze a nitric acid solution of an alloy sample. First you will determine the copper
+content using iodometry. Later you will measure the two metal ions together using
+complexometry.
+The iodometric determination of copper(II) is based on the low solubility of CuI. During
+the titration the concentration of Cu(I) ions remains very low due to the low solubility of
+CuI. Thus the Cu(II)/Cu(I) redox system can quantitatively oxidize iodide ions, despite the
+small difference in standard redox potentials. The iodine formed can be titrated with
+sodium thiosulphate.
+35.1.   Give a balanced ionic equation for the reaction between copper(II) ions and
+        iodide ions and the reaction between iodine and thiosulfate ions.
+Your unknown sample solution is in a 100.00 cm3 volumetric flask. Your instructor will
+let you know if it was made from brass shavings or from a coin. Dilute it to the mark.
+Pipette a 10.00 cm3 aliquot to a stoppered 200 cm3 Erlenmeyer flask and dilute to 50 cm3
+with distilled water. Acidify with 3 cm3 of 10% acetic acid and add about 2 g (a large
+spatula) of potassium iodide. Stopper the flask and wait 15 minutes before you titrate the
+iodine formed with 0.01 mol/dm3 sodium thiosulphate. Use 10 drops of the starch
+indicator towards the endpoint when the solution becomes faint yellow. Do not
+overtitrate, because the excess thiosulfate can interfere with the second titration.
+Repeat as necessary and report your accepted average consumption.
+35.2.   Describe the color of the solution both before the titration and after adding the
+        indicator. Explain the source of the colors.
+35.3.   What happens if you leave the flask open after the titration is complete? Why?
+Copper(I) is easily oxidized to copper(II). Atmospheric oxygen can complete the oxidation
+instantaneously after making the solution basic with ammonia.
+Divalent and trivalent metal ions form stable 1:1 complexes with EDTA, making their
+determination convenient.
+        M2+ + Y4– = MY2–
+The reaction can be followed with indicators that form complexes with the metal ion
+participating in the reaction. The indicator works well if the Ind and MInd2+ forms have a
+different color and if the metal ion forms a more stable complex with
+ethylenediaminetetraacetate than with the indicator.
+        M2+ + Ind = MInd2+
+At the beginning of the titration, the metal-indicator complex is present, and at the end of
+the titration, the free color of the indicator appears.
+
+
+
+
+56th IChO Preparatory Problems                                                         163

@@ -1,0 +1,53 @@
+53rd International Mendeleev Olympiad, 2019                                                Saint Petersburg
+2nd theoretical tour                                                                              Problems
+      Combustion of a sample of F in an excess of oxygen followed by condensation of water leads
+to a mixture of three gaseous (25°С, 1 atm) products with molar masses exceeding 25 g/mol formed
+in the molar ratio of 12:6:1. The amino acid residue of F is synthesized by sea sponge Dysidea
+herbacea via three identical steps (one and the same carbon atom is modified) catalyzed by the
+same enzyme starting from leucine residue. The first step can presented as:
+                                       carrier protein
+                                       S
+                                                            O2, particle X
+                                              NH2
+                                   O                                              F1
+                                                               - H 2O
+
+
+8.    Draw all possible structures of F with stereochemical details, if X is an unknown particle.
+
+
+
+
+Problem 2
+      Enzymatic reactions involving reversible transfer of an amino group from a donor to an
+acceptor play the key role in integration of nitrogen and energy metabolism in organisms. Thus, as a
+result of a transamination reaction, a canonical α-amino acid A transforms into α-keto acid B
+(54.54% О by mass), whereas α-keto acid C (41.09% С by mass) into canonical α-amino acid D
+bearing total negative charge at pH 7. The amino group transfer does not lead to a change of the
+number of carbon atoms in the donor molecule.
+1.    Draw structures of A – D.
+      Transamination reactions catalyzed by enzymes referred to as transaminases usually follow
+the so-called “ping-pong” mechanism, which can be described by the hereunder kinetic scheme:
+
+                                           k1            k2
+                                E + S1           ES1              E' + P1
+                                           k-1                                    (1)
+                                           k3            k4
+                                E' + S2          ES2              E + P2
+
+Е and E' represent the enzyme in its initial and intermediate states, respectively; S1 and S2 are
+substrates; and P1 and P2 are the reaction products.
+      Pyridoxal phosphate (PLP) is the co-factor of transaminases in their initial state. PLP is firmly
+bound to the protein active site via phosphate group and nitrogen atom making involvement of the
+latter in the catalysis impossible. It is the amino group of the substrate that interacts with PLP.
+                                                        O
+                                                                O
+                                                                    O-
+                                           HO                    P
+                                                               O
+                                                                   O-
+                                                                            PLP
+                                                    N
+
+
+                                                            -6-

@@ -1,0 +1,23 @@
+       The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+At the point where 𝜑𝑛×[𝑀𝑛] = 0.5 CMC is reached so:
+                                                                          1
+                    1 = 𝐾𝑛 × [M]𝑛−1 × 𝑛 → CMC = [M] = (𝐾𝑛 × 𝑛)1−𝑛
+   10. As there are aggregates formed, the specific conductivity of the solution falls. This
+       feature corresponds to the moment that monomer concentration is equal to the CMC
+       (slope of line reduces). Using the CMC’s dependence on the aggregation number, we can
+       derive the equation for calculating the equilibrium constant and for the free energy of
+       micelle formation:
+                                 −∆𝑟 𝐺°micelle
+                1
+          𝐾𝑛 = 𝑛 × CMC1−𝑛 = 𝑒         𝑅𝑇         → ∆𝑟 𝐺°micelle = 𝑅𝑇 × ln(𝑛 × CMC𝑛−1 )
+
+Here it can be seen that if the aggregation number and free energy remain constant, the
+temperature will increase with CMC which is under 1 mol/dm3. So the comparison is as follows:
+                                                 𝑇1 < 𝑇2
+
+
+
+
+                                                   52

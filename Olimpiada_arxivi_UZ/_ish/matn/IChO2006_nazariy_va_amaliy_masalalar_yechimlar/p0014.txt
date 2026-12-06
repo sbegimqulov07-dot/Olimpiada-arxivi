@@ -1,0 +1,43 @@
+  The electrode potential is affected by other reactions taking place around
+  the electrode. The potential of the Cu2+/Cu electrode in a 0.100 M Cu2+
+  solution changes as Cu(OH)2 precipitates. Answer with 3 significant figures
+  for the following problems. The temperature is 25oC. Note that Kw = 1.00 x
+  10-14 at 25oC.
+
+
+   6-5. Precipitation of Cu(OH)2 begins at pH = 4.84. Determine the solubility
+          product of Cu(OH)2.
+
+
+   6-6. Calculate the standard reduction potential for Cu(OH)2(s) + 2e- → Cu(s)
+         + 2OH-.
+
+
+   6-7. Calculate the electrode potential at pH = 1.00.
+
+Lithium cobalt oxide and specialty carbon are active ingredients for the positive
+and negative electrodes, respectively, of a rechargeable lithium battery. During
+the charge/recharge cycles, the following reversible half-reactions occur.
+
+
+
+     LiCoO2        Li1-x CoO2 + x Li+ + x e-
+
+
+     C + x Li+ + x e-      CLix
+
+
+
+The total amount of energy a battery can store is rated in mAh. A battery rated
+at 1500 mAh can power a device drawing 100 milliamps for 15 hours.
+
+
+   6-8. Graphite has lithium intercalation sites between its layers. Assuming a
+        maximum 6:1 carbon-to-lithium intercalation stoichiometry, calculate
+        the theoretical charge capacity of 1.00 gram of graphite to intercalate
+        lithium. Answer in mAh/g with 3 significant figures.
+
+
+
+
+                                                                                10

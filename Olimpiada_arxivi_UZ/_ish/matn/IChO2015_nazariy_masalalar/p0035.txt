@@ -1,0 +1,43 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.            ABC-1
+
+Problem 8. Oil for Life and Life after Oil
+(8 points)
+                                                               1
+                                   Question                                      2     3     4     Total
+                                                  1a    1b    1c       1d   1e
+                                     Marks        1     4      4       3    12   5    13    13      55
+
+
+
+Azerbaijan is known for its vast oil and gas fields. The first drilling
+for oil was done in Bibi-Heybat in 1846, 13 years before
+establishment of the first commercial oil well in Pennsylvania
+(USA). This remarkable date in the history of Azerbaijan is
+regarded as a starting point of contemporary oil industry, the
+leading sector of today’s world economy. Currently, on-land and
+shelf sea oil production is being developed in Azerbaijan. Though serious precautions are taken,
+there is always a risk of hydrocarbon pollution of the environment during production,
+transportation, and processing of oil. In this task we will consider diverse technologies of oil spills
+clean up and specific features of metabolic pathways involved.
+
+
+Application of complex solvents (dispersants) leading to capture of marine oil spills is among most
+promising clean up approaches. Organic substance X (11.94% of H by mass) is a typical component
+of such dispersants. Safety of X to human is fiercely debated. X1 (54.53% of carbon by mass)
+composed of three elements and excreted with urine is the major metabolite of X in humans. The
+numbers of atoms of different elements in X1 are three consecutive terms of a geometric
+progression (n, nq, nq2), whereas the sum of these numbers does not exceed 25.
+
+1a.   Decide on the relationship (tick the correct variant) between the numbers of carbon and
+oxygen atoms in X1.
+      n(C) > n(O)                n(C) < n(O)                 n(C) = n(O)             Data insufficient
+                                                                                         
+
+
+1b. Derive the empirical formula of X1 (hereafter always show your work where required). Be sure
+you prove the answer by calculations.
+
+
+
+
+                                                   35

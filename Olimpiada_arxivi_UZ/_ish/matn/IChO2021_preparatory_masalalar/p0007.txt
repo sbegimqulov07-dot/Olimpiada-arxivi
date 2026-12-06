@@ -1,0 +1,30 @@
+Physical Constants and Equations
+
+Constants
+Speed of light in vacuum, c = 2.99792458 × 108 m s–1
+Planck constant, h = 6.62607015 × 10–34 J s
+Elementary charge, e = 1.602176634 × 10–19 C
+Electron mass, me = 9.10938370 × 10–31 kg
+Electric constant (permittivity of vacuum), ε0 = 8.85418781 × 10–12 F m–1
+Avogadro constant, NA = 6.02214076 × 1023 mol–1
+Boltzmann constant, kB = 1.380649 × 10–23 J K–1
+Faraday constant, F = NA × e = 9.64853321233100184 × 104 C mol–1
+Gas constant, R = NA × kB = 8.31446261815324 J K–1 mol–1
+                          = 8.2057366081 × 10–2 L atm K–1 mol–1
+Unified atomic mass unit, u = 1 Da = 1.66053907 × 10–27 kg
+Standard pressure, p = 1 bar = 105 Pa
+Atmospheric pressure, patm = 1.01325 × 105 Pa
+Zero degree Celsius, 0 °C = 273.15 K
+Ångström, 1 Å = 10–10 m
+Picometer, 1 pm = 10–12 m
+Electronvolt, 1 eV = 1.602176634 × 10–19 J
+Part-per-million, 1 ppm = 10–6
+Part-per-billion, 1 ppb = 10–9
+Part-per-trillion, 1 ppt = 10–12
+pi, π = 3.141592653589793
+The base of the natural logarithm (Euler's number), e = 2.718281828459045
+
+
+
+
+                                                  4

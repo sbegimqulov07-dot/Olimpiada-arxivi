@@ -1,0 +1,46 @@
+Name:                                                                 Code:
+ rxnG= rxnH -TrxnS
+ rxnS= [ ×S( H2O(l))] – [2S( H2(g)) + S( O2(g))]= ×70.0 – ( × 30.7 + 05. )=
+ rxnS= -326.6 J.mol-1.K-1
+ rxnH = rxnG + TrxnS = (-474) + 98. 5×(-3 6.6× 0-3)= -571.4 kJ
+ maximum w = rxnG = -474 kJ
+
+
+        =           = 0.83                                                        (6 pt)
+
+
+
+
+g.   The second law of thermodynamics states that it is impossible to convert all of the heat, qH,
+     from a high-temperature reservoir at TH into work. At least, some of the energy, qC, must be
+     transferred to a low-temperature reservoir at TC. Thus, a heat engine with 100% efficiency is
+     thermodynamically impossible. When the heat engine is working reversibly, as in a Carnot
+     cycle, the efficiency will be maximum.
+
+                                   For a heat engine working reversibly between two
+                                   reservoirs the following relations applies:
+
+                                       qH = w + qC
+                                   and
+                                       qH       qC
+                                       TH       TC
+
+
+         What should be the temperature of the hot reservoir, TH, of a Carnot heat engine to
+         maintain the efficiency of the fuel cell calculated in part (f), if the temperature of cold
+         reservoir TC is 40 C? (If you do not have the value for the efficiency then use 0.80)
+
+
+
+ engine =    =       =1
+
+ Since       =         =
+
+ Thus; engine = 1
+
+ 0.83 = 1 -              TH = 1.8× 03 K or TH = 1.6× 03 C                          (4 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                          16

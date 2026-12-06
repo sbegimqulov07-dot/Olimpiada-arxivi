@@ -1,0 +1,56 @@
+33rd IChO  Problem 5                                       Student code:
+5.5    Identify the molecular species corresponding to m/z = 162, 164, 466 and 476.
+       Draw the structure of the heaviest species (m/z = 476) indicating clearly the
+       lone pairs on I atom(s). Show the isotopic composition of each species.
+
+        Mass Species
+                                                             ..            ..
+                                                       Cl             Cl           Cl
+        162     I35Cl        (0.5)
+        164     I37Cl        (0.5)                           I             I
+        466 I235Cl537Cl      (0.5)                     Cl             Cl           Cl
+                                                             ..            ..
+        476     I237Cl6              (0.5)
+                                                                                3 marks
+                                                                  (1)
+       In aqueous medium chlorine gas oxidises sodium thiosulphate to an ion
+       containing the highest oxidation state of sulphur.
+
+5.6    Write down the chemical equation for this reaction.
+
+
+
+         4 Cl2  S2O32  5 H2O  8 Cl  2 SO24  10 H
+
+                                                                                1 mark
+
+5.7    Write down the Lewis dot structure of the thiosulphate ion. Circle the sulphur
+       atom that has the lower oxidation state.
+                                             2-
+                             : O:
+
+
+                       ..            ..
+                      :S      S      O  :
+                       ..            ..
+                                                                                1 mark
+                           :O:
+5.8    Chlorine dioxide reacts with sodium hydroxide as shown below. Identify the
+       products X and Y (both containing chlorine) and balance the equation.
+
+        ( 2 ) ClO 2  ( 2 ) NaOH  ( NaClO 2 )  ( NaClO 3 )  H2 O
+                                     X             Y                            2 marks
+
+5.9    Reaction of chlorine an alkali is used for manufacturing bleach. Write the
+       chemical reaction for its formation.
+
+         Cl2  Ca(OH) 2  Ca(Cl)(OCl )  H2 O
+         or
+         Cl2  CaO  Ca(Cl)(OCl )
+         or
+         2OH   Cl2  Cl  OCl   H2 O
+
+
+
+
+Official version                                                           Page 22 of 58

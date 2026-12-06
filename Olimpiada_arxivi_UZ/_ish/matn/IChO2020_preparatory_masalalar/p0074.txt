@@ -1,0 +1,38 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY        Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 17. Electrochemical Determination of Rutin
+
+Flavonoids are a group of natural products with some phenolic groups that are present in many
+fruits and vegetables. Flavonoids are commonly used in our daily life due to their antioxidant
+and anticarcinogenic properties. Rutin is a flavonoid class substance composed of the flavonol
+quercetin and disaccharide rutinose.
+
+
+
+
+                                   Chemical structure of rutin.
+
+It is of very low toxicity for human health and it is known that rutin can supply electrons to
+reactive free radicals to produce more stable and healthy structures. Rutin is also known as
+vitamin P, in which P is due to its permeability. Rutin is an electrochemically active material
+and many researchers have extensively studied its electrochemical behavior using different
+electrochemical techniques.
+
+Cyclic voltammetry is a useful technique for electrochemical measurement of an analyte, which
+is dissolved in a useful electrolyte solution. There are three electrodes in an electrochemical cell
+solution; working, counter, and reference electrodes. The potential of working electrode is
+scanned versus reference electrode because reference electrode has a constant potential value.
+Reverse electrochemical reactions of the working electrode occur at the counter electrode.
+Therefore, current flows between working and counter electrodes. Reference electrode is used
+to adjust the potential of the working electrode at a known value. This technique is applied
+based on potentiodynamic application. Potential of the working electrode is scanned versus
+reference electrode between two potential values depending on time. Cyclic voltammetry
+application results in a graphic (voltammogram) of current versus scanned potential. There are
+two important parameters to evaluate a voltammogram; peak potential and peak current. The
+
+
+
+                                                                                                 72

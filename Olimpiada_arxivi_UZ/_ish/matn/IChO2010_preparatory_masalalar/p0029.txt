@@ -1,0 +1,44 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 19:                     Iron-making and crystal structure
+Iron is generally produced from an iron ore resource by reducing it with carbon. The main
+production process is through a blast furnace (BF) and a convertor. Pig iron (molten Fe-C
+alloy) is produced by feeding iron ore resource, subsidiary materials (CaO) and cokes from
+the top of the BF and by blowing heated air from the bottom. Then, molten steel is
+obtained by oxidizing the pig iron in a vessel such as a convertor in order to remove
+impurities as well as carbon. Answer the questions a) - e), with the provision that carbon
+content of the pig iron is 4.50 mass% and that a coke contains 90.0 mass% C, 7 mass%
+SiO2, 3 mass% Al2O3. The gas constant is 8.314 J K-1 mol-1), and the atomic weights of C,
+O, Ca and Fe are 12.0, 16.0, 40.1 and 55.8, respectively. The density of iron is 7.90 g cm-3
+at room temperature.
+
+a)   The main component of an iron ore is Fe2O3 and it will be reduced to form Fe and CO2
+     by (i) CO gas produced by the reaction between the cokes and the heated air or (ii)
+     carbon in the cokes. Describe each chemical reaction.
+
+b)   Iron ore also contains gangue (impurity materials), such as 7 mass%SiO2 and 3
+     mass%Al2O3 other than 90 mass%Fe2O3. It will react with the gangue in the coke
+     and the subsidiary material CaO, forming the oxide melts which will be exhausted as
+     slag. How many kg of the slag is produced as a byproduct to obtain 1 kg of pig iron?
+     Assume that the subsidiary material is added so that the mass of CaO is equal to that
+     of SiO2.
+
+c)   In a convertor process, carbon is eliminated by blowing O2 gas onto pig iron. When
+     the molar amounts of CO and CO2 are identical, what is the volume (L) of O2 gas
+     required for the complete removal of carbon from 1.00 kg of pig iron at 27 oC and
+     2.026×105 Pa?
+
+d)   When 1.00 kg of iron is produced from iron ore through BF and a convertor only via
+     process (i) in the question a), how many kg of CO2 is generated? Assume that the
+     CO gas (the same molar amount of CO2) generated from the convertor is oxidized and
+     exhausted as CO2. In the calculation, include the CO2 generated in the calcinations
+     of CaCO3 to produce the subsidiary material of CaO.
+
+e)   The crystal structure of iron is body center cubic (bcc). Derive the atomic radius of
+     iron at room temperature.
+
+
+
+Preparatory Problems                                                                     28

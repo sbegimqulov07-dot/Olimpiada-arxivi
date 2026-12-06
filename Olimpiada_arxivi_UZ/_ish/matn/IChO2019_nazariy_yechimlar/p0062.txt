@@ -1,0 +1,49 @@
+                                                                                Candidate: AAA-1
+
+
+ D                                                 E C29H34N2O6S
+
+
+
+
+ 3 points                                          3 points
+ −1 point if stereochemistry is wrong or           −1 point if stereochemistry is wrong or
+ missing, unless already penalized in the          missing, unless already penalized in the
+ previous structure.                               previous structure.
+ 0 point if Cbz is cleaved in this step.           0 point if Cbz is cleaved in this step.
+ 0 point if Ac is cleaved in this step, unless     0 point if Ac is cleaved in this step, unless
+     no Ac in the previous structure.              no Ac in the previous structure.
+
+ F C21H28N2O4S                                     Total: 17 points
+
+
+
+
+ 4 points
+ −1 point if stereochemistry is wrong or
+ missing, unless no Ac in the previous
+ structure.
+ 0 point if Ts is cleaved.
+
+7.   What is the role of DCC in the transformation C → D?
+ Protecting group for the amino group.
+ Protecting group for the hydroxy group.
+ Activating agent for the amide bond formation.
+Total: 1 point
+8.   TsCl is used in the synthesis to enable:
+ Nucleophilic substitution of an amino group.
+ Electrophilic substitution of an amino group.
+ Nucleophilic substitution of a hydroxy group.
+ Electrophilic substitution of a hydroxy group.
+Total: 1 point
+9.   Mark all possible reagents which could be used as reagent H:
+
+ diluted HCl                                           Zn/HCl
+
+ K2CO3                                                 H2SO4
+
+ diluted KMnO4                                         diluted NaOH
+
+ SOCl2                                                 PCl5
+
+51st IChO – Theoretical Exam                                                                  62

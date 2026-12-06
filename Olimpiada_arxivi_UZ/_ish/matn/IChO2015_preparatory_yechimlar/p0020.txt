@@ -1,0 +1,41 @@
+IChO-2015                                               Solutions to Preparatory Problems
+
+In the presence of chloride- and bromide-ions Au(I) remains unstable for the same reason:
+       3[AuCl2]– = 2Au + [AuCl4]– + 2Cl–,              E = 1.154 – 0.926 = 0.228 V.
+       3[AuBr2]– = 2Au + [AuBr4]– + 2Br–,              E = 0.960 – 0.810 = 0.150 V.
+
+
+2. In the presence of chloride ions gold powder can be oxidized by pure oxygen, because
+Е(O2/H2O) exceeds E([AuCl2]–/Au).
+
+
+4Au + O2 + 8Cl¯ + 4H+ = 4[AuCl2]¯ + 2H2O, E = 1.229 - 1.154 = 0,075 V.
+
+
+3. The redox potential Е(Н2O2,H+/H2O) depends on pH (the Nernst equation):
+       Н2O2 + 2H+ + 2e– = 2H2O
+       Е(Н2O2,H+/H2O) = Е – (0.059/2)log(1/[H+]2) = 1.763 – 0.059pH.
+The potential E([AuCl2]–/Au) doesn’t change its value in acidic medium:
+       E([AuCl2]–/Au) = E([AuCl2]–/Au) = 1.154 V.
+So, the reaction
+       2Au + H2O2 + 4Cl– + 2H+ = 2[AuCl2] – + 2H2O
+is possible if Е(Н2O2,H+/H2O) > E([AuCl2]¯/Au):
+       1.763 – 0.059 pH > 1.154,
+pH < 10.3. In fact, this pH interval is restricted to acidic medium as in basic solutions
+dichloroaurate(+1) decomposes to gold(+1) oxide.
+
+
+
+
+Problem 14. Determination of acetylsalicylic acid purity
+
+
+1.     5KBr + KBrO3 + 3H2SO4 = 3Br2 + 3H2O + 3K2SO4
+
+
+Acetylsalicylic acid does not react with bromine, but salicylic acid reacts as follows:
+
+
+
+
+                                                  20

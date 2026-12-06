@@ -1,0 +1,40 @@
+                       29th International Chemistry Olympiad Preparatory Problems
+
+
+
+          The equilibrium mixture above when treated with Na-Hg and water at pH = 3-5 produces F
+          and G which when oxidized by nitric acid gives an inactive aldaric acid H and an optically
+          active aldaric acid I:
+
+       H                                              H
+                O                      CO 2H                   O                   CO2H
+      H         OH      HNO 3      H        OH       HO        H     HNO 3   HO        H
+      H         OH                 H        OH        H        OH              H       OH
+      H         OH                 H        OH        H        OH              H       OH
+           CH 2OH                      CO 2H               CH2OH                   CO2H
+            F                           H                  G                       I
+
+
+SOLUTION 8
+  Compound A is a non-reducing sugar with an α-linkage at the anomeric carbon. Since A gives
+     only 2,3,4,6 methylated glucoses on hydrolysis the only possible structure for A is to have the
+     two glucose molecules dimerize via their respective anomeric carbons:
+
+                                            CH2OH
+                                   HO            O
+                                     HO              H
+                                                 OH
+                                                   O
+                                             A      HO
+                                                                     OH
+                                                       O               OH
+                                                                   CH2OH
+
+
+     10 moles of HI are needed for the complete cleavage of A giving 10 moles of methanoic
+     (formic) acid and 2 moles of methanal (formaldehyde).
+
+
+
+
+46                                                                     July 1997, Montréal Canada

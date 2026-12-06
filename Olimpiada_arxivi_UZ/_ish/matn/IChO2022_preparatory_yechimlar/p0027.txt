@@ -1,0 +1,52 @@
+     The mass of the droplet is ρV，then the total number of the molecules, N, is:
+                4 3
+        V        r 
+     N    NA  3      N A  96.8  97
+        M         M
+
+
+
+Problem 26. Chemical kinetics
+26-1 For a second order reaction:
+
+          2A 2 B 
+                  k
+                     2A 2       B
+     t 0  c0           0         0
+     t t   c         c0  c (c0  c) / 2
+             1                  1 1
+          r  rA2 B  kcA22 B    2kt  k ' t
+             2                  c c0
+                     1     1
+     t1/2             
+                    2kc0 k ' c0
+
+k is the consumption rate of A2B.
+
+     k (967K)  1/ (2c0t1/2 )  1/ (2 156.787  380)  8.392 106 dm3 mmol1 s 1
+     k (1030K)  1/ (2c0t1/2 )  1/ (2  7.066 1440)  4.914 105 dm3 mmol1 s 1
+         k     E 1 1
+       ln 2   a (  )
+         k1     R T2 T1
+               k     TT                  4.914 106 1030  967
+     Ea  R(ln 2 )( 2 1 )  8.314  (ln          5
+                                                     )(         )  232.34 kJ mol1
+               k1 T2  T1                8.392 10 1030  967
+
+26-2 At time t:
+
+    c  c0 (1  y )  54  (1  0.37)  34.02 mmol dm 3
+         1 1 1     1 1 1           1          1    1
+    t      (  )   (  )                (          )  110.7 s
+         k ' c c0  2k c c0  2  4.914 105 34.02 54.0
+26-3 The half-life is not related to the initial concentration, then it is a first-order reaction:
+    ra  ka  A 
+    ka  294K   ln 2 / t  0.693 /1000  6.93 104 min 1
+    ka  340K   ln 1/ 1  y   / t  ln 1024  / 0.1  69.3 min 1
+                       Ea  1 1 
+    ln  k2 / k1          
+                       R  T1 T2 
+    Ea ,a  208.0 kJ mol1
+
+
+                                                                                                     26

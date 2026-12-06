@@ -1,0 +1,22 @@
+                               31st International Chemistry Olympiad Preparatory Problems
+              At 600 nm
+                     Absorbance      = AX + AY
+                                               −5                   −4
+                                     = 3.00x10 −5 x 0.264 + 5.00x10 − 4 x 0.100
+                                       8.00x10              2.00x10
+
+                                     = 0.349
+
+      (iii)   At 440 nm
+
+                     0.400         = 1.2x103 CX + 3.0x103 CY
+              At 660 nm
+                     0.500         = 4.67x103 CX + 1.5x102 CY
+              The above two equations can be solved for CX and CY
+                     CX            = 1.04x10-4 M
+                     CY            = 9.17x10-5 M
+
+
+
+
+Bangkok, Thailand, July 1999                                                           51

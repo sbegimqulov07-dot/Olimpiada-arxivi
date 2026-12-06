@@ -1,0 +1,49 @@
+51th International Mendeleev Olympiad, 2017                                                      Astana
+2nd theoretical tour                                                                           Problems
+occur with 90% efficiency (if you have failed to select the electrolytes pair or calculate the
+electromotive force of the cell, use E for the EMF and express the answer using this value).
+      Reference data: E°(Fe3+/Fe2+) = 0.77 V, E°(Cr3+/Cr2+) = –0.41 V, E°(H+/H2) = 0.00 V,
+E°(O2/H2O) = 1.23 V, E°(MV/MIV) = 1.00 V, E°(MIV/MIII) = 0.34 V, E°(MIII/MII) = –0.25 V,
+E°(MII/M0) = –1.13 V; ΔG° = –nF(E°oxidant – E°reductant)
+
+
+
+
+Problem 3
+      Strong electric and magnetic fields have influence on the
+equilibrium constant of a chemical reaction. Electrostatic field of high
+intensity exists near sharp ledges (tips) on the surface of charged
+conductors. A tip is characterized be the radius of rounding r at its end,
+which can be brought to several hundreds of angstrom. If a tip is placed
+in the centre of a conducting sphere the construction shown in figure comes
+                                                                                                     U
+out. The volume of the sphere is filled with gaseous reaction mixture.
+Getting into the tip region, molecules are subjected to a strong electric field. On a small ball surface
+E = q / 4pee 0 r 2 (1).
+1.    Find the field intensity E (V/m) on the surface of a tip, considering it to be a small ball with
+r = 500 Å. Between the tip and the outer sphere electric tension U = 2000 V is applied. Instructions:
+1) Electric capacity of a ball C = 4pee0r; 2) The relation between the ball charge and the tension
+q = CU.
+      In electric field there appears an additive member to the Gibbs energy of a compound,
+depending on intensity of the field: G = G0 - ½PE (2), where G0 - Gibbs energy without field, P -
+complete dipole moment of matter. Due to this, in the expression of the reaction equilibrium
+constant K = exp(-DrG°/RT) additional factor appears:
+
+
+            K = K 0 expí
+                              [
+                       ìï E (ån i Pi )
+                                      product
+                                                           ]
+                                              - (ån i Pi )reagent üï          æ E × Dr P ö
+                                                                   ý = K 0 expç          ÷ (3)
+                        ïî                2 RT                     ïþ         è  2 RT    ø
+ni - stoichiometrical coefficients in the reaction equation, DrP - dipole moment change in the
+reaction, K0 – equilibrium constant without field.
+2.    In how many times will change the equilibrium constant of ideal-gas reaction
+                                      H2(g) + ½O2(g) = H2O(g)    (4)
+at 300 K in the field 30 kV/cm, if to consider that the dipole moments of all molecules are directed
+along the field? Intrinsic dipole moment of H2O molecule d0 = 6.17×10-30 C×m. Instruction:
+Calculate K/K0 - 1.
+
+                                                  - 19 -

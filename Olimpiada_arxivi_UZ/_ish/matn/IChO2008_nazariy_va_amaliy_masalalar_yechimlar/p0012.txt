@@ -1,0 +1,59 @@
+Name:                                                                   Code: XXX-
+Hints:
+      The acidity of the metabolites decreases in the order C >> E >> D. F does not
+       contain an acidic hydrogen.
+      C and E each have 3 other stereoisomers, while D and F each have 7 other
+       stereoisomers.
+      F is a pentacyclic zwitterion and it has the same elementary analysis as E:
+       C 72.11%, H 7.15%, N 7.64%, O 13.10%.
+      The formation of E from B follows an electrophilic pattern.
+      The formation of D from B is both regio- and stereoselective.
+
+b)     Propose one possible structure for each of the metabolites C, D, E and F!
+C                                                     D
+
+                                   H                                   H
+                                        N                                    N
+                          N                                        N
+                                                            HO
+                  HO2C
+                                   Et                      EtO2C       Et
+
+                  C apovincaminic acid                      D ethyl vincaminate
+
+                                                 Both stereoisomers around the new chiral
+                                                 center are acceptable.
+
+E                                                     F
+
+            HO
+                                                                                     –
+                                        H                               H        O
+                                             N                               N
+                               N                                   N         +
+
+                   EtO2C                                  EtO2C
+                                        Et                              Et
+
+                  E 10-hydroxyvinpocetine                 F vinpocetine N-oxide
+
+      All aromatic positions for the OH are
+      acceptable in E.
+
+
+c)     Draw a resonance structure for B that explains the regioselective formation of D and
+       the absence of the alternate regioisomer in particular.
+
+
+
+                          H
+                  +            N
+                  N
+
+          EtO2C       –
+                          Et
+
+
+
+
+40th IChO Theoretical Problems, Official English version                                    12

@@ -1,0 +1,44 @@
+IChO-2013                                                               Preparatory Problems
+
+
+3.      By rectification of aqueous ethanol one can increase its concentration to not more than
+95.5 wt.%. This is due to the fact that:
+        a) pressures of water and ethanol vapor are the same
+        b) mole fractions of ethanol in the gas and liquid phases are equal
+        c) water forms a stable complex with ethanol
+        d) ethanol absorbs water vapor from the air
+Choose the correct answer.
+
+For further dehydration of ethanol, anhydrous copper sulfate is added. After a while the liquid is
+decanted and treated with a new portion of anhydrous copper sulfate. These operations are
+repeated 2-3 times until copper sulfate will stop turning blue. Then ethanol is filtered and
+distilled.
+
+4.      What is the minimum residual water content (in mass percent) that can be achieved by
+using this method at room temperature?
+
+Two chemists argued at what temperature – high or low – should the process of drying be
+performed in order to achieve lower residual water content.
+
+5.      Calculate the minimum residual water contents if ethanol was dried at 0 °C and 40 °C.
+
+Necessary information. Vapor pressure of water over its dilute solution in ethanol is given by
+p = psat γx , where psat is the saturated vapor pressure of water, x is the mole fraction of water in
+
+solution, γ is the activity coefficient of water, which only slightly depends on temperature and
+can be assumed to be 2.45.
+
+                                             / (kJ·mol–1)
+                                      ∆ f H 298                   psat / Pa at 298K
+
+                CuSO4·5H2O                 –2277.4                      1047
+                CuSO4·3H2O                 –1688.7                       576
+                 CuSO4·H2O                 –1084.4                       107
+                   CuSO4                   –770.4
+                   H2O (l)                 –285.83                      3200
+                   H2O (g)                 –241.83
+
+
+
+
+                                                15

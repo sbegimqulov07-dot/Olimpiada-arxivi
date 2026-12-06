@@ -1,0 +1,33 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 1. Synthesis of hydrogen cyanide
+1.1   Degussa process (BMA process):
+      ΔrHm = − ΔfHm(CH4) − ΔfHm(NH3) + ΔfHm(HCN) + 3 ΔfHm(H2)
+      ΔrHm = [− (−90.3) − (−56.3) + 129.0 + 3 × 0] kJ mol−1 = 275.6 kJ mol−1
+      Andrussow process:
+      ΔrHm = − ΔfHm(CH4) − ΔfHm(NH3) − 3/2 ΔfHm(O2) + ΔfHm(HCN) + 3 ΔfHm(H2O)
+      ΔrHm = [− (−90.3) − (−56.3) − 3/2 × 0 + 129.0 + 3 × (−250.1)] kJ mol−1 = −474.7 kJ mol−1
+1.2   An external heater has to be used in the Degussa process (BMA process) because
+      the reaction is endothermic.
+                           Δ 𝐺 (1 500 K)              −112.3 × 103 J mol−1
+1.3   𝐾(1500 K) = exp (− r m 𝑅𝑇        ) = exp (− 8.314 J mol−1 K−1 × 1 500 K) = 8 143
+
+             𝐾(𝑇 2 )    Δr 𝐻m 1  1                         Δr 𝐻m 1  1
+      ln (          )=−      ( − ) ⇒ 𝐾(𝑇2 ) = 𝐾(𝑇1 )exp [−      ( − )]
+             𝐾(𝑇1 )       𝑅   𝑇2 𝑇1                          𝑅   𝑇2 𝑇1
+                                 275.6 × 103 J mol−1    1       1
+      𝐾(1 600K) = 8 143 × exp [−                     (      −        )] = 32 407
+                                  8.314 J mol−1 K −1 1 600 K 1 500 K
+      The result is in accordance with the Le Chatelier’s principle because the reaction is
+      endothermic and therefore an increase in temperature shifts the equilibrium toward products
+      (in other words, the equilibrium constant increases).
+1.4   The equilibrium constant of the reaction in the Andrussow process decreases with
+      an increase in temperature because the reaction is exothermic.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                     www.50icho.eu      2

@@ -1,0 +1,53 @@
+iron(III) hydroxide precipitate. Ignore possible complexation reactions between the
+precipitate and cyanide ions.
+
+b)   Write the balanced equation for this redox reaction.
+All the solutions used in the experiments initially contained 8.00 mg/dm3 dissolved oxygen.
+The electrode reading in this solution was 585.9 mV. Iron(II) only forms one complex with
+cyanide ion, which has a coordination number of 6.
+
+c)   Write the ionic equation describing the formation of this complex. Estimate the
+     stability constant of the complex.
+The following toxicity data (LC50: median lethal concentration for 24-hour exposure) for fish
+can be found in tables:
+
+                           LC50
+     cyanide ion*         2.1 mg/dm3
+     Na4[Fe(CN)6] ·3H2O 6·103 mg/dm3
+     *
+       total noncomplexed cyanide = [HCN] + [CN–]
+
+The loss of dissolved oxygen is not a major problem for fish in the very small volume of the
+experiment, but it would probably be under natural conditions.
+
+d)   Are the experimental results and the toxicity data in agreement with the result of the
+     experiment shown on the TV news show?
+A little known fact about the pollution wave was that it also contained metals, primarily
+copper (which is hardly surprising for a gold mine). Copper is often present in our
+environment as copper(II), but it was present as copper(I) in the pollution wave because of
+the presence of cyanide ions.
+
+e)   Write the chemical equation for the reaction between copper(II) and cyanide ion.
+An actual sample from the pollution wave had a pH of 7.5, its total cyanide content
+(including complexed, uncomplexed and protonated cyanide ions) was determined to be
+26 ppm, its total copper content 21 ppm. The cyanide selective electrode gave a reading of
+534.6 mV in this solution, and an electrochemical method showed that the concentration of
+free copper(I) is about 2·10–15 mol/dm3. Copper(I) forms complexes with cyanide ion in a
+stepwise manner up to a coordination number of 3. The formation constant of [CuCN] is
+negligible compared to that of the other two complex ions. Dissolved oxygen, the
+concentration of which was 8.00 mg/dm3, coexists with cyanocopper(I) complexes.
+
+f)   Is there any copper(I)-cyanide precipitate in the solution? (LCuCN = 3.5·10-19)
+
+g)   Determine the coordination number(s) of copper(I) complex(es) dominating in the
+     sample studied. Estimate the stability constant(s) of the cyanocopper(I) complex(es).
+The toxicity of copper(I) cyano complexes is very similar to that of NaCN; [Cu(CN)2]– has
+an LC50 value of 4.5 mg/dm3. To 100 cm3 of the sample from the pollution wave, 40.0 mg
+of solid FeSO4·7H2O was added. The cyanide selective electrode gave a reading of
+592.3 mV in this solution.
+
+h)   Estimate the concentrations of various complexes in this sample. Is this solution
+     expected to be toxic? Does this expectation agree with the experiment not shown on
+     TV?
+
+20

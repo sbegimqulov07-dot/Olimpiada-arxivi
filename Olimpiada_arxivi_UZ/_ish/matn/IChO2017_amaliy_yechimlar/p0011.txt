@@ -1,0 +1,41 @@
+                                                                        Student Code     AAA-1
+c2) Calculate the concentration of the IO3- in solution C.
+
+  (C S2O32-  V S2O32-)  1 = C IO3-
+       V IO3-  6
+
+
+   (0.0497  14.43)  1 =      0.0239
+        5.00  6
+
+ Concentration of IO3-, mol dm-3: …0.0239………(answer in 4 digits after decimal point)
+                                                 (1 point)
+
+c3) Calculate the concentration of the unknown dilute KIO3 sample.
+
+  Ksp       =      5.28  10-6         =      [Ca2+]
+  [IO3-]2          (0.0239)2
+
+
+            =      0.00924
+
+ Concentration of Ca2+, mol dm-3: ………0.00924 …………………………….
+
+  [KIO3]sample =             [IO3-]in soln.C - [IO3-]solubilized Ca(IO3)2
+
+
+                   =         0.0239 -      (2  [Ca2+])
+
+
+
+                   =         0.0239 -      (2  0.00924)
+ Concentration of IO3 , mol dm : …0.0542..
+                        -             -3
+                                                          (answer in 4 digits after decimal point)
+
+                   =         0.0796                         (3 point)
+
+
+
+
+Practical problems (official English version), 49th IChO 2017, Thailand                              11

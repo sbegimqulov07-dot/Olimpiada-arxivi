@@ -1,0 +1,43 @@
+53rd International Mendeleev Olympiad, 2019                                                Saint Petersburg
+2nd theoretical tour                                                                              Problems
+4.    Draw the directed graph for the “ping-pong” mechanism.
+5.    Draw all spanning trees for E, ES1, E', and E'S2.
+6.    Write down the determinants w(E), w(ES1), w(E'), and w(E'S2).
+7.    Write down the expression for the rate of P2 formation.
+
+
+Problem 3
+      It is often convenient to use reactive species in the form of their cyclic derivatives which can
+be regarded as a protective form of the reagent. For example, nucleophilic opening of the
+thiolactone cycle liberates the SH group for further transformations.
+      Polypeptide P consisting of lysine, cysteine, and valine units (see the            O     S
+structures of canonical α-amino acids at the end of the Section) was converted
+                                                                                     γ-thiobutyrolactone
+into polypeptide P1 via treatment with an excess of γ-thiobutyrolactone. The
+amount of thiol groups in P1 was determined by photometry: absorbance of the solution containing
+0.0146 mg/mL of P1 after the treatment with the Ellman’s reagent (see the structure in the Answers
+Sheet) equals 0.815 (the optical pathway of 1 cm). Molar absorptivity of the reaction product is of
+14150 L/mol∙cm.
+1.        Write down equation of the reaction between a thiol RSH and the Ellman’s reagent,
+encircle the colored product, and calculate the content of the thiol groups in the peptide P1.
+      The amount of thiol groups in the peptide P was determined by titration with CH3HgOD in
+D2O. Titration of 10.00 mL of the solution of P with the concentration of 0.223 mg/mL requires
+16.00 μL of the CH3HgOD solution with the concentration of 0.150 mol/L.
+2.        Write down equation of the reaction between a thiol RSH and CH3HgOD; calculate
+the content of the thiol groups in the peptide P.
+3.        Representing P as the tripeptide Lys–Cys–Val, write down (use structural formulae)
+equation of the P to P1 transformation. Calculate the molar ratio between lysine and
+cysteine residues in the peptide P.
+      The reaction of ring opening of a thiolactone derivative can be utilized in the synthesis of
+polymeric products. For example, bifunctional monomer M was obtained from a natural compound
+X in two ways:
+                                                          OH
+
+                                              O                                  O     O
+     HI                   COCl2          O                         1) COCl2 (excess)
+X          A (C4H8NIOS)           B                            M
+                                                                   2) A (C4H8NIOS)                    OH
+      Compound X is involved in one of the most important biochemical cycles, resulting in
+methylation of many substrates denoted as Y in the hereunder scheme:
+
+                                                  -8-

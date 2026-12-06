@@ -1,0 +1,41 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+      All pebbles are fully inside the jar (i.e. no part of any pebble is above the rim of the
+       cylinder).
+Large stones
+Let us consider the radius of the sphere r = 5 cm.
+18.1 Calculate the maximum number of spheres that fit into the cylinder.
+18.2 Calculate the fraction (in %) of the cylinder volume occupied by this number of spheres.
+18.3 Calculate the free volume (in cm3) among the spheres that can be filled with water.
+
+
+Pebbles
+Let us consider an arrangement in which 7 spheres in the first (base) layer just fit into the
+cylinder:
+
+
+
+
+18.4 Calculate the radius of the sphere (in cm).
+
+
+In the following questions, consider an arrangement in which all the higher layers copy the
+positions of the spheres in the base layer.
+18.5 Calculate the maximum number of layers that fit in the cylinder.
+18.6 Calculate the maximum number of spheres that fit in the cylinder.
+18.7 Calculate the fraction (in %) of the cylinder volume occupied by this number of spheres.
+18.8 Calculate the free volume (in cm3) among the spheres that can be filled with water.
+
+
+In the following questions, consider an arrangement in which each even layer consists of
+3 spheres and each odd layer copies the positions of the spheres in the base layer:
+
+
+
+
+18.9   Calculate the maximum number of layers that fit in the cylinder.
+18.10 Calculate the maximum number of spheres that fit in the cylinder.
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu         40

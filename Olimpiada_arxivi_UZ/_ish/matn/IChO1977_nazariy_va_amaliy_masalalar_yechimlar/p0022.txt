@@ -1,0 +1,68 @@
+                            THE NINTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Bratislava 1977, Czechoslovakia
+
+
+
+
+PROBLEM 8 b
+      Among other factors, deterioration of the environment is manifested also by air
+pollution with carbon monoxide. Its most powerful source are combustion engines. The
+toxicity of carbon monoxide is caused by the fact that it forms with the blood dye -
+haemoglobin (Hb), the compound carbonyl haemoglobin (HbCO):
+
+      Hb + CO → HbCO
+
+The chemical bond in carbonyl haemoglobin is about 200 times stronger than that in
+oxyhaemoglobin (HbO2) originating under common conditions. Consequently,
+haemoglobin cannot be used in oxygen transfer. The lack of oxygen starts to be felt from
+50 ppm carbon monoxide in the air, i. e. 10 % carbonyl haemoglobin in blood.
+
+      Air oxygen dissolves in blood in the lungs and its concentration under common
+conditions is kept at 1.6 ×10 mol dm by breathing. The concentration of haemoglobin in
+                                -6        -3
+
+
+the blood of lung capillaries is also constant and is equal to 8 ×10 mol dm
+                                                                           -6         -3
+
+
+
+
+Problems:
+
+1. Calculate the rate of oxyhaemoglobin formation if the rate constant is k = 2.1 × 10
+                                                                                             6
+
+        3       -1   -1
+     dm mol s (at 37 °C – normal body temperature).
+2. In some cases (carbon monoxide poisoning) an increase of the rate of
+     oxyhaemoglobin formation up to 1.1 × 10 mol dm s is needed.
+                                                  -4        -3    -1
+
+
+     a) Calculate the required concentration of oxygen assuming that the concentration of
+            haemoglobin in blood is constant.
+     b) Suggest of practical solution on the assumption that the concentration of oxygen
+            in blood is proportional to the pressure of oxygen entering the lungs.
+
+
+
+
+SOLUTION
+
+                                                k = 2.1 × 10 dm mol s
+                                                             6         3   -1    -1
+1.    v = k [Hb][O2]
+                                                [Hb] = 8 ×10 mol dm
+                                                                 -6         -3
+
+
+                                                [O2] = 1.6 × 10 mol dm
+                                                                      -6         -3
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                137
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

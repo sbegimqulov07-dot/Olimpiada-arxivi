@@ -1,0 +1,43 @@
+                                                              Preparatory Problems
+
+The deviation from non-ideality in a gas is often quantified in terms of the
+compression ratio, Z.
+
+                                             Vm
+                                        Z=
+                                             Vm0
+
+                                                        0
+where Vm is the molar volume of the (real) gas, and Vm is the molar volume of an
+ideal gas under the same conditions of temperature, pressure etc.
+
+   c) Match the following values of Z with the dominant type of interaction in the
+      gas.
+
+             [Z=1]                [Z<1]                [Z > 1 ]
+
+                              Attractive forces dominate
+
+                              Repulsive forces dominate
+
+                    No intermolecular forces, ideal gas behaviour
+
+
+d) The compression ratio is pressure
+dependent. Consider the average
+separation between particles in a gas at
+different pressures (ranging from extremely
+low pressure to extremely high pressure),
+and the regions of the intermolecular
+potential that these separations correspond
+to. Sketch the way in which you think the
+compression ratio will vary with pressure on
+the set of axes below. [Note: do not worry
+about the actual numerical values of Z; the
+general shape of the pressure dependence
+curve is all that is required.]
+
+
+
+
+                                           6

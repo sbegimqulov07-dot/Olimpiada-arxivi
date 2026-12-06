@@ -1,0 +1,55 @@
+4.2.3. T is equal to:
+Your work:
+
+
+Approach 1.
+Let 1 mL of CH3OH contain x mg H2O, then 1 mL of A contains ((1.000 –
+0.006)·x + 5.624) mg H2O.
+15.00·T = 22.45·(0.994·x + 5.624) – 1st titration,
+10.00·T = 25.00·x + 10.79·(0.994·x + 5.624) – 2nd titration.
+Hence, x = 1.13 mg/mL, T = 10.09 mg/mL (10.10 without taking into account
+0.994 factor)
+
+Approach 2.
+Let y mL of B be spent for the titration of water, contained in 1 mL of CH3OH.
+                22.45 ·5.624                              10.79 ·5.624
+Then T =                          (1st titration) =                           (2nd
+            15.00  22.45·0.994·y                   10.00  25.00 y  10.79 y
+titration).
+Hence, y = 0.1116 and T = 10.10 mg/mL
+
+T = 10.09 mg/mL (10.10 without taking into account 0.994 factor)
+
+2 marks for the correct formulas (with or without taking into account 0.994 factor)
+and 0.25 marks for the correct result (10.10 or 10.09)
+
+                                                     2.25 marks maximum
+
+
+
+
+4.3. Equation(s):
+
+CaO + SO2 = CaSO3
+2CaO + 2I2 = CaI2 + Ca(OI)2
+6CaO + 6I2 = 5CaI2 + Ca(IO3)2
+
+(Instead of CaO, Ca(OH)2 may be written.)
+
+                                               1 mark for ANY correct equation
+
+                                                     1 mark maximum
+
+
+
+4.4.1 Equation(s):
+
+Fe2(SO4)3 + 2HI = 2FeSO4 + I2 + H2SO4                1 mark
+
+Fe2(SO4)3 + H2O + SO2 + CH3OH = 2FeSO4 + CH3OHSO3 + H2SO4
+                                            1 mark
+(or in ionic form)
+                                            2 marks maximum
+
+
+                                                                                      30

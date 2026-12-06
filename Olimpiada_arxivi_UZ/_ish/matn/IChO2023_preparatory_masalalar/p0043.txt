@@ -1,0 +1,42 @@
+                                                                                  Q8-3
+Preparatory Problems (Theory)
+
+
+
+                                                                                             English (Official)
+
+
+During this first irradiation period of 1 h duration under N2 , the EPR signal increased by first-order kinetics
+with a rate constant of 0.48 h−1 .
+
+     8.9     Compute the number of radicals that would have been found by observing the time evo-
+             lution while irradiating for a very long time under pure N2 .
+
+In subsequent irradiation periods of 1 h duration under pure nitrogen, 50% of the spins are formed with
+a first-order rate constant of 48 h−1 (A sites) and the other 50% with a first-order rate constant of 4 h−1
+(B sites).
+
+     8.10    Compute the ratio of A-site to B-site radicals 15 min after switching the gas stream from
+             nitrogen with 2% oxygen to pure nitrogen while the VUV irradiation is going on.
+
+In the context of this study, a compound was characterized by elemental analysis (40.6% C, 35.6% Si,
+10.2% H, remainder O), and its NMR spectra. The 1 H spectrum exhibits two singlets at 0.087 and 0.022
+ppm with integral ratio 1000:334, the proton-decoupled 13 C NMR spectrum two singlets, and the 27 Si
+NMR spectrum also two singlets.
+
+     8.11    Draw the structure of this compound.
+
+There exist symmetric cyclic siloxane oligomers. The oligomer with n = 4 is shown below. We consider
+analysis of oligomers with n = 4-8.
+
+
+
+
+     8.12    Tick the box for each analysis method that you expect to distinguish between oligomers
+             with different n, assuming that the spectra of individual oligomers are not known before-
+             hand.
+               □ IR
+               □ 1 H NMR
+               □ 27 Si NMR
+               □ Determination of molecular mass
+               □ Elemental analysis

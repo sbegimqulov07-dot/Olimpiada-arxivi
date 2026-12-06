@@ -1,0 +1,47 @@
+                                                                                  Q3-3
+Experiment
+
+
+
+                                                                                           English (Official)
+
+                                              15 % of total
+            Question      3.1   3.2   3.3   3.4    3.5      3.6     3.7     3.8     3.9    Total
+             Points       2      0    50    12      1         9     2       10      1       87
+
+
+
+Part A
+The chemist Nasreddin prepared solutions of different acids with the same pH value. To do this, he
+took:
+- a strong monoprotic acid HA,
+- a weak monoprotic acid HB,
+- a diprotic acid H2 C.
+He obtained six solutions (X1–X6), all with the same pH value when rounded to the nearest integer.
+These six solutions included three solutions of individual acids and three pairwise mixtures, which con-
+tained individual acids in a 1 ∶ 1 molar ratio (not necessarily in order given below).
+
+
+                                                         HA + HB        HA + H2 C    HB + H2 C
+                   HA            HB         H2 C
+                                                          (1 ∶ 1)        (1 ∶ 1)      (1 ∶ 1)
+
+
+In this part, you need to perform titrations of solutions X3–X6 with a pH meter. Unfortunately, on the
+way to IChO 2026, Nasreddin lost solutions X1 and X2, but he promises to help in determining their
+composition.
+  1. Using a volumetric pipette, transfer 50.0 mL of X3 into a plastic cup.
+  2. Measure the pH of X3 using the pH meter.
+
+     Q3.1    Tick the pH value of X3 to the nearest integer.                                       2 pt
+
+
+  3. Using the pH meter, titrate 50.0 mL of X3 with 0.0100 M NaOH solution by adding 0.5 mL portions
+     of NaOH solution and measuring the pH of the resulting solution until it reaches ~10. Do not use
+     the stirring plate in this experiment.
+  4. Record the pH values. When a more accurate measurement is required, wait until the displayed
+     pH value is stable for at least 5 seconds.
+  5. Repeat steps 1, 3 and 4 for X4–X6.
+
+     Q3.2    Record your results for the titration of solutions X3–X6. You may sketch the          0 pt
+             titration curves on the provided grids, but they will not be graded.

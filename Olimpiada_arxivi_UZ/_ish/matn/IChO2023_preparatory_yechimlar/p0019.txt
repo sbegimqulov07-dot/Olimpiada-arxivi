@@ -1,0 +1,44 @@
+                              Solution – Heavy Metal Detoxification
+
+7.1.
+
+                                                O
+     O                    O
+                                        O H S                               O    SH
+                              SH                         1) Li, THF
+HO                                                  OH                                 OH
+                OH                 HO                                  HO
+                                                         2) MeOH
+                                        S H O                                   SH O
+            O
+                                        O
+7.2.
+
+
+
+
+7.3.     The meso form
+
+7.4.
+         First Proton:
+         R-COOH →        H+ + R-COO–
+         0.1 – x         x       x
+         The resulting quadratic equation renders c(H+) = c(RCOO–) = x = 0.013 mol/L.
+         pH = 1.886
+
+          Second proton
+
+           initial                 R’-COOH                H+            +          R’-COO–
+
+           change                       –   y             +y                       +y
+
+           equilibrium             0.013 – y              0.013 + y                y
+
+
+          The resulting quadratic equation renders y = 0.000262
+          Thus c(H+) = 0.013 + y = 0.013 + 0.000262 = 0.01326
+          pH = 1.877
+
+          The S-H protons can be neglected. Also, the approximation of decoupling the two dissociation
+          steps is justified, since the difference is small and otherwise the algebra would be much more
+          complicated.

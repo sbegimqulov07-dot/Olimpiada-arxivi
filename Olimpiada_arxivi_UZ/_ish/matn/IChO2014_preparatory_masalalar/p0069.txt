@@ -1,0 +1,33 @@
+       46th International Chemistry Olympiad              Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+agent is disodium salt of ethylenediaminetetraacetic acid (EDTA). EDTA is a
+polyprotic acid (H4Y). The solution Na2H2Y is used as a standard solution for
+titration of metal ions (Mn+):
+                      Mn+ + H2Y2- + 2H2O → MYn-4 + 2H3O+
+The formation constant (Kf) of MYn-4 depends on the nature of metal ions. For example:
+            Metal ions                   Kf           Titrated at pH
+            Fe3+                       1025.1               2.0
+            Al3+, Pb2+, Zn2+           1016.13           4.0 – 5.0
+            Mg2+                       108.69            9.0 – 10.0
+Metal ions can be titrated separately due to the formation of MYn-4 complex with
+conditional formation constant at a suitable pH condition. In practical, the
+metallochromic indicators are usually used for the detection of the end point. These
+indicators are the color complexing agents for the metal ions. The color of the
+indicator differs from that of the metal-ion-complex and metal indicator complex
+(Mind) is much less stable than metal-EDTA-complex. Therefore, the titration of a
+metal ion solution is carried out with a given indicator at suitable pH of the
+solution:
+                           MInd + H2Y2- → MYn-4 + Ind
+    This task is to help participants to use techniques of the volumetric analysis for
+the determination of metal cations.
+2. Chemicals and reagents
+   - Standard solutions of 0.050 M EDTA (from Na2H2Y.2H2O),
+   - 0.050 M Zn(NO3)2,
+   - Buffer solutions of 1M CH3COOH and 1 M NaCH3COO (pH = 4.7),
+   - Solution of 2 M NH3 + 2 M NH4 Cl (pH = 9.2),
+   - Solution of 1M HCl,
+   - Solution of 1M NaOH,
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                           69

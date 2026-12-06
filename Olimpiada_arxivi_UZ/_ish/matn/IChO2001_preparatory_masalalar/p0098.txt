@@ -1,0 +1,55 @@
+                                    33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+       If the concentration of the complex CoL32+ in solution 2 is C,
+
+
+
+                            0.68
+      C =
+               3.045 x 10 L mol -1cm-1 x 1.0 cm
+                            4
+
+
+
+
+       =       2.233 x 10-5 M
+
+       [Co2+] = [Co2+]total - [CoL32+]
+
+       = 3 x 10-5 - 2.233 x 10-5 = 0.767 x 10-5
+
+       Similarly,      [L] = [L]total - 3[CoL32+]
+
+       = 7 x 10-5 - 3 x 2.233 x 10-5 = 0.300 ×10-5
+
+       The complex formation reaction is
+
+       Co2+ + 3L = [CoL32+]
+
+       The stability constant K is given by
+
+                [CoL23+ ]
+           K =
+               [Co2 + ][L]3
+
+               = 1.08 x 1017
+
+
+
+12.    Reactions in buffer medium
+
+       RNO2 + 4H+ + 4e → RNHOH + H2O
+       HOAc = H+ +         OAc−
+
+                [H+ ] [OAc − ]
+        Ka =
+                  [HOAc ]
+       i.e
+                         [HOAc]
+       pK a = pH + log
+                         [OAc - ]
+
+
+
+
+78Mumbai, India, July 2001                                                                 78

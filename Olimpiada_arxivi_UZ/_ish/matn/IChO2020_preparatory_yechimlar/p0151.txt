@@ -1,0 +1,36 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY           Preparatory problems: THEORETICAL
+
+
+23.6. Assuming that the transition state rate constant is equal to one obtained from the
+experimental data, calculate activation free energy.
+
+                                                 𝑘𝐵 𝑇 −∆𝐺‡ /𝑅𝑇
+                                      𝑘𝑇𝑆𝑇 =         𝑒
+                                                  ℎ
+
+where     is the Boltzmann constant,        is Planck’s constant, and R is the universal gas constant.
+
+The condensation reaction of acid catalyzed ethylene glycol and terephthalic acid is monitored
+as a function of extent of the reaction (p: ratio of condensed [A] to [A]0) and the reaction obeys
+second-order kinetics. The concentration of each monomer is equal to each other and it is
+[A]0=4.8 mol dm–3.
+
+
+
+
+                                Time (h)          Extent of Reaction
+                                0                 0
+                                0.5               0.636
+                                1.5               0.839
+                                2.5               0.897
+
+23.7. Find the rate constant.
+
+23.8. Find the half-life of the reaction.
+
+23.9. What will the monomer concentration be after one hour?
+
+
+
+
+                                                                                                  149

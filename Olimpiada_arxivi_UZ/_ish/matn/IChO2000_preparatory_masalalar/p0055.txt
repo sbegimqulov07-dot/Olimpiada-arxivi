@@ -1,0 +1,65 @@
+                                              32nd International Chemistry Olympiad  Preparatory Problems
+
+
+6      Magnesium Hydroxide
+a.     pOH = 14.0  10.5 = 3.5
+
+       [OH] = 103.5 M = 3.2 ´ 104 M
+
+       This corresponds to a solubility of Mg(OH)2 of 1.6 ´ 104 mol L1 or
+
+       9.2 ´ 104 g/100 mL.
+
+b.     Ksp = [Mg2+] [OH]2 = 1.6 ´ 1011 M3
+
+c.     Mg(OH)2(s) = Mg2+(aq) + 2 OH(aq)
+
+       [Mg2+] = x; [OH] = 0.010 M + 2x @ 0.010 M
+              Ksp      1.6 ´ 1011 M3
+       x=         2 =                = 1.6 ´ 107 M
+            [OH ]       (0.010 M)2
+       The solubility is 1.6 ´ 107 mol L1 or 9 ´ 107 g/100 mL.
+
+d.     Mg(OH)2 is in large excess, and the hydrochloric acid will be completely neutralised due to the
+       reaction:
+
+       Mg(OH)2(s) + 2 H+(aq) ® Mg2+(aq) + 2 H2O(l)
+
+       Assuming constant volume of 100 mL, this reaction produces a Mg2+ concentration of 0.050 M.
+       Then Mg(OH)2 dissolves in the solution:
+
+       [Mg2+] = 0.050 M + x @ 0.050 M
+
+
+                   Ö                  Ö
+                        Ksp               1.6 ´ 1011 M3
+       [OH] =                =                          = 1.8 ´ 105 M
+                       [Mg2+]                0.050 M
+       pOH = log(1.8 ´ 10 ) = 4.7
+                                 5
+
+
+
+       pH = 14.0  4.7 = 9.3
+
+
+7      An Unstable Solid
+a.
+
+                        NH4HS(s)          =      NH3(g) +      H2S(g)
+
+H,/(kJ mol1)           156.9                    45.9        20.4
+
+S,/( J K1 mol1)       113.4                    192.6         205.6
+
+DH, =  45.9 kJ mol1  20.4 kJ mol1  ( 156.9) kJ mol1 = 90.6 kJ mol1
+
+DS, = 192.6 J K1 mol1 + 205.6 J K1 mol1  113.4 J K1 mol1 = 284.8 J K1 mol1
+
+DG, = DH,  T DS, = (90600  298.15 ´ 284.8) J mol1 = 5687 J mol1
+       = 5.7 kJ mol1
+
+
+
+
+Copenhagen, Denmark, July 2000                                                                           41

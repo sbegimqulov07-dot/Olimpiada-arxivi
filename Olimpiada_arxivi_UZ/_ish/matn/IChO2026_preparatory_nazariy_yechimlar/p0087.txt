@@ -1,0 +1,45 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Dimerisation with pairing six pairs of complementary nucleotides:
+
+5’-ACCGGT-3’   5’-ACCGGT-3’
+      +      ⇌    ││││││
+3’-TGGCCA-5’   3’-TGGCCA-5’
+
+
+   5. At Tm:
+              1                       1
+  [ss − DNA] = [𝑠𝑠 − 𝐷𝑁𝐴]0               [ss − DNA]0         1
+{             2            → 𝐾(𝑇m ) = 4               =
+              1                       1
+  [ds − DNA] = [ss − DNA]0           (2 [ss − DNA]0 )2 [ss − DNA]0
+              4
+                                          1
+Δr 𝐻° − 𝑇m × Δr 𝑆° = −𝑅 × 𝑇m × ln               ,
+                                    [𝑠𝑠 − 𝐷𝑁𝐴]0
+
+ 1   Δr 𝑆°   𝑅
+   −       =   ln[ss − DNA]0 ,
+𝑇m Δr 𝐻° Δr 𝐻°
+
+ 1   𝑅                   Δr 𝑆°      𝑅         Δr 𝑆°
+   =     ln[ss − DNA]0 +       →𝑘=       ,𝑏 =       .
+𝑇m Δr 𝐻°                 Δr 𝐻°     Δr 𝐻°      Δr 𝐻°
+
+Δr 𝐻°(5’-ACCGG-3’) = 8.314 / (−5.15×10−5) = −161436.9 J mol−1 = −161.4 kJ mol−1.
+
+Δr 𝐻°(5’-CCGGT-3’) = 8.314 / (−4.80×10−5) = −173,208.3 J mol−1 = −173.2 kJ mol−1.
+
+   6. EA-CG = [−161436.9 – (−140157.0)] / 2 = −10639.9 J mol−1 = −10.6 kJ mol−1.
+
+ET-GC = [−173208.3 – (−140157.0)] / 2 = −16525.6 J mol−1 = −16.5 kJ mol−1.
+
+   7. Δr 𝐻°(5’-ACCGGT-3’) = Δr 𝐻°(5’-CCGG-3’) + 2EA-CG + 2ET-GC + 2EA=T =
+      = −140157.0 + 2×(−10639.9) + 2×(−16525.6) + 2×(−28842.0) = −252172.0 J mol−1 =
+      = −252.2 kJ mol−1.
+
+
+
+
+                                              87

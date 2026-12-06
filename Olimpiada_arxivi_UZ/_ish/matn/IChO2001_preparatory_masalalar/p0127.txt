@@ -1,0 +1,39 @@
+hbcse                                    Page 107 Chemistry Olympiad ∗ Preparatory
+                                33rd International                                 Problems
+                                                                               05/02/01
+
+
+
+
+                   C           C                         C           C
+                         N                                     N
+
+                    C         O                          O            C
+
+                    trans – amide                            cis - amide
+
+c.      Note about Ramchandran diagram: In a polypeptide, the amide units are
+        planar (partial double bond character across the N-C bond) but the bonds
+        connecting N and Cα, and the carbonyl carbon and Cα are free to rotate.
+        These rotational angles are defined as φ and ψ, respectively. The
+        conformation of the main chain is completely defined by these angles. Only
+        some combinations of these angles are allowed while others are disallowed
+        due to steric hindrance. The allowed range of φ and ψ angles are visualised
+        as a steric contour diagram, shown below, known as the Ramachandran
+        diagram.
+
+        For nineteen amino acids, the conformational choice is largely restricted to the
+        so-called α and β regions on left half of the Ramachandran diagram (Panel
+        A). This is due to the L - chiral nature of amino acids and the steric effects of
+        their R groups. Glycine is an achiral residue with H as the R group. Therefore,
+        much larger conformational regions on both left and right halves of
+        Ramachandran diagram are accessible to this residue (Panel B).
+
+
+
+
+               Panel A                                             Panel B
+
+
+ Mumbai, India, July 2001                                                                107
+                                                                                        107

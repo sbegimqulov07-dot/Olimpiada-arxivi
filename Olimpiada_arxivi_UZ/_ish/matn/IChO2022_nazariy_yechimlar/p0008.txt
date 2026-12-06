@@ -1,0 +1,69 @@
+Theory-Marking Scheme
+
+
+                                                                                 M3-2     English (Official)
+
+
+
+ 3.5 (2.0 pt)
+ [ ✓ ] (a)         [ ] (b)          [ ] (c)          [ ✓ ] (d)       [   ] (e)
+ 2 points in total; 1 point for each correct selection.
+
+ If wrong item(s) is/are included, −1 point for each till the total point is zero, no negative score.
+
+
+ 3.6 (8.0 pt)
+
+  Rate of H+ production:
+
+  𝑟(H+ ) = 60 s min−1 ×2.00 A/(96485 C mol−1 )                                       2 points
+                            −1
+  = 1.24 × 10−3 mol min          = 1.24 mmol min−1                                    1 point
+
+                   3 to zone B:
+  Input rate of HCO−
+
+       3 ) =0.10 mol L ×10.0 mL min
+  𝑟(HCO−                               =1.0 mmol min−1
+                      −1            −1
+
+
+  Input rate of CO2−
+                  3 to zone B:
+
+  𝑟(CO2−
+      3 ) =0.050 mol L ×10.0 mL min
+                      −1            −1
+                                       =0.50 mmol min−1                               1 point
+
+  H+ + CO2−
+         3 ⟶ HCO3
+                −
+                                      H+ + HCO−
+                                              3 ⟶ CO2 + H2 O
+
+  The amount of dissolved CO2 in the flow:
+
+  10.0 mL min−1 ×0.033 mol L−1 =0.33 mmol min−1                                       1 point
+
+  Rate of CO2 production:
+
+  𝑟(CO2 ) =𝑟(H+ )−𝑟(CO2−
+                      3 )–0.33 mmol min
+                                        −1
+                                                                                     2 points
+
+  = 1.24 mmol min−1 –0.50 mmol min−1 −0.33 mmol min−1 =0.41 mmol min−1                1 point
+
+
+ 8 points in total
+ Some of the steps in the derivation and in the calculation may be taken implicitly or simultaneously.
+ As long as they are correct, full marks will be scored for each of the partial steps.
+
+
+ 3.7 (2.0 pt)
+ Zn24 (C4 H5 N2 )3612+ or Zn24 (C4 H5 N2 )6012−
+
+ 2 points in total
+
+ Expression Zn24 (mIm)3612+ or Zn24 (mIm)6012− is acceptable.

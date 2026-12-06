@@ -1,0 +1,46 @@
+         42nd International Chemistry Olympiad
+                Tokyo, July 19-28, 2010
+
+
+
+
+h)    Calculate the heat capacity ratio γ for this gas sample.
+
+
+
+                                                          γ RT
+     From the equation for the sonic velocity, f λ =             ,
+                                                           M
+           M               2.01⋅ 10−2
+      γ=      ( f λ )2 =                (3520 × 0.116)2              [or equivalent]   (1 pt)
+           RT            8.314 × 288.15
+      = 1.40                                                                           (1 pt)
+                   M  ρ     ρ             0.850
+      (or, using     = , γ = ( f λ )2 =            5
+                                                     (3520 × 0.116)2 = 1.40)
+                   RT p     p           1.013 ⋅ 10
+
+
+
+                                                   γ =
+
+
+i)    Which is this gas among [A] to [D]? Mark one on the answer sheet:
+
+      [A] HCl
+      [B] HF
+      [C] Ne
+      [D] Ar
+
+     [B] From M = 20.1 g mol–1, this gas must be HF or Ne.
+            From γ = 1.4 (≠ 5/3≈1.67), this is NOT a monoatomic gas (i.e., HCl or HF).
+            Thus, this gas must be [B] HF.                                       (1 pt)
+     Note: It is not possible to distinguish between HF (M = 20.01) and Ne (M = 20.18)
+            from the molar mass only, which is 20.10±0.12 by taking into account the
+            uncertainty of ρ (±0.005 / 0.850 = ±0.6%). However, the precision of γ =
+            1.40 is enough to exclude the possibility of monoatomic gas (γ = 5/3≈1.67).
+
+
+
+
+Theoretical Problems                                                                   8/32

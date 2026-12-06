@@ -1,0 +1,57 @@
+     constant is therefore (1.209·107 pm3)1/3 = 229.5 pm. However, this value does not
+     agree with the 252 pm (a = 2R) expected for a simple cubic lattice.
+     If the lattice is fcc, then we have 4 atoms in a unit cell. Using the density value we
+     obtain 4·M(Cr)/(ρ·NA) = 4.838·107 pm3 for the volume of a unit cell. The lattice
+     constant is therefore (4.838·107 pm3)1/3 = 364.4 pm. For fcc, a should be 2R√2 =
+     356 pm. Again, this does not agree with the density.
+     If the lattice is bcc, then we have 2 atoms in a unit cell. Using the density value we
+     obtain 2·M(Cr)/(ρ·NA) = 2.419·107 pm3 for the volume of a unit cell. The lattice
+     constant is therefore (2.418·107 pm3)1/3 = 289.2 pm. For bcc, a = 4R/√3 = 291 pm,
+     which is reasonably close. Hence the lattice of chromium is body-centered cubic.
+
+b)   CrO2Cl2, chromyl chloride. Its structure is:
+              O
+
+              Cr
+     O                Cl
+                      Cl
+
+c)   The reaction equations:
+     2 CrO24− + 2 H+ = Cr2O72− + H2O
+
+     3 CrO24− + 4 H+ = Cr3O10
+                           2−
+                              + 2 H2O
+
+     4 CrO24 − + 6 H+ = Cr4O13
+                            2−
+                               + 3 H2O
+     The structure of the polychromate ions:
+              O                O           O                O                O
+                                                                                               O
+                      Cr                           Cr               Cr
+                                                                                      Cr
+                  O        O                   O                O        O
+                                                        O                        O         O
+
+
+
+                      O                    O                O                O             O                O
+     O                                 O
+             Cr               Cr                   Cr               Cr           Cr                Cr
+
+                          O                O                    O        O   O                 O        O
+      O       O                    O                O                             O
+
+     CrO3 is a polymeric chain derived from the polychromate ions.
+
+d)   The formula to be used is
+         n1E1o + n2E2o
+     E = o
+
+            n1 + n2
+     From this we obtain Eº = 1.35 V for the Cr(V)-Cr(IV) process, Eº = 1.33 V for the
+     Cr2O72–-Cr3+ process, Eº = –0.90 V and for the Cr2+-Cr process.
+
+
+52

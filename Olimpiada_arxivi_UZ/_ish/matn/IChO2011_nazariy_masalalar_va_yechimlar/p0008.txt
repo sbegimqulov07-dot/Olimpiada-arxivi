@@ -1,0 +1,54 @@
+Name:                                                                Code:
+
+Problem 2                                                    7.0 % of the total
+                                                                     b
+                                                         a                          Problem 2   x%
+                                                               i     ii    iii
+                                                         6     9     6     2           23       7.0
+
+
+
+
+Anhydrous ammonia is an ultra-clean, energy-dense alternative liquid fuel. It produces no
+greenhouse gases on combustion.
+In an experiment, gaseous NH3 is burned with O2 in a container of fixed volume according to the
+equation given below.
+
+4 NH3(g) + 3 O2(g) → 2 N2(g) + 6 H2O(l)
+
+The initial and final states are at 298 K. After combustion with 14.40 g of O2, some of NH3 remains
+unreacted.
+
+a.    Calculate the heat given out during the process.
+
+      Given: fH°(NH3(g)) = -46.11 kJmol-1   and fH°(H2O(l)) = -285.83 kJmol-1
+
+
+
+     qv = E = H - ngRT
+     for 1 mole of NH3
+
+      H = 3/2 (-285.83) - (-46.11) = - 382.64 kJ
+
+      ng = - 1.25 mol
+
+      E = - 382.64 - (-1.25)     8.314 298 10-3
+
+       = - 379.5 kJ for 1 mol of NH3
+
+ n(O2) =          = 0.450 mol
+
+
+     n(NH3) reacted = 0.450(       ) = 0.600 mol
+
+     qv = E = 0.600 (-379.5) = -227.7 kJ = -228 kJ
+
+
+
+
+     heat given out =   228 kJ                                                      (6 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                          5

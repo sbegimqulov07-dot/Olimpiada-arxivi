@@ -1,0 +1,50 @@
+Name:                                                          Code: XXX-
+Before the quantitative experiment Ms. Z collected the gas formed into a carefully
+neutralized solution of methyl orange (acid-base and redox indicator). Although she saw
+bubbles going through the solution, the colour did not change or fade even after a day.
+
+d)   Give the formula of two gases, comprised of elements in the illuminated sample,
+     which could not be present given the results of this experiment.
+
+
+        HCl, Cl2, (O3, ClO2) (no oxidation of indicator)
+
+
+During her quantitative experiment she recorded the absorbance and voltage values
+regularly. The uncertainty of the spectophotometric measurements is ±0.002 and the
+accuracy of the voltage measurements is ±0.3 mV.
+
+     time (min) 0      120    240    360    480
+     A295 nm    0.3496 0.3488 0.3504 0.3489 0.3499
+     E (mV)     19.0   18.8   18.8   19.1   19.2
+
+e)   Estimate the average rate of change in the concentrations of Ce3+, Cl, and H+.
+
+d[Ce3+]/dt =
+                      No significant change in either Cl or Ce3+ concentrations.
+                      [H+] = [Cl]  3 [Ce3+], no significant change.
+d[Cl–]/dt =
+                      All three values zero. 1 pt each.
+
+d[H+]/dt =
+
+The following day, Ms. Z used an intense monochromatic light beam (254 nm) with an
+intensity of 0.0500 W. She passed this light through a 5-cm long quartz photoreactor filled
+with the same acidic CeCl3 solution she had used before. She measured the molar
+absorption coefficient for Ce3+ ( = 2400 dm3mol1cm1) at 254 nm.
+
+f)   What percentage of the light is absorbed in this experimental setup?
+
+
+        A = 2400 dm3mol1cm1 · 5 cm · 0.0100 M = 120  (100  10118)%  100%
+
+
+
+
+The equipment allowed her to lead the gas first through a drying tube that removed traces
+of water vapour and then into a closed chamber, whose volume was 68 cm 3. The chamber
+was equipped with a high-precision manometer and an igniter. She first filled the chamber
+with dry argon to a pressure of 102165 Pa and then she turned on the lamp. In 18.00
+hours, the pressure reached 114075 Pa. The temperature of the equipment was 22.0 °C.
+
+40th IChO Theoretical Problems, Official English version                                26

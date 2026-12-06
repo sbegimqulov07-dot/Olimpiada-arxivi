@@ -1,0 +1,45 @@
+5.8. Calculate the average titrant volume.
+
+
+5.9. Calculate the total weight of iron in the sample solution given to you.
+
+
+5.10. Calculate the weight of Fe(II) as a difference between the results obtained in 5.9 and
+4.8.
+
+
+
+Questions
+
+1. Write down the balanced equations of all the reactions taking place during total Fe de-
+termination.
+
+
+2. One of the crucial items in the Fe(III) determination by complexometric titration is strict
+maintenance of solution acidity. What are the reasons for that?
+□       If the acidity is too low, Fe(OH)3 precipitates
+□       If the acidity is too high, complex of Fe(III) with sulfosalicylic acid does not form
+□       If the acidity is too high, complex of Fe(III) with EDTA acid does not form
+□       If the acidity is too low and/or too high, the titrant decomposes
+
+
+
+
+Problem 30. ASYMMETRIC AUTOCATALYSIS – THE NUMERICAL EXPERIMENT
+
+
+Nature exhibits a curious asymmetry between the left and the right, which is generally
+called ‘chiral asymmetry’. Indeed, living organisms contain mostly L-amino acids and D-
+carbohydrates. One of the possible explanations of this phenomenon is based on the idea
+of autocatalysis. Chiral (asymmetric) autocatalysis is a reaction in which every chiral prod-
+uct serves as the catalyst of its own formation. In such reactions small initial excess of one
+of the enantiomers can increase exponentially in time.
+
+
+Consider the kinetic scheme explaining this phenomenon. Two Enantiomers, XL and XD,
+are reversibly formed from achiral reagents T and S:
+
+
+
+
+                                              68

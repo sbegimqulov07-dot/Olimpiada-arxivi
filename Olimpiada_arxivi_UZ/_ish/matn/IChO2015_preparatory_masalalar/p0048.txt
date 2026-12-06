@@ -1,0 +1,53 @@
+IChO-2015
+
+
+
+
+5.      What is the most stable form of EDTA at pH 10? Compare the molar fractions of HEDTA 3–
+and EDTA4–. Note that H4EDTA is a weak acid with the following acidity constants: K1 = 1.0·10–2,
+K2 = 2.1·10–3, K3 = 6.9·10–7, K4 = 5.5·10–11.
+
+
+6. Derive the formulae for calculation of the Ni2+ concentration in the test solution. Calculate the
+mass fraction of Ni in the alloy.
+
+
+
+
+Problem 28. Titrimetric determination of lead and silver in their mixture
+
+
+Lead and silver are often both present in alloys (such as tin-lead-silver or lead-silver), which are
+successfully applied in bearing assembly, ballast, casting, step soldering, and radiation shielding.
+The alloys usually contain 30–90 % of lead and 1–5 % of silver. Redox titration was found to be a
+precise standardless method allowing determination of these metals.
+
+
+In this work, you will determine lead and silver in a solution by redox titration.
+
+Chemicals and reagents:
+
+     A sample of lead and silver containing alloy, or test solution simulating a dissolved alloy (a
+      standard solution containing about 500–1000 mg Pb and 70–190 mg Ag in 0.1 L)
+     Ammonia aqueous solution (25% ammonium solution and water, 1:1 v/v)
+     Oxalic acid, saturated solution at room temperature
+     Potassium permanganate, 0.0100 M standard solution
+     Sulfuric acid, 1 M solution
+     Nitric acid, 4 M solution
+     Ammonium iron(III) sulfate, saturated solution
+     Ammonium thiocyanate, 0.0100M standard solution.
+
+                                                                                  GHS Hazard
+ Substance                   Name                            State
+                                                                                   Statement
+      NH3                  Ammonia                     aqueous solution            H314, H400
+     C2H2O4                Oxalic acid                 aqueous solution            H314, H318
+                                                                                H272, H302, H400,
+     KMnO4          Potassium permanganate             aqueous solution
+                                                                                      H410
+  H2SO4                Sulfuric acid                   aqueous solution            H314, H290
+  HNO3                  Nitric acid                    aqueous solution         H290, H314, H318
+NH4Fe(SO4)2       Ammonium iron(III) sulfate           aqueous solution            H315, H319
+ NH4SCN            Ammonium thiocyanate                aqueous solution            H332, H412
+
+                                                  48

@@ -1,0 +1,34 @@
+Problem 3
+     A solution of HAuCl4 (cAu = 4∙10–6 M) containing a stabilizer was heated in the
+presence H2O2, which yielded a colloidal solution of gold metal nanoparticles (AuNPs) of
+diameter d = 10 nm; the AuNPs concentration cAuNP was 2.5∙10–8 М (in gold), while the rest
+of gold was left in the form of Au(III) (solution 1).
+1.   Write down the reaction of formation of the AuNPs.
+2.   Nanometer-sized particles scatter light according to Rayleigh law: I = knI0V2/l4, where
+k is a constant, I and I0 are the intensities of the scattered and incident light, respectively, n
+is the concentration of the nanoparticles, V is the volume of a nanoparticle, and l is the
+wavelength. After the decomposition of hydrogen peroxide was completed, the light
+scattering of solution 1 started to gradually decrease. Write down the equation of a reaction
+that could explain such a decrease.
+3.   When some strong reducing agents are added to solution 1, the growth of the already
+existing AuNPs resumes even at room temperature. A small volume of a solution of
+epicatechin gallate (EG), a strong reductant, was added to solution 1 to give a concentration
+of EG of 1∙10–7 М. What fold change in the intensity of Rayleigh scattering of solution 1
+will be observed, if 1 mol of EG reduces 0.1 mol of gold ions?
+4.   What will be the minimum detectable concentration of EG, if the instrument can detect
+a ≥5% change in Rayleigh scattering?
+5.   Solution 1 was mixed with an equal volume of chlorinated tap water. What will
+happen to the AuNPs upon such mixing? Write down the equation of the reaction.
+6.   How will the intensity of Rayleigh scattering of solution 1 change upon mixing with a
+sample of such water? Draw a graph in the answer sheet.
+7.   A small volume of a positively charged synthetic polymer was added to solution 1.
+The polymer adsorbs on the AuNPs causing their aggregation. Estimate the diameter D of
+such aggregates and the number a of AuNPs per an aggregate if the intensity of Rayleigh
+scattering of solution 1 increased by a factor of 102. Consider the aggregates as spheres
+consisting of the initial nanoparticles with packing density (fraction of the space filled)
+r = 0.6.
+
+
+
+
+                                              -3-

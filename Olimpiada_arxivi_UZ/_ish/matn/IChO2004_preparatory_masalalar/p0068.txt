@@ -1,0 +1,49 @@
+Solution problem 4: Heat Conductivity
+4.1   The heat flows are:
+      PW = 150 m2 · (0.24 m)-1 · 0.81 W·m-1·K-1 · (25°C-10°C) = 7.59 kW and
+      PW = 150 m2 · (0.36 m)-1 · 0.81 W·m-1·K-1 · (25°C-10°C) = 5.06 kW
+
+4.2   PW = 150 m2 · (0.1 m)-1 · 0.040 W·m-1·K-1 · (25°C-10°C) = 0.90 kW
+      Although the wall is much thinner, the energy loss is much lower due to the much lower
+      heat conductivity.
+
+4.3   k = λ · d -1 ➜   d = λ · k -1 = 0.81 W·m-1·K-1 · (0.5 W·m-2·K-1)-1     d = 1.62 m
+
+4.4   Λ-1 = k -1 = (0.50 W·m-2·K-1)-1= d1·(λ1)-1 + d2·(λ2)-1 + d3·(λ3)-1 + d4·(λ4)-1 =
+      0.15 m · (0.81 W·m-1·K-1)-1+ 0.10 m · (1.1 W·m-1·K-1)-1 + d3· (0.040 W·m-1·K-1)-1 + 0.05 m·
+      (0.35 W·m-1·K-1)-1
+      The thickness of the insulation foam layer is                     d3 = 6.3 cm
+      The total thickness is:       15 cm + 10 cm + 6.3 cm + 5 cm = 36.3 cm
+
+4.5   k = Λ1·A1·(Atot)-1 + Λ2·A2·(Atot)-1
+      0.50 W·m-2·K-1 = 0.70 W·m-2·K-1 · 4 m2 · (15 m2)-1 + Λ2 · 11 m2 · (15 m2)-1
+      Λ2 = 0.427 W·m-2·K-1.
+      The calculation is similar to that of 4.4:
+      The thickness of the insulation foam layer is               d3 = 7.7 cm
+      The total thickness is:         5 cm + 10 cm + 7.7 cm + 5 cm = 37.7 cm
+      due to the much higher heat conductivity of the window.
+      The thickness of the foam layer has to be increased by 22%.
+
+
+
+Solution problem 5: Supercritical CO2
+5.1   dW = -n·R·T·dV·V-1 or W = -n·R·T·ln(p1/p2)
+      n = p·V· (R·T)-1 = (50 ·105 Pa · 50·10-6 m3) · (8.314 JK-1 mol-1·298 K)-1 = 0.10 mol
+      W = -0.10 mol · 8.314 JK-1 mol-1·298 K · ln(1/50) = 969 J
+
+5.2   The calculation can be most easily carried out with the molar volume Vm = M·ρ-1. The
+      equation [p + a·(n·V -1)2] · (V-n·b) = n·R·T can be simplified to
+               [p + a·Vm -2] · (Vm-b) = R·T
+      Example of the calculation (density ρ = 440 g dm-3 or Vm = 0.10 dm3 mol-1; T = 305 K)
+      [p + (3.59 ·105 Pa ·10-6 m6mol-2) · (0.12·10-6 m6 mol-2)-1] ·
+                              (0.1·10-3 m3 mol-1 - 0.0427·10-3 m3 mol-1) = 8.314 JK-1mol-1·305 K
+      p = 83.5 ·105 Pa
+
+            ρ · (g·dm-3)-1          Vm · (dm3·mol-1)-1        T · K-1         p · Pa-1
+                 220                      0.200                305           71.5 ·105
+                 330                      0.133                305           77.9 ·105
+                 440                      0.100                305           83.5 ·105
+                 220                      0.200                350           95.2 ·105
+                 330                      0.133                350          119.3 ·105
+                 440                      0.100                350          148.8 ·105
+                                                                                              65

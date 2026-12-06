@@ -1,0 +1,65 @@
+                                                                                       O
+                                Cl                                                               O Cl
+                                  O                        DIC/HOBt*                       H
+    piperidine/DMF H2N                                      in DMF        Fmoc             N
+                                                                                 N                 O
+                                O                                                H
+                                                                                       O
+                                                                O
+                                                    Fmoc            OH
+                                                            N
+                                                            H
+                                                                O
+
+
+
+
+                                    O                                                      OH
+                                            O Cl                                                    O
+                                        H                                                    H
+     piperidine/DMF                     N                       TFA/DCM                      N
+                          H2N                   O                                H2N                    OH
+                                    O                                                      O
+                                                                                     H2N-Ser-Ala-OH
+
+
+
+                                                     OH
+                N     C   N                         N
+      *DIC=                             HOBt=         N
+                                                    N
+Figure 2b: Synthesis of H2N-Ser-Ala-OH using the Fmoc strategy on 2-chlorotrityl chloride
+resin (Steps 2-5). Abbreviations: TFA = CF3COOH, DCM = CH2Cl2, DMF = HCON(CH3)2
+
+C. ESTIMATION OF LEVEL OF FIRST RESIDUE ATTACHMENT
+This procedure takes place after the completion of Step 1.
+1. Take a UV cell
+2. Weigh 2 mg dry Fmoc-amino acid-resin into the UV cell. Dispense freshly prepared 20%
+    solution piperidine/DMF (3 cm3) into the cell.
+3. Agitate the resin mixture using a Pasteur pipette for 2-3 minutes.
+4. Place the cell in a spectrophotometer. Read the absorbance (Asample) at 290 nm.
+5. Using another UV cell, read the absorbance of 20% solution piperidine/DMF (3 cm3) at
+    the same wavelength (Ablank)
+6. Estimate the level of first residue attachment using the equation:
+                  n A sample − A blank
+Fmoc loading= =                        , where n is the amount of Fmoc-amino acid-resin (in
+                 m        1.75m
+mmol) and m the mass of resin (in g).
+D. EXPERIMENTAL
+Step 1: Dissolve Fmoc-Ala-OH (62 mg, 0.2 mmol) in dry CH2Cl2 (DCM, 2 cm3) by adding
+DIPEA (N,N-diisopropylethylamine) (139 μL, 0.8 mmol). Add this solution to a fine sintered
+glass manual SPPS reaction vessel containing 2-chlorotrityl chloride resin (200 mg, 0.2
+mmol; loading 1.0 eq Cl/g resin) in 1 cm3 DCM, shake for 30 minutes and then filter. To end-
+cap any remaining reactive trityl groups, add HPLC* grade methanol (0.2 cm3) and mix for 15
+minutes. Filter the resin and wash it 3x2 cm3 (DCM/MeOH/DIPEA=17/2/1), 3x2 cm3 DCM
+and dry the resin in a dessicator over KOH.
+Step 2: Estimate the level of first residue attachment as described before. Remove the Fmoc-
+protecting group using freshly prepared 20% solution piperidine/dimethyl formamide (DMF,
+3 cm3). Filter after 5 minutes and repeat with another 3 cm3 of 20% solution piperidine/DMF.
+Wash the resin with DMF (3x2 cm3) and DCM (3x2 cm3).
+
+*
+    High Performance Liquid Chromatography
+
+
+                                                           34

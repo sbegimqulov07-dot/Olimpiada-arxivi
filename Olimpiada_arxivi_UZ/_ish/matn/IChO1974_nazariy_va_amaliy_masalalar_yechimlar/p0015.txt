@@ -1,0 +1,62 @@
+                                     THE SIXTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                 Bucuresti 1974, Romania
+
+
+      Therefore:
+                     Z
+      30 =                 × 100                       Z = 0.077 g
+                  Z + 0.18
+             I            II
+(6)   m'(M OH + M (OH)2) = 0.077 g
+      It represents 40.95 % of the total mass of the hydroxides, i. e. the total mass of
+      hydroxides is as follows:
+                                             0.077 g × 100
+                                                           = 0.188 g
+             I            II
+(7)   m'(M OH + M (OH)2) =
+                                                 40.95
+                                      II
+      The mass of solid M (OH)2 :
+(8)   0.188 g − 0.077 g = 0.111 g
+      Heating:
+      M (OH)2 → M O + H2O
+        II                 II
+(9)
+      Decrease of the mass: 0.027 g (H2O)
+                     II
+(10) Mass of M O: 0.084 g
+      In relation to (8), (9), and (10):
+        Mr (M IIO )    0.084
+                     =
+      Mr (M O ) + 18
+           II
+                       0.111
+             II                        -1
+      Mr(M O) = 56 g mol
+      Mr(M ) = Mr (M O) − Mr (O) = 56 − 16 = 40
+             II                 II
+
+        II
+      M = Ca
+
+
+      Precipitation with (NH4CO3):
+(11) Ca(OH)2 + (NH4)2CO3 → CaCO3 + 2 NH3 + 2 H2O
+      According to (5) and (6) the mass of the solution was:
+      0.18 g + 0.077 g = 0.257 g
+      After precipitation with (NH4)2CO3 :
+                     m(MIOH)
+      16.81 =                   × 100
+                    m(solution)
+      Let us mark as n' the amount of substance of Ca(OH)2 being present in the solution.
+                                            -1
+      M(Ca(OH)2) = 74 g mol
+      Taking into account the condition in the task as well as equation (11), we get:
+                      (0.077 − 74 n' ) × 100
+      16.81 =
+                    0.257 − 74 n' + 2 n' × 18
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                76
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

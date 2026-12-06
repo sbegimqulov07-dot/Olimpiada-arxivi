@@ -1,0 +1,70 @@
+                                         ND
+                                THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+
+PROBLEM 5
+CHEMICAL KINETICS
+      Nitramide NO2NH2 decomposes slowly in aqueous solution according to the reaction:
+              NO2NH2 → N2O(g) + H2O
+      The experimental kinetic law is as follows:
+              d [N2O]     [NO2NH2 ]
+                      = k
+                 dt         [H3O+ ]
+
+5.1 What is the apparent order of this reaction in a buffered solution?
+
+
+5.2 Which of the following mechanisms is the most appropriate for the interpretation of
+      this kinetic law? Justify your answer.
+
+
+      Mechanism 1:
+                        k
+      NO2NH2 →
+              1  N2O + H2O                                                (rate limiting step)
+
+
+      Mechanism 2:
+                                     k2
+      NO2NH2 +       H3O+                        NO2NH3+ + H2O          (rapid equilibrium)
+                                     k-2
+
+                            k
+                    
+                      3→ N O + H O
+                +                                  +
+      NO2NH3              2     3                                       (rate limiting step)
+
+
+      Mechanism 3:
+                                     k4
+      NO2NH2 + H2O                               NO2NH3- + H3O+
+                                     k-4
+
+                        k
+      NO2NH
+               –
+                    
+                      5 → N O + OH–
+                           2                                            (rate limiting step)
+                                k
+          +
+      H3O + OH
+                    –
+                            →
+                             6
+                                2 H2O                                   (very fast reaction)
+
+
+5.3 Show the relationship between the experimentally observed rate constant and the
+      rate constants of the selected mechanism.
+5.4 Show that hydroxyl ions catalyze the decomposition of nitramide.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                    445
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

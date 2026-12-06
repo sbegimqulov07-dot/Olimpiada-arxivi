@@ -1,0 +1,45 @@
+        46th International Chemistry Olympiad                         Preparatory Problem
+             Hanoi, Vietnam – 2014                                    Solutions
+
+                                               S
+              → [Pb 2+ ] =                                                                  (2)
+                             1 + β h + β1[CH3COO − ] + β 2 [CH 3COO − ]2
+                                 ∗    −1
+
+
+
+Because S = 2.9×10−5 M << CCH COOH = 1 M → pH of the solution is largely
+                                              3
+
+
+
+dependent on the dissociation of CH3COOH:
+                               CH3COOH                  H+ + CH3COO−                      Ka = 10−4.76
+                      []             1–h                h               h
+                                                   -        +               −2.38
+                                     → [CH3COO ] = [H ] = h = 10                    (M)
+Substitute [CH3COO−] = [H+] = h = 10−2.38 (M) and S = 2.9×10−5 into (1) and (2),
+we have:
+[ CrO 2-4 ] = 2.194 × 10−9 (M) and [Pb2+] = 9.051 × 10−6 (M)
+→ Ksp = [Pb2+][ CrO 2-4 ] = 1.99 × 10−14 .
+                                                                                               2(1.455)
+                                      +                          2+
+5. Cathode:         PbO2 + 4 H             + 2e             Pb        + 2 H2O                10 0.0592
+                                           HSO4-            SO42− + H+                       10-2
+                              Pb2+ + SO42-                  PbSO4                           107.66
+Cathode reaction:
+           PbO2 + HSO4- + 3H+ + 2e                          PbSO4 + 2 H2O K1                      (*)
+                                                                                             −2( −0.126)
+                                                            2+
+  Anode:                               Pb              Pb        + 2e                      10 0.0592
+                                      HSO4-            SO42- + H+                          10-2
+                             Pb2+ + SO42-              PbSO4                               107.66
+Anode reaction:                Pb + HSO4-              PbSO4 + H+ + 2e                     K2        (**)
+Overall reaction as the battery discharges:
+      PbO2 + Pb + 2 HSO4- + 2 H+                       2 PbSO4 + 2 H2O                               (***)
+Cell diagram:                (a) Pb│PbSO4, H+, HSO4-│PbO2 (Pb) (c)
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                                          117

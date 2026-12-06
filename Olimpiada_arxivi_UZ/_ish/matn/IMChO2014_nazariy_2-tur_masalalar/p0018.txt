@@ -1,0 +1,60 @@
+                            SECTION IV. ORGANIC CHEMISTRY
+Problem 1
+          Alkaloid crispine A demonstrates high cytotoxicity and is considered as a potent agent
+for the cancer treatment. It stimulated the development of methods for synthesis of crispine
+A including the optically active one (ее is enantiomeric excess, i.e. the difference in content
+of two enantiomers).
+                    O                                                            HO
+                        OH                                                         I
+                                                                                          O
+                                       O     O    O
+                     NH2
+                           1) LiAlH4                       1) NaBH4/EtOH                      O Rh(PPh3)2(CO)Cl
+     O                                  A              B                    C                 D                 E
+                            2) H3O+          t              2) HCl/EtOH                              R3P
+                                                                        C15H19NO4         C15H17NO4
+          O
+                                 O     O
+      O                                                                                   O
+                                                                                             1) LiAlH4
+                                           POCl3         HCOOH, Et3N
+                      NH2             F             G                                     N   2) H3O+
+      O                      130°C C H NO t C14H18ClNO2 chiral Ru           O
+                                    14 21   4                  complex   crispine A H
+          O                                      NaBH4                       [a]D 95.2 (MeOH); ee 95%
+                      1) Et2O BF3    MgBr                   O
+                     Me3Si              AgOAc      H2
+     O                              H           I                      N
+                                +                           O
+                         2) H3O           C14H15NO2Rh/C
+                    N                                   (±)-crispine A
+
+1.        Write down structural formulae of А – I accounting for fact that C is tricyclic
+compound. 1Н NMR spectrum of I is given below as a promting to you. In the answer sheet
+attribute signals in spectrum to the corresponding fragments of molecule I.
+
+
+     15
+
+
+
+
+     10
+
+
+
+
+     5
+
+
+
+
+     0
+              7.0          6.5         6.0       5.5           5.0         4.5      4.0           3.5    3.0
+          A sample of crispine А, synthesized by one of the proposed methods, has a rotation
+angle [α]D 43.9° (CH3OH).
+2.        Calculate ratio of two enantiomers of crispine A in this sample.
+
+
+
+                                                             - 12 -

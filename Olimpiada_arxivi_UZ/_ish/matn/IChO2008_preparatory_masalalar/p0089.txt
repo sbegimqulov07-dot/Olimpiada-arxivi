@@ -1,0 +1,71 @@
+40th International Chemistry Olympiad                                                  Preparatory Problems
+
+
+                        1.6
+
+                        1.4
+
+                        1.2
+                                            y = 2.8363x
+     v (µmol/dm3/s)
+
+
+
+
+                        1.0                 R2 = 0.9990
+
+                        0.8
+
+                        0.6
+
+                        0.4
+
+                        0.2
+
+                        0.0
+                                0        0.1          0.2          0.3          0.4          0.5             0.6
+                                                            [C3H6O] (mol/dm3)
+
+                        This is a straight line; therefore the reaction is first-order with respect to acetone.
+                        Plotting the rate as a function of acid concentration at constant acetone concentration
+                        (0.300 mol/dm3) gives:
+
+                        4
+
+
+
+                        3
+                                        y = 8.7672x
+       v (µmol/dm /s)
+
+
+
+
+                                        R2 = 0.9997
+     3
+
+
+
+
+                        2
+
+
+
+                        1
+
+
+
+                        0
+                            0             0.1               0.2           0.3             0.4                0.5
+                                                            [HClO4] (mol/dm3)
+
+                        This is a straight line, therefore the reaction is first-order with respect to H+.
+
+e)                      v = ka[C3H6O][H+]
+
+f)                      The rate constant can be determined by dividing the rates calculated in each
+                        experiment with both the acetone and acid concentrations. From the average of the 8
+                        measurements shown in the table:
+                        ka = 2.86·10−5 dm3mol–1s−1 (second-order rate constant with second order unit).
+
+Budapest, Hungary, 12-21 July 2008                                                                             89

@@ -1,0 +1,59 @@
+33rd IChO  Problem 6                                                        Student code:
+
+                          (i) Me3SiCl / (Me3Si)2NH               ( i ) hexanal
+        Zingerone                                        D                           Gingerol
+        ( C11H14O3 )     (ii) LDA , - 78oC                       ( ii ) H2O / H+     ( C17H26O4 )
+
+                                       is used to convert OH into OSiMe3; the group
+        Notes : (1) Me3SiCl / (Me3Si)2NH
+                SiMe3 can be removed by acid hydrolysis.
+                (2) LDA is lithium diisopropylamide, a strong, very hindered, non–nucleophilic base.
+
+        i. Draw the structure of D.
+                                                         O
+                                                            -            +
+                          H3CO                  CH2CH2-C-CH2        Li
+
+
+                       (H3C)3SiO                                                              2 marks
+
+[Inference from LDA, –78C: 2 marks ; Inference from only LDA as a base: 1
+mark]
+
+        ii.    Draw the structure of Gingerol.
+
+                                                             O
+
+                           H3CO                  CH2CH2-C-CH2-CH-(CH2)4-CH3
+
+
+                             HO
+                                                                  OH                       2 marks
+
+        [Addition of hexanal to the side chain: 1 mark]
+
+        iii.   Complete the Fischer projection of the R enantiomer of Gingerol.
+
+                               CH2COR
+
+
+
+                   HO                        (CH2)4CH3
+                                                                                             1 mark
+
+                                H
+
+        [Fischer projection of (ii): 1 mark]
+
+        iv.    In the above reaction sequence (6.5), about 2–3% of another
+               constitutional isomer (E) of Gingerol is obtained. Draw the likely
+               structure of E.
+
+                           H3CO                 CH2-CH-CO-CH3
+
+                                                     CH-(CH2)4-CH3
+                             HO
+
+                                                     OH
+
+Official version                                                                        Page 29 of 58

@@ -1,0 +1,54 @@
+Once the structure of B is established, it is possible to clarify the scheme of α-oxidaion and
+determine the structure of A. Transition from A to A1 corresponds to formation of phytanoyl
+CoA. According to the matter balance for the second reaction, only one oxygen atom is
+incorporated into A1 to form A2. It is obvious that this oxygen atom is linked with α-carbon
+atom. This is supported by the name of oxidation pathway, as well as by the fact that for-
+myl CoA (and not acetyl CoA) is produced at the next stage. Thus, the general formula of
+A2 is:
+                                                      O
+                                                R
+                                                           S CoA
+                                                    OH
+
+
+
+At the next step carbon-carbon bond is cleaved, which leads to formyl CoA and corre-
+sponding aldehyde A3:
+                              O                                                      O
+                                                               O
+                    R                                                        +    R C
+                                  S CoA
+                                                           H       S CoA              H
+                        OH
+
+
+
+Carbonyl group is further oxidized to carboxyl allowing formation of B from A3.
+                    O                                                 O
+                 R C      +       NAD+     +    H2O                R C       +   NADH +   H+
+                    H                                                 OH
+
+
+
+Taking into account configuration of chiral atoms in phytanic acids, existence of two natu-
+ral diastereomers of phytanic acid and retention of configuration of chiral atoms during α–
+oxidation, one can finally deduce structures of A and B:
+
+                                               COOH                    (R)         (R)         (R) COOH
+           (R)          (R)          (R)
+
+                                                    A                                                     B
+                                               COOH                    (R)         (R)         (S) COOH
+           (R)          (R)          (S)
+
+
+
+
+6. Phytanic acid is not oxidized according to β-scheme because of the methyl group in β–
+position, which makes impossible formation of keto-acyl derivative in the 3rd reaction of the
+cycle.
+
+
+
+
+                                                         141

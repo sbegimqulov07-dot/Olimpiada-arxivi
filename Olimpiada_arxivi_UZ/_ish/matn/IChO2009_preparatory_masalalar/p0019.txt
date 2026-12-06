@@ -1,0 +1,39 @@
+                                                           Preparatory Problems
+
+b) The atoms drift into an ion trap where they are photoionised and trapped.
+   While in this trap they are bombarded with laser light of wavelength
+   396.96 nm. Calculate the frequency, energy and momentum of a photon with
+   this wavelength.
+
+c) The ions go through an optical cycle repeatedly. Ions absorb a photon from
+   the laser when they are moving in the opposite direction to the light (this is
+   achieved using the Doppler Effect) and then re-emit a photon in a random
+   direction. The net effect of this procedure is to slow the ion down slightly.
+   Calculate the change in mean momentum and speed at each cycle and the
+   number of photons that would need to be absorbed to bring the ion
+   approximately to rest. (In practice this process was found to reduce the
+   temperature to about 0.5 mK.)
+
+d) Write down the ground electronic configuration of the Ca+ ion, and calculate
+   the orbital and spin angular momentum of the unpaired electron.
+
+e) In the excited configuration involved in the laser cooling transition the unpaired
+   electron has been excited into the lowest available p orbital. Calculate the
+   orbital and spin angular momentum of the unpaired electron.
+
+f) In this excited state the electron experiences a magnetic field because of its
+   own orbital motion around the charged nucleus. The spin of the electron can
+   line up either parallel or antiparallel to this field, and the two states have
+   slightly different energies. The resultant quantum number, j, for the total
+   electronic angular momentum takes values from l − s to l + s in integer
+   steps. Calculate the possible values of j.
+
+g) The laser cooling transition is to the lower of these two levels, the transition
+   from the ground state to the higher level has a wavelength 393.48 nm.
+   Calculate the energy difference between the two levels resulting from the
+   excited configuration.
+
+
+
+
+                                        18

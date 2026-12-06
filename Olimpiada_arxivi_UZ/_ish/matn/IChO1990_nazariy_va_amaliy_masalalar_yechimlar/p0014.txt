@@ -1,0 +1,48 @@
+                                 ND
+                        THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+PROBLEM 4
+CHEMICAL THERMODYNAMICS
+      The production of zinc from zinc sulphide proceeds in two stages: the roasting
+of zinc sulphide in the air and the reduction of the zinc oxide formed by carbon
+monoxide. In this problem we will consider the roasting of zinc sulphide.
+      This operation consists in burning zinc sulphide in the air. The equation of the
+reaction taking place is as follows:
+      ZnS(s) + 3/2 O2(g) → ZnO(s) + SO2(g)                   ∆ r H1350
+                                                                  0                    -1
+                                                                       = – 448.98 kJ mol
+
+Industrially this reaction is carried out at 1350 K.
+4.1 Show that the reaction can be self-sustaining, i.e. that the heat produced is sufficient
+      to bring the reactants from ambient temperature to the reaction temperature.
+
+
+Suppose that the zinc containing mineral contains only zinc sulphide, ZnS.
+4.2 Starting with a stoichiometric mixture of one mole zinc blend only and a necessary
+      quantity of the air at 298 K, calculate the temperature to which the mixture will raise
+      by the heat evolved during the roasting of the mineral at 1350 K under standard
+      pressure. Is the reaction self-sustaining? Air is considered to be a mixture of oxygen
+      and nitrogen in a volume ratio equal to 1 : 4.
+
+
+      In fact, zinc blend is never pure and is always mixed with a gangue that can be
+assumed to be entirely silica SiO2.
+4.3 Assuming that the gangue does not react during the roasting, calculate the minimum
+      ZnS content of the mineral for which the reaction would be self-sustaining at 1350 K
+      despite the presence of silica. Give the answer is grams of ZnS per hundred grams
+      of zinc blend.
+      Data:
+      Standard molar heat capacities averaged over the temperature range considered (in
+         -1       -1
+      J K mol ):
+      ZnS (solid):     58.05                 ZnO (solid):    51.64
+      SO2 (gas):       51.10                 O2 (gas):       34.24
+      N2 (gas):        30.65                 SiO2 (solid):   72.50
+                                 -1
+      Molar masses (in g mol ):              ZnS: 97.5       SiO2: 60.1
+_______________
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2               443
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

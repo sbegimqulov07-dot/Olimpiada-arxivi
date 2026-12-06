@@ -1,0 +1,48 @@
+50th International Mendeleev Olympiad, 2016                                                        Moscow
+2nd theoretical tour                                                                              Solutions
+
+
+              SECTION IV. LIFE SCIENCES AND POLYMERS
+Problem 1 (author E.A. Karpushkin)
+1.    (0.5 point for each structure)
+        Polypropylene                     Polyvinylammonium bromide                 Polyvinyl chloride
+                                                                                             Cl
+                                                        Br
+                                                             NH3
+
+
+
+ Poly(methyl methacrylate)                    Poly-4-styrenesulfonic acid           Polyethylene oxide
+                 CH3
+                                                                                              O
+
+             O     O
+
+                                                             SO3H
+Polyvinylammonium bromide and poly-4-styrenesulfonic acid are the only polyelectrolytes in the
+list. Being a polyacid and polybase, these polymers are capable of the interpolyelectrolyte complex
+formation (0.5 point for each PE choice, 4 points in total).
+2.                                     OH                                   OH
+
+                                          O            AcOH                  O
+                                 O                                    O
+                                  HO      NH                           HO    NH3
+                                    O                                              AcO
+
+      Average molar mass of the repeating unit (164.10 g/mol) is intermediate between those of
+chitin (203.20 g/mol) and chitosan (161.16 g/mol), which points out at incomplete hydrolysis. If α is
+the hydrolysis conversion; the average molar mass of the repeating unit is 164.10 = α·161.16 + (1–
+α)·203.20, and α=0.93. Then the polymerization degree of the chitosan macromolecule is
+492310/164.10 = 3000, and the number of the ionic groups in the macromolecule is 3000·0.93 =
+2790 (1 point for the reaction scheme, 2 points for the calculations, 3 points in total).
+3.    Molar ratio of the elements in A: C:H:O=50.00/12.011:5.60/1.008:44.40/16.00=
+=4.16:5.55:2.775, thus, the gross formula of A is C3H4O2. Since this compound forms the
+sodium salt, it should contain either phenolic or carboxylic oxygen. The unsaturation degree
+corresponding to the gross formula does not allow finding a reasonable aromatic structure.
+If A is a carboxylic acid, then the simplest variant is CH2=CHCOOH (acrylic acid). Since A
+forms a polyelectrolyte complex with chitosan, it should be a polyacid. Let us denote its
+polymerization degree as x. Then, 1000·0.01/(94.05x) of the macromolecules giving
+(x+1)·1000·0.01/(94.05x) of dissolved particles upon complete dissociation are found in 1
+kg of 1 wt.% solution of the polyacid sodium salt. According to the Raoult’s law for the
+freezing point, –0.208 = 1.86×(x+1)·1000·0.01/(94.05x), and x = 19.3. Then, the average
+                                                      - 18 -

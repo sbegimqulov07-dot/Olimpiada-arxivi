@@ -1,0 +1,45 @@
+                        THE FIFTEENTH INTERNATIONALCHEMISTRY OLYMPIAD
+                                     Timisoara 1983, Romania
+
+
+
+
+PROBLEM 6
+     One mole of compound A reacts successively with 3 moles of compound B in aqueous
+solution in the presence of a basic catalyst (such as Ca(OH)2):
+     A+B → C
+     C+B → D
+     D+B → E
+Hydrogenation of compound E yields compound F:
+     E + H2 → F
+F has the composition:       C = 44.18 %, H = 8.82 %, O = 47.00 %.
+                                 -1
+Its molar mass: M = 136 g mol
+     Knowing that 13.6 g of F reacts with 40.8 g acetic anhydride to form product G and
+acetic acid write down all chemical equations and assign the letters A, B, C, D, E, F, and G
+to particular formulas of compounds.
+
+
+
+
+SOLUTION
+The molecular formula of F:
+             44.18 8.82 47.00
+C:H:O=            :    :      = 1.25 : 3 : 1 = 5 : 12 : 4
+              12     1   16
+(C5H12O4)n
+Since M(F) = 136
+and (5 × 12) + (12 × 1) + (4 × 16) = 136
+F = C5H12O4
+     Since F reacts with acetic anhydride it could be a mono- or polyhydroxy alcohol. If it
+were a monohydroxy alcohol, 136 g of F (1 mol) could react with 102 g (1 mol) of acetic
+anhydride. In fact 13.6 g of F (i. e. 0.1 mol) reacts with 40.8 g of acetic anhydride (40.8 /
+102 = 0.4 mol), i. e. F is a polyol (tetrahydroxy alcohol).
+     F is formed by the reduction of E, so that E has one carbonyl and three OH groups.
+     E is formed from 3 molecules of B and one molecule of A.
+     Since compound E has three OH groups and one CO group and the reaction
+conditions used are typical for aldol condensation, it is clear that A is acetaldehyde and B
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              283
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

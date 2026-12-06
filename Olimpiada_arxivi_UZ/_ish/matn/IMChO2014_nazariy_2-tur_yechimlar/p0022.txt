@@ -1,0 +1,39 @@
+3.     ∆Тm = iKm = iK / Msalt / mice, consequently, mice = iK / Msalt / ∆Т. This equation yields
+mice = 6.4 g for NaCl, mice = 5.0 g for CaCl2, and mice = 5.9 g for NH4HCOO. Therefore,
+sodium chloride has the greatest effect per weight unit (2 points).
+4.     Ca(HCOO)2 = Ca2+ + 2HCOO–; HCOO– + H2O = HCOOH + OH– (1 point)
+The isotonic coefficient is i = ([Ca2+] + 2[HCOO–]) / c(Ca(HCOO)2) = 3, or, if hydrolysis is
+taken into account, ihydr = ([Ca2+] + 2([HCOO–] + [HCOOH] + [OH–])) / c(Ca(HCOO)2) =
+= 3 + [OH–] / c(Ca(HCOO)2), i.e. 3 + [OH–] for a 1 M salt solution (2 points).
+       Concentration of [ОH–] in a 2 M solution of HCOO– can be found as follows:
+                                                            Kw[HCOO–]
+                       Ka = [H+][HCOO–] / [HCOOH] = [OH–][HCOOH],
+
+or Kw / Ka = [HCOOH][OH–] / [HCOO–]. According to the hydrolysis equation, [HCOOH]
+= [OH–], and the equilibrium concentration of formate is close to the total concentration, i.e.
+2 М (1 point for the equation). Then: Kw / Ka = [OH–]2 / 2 and [OH–] = 1.06∙10–5.
+       Consequently, hydrolysis contributes only 1.06∙10–5 / 3 = 3.5∙10–4% (1 point for the
+equation and the result, 5 points in total), and it may be neglected in the calculation of the
+cryoscopic effect.
+Problem 2 (authors A.V. Bibin, M.K. Beklemishev)
+1.     A mixture of manganese(III and IV) hydroxides is formed during the stage of fixation
+of oxygen in alkaline medium (both Mn oxidation states are accepted) (0.5 points):
+                                   Mn2+ + 2OH– = Mn(OH)2
+                      2Mn(OH)2 + ½O2 + (m–2)H2O = Mn2O3∙mH2O, or
+                         2Mn(OH)2 + O2 + (n–2)H2O = 2MnO2∙nH2O
+Iodometric titration in acidic medium:
+                           MnO2 + 4H+ + 2I– = Mn2+ + I2 +2H2O, or
+                       Mn2O3 + 6H+ + 2I– = 2Mn2+ + I2 + 3H2O (1 point)
+                                         –
+                          I2 + 2S2O2–          2–
+                                   3 = 2I + S4O6 (0.5 points, 2 points in total)
+
+2.     The normal concentration of oxygen is equal to 8.43 ∙ 0.0423 / 500 = 7.13∙10–4 М
+(1 point). Given that the molar mass of an equivalent of oxygen is 8 g/mol, the
+concentration of O2 in this sample is 5.71 mg/L (1 point, 2 points in total).
+3.     All three reagents reduce nitrite ions to molecular nitrogen (nitrogen oxides may also
+be formed, however you were not required to include those in your answer) (0.5 points for
+each reaction, 1.5 points in total):
+     3N3– + NO–2 + 4H+ = 5N2 + 2H2O        NH2CONH2 + 2NO–2 + 2H+ = CO2 + 2N2 + 3H2O
+
+                                              - 22 -

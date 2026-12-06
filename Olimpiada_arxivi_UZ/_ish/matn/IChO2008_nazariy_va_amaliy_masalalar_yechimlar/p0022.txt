@@ -1,0 +1,52 @@
+Name:                                                            Code: XXX-
+Although dithionate ion is a fairly good reducing agent thermodynamically, it does not react
+with oxidants in solution at room temperature. At 75 °C, however, it can be oxidized in
+acidic solutions. A series of kinetic experiments were carried out with bromine as an
+oxidant.
+
+d)     Write the balanced chemical equation for the reaction between bromine and
+       dithionate ion.
+
+     S2O62 + Br2 + 2H2O  2SO42 + 2Br + 4H+        2 pts
+
+The initial rates (v0) of the reaction were determined in a number of experiments at 75 °C.
+
+         [Br2]0   [Na2S2O6]0  [H+]0         v0
+       (mmol/dm3) (mol/dm3) (mol/dm3) (nmol dm–3s1)
+         0.500      0.0500    0.500        640
+         0.500      0.0400    0.500        511
+         0.500      0.0300    0.500        387
+         0.500      0.0200    0.500        252
+         0.500      0.0100    0.500        129
+         0.400      0.0500    0.500        642
+         0.300      0.0500    0.500        635
+         0.200      0.0500    0.500        639
+         0.100      0.0500    0.500        641
+         0.500      0.0500    0.400        511
+         0.500      0.0500    0.300        383
+         0.500      0.0500    0.200        257
+         0.500      0.0500    0.100        128
+
+
+e)     Determine the order of the reaction with respect to Br2, H+ and S2O62, the
+       experimental rate equation, and the value and unit of the rate constant.
+
+
+Reaction order for Br2:                   for H+:               for S2O62:
+                                  0                    1                             1
+                                                (2 pts each)
+Experimental rate equation:
+                                  v = k[S2O62][H+]    (1 pt)
+
+
+
+
+                                  k = 2.56·105 dm3mol1s1 (1 pt: no point if unit is
+                                  incorrect; unorthodox but correct unit acceptable)
+
+k:
+
+
+
+
+40th IChO Theoretical Problems, Official English version                                 22

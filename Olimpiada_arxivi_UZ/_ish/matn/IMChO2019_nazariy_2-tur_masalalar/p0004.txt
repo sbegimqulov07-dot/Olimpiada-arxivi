@@ -1,0 +1,42 @@
+53rd International Mendeleev Olympiad, 2019                                                Saint Petersburg
+2nd theoretical tour                                                                              Problems
+Problem 3
+         A common fuel for winter heating of country houses in Russia is liquefied bottled gas, usually
+a mixture of propane and butane.
+         The owner came home in winter and found that the temperature in the room and outside was
+−10°C and lit the burner. The liquid propane balloon is outside. The barometer on the wall showed
+that the atmospheric pressure was 760 mm Hg. The size of the heated room is 20 m2×2.5 m.
+1.       Write the thermochemical reaction equation of propane combustion.
+2.       Estimate the molar heat capacity CV (J/mol∙K) of the air in the room considering that it
+consists only of nitrogen and oxygen.
+3.       Determine calorific value qc of propane (J/g), using appropriate data from the table.
+                                C3H8(l)      C3H8(g)     O2(g)     CO2(g)     H2O(l)    H2O(g)
+         ∆fH°(298 K), kJ/mol     −120.9      −103.9       —        −393.5    −285.8     −241.8
+         S°(298 K), J/mol∙K       195.2       269.9      205.0      213.7      70.0      188.7
+4.       What amount of propane (g) is required to heat the air in the room to a temperature 20°C?
+Neglect the change in heat capacity of air with temperature. Do not take into account the thermal
+conductivity of the walls of the house, heating the walls and other objects. All gases are considered
+ideal.
+5.       Calculate the pressure (atm) of the saturated vapor of propane from the table data.
+         The number of impacts of gas molecules on the unit surface of the vessel wall is expressed by
+the formula (P – gas pressure, m – mass of molecules)
+                                                  P
+                                          ν=                    (1)
+                                               2πmk BT
+
+         Usually the gas from the balloon to the burner is fed through a reducer to reduce the gas flow.
+6.       What is the maximum (theoretically possible, without reducer) intensity I of the supply (g/s)
+of propane when the gas enters the combustion site through a wide pipe, and the molecules that
+have left the balloon do not return to it. Inner diameter of a vertically standing liquid gas cylinder
+d = 20 cm.
+         After reaching the desired temperature in the room, the barometer still showed a pressure of
+760 mm Hg.
+7.       How has the internal energy U of air changed in the volume of the room (J) after reaching the
+temperature 20°C?
+         Some        data:      1 atm = 101325 Pa,          R = 8.314 J/mol∙K,       kB = 1.38∙10−23 J/K,
+a.m.u. = 1.66∙10−27 kg.
+
+
+
+
+                                                      -4-

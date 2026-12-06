@@ -1,0 +1,45 @@
+18.5.      Based on the information provided for task 4, 𝑤𝑡%𝐶,𝑎𝑣𝑔 = 9.4 % corresponds to
+    carbon-coated iron carbide particles. The core volume is calculated as:
+             4      3                4
+    𝑉𝑐𝑜𝑟𝑒 = ∙ 𝜋 ∙ 𝑟𝑐𝑜𝑟𝑒 = ∙ 𝜋 ∙ (30.0 nm)3 = 113100 nm3
+             3                       3
+
+    The average carbon mass fraction of the whole particles can be expressed as:
+                       𝑤𝑡%𝐶,𝑐𝑜𝑟𝑒 ∙𝜌𝑐𝑜𝑟𝑒 ∙𝑉𝑐𝑜𝑟𝑒 +𝑤𝑡%𝐶,𝑠ℎ𝑒𝑙𝑙 ∙𝜌𝑠ℎ𝑒𝑙𝑙 ∙𝑉𝑠ℎ𝑒𝑙𝑙
+    𝑤𝑡%𝐶,𝑎𝑣𝑔 =                       𝜌𝑐𝑜𝑟𝑒 ∙𝑉𝑐𝑜𝑟𝑒 +𝜌𝑠ℎ𝑒𝑙𝑙 ∙𝑉𝑠ℎ𝑒𝑙𝑙
+
+    Solving for 𝑉𝑠ℎ𝑒𝑙𝑙 gives:
+                                                                         𝑔
+               𝜌           𝑤𝑡%           −𝑤𝑡%                       7.69       0.094−0.067
+                                                                        𝑐𝑚3
+    𝑉𝑠ℎ𝑒𝑙𝑙 = 𝜌 𝑐𝑜𝑟𝑒 ∙ 𝑤𝑡% 𝐶,𝑎𝑣𝑔 −𝑤𝑡%𝐶,𝑐𝑜𝑟𝑒 ∙ 𝑉𝑐𝑜𝑟𝑒 =                     𝑔    ∙ 1.000−0.094 ∙ 113100 nm3 = 11500 nm3
+                 𝑠ℎ𝑒𝑙𝑙        𝐶,𝑠ℎ𝑒𝑙𝑙           𝐶,𝑎𝑣𝑔               2.26 3
+                                                                        𝑐𝑚
+
+
+    The total volume of a particle is then:
+
+    𝑉𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒 = 𝑉𝑐𝑜𝑟𝑒 + 𝑉𝑠ℎ𝑒𝑙𝑙 = 113100 nm3 + 11500 nm3 = 124600 nm3
+
+18.6.       The carbon shell thickness can be obtained by subtracting the core radius from the
+    radius of the total particle:
+
+                   𝑉                 3   124600 nm3
+    𝑟𝑡𝑜𝑡𝑎𝑙 = 3√ 𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒
+                 4       =√                 4           = 31.0 nm
+                         ∙𝜋                  ∙𝜋
+                       3                    3
+
+
+    𝑑𝑠ℎ𝑒𝑙𝑙 = 𝑟𝑡𝑜𝑡𝑎𝑙 − 𝑟𝑐𝑜𝑟𝑒 = 31.0 nm − 30.0 nm = 1.0 nm
+    Using the hint, 𝑟𝑡𝑜𝑡𝑎𝑙 = 32.0 nm and 𝑑𝑠ℎ𝑒𝑙𝑙 = 2.0 nm is obtained.
+
+18.7.        The number of graphene layers is obtained as:
+                   𝑑𝑠ℎ𝑒𝑙𝑙             1.0 nm
+    𝑛𝑙𝑎𝑦𝑒𝑟 =                     =            = 3.0
+                 𝑑𝑔𝑟𝑎𝑝ℎ𝑖𝑡𝑒           0.335 nm
+
+    Using the hint on either task 6 or 7, 𝑛𝑙𝑎𝑦𝑒𝑟 = 6.0 is obtained.
+
+18.8.                                                                                                                  R
+    -NH2 + ClOC(CH2)16CH3 → R-NHOC(CH2)16CH3 + HCl

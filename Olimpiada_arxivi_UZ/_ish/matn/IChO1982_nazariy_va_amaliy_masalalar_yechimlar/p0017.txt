@@ -1,0 +1,71 @@
+                         THE FOURTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Stockholm 1984, Sweden
+
+
+PROBLEM 7
+      Calcium oxalate, CaC2O4.H2O, is a sparingly soluble salt of analytical and physio-
+logical importance. The solubility product is 2.1 × 10 at 25 °C. Oxalate ions can protolyse
+                                                                     -9
+
+
+to form hydrogen oxalate ions and oxalic acid. The pKa values at 25 °C are 1.23 (H 2C2O4)
+and 4.28 ( HC2O-4 ). At 25 °C the ionic product of water is 1.0 × 10 .
+                                                                                      -14
+
+
+
+a) State those expressions for the equilibrium conditions which are of interest for the
+     calculation of the solubility of calcium oxalate monohydrate.
+b) State the concentration conditions which are necessary for the calculation of the
+                                   -3
+     solubility s (in mol dm ) of calcium oxalate in a strong acid of concentration C.
+                                               -3
+c) Calculate the solubility (in g dm ) of calcium oxalate monohydrate in a plant cell in
+     which the buffer system regulates the pH to 6.5.
+                                              -3
+d) Calculate the solubility (in g dm ) of calcium oxalate monohydrate in hydrochloric acid
+                                                    -3
+     with a concentration of 0.010 mol dm . Give the concentration of hydrogen ions in the
+     solution.
+e) Calculate the equilibrium concentrations of all other species in solution d).
+
+
+
+
+SOLUTION
+
+a)    Ca2+  C2O2-
+                     4  = Ks          (1)              H+  OH-  = Kw              (2)
+
+      H+  HC2O-4                                        H+  C2O2-
+                                                                              4 
+                                                                                 =K
+                          = K a1        (3)                                          a2 (4)
+         H2C2O 4                                               HC2O4 
+                                                                            -
+
+
+
+
+      s = Ca2+  = C2O2-
+                           4  + HC2O4  + [H2C2O4 ]
+                                        -
+b)                                                                                                (5)
+
+      C = H+  + HC2O-4  + 2 [H2C2O4 ] - OH-                                           (6)
+
+      Equations (5) or (6) may be replaced by
+      H+  + 2 Ca2+  = HC2O-4  + 2 C2O24−  + OH-  + C                          (7)
+
+
+
+      The solubility of calcium oxalate monohydrate is 6.7 × 10 . (Calculated according to
+                                                                                 -3
+c)
+      equation (8) ).
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                        258
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

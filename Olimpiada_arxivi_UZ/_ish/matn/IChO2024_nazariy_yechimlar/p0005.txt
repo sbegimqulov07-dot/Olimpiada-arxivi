@@ -1,0 +1,30 @@
+                                                                           Q1-1
+Theory
+
+
+
+                                                                                      English (Official)
+
+Problem 1 Ammonia
+
+The Haber–Bosch process to produce ammonia from nitrogen and hydrogen is one of the most impactful
+industrial processes in history and estimated to sustain around half of today’s population. The process
+                                                            ∘
+typically occurs at constant temperature and pressure, 400 C and 100 bar, respectively. Equilibrium be-
+tween the reactants and the product is established over Fe-based catalysts in the reactor.
+
+
+The standard gas phase thermochemistry data of N2 , H2 , and NH3 are shown below. Assume the enthalpy
+and entropy of the reaction are temperature independent.
+
+
+
+                                            N2 (g)            H2 (g)            NH3 (g)
+                                  −1
+                Δ𝑓 𝐻 /(kJ mol )
+                      ∘
+                                              0                  0              −45.9
+                            −1   −1
+                𝑆 /(J mol
+                  ∘
+                                 K )        191.6             130.7              192.8

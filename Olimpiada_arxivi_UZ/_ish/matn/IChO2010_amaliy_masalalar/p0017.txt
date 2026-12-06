@@ -1,0 +1,43 @@
+       42nd International Chemistry Olympiad
+              Tokyo, July 19-28, 2010
+
+
+
+
+Task 2
+Determination of Fe(II) and Fe(III) by visual colorimetry
+     In this experiment, you are required to determine Fe(II) and Fe(III) in a given sample
+solution which simulates a dissolved magnetite ore by visual colorimetric analysis involving
+a color reaction between Fe(II) and 2,2’-bipyridine (bpy) to form an intensely red complex,
+Fe(bpy)32+.
+     The amount of Fe(bpy)32+ complex can be quantified by visual colorimetric
+measurement using Nessler tubes. This is a quite simple technique that was employed
+before photoelectric instruments were generally available, but an accuracy of less than
+±5% can be achieved.       In this technique, a pair of Nessler tubes is used; one is filled with a
+reference solution, and the other is filled with a solution to be tested. The depths of colors
+of the two solutions are balanced by adjusting the heights of liquid columns of the solutions.
+     When the colors look the same, the concentration can be calculated from that of the
+reference solution with a known concentration and the height of the column of each solution
+based on the Lambert-Beer law:
+                     A = εcl
+where A is the absorbance, c is the concentration, l is the pass length and ε is the molar
+absorption coefficient.        First, you will learn to employ this technique by conducting
+measurements A and B, and then you will determine the concentrations of Fe(II) and
+Fe(III) with measurements C and D.
+
+
+Procedures
+(1) Add 5 mL of acetate buffer solution, 5 mL of disodium hydrogenphosphate solution (to
+   mask Fe(III)), 5 mL of 2,2’-bipyridine solution and 10.00 mL of sample solution into a
+   50-mL volumetric flask using appropriate pipettes for each and dilute the resulting
+   solution with water to the 50-mL mark.      Then stopper the flask and mix the solution well.
+   Allow it to stand for at least 20 min to fully develop color.    This solution is named
+   “sample 1.”
+(2) Add 5 mL of acetate buffer solution, 5 mL of 2,2’-bipyridine solution and 5.00 mL of
+   sample solution into a 50-mL volumetric flask. Then add 20 mg of sodium thioglycolate
+   powder (in excess) to reduce Fe(III) to Fe(II). Dilute the solution with water to the
+
+
+
+
+Practical Problems                                                                           16 / 22

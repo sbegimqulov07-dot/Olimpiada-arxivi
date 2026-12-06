@@ -1,0 +1,29 @@
+                            THE FIFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Sofia 1973, Bulgaria
+
+
+
+
+After reaction: p = 101. 325 kPa × 1.05 = 106.4 kPa
+
+
+                        pV       106.4 kPa × 1 dm 3
+         n(mixture) =      =                               = 0.0315 mol
+                        RT   8.314 J mol −1 K −1 × 406.5 K
+
+
+     n(CO2) + n(O2) + n(H2O) = 0.0315 mol
+     n(CO2) + n(O2) = 0.0225 mol                                              (5)
+
+
+When (1), (2), and (3) are substituted in (4) and (5), an equation of two unknowns is
+obtained which when solved yields
+x = 3;     y=6
+The stoichiometric formula of the unknown hydrocarbon is:         C3H6.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         52
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

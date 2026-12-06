@@ -1,0 +1,36 @@
+                                                                    Q29-4
+Preparatory Problems (Theory)
+
+
+
+                                                                                      English (Official)
+
+
+In a photo-switching experiment, the thermodynamically more stable isomer is usually irradiated with
+light of a certain wavelength to induce the photochemical isomerization reaction. To achieve quanti-
+tative conversion in a reversible photo-switching experiment, spectral overlap of the starting material
+and product should be minimal at the wavelength of irradiation. This ensures the product does not re-
+vert back to the starting material under irradiation. Significant spectral overlap at the wavelength of
+irradiation would diminish reaction yield and would lead to an equilibrium mixture of isomers. Hence,
+electromagnetic radiation of different wavelengths is used in the conversion of A to B (UV light) and
+reversion of B back to A (visible light).
+
+    29.9    Choose the answers that apply to the system of A and B.
+            Hint: The A on the y-axis of the graph represents the absorbance.
+
+
+
+
+              □ The wavelengths of the absorption maxima, relevant for photo switching between
+                A and B, follow 𝜆MAX,A > 𝜆MAX,B
+              □ The wavenumbers of the absorption maxima, relevant for photo switching between
+                A and B, follow 𝜈MAX,A
+                                 ̃     > 𝜈MAX,B
+                                          ̃
+              □ The absorption spectrum of A is represented by the dashed line (2)
+              □ The absorption spectrum of B is represented by the straight line (1)
+              □ The absorption spectrum of A is represented by the straight line (1)
+              □ The absorption spectrum of B is represented by the dashed line (2)
+
+
+    29.10   Estimate a reasonable wavelength to induce the transformation of B to A.

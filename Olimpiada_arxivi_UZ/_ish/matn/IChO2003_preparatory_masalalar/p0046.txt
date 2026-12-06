@@ -1,0 +1,58 @@
+The integral ratios of the second 1H-NMR spectrum (Fig. 5b and Table) suggest that
+both hex-1-ene and hexane are present. The differences in the integral values of the
+spectral regions 0.88-0.96 ppm and 1.12-1.37 ppm must be due to the presence of
+hexane. The relative integrals of second spectrum are converted as shown in the table
+below:
+                                       δ / ppm           relative integral
+        Solution of the reaction      0.88-0.96                 3+6
+        (Fig. 5b)                     1.12-1.37                 4+8
+                                      1.99-2.08                  2
+                                      4.85-4.98                  2
+                                      5.65-5.79                  1
+So, the spectral regions (δ / ppm) and the respective relative integrals in the 1H-NMR
+spectrum corresponding to hexane are assigned as follows:
+                         1' 2' 1'                  1’               2’
+                                               0.88-0.96       1.15-1.32
+                      CH3(CH2)4CH3
+                                                   (6)             (8)
+Finally, comparing the integral values per proton for the hex-1-ene and hexane the %
+conversion of hex-1-ene to hexane, after 30 min is 50%
+Problem 20: Drug kinetics
+A s →
+     k1
+        Ab 
+           → products                     (1)
+   d[A]s
+−        = k 1[A]s                (2)
+     dt
+Integration of Eq. 2 gives [A]s = [A]o exp(-k1t), where [A]o the concentration of the
+drug in the stomach at zero time.
+
+                 1.000
+                 0.875
+                 0.750
+                 0.625
+     [A]s/[A]0
+
+
+
+
+                 0.500
+                 0.375
+                 0.250
+                 0.125
+                 0.000
+                         0.0   0.5   1.0   1.5   2.0 2.5 3.0      3.5   4.0   4.5
+                                                   time (hours)
+[A]0 − [A]s          [A]s          1
+                                        2
+
+            = 0.75 ⇒      = 0.25 =   Since ¼ of the initial amount remains after
+   [A]0              [A]0           2
+one hour, (¼)2 = 1/16 = 0.625 will remain after 2 hours, which corresponds to 4 half
+lives. That is 6.25% of [A]s is left.
+
+
+
+
+                                                  52

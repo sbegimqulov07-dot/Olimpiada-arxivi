@@ -1,0 +1,48 @@
+               The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+A very famous story of Khodja Nasreddin is about his encounter with Salt X. One sunny day
+in old Samarkand, Nasreddin met his neighbour:
+“Do you know, dear neighbour, that this Salt X that I bought from Samarkand makes a loud
+noise when I throw it outside the window?”
+“Impossible, respected Khodja, that is impossible! It’s only a very small amount!”
+“Yes, but if I put it on the vial on the back of my donkey and throw it outside the window, it
+definitely makes a lot of noise!” the respected Nasreddin replied.
+You are given a salt of an unknown canonical amino acid with the following molecular
+formula:
+
+
+
+
+m is a non-zero integer number, whereas the anion An− can be any of the following anions:
+Cl−, Br−, I−, NO3−, SO42−.
+Note: The list of 20 canonical amino acids with their molecular formulae, molecular weight
+and pKa values is given at the end of the problem.
+   1. Weigh ca. 1 g of Salt X. Write down the exact mass that you will use for further
+      calculations.
+   2. Dissolve Salt X in 50 mL of distilled water in a beaker.
+   3. Transfer the solution of Salt X quantitatively to a 250 mL volumetric flask.
+   4. Fill the flask with distilled water up to the mark to obtain solution 1.
+
+Part A: Qualitative analysis
+In this part of the problem, you need to determine the anion An− by using qualitative reactions
+in a 96-well plate. You are provided with the following reagents: BaCl2, AgNO3, NaNO2,
+HCl, NH3.
+Q1. Fill in the table below with the observations you would expect for each reaction pair.
+Indicate all colour changes and if any precipitate or gas is formed.
+
+                    BaCl2                       AgNO3                    NaNO2 + HCl
+
+  Cl−
+
+  Br−
+
+   I−
+
+ NO3−
+
+ SO42−
+
+
+
+                                             139

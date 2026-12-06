@@ -1,0 +1,48 @@
+Practical Problems
+The participants of the Olympiad must be prepared to work in a chemical laboratory aware
+of necessary rules and safety procedures. The organizers will enforce the safety rules
+given in the Appendix A of the IChO Regulations during the Olympiad.
+
+The Preparatory Problems are designed to be carried out only in properly equipped
+chemical laboratories under competent supervision. We did not include specific and
+detailed safety and disposal instructions as regulations are different in each country.
+Mentors must carefully adapt the problems accordingly.
+
+The safety (S) and risk (R) phrases associated with the materials used are indicated in the
+problems. See the Appendix B of the Regulations for the meaning of the phrases. The
+Regulations are available from http://www.icho.sk.
+
+Materials marked with a dagger, † will not be used at the Olympiad.
+
+
+Problem 30
+You have twelve unknown aqueous solutions, each containing one, and only one, of the
+following compounds (all of which are used):
+
+     H2Cr2O7        CaS            (NH4)2CO3      CH3COONa       KBr            KI
+     NaOH           BaCl2          Ca(H2PO4)2     MgSO4          Al(NO3)3       FeCl3
+
+You have no additional reagents, only test tubes. Identify the compound in each solution.
+
+     Compound name                    Formula          R phrases            S phrases
+     Aluminium nitrate                Al(NO3)3         8-36/38              17-26-36
+     Ammonium carbonate               (NH4)2CO3        22-36/37/38
+     Barium chloride                  BaCl2            20-25                1/2-45
+     Bichromic acid (solution)†       H2Cr2O7          8-21-24/25-26-       22-26-28-45-53-
+                                                       34-35-42/43-45-      60-61
+                                                       46-48/23-49-
+                                                       50/53-60-61-62
+     Calcium                          Ca(H2PO4)2       36/37/38             26-36/37
+     dihydrogenphosphate
+     Calcium sulfide                  CaS              31-36/37/38-50       28-61
+     Iron(III) chloride               FeCl3            22-34                26-28
+     Magnesium sulfate                MgSO4                                 22-25
+     Potassium bromide                KBr              36/37/38             26-36
+     Potassium iodide                 KI               36/38-42/43-61       26-36/37/39-45
+     Sodium acetate                   CH3COONa                              22-24-25
+     Sodium hydroxide                 NaOH             35                   26-37/39-45
+
+
+
+
+42

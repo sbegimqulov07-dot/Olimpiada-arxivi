@@ -1,0 +1,53 @@
+            4 × 55.847 g
+                         −8 3
+                                   = 8.02 g/cm3
+ 6.023 × 10 × (3.59 × 10 ) cm
+            23                  3
+
+
+The higher value of γ-Fe density, as compared with α-Fe, points at the fact that the fcc
+structure is denser than bcc. fcc represents the, so called, cubic close packed structure
+which, together with the hexagonal close packed, are the most efficient ways of
+packing together equal sized spheres in three dimensions.
+(c) and (d) The unit cells below are illustrated by using reduced size spheres. Note
+that, in hard spheres packing model the represented atoms must be in contact one to
+each other.
+
+
+
+
+According to the left figure, a perfectly fitted interstitial atom centered at (½, 0, ½) in
+an α-Fe cell, would have a radius of:
+                                                    !
+Rinterstitial = ½ a - RFe, where a = 2.87 A and RFe = 1.24 Å [(see question (a)].
+Therefore: Rinterstitial (α-Fe) ≈ 0.20 Å
+Similarly, according to the figure in right, a perfectly fitted interstitial atom centered
+at (½, ½, ½) in an γ-Fe cell, would have a radius of:
+                                                    !           !
+Rinterstitial = ½ a - RFe, where a =3.59 A and RFe= 1.27 A           [(see question (b)].
+Therefore: Rinterstitial (γ-Fe) ≈ 0.53 Å
+(e) 1 nm = 10 Å. Thus:
+                                     !
+                  R carbon         0.77 A
+For α-Fe:                        =      !
+                                          = 3.85
+                 R int erstitial   0.20 A
+                                     !
+              R carbon         0.77 A
+For γ-Fe:                    =      !
+                                      = 1.45
+             R int erstitial   0.53 A
+Therefore, the carbon atom is roughly four times too large to fit next to the nearest
+iron atoms in α-Fe without strain, while it is only 1.5 times oversize to fit in the γ-Fe
+structure. The above estimations explain well the low solubility of carbon in α-Fe (<
+0.1 %).
+(f) The wavelength (λ) of the X-rays will be
+calculated from Bragg's law, assuming first order
+diffraction: 2d sinθ = λ, where θ is the angle of
+diffraction equal to 32.6o and d is the interplanar
+spacing of the (200) set of parallel lattice planes, that
+is, the perpendicular distance between any pair of
+adjacent planes in the set. The (200) planes are shown
+
+
+                                                   46

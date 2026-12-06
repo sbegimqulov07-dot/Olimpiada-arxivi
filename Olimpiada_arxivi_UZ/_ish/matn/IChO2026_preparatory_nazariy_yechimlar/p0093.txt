@@ -1,0 +1,52 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+8. The equality of the element mass fractions in two compounds despite the difference in their
+whole-number molecular masses can be explained in at least two ways.
+
+First, the small number of significant digits in the element mass fractions.
+
+Second, the composition of X1 can be represented as multiple formulae (X1)2 or (X1)3. This is
+impossible due to the small mass fraction of E2 and the small molar mass of X itself.
+
+9. Let's try to determine element E1. Since X1 and X2 each contain one hydrogen atom, the
+atomic mass Ar(E1) obeys the following equation: Ar(E1) ≈ 22/n, where n is the number of E1
+atoms in X1 (or X2).
+
+It is clear that X also contains approximately 22% of element E1 (while not being oxygen, since
+23.41% is too far from 22%). Then, by a quick search of four elements (Na, C, B, and Li), we
+find that X contains Na (E2) and O in a molar ratio of 2:3, respectively.
+
+Let's rewrite reaction equation (1) taking into account the data obtained:
+
+                          Na2…O3 + MKH2 → NaH… + NaH… + MK
+
+Note that the three oxygen atoms could be redistributed between X1 and X2 in only two ways:
+3+0 or 2+1. Thus:
+
+                     Na2…O3 + MKH2 → NaH…O2 + NaH…O + MK (3) or
+
+                       Na2…O3 + MKH2 → NaH…O3 + NaH… + MK (4)
+
+It's clear that we're dealing with neutral (reagents) and acidic salts (one subclass of chemical
+compounds) of oxygen-containing and (possibly) anoxic acids. For the NaH…O salt, we can't
+come up with an adequate solution, so reaction equation (4) is correct.
+
+The molar mass of residue X (taking into account its constraint in the conditions) accounts for
+111 g/mol. However, given the similarity of the molar masses of X1 and X2, we can find the
+unknown elemental residue in the anoxic acid salt: (111 – 48)/2 = 31.5, which is close to the
+atomic mass of sulfur. Thus the sodium salt of the oxyacid contains selenium: the sum of 32 + 48
+is, in turn, close to 79. From this, we can fully reconstruct the equation for reaction (1) involving
+sodium selenosulfate (X):
+
+                         Na2SeSO3 + MKH2 → NaHSO3 + NaHSe + MK
+
+The molar masses of sodium hydrosulfite NaHSO3 (X1) and sodium hydroselenide NaHS (X2),
+rounded to the nearest whole number, are close, amounting to 104 and 103 g/mol, respectively.
+This, given the low accuracy of the element mass fraction calculations, leads to the coincidence
+of the obtained values.
+
+
+
+
+                                                 93

@@ -1,0 +1,50 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                            Problems & Solutions
+
+
+
+6.11. Calculate ΔrG°(in terms of kJ mol−1 ), ΔrH° (in terms of kJ mol−1 ), and ΔrS°
+(in terms of J mol−1 K −1)of the combustion reaction at 298 K.
+
+(If you failed to find Kp, please use Kp (8930 K) =2, Kp (9005 K) = 0.5)
+
+ Calculation:
+
+ 𝛥𝐺° = 𝛥𝐻° − 𝑇𝛥𝑆°
+
+ 𝛥𝐺°(8930 𝐾) = −10956 𝐽 𝑚𝑜𝑙 −1 = 𝛥𝐻° − 8930 𝐾 × 𝛥𝑆°
+
+ 𝛥𝐺°(9005 𝐾) = 6488 𝐽 𝑚𝑜𝑙 −1 = 𝛥𝐻° − 9005 𝐾 × 𝛥𝑆°
+
+ 𝜟𝑺° = −𝟐𝟒𝟗. 𝟏 𝑱 𝒎𝒐𝒍−𝟏 𝑲−𝟏
+
+ 𝜟𝑯° = −𝟐𝟐𝟑𝟕. 𝟏 𝒌𝑱 𝒎𝒐𝒍−𝟏
+
+ 𝜟𝑮°(𝟐𝟗𝟖 𝑲) = −2237.1 𝑘𝐽 𝑚𝑜𝑙 −1 − 298 𝐾 × (−0.2491 𝑘𝐽 𝑚𝑜𝑙 −1 𝐾 −1 )
+             = −𝟐𝟏𝟔𝟐. 𝟗 𝒌𝑱 𝒎𝒐𝒍−𝟏
+
+ 2 points for ° , 2 points for 𝜟𝑯°, 2 points for 𝜟𝑮°(𝟐𝟗𝟖 𝑲) , in total 6 points.
+ For ΔS° and ΔH°, if student gives incorrect answer due to miscalculation, 1 point will be deducted.
+ ********************************************************************************
+                        Students may calculate ΔS° after finding ΔH° by using;
+                                                     ∆𝑟 𝐻° ∆𝑟 𝑆°
+                                          𝑙𝑛𝐾 = −         +
+                                                      𝑅𝑇    𝑅
+ If student gives incorrect answer due to miscalculation, 1 point will be deducted.
+ If student gives incorrect answer due incorrect ΔH° obtained by in this part, zero point will be
+ deducted. If there are miscalculations, 1 point will be deducted.
+ ********************************************************************************
+ For ΔG°, if student gives incorrect answer due to miscalculation, 1 point will be deducted.
+ For ΔG°, if student gives incorrect answer due to incorrect ΔS° obtained in this part, zero point will
+ be deducted. If there are miscalculations, 1 point will be deducted.
+ For ΔG°, if student gives incorrect answer due to incorrect ΔH° obtained in this part, zero point will
+ be deducted. If there are miscalculations, 1 point will be deducted.
+ For ΔG°, if student gives incorrect answer due to incorrect ΔS° and ΔH° obtained in this part, zero
+ point will be deducted. If there are miscalculations, 1 point will be deducted.
+
+ If student uses any incorrect value for 𝛥𝐺° and/or Kp obtained from 6.9 and 6.10 or given in this
+ question, no points will be deducted. If there are miscalculations, If there are miscalculations,
+ 1 point will be deducted.
+
+                            Students who solved this problem by using;
+
+                                                                                                       61

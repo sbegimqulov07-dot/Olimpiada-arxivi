@@ -1,0 +1,44 @@
+                                        Preparatory Problems IChO 2012
+Problem 23. Persistent Carbenes
+
+
+Compounds of the formally divalent carbon atom having two unshared electrons, either paired or
+unpaired, are known as carbenes. Free or metal–coordinated carbenes are often considered as
+unstable and short-lived intermediates in a number of organic reactions.
+           In the 1950s Ronald Breslow proposed that stable carbenes exist as intermediates in
+reactions involving vitamin B1, which occur in human body. The first persistent (stable) carbenes
+were isolated in 1990s, and some representatives are shown below. Some stable carbenes now
+find applications in chemistry, as organocatalysts and ligands, as well as in coordination
+chemistry of metals, and they are available commercially.
+
+
+
+
+a) Draw Lewis structures for the simplest carbene, CH2, the one in which all the electrons are
+   paired (singlet carbene), and the one where there are two electrons of the same spin (triplet
+   carbene).
+b) Draw resonance structures for I–IV that would help you to account for their persistence.
+c) Which other factors may be responsible for the persistence of these species?
+d) The triplet carbene CH2 is noticeably more stable than the singlet carbene. In contrast, all the
+   compounds I–IV above are formally derived from the singlet carbene CH2; their triplet
+   analogs are much less stable and have not been isolated. Why?
+e) Fill in the structures of the missing compounds A–D in the scheme leading to a persistent
+   carbene D:
+                 CH3                                               PhNH3Cl
+                           BrC2H4OH             I2/PPh3            HC(OEt)3            KOC(CH3)3
+    H 3C            NH2                  A                   B                   C                    D
+                                                  H                HCOOH
+                                                  N
+                CH3
+                                                  N
+
+
+
+
+f) A reaction very typical in carbene chemistry is carbene dimerization which may be reversible.
+   Write a reaction scheme for dimerization of I.
+
+
+
+
+                                                  39

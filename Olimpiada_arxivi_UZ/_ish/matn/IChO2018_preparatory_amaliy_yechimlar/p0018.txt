@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P8. Transformation of a drug to a sweetener
+P8.1 Structures:
+              O
+                                                                           O
+         HN       CH3                  NH3 Cl
+                                                                      HN       NH2
+
+
+
+
+          OEt                          OEt
+                                                                       OEt
+      A:Phenacetin                      B                             C: Dulcin
+
+
+P8.2 n(P) = m(P) / M(P) = 1.00 g / 151.17 g mol−1 = 6.615 x 10−3 mol
+     n(C) = n(P)
+     m(theor. C) = n(C) x M(C) = 6.615 x 10−3 mol x 180.21 g mol−1 = 1.19 g
+
+
+P8.3 Exp. yield(C) = m(actual yield C) / m(theor. C); expressed in %, rounded to integers
+     The yield of the isolated phenacetin (A) is 85–90% (not marked). A typical yield of the
+     isolated dulcin (C) after thorough drying is 0.50 g (42% yield from paracetamol). If
+     recrystallization from organic solvents is required, the yield drops to ca 0.20 g (17% yield
+     from paracetamol), but essentially pure white crystalline material is obtained.
+
+
+P8.4 M.p.(C) = 173.0–174.0 °C; impurities lower the m.p. dramatically.
+
+
+P8.5 Rf(P) = 0.37
+     Rf(A) = 0.46
+     Rf(C) = 0.19
+
+
+P8.6 a) NaOH deprotonates the OH group of paracetamol to give a coloured phenolate.
+     d) The deprotonated, anionic substrate is much more reactive than the neutral paracetamol.
+     g) Acetamide functional group is stable towards a base (NaOH in 95% EtOH).
+     h) Aryl ethyl ether functional group is stable towards an aqueous acid (aq. HCl).
+     i) Product B is a salt (it contains a cation and an anion).
+
+
+P8.7 d) Isocyanic acid, H–N=C=O
+
+
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                     www.50icho.eu       17

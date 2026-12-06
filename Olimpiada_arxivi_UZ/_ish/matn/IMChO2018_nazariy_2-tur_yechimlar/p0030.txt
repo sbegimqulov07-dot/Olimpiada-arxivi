@@ -1,0 +1,64 @@
+52nd International Mendeleev Olympiad, 2018                                                                               Minsk
+2nd theoretical tour                                                                                                   Solutions
+Problem 2 (authors Rozantsev G.M., Shvartsman V.E.)
+                                             mA X
+1.    For XmHm+4                 wX =                  = 0.783                       AX = 3.61 + 14.4/m (1 point). At m = 2
+                                          mA X + m + 4
+AX = 10.8 (g/mol)                    Х – В, hydride B2H6 (0.5 points). The second hydride was obtained by
+                                                      2 × 0.138      0.0315 × n
+pyrolysis nB2H6 ® 2BnHn+4 and                                   =                               n = 5 (1 point). Hydride B5H9
+                                                        27.6      0.25(11.8n + 4)
+(0.5 points), anion B5H8- (0.5 points, 3.5 points in total).
+                                                                                s*
+
+          H       H   H                               2p                    sн
+              B     B                                                                  1s
+2.        H       H   H               (1 point)                             s                (1 point).
+3.    If n = 5, then skeleton is a square pyramid, where 5 + 2 = 7 = 4 + t + y bonds, 4 В are in the
+base, hence are four bonds ВНВ and s = 4 (0.5 points). Then t + y = 3 and t = 1 (0.5 points), y = 2
+(0.5 points) since y > t. There are 2∙7 = 14 electrons involved in the skeleton formation from 3∙5 + 9
+= 24, i.e. 10 electrons form 5 non-skeleton bonds ВН (а). With B5H8- formation, the more mobile H
+leaves the bridge bond ВНВ (b) (0.5 points). (This structures are represented in the monographs in
+the form of polyhedrons or without regard to valence possibilities of boron, or with considering the
+occurrence of one five-center bond ВВВВВ, and structure formulae will be с,d).
+              H                                                                             For nido-borane B5H9 there is five-
+                                                               H
+                                                                                     center bond, all the bonds В – В with
+              B
+                                                               B            H
+                                                                                     vertex have to be longer than bonds in
+H     B              B           H                H        B          B              the base, where are also three-center
+              H                                                H            H
+  H                          H                                                       ВНВ. However, in the structure B5H9
+ H    B             B            H                H        B          B
+                                                                                     bond lengths of В – В (vertex – base) =
+              H              a                        b        H            H
+                                                                                     0.168 nm, and В – В (base – base) =
+              H                                                H                     0.178 nm, which counts in favor of one
+                                                                                     three-center (ВВВ) and two two-center
+              B                                                B
+H     B             B            H                H        B          B          H   (ВВ) bonds in skeleton. (For a and b
+              H                                                H            H
+ H                           H
+                                                                                     structures – 1 point; c and d only – 0.5
+H  B                B            H                H        B         B           H
+              H                                                H
+                                                                                     points, 3 points in total).
+                             c                         d
+
+                         o                                                                                o
+4.    5B2H6 ¾225
+             ¾¾      ¾¾® 2B5H9 + 6H2 (0.5 points)
+                 С, 0.2 atm
+                                                                                     B5H9 + КН ¾-60
+                                                                                                ¾¾     ¾® K[B5H8] + H2
+                                                                                                    С/THF
+
+
+(0.5 points). ΔН0 = 5(2∙441 + 4∙381) – 6∙436 – 2(380 + 2∙332 + 4∙441 + 5∙381) = –12 (kJ/mol)
+(0.5 points, 1.5 points in total).
+
+
+
+
+                                                                   - 30 -

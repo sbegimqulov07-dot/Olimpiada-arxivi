@@ -1,0 +1,48 @@
+                                                              Preparatory Problems, Theoretical
+
+Rate constant from the slope is 2.2 10-5 s-1.
+
+
+
+b) When the same decomposition reaction is carried out at 385 K, the total pressure is
+   found to be 1.55 atm after 1 h. Calculate the activation energy for the decomposition
+   reaction.
+
+ At 385 K, Ptotal = 1.55 atm 1.55       1.0 +           0.55
+ PSO2Cl2 = 0.45 atm
+
+ n(       )
+
+                 s-1
+
+ Using Arrhenius Eqn. n (           )           (         )
+
+ Ea = 276 kJ
+
+
+c) There will be a negligible amount of SO2Cl2(g) in the reaction vessel after a long period of
+   time. Therefore, the content of the vessel might be considered to be a mixture of SO 2 and
+   Cl2 gases. SO2(g) is separated from Cl2(g) as H2SO4 and Cl2(g) is used to construct a
+   Cl2/Cl- electrode. This electrode is combined with a Cu 2+/Cu electrode to make a Galvanic
+   cell. Which electrode is the cathode? E(Cu2+/Cu) = +0.36 V and E(Pt/Cl2, Cl-) = +1.36 V.
+
+
+ Cu2+/Cu electrode  anode
+ Pt/Cl2, Cl- electrode  cathode
+   e
+
+
+
+
+d) Calculate the G for the cell reaction given in (c).
+
+       =-2  96485 1.00 = -1.93102 kJ
+
+
+e) A possible way for separating SO 2 and Cl2 from each other is to pass the mixture over
+   solid CaO which will convert all SO2 to CaSO3, a strong electrolyte. Calculate the pH of a
+   0.020 M CaSO3 solution. For H2SO3 Ka1 = 1.7×10-2 and Ka2 = 6.4×10-8.
+
+
+
+                                                    35

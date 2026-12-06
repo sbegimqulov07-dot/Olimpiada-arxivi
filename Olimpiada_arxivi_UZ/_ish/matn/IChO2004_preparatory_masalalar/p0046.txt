@@ -1,0 +1,30 @@
+34.4 a) Show that the relation between pressure p, volume of adsorbed gas Vads and
+     maximum adsorbable volume V* can be expressed as
+                               p     1    p
+                                  =     +         (K= constant)
+                             Vads KV * V *
+
+
+Concerning the adsorption of N2 to 1 g silica material at 77 K, the following volumes as
+functions of pressure are adsorbed. The volumes have been normalized to standard
+pressure. The area of one adsorbed N2 molecule is A(N2) = 0.16 nm2.
+
+
+                    p         1.30         2.60      4.00      5.30     6.60       8.00
+     surfactant              ·105Pa          5
+                                         ·10 Pa    ·105Pa     ·105Pa   ·105Pa     ·105Pa
+       C12H25N(CH3)3Cl         4.6          8.2      11.9      14.5     16.7       19.0
+       C14H29N(CH3)3Cl         6.0         11.5      16.0      19.0     23.1       25.5
+       C16H33N(CH3)3Cl         7.8         14.0      19.0      24.0     28.0       31.3
+       C18H37N(CH3)3Cl         8.1         14.7      20.8      25.5     29.0       34.0
+                                      (volumes Vads in cm3)
+34.4 b) Calculate the specific surfaces Asp (m2g-1) of the materials.
+
+Imagine you don’t have an x-ray machine to measure the pore distances in 34.2.
+34.4 c)Calculate the pore radii from mass loss (in 34.2) and the specific surfaces Asp
+     determined in b) without using the pore distance d.
+
+
+
+
+44

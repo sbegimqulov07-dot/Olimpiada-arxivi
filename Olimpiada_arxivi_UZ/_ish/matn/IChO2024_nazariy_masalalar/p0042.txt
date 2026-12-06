@@ -1,0 +1,43 @@
+                                                                             Q7-1
+Theory
+
+
+
+                                                                                        English (Official)
+
+Problem 7 SABIC
+
+The Saudi Basic Industries Corporation (SABIC) was established in the mid-1970s as part of Saudi Arabia's
+plan to diversify its economy. Today, SABIC is a global chemical giant, producing 69 million tons of
+products annually.
+
+
+Part A
+
+
+SABIC's own unique ethene oligomerization technology (oligomers are polymers with few monomer
+units) produces linear alpha olefins (1-alkenes), which are used in numerous industrial applications.
+
+
+Linear alpha olefins are produced by catalytic oligomerization of ethene, resulting in a range of chain
+lengths with a distribution. Different catalysts can yield various distributions of products.
+
+
+In the geometric or Schulz–Flory distribution, each oligomer fraction is related to the previous fraction
+by the equation, 𝘛𝘯+𝟣 = 𝛼𝘛𝘯 , where 𝘛𝘯 represents the molar amount of the oligomer with 𝘯 ethene units,
+and 𝛼 is a constant called the probability of chain propagation. Ethene, the monomer is not a member
+of the series (𝘯 ≥ 𝟤).
+
+
+One catalytic oligomerization process can be described by a relatively simple mechanism:
+
+
+
+
+Although this mechanism is not a classical chain reaction because the final product is not produced within
+the cycle, the usual kinetic treatment of chain reactions can be applied to it. The three processes shown
+(1–3) are all chain propagation steps. R is lengthened by each cycle.
+
+
+All three reactions are first order with respect to the chain carriers. For ethene, use an unknown order
+𝜌, to be determined later.

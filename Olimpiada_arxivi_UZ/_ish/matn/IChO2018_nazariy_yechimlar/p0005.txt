@@ -1,0 +1,54 @@
+                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+ Van ’t Hoff equation:                        d lnK Δr Hm                        K2     Δr Hm 1  1
+                                                   =                  ⇒      ln ( ) = –      (  – )
+                                               dT    RT2                         K1       R T2 T1
+                                                                     [A– ]
+ Henderson–Hasselbalch equation:              pH = pKa + log
+                                                                     [HA]
+                                                            RT
+ Nernst–Peterson equation:                    E = Eo –         lnQ
+                                                            zF
+
+
+                                                     hc
+ Energy of a photon:                          E=
+                                                      λ
+                                                            E⁄J
+ Relation between E in eV and in J:           E⁄eV =
+                                                           qe ⁄C
+                                                          I0
+ Lambert–Beer law:                            A = log        = εlc
+                                                           I
+
+                                                     ν   1   k
+ Wavenumber:                                  ν̃ =     =   √
+                                                     c 2πc μ
+
+                                                     mA mX
+ Reduced mass µ for a molecule AX:            μ=
+                                                     mA + mX
+                                                          1
+ Energy of harmonic oscillator:               En = hν (n + )
+                                                          2
+
+
+                                                           E
+ Arrhenius equation:                                      − a
+                                              k = A e RT
+
+ Rate laws in integrated form:
+ Zero order:                                  [A] = [A]0 – kt
+
+ First order:                                 ln[A] = ln[A]0 – kt
+                                               1   1
+ Second order:                                   =     + kt
+                                              [A] [A]0
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                  4

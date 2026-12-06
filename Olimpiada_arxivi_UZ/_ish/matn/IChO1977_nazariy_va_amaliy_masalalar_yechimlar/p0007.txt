@@ -1,0 +1,66 @@
+                           THE NINTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                   Bratislava 1977, Czechoslovakia
+
+
+
+
+PROBLEM 2 b
+      The reaction of permanganate ions with hydrogen peroxide in an acidic solution
+gives Mn(II) salt and at the same time oxygen is released:
+      2 MnO −4 + 1 H2O2 + 6 H → 2 Mn
+                                    +          2+
+                                                    + 3 O 2 + 4 H2O
+
+      2 MnO −4 + 3 H2O2 + 6 H → 2 Mn
+                                    +          2+
+                                                    + 4 O 2 + 6 H2O
+
+      2 MnO −4 + 5 H2O2 + 6 H → 2 Mn
+                                    +          2+
+                                                    + 5 O 2 + 8 H2O
+
+      2 MnO −4 + 7 H2O2 + 6 H → 2 Mn
+                                    +          2+
+                                                    + 6 O2 + 10 H2O
+
+
+Problems:
+1. The possible ratios of the reactants in the above equations express:
+     a)    all equations
+     b)    only some of the equations
+     c)    only one equation
+     d)    none
+Indicate the correct assertion by a cross in the corresponding square and explain your
+     decision.
+2. Which of the reactants is an oxidising agent and which is a reducing one?
+                                                                              3
+3. How much potassium permanganate is needed to release 112 cm of oxygen at STP
+     conditions from an excess of hydrogen peroxide in acidic solution?
+
+
+
+
+ SOLUTION
+ 1. Correct is c.
+      Explanation on the basis of electron balance:
+                  + 5 e → Mn
+           VII                 II
+      Mn
+      (O2) - 2 e → O 02
+            -II
+
+      ----------------------------
+      2 Mn + 5 (O2) → 2 Mn + 5 O 02
+             VII           -II     II
+
+
+
+      Oxidising agent: MnO −4 or Mn
+                                        VII
+2.
+                                        -II
+      Reducing agent: H2O2 or (O2)
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,       122
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

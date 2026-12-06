@@ -1,0 +1,66 @@
+                                                                                Q3-5
+IChO
+
+
+
+                                                                                            English (Official)
+
+
+
+   B.2      The absorbance of the gas at 𝜆B2 measured from direction 𝑦 was 𝐴B2 both at              6pt
+            the initial state (𝑙 = 𝑙𝑦0 ) and after the equilibrium (𝑙 = 𝑙𝑦 ). Determine the ratio
+            𝜀D /𝜀M at 𝜆B2 .
+
+
+ Solution 1:
+ The absorbance at the initial state is:
+       𝜀 𝑛
+ 𝐴B2 = D 0 𝑙𝑦0
+        𝑉0
+ The absorbance after equilibrium is:
+       𝜀 𝑛 + 𝜀 M 𝑛M
+ 𝐴B2 = D D          𝑙𝑦
+             𝑉
+ Using the fact that:
+          𝑉
+ 𝑙𝑦 = 𝑙𝑦0
+          𝑉0
+ The absorbance after equilibrium is expressed as follows:
+         𝜀 𝑛 + 𝜀 M 𝑛M      𝜀 𝑛 + 𝜀 M 𝑛M
+ 𝐴B2 = D D            𝑙𝑦 = D D           𝑙𝑦0
+              𝑉                  𝑉0
+ From these equations, the following relationship is obtained:
+         𝜀 𝑛       𝜀 𝑛 + 𝜀 M 𝑛M
+ 𝐴B2 = D 0 𝑙𝑦0 = D D              𝑙𝑦0
+          𝑉0             𝑉0
+ Using the fact that:
+ 𝑛M = 2(𝑛0 − 𝑛D ) (*4)
+ The following relationship is obtained:
+ 𝜀D 𝑛0 = 𝜀D 𝑛D + 2𝜀M (𝑛0 − 𝑛D ) = 2𝜀M 𝑛0 + (𝜀D − 2𝜀M )𝑛D
+ → (𝜀D − 2𝜀M )𝑛0 = (𝜀D − 2𝜀M )𝑛D
+ As 𝑛0 > 𝑛D after the equilibrium, 𝜀D = 2𝜀M holds at 𝜆B2 .
+
+ Solution 2:
+ Using the fact that 𝑉0 = 𝑙𝑦0 𝑆, the absorbance at the initial state is expressed as:
+        𝜀 𝑛           𝑛
+ 𝐴B2 = D 0 𝑙𝑦0 = 𝜀D 0
+         𝑉0           𝑆
+ Using the fact that 𝑉 = 𝑙𝑦 𝑆, the absorbance after equilibrium is expressed as:
+        𝜀 𝑛 + 𝜀 M 𝑛M       𝜀 𝑛 + 𝜀 M 𝑛M
+ 𝐴B2 = D D            𝑙𝑦 = D D
+              𝑉                   𝑆
+ From these equations, the following relationship is obtained:
+           𝑛     𝜀 𝑛 + 𝜀M 𝑛M
+ 𝐴B2 = 𝜀D 0 = D D
+           𝑆           𝑆
+ Using the fact that:
+ 𝑛M = 2(𝑛0 − 𝑛D ) (*4)
+ The following relationship is obtained:
+ 𝜀D 𝑛0 = 𝜀D 𝑛D + 2𝜀M (𝑛0 − 𝑛D ) = 2𝜀M 𝑛0 + (𝜀D − 2𝜀M )𝑛D
+ → (𝜀D − 2𝜀M )𝑛0 = (𝜀D − 2𝜀M )𝑛D
+ As 𝑛0 > 𝑛D after the equilibrium, 𝜀D /𝜀M = 2 holds at 𝜆B2 .
+
+ 6 points in total:
+ 3 points for showing the relationship that 𝑛M is twice of 𝑛0 − 𝑛D as in eq.*4.
+ Full marks when the correct relationship between 𝜀D and 𝜀M is shown even without any derivation
+ written.

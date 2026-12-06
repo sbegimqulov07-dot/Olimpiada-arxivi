@@ -1,0 +1,48 @@
+                           THE SIXTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Bucuresti 1974, Romania
+
+
+
+
+     A ... CH3       CH     CH3
+
+                     OH
+
+     B ...    CH3    C    CH3
+
+                  O
+2.   At STP conditions the gaseous mixture can only contain CO2 and N2. Carbon dioxide
+     is absorbed in a barium hydroxide solution and therefore:
+             V(CO2) = 5.432 dm × 0.1546 = 0.84 dm
+                                      3                      3
+     (a)
+             V(N2) = 5.432 dm − 0.84 dm = 4.592 dm
+                                  3           3                  3
+      (b)
+
+
+      (c)    CH3-CHOH-CH3 + 9/2 (O2 + 4 N2) = 3 CO2 + 4 H2O + 18 N2
+
+
+      (d)    CH3-CO-CH3 + 4 (O2 + 4 N2) = 3 CO2 + 3 H2O + 16 N2
+
+
+     Let us mark the amounts of substances as:
+     n(CH3-CHOH-CH3) = x
+     n(CH3-CO-CH3) = y
+     From equations (a), (c) and (d):
+     (e)     (3x × 22.4) + (3y × 22.4) = 0.84
+     From equations (b), (c) and (d):
+     (f)     (18x × 22.4) + (16y × 22.4) = 4.592
+     In solving equations (e) and (f) we get:
+     x = 0.0025 mol y = 0.01 mol
+      x   1
+        =
+      y   4
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,        74
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

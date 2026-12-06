@@ -1,0 +1,53 @@
+                              Constants and useful formulas
+
+                                                -1         -1
+Gas constant                   R = 8.314 J K mol
+                                                     -1
+Faraday constant               F = 96485 C mol
+                                                                5
+Use as standard pressure:              p = 1.013∙10 Pa
+Use as standard temperature:           T = 25°C = 298.15 K
+                                                23         -1
+Avogadro’s number              NA = 6.022∙10         mol
+                                               -34
+Planck constant                h = 6.626∙10          Js
+                                           8         -1
+Speed of light                 c = 3.00∙10 m s
+
+
+G = H - TS                  G = - nFE
+  0                                    0                                       product of c( products )
+G = - RT∙lnK                  G = G + RT∙lnQ                     with Q =
+                                                                               product of c(reactands )
+              0
+H(T1) = H + (T1 - 298.15 K)∙Cp                (Cp = constant)
+
+
+                                                          Ea
+                                                     
+Arrhenius equation                     k = A ∙ e RT
+
+Ideal gas law                          pV = nRT
+
+                                                          RT     c
+Nernst equation                        E = E0 +               ln ox
+                                                          nF     c red
+
+                                                     P0
+Beer- Lambert Law                      A = log          = ∙c∙d
+                                                     P
+
+
+                   2
+V(cylinder) = r h
+                    2
+A(sphere) = 4r
+                  4 3
+V(sphere) =         r
+                  3
+
+
+                                                                    -2                        -2
+1J=1Nm                                 1 N = 1 kg m s                             1 Pa = 1 N m
+                         -1
+1W=1AV=1Js                             1C=1As

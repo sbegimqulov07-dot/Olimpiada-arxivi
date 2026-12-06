@@ -1,0 +1,44 @@
+                                                                                                49
+With provision of the inequality given in the problem text, the variant of 2 nitrogen atoms in A
+corresponds to 1 or 2 nitrogen atoms in B, and 75 or 63 g/mole left for the 5th element in the
+latter compound, respectively. No reasonable variants are in agreement with the above values.
+Therefore, we seem to have come up against a brick wall.
+
+2.   Difference by 1 g/mole in the molecular weights of the 5th element in A and B is left as the
+only reason. This can be true in case of isotopes (note that native isotope ratios are mentioned
+only for four elements!). If so, isotopes should be stable (stability of all initial compounds) and
+most likely of one and the same element (A, B, and C are precursors of the same compound X).
+With account of the equal number of nitrogen atoms in A and B, the following set of isotope
+combinations is available: 20-21, 34-35, 48-49, 62-63, 76-77. Furthermore, the difference of 1
+g/mole unambiguously suggests only one atom of the 5th element in each of A and B.
+
+Two sets of stable isotopes (48Ti-49Ti and 76Se-77Se) formally fit well. Since there are no native
+titanium-containing amino acids, the elemental composition of A and B is finally found as: C, H,
+N, O, and Se.
+
+3.   As determined above, the molecular formula of B is C4H9SeNO2. Four structures can be
+proposed for this α-amino acid. The rightmost structure contains two chiral atoms, thus being
+invalid, whereas the leftmost one is unstable. So, two central structures are left as the correct
+answer.
+
+             Se   COOH                COOH       HSe          COOH             
+                              Se                                                    COOH
+                                                                         HSe
+                NH2                 NH2                     NH2
+                                                                                   NH2
+
+4.    Both R- and S-amino acids are found in nature. Since it is not mentioned in the problem
+text which exactly of A and B is found in proteins, it is impossible to unambiguously assign
+configurations of α-carbon atoms without additional information.
+
+5.    Gases A1, B1, and С1 have molecular weights of 106, 107 and 112 g/mole, respectively. It
+is seen that the difference in the molecular weights of A and B (1 g/mole) is retained for their
+metabolites. Thus, A1 and B1 are likely to be isotopologues. Besides selenium, A1 and B1
+contain elements with a total residual molecular weight of 106 – 76 = 30 g/mole. Since gaseous
+metabolites contain hydrogen, there are two possible variants of their molecular formula: C2H6Se
+or CH2SeO. With provision of identity of hydrogen atoms in A1, the following structures are
+possible:
+                                   H3C      CH   или
+                                                 or    H2C Se
+                                          Se 3
+                                                            O

@@ -1,0 +1,49 @@
+31.5 Based on geometrical considerations, determine conditions for the packing
+     parameter so that the amphiphile can form:
+               a) spherical aggregates
+               b) cylindrical aggregates (disregard end caps)
+               c) flat aggregates (bilayers)
+
+
+
+for sodium dodecyl sulfate (SDS):
+v = 0.35 nm3, a = 0.57 nm2 and the (maximum ”liquid”) length l = 1.67 nm
+31.6 a) Which shape do SDS micelles in aqueous solution have? Calculate.
+     (Hint: Are the ideal values calculated in 31.5 lower or upper values?)
+     b) What do you think will form after the addition of base?
+
+
+
+
+Problem 32: Self-assembly of Amphiphilic Block Copolymers
+
+
+Block copolymers are polymers consisting of two chemically different polymeric blocks that
+are covalently attached one to the other. Amphiphilic block copolymers consist of a
+hydrophilic and a hydrophobic block. Such molecules behave in analogy to low-molecular
+mass surfactants, but they can form larger aggregates in a size range from 5 nm to several
+µm, so that they allow further applications.
+Block copolymers can vary in the relative lengths of their blocks. In the illustration below, the
+hydrophobic parts are black and the hydrophilic parts are grey. Note that the polymers are
+flexible chains.
+
+
+
+
+32.1 Which of these block copolymers do you expect to form spherical micelles,
+     vesicles (bilayers), or which of them will show phase separations when given
+     into a) water and b) toluene?
+
+
+
+Two block copolymers consisting of poly(vinylpyridine) (PVP) and polystyrene (PS), PVP23-b-
+PS122 (A) and PVP45-b-PS122 (B), form ”inverse” spherical micelles in toluene (PVP inside, PS
+outside). Aggregation numbers are determined via membrane osmometry. The solutions
+contain only micelles while monomers have been removed (which is possible for block
+copolymers). Here, we regard the solutions as ideal so that the van´t Hoff equation is valid:
+                                           ΠV = nRT.
+Π is the osmotic pressure.
+
+
+
+40

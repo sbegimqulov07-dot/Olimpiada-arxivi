@@ -1,0 +1,43 @@
+(it is apparent from the values of Pauling’s electronegativity χP for these three atoms χP(H)
+= 2.20, χP(P) = 2.19 and χP(O) = 3.44). This fact stipulates partial negative charge δ– at
+oxygen atoms and almost δ = 0 in the case of hydrogen atoms. Thus, the P-O bonds en-
+dure higher repulsion from each other than from P-H bonds, and to a first approximation
+we can ignore the P-H bonds in our consideration. Then the following strong repulsive
+bonds for the above acids should be taken into account: one P=O and one P-OH for
+H3PO2, one P=O and two P-OH for H3PO3, and one P=O and three P-OH for H3PO4.
+
+
+2. Three tetrahedra linked through the common vertices; protons are attached to one oxy-
+gen atoms in each tetrahedron so that CN(O)OH = 2.
+                                             H
+                                             O
+
+
+
+
+                                    HO              OH
+
+
+In a species with two phosphorus atoms two tetrahedra should share an edge which con-
+tradicts the initial assumption that each two adjacent tetrahedra have one shared oxygen
+atom. Thus, minimal amount of P-atoms is equal to three. It corresponds to cyclo-
+trimetaphosphoric acid.
+
+
+3. a)
+                          m                 Qm(P)
+                          1       (–2/1)·3 + (–2/2)·1 + 5 = –2
+                          2       (–2/1)·2 + (–2/2)·2 + 5 = –1
+                          3       (–2/1)·1 + (–2/2)·3 + 5 = 0
+                          4       (–2/1)·0 + (–2/2)·4 + 5 = +1
+
+
+b) 1), 2)
+             m                 Qm(Si)                            Qm(S)
+             1      (–2/1)·3 + (–2/2)·1 + 4 = –3    (–2/1)·3 + (–2/2)·1 + 6 = –1
+             2      (–2/1)·2 + (–2/2)·2 + 4 = –2     (–2/1)·2 + (–2/2)·2 + 6 = 0
+             3      (–2/1)·1 + (–2/2)·3 + 4 = –1    (–2/1)·1 + (–2/2)·3 + 6 = +1
+             4       (–2/1)·0 + (–2/2)·4 + 4 = 0    (–2/1)·0 + (–2/2)·4 + 6 = +2
+
+
+                                            121

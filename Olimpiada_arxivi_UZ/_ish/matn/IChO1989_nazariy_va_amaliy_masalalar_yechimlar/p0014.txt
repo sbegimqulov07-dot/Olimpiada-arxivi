@@ -1,0 +1,72 @@
+                                                ST
+                                     THE 21          INTERNATIONAL CHEMISTRY OLYMPIAD, 1989
+
+
+
+4.6 Calculate the solubility for Mg(NH4)PO4 at pH equal to 10 under idealized conditions
+        (activity coefficients can be neglected).
+_______________
+
+
+SOLUTION
+           P + 5 Cl2 → 2 PCl5
+         32                            32
+4.1 2
+
+
+        PCl5 + 2 OH → POCl3 + 2 Cl + H2O
+                         –                                   –
+4.2
+        POCl3 + 6 OH → PO3-4 + 3 Cl + 3 H2O
+                             –                               –
+
+
+
+
+        PCl5 + 8 OH → PO3-4 + 5 Cl + 4 H2O
+                         –                               –
+
+
+
+
+        Cl3PNPOCl2 + 11 OH → 2 PO3-4 + NH3 + 5 Cl + 4 H2O
+                                            –                                –
+
+
+
+
+4.3 A = A0 e-λ t             t1/2: A = 0.5 A0 ⇒ λ = ln 2 / t1/2 A = 10 A0
+                                                                                     -3
+
+
+               ln A ln A0             ln103
+         t =                     =           d = 142.5 d
+                   λ                    ln 2
+                                       14.3
+
+
+4.4
+
+              O                      Cl                                     O             Cl
+
+
+   Cl          P       N             P           Cl                   Cl    P    N        P    Cl   +   32POCl
+                                                                                                              3
+
+
+                                         (-)                                              Cl
+              Cl                     O                                      Cl
+
+
+                    Cl                    Cl
+                              P
+                             (+)
+                   Cl                     Cl
+                                                                 1st mechanism
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                418
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

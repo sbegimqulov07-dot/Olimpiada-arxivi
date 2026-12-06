@@ -1,0 +1,35 @@
+                                      Preparatory Problems IChO 2012
+
+
+
+
+Consider placing a macroscopically long microtubule into a solution of free kinesin, Pfree, with
+the concentration [Pfree] and assume that there is equilibrium between tubule-bound kinesin
+(Pbound), free kinesin and binding sites (Site) available on the surface of the microtubule:
+                                      Pbound            Pfree + Site
+The occupancy of single binding sites by kinesin molecules is governed by the law of mass
+action:
+                                               [         ]
+
+
+where [Site] is the total concentration of binding sites on the microtubule, [Pbound] is the
+concentration of the kinesin molecules bound to the microtubule, and Kd is the equilibrium
+constant.
+   When the kinesin molecule is bound to a microtubule, it moves unidirectionally along its
+surface with a speed, v = 640 nm/s.
+   Imagine a geometric plane, which is oriented perpendicular to the microtubule and
+intersects the microtubule at some specific position along the tube. This plane is called a cross
+section. Estimate the rate of passage of kinesin molecules through an arbitrary cross section of
+the microtubule in units of kinesin molecules per second. This rate of passage of kinesin
+molecules is related to the rate at which the microtubule–derived nanomotor moves in one or
+another direction. Use the following information:
+       There are n = 16 kinesin binding sites per each l = 5 nm length of the microtubule.
+       Kinesin molecules move independently of each other.
+       Assume that kinesin molecules bound on the microtubule sites and free kinesin
+          molecules in solution are in a dynamic equilibrium.
+       Use the following parameters: Kd = 0.5∙10–6, [PFree] = 100 nM, and [Site] = 10 μM.
+
+
+
+
+                                                   26

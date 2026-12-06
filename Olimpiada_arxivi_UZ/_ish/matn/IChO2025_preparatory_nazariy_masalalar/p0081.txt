@@ -1,0 +1,61 @@
+                                                  17. Photocatalysis
+
+
+
+  Photocatalysis       is   a   way     to   utilise   solar   energy     and    carry   out   various    useful     but
+
+  energetically unfavourable redox reactions, such as water splitting (                        Δr 298
+                                                                                                  G°       =
+
+
+                            2
+  +237 kJ / mol of H O), carbon dioxide methanation (                      Δr 298
+                                                                                G°       = +818 kJ / mol of CO        2),
+  and others.
+
+
+
+  Common photocatalysts belong to one of the three classes of materials: transition-
+
+  metal complexes, organic dyes, and semiconductors. Let's consider the latter class.
+
+  When a semiconductor absorbs a photon with energy equal to or greater than the
+
+  material's   band         gap,   an    electron      is   excited   from   the     valence    band     (VB)   to   the
+
+                                                      +
+  conduction band (CB), generating an electron hole, h , in the valence band. The excited
+
+  electron can reduce           а compound, while the positive hole can take up an electron from
+  a compound and produce oxidised products. The overall process is a redox reaction at
+
+  the surface of the semiconductor irradiated with light.
+
+
+
+
+  Not every semiconductor is suitable for a particular redox process. Both half-reactions
+
+  –   reduction   by    an      electron     and    oxidation    by   a   hole    must    be   thermodynamically
+
+  favourable, that is, the redox potential of a hole must be positive enough, while that of
+
+  an electron – negative enough.
+
+
+
+  Consider     two      photochemical              reactions:     water      splitting    and    carbon         dioxide
+
+  methanation by water. In both reactions consider an acidic medium.
+
+
+
+  (a) Write down the half-reactions occurring at the photocathode and photoanode, and
+
+  the overall reactions.
+
+
+
+
+57th IChO 2025, UAE                                                                                      Page 81 of 119
+Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

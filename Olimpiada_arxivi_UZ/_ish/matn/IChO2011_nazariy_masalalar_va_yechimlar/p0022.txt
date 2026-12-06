@@ -1,0 +1,43 @@
+Name:                                                                Code:
+                 25 °C
+tr ans-N2F2              cis-N2F2
+
+
+The standard enthalpies of formation of trans- and cis-N2F2 are 67.31 and 62.03 kJ/mol,
+respectively, and their standard entropies at 25 C are 262.10 and 266.50 J·K-1·mol-1, respectively.
+
+c.   Find the ratio of the number of cis-N2F2 molecules over that of the trans-N2F2 molecules in an
+     equilibrium mixture at 25 C.
+
+The desired ratio is the value of the equilibrium constant, K, of the transcis reaction shown
+above.
+
+K=
+
+
+G = -RT ln K
+
+G = H - TS
+
+H = 62.03 – 67.31 = -5.28 kJ·mol-1
+
+S = 266.50 – 262.10 = 4.40 J·K-1·mol-1
+
+G = -5.28×103 – (298)(4.40) = -6.59×103 J·mol-1
+                               3
+K = e-G/RT = e-(-6.59×10 )/(8.314×298) = 14.3
+
+
+
+
+         = 14.3 at 25 C.                                                        (6 pt)
+
+
+
+
+d.   Write the Lewis structures showing the geometry of the N2F+ ion and of the trans- and cis-
+     isomers of N2F2. Include all lone pairs and formal charges. Suggest an appropriate
+     hybridization for each nitrogen atom in N2F2 and N2F+.
+
+
+43rd IChO Theoretical Problems, Official English Version                                         19

@@ -1,0 +1,38 @@
+Problem 29. Hydrogen-bonded capsules
+
+1.
+       OMe
+
+           OMe
+
+2.   (b)
+
+3.   (c)
+     The graph shows that two equivalents of DBU (0.5 mmol) lead to the complete dimerization of D.
+     Accordingly, every molecule contains two deprotonated sites and each dimeric capsule of D
+     should contain four deprotonated sites.
+     In the original report, this graph was obtained in the presence of pyrazine; this divergence can be
+     ignored here.
+
+4.
+     1300       [𝑝𝑦𝑟𝑎𝑧𝑖𝑛𝑒@ℎ𝑜𝑠𝑡][𝑓𝑟𝑒𝑒 𝑑𝑖𝑜𝑥𝑎𝑛𝑒]          75 [𝑝𝑦𝑟𝑎𝑧𝑖𝑛𝑒@ℎ𝑜𝑠𝑡] 75 [𝑎]
+            =                                      =                      =
+      77      [𝑑𝑖𝑜𝑥𝑎𝑛𝑒@ℎ𝑜𝑠𝑡][𝑓𝑟𝑒𝑒 𝑝𝑦𝑟𝑎𝑧𝑖𝑛𝑒]            25 [𝑓𝑟𝑒𝑒 𝑝𝑦𝑟𝑎𝑧𝑖𝑛𝑒]   25 [1 − 𝑎]
+     a = 0.85
+     Thus, 85% of pyrazine is encapsulated by D.
+
+5.   (a): (1)
+     The OH groups are acetylated, which leads to the retro-dimerization of the capsule and hence the
+     release of benzene.
+     (b): (3)
+     Upon dilution with chloroform, chloroform is gradually encapsulated under concomitant release
+     of benzene.
+
+6.   The reaction B→C affords a methylene-bridged capsule. Due to this covalent bridging, reversible
+     association and dissociation is not possible anymore, and the guest molecule can no longer be
+     released.
+
+
+
+
+                                                   52

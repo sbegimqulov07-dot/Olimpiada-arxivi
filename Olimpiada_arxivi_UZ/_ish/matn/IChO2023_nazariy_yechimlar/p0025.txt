@@ -1,0 +1,37 @@
+                                                                                S3-6
+Theory - SOLUTIONS
+
+
+                                                                                        English (Official)
+
+
+addition of a hydride ion. The structure of NADPH is shown in Figure 3.
+
+
+
+
+                                   Figure 3. The structure of NADPH.
+
+
+    3.7     Draw the structure of NADP+ .                                                       1pt
+
+
+
+
+            1pt. Only the structure on the right is required.
+
+
+
+Chlorophyll has an extinction coefficient of about 𝜀 = 8 ⋅ 104 M−1 cm−1 at 680 nm.
+
+    3.8     Assuming an efficiency (photon to hydrogen H atom) of 𝜙 = 20% at a 680 nm           4pt
+            photon flux of 100 nE s−1 cm−2 (1 E = 1 mol of photons), calculate a) the num-
+            ber of photons per second and b) the concentration of chlorophyll in a 1x1x1
+            cm cell needed to get a turnover frequency of 1 nmol H2 /s.
+
+            1 nmol H2 per second corresponds to 2 nmol H atoms per second. This corre-
+            sponds to 1.2 ⋅ 1015 H atoms per second. Taking the efficiency into account, this
+            would require 6 ⋅ 1015 photons per second. 2pt
+            The Lambert-Beer law states 𝐸𝜆 = log(𝐼0 /𝐼1 ) = 𝜀 ⋅ 𝑐 ⋅ 𝑑.
+            With 𝐼0 = 6 ⋅ 1016 photons/s and 𝐼1 = 6 ⋅ 1016 − 6 ⋅ 1015 photons/s:
+            𝜀 ⋅ 𝑐 ⋅ 𝑑 = 0.045 and 𝑐 = 5.7 ⋅ 10−7 M. 2pt

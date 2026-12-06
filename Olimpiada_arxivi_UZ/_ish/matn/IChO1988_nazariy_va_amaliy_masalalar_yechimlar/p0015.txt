@@ -1,0 +1,69 @@
+                                 THE TWENTIETH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                 Espoo 1988, Finland
+
+
+
+
+SOLUTION
+
+     Ag + Cl → AgCl ↓
+          +      -
+a)
+     2 AgCl → 2 Ag + Cl2
+     3 Cl2 + 3 H2O → ClO3− + 5 Cl + 6 H
+                                                             -        +
+
+
+     Total:
+     6 AgCl + 3 H2O → 6 Ag + ClO3− + 5 Cl + 6 H
+                                                                          -   +
+                                                                                      or
+
+     3 Cl2 + 5 Ag + 3 H2O → ClO3− + 5 AgCl + 6 H
+                         +                                                        +
+
+
+
+
+b)   From 100 g AgCl 12 g decompose and 88 g remain. 12 g equals 0.0837 mol and
+     therefore, 0.04185 mol Cl2 are liberated. Out of that (12 × 107.9) / 143.3 = 9.03 g Ag
+     remain in the precipitate. 5/6 × 0.837 mol AgCl are newly formed (= 10.0 g), so that
+     the total mass of precipitate (A) yields:
+     A = 88 g + 9.03 g + 10.0 g = 107.03 g; relative error = 7.03 %
+
+          +          -       -             -
+c)   [H ] = [A ] + [L ] + [OH ]
+                     -                              -3
+     [HA] + [A ] = 0.02 mol dm pK(HA) = pH + p[A-] -p[HA] = 4
+                  -                                 -3
+     [HL] + [L ] = 0.01 mol dm pK(HL) = pH + p[L-] - p[HL] = 7
+     For problems like these, where no formal algebraic solution is found, only
+     simplifications lead to a good approximation of the desired result, e.g.
+
+                 +           -                                                             -   -   -
+     1.       [H ] = [A ] (since HA is a much stronger acid than HL then [A ] » [L ] + [OH ])
+                 + 2               +
+              [H ] + K(HA)[H ] – K(HA)0.02 = 0
+              [H ] = 1.365 × 10 mol dm
+                +                              -3                -3
+
+
+              pH = 2.865
+
+
+     2.       Linear combination of the equations
+                                       [HA]           [HL]
+              [H+] = K(HA)                −
+                                             = K (HL)        ;
+                                        [A ]           [L− ]
+                                        -
+              [HA] = 0.02 – [A ];
+                                       -
+              [HL] = 0.01 – [L ];
+                 +           -     -                     -
+              [H ] = [A ] + [L ] + [OH ]
+              yields:
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                            396
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

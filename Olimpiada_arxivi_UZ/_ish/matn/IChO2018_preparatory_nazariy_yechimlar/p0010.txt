@@ -1,0 +1,55 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 5. Ultrafast reactions
+Note: In all equilibrium constants considered below, the concentrations should be in principle
+                               𝑐
+replaced by activities 𝑎𝑖 = 𝛾𝑖 𝑐 𝑖 , where we use the standard state for the solution 𝑐0 = 1 mol dm−3 .
+                                0
+In all calculations we assume that 𝛾𝑖 = 1 and for clarity, we also ignore the unity 𝑐0 factor. We
+also skip the units of quantities in the intermediate steps of the calculations to make the solution
+easier to follow.
+5.1   The equilibrium constant of neutralization is given as
+                                  [H2 O]      55.6      55.6
+                           𝐾=     +      −
+                                           = −7    −7
+                                                      =      = 5.56 × 1015
+                                [H ][OH ] 10 × 10        𝐾w
+      The constant K is related to the free energy change of the reaction:
+                                       ∆𝐺° = −𝑅𝑇ln𝐾 = −89.8 kJ mol−1
+      Note that the Gibbs free energy change calculated in this way corresponds to the standard
+      state 𝑐0 = 1 mol dm−3 for all species, including the water solvent. The Gibbs free energy
+      change can be expressed via the enthalpy and entropy change for the reaction
+                                               ∆𝐺° = ∆𝐻° − 𝑇∆𝑆°
+      from which
+                                    ∆𝐺° − ∆𝐻°    −89.8 + 49.65
+                       ∆𝑆° = −                =−               = 134.8 J K −1 mol−1
+                                        𝑇            298
+5.2   To estimate the pH of boiling water we need to evaluate Kw at 373 K using the van ’t Hoff’s
+      formula (alternatively, we could recalculate the constant K). Note that ∆𝐻° was defined for
+      a reverse reaction, here we have to use ∆𝐻 = 49.65 × 103 J mol−1 . The temperature change
+      is given as
+                                                        ∆𝐻° 1     1
+                                   ln𝐾w,T2 = ln𝐾w,T1 −      ( − )
+                                                         𝑅 𝑇2 𝑇1
+      After substitution
+                                                     49.65 × 103 1     1
+                              ln𝐾w,T2 = ln10−14 −               (    −    )
+                                                          𝑅       373 298
+      we get
+                                            𝐾w,T2 = 56.23 × 10−14
+      which translates into proton concentration at the boiling point of water
+                       [H + ] 𝑇2 = √𝐾𝑤2 = √56.23 × 10−14 = 7.499 × 10−7 mol dm−3
+      or pH
+                                           pH = −log[H + ] 𝑇2 = 6.125
+5.3   pD is analogical to pH, i.e. pD = −log[D+ ]. The concentration of [D+ ] cations at 298 K is
+      given as
+                   [D+ ] = √𝐾𝑤 (D2 O) = √1.35 × 10−15 = 3.67 × 10−8 mol dm−3
+      and pD is given by
+                                            pD = −log[D+ ] = 7.435
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                       www.50icho.eu          9

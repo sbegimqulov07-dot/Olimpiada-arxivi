@@ -1,0 +1,45 @@
+4. For the extrapolation we will consider inert gases of the periods 3-6 because helium and
+neon differ significantly in their properties from other inert gases.
+
+
+i) Melting points:
+
+                                       Z              Tm, K
+                                      18               84
+                                      36               116
+                                      54               161
+                                      86               202
+
+The dependence of boiling point on atomic number is almost linear. Linear extrapolation
+gives Tm(118) = 263 K = –10 °C.
+
+
+ii) Boiling points:
+                                      Z               Tb, K
+                                      18               87
+                                      36              120
+                                      54              165
+                                      86              211
+
+On average, boiling points are 4 degrees higher than the corresponding melting points,
+hence we predict that Tb(118) = 267 K = –6 °C.
+
+
+iii) Covalent atomic radii:
+                                      Z               r, nm
+                                      18              0.097
+                                      36              0.110
+                                      54              0.130
+                                      86              0.145
+
+Linear extrapolation gives: r(118) = 0.171 nm.
+
+
+iv) Ionization energies:
+                                      Z              IE, eV
+                                      18              15.8
+                                      36              14.0
+                                      54              12.1
+                                      86              10.7
+
+                                               96

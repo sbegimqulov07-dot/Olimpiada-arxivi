@@ -1,0 +1,47 @@
+                                      Methylamine and/or ammonia protonated           1p
+                                                           Right coefficients:        1p
+
+ Enzymes containing the residue of α-amino acid X are found in many archaea capable of
+ methylamine utilization. It is known that X:
+   is composed of atoms of 4 elements;
+   is 18.8 % oxygen by mass;
+   possesses the single individual tRNA and is incorporated into proteins of archaea
+        during translation.
+        Amino acid L-lysine (see the structure in scheme below) was identified as the X
+ precursor in archaea. All carbon and nitrogen atoms found in X originate from two
+ starting lysine molecules. Different isotope-labeled L-lysines were introduced into a
+ model system to clarify the biosynthetic pathways of X. The results are summarized in
+ the table.
+                                              Molecular mass (rounded to integer) of the
+       Isotope composition of L-lysine           X residue [RCH(NH2)CO], bound to
+                                                            tRNA, g/mol
+Normal                                                          238
+             13                15
+All carbons С, all nitrogens N                                  253
+                       15
+ε-Amino group with N                                            239
+
+ 4. Determine the molecular formula of X.
+Calculations:
+The molecular mass of X: 238 + 17 (OH-group) = 255 g/mol.                         1p
+                              255  0.188
+The number of oxygens in X:               3
+                                16.00                                             1p
+
+Two lysines contain 12 carbons and 4 nitrogens, 16 in total.                      1p
+From comparison of lines 1 and 2 of the table: 15 of 16 carbons and nitrogens
+are found in X.                                                                   1p
+From comparison of lines 1 and 3 of the table: 1 of 2 ε-amino nitrogens is lost
+during X biosynthesis.                                                            1p
+X contains 12 carbons and 3 nitrogens.                                            1p
+The rest of the molecular mass: 255 – 1212 – 314 – 316 = 21 g/mol is due to
+hydrogen (21 atoms).
+Thus, С12H21N3O3                                                                  2p
+                                                                        Total:    8p
+
+X is biosynthesized in archaea according to the following scheme (E1–E3 – enzymes):
+
+
+
+
+                                               33

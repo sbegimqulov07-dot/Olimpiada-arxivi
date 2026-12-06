@@ -1,0 +1,35 @@
+       46th International Chemistry Olympiad                  Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+Problem 6. Radiochemistry
+
+
+   Zircon (ZrSiO4) is a mineral found abundantly in placer deposits located in the
+central coast of Vietnam. Besides being widely utilized in the ceramic industry,
+zircon is also used as a raw material for the manufacture of zircaloy which is used
+to build fuel rods that hold the uranium dioxide (UO2) fuel pellets in nuclear
+reactors. Zircon ore contains a trace amount of uranium, and it is not a viable
+source of uranium in practice. However, zircon crystals make a perfect storage
+medium to avoid the loss of uranium and lead (Pb) isotopes because of its stable
+crystal structure. This allows developing uranium-lead dating method.
+There are 3 naturally occurring decay series:
+   - The thorium series begins with 232Th and ends up with 208Pb.
+   - The uranium series (also referred to as the uranium-radium series) is headed
+   by 238U. The half-life (t1/2) of 238U is 4.47 × 109 years.
+   - The actinium series is headed by 235U with the half-life of 7.038 × 108 years.
+Four stable isotopes of Pb exist in nature: 204Pb, 206Pb, 207Pb, and 208Pb. The natural
+abundance of each isotope is shown in the following table.
+                204                 206                 207                208
+                  Pb                  Pb                   Pb                 Pb
+                 1.4                24.1                 22.1              52.4
+
+
+An analysis of a zircon mineral sample gives the following mass ratios of U and Pb
+isotopes:
+            m(238U) : m(235U) : m(206Pb) : m(204Pb) = 99.275 : 0.721 : 14.30 : 0.277
+
+
+1. Indicate the stable isotope of Pb which is not involved in the above decay series.
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                             17

@@ -1,0 +1,47 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P1. Determination of a metallic ore composition
+Provide an aqueous sample containing only Zn2+ and Cu2+ nitrates in a mass ratio of about 1:1;
+the total concentration of the metals in the solution should be about 35 g dm−3.
+
+I. Determination of the metal ion concentration by alkalimetry and photometry
+P1.1 a) Cation exchange between the sample solution and the resin:
+                              M2+ + 2 {R-H}(s) → {M(R)2}(s) + 2 H+
+     b) Indication of the titration endpoint:
+                                  HInd (red) + OH− → Ind− (yellow) + H2O
+P1.2 The column must be washed to neutral pH due to the possible presence of acidic solution
+     in the internal space of the resin. The solution with pH < 7 which remains in the gel,
+     microporous or porous resin, increases the amount of the “released” H+ ions after the
+     sample ion exchange.
+P1.3 A tetraammine complex of Cu2+ is formed after adding ammonia. Copper ammine
+     complexes are intensively blue coloured and thus are suitable for the spectrophotometric
+     determination of copper.
+P1.4 The concentrations of Cu2+ were selected to obtain the absorbance in the range <0.1; 1.0>,
+     optimal for the accuracy of the spectrophotometric experiment. Additionally, linear range of
+     Lambert–Beer law is used for the spectrophotometric determination.
+P1.5 Acid–base titration
+     Total amount of cations bound to the resin:
+     n = n(Cu2+) + n(Zn2+)
+     Total amount of released H+ ions:
+     n(H+) = 2 × n
+     Total amount of OH- ions determined by alkalimetric titration (abbreviation “at”):
+     n(OH−) = c(NaOH) × V2at = nat(H+)
+     Total amount of M2+ cations determined by the alkalimetric titration:
+     nat = nat(H+) / 2 = n(OH−) / 2 = c(NaOH) × V(NaOH) / 2
+     Total amount of determined cations bound to the resin, volume V, step I.3:
+     n = nat × Vel / V1at
+     Spectrophotometric analysis
+     Concentration of Cu2+ ions, cx:
+     cx = Ax × (cmax − cmin) / (Amax − Amin)
+     Concentration of Cu2+ ions in the original sample:
+     c(Cu2+) = cx × (Vsp / Vpip) × (Vdil / Vorig)
+     Concentration of Zn2+ ions in the original sample:
+     c(Zn2+) = n / V − c(Cu2+)
+
+
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                     www.50icho.eu        2

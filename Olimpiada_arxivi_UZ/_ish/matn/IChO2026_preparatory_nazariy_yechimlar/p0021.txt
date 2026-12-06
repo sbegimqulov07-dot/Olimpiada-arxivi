@@ -1,0 +1,47 @@
+         The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Assume 𝑇 = 3900 K. Then, 𝐾𝑝 = 2.42, 𝑥 = 0.4836, and the calculated temperature,
+𝑇f = 3392.6 K < 3900 K, indicating that the temperature should be decreased.
+Second iteration step:
+Assume 𝑇 = 3850 K. Then, the calculated temperature 𝑇f = 3533.2 K < 3850 K, indicating that
+the temperature should be decreased.
+The following table summarises the calculated values:
+
+           T                       𝑲𝒑                          x                    Tf
+
+         3900                      2.42                     0.4836                3392.6
+
+         3850                     2.6893                    0.4619                3533.2
+
+         3800                     2.9967                    0.4400                3676.1
+
+         3750                     3.3485                    0.4180                3820.6
+
+         3770                     3.202                     0.4268                3762.7
+
+         3768                     3.2163                    0.4259                3768.6
+
+                                             Tf = 3768.6 K
+
+      [ ] 3900 K     [ ] 3850 K      [ ] 3800 K         [X] 3750 K   [ ] 3700 K    [ ] 3650 K
+
+
+In reality Tf is about 2400 K. The significantly higher temperatures obtained in calculations arise
+from the assumptions that the heat capacities (𝐶𝑝 ) are independent from temperature and that the
+system consists only of H2, O2 and H2O. In practice, 𝐶𝑝 also depends on temperature, and
+additional species such as H, OH, and O are present, which affect the energy balance and reduce
+the final temperature.
+ 7.
+        H2 + 0.5O2 → H2O                K1
+        N2 + O2 → 2NO                   K2
+𝐾𝑝 values for these reactions at 3200 K :
+                                                                      3200
+                   (−241800 − 6.1(3200 − 298)) + 3200 (44.6 + 6.1 ln ( 298 )]
+   𝐾1 = exp {−                                                                           } = 14.12
+                                                  𝑅 × 3200
+
+
+
+
+                                                   21

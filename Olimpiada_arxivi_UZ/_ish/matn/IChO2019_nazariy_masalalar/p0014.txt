@@ -1,0 +1,42 @@
+                                                                                     Candidate: AAA-1
+
+
+
+
+                             Fig. 1 – Water-splitting electrochemical cell.
+
+3. Write down the balanced net electrochemical half reactions occurring at each electrode.
+
+On electrode (1):
+
+On electrode (2):
+
+
+
+4.   Using only the provided thermodynamic data (or question 2), derive the condition on the applied
+     voltage Eapplied between electrodes, compared to value Eth (to determine), for the process to be
+     thermodynamically favorable at 298 K, when all reactants and products are in their standard state.
+     Tick the right condition and give the numerical value with 3 decimal places.
+Calculation:
+
+
+
+
+ Eapplied = Eth
+ Eapplied > Eth          , where Eth ……….. V
+ Eapplied < Eth                              (give the result with 3 decimal places)
+                           If you could not calculate Eth, the value 1.200 V
+                                 can be used in the rest of the problem.
+
+Experimentally, a higher voltage is needed to observe water splitting. For a given Pt cathode, the
+minimum voltage necessary to observe water splitting, Emin, depends on the nature of the anode, as
+displayed in the table below:
+
+                                       Anode          Emin (V)
+                                        IrOx            1.6
+                                       NiOx             1.7
+                                       CoOx             1.7
+                                       Fe2O3            1.9
+
+
+51st IChO – Theoretical Exam                                                                        14

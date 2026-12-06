@@ -1,0 +1,44 @@
+     Name:                                                          Code:
+
+
+     remaining are empty. These highest occupied states determine the so-called Fermi level.
+     The Fermi level in graphene consists of multiple combinations of nx and ny quantum
+     numbers. Determine the energy of the Fermi level for the 25 nm × 25 nm square of
+     graphene relative to the lowest filled level. The lowest filled level has a non-zero energy;
+     however, it is negligible, and can be assumed to be zero. To solve this problem it might be
+     helpful to represent the (nx,ny) quantum states as points on a 2-D grid (as shown below)
+     and consider how the energy levels are filled with pairs of electrons. For the number of
+     electrons use your result from part i or use a value of 1000 (this may not be the true
+     value).
+
+
+
+
+      Two electrons fill each state, so the Fermi level has 12000 filled levels. This corresponds
+      to the number of (nx,ny) pairs that are occupied.
+
+      Since Lx=Ly and the lowest energy level’s energy is approximated as zero,
+
+                                                 h2
+                                  2
+       E  Ehighest _ occupied  nx  ny
+                                            2
+                                                
+                                                8me L2
+      1 point
+
+      This is rearranged to the equation of a circle.     ny
+
+                                   E8me L2
+                  
+         R 2  nx 2  ny 2         h2
+                                            cons tan t
+
+                                                                            nx
+      2 points
+
+
+
+                                                                                              48
+             th
+     The 44 IChO – Theoretical Examination. The official English version

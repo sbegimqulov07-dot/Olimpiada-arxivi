@@ -1,0 +1,36 @@
+        46th International Chemistry Olympiad                         Preparatory Problems
+             Hanoi, Vietnam - 2014
+
+Problem 36. Complex formation of ferric ion and salicylic acid
+
+
+1. Introduction
+
+
+   In this simple experiment we will study the complex formation of Fe3+ and
+salicylic acid in the aqueous solution. The empirical formula of the complex will
+be determined and also its stability constant can be estimated.
+Several stable complexes between ferric ion and salicylic acid H2Sal have been
+known. Their structures and compositions are much dependent on pH. In acidic
+solution, a violet complex is formed. At neutral pH, a different dark-red complex
+forms, and in basic solution the complex that forms is orange. This experiment will
+be carried out at pH of about 2. Under this condition, the hydrolysis of ferric ion is
+largely suppressed. To simplify the calculations, we will not consider to the
+dissociation of H2Sal during the complex formation. Thus, regardless of the
+structure of the complex, we can present the complex formation equilibrium as:
+                           Fe3+ + n H2Sal                     Fe3+(H2Sal)n
+Thus, the stability constant Kf is defined as
+                                    [ Fe 3+ ( H 2 Sal ) n ]
+                             Kf =                                    (1)
+                                    [ Fe 3+ ][ H 2 Sal ]n
+
+where the [Fe3+] and [H2Sal] refer to the concentrations of the free species.
+The complex Fe3+(H2Sal)n absorbs most strongly at 528 nm (and neither Fe3+ nor
+H2Sal absorb at this wavelength). Its concentration is related to the optical
+absorbance through Beer’s law, which is:
+                                 A = ε×l× [Fe3+(H2Sal)n]
+where ε is the molar extinction coefficient for the complex and l is the optical path length.
+
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                                85

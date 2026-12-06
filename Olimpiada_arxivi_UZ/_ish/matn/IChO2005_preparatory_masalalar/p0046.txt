@@ -1,0 +1,42 @@
+              ←
+              ⎯⎯k1
+                       ⎯⎯→
+                        k2
+
+            B        A       C,
+              ⎯⎯→
+                k −1
+                       ←⎯⎯
+                        k −2
+
+
+
+The energy profile for the reaction is depicted in the Figure below.
+
+
+
+
+22-1    Given the rate constants k1=1, k-1=0.01, k2=0.1, and k-2=0.0005 min-1, estimate the product
+       ratio B/C in the first 4 min of the reaction.
+
+22-2   Using the same rate constants, estimate the product ratio B/C when the reaction time
+       exceeds 4 days.
+
+22-3    B is called the kinetic-controlled product, while C is called the thermodynamic-controlled
+       product.   When the temperature of the system increases, which reaction process is
+       favored?
+
+
+
+
+Problem 23: Phase Diagram
+
+The phase diagram is a convenient way to indicate the phases of a substance as a function of
+temperature and pressure. Answer the following questions based on the phase diagram of water
+given below:
+
+23-1    What phases are present at A, B, and C?
+
+23-2    Why does ice not sink in its own liquid?
+
+                                                   34

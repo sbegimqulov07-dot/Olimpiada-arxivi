@@ -1,0 +1,48 @@
+       46th International Chemistry Olympiad                      Preparatory Problem
+            Hanoi, Vietnam – 2014                                 Solutions
+
+                       CH3                      CH3                CH3
+
+
+
+                  S
+                        R
+            H3C                        H3C
+                      CH3                    CH3
+
+         1S, 6R-(+)-delta-3-Carene              A                  B
+
+Treatment of the unconjugated diene (2,8-menthadiene, B) with HCl to give C and
+then, dehydrochlorination led to a conjugated diene ((+)-2,4(8)-p-menthadiene, D).
+Treatment of (+)-2,4(8)-p-menthadiene with hydrogen chloride affords 8-chloro-3-
+p-menthene (E):
+           CH3                   CH3                  CH3           CH3
+
+                      HCl                 HO-               HCl
+
+
+                                     Cl                                  Cl
+
+
+            B                    C                    D             E
+
+E reacted with sodium acetate and acetic acid to give mixed (cis/trans) pulegol
+esters (F) via allylic displacements. Hydrolysis F affords (-)-cis and (+)-trans-
+pulegol (G). Reduction of either pulegol isomer provides menthol isomers which
+can be readily equilibrated to predominently (-)-menthol.
+
+
+                             CH3                            CH3                     CH3
+
+     AcONa                                HO-                          H2
+   E
+     AcOH
+                  AcO                                 HO                      HO
+
+
+
+                             F                              G                  (-)-Menthol
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                           151

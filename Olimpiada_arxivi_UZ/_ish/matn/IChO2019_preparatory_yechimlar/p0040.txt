@@ -1,0 +1,47 @@
+4. If the copper ion is the limiting reagent, the concentration of the complex is equal to
+   (x/20)[Cu2+]0 so the corrected absorbance increases with x:
+   A’ = l (εZ ‒ εCu) (x/20)[Cu2+]0
+
+5. If the ligand is the limiting reagent, the complex concentration is equal to
+   (20 ‒ x/(20n))[Cu2+]0 so the corrected absorbance decreases with x:
+   A’ = l (εZ ‒ εCu) [Cu2+]0/n ‒ l (εZ ‒ εCu) x [Cu2+]0/(20n)
+
+6. The two lines intersect when A’question 4 = A’question 5
+   so xmax = 20/(1 + n).
+
+7. The two curves plotted in question 3 intersect at xmax = 3.92 which gives n = 4.10 ≈ 4
+   The molecular formula of the complex is then: Cu(H2O)2(NH3)42+
+
+8. CuII possesses 9 d electrons and water is a low-field ligand so the filled diagram in a
+   hypothetical regular octahedral field would be:
+
+                                      Energy
+
+
+
+
+9. MnII possesses 5 d electrons, and water is still a low-field ligand so the filled diagram in an
+   octahedral field is:
+                                        Energy
+
+
+
+
+    The maximum value for the spin in this configuration is thus 5/2.
+
+10. The cyano ligand is a high-field ligand so the electrons are located on the low-energy levels.
+    The maximum value for the spin in this configuration is thus 1/2.
+                                        Energy
+
+
+
+
+11. Let us assume that the NH3 ligands are located in the xy plane. A stronger crystal field is
+    applied to the orbitals by these ligands than by H2O (located along the z axis). Thus, the
+    splitting will be enforced for the orbitals lying in the xy plane. The result is depicted on the
+    scheme below.
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                     40

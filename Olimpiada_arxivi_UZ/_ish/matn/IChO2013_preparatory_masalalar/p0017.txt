@@ -1,0 +1,59 @@
+IChO-2013                                                                               Preparatory Problems
+
+
+       b) The dependences of the amount of B formed in 1 cm2 of the catalytic surface upon
+time are given in Fig. 1b. Different curves correspond to different initial pressures of the reagent
+A. These pressures (in arbitrary units) are shown by red numbers. There are 1015 catalytic sites in
+1 cm2 of the surface. Calculate TOF for the catalyst. This catalyst worked during 40 minutes and
+then became inactivated. Estimate TON.
+
+                                 NВ, mol/cm2 • 107
+
+
+
+
+                        13                                                   11
+                                                                        10
+
+                        9
+
+
+
+                        5                                          3
+
+
+                                                                   1
+                        1
+
+                                     2      4
+                                                                                          t, s
+
+
+
+                         Figure 1b. The amount of the product NB as a function of time
+
+
+3.   a) TOF is often used to describe the operation of deposited catalysts. To make a deposited
+catalyst one has to deposit atoms of metal on the inert surface. These atoms form catalytic sites.
+The dependence of the rate of the catalytic reaction upon the amount of metal atoms deposited
+on 1 cm2 of the surface (less than one monolayer) is shown in Fig. 2а. Calculate TOF.
+
+
+                             NB ,mol/s/сm2 • 1011
+
+
+
+
+                   6
+
+                   4
+
+                    2
+
+
+                             1        3                                NCat ,molecules/сm2 • 10-12
+
+
+                                          Figure 2a. The dependence of Nb on NCat
+
+                                                           17

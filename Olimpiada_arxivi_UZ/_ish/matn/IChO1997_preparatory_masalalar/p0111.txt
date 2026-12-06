@@ -1,0 +1,47 @@
+               29th International Chemistry Olympiad Preparatory Problems
+
+c)    Recall that each atomic orbital will be transformed into a molecular orbital. Thus from
+      the six atomic centres donating an electron each to the π system of benzene we will
+      generate six molecular orbitals. From the 18 atomic centres involved in the chlorophyll
+      core we will similarly generate 18 molecular orbitals. To obtain a crude estimate of
+      where the molecular orbitals are with respect to each other, the following scheme works
+      quite well. Inscribe a circle around the atomic framework which involves the π system
+      being sure that a single vertex is at the lowest point of the circle. Each vertex of the
+      system will map onto a molecular orbital, some of which will be at the same level (i.e.
+      will be degenerate). Thus for benzene we obtain 6 orbitals, two sets of which are
+      degenerate. The lower three are the bonding molecular orbitals and the upper three are
+      anti-bonding orbitals. The π-electrons are placed into the orbitals according to Hund’s
+      rule to arrive at the ground-state configuration of the molecule. A similar operation with
+      the chlorophyll core will lead to nine bonding (one lowest level and four degenerate
+      pairs) and nine anti-bonding orbitals (four degenerate pairs and one at the highest level).
+
+                                                                         3
+                                                                         ±2
+                                                                         ±1
+                                                                          0
+                                                    MO levels
+
+
+      For benzene the 6 electrons will be placed in the lowest three MO’s and thus the HOMO
+      will be that involving l = ±1. For chlorophyll, the 18 electrons will fully fill up to and
+      including the orbital having l = ±4.
+
+                                               h2
+      Benzene HOMO l = ±1:          E ±1 =           2
+                                             2mr b
+
+                                             h2 4 2   16h 2      16h 2   2 h2
+      Chlorophyll HOMO l = ±4: E ±4 =               =          =       =
+                                             2mr c 2 2m(2r b )2 8mr b 2 mr b 2
+
+                                              h 2 22          4h 2
+d)    Benzene LUMO l = ±2:          E ±2 =             2 =           2
+                                             2mr b           2mr b
+
+                                            h2 52   25h 2      25h 2
+      Chlorophyll LUMO l = ±5:      E ±5 =        =          =
+                                           2mr c 2 2m(2r b )2 8mr b 2
+
+
+
+Montréal Canada, July 1997                                                                          89

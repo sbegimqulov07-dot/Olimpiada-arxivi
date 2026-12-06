@@ -1,0 +1,51 @@
+Name:                                                                   Code:
+
+
+
+iv.   Write a balanced net ionic equation for the reaction when solid YBa2Cu3O7-
+      dissolves in aqueous HCl containing excess KI in an Ar atmosphere.
+
+                   YBa2Cu3O7- (s) + (14 – 2) H+ (aq) + (9 – 3) I– (aq) 
+              Y3+ (aq) + 2 Ba2+ (aq) + 3 CuI (s) + (7 – ) H2O (l) + (2 – ) I3– (aq)
+                                              –or–
+                    YBa2Cu3O7- (s) + (14 – 2) H+ (aq) + (7 – 2) I– (aq) 
+               Y3+ (aq) + 2 Ba2+ (aq) + 3 CuI (s) + (7 – ) H2O (l) + (2 – ) I2 (aq)
+
+2 points species, 2 points coefficients
+
+e. Two identical samples of YBCO with an unknown value of  were prepared. The first
+sample was dissolved in 5 mL of 1.0 M aqueous HCl, evolving O2. After boiling to expel
+gases, cooling, and addition of 10 mL of 0.7 M KI solution under Ar, titration with
+thiosulfate to the starch endpoint required 1.542  10-4 mol thiosulfate. The second sample
+of YBCO was added directly to 7 mL of a solution that was 1.0 M in KI and 0.7 M in HCl
+under Ar; titration of this solution required 1.696  10-4 mol thiosulfate to reach the
+endpoint.
+
+i. Calculate the number of moles of Cu in each of these samples of YBCO.
+
+                                nCu = nthiosulfate in the first titration
+                                     nCu = 1.542  10–4 mol
+
+4 points, errors in chemistry displayed in (d) will be carried forward without penalty
+                                                               nCu = 1.542  10–4 mol
+
+
+
+ii. Calculate the value of  for these samples of YBCO.
+
+                                  Total Cu = 1.542  10–4 mol
+              Cu(III) = (1.696  10–4 mol) – (1.542  10–4 mol) = 1.54  10–5 mol
+                             So 90% of Cu is Cu(II), 10% is Cu(III)
+             For charge balance, 2(7 – ) = 3 + 2×2 + 3×(0.90×2 + 0.10×3) = 13.30
+                                             = 0.35
+
+4 points for partition of Cu(III)/Cu(II)
+4 points for calculating 
+
+                         Alternatively, using the balanced equations in (d):
+                 In the 1st titration, each mol YBCO = 1.5 mol I3– = 3 mol S2O32–
+             In the 2d titration, each mol YBCO = (2–) mol I3– = (4–2) mol S2O32–
+
+                                                                                         24
+        th
+The 44 IChO – Theoretical Examination. The official English version

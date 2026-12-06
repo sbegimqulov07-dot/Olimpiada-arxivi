@@ -1,0 +1,86 @@
+1-3. As described in Q1-2, it is important that silicon can adopt, in contrast to carbon, a penta-
+     coordinate geometry in a meta-stable intermediate. This is due to the longer bond lengths of silicon
+     relative to those of carbon; accordingly, there is a spatial margin around the central silicon atom,
+     resulting in low repulsion between the five coordinated ligands. As can be found in Q1-2, although
+     the bond-dissociation energy of each bond in the penta-coordinated silicon compound is smaller
+     than that in the tetracoordinated silicon compound, the five weak bonds in the penta-coordinated
+     silicon compounds should collectively yield sufficient stabilizing energy. Thus, the penta-
+     coordinated silicon compound exhibits stability that is comparable to that of the corresponding
+     tetracoordinated silicon compound. Based on the aforementioned considerations, choose the
+     graphs that most appropriately represent the energy changes during the progress of reactions of
+     (1) and (2), respectively.
+
+
+energy
+                (i)                                                                            energy        (ii)
+
+
+
+
+                                                                    Cl                                                                                  Cl
+
+                                                          Cl        E        OH + HCl                                                              Cl   E    OH + HCl
+
+                                                                    Cl                                                                                  Cl
+                 Cl                                                                                          Cl
+
+          Cl     E     Cl + H2O                                                                         Cl   E    Cl + H2O
+
+                 Cl                                                                                          Cl
+
+
+                                   reaction coordinate                                                                       reaction coordinate
+
+
+
+ energy
+                      (iii)                                                                    energy
+                                                                                                              (iv)
+
+
+
+
+                                                                                                                                                        Cl
+                                                                         Cl
+                                                                                                                                                   Cl   E    OH + HCl
+                                                               Cl        E     OH + HCl
+                                                                                                                                                        Cl
+                  Cl                                                     Cl                                  Cl
+
+           Cl     E     Cl + H2O                                                                        Cl   E    Cl + H2O
+
+                  Cl                                                                                         Cl
+
+
+                                    reaction coordinate                                                                      reaction coordinate
+
+
+
+energy           (v)
+
+
+
+
+                                                                    Cl
+
+                                                          Cl        E        OH + HCl
+
+                                                                    Cl
+                 Cl
+
+          Cl     E     Cl + H2O
+
+                 Cl
+
+
+                                   reaction coordinate
+
+
+
+
+          Note that the vertical axes in figures (i)–(v) all have the same scale.
+
+
+
+
+                                                                                          53

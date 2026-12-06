@@ -1,0 +1,48 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.       ABC-1
+
+
+                               p
+
+                                           3                   2 (T2)
+                                p2
+                                       liquid   liquid + gas
+                                                   gas
+                                p1
+                                            0 (T1)        1 (T1)
+
+                                                                        U
+                                               Diagram 1
+                              (dashed line indicates the phase boundaries)
+
+
+During the first step of the cycle (line 0-1 in diagram 1), a liquid refrigerant is boiling at constant
+pressure p1 and temperature T1 (boiling temperature) until it completely evaporates. At this step, the
+refrigeration unit absorbs heat from surrounding objects. At the second step, the refrigerant
+undergoes reversible adiabatic compression and heats up to temperature T2 (line 1-2). After that the
+compressed refrigerant is cooled in a condenser at constant pressure p2 (line 2-3) and then returns to
+the initial state (line 3-0).
+Let the cycle involve 1 mole of refrigerant, which is initially (point 0) completely liquid, T1 = 280
+К, T2 = 380 К, assume that the vapor of any refrigerant behaves like an ideal gas. The
+thermodynamic characteristics of refrigerants are listed in the table above.
+
+
+1.1. For each of refrigerants, ammonia and chlorodifluoromethane, calculate the amount of heat Q
+absorbed by refrigeration unit during heat exchange (line 0-1) and the work W required to compress
+its vapor adiabatically (line 1-2).
+
+
+Calculations
+Ammonia
+
+
+
+
+       Q=                                                W=
+
+
+Chlorodifluoromethane
+
+
+
+
+                                                     5

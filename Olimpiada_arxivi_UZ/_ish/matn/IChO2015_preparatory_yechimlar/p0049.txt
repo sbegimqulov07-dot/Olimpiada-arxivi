@@ -1,0 +1,46 @@
+IChO-2015                                                          Solutions to Preparatory Problems
+
+      Calculations below provide for further proofs. One starts with mathematical expression for the
+equilibrium in the system together with the mass and charge balance equations denoting the desired
+solubility of s:
+                          [ Ag  ]  [ Br  ]  5.4  10 13 ;
+                          [ Ag  ]  [ NH 3 ]  10 3.32  [ Ag( NH 3 )  ];
+                                                                                  
+                          [ Ag( NH 3 )  ]  [ NH 3 ]  10 3.92  [ Ag( NH 3 ) 2 ];
+                                                                              
+                          [ Ag( NH 3 )  ]  [ NH 3 ]  2  [ Ag( NH 3 ) 2 ]  1.0;
+                                                                         
+                          [ Ag  ]  [ Ag( NH 3 )  ]  [ Ag( NH 3 ) 2 ]  [ Br  ]  s.
+(For obvious reasons, the acid-base equilibria in concentrated ammonia solutions could be
+neglected.) Strict joint solution of the resulting system of equations leads to the value of s = 3.0
+mM.
+      The same answer can be obtained by making the reasonable assumption that [NH3]  C(NH3)
+= 1.0 М, because of the expected low solubility of salt. Then the equations would be simplified to
+the form:
+                                   [ Ag  ]  s  5.4  10 13 ;
+                                   [ Ag  ]  (1  103.32  103.92  103.32 )  s.
+      So, s is still 3.010–3 М, and the assumptions made are valid.
+
+
+5.      Y reacts with 0.1 M aqueous KOH solution at room temperature, which is due to the
+presence of the carboxyl group in its structure. Since both X and Y belong to the same class of
+organic compounds, X is also a carboxylic acid.
+      Therefore, the compounds differ qualitatively by halogen. The color of combustion products
+supports the iodine presence in X. The lacking atom in X should have an even valence, which
+suggests carbon for this position.
+      Since 7.55·10-3 mol CaCO3 obtained,
+
+
+
+
+Hence its molecular formula is C2H2O2BrI, and the structure is:
+                                                     Br
+                                                                     X
+                                                 I        COOH
+
+The validity of the structure is confirmed by chirality.
+
+
+
+
+                                                           49

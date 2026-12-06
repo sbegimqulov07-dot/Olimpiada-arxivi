@@ -1,0 +1,39 @@
+Problem 19: Lipids
+
+Lipids are important components of our nutrition, and they fulfill a variety of important roles in
+the body - although we do not always want to be reminded of their presence!
+Lipids can be classified according to their hydrophobicity: apolar or neutral lipids with overall
+hydrophobic structures store energy in our fat cells, whereas polar lipids, which contain a
+polar “head group” and one or more apolar “tails”, are found in the membranes around each
+cell of our body.
+In addition to the common phospholipids like lecithin, other polar lipids like cerebroside are
+present in membranes surrounding human cells.
+
+                                              CH3                CH2OH
+                           O                                                               OH
+                                    H2                                O    O
+O                                   C         N+     CH3                              H
+    C   O       CH     O    P   O        C                       OH            H2 C   C    CH2
+                                         H2        CH3
+                                                            OH
+                O          O-                                                         NH
+                                                                      OH
+            O                                                                              O
+                C
+
+
+
+
+ Lecithin (phosphatidyl choline)                                      Cerebroside
+19.1 Name the building blocks of lecithin.
+     Indicate the head and tail structures of both lipids in the structure above.
+
+Lipids are substances that are soluble in organic solvents like chloroform, but hardly soluble
+in water.
+19.2 If lipids are mixed with water, what aggregates can they form? Describe two
+     characteristic superstructures which are commonly found in biological systems,
+     including our food. How are the lipid head groups oriented towards the water?
+     Which factor determines the superstructure formed by a lipid?
+
+
+                                                                                                 27

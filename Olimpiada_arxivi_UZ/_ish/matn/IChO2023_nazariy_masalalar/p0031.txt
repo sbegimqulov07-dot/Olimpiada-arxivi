@@ -1,0 +1,59 @@
+                                                                               Q6-3
+Theory
+
+
+                                                                                          English (Official)
+
+
+Paramagnetic sites S1 can be observed by electron paramagnetic resonance (EPR) spectroscopy, whereas
+diamagnetic sites S2 do not give an EPR signal. EPR spectroscopy measures the number of electron spins.
+Thus, the number of S1 sites is proportional to the double integral 𝐼2 of the EPR spectrum, i.e. [S1] ∝ 𝐼2 .
+Spectra were measured at different temperatures 𝑇 and at each temperature at different times 𝑡 after
+initiating the reaction.
+
+    6.6     Derive the equation linear in time that relates 𝐼2 (𝑡) to the rate constant for the   3pt
+            loss of S1 sites.
+
+
+    6.7     Tick the boxes on the answer sheet for each measurement that needs to be              3pt
+            calibrated with a known Cu(II) standard.
+
+
+
+From EPR measurements, it is known that the rate constant for the reaction with S1 sites at 528 K is
+2.604×10-3 s-1 .
+
+    6.8     Considering Figure 1 and based on a calculation, decide on the answer sheet           3pt
+            if methane reacts faster or slower with S2 sites than with S1 sites.
+
+
+
+Methanol can be further converted into valuable olefins with different zeolite catalysts. In this pro-
+cess, one observes an intermediate product with molar mass 86.09 g mol−1 , elemental analysis
+(55.8 wt.% C, 7.0 wt.% H) and an 1 H NMR spectrum consisting of signals at four different chemical shifts
+(a: 12.2 ppm (1H, s), broad, disappears when D2 O is added; b: 6.3 ppm (1H, d); c: 5.7 ppm (1H, d); d:
+2.0 ppm (3H, s)).
+
+    6.9     Draw the structure of the intermediate product and assign protons a and d.            4pt
+
+
+
+The United States Department of Energy assigned 12 chemical compounds only containing C, H and
+O as platform chemicals. These are the most promising candidates, easy to prepare from renewable
+resources and with multiple target derivatives to be prepared from them.
+
+
+One of them is compound A, that can either be further derivatized or used for example in medicinal
+applications or in detergents.
+
+
+   • 1 H NMR in DMSO: 7.81 ppm (a, s), 13.0 ppm (b, s, broad, disappears when D2 O is added), both signals
+     have the same integral.
+
+
+   • 13 C NMR: 165.1 ppm (1), 150.6 ppm (2) and 120.6 ppm (3).
+
+                       −1
+   • MW: 156.03 g mol . Elemental analysis (EA): 46.15 wt.% C, 2.56 wt.% H.
+
+    6.10    Give a possible structure of A and assign all protons and carbon 1.                   6pt

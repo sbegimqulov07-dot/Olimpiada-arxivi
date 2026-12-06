@@ -1,0 +1,50 @@
+Problem 12. How does CO2 in the atmosphere affect the pH value of seawater?
+
+Let us consider the chemical equilibrium of carbonic acid in ocean acidification, which is caused by
+an increase in the concentration of carbon dioxide in the atmosphere. Use the following equilibrium
+equations and constants:
+
+                       CO/ (g)    ⇌ CO/                      𝐾NUV = 10.4.8W
+                       CO/ + H/ O ⇌ H/ COK                   𝐾XY- = 10./.Z(
+                       H/ COK     ⇌ H 3 + HCOK .             𝐾U4 = 10.K.WA
+                       HCOK .     ⇌ H 3 + COK /.             𝐾U/ = 10.4(.KK
+                       H/ O       ⇌ H 3 + OH .               𝐾[ = 10.48.((
+
+where (g) denotes a species in the gaseous state, and all species other than CO/ (g) and H/ O are
+dissolved in an aqueous solution. Let the current value of the molar fraction of carbon dioxide in the
+atmosphere, 𝑥@I& , be 410 ppm (= 410 × 10−6 bar).
+
+1.   When pure water is left exposed to the atmosphere, it absorbs carbon dioxide from the atmosphere,
+     which changes its pH. Calculate the pH of water in equilibrium with the atmosphere using the
+     following charge balance equation:
+
+                               [H 3 ] = [OH . ] + [HCOK . ] + 2ŸCOK /.
+
+2.   To the water in equilibrium with the atmosphere in Q1, a strong base or strong acid was added
+     such that the pH changed by ±1 (ΔpH = ±1). The solution was then left exposed to the atmosphere
+     again. What is the change in the amount of absorbed carbon dioxide relative to that before the
+     addition? Choose the pH change for each scenario from the following Options. Assume that there
+     is no change in the liquid volume due to the acid/base addition.
+
+     (a) Strong base (ΔpH = +1)
+     (b) Strong acid (ΔpH = −1)
+
+     Options
+     (1) The amount of absorbed carbon dioxide increases to more than double the initial value.
+     (2) The amount of absorbed carbon dioxide decreases to less than half the initial value.
+     (3) The magnitude of the increase or decrease is less than described in Options (1) and (2).
+
+3.   Currently, 𝑥@I& continues to rise. A report has predicted that 𝑥@I& will exceed 800 ppm by 2070
+     (cf. IPCC RCP 8.5). Calculate the pH of water in equilibrium with the atmosphere if 𝑥@I& were
+     twice its current value (𝑥@I& = 2 × 410 = 820 ppm) and evaluate the pH shift relative to the pH
+     found in Q1 where the current 𝑥@I& value was used.
+
+As 𝑥@I& rises, the oceans, like pure water, become more acidic. The current pH of the oceans is 8.05
+on average, although it varies spatially and temporally. Compared to the pre-industrialization value in
+the 18th century, the current pH of the oceans has decreased by 0.1. If the pH decreases a further 0.2
+to 7.85 in the future, the decrease in ŸCOK /. will result in CaCOK (aragonite), which is a component
+of the shells of corals and phytoplankton, being dissolved at low temperatures, causing severe damage
+to the marine biota. Let us estimate how much a rise in 𝑥@I& would reduce pH.
+
+
+                                                  46

@@ -1,0 +1,38 @@
+Name:                                                                   Code: XXX-
+Solubility Table at 25 °C
+
+             NH4+   Li+    Na+ Mg2+ Al3+ K+      Ca2+ Cr3+ Mn2+ Fe2+ Fe3+ Co2+ Ni2+ Cu2+ Zn2+ Sr2+ Ag+ Sn2+ Sn4+ Sb3+ Ba2+ Pb2+ Bi3+
+         –
+CH3COO                                                                              HR             1.0  ↓    ↓    ↓              ↓
+
+C2O42–                     3.6   ↓                ↓           ↓      ↓    ↓   ↓     ↓     ↓    ↓     ↓     ↓     ↓    ↓   ↓    ↓      ↓     ↓
+                                                                    (Y)
+NO2–         HR                      HR                 HR          ↓R                    HR   ↓          0.41 ↓ R    ↓   ↓                 ↓
+                                                                                                          ((Y))
+NO3–
+
+F–                  0.13         ↓   0.5          ↓     4.0   1.0    ↓   ↓    1.4   2.6   ↓    1.6   ↓                ↓       0.16    ↓     ↓
+                                                                    (W) (W)
+SO42-                                            0.21                                                ↓    0.84        ↓        ↓      ↓
+
+PO43–        HR      ↓           ↓   ↓            ↓     ↓     ↓      ↓   ↓     ↓    ↓     ↓    ↓     ↓     ↓     ↓    ↓   ↓    ↓      ↓     ↓
+                                                                    (W)       (P)                         (Y)
+HPO42–               ↓           ↓   ↓            ↓     ↓     ↓      ↓   ↓     ↓    ↓     ↓    ↓     ↓     ↓     ↓    ↓   ↓    ↓      ↓     ↓
+                                                                    (W) (W)   (P)                         (Y)
+H2PO4–                               HR          1.0    HR    HR         ↓    HR          ↓    ↓     HR    ↓     ↓    ↓   ↓   HR      ↓     ↓
+                                                                        (W)                               (Y)
+ClO4–                                      2.1
+
+MnO4–        HR                                         HR    ↓R    R         HR                          0.91   R        R          ↓R
+
+Br–                                                                                                         ↓                        0.98
+                                                                                                          ((Y))
+I–                                                                        R               ↓R                ↓   1.0                   ↓      ↓
+                                                                                                           (Y)                       (Y)    (B)
+
+No entry: Soluble compound         ↓: Insoluble compound     R: Redox reaction at room temperature
+HR: Soluble at room temperature. In hot solution a reaction with an observable effect (not necessarily a precipitate) takes place.
+Solubilities in g (substance) / 100 g water. Accurately known values between 0.1 and 4 are shown only.
+
+
+40th IChO Theoretical Problems, Official English version                                        41

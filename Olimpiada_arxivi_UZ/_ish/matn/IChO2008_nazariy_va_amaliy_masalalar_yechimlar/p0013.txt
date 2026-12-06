@@ -1,0 +1,52 @@
+Name:                                                           Code: XXX-
+
+Problem 4                                                    6% of the
+total
+     4a 4b 4c 4d 4e Task 4
+     6 2 6 8 6 28
+
+
+
+A major transformation route for oxiranes (epoxides) is ring opening. This may be
+accomplished in various ways.
+On acid catalysis the reactions proceed through cation-like (carbenium ion-like) species.
+For substituted oxiranes the direction of ring opening (which C–O bond is cleaved)
+depends on the stability of the intermediate carbenium ion. The more stable the
+intermediate carbenium ion the more probable its formation. However, an open carbenium
+ion (with a planar structure) only forms if it is tertiary, benzylic or allylic.
+On base catalysis the sterically less hindered C–O bond is cleaved predominantly.
+Keep stereochemistry in mind throughout the whole problem. To depict stereochemistry
+use only the                       bond symbols and nothing else where necessary.
+
+a)   Draw the structure of the reactant and the predominant products when 2,2-dimethyl-
+     oxirane (1,2-epoxy-2-methylpropane) reacts with methanol at low temperatures,
+     catalysed by
+      (i) sulfuric acid
+      (ii) NaOCH3.
+                                     2,2-dimethyloxirane
+                                                             NaOCH3
+           CH3                 H+                     CH3                             CH3
+
+                             CH3OH                           CH3OH
+                 CH3                                   CH3                                  CH3
+          OCH3                                    O                   H3CO           OH
+HO
+
+
+
+b)   Draw the structure of the predominant product when the epoxide ring of the following
+     leukotriene derivative is opened with a thiolate (RS–).
+                         O
+                                    COOCH 3                                  HO
+                                                                                      COOCH3
+                             H3C    CH3
+                                          1. RS-                            SR H3C    CH3
+
+
+                   H3C                    2. H+
+                                                                      H3C
+
+
+Different porous acidic aluminosilicates can also be used to catalyse the transformation of
+alkyl oxiranes. In addition to ring opening, cyclic dimerisation is found to be the main
+40th IChO Theoretical Problems, Official English version                                     13

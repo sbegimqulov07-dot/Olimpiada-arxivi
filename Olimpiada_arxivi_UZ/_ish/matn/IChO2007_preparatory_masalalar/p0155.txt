@@ -1,0 +1,85 @@
+Problem 25. RADICAL POLYMERIZATION
+
+
+1. Initiation:
+                                                    H3C                 N
+                                                                                                                                H3C
+                                  H3C
+                                               N
+                                                      N
+                                                                                                                    2                 C                        +           N2
+                                                                CH3                                                                       CH3
+                                              CH3                                                                           N
+                          N
+
+
+
+Chain propagation:
+                                                                                                                N
+
+                                                                                                                        C
+                                                                        CH3                                                      CH3       CH3
+                                                                                                                            C
+                      CH3                                 H2C       C                                           H3C
+                                                                                                                                CH2        C
+                      C                       +                         C       O
+              C               CH3                                                                                                              C               O
+      N                                                             O
+
+                                                                        CH3                                                                O
+
+                                                                                                                                                CH3
+
+ N
+                                                                                                                                       N
+     C
+              CH3                                                                                                                          C
+          C                                                                                     CH3                                                    CH3
+H3C                                               CH3                                                                                          C
+                              CH3                                                                                                     H3C                                              CH3
+                                                                                H2C         C                                                                        CH3
+                  CH2 C               CH2 C                           +                         C       O
+                                                                                                                                                           CH2 C               CH2 C
+                                      n
+                                                      C     O                             O                                                                                    n+1
+                              C                                                                                                                                                                C     O
+                                                                                                                                                                     C
+                    O                 O           O                                             CH3                                                            O               O       O
+                    CH3                               CH3
+                                                                                                                                                               CH3                             CH3
+
+
+
+
+Chain termination via recombination:
+  N
+                                                                        N                                                                          N
+      C
+              CH3                                                           C                                                                          C
+                                                                                    CH3                                                                         CH3
+          C
+                                          CH3                                   C                                                                          C
+ H3C                                                                                                        CH3
+                          CH3                                           H3C                                                                     H3C
+                                                                                            CH3                                                                            CH3             CH3
+                  CH2 C           CH2
+                                  n
+                                          C
+                                                                +                    CH2 C          CH2     C                                                      CH2 C                   C       CH3
+                                              C       O                                             m                                                                              n+m+2
+                          C                                                                                     C       O
+                                                                                            C                                                                              C
+                  O               O       O                                           O             O       O                                                        O             O
+                                                                                                                                                                                           N
+                  CH3                         CH3
+                                                                                      CH3                       CH3                                                  CH3
+
+
+
+
+Chain termination via disproportionation:
+
+
+
+
+                                                                                                155

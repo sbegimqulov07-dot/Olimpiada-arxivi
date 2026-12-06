@@ -1,0 +1,47 @@
+Problem 6: Chemical Kinetics of the Peroxodisulfate Ion
+The peroxodisulfate ion is one of the strongest oxidants that are known, although the
+oxidation reaction is relatively slow.
+Peroxodisulfate ions are able to oxidize all halides, except fluoride, to halogens.
+The initial rate (r0) of the iodine-formation according to           S2O82- + 2 I- → 2 SO42- + I2
+was determined as a function of the initial concentrations (c0) of the reactants at 25°C:
+
+      c0(S2O82-) [mol·L-1]               c0(I-) [mol·L-1]                   r0 [10-8 mol·L-1·s-1]
+           0.0001                             0.010                                  1.1
+           0.0002                             0.010                                  2.2
+           0.0002                             0.005                                  1.1
+
+6.1   Draw the line-bond structure of the peroxodisulfate ion and determine the
+      oxidation states of all atoms.
+6.2   Write down the rate equation for the reaction shown above.
+6.3   Write down the total order and the partial orders of the reaction shown above.
+6.4   Prove that the rate constant of the reaction is 0.011 L·mol -1·s-1.
+
+
+The activation energy of the reaction mentioned above is 42 kJ·mol-1.
+6.5   What temperature (in °C) has to be chosen to decuple the rate constant?
+
+Iodine reacts with thiosulfate ions (S2O32-) forming iodide ions rapidly.
+6.6   Write down the reaction scheme of this reaction.
+6.7   Write down the rate equation for the reaction
+                                      S2O82- + 2 I - → 2 SO42- + I2
+      assuming that there is an excess of thiosulfate ions relative to the
+      peroxodisulfate ions and the iodide ions in the solution.
+
+
+
+
+Problem 7: Catalytic Hydrogenation of Ethylene
+At the beginning of the last century, ethylene, that is a colourless gas, was considered to be
+a chemical curiosity without any practical importance.
+Today, large amounts of ethylene are produced: in Germany, 60 kg per capita were
+produced in 2001.
+Ethylene can be converted into ethane by various catalysts. By using a zinc oxide catalyst,
+the reaction is so slow that the reaction mechanism can be analyzed.
+The pictures below show the reaction steps of the hydrogenation of ethylene (charges and
+stoichiometric coefficients are neglected in all the following tasks).
+7.1   Write down the correct order of the steps by numbering them consecutively.
+
+
+
+
+12

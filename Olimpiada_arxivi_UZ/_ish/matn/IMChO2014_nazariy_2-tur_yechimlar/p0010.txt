@@ -1,0 +1,46 @@
+                 Succinate dehydrogenase inhibition leads to accumulation of IV, V, and VIII in the
+medium. Since IV is the immediate substrate of this enzyme, V and VIII precede IV. Thus,
+6- and 5-carbon anions precede the 4-carbon one. Since decarboxylation is the only way of
+changing the number of carbon atoms, the metabolic pathway starts with 6-carbon, and ends
+up with 4-carbon anions. 6-carbon compound VIII is formed in the reaction of I and 4-
+carbon compound II (with elimination of CO2), which is possible only if the process is
+cyclic. This is also supported by an abrupt acceleration of pyruvate consumption upon
+addition of any metabolite to the medium.
+                                                      No two-electron oxidation of VIII (with or without СО2
+    I                VIII
+            II               III              elimination) leads to any other metabolite of the pathway. Thus,
+                                              VIII is dehydrated forming III, which, in turn, is hydrated to
+IX                                     VI
+                                              produce VI, which is followed by V и IV.One only has to position
+        VII                      V            VII and IX between VI and II. VI can be neither hydrated nor
+                     IV                       dehydrated, thus it is oxidized to VII, which is further hydrated to form
+IX. The cycle is closed by the oxidation of IX to II.
+                 We have considered the Tricarboxylic acid cycle (often referred to as the Citric acid
+cycle) in the form initially proposed by A. Krebs (0.5 point for each correct positioning of
+the metabolites, 1 point for the cyclicity, 5 points in total).
+2.               I + II → VIII; VI → V; V → IV; IV → VII; IX → II (0.3 point each, 1.5 points in total).
+3.               In the oxidized forms, NAD+ and FAD (0.5 point each, 1 point in total)
+4.               (0.5 point for each choice, 0.5 point for each correct stereocenter, 2.5 points in total)
+                                                              O
+                                                                                    O HO H
+                                                          H       O-
+                                                                   O        -                O-
+                                                                                O
+                                                  -
+                                                      O                                  O    IX
+                                                          O H OH O- VI
+5.               This process is also cyclic (see the logics above). Pyruvate enters the cycle, whereas
+succinate leaves it as the product. Both cycles have five compounds and four stages in common.
+I                  VIII                     This is the fragment of the Citric acid cycle from IX to VI. Iso-citrate
+        II                  III
+                                            is further cleaved giving succinate and glyoxylate, which turns out to
+
+        IX                  VI
+                                            be A (this compound gave the name to the whole metabolic pathway,
+                     X                      Glyoxylate cycle). Glyoxylate then reacts with the second pyruvate
+        I                         IV
+molecule giving malate (0.5 point for each correct positioning of the metabolites, 1 point for
+the cyclicity, 1 point for A, 5 points in total).
+
+
+                                                                       - 10 -

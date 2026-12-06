@@ -1,0 +1,52 @@
+IChO-2015
+
+
+                    2
+
+
+
+                1.5
+
+                                   liquid
+        lg(p/bar)
+
+                    1
+
+
+
+                0.5
+
+                                                 gas+liquid
+                    0
+
+
+
+               -0.5
+
+                                                                                   gas
+                    -1
+                         -2   -1     0      1    2       3   4      5      6       7         8
+
+                                                U/(kJ·mol-1)
+A phase diagram of methane given above is plotted in the coordinates ‘logarithm of pressure in bars
+(log p) – internal energy (U)’. It is based on the experimental data [Setzmann and Wagner, 1991].
+The area encircled by black dots (data points) corresponds to equilibrium coexistence of liquid and
+gaseous methane, while out of it methane is either completely liquid or completely gaseous. Using
+the diagram, answer the following questions:
+
+
+3. What is the enthalpy of vaporization of methane under conditions of its transportation?
+4. What percent of methane will evaporate after 15 days of sailing, given that the total heat leakage
+through the cryogenic tank is 50 kW?
+5. For long term storage of LNG, it was suggested not to discharge evaporating methane but to seal
+the tank. A pilot experiment has been conducted with the same tank initially filled with liquid
+methane (at temperature –159 °C) up to exactly a third of its volume. After 9 months of storage, the
+pressure inside the tank grew up to 16.4 bar. Which part of methane has evaporated inside the tank?
+Assume that the heat leakage is the same as in the previous question.
+6. What can be the maximum temperature of the liquefied methane? What would be the pressure in
+the reservoir containing it?
+
+
+
+
+                                                     9

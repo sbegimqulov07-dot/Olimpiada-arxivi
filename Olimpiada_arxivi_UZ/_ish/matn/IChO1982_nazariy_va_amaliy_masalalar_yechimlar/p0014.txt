@@ -1,0 +1,55 @@
+                                   THE FOURTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                Stockholm 1984, Sweden
+
+
+
+
+                  30
+
+
+
+                  25
+
+
+
+                  20
+
+     [I2]tot
+     (mol dm-3)
+                  15
+
+
+
+                  10
+
+
+
+                   5
+
+
+
+                   0
+                       0                10          20             30           40          50            60
+
+                                                               [I-]tot
+                                                               (mol dm -3)
+
+
+                                                         –
+c)       The relation between [I2]tot and [I ]tot is as follows:
+                              k
+          [I2 ]tot = k1 + 1 + 2k I-  tot
+                                    2
+
+
+         k1 = 1.04 × 10 mol dm                                               k3 = 8.6 × 10 mol dm
+                              -3               -3                                       2        -1   3
+d)                                                       k2 = 0.90
+         (These values are calculated by the least square method.)
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                                    255
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

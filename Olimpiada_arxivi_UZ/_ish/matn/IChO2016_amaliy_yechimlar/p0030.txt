@@ -1,0 +1,40 @@
+                                                                           Code: XXX-01
+
+The problem can be approached in many ways. A systematic solution for one variant of
+the unknown compounds encoding is given below (other variants are processed
+similarly).
+
+
+
+
+Step 1. Solubility data analysis.
+The data given allow excluding compounds K (presence of phenol-like moiety) and M
+(presence of azine nitrogen) soluble in aqueous NaOH and aqueous HCl, respectively.
+Step 2. Tests for the functional groups.
+2.1 Unsatured compounds excluding those aromatic give positive Baeyer test, and those
+with keto- or aldehyde group give positive 2,4­DNPH test
+2.2 For avoiding mistakes in true-positive / false-positive interpretation the precise
+description of true-positive tests is given in the test procedures.
+2.3 The information given in the Notes after the test procedures CLEARLY indicates the
+following prompts:
+ Note                                          Prompt
+ Comparison with blank (no unknown) and        The cerium(IV) nitrate test is one for
+ reference (with ethanol) tests is             alcohols
+ recommended for adequate interpretation
+ of the test.
+ Brightly colored Ce(IV) coordination          Red color appearing as a result of a
+ compounds bearing Csp3-O→Ce(IV) moiety        positive cerium(IV) nitrate test can
+ have the formation constant in the range of   disappear due to further oxidation of
+ 0.51 (MeOH, kinetically unstable) to 2.76     alcohols by Ce(IV) in the case of primary
+ (t-BuOH, kinetically stable).                 and secondary alcohols
+ Brightly colored Fe(III)-hydroxamic acids     The ferric hydroxamate test is the one for
+ coordination compounds have the               the compounds capable of forming the
+ formation constants K1 ~ 42; K2 ~ 2.5; K3 ~   hydroxamic acids in the reaction with
+ 1.2∙10−2 (for acetohydroxamate in             NH2OH. ONLY ESTERS are appropriate
+ ethanol–water 1:1 mixture).                   candidates for the positive test. Amides (J)
+                                               do not afford hydroxamic acid under
+                                               NH2OH treatment, thus giving negative
+                                               test.
+
+
+48th IChO Practical Tasks, Official English version                                       9

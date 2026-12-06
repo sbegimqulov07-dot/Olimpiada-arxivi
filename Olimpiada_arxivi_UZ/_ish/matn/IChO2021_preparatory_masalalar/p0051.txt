@@ -1,0 +1,26 @@
+                         Fig. 1. Contour map of pH for an HA/NaA solution.
+
+6.   In the situation described in Q3, i.e., pure water in equilibrium with the atmosphere, 𝐶JU< is
+     ideally zero and can be neglected. In the above contour map, this situation corresponds to either
+     Region A, B, or C, where p𝐶JU< is large and the following inequalities for p𝐶9< hold:
+
+     (Region A)        p𝐶9< < p𝐾U
+                                   ^_
+     (Region B)        p𝐾U < p𝐶9< < /'
+                       ^_'
+     (Region C)         /
+                             < p𝐶9<
+
+     Derive analytical solutions for the pH as a function of p𝐶9< using the charge balance equation:
+
+                                        [H 3 ] = [OH . ] + [A. ]
+
+     combined with the above inequalities for each Region. Because doubling 𝐶9< corresponds to a
+     –0.30 shift in p𝐶9< as described above, the pH shift can be determined from the derived analytical
+     solutions. Calculate the pH shift when 𝐶9< is doubled for Regions A, B, and C, respectively. The
+     situation in Q3 corresponds to Region        . Fill in this blank with either A, B, or C.
+
+
+
+
+                                                  48

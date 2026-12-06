@@ -1,0 +1,59 @@
+                                    TH
+                           THE 28        INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+4.2 Place a checkmark at the correct answer
+
+
+           The equilibrium will             shift to left     shift to right   not shift
+                      a)                                             
+                      b)                             
+                      c)                                             
+                      d)                                             
+
+
+     Calculations:
+     In case a) and b) the answer is self-evident.
+      c)   BaCl2 shifts the equilibrium to the right due to the binding of chromate ion into a
+           poorly soluble compound
+           Ba + CrO4 → BaCrO4
+               2+          2-
+
+
+     d)    This answer may appear as strange, as water is among the products specified
+           in the right part of the equilibrium equation. However, this is too formal. Actually
+           in dilute aqueous solutions the concentration of water may be regarded as fairly
+           constant and the addition of water would not affect it. Nevertheless, the addition
+           of water to dichromate solution leads to the dilution, which in its turn shifts the
+           dichromate ion dissociation equilibrium to the right. Second, in the aqueous
+           solution of K2Cr2O7 the value of pH < 7 due to the processes described in the
+           problem statement (cf. also the solution to 3b). With the dilution of any aqueous
+           solution pH is varying towards 7, that in this case means the increase of pH.
+           This also shifts the equilibrium to the right.
+
+
+4.3 a)     pH = 9.25
+     b)    pH = 4.20
+     c)    pH = 2.87
+
+
+     Calculations:
+                              -                  -                     -8
+     a)     CrO2-
+               4 + H2O = HCrO 4 + OH                     K = 3.16×10
+
+                      4 ] + [ HCrO 4 ] + 2 [ Cr2O7 ] ≈ [ CrO 4 ],
+           cCr = [ CrO2-           -             2-          2-
+
+
+
+           [ HCrO-4 ] ≈ [OH ]
+                                -
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,             607
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

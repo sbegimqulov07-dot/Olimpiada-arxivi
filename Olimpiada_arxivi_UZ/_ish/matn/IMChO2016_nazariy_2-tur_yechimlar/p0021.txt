@@ -1,0 +1,52 @@
+50th International Mendeleev Olympiad, 2016                                                                             Moscow
+2nd theoretical tour                                                                                                   Solutions
+5.    The data on the number of atom types of the elements forming X strongly suggests high
+symmetry of the compound. Diacetyl (2,3-butanedione) is the only suitable variant (1.5 points):
+                                                         O
+                                                                     X
+                                                             O
+6.    The formula of 3-deoxyglucosone in the Fischer projection (1 point):
+                                            CHO
+                                              O
+                                          H   H
+                                                             3-deoxyglucosone
+                                          H   OH
+                                          H   OH
+                                            CH2OH
+7.    Two initial stages are deciphered easily:
+                                      O                                          O                                     O
+     H2N          COOH
+                            + H                      H2N                 N                       H2N               N
+                                          R                                          R                                     R
+           O   NH2                            -H2O                                        -CO2
+                                  O                          O       COOH                              O
+                                                                     A                                         B
+The other two stages require determination of the molecular formula of the intermediate С:
+RC5N2H7O2 + G = RC2HO2 + С, thus С = С3N2H6 + G. The next stage is accompanied by the loss
+of L: С3N2H6G = L + С3H5NO. Then G contains oxygen, whereas L nitrogen and hydrogen (and
+nothing else). Then G contains either N or H as the second element. The former variant is
+impossible, since stable substances with the formula of N2+nО2 (where n is a natural number) are not
+known. Finally, G is H2O, L is NH3, and X is acryl amide:
+                                                                                                 H2N
+                                                         H2N                 NH2
+                                          O                                  C           -NH3          O   Y
+                  H2N             N               +H2O           O
+                                              R                      + O
+                        O     B                                  H
+                                                                             R
+                                                                     O
+The recommended cooking methods providing for the decreased probability of acryl amide
+formation are always given in oven manuals (0.5 point for each compound, 3 points in total).
+8.    The calculation of carbon and oxygen atoms ratio in Z:
+
+
+The molecular mass accounting for the residue:
+
+
+The value corresponds to one nitrogen and five hydrogen atoms. Thus, the molecular formula of Z
+is С3H5NO2. Z contains an extra oxygen atom as compared to Y. Taking also into account the
+presence of asymmetric carbon atom, one finally gets the only possible formula of glycidoyl amide
+(oxyran-2-carboxyl amide) formed as result of Cytochrome P450-dependent monooxygenase
+interaction with acryl amide:
+
+                                                         - 21 -

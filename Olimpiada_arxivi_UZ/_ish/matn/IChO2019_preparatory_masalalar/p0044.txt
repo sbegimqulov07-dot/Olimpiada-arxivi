@@ -1,0 +1,34 @@
+1. Considering a symmetric unimolecular initiator, give the chemical structures of the initiator
+   and the monomer used for the synthesis of the polymer P1.
+
+
+
+
+At a given temperature, the half-life of the initiator t½ can be determined experimentally by
+following the evolution of the concentration of the initiator vs time.
+2. The table below gives the evolution of A2 concentration over time at 82 °C in
+   chlorobenzene. Determine graphically the value of t½ for the initiator A2 at 82 °C in
+   chlorobenzene.
+           [A2] (mmol L‒1)   1.00 0.81 0.66 0.54 0.44 0.24 0.06
+               time (h)       0.0   0.3     0.6   0.9     1.2    3.0     6.0
+3. Calculate the rate constant for the dissociation of the initiator A2, denoted kd, at 82 °C in
+   chlorobenzene.
+
+Despite its many advantages, radical polymerization presents some drawbacks mainly related
+to the occurrence of irreversible termination reactions (combination, disproportionation,
+transfer reactions), which limit the possibilities of obtaining polymers with controlled
+architectures and compositions.
+4. Among the possible termination reactions of P1, write its self-combination reaction.
+
+New techniques such as Reversible-Deactivation Radical Polymerization (RDRP) have been
+developed to limit the irreversible termination of the propagating radical chains. RDRP
+conducted in the presence of a nitroxide, known as Nitroxide Mediated Polymerization (NMP),
+consists of using an alkoxyamine as initiator, as shown in the scheme below. These
+alkoxyamines dissociate homolytically under heating to form an alkyl radical that acts as an
+initiator and a nitroxyl radical that end-caps reversibly the polymer chain end during the
+polymerization process.
+
+
+
+
+51st IChO – Preparatory problems                                                             44

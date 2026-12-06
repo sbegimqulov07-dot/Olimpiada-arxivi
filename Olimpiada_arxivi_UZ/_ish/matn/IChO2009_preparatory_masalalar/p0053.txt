@@ -1,0 +1,54 @@
+                                                                        Preparatory Problems
+
+                                                           1/ 2
+                              −17 ⎛ 1.603 × 10           π⎞
+                                                  − 27
+                                                                                 − 20
+            σ = 3.775 × 10         ⎜⎜                     ⎟⎟      = 1.275 × 10          m2
+                                    ⎝   8k (400)           ⎠
+
+d)   The calculated reaction cross section is around 30 times smaller than the
+     collision cross section. This reflects the fact that not all collisions lead to
+     reaction. Often the collision geometry and / or internal energy states of the
+     collision partners are important in determining whether two molecules will
+     react when they collide.
+
+
+Problem 9         Hinshelwood
+b)
+
+                                         Reactions
+
+            initiation                        1
+
+            propagation                   2, 3, 4, 5
+
+            termination                       6
+
+
+                                                       k1
+c)   (1) [HCO]' = k1[AcH] − k4 [HCO] = 0 ⇒ [HCO] =        [AcH]
+                                                       k4
+                                                  k [HCO] k1
+     (2) [H]' = k4 [HCO] − k5 [H][AcH] = 0 ⇒ [H] = 4         =  (from 1.)
+                                                   k5 [AcH] k5
+     (3) [Me]' = k1[AcH] − k2 [Me][AcH] + k3 [Ac] − 2k6 [Me]2 = 0
+     (4) [Ac]' = k2 [Me][AcH] − k3 [Ac] + k5 [H][AcH] = 0
+     Add (3) + (4), and substitute from (2) and then from (1).
+                                        k
+     0 = 2k1[AcH] − 2k6 [Me]2 ⇒ [Me] = 1 [AcH]1/ 2
+                                        k6
+                                   k2 [Me]+k5 [H]        k          k1           k
+                          [Ac] =                  [AcH] = 2            [AcH]3/2 + 1 [AcH]
+                                         k3              k3         k6           k3
+     Finally from (4).
+
+d)
+
+                                                                             k1
+     −[Ac]' = k1[AcH]+k2 [Me][AcH] + k5 [H][AcH] = 2k1[AcH]+k2                  [AcH]3/2
+                                                                             k6
+
+
+
+                                              8

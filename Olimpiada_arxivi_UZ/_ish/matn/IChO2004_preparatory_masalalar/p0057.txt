@@ -1,0 +1,56 @@
+Problem 38: Recycling of polymethylmethacrylate
+
+Introduction
+The regeneration of monomers from plastic waste followed by their repolymerization is an
+ideal recycling method, especially when the plastic waste is dirty, variously coloured or
+contains filling materials. Unfortunately, only a few polyolefins depolymerize into their
+monomers when heated. One example is polymethylmethacrylate (PMMA, Plexiglas), a
+plastic that starts to depolymerize into its monomers at 150°C. At temperatures between
+300°C to 350°C, the reaction is quantitative, the polymer chains are decomposed
+consecutively and the formation of the fragments is not statistical:
+
+         COOMe      Me          COOMe                    COOMe         Me
+                                                                                          COOMe
+
+         C          C           C                        C             C
+                                                                                          C
+  H3C         CH2         CH2       R          H3C             CH2
+                                                                                    CH2        R
+             Me         COOMe Me                             Me            COOMe
+                                                                                              Me
+                    n                                                  n
+
+         COOMe      Me                               COOMe         Me
+                                                                                          COOMe
+         C          C                                C             C
+                                            H3C              CH2              +
+  H3C         CH2                                                                         C
+                                                                     COOMe         H2C         Me
+             Me         COOMe                            Me
+                    n                                              n-1
+
+
+In the case of polymethylmethacrylate, the reformation of monomers proceeds in a high
+yield, as during the pyrolytic degradation tertiary radicals are formed from the quaternary
+carbon atoms. These are more stable and chemically less reactive than the corresponding
+secondary and primary radicals. Hence, degradation is the preferential reaction compared to
+other radical reactions such as recombination.
+Subsequent polymerization of the purified monomer gives a product that cannot be
+distinguished from the starting material.
+
+Equipment
+Bunsen burner
+2 small test tubes (diameter ca. 3 cm)
+rubber stopper that fits to the test tube with a hole bored through
+a right-angled bent glass tube (inner diameter ca. 0.5 cm) that is passed through the hole of
+the stopper
+test tube (diameter ca. 2.0 cm)
+rubber stopper that fits to the test tube with a hole bored through
+a straight glass tube (reflux condenser, inner diameter ca. 0.5 cm) that is passed through the
+hole of the stopper
+ice water bath (for cooling)
+distillation apparatus with thermometer and 50 mL distillation flask
+sand bath on heating plate or heating mantle (50 mL)
+stand
+
+                                                                                                    39

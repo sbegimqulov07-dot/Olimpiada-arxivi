@@ -1,0 +1,52 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P7. Meerwein–Ponndorf–Verley reduction
+The Meerwein–Pondorf–Verley reduction is an aluminium(III)-catalyzed hydride transfer from
+the α-carbon of isopropyl alcohol to the carbonyl carbon of an aldehyde or ketone. The product
+of this reaction is the corresponding primary or secondary alcohol, respectively, while an
+equimolar amount of isopropyl alcohol (which is used as a solvent and is present in large
+excess) is oxidized to acetone. The advantages of this reduction lie in the high degree of
+chemoselectivity and use of a cheap, environmentally friendly metal catalyst.
+In this task, you will perform the Meerwein–Pondorf–Verley reduction on (2-naphthyl)ethanone
+(2-acetonaphthone).
+
+
+
+
+    Chemicals and Reagents
+        2-Acetonaphthone, 200 mg
+        Aluminum isopropoxide, 300 mg
+        Isopropyl alcohol, 4 cm 3
+        Ethyl acetate, 20 cm 3
+        Hexanes, 15 cm3
+        Saturated ammonium chloride aqueous solution, 8 cm 3
+        Anhydrous sodium sulfate
+        Inert gas (nitrogen or argon)
+
+ Substance                    Name                         State        GHS Hazard Statements
+C12H10O           2-Acetonaphthone                Solid              H302, H315, H319, H335, H411
+Al[OCH(CH3)2]3    Aluminum isopropoxide           Solid              H228
+(CH3)2CHOH        Isopropyl alcohol               Liquid             H225, H319, H336
+CH3COOC2H5        Ethyl acetate                   Liquid             H225, H319, H336
+C6H14             Hexanes (mixture of isomers)    Liquid             H225, H304, H315, H336, H411
+NH4Cl             Ammonium chloride               Aqueous solution   H302, H319
+Na2SO4            Anhydrous sodium sulfate        Solid              Not hazardous
+
+    Equipment and Glassware
+        Laboratory stand with clamps
+        Magnetic hotplate stirrer and a PTFE-coated stir bar
+        Round-bottom flask, 25 cm3
+        Reflux condenser
+        Inert gas joint
+        Inflatable balloon
+        Water bath with paper clip
+        Graduated cylinder, 10 cm 3
+        Separatory funnel, 50 cm 3
+        Erlenmeyer flask, 25 cm 3
+        Filtration funnel
+        Paper filter
+
+PREPARATORY PROBLEMS: PRACTICAL                                      www.50icho.eu          26

@@ -1,0 +1,52 @@
+                                  33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+               Here P1 = 1.01 bar ,                  T1        = 373.15 K
+                                                                           −1
+               T2 = 393.15 K                          ∆Hvap = 40.66 kJ mol
+               R = 8.31 J K−1 mol-1
+               ∴     P2 = 2.01 bar
+
+      The estimate is based on assumptions 1, 2 and 3.
+
+c.    For ice - liquid water equilibrium, use Clapeyron equation
+
+      At T1 = 273.15 K, P1 = 1.01 bar
+
+                                                             ∆H
+      1.       Assume that for a small change in T,             is constant.
+                                                             ∆V
+      Integrating the Clapeyron equation above
+                                    ∆H          T 
+                   P2 − P1    =             ln  2 
+                                    ∆V           T1 
+      T2 = 272.95 K,           ûH(fusion)   = 6008 Jmol −1
+
+                    1        1                          −6     −1
+          ∆V   =         −        x 18.015 = − 1.63 x 10 m mol
+                                                             3
+
+                    1.00   0.917 
+      P2 − P1        =       27.0 bar
+
+      P2 = 28.0 bar
+
+      The estimate is based on assumption 1.
+
+C.    Irreversible condensation
+
+a.    On the P-T plane, this equilibrium state is a solid phase (ice). Water in liquid
+      phase at this temperature and pressure is not an equilibrium state - it is a
+      supercooled state that does not lie on the given P-T plane.
+
+b.    Treating the metastable state as equilibrium state, we can go from the
+      supercooled liquid state to the solid state at the same temperature and
+      pressure by a sequence of 3 reversible steps.
+
+     1.        Supercooled liquid at -12.0°C to liquid at 0°C
+
+      q1 = number of moles x Cp (liquid water) x change of temperature
+
+
+
+ Mumbai, India, July 2001                                                                53
+                                                                                          53

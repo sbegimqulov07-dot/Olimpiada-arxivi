@@ -1,0 +1,60 @@
+                                                                                                    XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+           Theoretical        Question      4.1         4.2      4.3      4.4          4.5      4.6   4.7       4.8   Total
+           Problem 4            Points         2         5          1     2            7        2     3         2      24
+          6% of the total       Score
+
+
+
+Problem 4. Column chromatography of radioactive copper
+64
+ Cu for positron emission tomography is prepared by the bombardment of a zinc target with
+deuterium nuclei (further referred to as the activated target).
+4.1     Write down the balanced equation for the 64Zn nucleus bombardment with deuterium nuclei,
+        giving 64Cu. Specify the corresponding atomic and mass numbers of all species. Disregard the
+        charges.
+
+           64                  2                        64                         1
+         1
+         …    Zn         1
+                        +…          H       1
+                                          → …                 Cu          2
+                                                                        + …             p
+             30                1                        29                         1
+
+
+         2 points (1 point if any mass number is missing or the reaction is written with a wrong
+         stoichiometry; 0 points if both or other mistakes are made)
+
+
+
+The activated target is dissolved in concentrated hydrochloric acid (HCl (aq)) to give a mixture
+containing Cu2+ and Zn2+ ions and their respective chlorido complexes.
+
+
+4.2     Calculate the mole fraction of negatively charged copper species with respect to the amount
+        of copper prepared by zinc target activation. Assume [Cl−] = 4 mol dm−3. For the overall
+        complexation constants, β, see Table 1.
+        Before you start the calculation, write down the charges in the upper right boxes:
+
+                       2+                  +                                   0                            −                 2−
+                  Cu           [CuCl]                         [CuCl2]                          [CuCl3]              [CuCl4]
+        1 point for correct charges for all species; 0 points for 1 or more incorrect charge(s)
+
+
+     Table 1. Overall complexation constants β of Cu species (charges were omitted in the formula).
+                                                                [CuCli ]
+                                                       βi =
+                                                              [Cu] × [Cl]i
+
+                                                               i in [CuCli]
+                                                   1            2          3               4
+                                    βi         2.36           1.49       0.690         0.055
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                                         30

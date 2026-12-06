@@ -1,0 +1,53 @@
+6. Three steps are needed to metabolize I to the final product J, since (ω-1)-oxidation in-
+cludes five consecutive steps. It is further needed to count the number of steps of ω-
+pathway, which allows formation of carboxyl group from the terminal methyl group. All
+steps of ω-pathway are also two-electron oxidations as it is a part of (ω-1)-pathway. At the
+first stage the fatty acid is transformed into primary alcohol by oxygenase reaction. The
+alcohol is then oxidized to aldehyde, and finally to carbonic acid (similar to (ω-1)-oxidation
+described above). Thus, ω-oxidation starts from I and includes the final product J. Finally,
+             HOOC
+
+                    O
+                                                              COOH
+                                                                                     J
+7. Structure of phytanic acid A (determined in problem 22):
+
+                                                                      COOH
+                                        (R)       (R)
+                                                             (R,S)
+
+
+
+
+In organisms of patients with ARD, oxidation of this fatty acid from carboxyl terminus is im-
+possible by any of known pathways. Therefore, degradation should start from ω-terminus.
+Presence of the methyl group at ω-1 carbon atom does not allow (ω-1)-oxidation. So, the
+first step is ω-oxidation, which leads to the following intermediate:
+
+                                                                      COOH
+                        HOOC (R,S)       (S)         (R)
+                                                              (R,S)
+
+
+
+
+Repetitive ω-oxidation of the intermediate would lead to tricarbonic acid. Subsequent β-
+oxidation of this acid would give malonyl CoA, which is in contradiction with the task condi-
+tions. Thus, β-oxidation is the only possible pathway of further metabolism of the above
+dicarbonic acid. The number of β-cycles can be found by analyzing data on compounds A
+and C. Being a mixture of two enantiomers, C contains one chiral carbon atom. Only two
+metabolites of β-oxidation pathway are in agreement with this condition:
+
+                                       COOH (1)                         COOH   (2)
+                    HOOC       (R,S)                       HOOC (R,S)
+
+
+
+β-Oxidation of metabolite (1) leads to metabolite (2). This transformation is accompanied
+by inversion of the stereochemical configuration due to changes of the substituents prior-
+ity.
+
+
+
+
+                                               146

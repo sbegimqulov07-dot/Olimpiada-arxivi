@@ -1,0 +1,58 @@
+5.     The temperature, number of molecules, and volume do not change from State 1 to State 2. Thus,
+       the entropy of the system does not change.
+                                                 Δ𝑆 = 0
+
+6.     According to the equation derived in question 3, the entropy changes upon the expansion of
+       gases of a and β is given by:
+                                              𝑉: + 𝑉E            𝑉: + 𝑉E
+                                  Δ𝑆 = 𝑛_ 𝑅ln          + 𝑛` 𝑅ln
+                                                 𝑉:                𝑉E
+       The volume ratios can be replaced by the ratios of the amounts of gas molecules to give:
+                                              𝑉:          𝑛_
+                                                    =
+                                           𝑉: + 𝑉E 𝑛_ + 𝑛`
+                                              𝑉E          𝑛`
+                                                    =
+                                           𝑉: + 𝑉E 𝑛_ + 𝑛`
+       Thus:
+                                                   𝑛_               𝑛`
+                                 Δ𝑆 = −𝑅(𝑛_ ln           + 𝑛` ln         )
+                                                𝑛_ + 𝑛`          𝑛_ + 𝑛`
+
+7.     As both chambers are filled with identical molecules of type a, we cannot distinguish whether a
+       molecule was originally present in chamber A or B after mixing. Furthermore, because the
+       pressure is kept constant, there is no entropy change by removing the boundary wall. Therefore,
+       the entropy does not change from State 1 to State 2.
+                                                    Δ𝑆 = 0
+
+8.     Given that a H3CD molecule in a crystal has four different orientations, the molar residual entropy
+       is given by:
+                                   𝑆 = 𝑅ln4 = 11.5 [J K '$ mol'$ ]
+
+9-1. Along the O–O axis of two adjacent oxygen atoms there are two stable positions for a hydrogen
+     atom, and each water molecule possesses two hydrogen atoms. Thus, the number of configurations
+     for the hydrogen atoms of one water molecule without the constraints of the ice rules is 22 = 4.
+     Thus, the number of configurations for 1 mole of water is (2( )^$ .
+
+9-2.      2( × 4 = 16
+
+9-3.
+            (H4O)2+ : W = 1
+            (H3O)+ : W = 4
+            (OH)– : W = 4
+            O2– : W = 1
+       Thus, the number of configurations satisfying the ice rules is 16 – 10 = 6.
+
+9-4. The number of configurations satisfying the ice rules in an ice crystal with one mole of water
+     can be calculated by:
+                                            ( ^$
+                                                    6 ^$      3 ^$
+                                    𝑊 = (2 ) • € = • €
+                                                   16         2
+     Thus, the molar residual entropy is given by:
+                                                 3
+                              𝑆 = 𝑘E ln𝑊 = 𝑅ln = 3.37 [J K '$ mol'$ ]
+                                                 2
+
+
+                                                    13

@@ -1,0 +1,54 @@
+Code:                                                  Name:
+
+
+4A-4                oxidizing agent:       HNΟ3 or nitric acid
+
+
+                    reducing agent:      Au
+
+
+
+
+4A-5
+
+
+            25.42               25
+   K = 10           = 2.6 ×10
+
+
+   Calculation:
+
+
+                                     Au3+(aq) + 3 e−              Au(s)                          Eο = +1.50 V
+                                Au(s) + 4 Cl−(aq)                 AuCl4−(aq) + 3 e−             −Eο = −1.00 V
+
+                                                     − 3 e−
+               Au(s) + Au3+(aq) + 4 Cl−(aq)                       AuCl4−(aq) + Au(s)             Eο = +0.50 V
+
+                                                     + 3 e−
+
+
+             E = E° – (0.059 / n) logQ
+
+                                                                  −       3+   − 4
+             at equilibrium, Q = K,         E = 0,     K = [AuCl4 ] / [Au ] [Cl ]
+
+                                                                                   25.42               25
+             E° = (0.059 / n) logK,         0.50 = (0.059 / 3) logK,      K = 10           = 2.6 ×10
+
+
+
+∆G1° + ∆G2°         = ∆G3°
+
+
+(–nFE1° ) + (–nFE2°) = –RTlnK
+
+
+E° = (RT/nF)lnK = (0.059/n)logK,               0.50 = (0.059/3)logK,      K = 1025.42 = 2.6 ×1025
+
+
+
+
+4A-6        Answer for multiple choice question:                  (c)
+
+                                                              8

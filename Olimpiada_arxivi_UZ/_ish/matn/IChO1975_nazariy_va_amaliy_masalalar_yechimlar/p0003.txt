@@ -1,0 +1,57 @@
+                         THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Veszprém 1975, Hungary
+
+
+
+
+PROBLEM 2
+     An alloy prepared for experimental purposes contains aluminium, zinc, silicon, and
+                                                                                   3
+copper. If 1000 mg of the alloy are dissolved in hydrochloric acid, 843 cm of hydrogen
+(0 °C, 101.325 kPa) are evolved and 170 mg of an und issolved residue remain. A sample
+                                                                                   3
+of 500 mg of the alloy when reacted with a NaOH solution produces 517 cm of hydrogen
+at the above conditions and in this case remains also an undissolved fraction.
+
+
+Problem:
+1. Calculate the composition of the alloy in % by mass.
+
+
+Relative atomic masses:
+Ar(Al) = 26.98;        Ar(Zn) = 65.37;         Ar(Si) = 28.09;          Ar(Cu) = 63.55.
+
+
+
+
+SOLUTION
+
+1.    HCl dissolves:         Al, Zn
+      NaOH dissolves:        Al, Zn, Si
+         0.843 dm3
+                       = 37.61 mmol H2                (Al, Zn)
+      22.414 dm3 mol-1
+
+        2 × 0.517 dm 3
+                            = 46.13 mmol H2             ( Al, Zn, Si)
+      22.414 dm 3 mol −1
+      The difference of 8.52 mmol H2 corresponds to 4.26 mmol Si
+
+
+      Si: m(Si) = 4.26 mmol × 28.09 g mol
+                                                 -1
+                                                      = 119.7 mg
+               119.7 mg
+      % Si =            × 100 = 11.97
+               1000 mg
+
+
+     Cu: m(Si + Cu) = 170 mg
+           m(Cu) = 170 mg − 119.7 mg = 50.3 mg (in 1000 mg of the alloy)
+           % Cu = 5.03
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,               81
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

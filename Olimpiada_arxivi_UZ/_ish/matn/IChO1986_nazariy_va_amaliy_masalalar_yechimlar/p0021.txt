@@ -1,0 +1,62 @@
+                                     THE EIGHTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                  Leiden 1986, Netherlands
+
+
+b)   A + 2 B→                        2C
+     1-x      2(1-x)                  2x
+
+
+     In total 3-x mol gases are present after conversion. Supposing that the input of A is a
+     mol (S5) and the input of B b mol (S6) we can write for the equilibrium:
+                   2
+                  pC
+     Kp=                   = 10.0
+             p A × pB
+                       2
+
+
+     If x mol of A are converted, S8 contains (a - x) mol of A, (b – 2x) mol of B and 2 x mol
+     of C. Therefore S8 contains (a - x) + (9 b – 2x) + 2x = (a + b - x) moles and we can
+     write for the partial pressures of A and B:
+               a-x                                    b - 2x                            2x
+      pA =            P                   pB =                P              pC =
+             a + b -x                                a + b -x                        a + b-x
+     Therefore the equilibrium can be written as
+
+                   (2x )2                           a+b- x
+      Kp=                      ×                           = 10
+             (a - x) (b - 2x)2                        P
+                                                               2         2           3     2        2   2   2   3
+c)   For P = 0.10 we obtain: 4x a + 4x b - 4x = ab - 4abx + 4ax - xb + 4x b - 4x and
+     wherefrom:
+     0 = ab - 4abx - xb and since b ≠ 0:
+              2                           2
+                                                                               0 = ab - 4ax - bx
+                                                                    -1                         -1
+     With a total inflow of 0.5 mol s A (S1) and 1 mol s B (S2), the amount of C leaving
+                                                               -1
+     the reactor (S10) is 1 mol s . So 2x = 1 and x = 0.5. The relation between a and b
+     can be written as: a = b / (2b - 4). Since the feed is stoichiometric a : b = 1 : 2. This
+     leads to b = 3 and a = 1.5.
+     All flows (mol/s) can be calculated now:
+                                -1
+     s1 = 0.5 mol s A
+                           -1
+     s2 = 1 mol s B
+                                                     -1
+     s3 = 1.5 - 0.5 = 1 mol s A
+                                               -1
+     s4 = 3 - 1 = 2 mol s A
+                                          -1
+     s5 = a = 1.5 mol s A
+                                     -1
+     s6 = b = 3 mol s B
+                                -1                             -1
+     s7 = 1.5 mol s A + 3 mol s B
+                           -1                             -1                    -1
+     s8 = 1 mol s A + 2 mol s B + 1 mol s C
+     s10 = 1 mol C
+     s91 = 2 mol B + 1 mol C;                                  s92 = 1 mol A + 1 mol C
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIAD Part I,                                          359
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

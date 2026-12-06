@@ -1,0 +1,51 @@
+Problem 36
+You will carry out a simple synthesis of N-benzyl-3-nitroaniline according to the reaction
+scheme:
+                                                 NO2                        NO2
+
+        CHO       NH2
+
+                                           N        NaBH4             NH
+              +
+                        NO2
+
+
+Dissolve 1.1 g meta-nitroaniline in 10 cm3 ethanol in a 25 cm3 Erlenmeyer flask and add
+1.5 cm3 benzaldehyde to this mixture. Let the flask stand for 20 minutes with occasional
+shaking. Transfer the flask to an ice-water bath. On cooling a solid material precipitates.
+Collect it on a sintered glass funnel. You can use the filtrate to wash the solid remaining in
+the flask onto the filter. Since the product is moderately soluble in alcohol, do not wash it
+on the filter, just dry it with suction. Set aside a small sample for thin-layer chromatography
+(TLC).
+Place the solid substance into a 100 cm3 Erlenmeyer flask and dissolve it in 20 cm3 of
+ethanol. Slowly add to this solution 0.5 g of NaBH4 in small portions with constant shaking.
+Continue shaking the flask for an additional 15 minutes, and then pour its content into
+50 cm3 of ice-cold water. Collect the precipitate on a sintered glass funnel and wash with
+cold water. Dry the product in air and weigh it.
+
+Compare the chromatographic properties of the starting materials, the intermediate and
+the product. Make a thin layer chromatogram on a silica plate with hexane/ethyl acetate =
+4:1 as eluent. Suggest a method for visualization of the spots. Comment on the purity of
+the intermediate and the product.
+
+                             R phrases                          S phrases
+     Meta-nitroaniline solid 23/24/25-33-52/53                  28-36/37-45-61
+     Benzaldehyde      solid 22                                 24
+     NaBH4             solid 15-24/25-34                        22-26-36/37/39-43-45
+     Ethanol           abs. 11                                  7-16
+     Hexane                  11-38-48/20-51/53-62-65-67         9-16-29-33-36/37-61-62
+     Ethyl acetate           11-36-66-67                        16-26-33
+
+
+Problem 37
+Before highly efficient methods like chromatography or genetic engineering
+revolutionalized the elucidation of protein structure the analysis of protein hydrolizates was
+very complicated. Several reagents were developed to selectively precipitate individual
+amino acids from mixtures often containing 20 or more different compounds. One such
+widely used reagent was rhodanilic acid or its salts, which contain the rhodanilic complex
+ion ([Cr(SCN)4(PhNH2)2]–). This problem demonstrates the use of this reagent.
+Ammonium rhodanilate
+In a 100 cm3 flask mix 5 g hydrated chromium(III) potassium sulfate, 5.8 g potassium
+thiocyanate and 5 cm3 water and heat it in a 80 ˚C water bath for 10 minutes. Under the
+
+48

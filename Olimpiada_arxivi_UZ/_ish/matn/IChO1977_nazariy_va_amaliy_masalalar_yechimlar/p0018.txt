@@ -1,0 +1,62 @@
+                            THE NINTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Bratislava 1977, Czechoslovakia
+
+
+
+
+      a) By means of quantities related to               b) By means of quantities related to the
+            one mole of reaction changes.                      given reaction.
+            For the reaction taking place in the             For the reaction taking place in the
+            cell it would correspond:                        cell it would correspond:
+            ∆G = −2.87 × 10 J mol
+                              6      -1
+                                                             ∆G = −2.87 × 10 J
+                                                                                 6
+
+
+
+
+                              Relation between the electromotive force and
+                              the change of free enthalpy of the reaction
+                              taking place in a cell:
+                                              −∆G = n F E
+           where n is so-called charge number            where n is the number of moles of
+                                                         charges    which       passed   through    the
+                                                         electrode during the reaction.
+                              In our case, n has the value equal to 24 since
+                              one molecule of oxygen is reduced according
+                              to the equation:
+                              O 2 + 4 H + 4 e − → 2 H 2O
+                                          +
+
+                                                                           -1
+                              F (Faraday's constant) = 96 487 C mol
+                              Since one voltcoulomb is one joule, then:
+         − ( −2.87 ×10 6 ) V C mol −1                         − ( −2.87 ×10 6 ) V C
+      E=                              = 1.24 V           E=                          = 1.24 V
+            24 × 96 487 C mol −1                            24 mol × 96 487 C mol −1
+
+
+2.    Energy of absorbed photons is the only source of energy which enables the course
+      of photosynthesis, and therefore, the number of absorbed photons x multiplied by
+      their energy must be equal to the increase of energy in the system, i. e. to the value
+      of 2.87 × 10 J. Thus:
+                     6
+
+
+                         c
+      x h ν NA = x h       N A = 2.87 × 10 6 J
+                         λ
+            2.87 × 10 6 J × λ
+      x=                      =
+                 h c NA
+
+                          2.87 × 10 6 J × 500 .10 −9 m
+      =                                                                    =
+          6.6256 .10 −34 J s × 2.9979 .10 8 m s −1 × 6.022 .10 23 mol −1
+
+          = 11.99 ≈ 12 mol of photons
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                        133
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

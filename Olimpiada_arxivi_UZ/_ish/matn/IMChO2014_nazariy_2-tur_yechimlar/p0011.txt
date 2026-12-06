@@ -1,0 +1,44 @@
+                    SECTION III. INORGANIC CHEMISTRY
+Problem 1 (author D.V. Kandaskalov)
+1.      At first we can determine, from the given figure, the stoichiometry of the complex
+compound X which is A2B14Cl14, with А – transitional metal, В – nonmetallic element. Now
+                                                                         14      14
+let write schematically the reaction of X formation: 2A + (14 – x )B + x BClx → A2B14Cl14
+
+        If a molecular mass of В is b, and х is the number of Cl atoms we can write:
+                          2.688 14    1.890           14             35.5x
+                            b ∙ x = b + 35.5x ∙ (14 – x ); b = 0.703 ∙ (x – 1) – 1
+
+        We could observe that x > 2. and now we can proceed to checking of х. The checkup
+shows us that only one possible combination is at х = 4 and B is Te. Thus we determined
+two compounds: В – Te, C – TeCl4.
+        To find out metal А we should use the stoichiometry of the X, let y is molar mass of A,
+        0.768     5.346
+then: 2y = y + 2.289; y = 192. Thus, the metal A is Iridium (Ir).
+
+        Then there are two consecutive thermal treatment of Х (Ir2Te14Cl14).
+        We could begin from the end. Second reaction is the heat treatment of the solid residue
+which consists of D and Е (overall mass is 2.73 g). There is formation of the solid compound
+G (1.792 g) and 0.224 L (t = 409.35°С, p = 1 atm) of gaseous mixture F and С. Following
+the mass conservation law, the gaseous’ mixture mass is m(F) + m(C) = 2.73 – 1.792 =
+= 0.938 g. Using the ideal gas law we can find the avarage molar mass of this mixture:
+                              mRT    0.938 ∙ 8.31 ∙ (273.15 + 409.7)
+                          M = pV =           101.325 ∙ 0.224         = 234.5 g/mol
+
+We have known yet that C – TeCl4, thus we could find the molecular mass of F (ТeCla)
+taking into account the equimolarity of the gas mixture: 0.5 ∙ (128 + 35.5a) + 0.5 ∙ 270 =
+                                                    0.4032 ∙ 1
+234.5; a = 2. F – TeCl2.        ν(TeCl2) = 0.082 ∙ (273.15 + 341.1) = 0.008 mol
+
+Now, we could determine the Х compound decomposition. At first, we could find the the
+mass and quantity of formed compound B:
+                                                                              1.024
+         m(B) = 5.346 – 2.133 – 0.597 – 0.008 ∙ 199 = 1.024 g; ν(B) = 128 = 0.008 mol
+
+Thus Х compound decomposition is: Ir2Te14Cl14 → 4TeCl2 + 4Te + D + E. Totally for D
+and E we have the set of atoms Ir2Te6Cl6 , its molar mass is 1365 g/mol. Therefore M(E) =
+     1365 ∙ 0.28
+=       1.28     = 298.6 g/mol, E – IrCl3.
+
+
+                                                   - 11 -

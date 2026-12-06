@@ -1,0 +1,49 @@
+9.6
+
+ Isotope Number of nuclei
+ 1
+  H      1
+ 14
+   N     2
+
+One counts 18 = 2·3·3 lines. The number of lines is i (2 ki Ii + 1), where index I runs over all groups of
+equivalent nuclei, ki is the number of equivalent nuclei in a group, and Ii is the nuclear spin. The nuclear
+spins are I = ½ for 1H and I = 1 for 14N. The factor 2 can only arise from a single 1H. Factors 3 can arise either
+from a single 14N or from two equivalent 1H. In the former case, the three lines have the same intensity,
+in the latter one, they have intensity ratio 1:2:1, which is not observed. Factors 6 or 9 from several
+equivalent 1H or 14N are also excluded by the intensity ratios.
+
+9.7
+
+☐ The photon energy alone is sufficient for cleaving the C-H bond.
+
+☐ The energy for breaking the C-H bond is supplied by the catalyst.
+
+☒ The energy for breaking the C-H bond cannot be discussed separately from bond formation in the same
+reaction step.
+
+☐ The energy for breaking the C-H bond must be supplied by heating the solvent.
+
+Ephoton = h = h c/ = 6.6261·10-34 J s · 3·108 m·s-1 / 439 · 10-9 m = 4.53·10-19 J
+
+For 1 mol photons: Em = NA · Ephoton = 6.0221·1023 mol-1 = 273 kJ/mol. Hence, the absorption of one photon
+is not sufficient to break the bond. The catalyst cannot supply the energy, because it is reformed in the
+catalytic cycle. Indeed, total energy of bond breaking and formation must be considered, which means
+that we cannot conclude without further information whether the step is endothermic.
+
+9.8
+
+ (UV) < (green light) < (red light) < (IR) < (microwave)
+
+9.9
+
+ RG = -zFU° = -RT ln K  K = exp[(zFU/(RT)] = exp[96485 C·mol
+                                                                     -1
+                                                                          · (-0.3 + 1.2) V/(298 K · 8.314 J·mol-1·K)]
+          15
+= 1.666·10 .
+
+9.10
+
+If phosphorescence is half as large und quenching conditions, quenching has the same rate as emission.
+Thus, we have v = k [R] = 1/(8.55·10-7 s) with [R] = 5·10-3 M. We find k = 2.34·108 s-1·M-1.

@@ -1,0 +1,44 @@
+   2.3. – acyltransferases.
+
+
+The 1st enzyme catalyzes dehydrogenation resulting in β-unsaturated acyl derivative (all
+the rest carbon atoms but carbonyl belong to R, and thus are not modified). Addition of wa-
+ter to this unsaturated acyl CoA leads to 3-hydroxyacyl CoA (formation of 2-hydroxyacyl
+CoA is not consistent with the final products given in the task). This is also confirmed by
+the subclass of the 3rd enzyme, which catalyzes oxidative transformation of a hydroxyl
+group into carbonyl one. The 4th enzyme leads to the final products of the cycle as a result
+of thioclastic degradation (transfer of R-CO fragment on a new CoA-SH molecule).
+                 R           S           R            S         R            S
+                                 CoA                      CoA                    CoA
+                         O                   OH   O                 O    O
+                         X                        Y                      Z
+
+
+2. According to the task data, E1 catalyzes two successive reactions. Based on the list of
+reaction types given, two variants are possible for the first stage: either formation of an es-
+ter bond of ribonucleoside phosphate and carbonic acid or kinase reaction. Then thioester
+of carbonic acid (phytanoyl CoA) is formed at the second stage. Two-stage character of E1
+catalyzed reaction is due to a positive change of Gibbs free energy of phytanoyl CoA for-
+mation. This process is possible if only it is conjugated with cleavage of high energy bond
+in NTP.
+
+
+If the first stage is the kinase reaction, one product is possible: residue of phytanic acid
+linked with one phosphate. P:O ratio in this product would be 1:5. Thus, one can conclude
+that intermediate containing either NMP or NTP residue is formed. Note that NDP residue
+is not consistent with further phosphorus-containing products.
+
+
+Finally, the reaction types are: E1 – a), d); E3 – f).
+
+
+3. To decipher nucleotide in E1 catalyzed reaction, a table with P:O molar ratios for all
+possible derivatives of ribonucleotide mono- and triphosphates is of help.
+
+
+Intermediate                 P:O molar ratio if the starting nucleotide contains as a base
+contains                Adenine               Guanine               Uracil             Cytosine
+Monophosphate                1:8                  1:9               1:10                 1:9
+Triphosphate             1:4.66                   1:5               1:5.33               1:5
+
+                                                  138

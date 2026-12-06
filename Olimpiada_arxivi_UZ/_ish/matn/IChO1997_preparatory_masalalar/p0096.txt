@@ -1,0 +1,39 @@
+              29th International Chemistry Olympiad Preparatory Problems
+
+     According to these structures, each unit cell of diamond contains 8 carbon atoms, and
+     each unit cell of silicon carbide contains 4 carbon atoms and 4 silicon atoms.
+
+
+     In diamond, each carbon atom bonds to 4 other carbon atoms forming a tetrahedron. The
+     unit cell of diamond contains 4 of these tetrahedrons, and each one occupies the volume
+     of a small cube having half the edge length of the unit cell.
+
+
+     In silicon carbide, we have a lattice of silicon atoms having a face-centered cubic
+     structure, and 4 carbon atoms that occupy half of the tetrahedral holes available in the
+     cell. The edge of the small cube containing each tetrahedron corresponds to half the
+     edge “d” of the SiC unit cell. From the density of SiC, one can evaluate the volume “V”
+     of the unit cell, the value of “d”, then that of the edge of the small cube. Simple
+     trigonometry allows us to calculate the Si-C distance (dSi-C) then, knowing the atomic
+     radius of carbon, one can calculate the atomic radius of silicon by difference.
+
+      Volume of 1 mole of SiC = M[SiC] / ρ(SiC) = (40.097 g mol-1) / (3.21 g cm-3)
+
+                            Volume of 1 mole of SiC = 12.5 cm3
+
+                V = [(12.5 cm3) / (6.022 x 1023 SiC/mol)] x 4 SiC/unit cell
+
+                                 V = 8.30 x 10-23 cm3 = d3
+
+                             d = (V)1/3 = (8.30 x 10-23 cm3)1/3
+
+                                     d = 4.36 x 10-8 cm
+
+     Each carbon atom is in the center of a small cube in which is the silicon atoms
+     tetrahedron. The length of the edge of the small cube is d/2. The Si-C distance, dSi-C, is
+     half the length of the diagonal passing through the center of the small cube (c/2).
+
+
+
+
+74                                                                July 1997, Montréal Canada

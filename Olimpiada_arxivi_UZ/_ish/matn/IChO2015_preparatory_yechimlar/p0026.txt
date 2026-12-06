@@ -1,0 +1,36 @@
+IChO-2015                                              Solutions to Preparatory Problems
+
+
+Problem 17. Oxidation and inspiration
+
+
+1.     From the IR spectroscopy data it is possible to conclude that adamantane is oxidized to two
+alcohols (X, Y) and one ketone (Z). The adamantane molecule has two non-equivalent carbon
+atoms – secondary one and tertiary one. Thus, we can conclude that one of the products is
+adamantan-1-ol, the second one is adamantan-2-ol. Only the last compound can be oxidized to
+ketone, adamantan-2-one (Z).
+
+
+
+
+2. The oxidation with KMnO4 at room temperature and pH 7-7.5 (system d) is the well-known
+process of the alkene dihydroxylation. The only compound containing 1,2-diol moiety is the
+compound G. It is the first “reagent-product” pair. System a (Swern oxidation) is used for the
+oxidation of alcohols to aldehydes or ketones. The compound F is the only product containing one
+of two of these functionalities. It is a second pair. The epoxide A can be formed by epoxidation of
+the corresponding alkenes with mCPBA only (reagent f). Other reagents are inappropriate for the
+preparation of this compound. Compound D contains hydroxyl group. It allows for excluding all
+oxidants except c and g. However, SeO2 is used for allylic oxidation of alkenes and related
+oxidations of ketones. It is not this case. Therefore, we can conclude that D was synthesized by
+oxidation of hydroxyaldehyde by Ag(NH3)2OH (system g). In turn, SeO2 (reagent c) was used for
+synthesis of allyl alcohol C. Two remaining products are B and E. Two reagents are KMnO4/H2SO4
+under heating (system e) and CrO3/H2SO4 in acetone (system b). Even if we do not know about the
+Jones oxidation, we know that the system e should oxidize methyl groups in toluene derivatives.
+Therefore, phthalic acid (E) was formed by oxidation with system e and 2-methylbenzoic acid (B)
+was obtained from 2-methylbenzaldehyde or 2-methylbenzyl alcohol by Jones oxidation.
+       Therefore, 7 pairs are: A – f; B – b; C – c; D – g; E – e; F – a; G – d.
+
+
+
+
+                                                  26

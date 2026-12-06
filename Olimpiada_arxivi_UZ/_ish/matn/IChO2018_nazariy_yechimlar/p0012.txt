@@ -1,0 +1,67 @@
+                                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+           •   either graphically from the plot – method 1,
+           •   or by solving a system of 2 linear equations using any 2 data points – method 2.
+       Method 1: The dependence in the plot is strongly linear, and it is very easy to draw a straight
+       line passing the centre of each of the circles representing data points. Then, values of the
+                                                  c                                             c
+       linear function may be read, e.g., at ln (2 cinit ) = –15, ca. 0.003145 K−1, and at ln (2 cinit ) = –11,
+                                                       0                                                   0
+       ca. 0.003065 K−1. From these numerical values, the slope follows as
+
+                                       0.003065 K–1 – 0.003145 K–1
+                             slope =                               = – 0.000020 K–1
+                                               –11 – (–15)
+       and the intercept has to be re-calculated to abscissa equal to zero, e.g., as
+
+                  intercept = 0.003065 K–1 + (0 – (–11)) × (–0.000020 K–1 ) = 0.002845 K–1
+       Method 2: For instance, considering the first and the last point, we obtain:
+                           1      1                                               c
+       the first point:      =         = 3.135 × 10–3 K–1                ln (2 init ) = ln (2 × 0.25 × 10–6 ) = –14.5
+                          Tm   319.0 K                                             c0
+
+                           1      1                                               c
+       the last point:       =         = 3.066 × 10–3 K–1                ln (2 init ) = ln (2 × 8.0 × 10–6 ) = –11.0
+                          Tm   326.2 K                                             c0
+
+       A system of two linear equations follows as
+                                                                  °
+                                                  –3   –1       ∆S                          R
+                                       3.135 × 10      K    =        °
+                                                                         – 14.5 ×
+                                                                ∆H                          ∆H°
+                                                                  °
+                                                  –3   –1       ∆S                          R
+                                       3.066 × 10      K    =        °
+                                                                         – 11.0 ×
+                                                                ∆H                          ∆H°
+       which yields the solution
+
+                             ∆S°                                          R
+                               °
+                                 = 2.849 × 10–3 K–1         and               °
+                                                                                  = – 2.0 × 10–5 K–1
+                             ∆H                                          ∆H
+       Common to Methods 1 and 2: The desired thermodynamic quantities follow from there:
+                                         R      8.314
+                               ∆H° =        =           J mol–1 = – 416 kJ mol–1
+                                       slope – 0.000020
+                              intercept           0.002845
+                ∆S° = R ×               = 8.314 ×           J K–1 mol–1 = –1.18 kJ K–1 mol–1
+                                slope             –0.000020
+       Alternative route:
+       It is also possible to consider the linearized dependence implicitly.
+       After the combination of equalities for ΔG°, Km may be expressed in terms of cinit:
+                                                                                  cinit
+                                           ∆H° – Tm ∆S° = RTm ln (2                     )
+                                                                                   c0
+       Then, a set of 2 such equations for 2 different concentrations
+                                                                                  cinit,1
+                                          ∆H° – Tm1 ∆S° = RTm1 ln (2                      )
+                                                                                   c0
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                             11

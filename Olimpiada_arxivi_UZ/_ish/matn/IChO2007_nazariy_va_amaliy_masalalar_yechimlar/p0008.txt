@@ -1,0 +1,55 @@
+Problem 3. Unstable chemical reactions
+Many chemical reactions display unstable kinetic behavior. At different conditions
+(concentrations and temperature) such reactions can proceed in various modes: stable, oscillatory
+or chaotic. Most of these reactions include autocatalytic elementary steps.
+
+Consider a simple reaction mechanism involving autocatalytic step:
+                                      B  2X  k1
+                                                    3X
+                                        X  D  k2
+                                                    P
+(В and D are reagents, X is an intermediate and P is a product).
+
+3.1.1 Write down the overall reaction equation for this two-step mechanism. Write the rate
+equation for X.
+
+3.1.2 Deduce a rate equation using steady-state approximation. Find the orders:
+ (i) a partial reaction order with respect to B;
+ (ii) a partial reaction order with respect to D;
+(iii) the overall order of a reaction.
+
+Let the reaction occur in an open system where reagents B and D are being continuously added
+to the mixture so that their concentrations are maintained constant and equal: [B] = [D] = const.
+
+3.2.1 Without solving the kinetic equation draw the kinetic curve [X](t) for the cases: 1) [X] 0 >
+k2/k1; 2) [X] 0 < k2/k1.
+
+3.2.2 Without solving the kinetic equation draw the kinetic curve [X](t) for the case when the
+reaction proceeds in a closed vessel with the initial concentrations: [B] 0 = [D] 0, [X] 0 > k2/k1.
+
+Much more complex kinetic behavior is possible for the reactions with several intermediates.
+Consider a simplified reaction mechanism for cold burning of ethane in oxygen:
+                                                     k1
+                                   C2 H 6  X  ...    2X
+                                           k2
+                                    X  Y  2Y  ...
+                                                       k3
+                                     C2 H 6  Y  ...    2P
+Under specific conditions this reaction displays oscillatory behavior.
+
+Intermediates are peroxide C2H6O2 and aldehyde C2H4O, P is a stable product.
+
+3.3.1 Identify X, Y, and P. Fill the blanks in the reaction mechanism.
+
+Behavior of unstable reactions is often controlled by temperature which affects the rate
+constants. In the above oxidation mechanism oscillations of concentrations are possible only if k1
+ k2. Parameters of the Arrhenius equations were determined experimentally:
+                       Step              A, cm3mol–1s–1        EA, kJmol–1
+                                                    11
+                         1                   1.010                   90
+                                                    12
+                         2                   3.010                  100
+3.4.1 What is the highest temperature at which oscillatory regime is possible? Show your
+calculations.
+
+                                                                          Official English version

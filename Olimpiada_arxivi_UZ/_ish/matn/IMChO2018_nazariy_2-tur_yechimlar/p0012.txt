@@ -1,0 +1,42 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+2nd theoretical tour                                                                          Solutions
+Problem 3 (authors Volochnyuk D.M., Gorlova A.A.)
+      To successfully solve this problem, the brute force approach is not effective. Despite the
+problem could be solved " brute force" it contains a large number of hints in different parts and a
+more efficient method for its solution is the analysis of the data and its assembly according to the
+"puzzle principle”.
+      To decipher and calculate the empirical formula of halomon, it is necessary to pay attention to
+the fact that in both syntheses the starting compound has 10 carbon atoms, and there are no reagents
+able to lengthening or shortening of the carbon skeleton. Therefore, it is rational to assume that
+halomon also contains 10 carbon atoms. In addition, the picture of the molecular peak, as well as
+the regents of the functionalization of β-myrcene, indicate that the halomon molecule contains both
+bromine and chlorine atoms. Based on the analysis data (n(CO2):n(H2O) = 24.9:12.5 = 2:1), the
+general equation of halomon and its combustion could be written as:
+                   С10Н10∙x(HCl)∙y(HBr) + 12.5O2 = 10CO2 + 5H2O + xHCl + yHBr
+      Then the molecular mass of halomon is 1.00 ∙ 10 / n(CO2) = 401.6. Accordingly, the
+"contribution" x (HCl) + y (HBr) in the formula unit will be 271.6. This value is realized by two
+HBr molecules and three HCl molecules, which is confirmed by the mass of the silver bromide and
+chloride mixture formed (1.00 ∙ 2 ∙ 187.77 / 401.6 + 1.00 ∙ 3 ∙ 143.32 / 401.6 = 2.01 г).
+      So the empirical formula of Halomon is C10H15Br2Cl3, indicating the degree of unsaturation is
+1, possible in a case of cycle in the structure or a double bond. The first assumption about the cycle
+is discarded by the indication of the stereochemical indexes of halomon (when the terpene skeleton
+is cyclized the maximum cycle is 5, and accordingly there would be no stereochemical index 6-R)
+(3 points for the formula proved by calculations).
+      The further solution of the problem should be continued by the analysis of the second scheme.
+Based on the general scheme of chiral (inter)halogenation and the formula of F, it is easy to
+decipher the compounds E and F, and it is easy to see that compound A is a racemate of F:
+
+                     Cl                       Cl                    Cl
+                HO
+
+                          Br      E                 Br      F             Br       A
+
+      Further, analysis of the second scheme shows that compound G must be allyl alcohol could be
+subjected into chiral halogenation but giving opposite configuration compared to the first stage
+(different enantiomers of the catalyst were used). Then the second scheme takes a complete view
+and the structure of the natural halomon is revealed:
+
+
+
+
+                                                   - 12 -

@@ -1,0 +1,40 @@
+Name:                                                         Student Code:
+
+I-2-4   Determine from the data given above, using the values corrected for the solvent impurities, the
+        slope m and the intercept b of the calibration curve A = m c + b.
+
+Answer:
+
+
+
+Calculation of m:
+
+
+
+
+Calculation of b:
+
+
+
+
+\The duplicate analyses of a water sample are given below. The measurements have been performed at
+a wavelength of 543 nm and in a 2.000 cm cuvet.
+        water sample                    absorbance
+        analysis 1                      0.562
+        analysis 2                      0.554
+For the calculation of the concentration of the nitrite nitrogen (c in ppm) the equation obtained by the
+method of least squares
+        corrected absorbance = 0.1769 c + 0.0015
+may be applied, using the measurements in a 1.000 cm cuvet.
+
+I-2-5   Calculate the average nitrite nitrogen concentration in ppm and g mL-1. Hint: Take the blank
+        from problem I-2-4.
+
+        Answer:
+
+        Calculation:
+
+
+
+
+Official Version                                                                                    6

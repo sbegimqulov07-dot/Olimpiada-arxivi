@@ -1,0 +1,50 @@
+                                                                                                  S5-4
+Theory - SOLUTIONS
+
+
+                                                                                                             English (Official)
+
+
+
+  Let N be the total number of MoS2 spherical particles and R be the radius of each sphere. The total
+  volume of all spheres is equal to the total volume of the MoS2 phase:
+                                                                    1.235 𝑔 ⋅ 0.0428 160.07 𝑔 10−3 𝑘𝑔
+                                           𝑚𝑐𝑎𝑡 ⋅𝑤𝑀𝑜                                 ⋅ 𝑚𝑜𝑙 ⋅ 𝑔
+                                           𝑀𝑊(𝑀𝑜) ⋅𝑀𝑊 (𝑀𝑜𝑆2 )
+                                                                        95.95 𝑔
+  𝑉 (𝑀 𝑜𝑆2 ) =   𝑁 34 𝜋𝑅3 = 𝑚(𝑀𝑜𝑆 2)
+                            𝜌(𝑀𝑜𝑆2 )   =        𝜌(𝑀𝑜𝑆2 )        =        𝑚𝑜𝑙
+                                                                                          𝑘𝑔
+                                                                               5.06 ⋅ 103 𝑚
+                                                                                                        = 1.74 ⋅ 10−8 𝑚3
+                                                                                           3
+
+  1 pt for the formula of total volume being equal to the volume of all spheres, 1 pt for the formula for
+  calculation of total volume as mass divided by density, 1 pt for correct calculations
+
+  The total number of sulfur atoms on the surface of all spheres is equal to the total number of ex-
+  changed sulfur atoms. Therefore, the total area of all MoS2 spheres can be calculated as follows:
+                                                                                                            −19
+                                                                                                                𝑚2
+  𝐴(𝑀 𝑜𝑆2 ) = 𝑁 4𝜋𝑅2 = 𝑛(𝑆)𝑠𝑢𝑟𝑓𝑎𝑐𝑒 ⋅𝑁𝐴 ⋅ 2⋅𝐴𝑆 +2 𝐴𝑀𝑜 = 1.02⋅10−5 𝑚𝑜𝑙⋅6.022⋅1023 ⋅𝑚𝑜𝑙−1 ⋅ (2⋅3.00 + 5.00)⋅10
+                                                                                                     2             =
+  3.38 𝑚2
+  1 pt for the formula of total surface area being equal to the surface of all spheres, 1 pt for the formula
+  for calculation of total surface, 1 pt for correct calculations
+
+  The radius R can be calculated from the ratio of the total volume over the total surface area:
+   𝑉 (𝑀𝑜𝑆2 )   𝑅     1.74⋅10−8 𝑚3
+   𝐴(𝑀𝑜𝑆2 ) = 3 =       3.38 𝑚2   = 5.15 ⋅ 10−9 𝑚
+  𝑅 = 3 ⋅ 5.15 ⋅ 10−9 𝑚 = 15.5 𝑛𝑚
+  1 pt for the formula, 1 pt for correct calculations
+
+  If 𝑛(𝑆)𝑠𝑢𝑟𝑓𝑎𝑐𝑒 = 1.53 ⋅ 10−5 𝑚𝑜𝑙 was used:
+  𝐴(𝑀 𝑜𝑆2 ) = 5.07 𝑚2 and 𝑅 = 10.3 𝑛𝑚
+
+
+
+In reality, the isotopically-labeled atoms from the surface diffuse into the bulk and the non-labeled atoms
+from the bulk travel to the surface, undergoing a gradual exchange (Figure 3A). Therefore, for a given
+moment, the fraction of the labeled atoms inside the particle decreases from the surface of the particle
+to its center. Simultaneously, with an increase in time of exchange, the involvement of bulk atoms to the
+exchange reaction increases, as sketched in Figure 3B.

@@ -1,0 +1,62 @@
+                  H     O                               O                                      O
+                                H                 H             H                          H           H
+
+
+
+
+                  H             H                 H                 H                      H           H
+                        O                               O                                      O
+                            1                               2                                      3
+
+                  H     O                               O                                      O
+                                H                 H                 H                      H           H
+
+
+
+
+                  H             H                 H                 H                      H           H
+                        O                               O                                      O
+                            4                                   5                                  6
+
+6.3     Which single isomer of the six stereoisomers 1-6 of B shown above did they
+        isolate?
+
+After prolonged heating (15h, 120°C) of the originally isolated stereoisomer B (melting point
+mp: 157°C), Diels and Alder obtained two new stereoisomers E (mp: 153°C) and F (mp:
+163°C). Equilibration of B with a catalytic amount of a strong base at 25°C gave a further
+stereoisomer G (mp: 184°C).
+
+                                    B                                   E     +        F
+                                    10%                                 20%       70%
+
+                                    B                                   G
+                                    60%                                 40%
+
+
+6.4     Decide the questions on the answer sheet concerning the Diels-Alder reaction.
+        Hint: You do not need to know, which of the six stereoisomers 1 - 6 (shown above)
+        corresponds to either E, F or G in order to anwer this question.
+
+The Diels-Alder reaction plays also an important role in the following reaction sequence.
+
+                                                                                                           OMe
+
+          O                     CO2Me   strong base
+                                        strong base                      strong
+                                                                         strongbase
+                                                                                base                       OMe
+              +                                             I                              K                     L
+                  MeO           CO2Me                                                                      ∆
+                                                      C12H16O5                         C11H12O4
+
+          ∆                             OMe
+
+        - CO2                           CO2Me
+        - MeOH
+
+
+6.5     Draw the structures for I, K and L.
+        Hints: - K has only one methyl group.
+               - L is the Diels-Alder adduct of K and the alkene shown.
+
+final                                                                                                            14

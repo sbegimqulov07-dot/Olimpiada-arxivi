@@ -1,0 +1,42 @@
+53rd International Mendeleev Olympiad, 2019                                                 Saint Petersburg
+2nd theoretical tour                                                                               Solutions
+Problem 2 (authors Rozantsev G.M., Shved E.N.)
+1.    For the first-order reaction ln(Cº/C) = kt, at t1/2 C = C0/2, k = (ln2)/t1/2. Then kobs =
+
+(ln2)/(170∙60) = 6.80∙10−5 s−1 (0.5 points). On the assumption of A ⇆ A′ (k1; k−1), A′H ⇆ A′ + H+
+
+(Ka) and material balance CА = [A] + [A′] + [A′H] = [A] + k1[A]/k−1 + (k1[A][H+])/Kak−1; [A] =
+CAKak−1/(Kak−1 + Kak1 + k1[H+]); kobs = Kak−1/(Kak−1 + Kak1 + k1[H+]) (1 point), i. e. reaction rate
+depends on pH. (1.5 points).
+2.    By      the      equation      ln(k2/k1) = Ea(1/T1 – 1/T2)/R,   Ea = RT1T2ln(k2/k1)/(T2 − T1)       =
+8.314∙373∙318∙(ln(4.018∙10−6/3.110∙10−10))/(373 – 318) = 169736 J/mol. ∆H# = Ea − nRT =
+169736 – 8.314∙373 = 166635 J/mol. From the Arrhenius equation k = Ae–Ea/RT lnA = lnk + Ea/RT =
+ln(4.018∙10−6) + 169736/(8.314∙373) = 42.31. The entropy of the intermediate formation ∆S# =
+R(lnA – lnT – ln(kB/h) – 1) = 8.314(42.31 – ln373 – ln(1.381∙10−23/6.626∙10−34) – 1) =
+96.69 J/mol∙K. The Gibbs energy ∆G# = ∆H# − T∆S# = −RTlnK#; 373∙96.69 – 166635 =
+8.314∙373∙lnK#; K# = 5.18∙10−19 (2 points).
+3.    Two-stage mechanism:
+
+
+
+
+r = k2CA′; dCA′/dt = 0; k1CA=(k−1 + k2)CA′; then rate r = [k1k2/(k−1 + k2)]CA r = kobsCA, where kobs =
+k1k2/(k−1 + k2) (2 points).
+
+4.    In alkaline medium A + OH− ⇆ A′OH− (k3; k−3),            A′OH− → B +OH− (k4), r = k4СA′OH
+dСA′OH/dt = 0, k3СA∙СOH− = (k−3 + k4)СA′OH−. Rate r = [k3k4/(k−3 + k4)]СAСOH− = kobsСAСOH−. Hence
+kobs = r/(СAСOH−) = r/(0.01СOH−). At any pH from the table kobs = 0.54 L/mol∙s (2 points)
+5.    Rate r = kobsСAСOH− = 0.54∙0.01∙10−9 = 5.40∙10−12 mol/L∙s (3 points)
+The two-stage mechanism considers both acidic and alkaline medium data.
+
+6.    I stage: A + H2O ⇆ A′H2O (k1; k−1); A′H2O → B + H2O (k2), considering pseudo-order (СH2O
+
+>> СA), r = kСA. II stage: A + OH− ⇆ A′OH− (k3; k−3), A′OH− → B + OH− (k4), r = k′СAСOH-. Total
+equation: r = kСA + k′СAСOH- = (k + k′СOH-)СA = kobsСA         (Total 2 points)
+7.    For 45ºС, the rate constant k is found from the equation: r = (3.11∙10−10 + 0.54∙10−9)·0.01 =
+8.51∙10−10 mol/L∙s, which coincides with the experimental value 8.50∙10−10 mol/L∙s (2 points)
+
+
+
+
+                                                    -2-

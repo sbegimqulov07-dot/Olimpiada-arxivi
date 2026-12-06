@@ -1,0 +1,36 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: THEORETICAL
+
+
+
+ Solution:
+
+
+23.1.
+
+At (𝑡 = 0), we set [𝐴] = [𝐴]0 and [𝐵] = 0.                                  (Eq. 1)
+At (𝑡 = ∞), [𝐴] = 0 and [𝐵] = [𝐴]0                                          (Eq. 2)
+
+𝐴 = Ɛ𝑏𝐶        0.084 = Ɛ𝐴 . 5. (4 × 10−6 )     Ɛ𝐴 = 4200 𝑑𝑚3 . 𝑚𝑜𝑙 −1 . 𝑐𝑚−1
+               0.317 = Ɛ𝐵 . 5. (4 × 10−6 )     Ɛ𝐵 = 15850 𝑑𝑚3 . 𝑚𝑜𝑙 −1 . 𝑐𝑚−1
+
+23.2. Applying Beer’s law gives
+
+𝐴0 = Ɛ𝐴 𝑏 [𝐴]0                                                              (Eq. 2)
+𝐴∞ = Ɛ𝐵 𝑏 [𝐵]                                                               (Eq. 3)
+𝐴𝑡 = Ɛ𝐴 𝑏 [𝐴]𝑡 + Ɛ𝐵 𝑏 [𝐵]𝑡                                                  (Eq. 4)
+
+ 𝑡/𝑠    [𝐴]             𝑙𝑛[𝐴]
+ 0      4 × 10–6        –12.4292
+ 20     3.5708 × 10–6   –12.5427
+ 60     2.8412 × 10–6   –12.7713
+ 120    1.9914 × 10–6   –13.1266
+ 160    1.5708 × 10–6   –13.3639
+ 200    1.2532 × 10–6   –13.5898
+
+Evidently the reaction shown in the Figure plotted by using values written in the Table is first-
+order over the period of time.
+
+
+
+
+                                                                                             150

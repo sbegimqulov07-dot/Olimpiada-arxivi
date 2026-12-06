@@ -1,0 +1,33 @@
+8. xz and yz planes
+
+
+
+
+9. An orbital is symmetric with respect to a symmetry element if it remains the same when the
+   symmetry operation is applied. An orbital is antisymmetric with respect to a symmetry
+   element if it changes to its opposite when the symmetry operation is applied. The results
+   are gathered in the diagram below.
+
+10. As a general rule, interactions between two orbitals implying two electrons with the same
+    symmetry lead to a stabilization inversely proportional to the difference of energy between
+    the two orbitals. On the contrary, an interaction between two orbitals implying four
+    electrons destabilizes the complex. Two orbitals have the same symmetry if all the
+    symmetry elements are the same for each of the fragments. Moreover, all valence electrons
+    have to be considered for tungsten to fill the d orbitals. Thus, 6 electrons for the metallic
+    core and 2 electrons for hydrogen molecules are considered. One has to use Aufbau and
+    Pauli principles. The result is depicted on the diagram below.
+
+11. For all conformations, dz² and dx²-y² interacts with σH2.
+    For conformation (1), only dxz interacts with σH2.
+    For conformation (2), only dyz interacts with σH2.
+
+
+
+
+    In conformation (1), σ* is SA (symmetric for xz plane and antisymmetric for yz plane) and
+    in conformation (2), σ* is AS. So in conformation (1), σ* interacts with dxz (same symmetry
+    SA), while in conformation (2) it interacts with dyz. In conformation (1), the energies of the
+    two interacting parts are the closest, thus leading to an enhanced stabilization.
+
+
+51st IChO – Preparatory problems – Solutions                                                   11

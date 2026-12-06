@@ -1,0 +1,52 @@
+40th International Chemistry Olympiad                                   Preparatory Problems
+
+                          [AgCl]total
+     Therefore [Cl–] =                = 1.34 mol/dm3.
+                             Lβ
+     [KCl]total = [Cl–] + 2[AgCl2–] ≈ [Cl–] = 1.34 mol/dm3.
+
+c)   Zn + 2 H+ → Zn2+ + H2
+
+d)   Cu2+ ions:
+     Since Eº(Cu2+/Cu) > Eº(Cu2+/Cu+) >> Eº(Zn2+/Zn), the preferred reaction is:
+     Cu2+(aq) + Zn(Hg) → Cu(s) + Zn2+(aq)
+     Cr3+ ions:
+                            3 ⋅ ( −0.74 V) − 2 ⋅ ( −0.90 V)
+     Eº(Cr3+/Cr2+) =                                        = −0.42 V
+                                           1
+     Since Eº(Cr3+/Cr2+) > Eº(Cr3+/Cr) >> Eº(Zn2+/Zn) > Eº(Cr2+/Cr), the preferred reaction
+     is:
+     2 Cr3+(aq) + Zn(Hg) → 2 Cr2+(aq) + Zn2+(aq)
+     VO2+ ions:
+     VO2+ + 2H+ + e– → VO2+ + H2O
+     At pH = 1 Eº‘(VO2+/VO2+) = 1.00 V + 0.059 V·lg 0.12 = 0.88 V.
+     VO2+ + 2H+ + e– → V3+ + H2O
+     At pH = 1, Eº‘(VO2+/V3+) = 0.36 V + 0.059 V·lg 0.12 = 0.24 V.
+     Eº(V3+/V2+) = –0.255 V
+     Since all three half-reactions have a standard potential higher than the Zn2+/Zn
+     system, vanadium reaches an oxidation number of +2. The standard potential for
+     further reduction is lower; therefore the preferred reaction is:
+     2 VO2+(aq) + 3 Zn(Hg) + 8 H+(aq) → 2 V2+(aq) + 3 Zn2+(aq) + 4 H2O(l)
+
+e)   Amalgamation supposedly does not change the zinc potential.
+     Cu2+(aq) + Zn(Hg) → Cu(s) + Zn2+(aq)
+     The number of electrons is n = 2.
+     Eºcell = 0.34 V – (–0.76 V) = 1.10 V.
+                o
+            nFE cell
+
+     K1 = e RT          = 1.6 ⋅ 1037
+
+
+     2 Cr3+(aq) + Zn(Hg) → 2 Cr2+(aq) + Zn2+(aq)
+     The number of electrons is n = 2.
+     Eºcell = –0.40 V – (–0.76 V) = 0.36 V.
+                 o
+              nFEcell
+
+     K2 = e    RT
+                        = 1.5 ⋅ 1012
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                       67

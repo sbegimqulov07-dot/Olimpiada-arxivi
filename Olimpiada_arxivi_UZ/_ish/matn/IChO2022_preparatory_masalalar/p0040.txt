@@ -1,0 +1,37 @@
+Problem 14. Cyclopropanes
+      Cyclopropane is the smallest possible saturated three membered cyclic structure. An
+unsubstituted cyclopropane, though highly strained, possesses enough kinetic stability with a Baeyer
+strain energy of 115 kJ mol−1 and offers limited synthetic potential. Introducing electron-accepting
+and electron-donating groups to cyclopropanes offers a method for increasing reactivity over their
+unsubstituted counterparts through C–C bond activation from the ‘push-pull’ effect, leading to the
+formation of 1,3-dipoles, in which the negative charge is stabilized by the acceptor while the positive
+charge is stabilized by the donor.
+
+
+
+
+     Formal cycloadditions of activated D-A (D, electron-donating group; A, electron-accepting
+group) cyclopropanes with a variety of electrophilic unsaturated C=C or C=X bonds are a valuable
+tool for accessing highly functionalized carbocyclic and heterocyclic systems. Because of the dual
+electrostatic character of the intermediate 1,3-zwitterion, the cyclization can begin with either an
+electrophilic or nucleophilic reaction with the intermediate 1,3-dipole. Very high regioselectivity is
+observed in all these reactions, as the partially negatively charged center of the reaction partner
+preferentially attacks the donor-substituted carbon atom of the three-membered ring. Ring opening is
+usually triggered by a LUMO-lowering Lewis acid catalyst through coordination of the electron-
+withdrawing substituent, very often via chelation to a diester, facilitating the attack by a nucleophile.
+
+
+
+
+     The benefits of intramolecularity for ring-opening cyclization reactions of cyclopropanes
+include increased reactivity, milder reaction conditions, better control of diastereoselectivity, and
+rapid formation of polycyclic structures. In the case that the 1,2-dipole (X = Y) is connected to C-2
+of cyclopropane, depending on the regioselectivity initiated by the difference of polarities of the
+internal and external atoms in the 1,2-dipole, the intramolecular [3+2] formal cycloadditions can be
+classified into two types: ‘Intramolecular Cross-Cycloaddition (IMCC)’ and ‘Intramolecular Parallel-
+Cycloaddition (IMPC)’.
+
+
+
+
+   54th IChO – Preparatory Problems                                                                39

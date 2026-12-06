@@ -1,0 +1,59 @@
+                  29th International Chemistry Olympiad Preparatory Problems
+
+     cZn2 + = 1. 000 + ∆c Zn2 +
+
+     cH + = 1. 000 − ∆c H +
+
+     where ∆c Zn2 + is the increase of the concentration of Zn2+ caused by Zn dissolution and
+     ∆c H + is the decrease of the concentration of H + . Bearing in mind that ∆ c Zn2 + = 2∆ c H+ ,
+     one may rewrite the above equations as follows:
+
+     cZn2 + = 1. 000 + ∆c Zn2 +
+
+     cH + = 1. 000 − 2 ∆c Zn2+
+                                                    cZn2 +
+     Substituting these two formulae into             2
+                                                           = 2. 068 × 1067 , one gets the following relation:
+                                                    cH +
+
+          1 + ∆cZn 2 +
+                               = 2.068 × 10
+                                              67
+
+     (1 − 2 ∆c )
+                           2
+                  Zn 2 +
+
+
+
+
+     which leads to the following quadratic equation (for simplicity we introduce the
+     following coefficient a = 2.068 × 1067 ):
+
+
+                                     (
+                1 + ∆cZn 2 + = a 1 − 4 ∆c Zn 2 + + 4 ∆c Zn 2 +
+                                                          2
+                                                                 )
+     or
+                4 a ∆cZn 2 + − (4 a + 1) ∆ c       + a −1= 0
+                      2
+                                            Zn 2 +
+
+
+
+     Bearing in mind the very large value of a ( a = 2.068 × 1067 ), thus remembering that
+     4 a + 1 ≅ 4 a and that a − 1 ≅ a , one may rewrite the above equation as follows:
+
+     4 a ∆c 2Zn2 + − 4 a ∆cZn 2+ + a = 0
+
+
+     A solution of this quadratic equation leads to the following value of the increase of
+     concentration of Zn2 + : ∆c Zn2 + = 0. 500 M . The respective concentrations of Zn2 + and H +
+     when the dissolution of Zn ceases are c Zn 2+ = 1.500 M and cH + = 0.000 M . Thus the
+     dissolution of Zn ceases when all HCl is consumed in the process.
+
+
+
+
+40                                                                         July 1997, Montréal Canada

@@ -1,0 +1,54 @@
+    n(O2) = 0 mol (limiting)
+    n(HgO) = 2 ξmax = 1.3·10‒2 mol
+
+6. M(HgO) = 200.6 + 16.0 = 216.6 g mol‒1
+   m(HgO) = n(HgO) × M(HgO) = 2.8 g
+
+7. Correct statement: The yield is not maximum.
+   Relative difference: (2.8 ‒ 2.3) / 2.8 = 18%, which is a rather high discrepancy: Lavoisier
+   did not reach the maximum yield (maybe for kinetic reasons?).
+   The other statements are not satisfactory as they would explain an apparent yield higher
+   than expected.
+
+
+
+Problem 8. Which wine is it? Blind tasting challenge
+1. Half-reactions:
+   C6H12O6(s) + 12 H+(aq) + 12 e− = 3 C2H6O(l) + 3 H2O (l)
+   C2H6O(l) + 3 H2O(l) = 2 CO2(g) + 12 H+(aq) + 12 e−
+   Hence:
+   C6H12O6(s) = 2 C2H6O(l) + 2 CO2(g)
+   No, this reaction does not require the presence of dioxygen.
+
+2. ΔrH°(298 K) = 2 ΔfH°(C2H6O(l)) + 2 ΔfH°(CO2(g)) – ΔfH°(C6H12O6(s))
+                 = –67.0 kJ mol‒1
+   ΔrS°(298 K) = 2 S°m(C2H6O(l)) + 2 S°m (CO2(g)) – S°m (C6H12O6(s))
+                 = 536.5 J mol‒1 K‒1
+   ΔrG°(298 K) = ΔrH°(298 K) – T ΔrS°(298 K) = –226.9 kJ mol‒1
+   Yes, this reaction generates heat because ΔrH° < 0.
+
+3. C6H12O6(s) + 6 O2(g) = 6 CO2(g) + 6 H2O(l)
+   Yes, this reaction requires the presence of dioxygen.
+
+4. Half-reactions:
+   (1) C2H6O(l) + H2O (l) = C2H4O2(l) + 4 H+(aq) + 4 e−
+   (2) Cr2O72–(aq) + 14 H+(aq) + 6 e− = 2 Cr3+(aq) + 7 H2O(l)
+   Hence:
+   2×(2) + 3×(1):
+   2 Cr2O72–(aq) + 3 C2H6O(l) + 16 H+(aq) = 4 Cr3+(aq) + 3 C2H4O2(l) + 11 H2O(l)
+
+5. ΔrG°(Cr2O72–/Cr3+) = – 6FE°(Cr2O72–/Cr3+)
+   ΔrG°(C2H4O2/C2H6O) = – 4FE°(C2H4O2/C2H6O)
+   Hence ΔrG° = 12F(E°(C2H4O2/C2H6O) – E°(Cr2O72–/Cr3+)) = –RTlnK°
+   And K° = 10231
+   K° >> 1, so the reaction can be used to determine the concentration of alcohol in wine.
+
+6. pH = –log[H3O+] = –log(c(H2SO4)) = 1
+
+7. At the equivalence point, n(H3O+) = n0(H3O+) – 8V0 ×[Cr2O72–] = 1·10–2 – 8 × 1.00·10–1 ×
+   5·10–3 = 6·10–3 mol.
+   Hence, pH = –log[H3O+] = 1.3 taking into account the dilution.
+   No, because the pH does not change significantly along the reaction course.
+
+
+51st IChO – Preparatory problems – Solutions                                                 15

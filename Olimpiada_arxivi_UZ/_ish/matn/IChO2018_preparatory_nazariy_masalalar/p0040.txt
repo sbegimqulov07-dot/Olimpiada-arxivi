@@ -1,0 +1,43 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 18. The fox and the stork
+A fox one day invited a stork to dinner, and being disposed to divert himself at the expense of
+his guest, provided nothing for the entertainment but some thin soup in a shallow dish. This the
+fox lapped up very readily, while the stork, unable to gain a mouthful with her long narrow bill,
+was as hungry at the end of dinner as when she began. The fox meanwhile professed his regret
+at seeing her eat so sparingly and feared that the dish was not seasoned to her mind.
+The stork said little, but begged that the fox would do her the honour of repaying her visit.
+Accordingly, he agreed to dine with her on the following day. He arrived true to his appointment
+and the dinner was ordered forthwith.
+When the meal was served up, the fox found to his dismay that it was contained in
+a narrow-necked vessel, down which the stork readily thrust her long neck and bill, while he was
+obliged to content himself with licking the neck of the jar. Unable to satisfy his hunger, he retired
+with as good a grace as he could, observing that he could hardly find fault with his entertainer,
+who had only paid him back in his own coin.
+
+
+
+
+An alternative end of the fable (instead of the grey sentence) could be:
+However, as the fox was very clever, he took a look around and found a solution to his problem.
+There were many pebbles lying around. The fox did not hesitate even for a moment and started
+to throw them inside the jar of soup. The stork was shaking her head in confusion as the fox
+kept throwing the pebbles in, until the moment that the surface of the soup reached the brim of
+the jar. Then the fox turned to the stork with a smirk on his face and said: “Of course I will taste
+it,” and started to eat the soup.
+
+A minimum volume of the soup in the jar is necessary for the fox to succeed. This volume is
+related to the total volume of the pebbles eventually present in the jar. This total volume is
+related to the number, size and way of arrangement of the pebbles.
+Let us approximate the situation by a geometrical model:
+      The jar is approximated as a perfect cylinder with a diameter of 10.0 cm and a height of
+       50.0 cm.
+      A pebble is approximated as a perfect hard-sphere.
+      All the spheres have the same diameter.
+      The spheres are arranged as close as possible so that they touch each other.
+      The soup is approximated by water.
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu           39

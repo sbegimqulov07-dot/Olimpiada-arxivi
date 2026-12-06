@@ -1,0 +1,28 @@
+53rd International Mendeleev Olympiad, 2019                                                             Saint Petersburg
+2nd theoretical tour                                                                                           Solutions
+
+                              −       2−
+                                                                  [H + ]       K 
+    c( H 2 A) = [ H 2 A] + [ HA ] + [ A ] + [ H 2 A]complexed =         + 1 + a,2+  [ HA− ] + α complexed c( H 2 A) ⇒
+                                                                  K a,1       [H ] 
+                    [H + ]       K  [ HA− ]           10−3.5               4.26 ⋅10−5  1.95 ⋅10−3
+ α complexed = 1 −         + 1 + a,2+           = 1−                 + 1 +                           = 0.690 (69.0%)
+                    K                   c( H A)              ⋅    −4             −3.5
+                    a,1         [ H  ]      2          9.12   10             10          1.4 /150
+7.      The precipitate is formed when the product of equilibrium concentrations of K+ и HA– ions
+exceeds the value of Ksp.
+                              [ K + ][ HA− ] > K sp ⇒ [ K + ] ⋅ с( H 2 A) ⋅ α ( HA− ) > K sp
+                               1.0 1.4         [ H + ]K a,1
+                                  ⋅    ⋅ + 2      +
+                                                                       > 5.00 ⋅10−5
+                               39 150 [ H ] + [ H ]K a,1 + K a,1 K a,2
+                                  [ H + ] = 1.13 ⋅10−5 ⇒ pH = 4.95
+                                    +                −3
+                                   [ H ] = 3.44 ⋅10 ⇒ pH = 2.46
+       The pH range: 2.46 – 4.95 (1 point for the condition for precipitate formation, 1 point for the
+equation, 0.5 point each for upper and lower bounds of the range, total 3 points).
+
+
+
+
+                                                          - 32 -

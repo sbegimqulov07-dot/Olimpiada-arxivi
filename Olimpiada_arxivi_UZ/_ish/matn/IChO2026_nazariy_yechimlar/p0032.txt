@@ -1,0 +1,36 @@
+                                                                           Q4-6
+Theory
+
+
+
+                                                                                      English (Official)
+
+
+  4.9    Using the value from 4.4, calculate the total number of fissions, TN, during         4.0 pt
+         the nuclear explosion. Calculate the mass, m, of enriched uranium used in the
+         explosion (in kg), assuming it contained 90% by mass of the 235 U isotope, and
+         33% of the 235 U underwent fission.
+         If you did not get an answer for 4.4, use Δ𝐸 = 200 MeV.
+         SOLUTION:
+         Explosion energy 𝐸 = 30.0 × 103 ton × 4.184 GJ ton−1 = 1.2552 × 1014 J
+         Using energy per fission from 4.4:
+         185.2 MeV × 1.602 × 10−13 J MeV−1 = 2.967 × 10−11 J
+                                  14
+         𝑇𝑁 = 𝐸 𝐸      = 1.2552×10−11 = 4.23 × 1024 fissions
+                 fission  2.967×10
+           235        𝑁       4.27×1024
+         𝑛( 𝑈 ) = 𝑁 =                      = 7.03 mol
+                       𝐴  6.022×1023 mol−1
+                                      −1
+         𝑚 = 7.03 mol × 235.04 g mol = 1.65 × 103 g = 1.65 kg
+         Accounting that enriched uranium contains 90% of 235 U isotope and only 33%
+         is undergoing decay process:
+            1.67
+         0.9×0.33
+                  = 5.56 kg
+         𝑇 𝑁 = 4.23 × 1024 fissions
+         𝑚 = 5.56 kg
+         4 points total: 2 points for the correct number of fissions; 1 point if the answer
+         is incorrect but the relevant calculation exists. 2 points for the correct mass of
+         enriched uranium; 1 point if the answer is incorrect but the relevant calculation
+         exists.

@@ -1,0 +1,40 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+      MO theory shows that Li2(g) has a bond order of 1, while Be2(g) has no net
+      bonding character.
+
+PROBLEM 10.
+a).   In a 100 g sample:
+      40.02 g is C: this is equivalent to (40.02/12.011) = 3.332 moles of C atoms
+      6.75 g is H: equivalent to (6.75/1.00797) = 6.697 moles of H atoms
+      53.23 g is O: equivalent to (53.23/15.9994) = 3.327 moles of O
+      Ratio (C:H:O) = 1.001 : 2.013: 1, therefore the empirical formula is CH2O.
+b).   ∆Tf = Kf M, where ∆Tf is the freezing-point depression and M is the molality of
+      the solution. First step is to determine the solution's molality:
+      ∆Tf = 6.60 - 2.02 = + 4.58 °C
+
+      M = ∆Tf / Kf, so M = 0.229 mol kg-1.
+
+      Next step is to determine the solvent mass:
+      Mass of solution = density × vol = 0.777 g mL-1 × 500 mL × 10-3 kg g-1 = 0.3885
+      kg
+      Mass of solute = density × vol = 10.44 g (or 0.01044 kg)
+      Mass of solvent = 0.3885 – 0.01044 kg = 0.3781 kg
+      Molality is defined as the moles of solute divided by the mass of solvent, so:
+      moles (X) = 0.229 mol kg-1 × 0.3781 kg = 8.66 × 10-2 moles
+      Mass (X) divided by moles (X) yields the molar mass:
+      Mr(X) = 10.44 g / 8.66 × 10-2 moles = 120.6 g mol-1.
+      Now, using the molar mass of the 'formula unit' CH2O as 30.03 g mol-1, we obtain
+      a formula for X of (CH2O)4.02, i.e. C4H8O4.
+
+c).   Solution to this problem is largely analogous to that for b): the chief difference is
+      that, in a polar solvent such as water, ionization might be expected. This
+      possibility (of dissociation into ions) necessitates the use of the formula ∆Tf = i Kf
+      M, where the factor i indicates the mean number of dissociated fragments
+      produced per solute molecule.
+      ∆Tf = 0.0 - 3.54 = + 3.54 °C
+
+      i M = ∆Tf / Kf = 3.54 /1.86 = 1.903 mol kg-1.
+
+      Mass of solvent = (500 mL × 1.005 g mL-1) – (50 mL × 1.044 g mL-1) = 450.3 g
+
+Melbourne, Australia, July 1998                                                          57

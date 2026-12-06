@@ -1,0 +1,53 @@
+      The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 14. The basics of Metal–Organic Frameworks
+  1. From the figure and model, it is clear that MOF-5 has a simple cubic (SC) unit cell (if we
+     do not take into account linker geometry). The Zn4O cluster forms corners and the linker
+     forms edges. SC has 8 corners and 12 edges. Knowing that Z = 1 for SC we can calculate
+     the empirical formula:
+
+                              Zn4O + ¼*12*C8H4O4 = C24H12O13Zn4
+
+  2. 4Zn(NO3)2 + 3H2C8H4O4 + 8Et3N + H2O → Zn4O(C8H4O4)3 + 8Et3N·HNO3
+
+  3. Elemental analysis of crystals before activation showed nitrogen content N 7.64%, which
+     originates from DMF molecules. In the mass spectra, the signal at 73 m/z indicates its
+     presence. The 112 and 114 signals with relative intensity 3:1 are characteristic of a
+     chlorine containing molecule C6H5Cl. The 77 m/z signal indicates C6H5+ ions. From the
+     nitrogen content and knowing the empirical formula of activated MOF-5 we can calculate
+     the unactivated material formula: C24H12O13Zn4 · xC3H7NO · yC6H5Cl
+
+     We have two proportions:
+
+              14.01x -------------------- 7.64     14.01x -------------------- 7.64
+
+              1.008∙(12+7x+5y) ------ 5.02         12.01∙(24+3x+6y) ------ 44.2
+
+     Solving this system of equations we get x = 8 and y = 1.
+
+     Empirical formula C24H12O13Zn4 · 8C3H7NO · C6H5Cl
+
+  4. Volume of unit cell V = a3 = (12.94 Å)3= 2166.72 Å3
+
+     Volume of the atom 𝑣 = 4/3πr3
+
+                  𝑣 = 4/3π (1.53×4 + 13×1.53 + 24×1.73 + 12×1.23) = 820.68 Å3
+
+     Free volume equals to 2166.72 Å3 − 820.68 Å3 = 1346.04 Å3 or 62.1%.
+                                        𝑀        769.856 g/mol
+     The mass of one unit cell 𝑚 = 𝑁 = 6.02×1023 mol−1 = 1.28 × 10−21 g
+                                         A
+
+
+     Experimental surface area of one unit cell:
+
+     𝑆cell = 𝑆 × 𝑚 = 2900 m2 /g × 1.28 × 10−21 g = 3.7 × 10−18 m2 or 370.86 Å2
+
+  5. As can be seen from the constructed model, the BDC units are placed at 45 o to the cube
+     faces. This along with not matching orientation of Zn4O clusters in a row differentiates
+     two neighbour cubes with different pore sizes. Therefore, we should increase the unit cell
+     to eight cubes, doubling unit cell parameter to 25.88 Å.
+
+
+                                                 53

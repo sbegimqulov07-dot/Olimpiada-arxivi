@@ -1,0 +1,30 @@
+                                                                                                  47
+
+
+
+
+6.     Guanine-uracil is the so-called Wobble Base Pair.
+                                                O
+
+                                                N H    O        N
+                                            N
+                                        R       O     H N           N
+                                                                        R
+                                                            N
+                                                      H2N
+
+
+7.     UGA, according to the table of genetic code, is known as the STOP codon terminating
+translation. However, it is stated in the problem that the chain elongation proceeds after UGA
+(variants 2 and 3 invalid). UGA is similarly located in sequences of very dissimilar organisms (a
+mammal and viruses), which underlines its importance for translation and makes variant 5 hardly
+possible. Variant 4 can be also discriminated, since translation is an uninterruptible process.
+
+Thus, variant 1 is the correct answer. Indeed, UGA in a certain motive (referred to as SECIS
+element, Selenocysteine Insertion Sequence) is read as the codon determining selenocysteine
+inclusion into polypeptides. In viruses, SECIS element is located in the translated region of
+RNA. In eukaryotes, this hairpin-like structure is found in the unreadable part of mRNA (in 3’-
+untranslated region, 3’-UTR), and Sec is not found in human proteins.
+
+8.     Knowledge of the UGA position allows setting the reading frame. In principle, there
+could be various mutations meeting the requirements. Examples are given below.

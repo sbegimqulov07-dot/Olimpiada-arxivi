@@ -1,0 +1,47 @@
+50th International Mendeleev Olympiad, 2016                                                                  Moscow
+2nd theoretical tour                                                                                        Problems
+2.      Determine the prevailing myoglobin form (Mb, MbO2 or MMb+) at each of the mentioned
+above degrees of steak doneness.
+3.      What other process developing in the course of sous-vide cooking of meat can be behind the
+taste difference depending on the degree of steak doneness.
+        Conventional meat panbroiling leads to typical dish smell, color and taste. This is mostly due
+to the formation of Maillard reaction products (occurs at t > 150°С). Impossibility of Maillard
+reaction is one of sous-vide drawbacks disappointing gourmands.
+        Compound X providing a dish with the smell of butter is formed via Maillard reaction. The
+formula of X can be represented as CpHqOr,. It obeys two following equations: p + q + r = 12 (1)
+and p∙q∙r = 48 (2).
+4.      Derive the molecular formula of X if the mass content of hydrogen in X exceeds 7%.
+5.      Draw the structural formula of X if it is known that X contains 2 types of C atoms and one
+type of H and O atoms each.
+        On the other hand, sous-vide allows avoiding a number of toxic products, such as Y
+(С3H5NO). Y is formed by Maillard reaction from amino acid asparagine and a 1,2-dicarbonyl
+compound (e.g., 3-deoxyglucosone, a D-glucose derivative) according to the hereunder scheme
+(reaction equations at all stages):
+                                                                                                       CHO
+                                                                                                   H     OH
+                                                                         C            Y
+                                  O                                           -L                  HO     H
+ H2 N           COOH                                           +G        +
+                        + H                    A          B          R       CHO                   H     OH
+                                      R -H2O       -CO2
+        O    NH2                                                                                   H     OH
+                              O                                          O
+                                                                                                       CH2OH
+                                                                                                   D-glucose
+        It is known that G and L are binary substances.
+6.      Draw the 3-deoxyglucosone structure in Fischer projection.
+7.      Draw the structural formulae of A – C, G, L and Y.
+        Compound Z is an Y metabolite. Being a mutagen Z is a hazardous substance for man. X
+transformation into Z is a single-stage enzymatically catalyzed process. Z contains 36.75% O and
+41.38% C by mass and has an asymmetric С atom.
+8.      Write down the structural formula of Z.
+
+
+Problem 3
+                        All things are poison and nothing is without poison; only the dose makes a thing not a poison.
+                                                                                                          Paracelsus
+        Toxicology deals with poisons and mechanisms of their action. Poisons are substances
+causing disruption of vital activity of an organism when present in it in relatively small doses (thus,
+as little as 100 ng of particular protein toxins and as much as 200 g of sodium chloride lead to fatal
+
+                                                      - 15 -

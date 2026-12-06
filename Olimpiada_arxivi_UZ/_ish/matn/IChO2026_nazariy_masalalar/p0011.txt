@@ -1,0 +1,50 @@
+                                                                            Q2-2
+Theory
+
+
+
+                                                                                      English (Official)
+
+The mechanism of the BZ reaction is shown below (BMA − CHBr(COOH)2 ):
+
+
+
+           ⎧(1) HBrO + BrO− + H+ −𝑘−→ 1
+                                        2BrO⋅2 + H2 O                       𝑘1 = 1.0 × 104 M−2 s−1
+           ⎪         2      3
+           ⎪
+ Process A ⎨(2) BrO⋅ + Ce3+ + H+ −𝑘−→
+                                    2                                       𝑘2 = 6.2 × 104 M−2 s−1
+                   2                  HBrO2 + Ce4+
+           ⎪                                                                𝑘3 = 4.0 × 107 M−1 s−1
+           ⎪            𝑘3     −             +
+           ⎩(3) 2HBrO2 −−→ BrO3 + HBrO + H
+           ⎧(4) HBrO + Br− + H+ −𝑘−→
+                                   4
+                                     2HBrO
+           ⎪         2                                                      𝑘4 = 2.0 × 109 M−2 s−1
+           ⎪                      𝑘5
+ Process B ⎨(5) BrO− + Br− + 2H+ −−→ HBrO + HBrO2                           𝑘5 = 2.1 M−3 s−1
+           ⎪       3
+           ⎪               𝑘6                                               𝑘6 = 8.2 M−1 s−1
+           ⎩(6) HBrO + MA −−→ BMA + H2 O
+
+                                𝑘7
+ Process C       (7) Ce4+ + BMA −−→ Ce3+ + Br− + other products             𝑘7 = 1.0 × 102 M−1 s−1
+             {
+
+
+In the BZ reaction, Process C occurs continuously, while Processes A and B alternate with each other.
+Assume that:
+- when Process A occurs the solution is yellow and Process B practically does not occur;
+- when Process B occurs the solution is colourless and Process A practically does not occur;
+- [BrO3 − ]0 = 0.06 M, [MA]0 = 0.1 M, [H+ ]0 = 0.8 M, [Ce4+ ]0 = 0.001 M;
+- the concentrations of the reactants (except Ce4+ ) and pH are maintained constant throughout the BZ
+reaction.
+
+     2.2     Using the steady-state approximation, calculate the stationary molar concen-      11.0 pt
+             trations of HBrO2 in Processes A and B, [HBrO2 ]A and [HBrO2 ]B .
+
+
+If you could not calculate [HBrO2 ]A and [HBrO2 ]B , you can use the values [HBrO2 ]A = 1 × 10−5 M and
+[HBrO2 ]B = 1 × 10−10 M for the following calculations.

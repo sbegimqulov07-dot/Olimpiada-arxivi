@@ -1,0 +1,52 @@
+         The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+7. Note that the two A molecules contain four hydroxyl groups, and four water molecules
+reacted. Therefore, due to symmetry, C must contain at least two identical oxygen-containing
+functional groups, and B is a single large macrocycle, regardless the order in which the A and C
+residues are joined:
+
+                                      A     C          A     C
+
+                                      C     A          A     C
+
+In any case, B will contain not more than 2k hydrogen atoms.
+
+8. Since the hydrolysis reaction of B is not a redox reaction, we can apply the assumption that the
+total number of bonds in the reactants is equal to the total number of bonds in the products. It is
+easy to see that in this case, the number of bonds in B is an even natural number (262 or 264),
+since all the remaining substances in the reaction equation have even coefficients. It is also
+important to understand that the elemental composition of C is similar to that of B.
+
+Let's consider both options (x1, y1, and z1 are the numbers of carbon, hydrogen, and oxygen
+atoms, respectively).
+
+First:
+
+            𝟐𝟔𝟒 + 𝟒 ∗ 𝟐 = 𝟐 ∗ 𝟏𝟐𝟑 + 𝟐𝒙, 𝐰𝐡𝐞𝐫𝐞 𝒙 𝐢𝐬 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐛𝐨𝐧𝐝𝐬 𝐢𝐧 𝐂
+
+Hence, 𝒙 = 𝟏𝟑. Then, the following equation is valid:
+
+                              𝟒𝒙𝟏 + 𝒚𝟏 + 𝟐𝒛𝟏 = 𝟐𝟔, where 𝒛𝟏 ≥ 𝟐
+
+The presence of an axis of symmetry implies that the number of carbon atoms is odd, while
+chemical considerations imply the inequality: 𝟏 < 𝒙𝟏 < 𝟕. Then 𝒙𝟏 ∈ {𝟑, 𝟓}.
+
+If C is a dicarboxylic acid (B, in turn, is a diester), then C3H6O4 is the only formula for it, which
+is impossible. If C contains hydroxyl groups (B is an ether), then for C5 molecular formulae, the
+hydroxyl groups must be located at unsaturated bonds, so C3H8O3 is the only formula left for
+consideration. It corresponds to glycerol.
+
+                                          HO          OH
+                                                 OH
+
+Second:
+
+            𝟐𝟔𝟐 + 𝟒 ∗ 𝟐 = 𝟐 ∗ 𝟏𝟐𝟑 + 𝟐𝒙, 𝐰𝐡𝐞𝐫𝐞 𝒙 𝐢𝐬 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐛𝐨𝐧𝐝𝐬 𝐢𝐧 𝐂
+
+                              𝟒𝒙𝟏 + 𝒚𝟏 + 𝟐𝒛𝟏 = 𝟐𝟒, where 𝒛𝟏 ≥ 𝟐
+
+
+
+
+                                                100

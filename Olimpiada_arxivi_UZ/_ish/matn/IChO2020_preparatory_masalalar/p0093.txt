@@ -1,0 +1,53 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY                      Preparatory problems: THEORETICAL
+
+
+                       11,2
+
+                        11            y = 2.54E3x + 2.2
+                                         R² = 0.9993
+                       10,8
+
+                       10,6
+
+                ln K   10,4
+
+                       10,2
+
+                        10
+
+                        9,8
+                          0,0030        0,0031         0,0032       0,0033      0,0034    0,0035
+                                                            1/T (K-1)
+
+                                𝐺°
+24.7. Given that 𝐾 = 𝑒 − 𝑅𝑇 and the plot above, calculate the values of rH°, rS°, and rG°
+for the complexation of AO with DNA at 25 °C. (Assume that rH° and rS° do not change
+with the temperature.)
+
+AO can undergo some self-aggregation (dimerization) at higher concentrations. The
+quantitative analysis of the dimerization can be expressed as follows:
+
+
+
+
+Here D represents AO monomer while D2 represents dimeric AO, and kf and kd are the rate
+constants for dimer formation and dimer dissociation, respectively. According to that reaction,
+AO concentration dependence of the relaxation time,  , which represents the time passed for a
+system to reach the new equilibrium when a sudden change is applied, is expressed by the
+relationship:
+
+                                                 1
+                                                     = 𝑘d + 4𝑘f 𝐶𝐴𝑂
+                                                 
+
+Data for dimerization of AO at 25 °C are given in the Table below.
+
+                              106 CAO (mol dm–3)          105 Relaxation time,  (s)
+                              2.50                        2.32
+                              4.50                        2.27
+                              8.00                        2.18
+                              11.0                        2.11
+
+
+
+                                                                                                           91

@@ -1,0 +1,46 @@
+Let us solve the inequality DG < 0:
+                                     nH2 + nN2 + nNH3      n¢
+                          - 2ln                        < ln N2 .                     (10)
+                                     nH2 + n¢N2 + nNH3     nN2
+
+Denote n¢N 2 = nN 2 + D N 2 , then
+                                                               2
+                               æ        D N2        ö                     D N2
+                               çç 1 +               ÷÷             < 1+              .
+                                è nNH3 + nN2 + nH 2 ø                         nN 2
+
+Again, term with the second power of D N 2 can be neglected, so:
+
+                                             2D N2                 D N2
+                                                               <          ,
+                                        nNH3 + nN2 + nH2            nN2
+so
+                                                           1
+                                                xN 2 <
+                                                           2
+
+If the molar fraction of nitrogen in the initial equilibrium mixture is less than 0.5 (question
+3), the small increase of the amount of nitrogen will push the reaction towards the forma-
+tion of ammonia. But if
+                                                           1
+                                                xN 2 >
+                                                           2
+(question 4) after the addition of nitrogen the reaction will proceed predominantly in the re-
+verse direction towards formation of the reactants.
+
+
+Thus, in some cases addition of the reactant can lead to the opposite results. This “strange
+conclusion” is in full accord with the Le Chatelier’s principle!
+
+
+
+
+Problem 8. DMITRY IVANOVICH MENDELEEV: WHAT BESIDES THE PERIODIC TA-
+BLE?
+
+
+1. a) At present temperature of the absolute boiling is called critical temperature. D. Men-
+deleev introduced the «temperature of the absolute boiling» in 1860. T. Andrews intro-
+duced his concepts of the critical temperature and the critical point in 1869.
+
+                                                     108

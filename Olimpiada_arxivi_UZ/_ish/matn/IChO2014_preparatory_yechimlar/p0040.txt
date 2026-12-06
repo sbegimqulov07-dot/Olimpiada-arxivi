@@ -1,0 +1,29 @@
+              46th International Chemistry Olympiad                     Preparatory Problem
+                   Hanoi, Vietnam – 2014                                Solutions
+
+
+3.1
+13Al [(H2O)6]Cl3 + 16(NH4)2CO3 + 24H2O =
+                         [(AlO4Al12(OH)24(H2O)12)7+]Cl7 + 32 NH4Cl + 16 CO2 ↑ + 54 H2O
+
+
+3.2 Volume of a ball = (4/3) πr3 = (4/3)× 3.14 × (0.542)3 = 0.667 cm3.
+Volume of 3 balls = 3 × 0.667 = 2.00 cm3.
+Inner volume of crucible = 15 cm3
+Volume of gas = 15 – 2 = 13 cm3.
+PV = nRT → n = 1×13×10-3/ 0.082 × 298 = 5.32 × 10-4 mol.
+After reaction:
+∑n    gases   = nbefore + nCO2
+
+PV = ngasesRT → n = (2.50 atm) ×(13.10-3 L) / (0.082 L.atm.mol-1.K-1) × (298 K) =
+1.33 × 10-3 mol
+nCO2 = nafter − nbefore = 1.33 × 10 −3 − 5.23 × 10 −4 = 8 × 10 −4 mol
+
+Molar number of Al13-Keggin cation = 8×10-4 /16 = 5×10-5 mol.
+Number of Al13-Keggin cations
+                            = 5×10-5 mol × 6.023×1023 = 3×1019 ionic molecules
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                       131

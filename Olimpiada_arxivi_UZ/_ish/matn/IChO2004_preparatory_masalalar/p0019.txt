@@ -1,0 +1,46 @@
+efficiency, defined as the ratio of volume of atoms to volume of space used.
+
+The following arrangement is called 'cubic-F':
+
+
+
+
+10.3 Insert the closed-packed layers into this illustration.
+10.4 Calculate the packing efficiency and compare it with that of a cubic-primitive
+     packing of spheres.
+10.5 Insert the tetrahedral and octahedral cavities into a cubic closed-packed
+     structure.
+
+The arrangements of ions in a crystal depend to a great extent on the relative sizes of the
+ions as shown in the table below.
+The radius of the particles X that form the holes is r.
+The radii of the largest particles M that fit into the holes without distorting them
+are    0.225 · r for a tetrahedral hole
+and    0.414 · r for an octahedral hole.
+
+              Radius ratios for the arrangements of rigid spheres.
+
+              coordination arrangement of        radius ratio     crystal structure
+              number of M X                      r(Mm+)//r(Xx-)   corresponding to
+                                                                  coordin. number
+             2               linear              <0.150
+             3               triangular          0.150-0.225
+             4               tetrahedral         0.225-0.414      ZnS
+             6               octahedral          0.414-0.732      NaCl
+             8               cubic               0.732-1.00       CsCl
+             12              cuboctahedron       1.0              closed packed
+
+10.6 Show that the ideal rM/rX value for the cation-anion and anion-anion contacts of a
+     tetrahedral arrangement of anions around a cation is 0.225.
+
+                  M
+                                                     One edge of a tetrahedron with two anions
+                  θ                                  touching and the cation in the center of the
+                                                     tetrahedron.
+
+   X                       X                         2 · θ = 109.5°.
+
+
+
+
+                                                                                              17

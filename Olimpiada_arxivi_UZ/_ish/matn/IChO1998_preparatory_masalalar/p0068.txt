@@ -1,0 +1,45 @@
+30th International Chemistry Olympiad Preparatory Problems
+      Therefore, the ion at m/z 75 must be 35Cl12C32H2, and m/z 77 is the 37Cl-
+      isotopomer of this species.
+b).   I(m/z 77) = 0.6 I(m/z 75)
+      ∴       n(37Cl) = 0.6 n(35Cl)
+      ∴       %(37Cl) = [0.6/(1+0.6)] × 100% = 37.5%
+      ∴       %(35Cl) = 62.5 %.
+      There are three isotopomers of dichloropropadiene:
+      %[C3D2(35Cl)2] = (62.5%)2 = 39.06%
+      %[C3D235Cl37Cl] = 2 × 62.5% × 37.5% = 46.88%
+      %[C3D2(37Cl)2] = (37.5%)2 = 14.06%
+
+c).   1 mole corresponds to:
+      0.3906 mole × 110.0 g mol-1 + 0.4688 mole × 112.0 g mol-1 + 0.1406 mole ×
+      114.0 g mol-1
+      i.e., a molar mass of 111.50 g mol-1.
+
+
+d).   CCl2+ and CCD2+ can only arise if the dichloropropadiene structure is
+                                         fragmentation here
+                                         gives either ion
+
+
+                                Cl                  D
+
+                                     C     C    C
+
+                                Cl                  D
+
+e).   The peak at m/z = 242 in positive ion detection mode is due to the species
+      (C4H9)4N+ (C16H36N = 242.4 amu) which is the only positive species in solution.
+      In negative ion detection mode, peaks due to 79Br– and 81Br– are observed. The
+      natural abundances of 79Br and 81Br are 50.7% and 49.3% respectively, so these
+      two peaks are essentially of equal height.
+f).   These spectra are consistent with the self ionisation:
+            C3H7OH       →            C3H7O-    +       C3H7OH2+
+                                     m/z = 59.1         m/z = 61.1
+
+PROBLEM 9.
+a).   We can construct a thermochemical cycle where the known quantities are
+
+
+
+
+54                                                        Melbourne, Australia, July 1998

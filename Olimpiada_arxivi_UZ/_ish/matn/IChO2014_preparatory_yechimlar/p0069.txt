@@ -1,0 +1,38 @@
+         46th International Chemistry Olympiad            Preparatory Problem
+              Hanoi, Vietnam – 2014                       Solutions
+2. The t-butyl-substituted rings are conformationally locked. The hydrogen at C1
+has different chemical shifts, depending upon whether it is axial or equatorial. 4-
+Bromocyclohexanes are conformationally mobile. No difference between axial and
+equatorial hydrogens is observed until the rate of chair–chair interconversion is
+decreased by lowering the temperature.
+
+
+Problem 29. Infrared Spectroscopy (IR)
+
+
+1. Resonance (conjugation) effect: the amino group pushes electron density into
+the ring and into the carbonyl group resulting in a lower frequency carbonyl group
+(more single bond character). A nitro group withdraws electrons resulting in higher
+frequency carbonyl absorption (more double bond character).
+
+
+2. Conjugation of a C=C double bond with either a carbonyl group or another
+double bond provides the multiple bond with more single-bond character (through
+resonance, as the following example shows), a lower force constant K, and thus a
+lower frequency of vibration. For example, the vinyl double bond in styrene gives
+absorption band at 1630 cm−1. Esters show a very strong band for the C=O group
+that appears in the range of 1750–1735 cm−1 for simple aliphatic esters. The C=O
+band is shifted to lower frequencies when it is conjugated to a C=C or phenyl
+group.
+
+
+
+
+                  K
+(Hint: ν = 1          , µ: reduced mas µ=m1m2/(m1+m2), c: speed of light).
+            2πc   µ
+
+
+
+
+Chemistry: The flavor of life                                                  160

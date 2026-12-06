@@ -1,0 +1,53 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                 Problems & Solutions
+
+
+
+6.5. Calculate the entropy change (ΔS) for A→B and D→C processes in the heat engine in
+terms of J K −1.
+
+ Calculation:
+
+        𝑑𝑞𝑟𝑒𝑣𝑒𝑟𝑠𝑖𝑏𝑙𝑒
+ 𝛥𝑆 =
+            𝑇
+
+ For A→B
+               250 𝐽
+ 𝜟𝑺𝑨→𝑩 =             = 𝟎. 𝟐𝟓 𝑱 𝑲−𝟏
+              1000 𝐾
+
+ For D→C
+              −75 𝐽
+ 𝜟𝑺𝑫→𝑪 =            = − 𝟎. 𝟐𝟓 𝑱 𝑲−𝟏
+              300 𝐾
+ 3 points for A→B, 3 points for D→C, in total 6 points.
+ If 𝜟𝑺𝑨→𝑩 is incorrect due to miscalculation, 1 points will be deducted.
+ Since qH is provided in the question, If 𝜟𝑺𝑨→𝑩 is incorrect due to any other reason, no points
+ will be given
+ If 𝜟𝑺𝑫→𝑪 is incorrect due to miscalculation, 1 points will be deducted.
+ If 𝜟𝑺𝑫→𝑪 is incorrect due to incorrect qc obtained in 6.3, Zero point will be deducted.
+ However, if there are miscalculations, 1 points will be deducted.
+ If any other unit than asked unit is used in the answer, 0.5 points will be deducted.
+
+
+6.6. Calculate the Gibbs energy change (ΔG) in terms of J for A→B and D→C processes in
+the heat engine.
+
+ Calculation:
+
+ 𝛥𝐺 = 𝛥𝐻 – 𝑇𝛥𝑆, 𝑓𝑜𝑟 𝑖𝑠𝑜𝑡ℎ𝑒𝑟𝑚𝑎𝑙 𝑝𝑟𝑜𝑐𝑒𝑠𝑠𝑒𝑠 𝛥𝐻 = 0, 𝑡ℎ𝑒𝑛 𝛥𝐺 = – 𝑇𝛥𝑆
+
+ ∆𝑮𝑨→𝑩 = − 0.25 𝐽 𝐾 −1 × 1000 𝐾 = − 𝟐𝟓𝟎 𝑱
+
+ ∆𝑮𝑫→𝑪 = −(−0.25 𝐽 𝐾 −1 ) × 300 𝐾 = 𝟕𝟓 𝑱
+
+ 3 points for A→B, 3 points for D→C, in total 6 points.
+ If ∆𝑮𝑨→𝑩 is incorrect due to miscalculation, 1 points will be deducted.
+ If ∆𝑮𝑫→𝑪 is incorrect due to miscalculation, 1 points will be deducted.
+ If ∆𝑮𝑨→𝑩 is incorrect due to incorrect ∆𝑺𝑨→𝑩 obtained in 6.5, zero point will be deducted.
+ But if there are miscalculations, 1 points will be deducted.
+ If ∆𝑮𝑫→𝑪 is incorrect due to incorrect ∆𝑺𝑫→𝑪 obtained in 6.5, zero point will be deducted.
+ But if there are miscalculations, 1 points will be deducted.
+ If 𝛥𝐻 is not considered to be zero, no points will be given.
+
+                                                                                                            57

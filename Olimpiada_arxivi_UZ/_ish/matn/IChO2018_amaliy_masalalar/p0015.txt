@@ -1,0 +1,50 @@
+                                                                           XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+              Practical           Question      2.1    2.2   2.3    2.4   2.5     2.6     Total
+             Problem P2            Points       30     30     7      3     4       6        80
+           13% of the total        Score
+
+
+
+
+Problem P2. A glowing clock reaction
+Luminol is a well-known source of chemiluminescence. In the presence of a suitable redox catalyst,
+e.g. Cu2+, it may react with oxidizing agents, most commonly H2O2, forming products in excited
+electronic states. These release the excess energy by the emission of blue light:
+
+
+
+
+The procedure may be modified into a clock reaction, in which the light appears after a certain
+induction time. By adding cysteine, Cu(II) is reduced to Cu(I) and captured in a Cu(I)–cysteine
+complex that does not facilitate the luminol oxidation. However, the inhibition is only temporary.
+A cycle of reactions fuelled by H2O2 leads to the gradual oxidation of cysteine:
+
+
+
+
+Eventually, all cysteine is consumed, Cu(I) is reoxidized to Cu(II), and its catalytic activity is restored.
+This is indicated by a flash of blue chemiluminescence. The time it takes for the flash to appear can
+be used to study the rates of the Cu-catalyzed cysteine oxidation.
+
+
+    Procedure
+Caution: Always keep all your solutions and pipettes away from hotplates!
+Reasonable temperature changes are not a problem, because your results will be marked based on
+the actual reaction temperatures that you report. You will not lose any points if your data is recorded
+at various temperatures. However, you must avoid excessive heat, e.g. placing the solutions or the
+pipettes near a hotplate.
+Note: Report all the values with the requested number of significant figures or decimal places.
+Excessive rounding may make it impossible to distinguish a correct answer from an incorrect one.
+
+General structure of the experiment
+In Part I, you will dilute two stock solutions that are provided as concentrates. In Part II, you will
+measure the reaction times of the clock reaction for two different concentration sets, as defined in
+the table below:
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                            14

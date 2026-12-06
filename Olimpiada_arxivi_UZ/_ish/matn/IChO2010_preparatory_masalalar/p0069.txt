@@ -1,0 +1,53 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Problem 40:
+Reduction of a ketone with sodium borohydride
+    Alcohols are ubiquitous in biologically active organic compounds as well as industrially
+useful materials. A key method of preparing alcohols in synthetic organic chemistry is to
+reduce carbonyl compounds such as aldehydes and ketones. A variety of reagents have
+been developed for such conversions, and one of the most common reagents used in
+laboratories is sodium borohydride. This reagent is a mild and selective reducing agent
+for ketones and aldehydes. Reduction of cyclohexanone (A) with sodium borohydride
+gives cyclohexanol (B), for example, with a good yield and as a single product (eq. 1).
+Sodium      borohydride      can    also    reduce      4-tert-butylcyclohexanone (C)     to
+4-tert-butylcyclohexanol, a mixture of two isomers D and E (eq. 2). This can be
+understood based on the existence of two approach pathways for the hydride in sodium
+borohydride, i.e., the axial and equatorial directions.
+    In this experiment, you will reduce the 4-tert-butylcyclohexanone (C) with sodium
+borohydride and analyze the products on thin layer chromatography (TLC).
+
+                            O                   OH
+                                NaBH4
+                                                                (1)
+
+                    A                      B
+
+
+
+                            O                          H                             OH
+                                          CH3                           CH3
+        CH3                     NaBH4
+                                                           OH     +                   H   (2)
+                                        CH3                           CH3
+        CH3
+              CH3                          CH3 H                         CH3 H
+                        C                          D                             E
+
+Chemicals
+・ anhydrous sodium sulfate
+・ anisaldehyde stain (10% p-anisaldehyde and 5% H2SO4 in methanol)
+・ ethyl acetate
+・ ethanol
+・ hexane
+・ sodium borohydride
+・ sulfuric acid
+・ 4-tert-butylcyclohexanone
+
+Apparatuses and glassware
+・ crystallization dish
+・ Erlenmeyer flask (30 mL)
+・ filter paper
+・ glass capillary
+
+Preparatory Problems                                                                            68

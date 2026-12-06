@@ -1,0 +1,60 @@
+Eliminating x and y we find:
+                       z      1                           z     β                      Kx      Kx        βKx
+                 x = – 2 + 1 + β,                 y = – 2 + 1 + β,           (1 – 4 )z2 + 4 z – (1 + β)2 = 0
+
+       Final solution (2.5 points for the system of equations, 0.5 points for each mole fraction):
+             1                                           β2                                         2β
+     x = (1 + β)2 = 0.9997,               y = (1 + β)2 = 2.25∙10–8,                         z = (1 + β)2 = 2.99955∙10–4.
+
+So, the amount of D2O is negligible (4 points in total).
+6.     Let VDi and VDf - initial and final volumes of HDO. According to the problem
+                                  VDi          –4                   VDf                  –4
+                                  Vi = r = 3∙10 ,                   Vf = kr = 1.15 ∙ 3∙10 .
+
+       Current relative amounts of evaporating isotopomers H2O and HDO are connected by
+the relation
+           dVH     dVD                   d(V – VD)     dVD
+            VH = α  VD            ⇒       V – VD   = α  VD               ⇒         ln(V – VD) = αln VD + const
+
+From the last equation for the initial and final values we get
+                                                                               a
+                                                         Vi - VDi æç VDi ö÷
+                                                                  =
+                                                         V f - VDf çè VDf ÷ø
+Excluding by (1) the volumes related to HDO, we find:
+                                        1                                          1
+                                                   a
+               Vi æ 1 - r ö           æ 1 - 3 ×10 - 4 ö 0.013
+                                       a -1
+                                                                       1.013
+                  =ç        ÷ k    =ç ç           a -1         ÷
+                                                            -4 ÷
+                                                                 ×1.15 0.013 = 53860
+               V f è 1 - kr ø         è 1 - 1 . 15 × 3 × 10    ø
+This result shows that prolonged boiling of water at home conditions can’t bring any harm
+(0.5 points for the differential equation, 0.25 points for the equation after integration, 1 point
+for the calculating volumes, 1.75 points in total).
+
+
+
+
+Problem 2 (authors E.N. Shved, G.M. Rozantsev)
+1.     (2 points in total)          Co(en)2Cl+2 ⇄ Co(en)2Cl2+ + Cl– (k1; k–1)                                  (1 point)
+                                  Co(en)2Cl2+ + H2O → Co(en)2(H2O)Cl2+ (k2)                                    (1 point)
+2.      w = kС Co(en) Cl + ; for Co(en)2Cl2+ stationary approximation dСCo(en) Cl 2+ dt = 0 and
+                     2   2                                                    2
+
+
+                                                                                                         k1
+k1 С Co(en) 2 Cl +2 = k–1 С Co(en) 2 Cl 2 + С Cl + k2 С Co(en) 2 Cl 2 + . Then С Co(en) 2 Cl 2 + = k–1C + k2 С Co(en) 2 Cl +2 and
+                                              -                                                           –
+                                                                                                       Cl
+
+          k1k2
+w = k–1C + k2 С Co(en) 2 Cl +2 (2 points). If k2 >> k–1 C Cl - , then w = k1 С Co(en) 2 Cl +2 coincides with the
+             –
+        Cl
+
+experimental (1 point, 3 points in total)
+
+                                                                - 11 -

@@ -1,0 +1,47 @@
+                                   33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+      The NMR spectrum of compound B shows four sets of peaks, which indicate
+      the presence of four non-equivalent protons. This holds true for structures III
+      and IV. However, for structure IV, no singlet peak (see peak at δ = 3) will be
+      observed. So, compound B must have structure III. The IUPAC name is 1-
+      methoxyethene.
+
+
+b.    Hb                Ha
+            C       C
+       Hc               OCH3
+
+
+
+      Three doublets of doublets centred at 6.5 ppm, 3.9 ppm, 3.5 ppm are seen in
+      the spectrum. The assignments in the spectrum are
+
+
+      Ha        :       6.5 ppm
+      Hb        :       3.5 ppm
+      Hc        :       3.9 ppm
+
+
+      Due to the presence of electron donating OCH3, the trans proton Hb has
+      higher electron density and thus more shielded than Hc. Thus, Hb appears
+      upfield as compared to Hc. There is also a singlet line at δ=3. This
+      corresponds to the H in OCH3.
+
+c.    Coupling constants
+
+      Ha        :       12, 16 Hz             J ( Ha, Hb) = 12 Hz
+                                              J ( Ha, Hc) = 16 Hz
+      Hb        :       8, 12 Hz              J ( Ha, Hb) = 12 Hz
+                                              J ( Hb, Hc) = 8 Hz
+      Hc        :       8, 16 Hz              J ( Hb, Hc) = 8 Hz
+                                              J ( Hc, Ha) = 16 Hz
+
+
+      Note: J = (difference in two lines in ppm) x (Instrument frequency)
+                Geminal coupling < cis-vicinal coupling < trans-vicinal coupling
+
+
+
+
+ Mumbai, India, July 2001                                                                   91
+                                                                                           91

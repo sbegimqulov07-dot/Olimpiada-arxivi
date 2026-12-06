@@ -1,0 +1,53 @@
+Problem 3: Thermodynamics in Biochemistry
+
+Muscle cells need an input of free energy to be able to contract. One
+biochemical pathway for energy transfer is the breakdown of glucose
+to pyruvate in a process called glycolysis. In the presence of
+sufficient oxygen in the cell, pyruvate is oxidized to CO2 and H2O to
+make further energy available. Under extreme conditions, such as
+an Olympic 100m sprint, the blood can not provide enough oxygen,
+so that the muscle cell produces lactate according to the following
+reaction:
+
+
+
+                                                                          Maurice Greene, AFP
+        O-       O                                       O-        O
+             C                      Lactate                    C
+                                 dehydrogenase
+       O     C     + NADH + H+                        HO       C     H   + NAD+
+
+             CH3                                               CH3
+
+        Pyruvate                                              Lactate
+
+
+                                     ∆Go’ = -25.1 kJ mol-1
+
+In living cells the pH value usually is about pH = 7. The proton concentration is therefore
+constant and can be included into ∆Go which is then called ∆Go’, a quantity commonly used
+in biochemistry.
+3.1   Calculate ∆Go for the reaction given above.
+3.2   Calculate the reaction constant K’ (the proton concentration is included again in
+      the constant, K’ = K · c(H+)) for the reaction above at 25°C and pH = 7.
+
+∆Go’ indicates the free enthalpy of the reaction under standard conditions if the concentration
+of all reactants (except for H+) is 1 mol L-1. Assume the following cellular concentrations at
+pH = 7: pyruvate 380 µmol L-1, NADH 50 µmol L-1, lactate 3700 µmol L-1, NAD+ 540 µmol L-1!
+3.3   Calculate ∆G’ at the concentrations of the muscle cell at 25°C!
+
+
+
+
+Problem 4: Heat Conductivity
+When considering the design of houses, the heat conductivity through walls, roofs, and the
+floor plays an important role. The heat conductivities (λ) of some building materials are
+described in Table 1.
+4.1   Calculate the heat flow through a wall of 150 m2 (typical of a single-family house
+      in Central Europe) that consists of a brick layer with a thickness of d = 24 cm and
+      through the same wall that consists, however, of a brick layer with a thickness of
+      d = 36 cm. There is a temperature of 25°C inside and 10°C outside.
+
+
+
+                                                                                             9

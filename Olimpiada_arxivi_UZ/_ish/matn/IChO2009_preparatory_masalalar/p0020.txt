@@ -1,0 +1,50 @@
+                                                              Preparatory Problems
+
+
+
+Problem 17        Hydrogen bond strength determination
+                                                                                       Me
+           O                  Me
+                                                        O                             N
+  H                           N                                                             Me
+      N                            Me                              N   H         O
+      Me                  O                                   Me
+                 A                                                         B
+
+
+In an experiment to measure the strength of the intramolecular hydrogen-bond in B,
+the chemical shift of the amide proton δobs, was measured at various temperatures.
+
+                          T/K                     δobs / ppm
+
+                           220                       6.67
+
+                           240                       6.50
+
+                           260                       6.37
+
+                           280                       6.27
+
+                           300                       6.19
+
+The observed chemical shift, δobs, is the weighted average of the shifts of the N–H
+proton when the amide is completely hydrogen bonded, δh, and when it is completely
+free, δf.
+
+   a) Derive an expression for the observed chemical shift of the N–H proton, δobs.
+
+   b) Derive an expression for the equilibrium constant K for A                B in terms
+      of δobs, δh, and δf.
+
+   c) Given that δh = 8.4 ppm and δf = 5.7 ppm, calculate the equilibrium constants
+      for the cyclisation at the different temperatures.
+
+   d) By plotting a suitable graph, determine the standard enthalpy change for
+      A → B and the standard change in entropy at 300 K.
+
+   e) Discuss the significance of your answers to part (b).
+
+
+
+
+                                         19

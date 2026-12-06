@@ -1,0 +1,47 @@
+                         30th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 23.
+     Since C = 65.2%        H = 8.75%      ⇒       O = 26.05%
+     This corresponds to an empirical formula of C10H16O3.
+     The relative molecular mass of this molecule is
+     (10 x 12.01 + 16 x 1.008 + 3 x 16.00) = 120.1 + 16.13 + 48 = 184.13
+     Now we are told that the molecular mass of Q is in the vicinity of 200 so it
+     follows that the empirical formula of Q is the same as the molecular formula.
+
+                                    C10H16O3
+
+     Next the problem tells us that Q is acidic and we can infer that it might contain
+     CO2H groups. If this is so there can only be one group since there are 3 oxygens
+     in total and a CO2H group requires 2. This proposal would lead us to believe that
+     Q is monoprotic. That is to say 1 mole of Q would react with 1 mole of NaOH:
+           R—CO2H + NaOH → R—CO2-Na+ + H2O
+                      43.7
+     Now 43.7 mg ≡           g of Q react with 23.7 mL of 0.0100 M NaOH.
+                      1000
+                            23.7
+     This is equivalent to        x 0.0100 moles of NaOH
+                           1000
+           43.7                       23.7
+     So if       g of Q reacts with        x 0.0100 moles of NaOH
+           1000                      1000
+     43.7       1000
+            x             g Q reacts with 1 mole of NaOH.
+     1000 23.7x0.01
+     i.e. 184.3 g of Q reacts with 1 mole of NaOH.
+     This proves 1 mole of Q reacts with 1 mole of NaOH and hence we conclude Q is
+     a monoprotic acid of the type R—CO2H.
+     Next we need to address the remaining oxygen in C10H16O3 (or C9H15O—CO2H)
+     This could be   an ether              R—O—R
+                     an alcohol            R—O—H
+                                            R C O
+                     a ketone                R
+                                            R
+                                                C O
+                     or an aldehyde         H
+
+     and at this point we cannot choose between these possibilities.
+     To proceed further we need to look at the double bond equivalents (DBE’s) in Q.
+
+
+
+Melbourne, Australia, July 1998                                                    85

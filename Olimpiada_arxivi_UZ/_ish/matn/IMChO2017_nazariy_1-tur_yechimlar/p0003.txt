@@ -1,0 +1,64 @@
+51th International Mendeleev Olympiad, 2017                                                                              Astana
+1st theoretical tour                                                                                                   Solutions
+                                                                 O
+                                             O             (S)              COOH
+                                                                OH      H2N    º
+                                                                               H
+                                H2N
+                                          OH                NH2             CH
+                                  Glycine                        L-Alanine     3
+
+2.    Acid-base equilibria in an amino acid solutions can be considered as a sequence of
+dissociation steps of a polyprotic acid. The amine group being protonated in strongly acidic solutions,
+the positively charged particles H2A+ is the prevailing form of the amino acid under such conditions.
+The amino acid exists in its neutral form HA in neutral solutions and is deprotonated affording the
+negatively charged form A– in basic solutions (0.5 points for each expression, 1 point in total):
+                                                                        [H + ][HA]
+                                H2A+ ⇌ HA + H+                   K1 =           +
+                                                                                   = 10 -8.74
+                                                                         [H 2 A ]
+                                                      [H + ][A - ]
+                                HA ⇌ A- + H+                       = 10 -1.50
+                                                                 K2 =
+                                                        [HA]
+3.    Amino acids are amphoteric electrolytes due to the presence of both basic amine and acidic
+carboxylic groups. Zwitterion (inner salt) with zero net charge is the prevailing form of any amino
+acid at its isoelectric point (0.25 point for alanine structure (stereochemistry not necessary), 0.25
+point for zwitterionic form, 0.5 point in total).
+                                             O                            O
+
+                                                 OH                       O
+                                       NH2                             NH3 Zwitterion
+4.    The net charge of an amino acid at its isoelectric point is zero. Thus, concentrations of H2A+
+and A– are equal, whereas that of the neutral zwitterion form is maximal. Using the expressions for
+K1 and K2, one gets:
+                        [H + ][HA] K 2 [HA] [H + ] K 2
+     [H 2 A + ] = [A - ] Þ         =        +
+                                                Þ      = + Þ [H + ]2 = K1 × K 2 Þ [H + ] = K1 × K 2
+                             K1         [H ]       K1 [H ]
+pI (pH at the isoelectric point) (0.5 point):
+                                              1                      pK1 + pK 2 8.74 + 1.50
+      pI = - log[H + ] = - log( K1 × K 2 ) = (- log K1 - log K 2 ) =           =            = 5.12
+                                              2                          2           2
+5.    Given protonation of the amino (–NH2) and deprotonation of the acidic (–AH) groups occur
+independently, the molar fractions of neutral forms of these groups are:
+                     [- NH 2 ]                        [- NH 2 ]                       K1          10 -8.74
+ a (- NH 2 ) =                           =                                     =            =                    = 2.40 ×10 -4
+                 [- NH 2 ] + [ - NH 3+ ]                              [H + ]              +
+                                                                                   K1 + [H ] 10 -8.74
+                                                                                                      + 10 -5.12
+                                             [ - NH 2 ] + [- NH 2 ]
+                                                                       K1
+                   [-AH ]              [- AH]              [H + ]        10-5.12
+     a (- AH) =              -
+                               =                       =   +
+                                                                   =   -5.12      -1.50
+                                                                                        = 2.40 ×10-4
+              [- AH] + [- A ] [- AH] + [- AH] 2  K       [H ] + K 2 10       + 10
+                                                [H + ]
+Then the molar fraction of the completely uncharged form of A is (0.5 point for each calculation of
+the molar fractions, 1.5 points in total):
+            a (- NH 2 , - AH) = a (- NH 2 ) × a (- AH) = (2.40 ×10-4 ) 2 = 5.76 ×10-8 (5.76 ×10-6 %)
+
+
+                                                            -3-

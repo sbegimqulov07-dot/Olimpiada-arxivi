@@ -1,0 +1,50 @@
+      R1 = 68.02%                                                                              1 mark
+      R2 = [(Va2) / (V2)] x 100% = [(4 Va) / (V2)] x 100%
+      R2 = ([4 x (4/3)  r3] / [(16r2/2)1/2]3) x 100%
+      R2 = ([(16/3)  r3] / [83/2 r3]) x 100%
+      R2 = ([(16/3) ] / [83/2]) x 100%
+      R2 = [(16.76) / (22.63)] x 100%
+      R2 = 74.05%                                                                              1 mark
+      fcc / bcc = (74.05%) / (68.02%)
+      fcc / bcc = 1.089 1 mark
+      fcc = 1.089 x bcc
+      fcc = 1.089 x 7.874 g cm-3
+      fcc = 8.572 g cm-3                                                                        1 mark
+ii)   a) Average number of carbon atoms per unit cell: 0.42                     2 marks; see breakdown
+      b) Density of martensite:       8.228        g cm -3                      5 marks; see breakdown
+a)    In 100.0 g of martensite at 4.3%C:                                   -1
+                                                (4.3 g C) / (12.011 g mol ) = 0.36 mol C
+                                  -1
+      (95.7 g Fe) / (55.847 g mol ) = 1.71 mol Fe
+      So we have 1 carbon atom for 4.8 iron atoms or
+      0.21 carbon atoms per iron atom                                                            1 mark
+      Martensite has a bcc crystal structure (2 iron atoms per unit cell).
+      [(1 C atom) / (4.8 Fe atoms)] x (2 Fe atoms / unit cell)
+      or: 0.42 carbon atoms per unit cell                                                        1 mark
+b)    5 carbon atoms [(0.42 C atom/0.42) x 5] in 12 unit cells [(1 unit cell/0.42) x 5]
+      5 carbon atoms dispersed in 12 unit cells
+      [(55.847 g/mol) / (6.02214 x 1023 atoms/mol)] x (2 atoms/unit cell of -Iron)
+      1.8547 x 10-22 g Fe per unit cell of -Iron                                              1 mark
+      (12.011 g/mol) / (6.02214 x 1023 atoms/mol)
+      1.9945 x 10-23 g C per atom                                                              1 mark
+      [1.8547 x 10-22 g Fe + (0.42 C at. x 1.9945 x 10-23 g/C at.)] per unit cell
+      1.938 x 10-22 g C and Fe per unit cell                                                   2 marks
+      Each unit cell of -Iron occupies a volume, V1, of 2.356 x 10-23 cm3
+      (cf. Question i) 
+     (martensite @ 4.3% C) = (1.938 x 10-22 g C and Fe) / (2.356 x 10-23 cm3)
+      (martensite @ 4.3% C) = 8.228 g cm-3             1 mark
+
+                                            SOLUTION 6
+a)    i)
+                                  Cl                                       Cl             Cl
+                            Cl          Cl                                          Pd
+                                 Pt                                      Cl              Cl
+                         Cl            Cl                                 (square planar)
+                                 Cl
+                            (octahedral)                                      0.5 mark
+                              0.5 mark
+                              PtCl62-                                         PdCl42-
+
+
+
+                                                -8-

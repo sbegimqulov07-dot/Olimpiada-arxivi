@@ -1,0 +1,50 @@
+                                    31st International Chemistry Olympiad Preparatory Problems
+                       [HA]org
+      D       =
+                  [HA]aq + [A − ] aq
+                            [HA]org /[HA]aq
+              =
+                  [HA]aq /[HA]aq + [A − ] aq /[HA]aq
+                       Kd
+              =
+                  1 + K a /[H + ]
+
+      (ii)    From answer (i)
+                    log D = log Kd - log (1+Ka/[H+])
+              at low pH:      [H+] >> Ka
+                      log D = log Kd = constant
+                      D     = Kd; Kd = 5.190 (average of 5.200, 5.180 and 5.190)
+              at high pH:     [H+] << Ka
+              therefore
+                      log D = log Kd - log Ka/[H+]
+                       log D = log Kd - log Ka - pH
+                       Therefore,         log Kd - log Ka = 6.70
+                       Ka        = 1.02x10-6
+
+b)
+      (i)     Resolution, Rs = 2[(tR)B - (tR)A] / (WA + WB)
+                              = 2[(17.63-16.40)] / (1.11+1.21)
+                              = 1.06
+      (ii)    The number of theoretical plates, N = 16(tR/W)2
+              For the first peak, N = 16 (16.40/1.11)2 = 3493
+              for the second peak, N = 16 (17.63/1.21)2 = 3397
+              The average number of plates, Nav = (3493+3397)/2 = 3495 ~ 3.4x103
+      (iii)   The plate height (H) can be calculated from L/N
+              when L = column length and N = number of theoretical plates.
+              H = 30.0 cm/3445 = 8.7x10-3 cm
+
+                                α 2 1 + k 'B 2
+      (iv)    N = 16 R S2 (        ) ( ' )
+                              α −1     kB
+
+              The capacity factor (k’) and the selectivity factor (α) do not change with N or
+              L, therefore
+              (Rs)1/Rs)2 = N 1 / N 2
+              where subscripts 1 and 2 refer to the original and the longer columns,
+              respectively.
+                       1.06/1.5           = 3.4 x 10 3 / N 2
+                       N2                 = 6.9x103
+                       L                  = N.H = 60 cm
+
+
+Bangkok, Thailand, July 1999                                                                49

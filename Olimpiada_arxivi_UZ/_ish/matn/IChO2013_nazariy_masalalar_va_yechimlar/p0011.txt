@@ -1,0 +1,42 @@
+ The quantum requirement of the light redox reactions is defined as the average number of
+ light photons (not necessarily integer) needed for the transfer of one electron from a
+ reducing agent to an oxidant. The isolated chloroplasts were irradiated during 2 hours by
+ a monochromatic light (wavelength 672 nm) with the energy input 0.503 mJ/s, and the
+ total volume of oxygen formed was 47.6 mm3 (under the same conditions as in question
+ 4).
+
+ 5. Calculate the quantum requirement for the Hill reaction.
+Calculations
+
+      Total energy absorbed: E = 0.50310–3  36002 = 3.62 J
+      Energy of one mole of photons: Em = hcNA /  =
+                    = 6.6310–343.001086.021023 / (67210–9) = 1.78105 J/mol
+             n(phot) = E / Em = 2.0310–5 mol                                        1p
+             n(O2) = PV / RT = (740/760)101.347.610–6 / (8.314283) =
+2.0010–6 mol.                                                                       1p
+      Formation of one O2 molecules requires the transfer of 4 electrons:
+             n(e) = 8.0010–6 mol
+      Quantum requirement: n(phot) / n(e) = 2.5.                                     1p
+
+                                                                           Total:    3p
+
+ 6. Try to make conclusions from the above experiments (questions 2-5). For each of
+ the following statements choose either “Yes” or “No”.
+
+                                                              Yes         No
+ In natural photosynthesis, water oxidation and CO2
+ reduction are separated in space.                             
+ In chloroplasts, O2 is produced from CO2.                                
+ Oxidation of water in chloroplasts requires light
+ illumination.                                                 
+ Most of chlorophylls in chloroplasts participate directly
+ in the photochemical O2 production.                                      
+ In isolated chloroplasts, every absorbed photon causes
+ transfer of one electron.                                                
+
+ (0.5 p for each correct answer, total – 2.5 p)
+
+
+
+
+                                              11

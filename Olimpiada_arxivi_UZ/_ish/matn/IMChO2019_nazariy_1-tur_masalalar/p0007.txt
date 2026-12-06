@@ -1,0 +1,64 @@
+   53rd International Mendeleev Olympiad, 2019                                                                                       Saint Petersburg
+   1st theoretical tour                                                                                                                     Problems
+   the metals of different groups, the total number of valence electrons per atom and the period of
+   corresponding metal are provided). These compounds catalyze the reactions 1 – 10. The total
+   number of valence electrons could be counted as a sum of valence electrons of metal and ligand’s
+   electrons participating in complex formation. For example bis(benzene)chromium (С6H6)2Cr have
+   18     total    electrons        and         Wilkinson's                  catalyst      (PPh3)3RhCl        have          16    total    electrons.
+                                                                                                                                                   Cl
+      H                                                                 tBuO
+                                           Me                                                                                               Cl    M
+   OC M CO                               M                            tBuO M C tBu                            M
+         CO                                Me                                                                                              M Cl
+      CO                                                                tBuO
+                                                                                                                                          Cl
+          I                            II                                      III                         IV                                 V
+       18e–, 3d                     16e–, 3d                                 12e–, 5d                    16e–, 3d                          18e–, 4d
+                                                                                                         Ph                 Me
+                                               i-Pr                                                         O           M
+                  tBu                                   Cl                                                        Ph
+Me                                                  M                                 Me       Me                                          Cl
+   Si                       i-Pr         N               i-Pr                                        M     O                                   Me
+Me          M H                                                                M                         M              O                 Cl M
+                                               N                        OC       CO                   Me                     Ph                Me
+                                                                                                                                           Cl
+                  tBu                                                          CO
+                                                                                                     O          M
+                                             i-Pr                                               Ph                Me
+      VI                   VII               VIII                                                          IX                                 X
+    14e–, 3d             14e–, 5d          18e–, 3d                                                      18e–, 3d                          10e–, 5d
+   1.   Determine the unknown metals in compounds I – X.
+   2.      Match the compounds I – X with the reactions 1 – 10, where they act as catalysts, if it is
+   known that the reactions are numbered in accordance with the increase of metal mass fraction in
+   corresponding catalyst.
+   3.      Determine         the     products                of       each     reaction      and     draw       their       structural     formulas.
+   #                          Reaction                                                     Comments about reaction products
+                                                                                The product A (M+ = 84) has 4 signals in 13С NMR
+                                                 cat.                           spectrum. It is stable towards hydrogenation under
+   1                                 H2                           A
+                                                PhMe
+                                                                                elevated pressure in the presence of Pd on carbon.
+                                                                                    The product B (M+ = 83) has an intense peak in
+                                                                                       IR spectrum at 1650 cm–1. Under catalytic
+                                   NH2        cat.                                   hydrogenation it turns to 2-methylpyrrolidine.
+   2                                         ∆, PhH
+                                                                  B
+                                                                                        In 1Н NMR spectrum of the compound В
+                                                                                           there are no signals with δ > 4 ppm.
+                                                                                   The reaction proceeds with the evolution of gas С
+                    N
+                        C
+                                    cat., xylene                                   and the formation of compound D with M+ = 206,
+   3                                                          C +D
+                             O                                                       which has a peak in IR spectrum at 2115 cm–1
+                                                                                        and is widely used in peptide synthesis.
+                                                                                        The reaction proceeds with the evolution
+                                                                                    of nitrogen as a statistical insertion of a carbene
+   4                          cat., NaBArF4                                            forming two isomeric products E1 and E2
+                                                             E1 + E2
+          N2      COOEt
+                                 CH2Cl2                                                    in the ratio 83:17, having M+ = 172.
+
+
+
+                                                                                -7-

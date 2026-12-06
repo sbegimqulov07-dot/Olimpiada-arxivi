@@ -1,0 +1,58 @@
+        42nd International Chemistry Olympiad
+               Tokyo, July 19-28, 2010
+
+
+
+c)   The energy threshold for the generation of two electronically excited hydrogen atoms
+     H* (n = 2) from H2 (v = 0) has been derived to be 24.9 eV by an experiment.
+     Determine the bond energy EC (eV) of H2 to the first decimal place.
+
+
+24.9 eV = the binding energy of a hydrogen molecule + 10.2 eV + 10.2 eV.
+Thus, the binding energy of a hydrogen molecule = EC = 4.5 eV.
+
+EC (eV) = 4.5 eV        2 pts
+
+
+d)    Considering an energy cycle, determine the bond energy ED (eV) of H2+ to the first
+      decimal place. If you don’t have the values for EB and EC, then use 15.0 eV and 5.0
+      eV for EB and EC, respectively.
+
+
+From Figure 3 below,
+ED = EB + EC – ΔEA1 =13.6 + 4.5 – 15.4 = 2.7 eV.
+
+ED (eV) = 2.7 eV           3 pts
+
+
+e)    Calculate the threshold energy EE (eV) of the following dissociative ionization
+      reaction to the first decimal place:
+                H ⎯⎯     → H* (n = 2) + H+ + e- .
+                 2
+      If you don’t have the values for EB and EC, then use 15.0 eV and 5.0 eV for EB and
+      EC, respectively.
+
+
+
+
+                                                         H + H+ + e-
+                                        ED = 2.7 eV
+                                                          H2+ + e-
+                           EB=13.6 eV
+
+                                                      ΔEA1=15.4 eV
+                             H+H
+                            EC=4.5 eV
+                                                          H2
+
+
+
+
+From Figure 3 above, the threshold energy for the dissociative ionization reaction
+H2 → H* (n = 2) + H+ + e－ is EB + EC + 10.2 eV = 13.6 + 4.5 + 10.2 = 28.3 eV.
+EE (eV) = 28.3 eV           4 pts
+
+
+
+
+Theoretical Problems                                                            18/32

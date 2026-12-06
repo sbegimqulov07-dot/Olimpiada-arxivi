@@ -1,0 +1,58 @@
+A qualitative one can be drawn based on the triple and the critical points. Since the
+room temperature is well above the triple point, there is no way there can be any solid
+CO2 in the fire extinguisher. At 298 K, the CO2 vapor pressure is 63.1 bar. This
+value can be estimated by drawing a straight line between the triple and the critical
+points. It can be calculated also based on the empirical Antoine equation, viz.,
+     P            B
+log     =A−            with A = 6.46212, B = 748.28 and C = -16.9.
+    kPa        C+T
+                    K
+Problem 8: Iron crystal
+(a) Let R be the atomic radius of iron and a =2.87 Å the length of the unit cell edge.
+                                                           Then, as atoms touch each
+                                                           other along the body diagonal
+                                                           and from a Pythagorean
+                                                           theorem in the cube:
+                                                           a 3 =4R ⇒ R = (a 3 )/4 ⇒
+                                                           R = 1.24 Å
+                                                           The Avogadro number (NA)
+                                                           can be calculated from the
+                                                           density (ρ) formula. The latter
+                                                           is obtained by finding the
+                                                           number of atoms per unit cell,
+                                                           multiplying this number by the
+                                                           mass       of     each     atom
+                                                             mole of atoms (g / mol)
+                                                           (                         ) and,
+                                                                N A (atoms / mol)
+                                                           eventually, dividing the result
+                                                           by the volume of the unit cell
+                                                           (a3). Note that each bcc unit
+cell contains two whole spheres, that is 2 Fe atoms.
+             2 × (55.847 / N A ) g
+ρ(g/cm3) =                           ⇒
+                   a 3 (cm 3 )
+                 2 × 55.847 g
+NA =                                      ⇒ NA ≈ 6.01×1023
+                                 g
+       7.86 × (2.87 × 10 −8 ) 3    3
+                                     cm 3
+                                cm
+(b) By applying the Pythagorean theorem in the cube, one finds:
+                                           a2 + a2 = (4R)2 ⇒ a = 2R 2 ⇒ R =
+                                        a 2
+                                             ⇒ R = 1.27 Å (slightly different from the
+                                         4
+                                       value found above for bcc structure, because of
+                                       the different packing, having an influence on
+                                       the atomic radius or at least its estimation).
+                                       As for the density, recalling that each fcc unit
+                                       cell contains four whole spheres, that is 4 Fe
+                                       atoms, once again one has:
+                                                              4 × (55.847 / N A ) g
+                                       ρ(g/cm3)      =                                =
+                                                                    a 3 (cm 3 )
+
+
+
+                                            45

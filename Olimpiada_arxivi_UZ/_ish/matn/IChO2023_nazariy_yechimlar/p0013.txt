@@ -1,0 +1,39 @@
+                                                                                 S1-5
+Theory - SOLUTIONS
+
+
+                                                                                         English (Official)
+
+
+kits. Typically (99m Tc t1/2= 6.015 h), an eluate of a 99m Tc generator has an activity of 12.5 GBq
+(GBq = giga Becquerel= 109 decays per second).
+
+    1.8     Calculate how many mol 99m Tc are present in such samples.                           4.0pt
+            A = 𝜆 * N 1pt
+            𝜆= ln2 / t1/2
+            t1/2 = 6h = 21600 s 1pt
+            𝜆= ln2 / 21600 s = 3.209*10-5 s-1
+            N = A/𝜆
+            N = (12.5*109 decays /s) / 3.209*10-5 s-1
+            N= 3.895*1014 atoms 1pt
+            Mol = 3.895*1014 atoms / 6.022*1023 atoms / Mol
+            Mol = 0.647*10-9 Mol = 0.647 nMol 1pt
+
+
+
+For standard imaging, around 200 MBq 99m Tc are administered to the patient.
+
+    1.9     Assume that no activity is lost through excretion. Calculate how many hours          2.0pt
+            the patient has to wait until the injected activity decreases to under 1% of the
+            starting activity.
+            1% of 200 MBq = 2 MBq
+            t = - ln(A/A0 )/ 𝜆
+            t = - ln(2 MBq/200 MBq)/ 3.209*10-5 s-1 1pt
+            t = 143507.95 s = 39.86 h 1pt
+
+
+
+Bioconjugation of radiometals is a chemical challenge. A recent example is the (3+2) cycloaddition of
+[99m TcO3 (tacn)]+ (A) (tacn = 1,4,7-triazacyclononane) with alkenes. In this context (3 + 2) refers to the
+number of atoms involved and not to the numbers of electrons. The following scheme shows an example
+of this reaction by labeling a protected carbohydrate.

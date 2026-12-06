@@ -1,0 +1,44 @@
+Problem 15. Sulfur in hot springs and volcanoes
+
+Japan is known as a volcanic country, and the hot springs that are widely distributed throughout the
+country are deeply beloved. Hot springs exhibit different characteristics regarding e.g. temperature,
+acidity (pH), color, and smell, and are classified according to the chemical components they contain.
+Interestingly, many hot springs contain sulfur components.
+
+1.   Water from a certain hot spring (density: 1.00 g cm–3) contains both thiosulfate ions and hydrogen
+     sulfide. An excess of cadmium acetate is added to 100 mL of this hot spring water, and the
+     resulting precipitate (9.50 mg) is separated by filtration. A small amount of starch is added as an
+     indicator to the filtrate, and an aqueous I2/KI solution (effective I2 concentration: 2.50 ×10–2 mol
+     L–1) is slowly added dropwise. After the addition of 7.30 mL of the aqueous I2/KI solution to the
+     analyte, the coloration due to iodine came to appear. Calculate the total sulfur (S) content [mg
+     kg–1] in the initial hot spring water. Assume that sulfur is only derived from the thiosulfate ions
+     and hydrogen sulfide and that no other species are involved in these reactions..
+
+2.   Hot springs that contain more than 2 mg of sulfur (S) derived from H2S, HS–, S2–, and S2O32– in
+     1.00 kg of hot spring water are known as ‘sulfur springs’. In a water sample from a hot spring, the
+     density is 1.00 g cm–3, the pH is 8.000, [S2–] is 1.00 × 10–8 mol L–1, and 5.26 × 10–5 mol of
+     thiosulfate ion is present in 1.00 kg of the water. Calculate the total sulfur content [mg kg–1] of
+     this hot spring.
+     The first and second acid dissociation constants of hydrogen sulfide are K1 = 9.50 × 10–8 and K2
+     = 1.30 × 10–14, respectively.
+
+3.   To investigate the content of hydrogen sulfide and sulfur dioxide contained in volcanic gas, 10.0
+     L of volcanic gas are sampled. The gas is absorbed into 500 mL of an aqueous I2/KI basic solution
+     (effective I2 concentration: 2.00×10–2 mol L–1) under basic conditions. The generated elemental
+     sulfur is removed by filtration, and the volume of the filtrate is adjusted with water to give a total
+     volume of 1.00 L. Two 100 mL aliquots of this solution are placed in two beakers, which are
+     referred to as beakers A and B. Barium chloride is added to the solution in beaker A until no
+     further precipitate appears, and 41.5 mg of white precipitate is isolated by filtration. The solution
+     in beaker B is titrated with 2.00 × 10–2 mol L–1 sodium thiosulfate solution using starch as an
+     indicator. After dropping 73.0 mL of the titrant into the solution, the coloration due to iodine
+     disappears. Calculate the concentrations of hydrogen sulfide and sulfur dioxide in the volcanic
+     gas [mol L–1]. Assume that the only sulfur-containing components in this volcanic gas are
+     hydrogen sulfide and sulfur dioxide, and that during the series of experiments described above,
+     the hydrogen sulfide does not react with the sulfur dioxide directly, since they are present under
+     dilute conditions. Additionally, assume that the only substances that react during this series of
+     experiments are hydrogen sulfide, sulfur dioxide, and the related substances generated from them.
+
+
+
+
+                                                    56

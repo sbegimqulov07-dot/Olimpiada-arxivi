@@ -1,0 +1,54 @@
+          42nd International Chemistry Olympiad
+                 Tokyo, July 19-28, 2010
+
+
+
+αCyD in water is able to host hydrophobic molecules. When the host/guest (H/G)
+stoichiometry is 1/1, the inclusion complexation can be given by the following equilibrium.
+                                                      k1
+                               G    ＋      H                     HG            (1)
+                                                      k-1
+
+
+
+
+where k1 and k-1 are the rate constant for the forward and backward reaction, respectively.
+The complexation of a guest to αCyD causes a chemical shift change in 1H NMR spectra.
+Figure 2 shows a part of 1H NMR spectra (signals from H-1 of αCyD) showing the
+chemical     shift   change      in    the     presence    of   varying    amounts       of
+1,10-bis(trimethylammonium)decane diiodide (BTAD). The doublet peak at 5.06 ppm is
+from H-1 of free αCyD, while the doublet at 5.14 ppm is from H-1 of αCyD complexed with
+BTAD. (Note that the spectra given in Figure 2 were measured in the complexation
+equilibrium state.)
+
+
+
+
+                     BTAD
+
+
+
+
+Figure 2. Expanded 1H NMR
+  spectra (signals from H-1 of
+  αCyD) of solutions containing
+  5.0×10-3 mol L-1 αCyD and
+  0-3.0 ×10-2 mol L-1 BTAD.
+
+
+c)    In the spectrum of 5.0 x10-3 mol L-1/5.0 x10-3 mol L-1 αCyD/BTAD, the relative peak
+      areas of the doublets at 5.06 and 5.14 ppm are 0.41 and 0.59, respectively. Calculate,
+      to 2 significant figures, the concentration equilibrium constant, K for the inclusion
+      complexation of αCyD/BTAD.
+
+     [HG]                          [αCyD]0×a5.14                             5.0 x10-3 M × 0.59
+K = --------- = --------------------------------------------------------- = -------------------------- = 0.70 x103
+     [H][G] [αCyD]0 × a5.06 × {[BTAD]0 – [αCyD]0 × a5.14} (5.0x10-3 M × 0.41)2
+
+      1 pt                                 3 pts                                  3 pts                 1 pt
+a5.06: relative area of the peak at 5.06 ppm = mole fracrion of free αCyD
+ a5.14: relative area of the peak at 5.14 ppm = mole fracrion of αCyD complexed with BTAD
+K: 7.0 × 102                8 pts in total
+
+
+Theoretical Problems                                                                                30/32

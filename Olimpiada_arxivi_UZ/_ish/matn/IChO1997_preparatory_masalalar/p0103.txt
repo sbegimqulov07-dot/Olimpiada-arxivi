@@ -1,0 +1,46 @@
+               29th International Chemistry Olympiad Preparatory Problems
+
+             only one possible geometric arrangement, but interchange of the Cl and the Br
+             gives rise to ionization isomers.
+
+
+             The compounds are: chlorotris(trimethylphosphine)platinum(II) bromide
+                                      bromotris(trimethylphosphine)platinum(II) chloride
+
+
+
+               Cl           P(CH 3) 3     Br                  Br           P(CH 3) 3    Cl
+                     Pt                                            Pt
+       (H 3C) 3P          P(CH 3) 3                 (H 3C) 3P            P(CH 3) 3
+
+                                      [((CH 3) 3P) 3ClPt]Br
+
+
+c)    The relevant concept was the recognition that compounds possessing the property of not
+      being superimposable on their mirror image (we now call this property chirality) cause a
+      rotation in the plane of polarization of plane-polarized light. Werner therefore set out to
+      prepare a coordination compound with this property. On the assumption that Co3+
+      complexes have octahedral geometry, he deduced that [en2Cl2Co]Cl should have two
+      non-superimposable structures that differ only in that they are mirror images of each
+      other. This was indeed found to be the case, establishing that the geometry of the
+      complex is rigid and octahedral.
+                                                                                Cl             Cl
+                           Cl                          Cl
+                     Cl           Cl                                            Co
+               Co                         Co
+                                                                                Cl
+               Cl                          Cl                                  trans
+               cis    enantiomers          cis                          not optically active
+                     optically active
+
+
+d)    The new theory was the theory of ionic conductivity. The new theory allowed the
+      determination of the number of ions in an ionic compound from conductivity
+      measurements. The series of compounds [(NH3)xCl3Cr] (x=3 to 6) are : [(NH3)3Cl3Cr]
+      (neutral); [(NH3)4Cl2Cr]Cl (2 ions); [(NH3)5ClCr]Cl2 (3 ions); [(NH3)6Cr]Cl3 (4 ions).
+      From the numbers of ions, it is possible to conclude that the number of ligands
+      coordinated to Cr3+ remains at 6 throughout the series.
+
+
+
+Montréal Canada, July 1997                                                                          81

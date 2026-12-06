@@ -1,0 +1,43 @@
+                                                                                Q3-5
+Theory
+
+
+
+                                                                                            English (Official)
+
+elementary rate constants and initial concentrations), and [E]0 is the initial concentration of the enzyme.
+
+
+    3.5     Give the value of kobs with an appropriate unit.                                        3.0 pt
+            SOLUTION:
+            1. 𝑘obs = 𝑡12 ([E]0 − [E])
+            Any one of the data points can be used except t = 0.
+                                       −3    −2
+            𝑘obs = 𝟦.𝟤 × 𝟣𝟢−𝟦 nmol dm min (Note the very unusual unit!!!)
+            2. The active enzyme concentrations can be plotted as a function of squared
+            time:
+
+
+
+
+            (1 point for the calculation method, 1 point for the calculation, 1 point for the
+            unit.)
+
+
+
+    3.6     Determine the first half-life of the enzyme inactivation reaction. Derive a for-        3.0 pt
+            mula that gives the first half-life as a function of the initial enzyme concentration
+            and of kobs .
+            SOLUTION:
+            0.5[E]0 = [E]0 − 𝑘obs 𝑡1/2 2
+            𝑘obs 𝑡1/2 2 = 0.5[E]0
+            Thus: 𝑡1/2 = √[E]0 /2𝑘obs = 71 min
+            Also, the first half-life can be directly read from the data as the concentration at
+            70 min is exactly one half that of the initial one.
+            (2 points for the formula, 1 point for the calculation including the unit)
+
+
+
+The first half-lives for enzyme inactivation were determined using other initial catechol concentrations.
+The dependences of active enzyme concentrations on time were very well described by parabolas in
+these cases as well.

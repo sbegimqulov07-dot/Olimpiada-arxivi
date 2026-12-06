@@ -1,0 +1,55 @@
+9. Photolithographic process                                                 (5 pts)
+
+    Photolithography is a process used in semiconductor device fabrication to
+transfer a pattern from a photomask to the surface of a substrate. In a typical
+photolithography process, light is projected, through a mask that defines a
+particular circuitry, onto a silicon wafer coated with a thin layer of photoresist.
+
+
+   9-1. The earliest photoresists were based on the photochemistry that
+       generates a reactive intermediates from bis(aryl azide). Patterning
+       becomes possible through the cross-linking reaction of the nitrenes
+       generated from the azides.
+
+               SO3- Na+
+                                          h       reactive intermediate
+                              N3                                           + 2 N2
+                                                     called as nitrene
+     N3
+                 +Na -O3S
+
+
+            Bis(aryl azide)
+
+
+
+   9-1-1. Draw two possible Lewis structures of CH3-N3, the simplest
+        compound having the same active functional group of bis(aryl azide).
+        Assign formal charges.
+
+
+   9-1-2. Draw the Lewis structure of nitrene expected from CH3-N3.
+
+
+   9-1-3. Draw the structures for two possible products, when this nitrene from
+          CH3-N3 reacts with ethylene gas (CH2CH2).
+
+
+   9-2. Photoresists consisting of Novolak polymers, utilizes acid to change
+      their solubility. The acid component can be produced photochemically
+      from diazonaphthaquinone. In fact, “Novolaks” have been the
+      representative “positive” photoresists of the modern microelectronic
+      revolution.
+                                    OH
+
+
+
+                                                    Novolak
+
+                                               n
+                                    CH3
+
+
+
+
+                                                                                    14

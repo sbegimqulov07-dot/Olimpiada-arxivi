@@ -1,0 +1,59 @@
+                                                                  Preparatory Problems, Theoretical
+
+           12
+    i.         C16O
+           12
+    ii.        C18O
+    iii. 13C18O
+    iv. 13C16O
+
+
+                                   12C16O                12C18O           13C18O          13C16O
+
+
+Molecule no.                          1                    2                3               4
+  (amu)                           6.8562087           7.1998654         7.5493702     7.1724126
+
+
+           h     k
+i                   where i=1,2,3,4 and k=1901.9 N/m is the same for all 4 molecules.
+          2      i
+
+ 1=6.8562087 g/mol = 1.13851x10-26 kg
+
+
+
+     6.6261  10 34     1901.9
+1                               
+                                        4.3103  10 20 J  25.96 kJ / mol
+          2         1.13851  10   26
+
+
+Note that:  i           i  1     1 since k is same for all. Hence,
+
+                  1/ 2                            1/ 2
+               1                             1
+ i  1       
+                         25.96 kJ / mol      
+               i                             i 
+
+
+2=25.33 kJ/mol,                  3=24.74 kJ/mol,        and 4=25.38 kJ/mol
+
+
+
+b) Find the wavelengths (to 4 significant figures) of IR radiation that may be absorbed by a
+    molecule in making a transition from an initial state with (v,J) = (0,0) to a final state with
+    (v,J) = (1,1) for each of the following isotopically related CO molecules:
+           12
+    i.         C16O
+           12
+    ii.        C18O
+
+    iii. 13C18O
+    iv. 13C16O
+
+
+
+
+                                                           56

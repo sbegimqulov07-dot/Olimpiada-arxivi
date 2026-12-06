@@ -1,0 +1,57 @@
+                        THE SIXTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                           Frankfurt am Main 1984, German Federal Republic
+
+
+
+
+PROBLEM 7
+Deoxyribonucleic acid (DNA) represents the genetic program of all living beings. The
+human genetic program is subdivided into 23 chromosomes.
+
+
+a) Calculate the mass of a DNA thread in grams, which reaches form earth to the moon
+     (340,000 km). A mass of 1 g represents 1,000 nucleotide pairs.
+     One nucleotide pair (base pair) has a length of 0.34 nm.
+b) Give estimation on how many nucleotid pairs are stored in the chromosome set of a
+     human being. Human cells can synthesize 50,000 different proteins, which are on the
+     average 300 amino acids long. Only 2 % of the DNA code for proteins.
+c) The DNA of the bacteriophage M13 shows the following base composition:
+     A: 23 %, T: 36 %, G: 21 %, C: 20 % (mole %)
+     What does the base composition tell about the structure of the DNA?
+
+
+
+
+SOLUTION
+a)    1. Number of nucleotide pairs as calculated from the given length
+
+          3.4 × 108 m     18
+                      = 10 nucleotide pairs
+         3.4 × 10 m
+                 -10
+
+
+      2. Calculation of the mass:
+                                        -18
+         1,000 nucleotide pairs = 10          g
+            18
+         10 nucleotide pairs = 1 mg
+         The mass of 340.000 km DNA is 1 mg.
+b)    Human DNA codes for 50,000 × 300 amino acids in form of proteins: Each amino
+      acid is encoded by 3 nucleotides or due to the double stranded structure of DNA by 3
+      nucleotide pairs. This amounts to 4.5×10 nucleotide pairs. Since only 2% of the DNA
+                                                   7
+
+
+      code for proteins one can calculate the number of nucleotide pairs in human DNA to
+      2.25×10 nucleotide pairs.
+                 9
+
+
+c)   The DNA has to be single stranded, since the ratio of adenine : thymine and guanine :
+     cytosine is different from one.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,           309
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

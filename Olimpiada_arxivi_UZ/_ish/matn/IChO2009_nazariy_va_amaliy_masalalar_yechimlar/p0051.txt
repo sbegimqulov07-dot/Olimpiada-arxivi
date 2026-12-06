@@ -1,0 +1,36 @@
+                                        NAME:
+
+                                        STUDENT CODE:
+
+
+Risk Phrases
+
+Indication of Particular Risks
+  R Number                                     Meaning
+      8         Contact with combustible material may cause fire.
+      10        Flammable.
+      11        Highly flammable.
+      12        Extremely flammable.
+      19        May form explosive peroxides.
+      22        Harmful if swallowed.
+      25        Toxic if swallowed.
+      34        Causes burns.
+      35        Causes severe burns.
+      36        Irritating to eyes.
+      37        Irritating to the respiratory system.
+      38        Irritating to skin.
+      65        Harmful: may cause lung damage if swallowed.
+      66        Repeated exposure may cause skin dryness or cracking.
+      67        Vapours may cause drowsiness and dizziness.
+
+Combination of Particular Risks
+  R Numbers                                      Meaning
+   20/21/22     Harmful by inhalation, in contact with skin and if swallowed.
+   36/37/38     Irritating to eyes, respiratory system and skin.
+    50/53       Very toxic to aquatic organisms; may cause long term effects in the
+                aquatic environment
+
+
+
+
+                                      Page 7 / 15

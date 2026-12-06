@@ -1,0 +1,52 @@
+29. Polymer functionalization
+The term "click chemistry" is a collective name for organic chemical reactions that allow
+the linking of two molecules with high specificity and efficiency under relatively mild
+reaction conditions. One of the most characteristic examples of this reaction family is the
+Cu(I)-catalyzed azide-alkyne cycloaddition. In this process, an azide group and a carbon-
+carbon triple bond form a 1,2,3-triazole ring, covalently linking species carrying two
+different functional groups.
+                                                                                               B
+                                    N3      +           B
+                                A                                                              N
+                                                                                   N
+                                                                              A            N
+
+In the following, we utilize this reaction for the functionalization of poly(vinyl chloride)
+(PVC). This is achieved by replacing some of the Cl atoms with azide groups, followed by
+quantitatively introducing them into azide-alkyne cycloaddition with a slight excess of
+added propargyl-poly(dimethylsiloxane)-monomethyl ether. The reaction sequence is
+illustrated in the scheme below:
+
+                                                                              O         O
+                                                                                  Si
+                                                                                       n
+                                      NaN3
+                      P1                                     x       y                             P2
+                                    - NaCl                  Cl   N3
+
+29.1.   Draw the polymer structures P1 and P2 using the notations provided in the
+        scheme.
+The propargyl-poly(dimethylsiloxane)-monomethyl ether, the substantially higher molecular
+weight partially azidated PVC, the cycloaddition reaction mixture at the end of the reaction,
+and the purified P2 product were all examined using gel permeation chromatography. The
+obtained chromatograms are presented below.
+                                    Mn / (g/mol)                          A
+                           A            640
+                                                                 D
+                           B         192400
+                           C          3950
+                           D          70800
+                                                        B
+                                                                          C
+
+
+
+
+                           10                      15                20            25
+
+                                                   elution volume / ml
+
+
+
+
+56th IChO Preparatory Problems                                                                          129

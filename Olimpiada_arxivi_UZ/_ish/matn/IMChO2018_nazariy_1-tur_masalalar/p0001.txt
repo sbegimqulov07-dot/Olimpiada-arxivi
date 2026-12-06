@@ -1,0 +1,44 @@
+     nd
+52 International Mendeleev Olympiad, 2018                                                                           Minsk
+ st
+1 theoretical tour                                                                                               Problems
+Problem 1
+                                                   Each metal has a certain power, which is different from metal to metal,
+                                                                                   of setting the electricfluid in motion...
+                                                                                           Alessandro Volta (1745-1827)
+          The first galvanic cell was invented in 1800 by A. Volta, which was based on the experiments
+of L. Galvani. Subsequently, galvanic elements have found wide application in science, technology
+and everyday life.
+          The left half-cell of the electrochemical element consists of an iron electrode (in excess) that
+is oxidized during the action and an aqueous solution of iron (III) nitrate with a concentration of
+0.01 M. The right half-cell consists of graphite electrode and a mixture of iron (II) and (III) nitrates
+with concentrations of 0.05 M and 0.30 M, respectively. The volume of each half-cell is 1 L.
+1.        Indicate which of the electrodes is cathode and which is anode, and also indicate the kind of
+these two electrodes
+2.        Write schematically this cell as (-)… |…||…| …(+)
+3.        Write the half-reactions on each electrode and the total reaction
+4.        Using the information on ion mobility (μ°), select the most suitable ionic compound(s) for the
+salt bridge
+                Cation      μ°, m²V-1s-1∙109, 25°C          Anion            μ°, m²V-1s-1∙109, 25°C
+               Сa2+(aq)             61.6                    F-(aq)                   51.5
+               K+(aq)                 73.5               CO32-(aq)                       70.3
+              NH4+(aq)                76.1               NO3-(aq)                        74.1
+               H+(aq)                 205                 Br-(aq)                        81.8
+
+          From the thermodynamic data it is known that the standard entropies of Fe(s), Fe2+(aq) and
+Fe3+(aq) at 25°C are 27.3, –137.7 and –316.0 J/mol∙K, respectively. An increase in temperature by
+20°C leads to a 85-fold decrease of total reaction equilibrium constant K.
+5.        a) Indicate an ion whose standard entropy in an aqueous solution is conditionally assumed to
+be zero b) Indicate the reason why the entropy of the triple-charged ion is much lower than that of
+the doubly charged ion (choose a case in the answer sheet); c) Calculate the entropy, enthalpy and
+Gibbs energy (at 25°C) of full reaction. Consider that DrH0 and DrS0 are constant values in this
+temperature range. R = 8.314 J/mol∙K and F = 96485 C/mol (Faraday constant).
+6.        Calculate (in volts, accurate to 3 decimal places) the initial EMF of the cell and the initial
+potentials of the cathode and anode at 25°C. It is known that E°(Fe2+/Fe) = -0.447 V.
+          The cell was working for 3 hours and 20 minutes until it was completely used.
+7.        What was the average current in the circuit?
+
+
+
+
+                                                     -1-

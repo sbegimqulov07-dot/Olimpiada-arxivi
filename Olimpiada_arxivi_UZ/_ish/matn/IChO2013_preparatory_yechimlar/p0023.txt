@@ -1,0 +1,52 @@
+                                                                                               23
+
+
+
+              Half-reaction                                         E (V)       E’ (V)
+
+              O2 + 4H+ + 4e  2H2O                                    1.23         0.82
+
+              S + 2H+ + 2e  H2S                                      0.14        –0.27
+
+              Plastoquinone + 2H+ + 2e PlastoquinoneH2              0.52         0.11
+
+              Cytochrome f(Fe3+) + e  Cytochrome f(Fe2+)            0.365        0.365
+
+              NADP+ + H+ + 2e  NADPH                               –0.11        –0.32
+
+              P680+ + e  P680                                        1.10         1.10
+
+              Chlorophyll+ + e  Chlorophyll                          0.78         0.78
+
+2.     The standard electromotive force for the reaction
+                                     H2O + CO2  CH2O + O2
+is the difference between standard redox potentials for oxidant and reductant.
+
+               CO2 + 4H+ + 4e  CH2O + H2O                    E1
+
+               O2 + 4H+ + 4e  2H2O                           E2 = 1.23 V
+
+For this reaction, the standard Gibbs energy is 480.5 kJ/mol, and 4 electrons are transferred from
+H2O to CO2. Hence, the standard emf is:
+
+                                G     480500
+                       E =        =            =  1.24 V = E1  1.23 V
+                                 nF     4  96500
+
+For CO2 reduction to carbohydrates the standard redox potential is E1 =  0.01 V . The standard
+
+                                               4
+biochemical potential is: E1 =  0.01  0.414 =  0.42 V .
+                                               4
+3.     The overall reaction:          CO2 + 2H2S  CH2O + 2S + H2O
+       Oxidation:                     H2S – 2e  S + 2H+
+       Reduction:                     CO2 + 4H+ + 4e  CH2O + H2O
+       Standard emf:                  E = –0.01 – 0.14 = –0.15 V
+
+       Standard Gibbs energy:         G =  nFE =  4  96500  (0.15) 103 = 57.9 kJ/mol.
+Energy of light with wavelength 840 nm:
+              hcN A   6.63 1034  3.00 108  6.02 1023
+       Em =         =                      9
+                                                           103 = 143 kJ/mol.
+                                  840 10
+One quantum gives enough energy to oxidize two molecules of H2S.

@@ -1,0 +1,48 @@
+                      polymer C           polymer C            polymer D           polymer D
+                   a) 0.01g Au-acid    b) 0.05g Au-acid     a) 0.01g Au-acid    b) 0.05g Au-acid
+ z(Au, micelle)          1985                9931                  604                3019
+       d                4.0 nm              6.8 nm               2.7 nm              4.6 nm
+
+32.5 The surface of a gold colloid is energetically unfavourable, because the surface atoms
+     have fewer neighbours and thus contribute less crystallization energy than inner “bulk”
+     gold atoms (surface tension is based on the same phenomenon, so that reasoning
+     based on surface tension is correct as well ). The total surface area of larger particles
+     is smaller. Therefore, particles tend to become as large as possible (by direct growth or
+     coagulation) to decrease the ratio of surface area to volume.
+
+      Additional notes:
+      1. This is the reason why e.g. metallic gold forms as a macroscopic precipitate rather
+      than colloids if you reduce gold ions in an aqueous solution without any additives. In
+      the block copolymer micelles, however, growth is restricted due to
+      compartmentalization.
+      2. Many small gold colloids inside one micelle can form if the inner polymer block has
+      functional groups that attach to the surface of the gold with a gain in energy: the
+      colloids are "stabilized". If a fast reduction creates many nuclei inside one micelle,
+      multiple small gold colloids can be stabilized. Further, small colloids are often
+      kinetically stabilized, because the activation energy for their coagulation is higher than
+      the thermal energy.
+
+
+
+
+Solution Problem 33: Microemulsions
+
+33.1 It`s a crosslinker. The resulting particle is a small spherical polymer network.
+33.2 The geometric conditions can be described as follows:
+
+
+
+
+      When r is the radius of the total microemulsion droplet, b the length of the surfactant
+      molecule and r-b the radius of the polymer particle, you obtain:
+                     4π(r − b)3                                  4πr 3 4π(r − b)3
+      V(monomer) =                   and           V(surfac.) =        -
+                          3                                       3        3
+                                               3
+           m(surfac.)       V (surfac.)      r
+      S=                =                =         -1
+          m(monomer ) V (monomer ) (r − b)3
+
+      to obtain particles with diameter d and r = 0.5·d + 2 nm
+
+                                                                                             99

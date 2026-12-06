@@ -1,0 +1,54 @@
+53rd International Mendeleev Olympiad, 2019                                                                          Saint Petersburg
+2nd theoretical tour                                                                                                        Solutions
+
+     k-1    ES1                                    ES1       k2                              k1[S1]      ES1
+
+E                       E'          E                             E'                            E                    E'
+     k4               k3[S2]            k4                    k3[S2]                                k4          k3[S2]
+           E'S2                                   E'S2                                                   E'S2
+
+                                E                                                                        ES1
+
+                  k1[S1]       ES1      k2                                                   k1[S1]      ES1    k2
+
+                  E                          E'                                                 E                    E'
+                      k4                                                                                        k3[S2]
+                               E'S2                                                                      E'S2
+
+                           E'                                                                            E'S2
+6.    (0.5 point for each determinant, 2 points in total)
+      w(E) = k–1k3k4[S2] + k2k3k4[S2]                                  w(ES1) = k1k3k4[S1][S2]
+      w(E') = k1k2k4[S1]                                               w(E'S2)= k1k2k3[S1][S2]
+7.    (1 point for each of the numerator and denominator, 2 points in total):
+                                                            k k k k [S ][S ][E ]
+                                    ν = k1k3(k2 + k4)[S1][S4 2]3 +2 k13k41(k–12+ k20)[S2] + k1k2k4[S1]
+
+Problem 3 (authors Karpushkin E.A., Lukyanova M.A.)
+1.                                                               O
+                                                                 N+                         O                                O
+                               O                                      O-                                 S                   N+
+               SH +                          S                        OH              HO                     S                    O-
+           R            HO                        S                                    -O
+                                                                                                               +
+                                                                                                             R                    OH
+                         -
+                          O                                      O                          N+                  HS
+                               N+                                                           O                                O
+                               O
+
+The colored product is 2-nitro-5-thiobenzoic acid (actually, its dianion formed via deprotonation).
+The concentration of the colored product formed as a result of the reaction with the Ellman’s
+reagent is 0.815/14150 = 5.76·10−5 mol/L. The concentration of the thiol groups is equal to that of
+the colored product; therefore, 0.0146 mg = 1.46·10−5 g of the polymer P1 contains 5.76·10−8 mol
+of the thiol groups. Finally, the content of the thiol groups in P1 equals 3.95·10–3 mol/g (0.5 point for
+the reaction equation, 0.5 point for the colored product, 1 point for the calculation, 2 points in total).
+2.    RSH + CH3HgOD → RSHgCH3 + HOD
+0.15·1.600·10−5 = 2.40·10−6 mol of CH3HgOD was consumed for the titration, hence, the
+concentration of the thiol groups is 2.40·10−7 mol per 1 mL of the titrated solution. With a due
+account for its concentration, the content of the thiol groups in polymer P is 1.08·10−3 mol/g (0.5
+point for the reaction, 1 point for calculation, 1.5 points in total).
+3.    The calculations in i. 1 and 2 show that the modification of the peptide P leads to a significant
+increase in the content of the thiol groups, which is only possible due to the ring-opening addition
+
+
+                                                                  -8-

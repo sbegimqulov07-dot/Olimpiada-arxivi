@@ -1,0 +1,53 @@
+                                                                                                               Q9-5
+Theory
+
+
+
+                                                                                                                English (Official)
+
+
+    9.7     Suggest the structures of Zr(OEP)2 , Eu2 (OEP)3 , and Bi2 (OEP)2 Cl2 . You may use                          3.0 pt
+            a simplified representation of the OEP ligand.
+            SOLUTION:
+
+
+
+
+Another type of porphyrin sandwich-type complex is metal–porphyrin dimers with single or multiple
+metal–metal bonds. For example, [Ru(OEP)]2 has a Ru−Ru double bond (considering only d-electrons).
+Below is the molecular orbital diagram for an eclipsed dimer of the type [M(porphyrin)]2 (interaction
+between d𝘹 𝟤 −𝘺 𝟤 is not considered as these orbitals lie high in energy):
+
+
+
+                             E                 x
+                                                                       s*
+                                          y
+                                                               z
+
+
+
+                                                                       p*
+
+
+
+
+                                                   d 2                              d 2
+                                                       z                                z
+                                 d        d                                                  d        d
+                                     xz       yz                                                 xz       yz
+
+
+                                                                       d*
+                                                   d                                d
+                                                       xy                               xy
+
+                                                                       d
+
+                                                                       p
+
+
+                                                                       s
+
+
+                                                           M       M        M   M

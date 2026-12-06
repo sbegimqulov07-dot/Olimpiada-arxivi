@@ -1,0 +1,49 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 11
+  Both reactions involve converting the carboxylic acid into the more nucleophilic carboxylate
+  salt which then reacts in an SN2 displacement reaction to form the ester. In the former case,
+   iodide anion is the leaving group and in the latter example the carboxylate (formed by initial
+   proton transfer to diazomethane) displaces N2.
+
+              O                            O                                O
+                         NaHCO 3                       H3C       I
+              C                            C                                C                + Na I
+        H3C       OH                H3C        O Na                   H3C       O-CH 3
+                                                           SN2
+
+
+              O                                  O                                       O
+              C                                  C
+       H3C        O-H H2C N N              H3C                                       C
+                                                      O H3C N N
+                                                                            SN2 H3C    O-CH 3
+                                                                                   + N2
+
+          CH2N2 = H2C N N                      H2C N N                      H2C N N
+
+
+
+SOLUTION 12
+  The carbonyl group of cyclohexanone is more reactive (electrophilic) than the one of furfural
+   since the latter is stabilized by conjugation with the aromatic ring. Therefore, if the reaction is
+   quenched after a short period of time, the major product obtained is the one formed the most
+   rapidly, i.e. the kinetic controlled product D. However, the reaction is in equilibrium and after
+   enough time, the major compound formed is the most thermodynamically stable product, the
+   semicarbazone E. The situation is illustrated by the following energy diagram.
+
+
+
+
+                                                                       ‡                 ‡
+          Energy                                                     ∆G for C >      ∆G for B
+                         B
+                                                      D
+                        C
+                                                       E
+
+                               Reaction Coordinate
+
+
+
+   Montréal Canada, July 1997                                                                            49

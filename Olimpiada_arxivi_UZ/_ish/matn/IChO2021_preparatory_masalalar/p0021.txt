@@ -1,0 +1,53 @@
+Problem 4. Synthesis of diamonds
+
+Diamond, one of the allotropes of carbon, is used not only for jewelry, but also in various tools that
+take advantage of its extremely high hardness. Natural diamond is considered to be produced under
+high-pressure and high-temperature conditions in the bowels of the earth. Currently, several techniques
+to synthetically generate diamonds are available, and massive amounts of artificial diamonds are used
+industrially.
+
+Let us examine the stability of diamonds at ambient pressure and temperature. The enthalpies of
+combustion (𝛥> 𝐻∘ ) for 1 mole of graphite, diamond, and C60, as well as the standard entropy changes
+(Δ𝑆 ∘ ) for the conversion of 1 mole of graphite to diamond or C60 under ambient conditions (1 bar,
+298.15 K) are summarized in Table 1. For graphite and diamond, 1 mole represents 12.01 g.
+
+           Table 1. Thermodynamic data for carbon allotropes
+                               𝛥> 𝐻∘ / kJ mol−1                    Δ𝑆 ∘ / J K−1 mol−1
+           Graphite                 −393.5                                   (0)
+           Diamond                  −395.3                                 −3.25
+           C60                      −25965                                  1.54
+
+1.   Calculate the change in enthalpy, entropy, and Gibbs free energy for the transformation of 1 mole
+     of graphite into diamond and into C60 under ambient conditions. Then, rank graphite, diamond,
+     and C60 in order of decreasing stability in terms of Gibbs free energy.
+
+2.   Under ambient conditions, diamond does not transform into graphite, which is energetically more
+     stable than diamond. Explain why this transformation does not occur.
+
+The enthalpies of combustion for graphite and diamond are comparable, and therefore, it is difficult to
+determine the change in enthalpy from graphite to diamond precisely via the calculation method used
+in Q1. To overcome this difficulty, the temperature dependence of the electromotive force of the
+following battery was measured:
+
+               Pt, C(graphite) + CaC2 + CaF2 || CaF2 || CaF2 + CaC2 + C(diamond), Pt             (1)
+
+
+This is a solid-state battery in which diamond is used as the cathode (positive electrode) and graphite
+is used as the anode (negative electrode). On the cathode, the diamond is reduced and CaC2 is produced.
+On the anode, CaC2 is oxidized and graphite is produced.
+
+3.   Write the half-reactions occurring on the cathode and the anode.
+
+4.   The electromotive force of this battery over the temperature range 940–1260 K can be expressed
+     as a function of the absolute temperature T according to:
+
+                                     𝐸 = 11.4 + 0.0481𝑇 [mV]                                     (2)
+
+
+     Calculate the change in enthalpy and entropy for the conversion of 1 mole of graphite to diamond
+     in this temperature range.
+
+
+
+
+                                                  18

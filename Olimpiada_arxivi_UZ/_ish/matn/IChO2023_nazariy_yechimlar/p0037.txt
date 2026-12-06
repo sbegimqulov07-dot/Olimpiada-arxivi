@@ -1,0 +1,49 @@
+                                                                                             S5-3
+Theory - SOLUTIONS
+
+
+                                                                                                      English (Official)
+
+
+
+     5.4     Calculate the number of exchanged sulfur atoms n(S)surface , give your answer                     5pt
+             in mol.
+             All exchanged sulfur atoms are 32 S atoms which were initially on the catalyst
+             surface and in the end of experiment appeared in the gas phase. The volume
+             of H2 32 S can be calculated as difference between volume of H2 34 S supplied and
+             collected. The volume of supplied H2 34 S can be calculated as:
+                                                              𝑚𝐿
+             𝑉 (𝐻234 𝑆)𝑠𝑢𝑝𝑝𝑙𝑖𝑒𝑑 = 𝑣 ⋅ 𝑡 ⋅ 𝜙𝐻234 𝑆 ⋅ 𝛼 = 20.0 min  ⋅ 10.0 min ⋅ 0.01 ⋅ 0.9995 = 2.00 ⋅ 10−3 𝐿
+             Applying the same formula, the volume of collected H2 34 S can be calculated as:
+                                                              𝑚𝐿
+             𝑉 (𝐻234 𝑆)𝑐𝑜𝑙𝑙𝑒𝑐𝑡𝑒𝑑 = 𝑣 ⋅ 𝑡 ⋅ 𝜙𝐻234 𝑆 ⋅ 𝛾 = 20.0 min ⋅ 10.0 𝑚𝑖𝑛 ⋅ 0.01 ⋅ 0.873 = 1.75 ⋅ 10−3 𝐿
+             0.5 pt for each correct formula, 0.5 for each calculation
+
+             The volume of H2 32 S with 32 S atoms from the catalyst is the difference between
+             the volume of supplied and collected H2 34 S:
+             𝑉 (𝐻232 𝑆) = 𝑉 (𝐻234 𝑆)𝑠𝑢𝑝𝑝𝑙𝑖𝑒𝑑 −𝑉 (𝐻234 𝑆)𝑐𝑜𝑙𝑙𝑒𝑐𝑡𝑒𝑑 = (2.00−1.75)⋅10−3 𝐿 = 2.50⋅10−4 𝐿
+             1 pt for correct formula, 0.5 for calculation
+
+             The number of exchanged sulfur atoms can be calculated from the ideal gas
+             law:
+                                       𝑝⋅𝑉        ⋅ 105 𝑃 𝑎 ⋅ 2.50 ⋅10−7 𝑚3
+             𝑛(𝑆)𝑠𝑢𝑟𝑓𝑎𝑐𝑒 = 𝑛(𝐻232 𝑆) = 𝑅⋅𝑇 = 1.00
+                                              8.314472 𝐽 296.15 𝐾
+                                                                            = 1.02 ⋅ 10−5 𝑚𝑜𝑙
+                                                               𝑚𝑜𝑙 𝐾
+             1 pt for correct formula, 0.5 for calculation
+
+
+
+If you have been unable to calculate the number of total exchanged sulfur atoms, use the value 1.53 ⋅ 10−5 mol
+in all the following calculations.
+
+
+Assume that the MoS2 phase consists of uniform spherical particles, and at the end of the experiment
+all sulfur atoms located on the surface are exchanged, while the bulk atoms did not participate in the
+exchange reaction. The density 𝜌 of MoS2 is 𝜌 = 5.06 g⋅cm−3 , the average area occupied by S and Mo
+atoms on the surface is equal to AS = 3.00 ⋅ 10−19 m2 and AMo = 5.00 ⋅ 10−19 m2 , respectively. The area of a
+sphere with radius 𝑅 can be calculated as 𝑆 = 4𝜋𝑅2 , and its volume as 𝑉 = 34 𝜋𝑅3 . Assume that isotopic
+composition does not affect the density of MoS2 .
+
+     5.5     Calculate the particle radius R of the MoS2 particles, give your answer in nm.                    8pt

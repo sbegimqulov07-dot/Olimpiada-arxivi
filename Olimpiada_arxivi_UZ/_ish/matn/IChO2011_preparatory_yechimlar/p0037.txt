@@ -1,0 +1,55 @@
+                                                                               Preparatory Problems, Theoretical
+
+
+          4                           0.200                                0.100           41.0
+
+
+a) Find the rate law for Reaction A using the data given in Table.
+
+
+                                      [        ] [       ]
+ From exp 1 and 2: (         )        [        ] [       ]
+                                                                              =1
+
+                                       [       ] [       ]
+ From exp 1 and 4: (         )         [       ] [       ]
+                                                                        Thus; y = 1
+
+ Rate law for the reaction; Rate k[S2O82-][I-]
+
+
+b) Using the data for the experiment 1, find the initial rate of Reaction A in mol·L-1·s-1.
+
+
+ n (I3-) =0.10 mmol C6H8O8  (                               )       0.10 mmol I3-
+
+ n(I-) consumed in rxn I= 0.10 mmol I3-=(                               ) =0.30 mmol I-
+
+                             [    ]                  (           )
+ Rate of reaction                                                    = 8.110-5 M-1 s-1
+
+
+
+
+c) Calculate the rate constant for Reaction A at 25 C.
+
+
+ 8.110-5 M-1 s-1        (                 )
+
+ k = 1.1610-2 M-1 s-1
+
+
+d) The following mechanism is proposed for Reaction A:
+
+       I-(aq) + S2O82-(aq) →               IS2O83-(aq)
+
+       IS2O83-(aq) →         2 SO42-(aq) + I+(aq)
+
+       I+(aq) + I-(aq) →              I2(aq)
+
+       I2(aq) + I-(aq) →         I3-(aq)
+
+
+
+
+                                                                      37

@@ -1,0 +1,55 @@
+51th International Mendeleev Olympiad, 2017                                                              Astana
+1st theoretical tour                                                                                   Solutions
+Problem 1 (author Garifullin B.N.)
+1.        The ester bond is only one hydrolase target in the PET structure (0.5 point):
+
+                                              O                   O
+
+                                              O                   O
+                                                                        n
+2.        Only ester bonds being hydrolyzed, either hydroxyl or carboxylic groups are found as the
+terminal ones in A, B, and C. The ratio of the total number of hydrogen atoms and their types in the
+products allow concluding that these are compounds with high symmetry. With due account for the
+molecular mass limit one gets only one variant for A (terephthalic acid), two structures for B and
+three options for С.
+          O                 O
+ A
+     HO                     OH
+                                                                                 O               O
+                   O              O                        O                 O
+B    HO                                     OH        or                         O                OH
+                   O              O         (1)                                                 (2)
+                                                           HO                O
+                                                                                 O                O
+                   O               O        or              O                O                             OH
+C     HO
+                                                     HO                          O                O
+                   O               OH (1)                                                                (2)
+                                                            O                O
+                       O           O                                    O                  O
+              or                                 O               O
+                   HO                 O                                 O                  OH
+                                                 O               O                   (3)
+Actually, B and C are found as the products labeled (1) (0.5 point for each structure, 3 points in
+total).
+3.        The numbers of O and H atoms is equal in A3 because of equality of the corresponding molar
+fractions. The fragment of A3 (the residue lacking two functional groups X) contains 2 O and 4 H
+atoms. Supposed X has x O and y H atoms, one gets: 2x + 2 = 2y + 4, and x = y + 1. The molar
+fraction of С dictates the presence of carbon in X. Combining all the above data, one gets that X is
+the carboxylic group (-COOH). Finally, the structural formula of A3 is (0.25 point for the
+calculations, 0.5 point for the structure, 0.75 points in total):
+                                                           COOH
+                                          HOOC
+                                                                        A3
+                                                                COOH
+4.        The A → A3 transfer can be represented as:
+
+                           HOOC             COOH                       HOOC          COOH
+                                                                        HOOC
+
+          All steps in the scheme being the reaction equations, the molecular formulae of the
+intermediates are as follows: A1 (C8H8O6) and A2 (С7H6O4). The corresponding structural formulae
+can be determined based on the reaction mechanisms (1 point for each structure, 2 points in total):
+
+
+                                                           -1-

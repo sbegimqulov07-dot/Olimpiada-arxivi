@@ -1,0 +1,42 @@
+     33rd International Chemistry Olympiad ∗ Preparatory Problems
+e.        Below what value of pressure will ice, when heated isobarically, sublimate to
+          vapour?
+
+f.        At a certain temperature and pressure on the liquid-vapour co-existence line,
+          the molar volumes of water in the two phases are
+
+               V"     =   3.15 x 10 −5 m3             V v = 15.8 × 10 −5 m3
+
+
+          For 1.00 mole of water in a 0.100 litre vessel at this temperature and
+          pressure, determine the volume fractions in liquid and vapour phases.
+
+B.        Clausius – Clapeyron equation
+
+a.        Explain your answer to part A. b above on the basis of the Clapeyron
+          equation.
+
+b.        Autoclaves used for medical sterilisation need to have a temperature of 120°C
+          of boiling water to kill most bacteria. Estimate the pressure required for the
+          purpose. The molar enthalpy change of vaporisation of water is 40.66 kJ mol −1
+          at the normal boiling point. Indicate the assumptions made in your estimate.
+
+c.        The molar enthalpy change of fusion at normal freezing point (273.15 K) is
+          6008 J mol−1. Estimate the pressure at which water and ice are in equilibrium
+          at – 0.200°C. Density of ice = 917 kg m−3 and density of water = 1000 kg m−3.
+          Indicate the assumptions made in your estimate.
+
+C.        Irreversible condensation
+
+a.        Consider 28.5 g of supercooled (liquid) water at −12.0°C and 1.00 bar. Does
+          this state lie on the P - T plane of the phase diagram?
+
+b.        This metastable state suddenly freezes to ice at the same temperature and
+          pressure. Treat the metastable state as an equilibrium state and calculate the
+          heat released in the process. Molar heat capacities, assumed constant, are :
+
+            C p(ice) = 76.1 JK −1mol −1
+            C p (liquid water) = 37.15 JK −1mol −1
+            ûH(fusion) = −333.5 J g −1
+     2                                                              Mumbai, India, July 2001
+2

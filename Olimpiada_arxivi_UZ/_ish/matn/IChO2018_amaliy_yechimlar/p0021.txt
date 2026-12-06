@@ -1,0 +1,50 @@
+                                                                               XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+Marking notes
+Incorrect number of significant figures and decimal places will not be penalized.
+P2.1    Maximum 30 points, evaluated as follows:
+        1) The reported reaction temperature is combined with the individual calibration constant of the
+           thermometer to find the correct temperature. The correct temperature is used to normalize the
+           reported reaction time to a value that would be measured at 25 °C, according to Table P2. This is
+           for informative feedback on the contestant’s raw data, or to be used if the Accepted Value was
+           based on incorrect normalization – see point 4).
+        2) The interval of Accepted Values deserving full marks (30 points) is the interval of answers collected
+           when the procedure is performed correctly:
+           Master Value (determined in parallel experiments during the exam): 67.7 s.
+           The width of the full-marks interval (determined from a sample of 95 results from students trained
+           to perform the procedure correctly): MV ±3.5% (±2.4 s).
+        3) Values not totally correct should receive less than full marks. The number of points received for an
+           incorrect answer decreases linearly with the distance from the interval delineating correct answers.
+           The minimum of 0 points is for unacceptably incorrect values, i.e. beyond MV ±7.0% (±4.8 s).
+        4) If contestant’s calculation of the corrected temperature and of the normalized reaction time is
+           missing or involves errors, a substitute Accepted Value is taken for grading. This is based on the
+           correctly normalized reaction times calculated from contestant’s raw data - see point 1), following
+           the contestant’s choice of Accepted Value or taking the mean if the choice cannot be identified.
+P2.2    Maximum 30 points, evaluated as in P2.1:
+        Master Value (determined in parallel experiments during the exam): 88.9 s.
+        Full marks (determined as for P2.1): within MV ±3.5% (±3.1 s)
+        0 points: beyond MV ±7.0% (±6.2 s)
+P2.3    Maximum 7 points total:
+        1 point for each correct concentration, 0 points for incorrect answers
+        0.5 point for each correct conversion of a reaction time to minutes, 0 points for incorrect answers
+        1 point for each correct calculation of the rate of cysteine consumption, 0 points for incorrect answers
+P2.4    Maximum 3 points total:
+        2 points for correct calculation (showing at least one formula that can be evaluated to yield the result)
+        1 point for correct value of the result
+P2.5    Maximum 4 points total:
+        2 points for each correctly calculated parameter including correct unit, 1 point for each correct
+        numerical value with incorrect or no unit, 1 point for each incorrect numeric value including correct
+        unit, 0 points for each incorrect value with incorrect or no unit
+P2.6    Maximum 6 points total:
+        2 points for correct calculation (showing the formulas that can be evaluated to yield the results)
+        2 points for each correct rate constant including correct units, 1 point for each correct numeric value
+        with incorrect or no unit, 1 point for each incorrect numeric value including correct unit, 0 points for
+        each incorrect value with incorrect or no unit.
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                                 20

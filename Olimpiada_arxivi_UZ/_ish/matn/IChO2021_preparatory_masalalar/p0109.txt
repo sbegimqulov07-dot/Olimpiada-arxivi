@@ -1,0 +1,62 @@
+4.   During the synthesis of 24 from 20, a regioselective ring opening of epoxide is carried out in the
+     conversion from 22 to 23. The total synthesis of TTX was achieved by hydrolyzing all protecting
+     groups under acidic conditions after the introduction of guanidine. Draw the structures of alpha-
+     keto acid derivative 21 and cyclization product 23 and clearly identify the stereochemistry where
+     necessary.
+
+
+                 O                                                                                                            O
+                           O                                                                                                           O
+                               COCCl3                                                                                                        COCCl3
+                                                KMnO4
+             H                                                                              H2O2 aq.                      H
+                               NH               NaIO4                            21                                                          NH
+                                     OAc                                                                                                          OH
+         O       TESO                       NaHCO3                                          NaHCO3                            TESO
+                                                                (C37H66Cl3NO12Si3)                                O
+                                                                                            CH3OH
+                                                                                                                                             COONa
+
+         OTES        OTES                                                                                         OTES            OTES
+          (C37H66Cl3NO9Si3)                                                                                       (C34H63Cl3NNaO10Si3)
+                     20                                                                                                           22
+
+
+                                                                                                                          O
+
+                                                                                                        AcO
+
+                 Cyclization                                                                        O                 O        O       TES
+                                            23                           1) TESOTf                                            O
+                                                                                                              O
+                      H+            (C28H50Cl3NO10Si2)               2) (CH3CO)2O           Cl3C          N O
+                                                                                                          H                                       OTES
+                                                                         Pyridine
+                                                                                                                  TESH
+                                                                                                                                     OH
+
+                                                                                                         (C36H66Cl3NO11Si3)
+
+                                                                                                                   24
+                                                                             -
+                                                                      OH
+
+                                                   HO
+                                                                                  O
+                                                        H            H
+                                            +                                    O
+                                           HN               N            O
+
+                                                    N O
+                                                    H                                       OH
+                                                                 H       H
+                                                                                       OH
+
+                                                            (C11H17N3O8)
+
+                                                                     TTX
+
+
+
+
+                                                                                      106

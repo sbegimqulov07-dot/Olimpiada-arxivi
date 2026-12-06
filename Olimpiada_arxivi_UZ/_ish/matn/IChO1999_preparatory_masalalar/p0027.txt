@@ -1,0 +1,58 @@
+                                         31st International Chemistry Olympiad Preparatory Problems
+                        o
+             For ∆S
+                                                                   − 33670 J mol −1         + ∆Sο J mol −1
+             In 3.45 x 103 = 8.146 =
+                                       (8.314 J mol −1 K −1 )(313.15 K) 8.314 J K −1 mol −1
+             so that ∆So = 175.2 J K-1 mol-1
+
+      (ii)   From the given equation, we obtain
+                             PAB
+             Kp     =
+                            PA .PB
+             From PV = nRT ,then
+
+                           [AB](RT)
+                                                      K
+                                                          C
+             Kp =                      =
+                        [A](RT)[B](RT)                RT
+
+             At 298.15 K
+                                 (1.80 x 10 3 L mol −1 )
+             Kp =                                −1           −1
+                                                                            = 0.726 atm-1
+                   (8.314 atm L K mol )(298.15 K)
+             From P1 = X1P , then
+                     X AB       -1
+             Kp =            . P = Kx . P-1
+                    X A .X B
+             Kx = Kp . P = (0.736 atm-1)(1 atm) = 0.726
+
+                   K2         T − T1 o
+c)    From ln           = ∆H ( 2     )
+                   K1      R   T1T2
+      Choose any two values of K at two different temperature, i.e. at 15.2°C (288.4 K)
+      and 34.9°C (308.2 K).
+
+                530   ∆H ο 308.2 - 288.4
+              ln    =       (               )
+                840   8.314 288.4x308.2
+              ∆H ο = - 1.72 x 10 4 J = - 17.2 kJ
+      OR
+                            ∆S ο ∆H ο 1
+       From ln K =              −    .
+                             R    R T
+
+      ∆H° and ∆S° are assumed to be constant. A plot of ln K against 1/T should be a
+      straight line of slope equal to -∆H°/R
+
+      T(Kelvin)         :                288.4   298.2         308.1
+      K                 :                840     690           530
+      103 /T            :                3.47    3.36          3.25
+      ln K              :                6.73    6.54          6.28
+
+
+
+
+Bangkok, Thailand, July 1999                                                                                 27

@@ -1,0 +1,37 @@
+(1 p if Fe is given as Fe3+, without ligands)
+с. Calculations
+        [Fe(C2O4)3]3– + e  [Fe(C2O4)3]4–              E1 = 0.05 V
+        O2 + 4H+ + 4e  2H2O                           E1 = 1.23 V
+        emf: E = E1 – E2 = –1.18 V
+(0 p if Fe3+ + e  Fe2+ half-reaction is used)                                                1p
+                                                                         1           4
+                             
+G = G  RT ln pO2 [H  ]4 =  4  96500  ( 1.18)  8.314  298  ln 
+                                                                         750
+                                                                              10 8   =
+                                                                                       
+= 2.57  10 J/mol = 257 kJ/mol
+           5
+                                                                                              2p
+The reaction is
+                       spontaneous                           not spontaneous
+
+                                                                                            0.5 p
+The reaction is highly endoergic and, hence, not spontaneous. Light is
+necessary.
+
+ Now, the name “Hill reaction” denotes photochemical oxidation of water by any oxidant
+ other than carbon dioxide which is sensitized by plant cells or isolated chloroplasts.
+
+ In another experiment (1952), quinone in an acid solution was used as an oxidant in the
+ Hill reaction initiated by light flashes in the Chlorella algae. Experimental data are
+ shown in the figure. The volume of oxygen (in mm3, at temperature 10 oC and pressure
+ 740 mmHg) per one gram of chlorophyll per one flash was determined as a function of
+ light intensity for natural photosynthesis and for isolated chloroplasts. It was found that
+ the maximum yield of oxygen is the same for natural photosynthesis and the Hill
+ reaction.
+
+
+
+
+                                                   9

@@ -1,0 +1,45 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+     a) Determine the final temperature for combustion of a stoichiometric mixture of hydrogen
+        and oxygen, assuming that the reaction proceeds quantitatively.
+     b) Determine the mole fractions of gases in the mixture using Kp at the temperature from
+        question 6-a).
+     c) Determine the final temperature for the system using an energy balance, if after
+        combustion the mixture composition corresponds to the mixture from question 6-b).
+        Compare the final temperature with the temperature in 6-a).
+     d) Determine the real final temperature (Tf, with an accuracy of ~20 K) for the combustion
+        of a stoichiometric H2 and O2 mixture. Choose the nearest temperature value for Tf :
+            i) 3900 K      ii) 3850 K   iii) 3800 K     iv) 3750 K      v) 3700 K    vi) 3650 K
+
+Combustion in air at high temperatures may lead to side reactions, such as NO formation.
+
+7.   Calculate the mole fraction of NO after the stoichiometric combustion of H2 in air at
+     equilibrium (T = 3200 K, Ptotal = 1 bar). Assume that only two reactions that reach equilibrium
+     occur, and use reasonable assumptions where necessary.
+8.   Choose the option(s) which help to decrease NO formation in ICE operating on H2 and air:
+     a) Lower the combustion temperature.
+     b) Increase the excess air ratio significantly.
+     c) Raise the compression ratio in the engine.
+     d) Increase the fuel flow speed.
+
+For this problem, assume that Cp does not depend on temperature, while enthalpy and entropy do
+depend.
+
+Thermodynamic data (T = 298 K, p = 1 bar):
+
+       Substance             ΔfH° / kJ·mol−1          S° / J·mol−1·K−1         Cp / J·mol−1·K−1
+         H2(g)                      0                       130.7                     28.8
+         O2(g)                      0                       205.2                     29.4
+         N2(g)                      0                       191.6                     29.1
+        H2O(g)                   –241.8                     188.7                     37.4
+        H2O(l)                   –285.8                      70.0                     75.4
+        CH4(g)                    –74.8                     186.3                     35.3
+        C8H18(l)                 –260.2                     361.2                    254.7
+        CO2(g)                   –393.5                     213.8                     37.1
+         NO(g)                     90.3                     210.8                     29.9
+
+
+
+
+                                                26

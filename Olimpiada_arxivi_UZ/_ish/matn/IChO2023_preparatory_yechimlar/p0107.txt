@@ -1,0 +1,36 @@
+                                      Solution: Colourful Copper
+
+Complex               A                   B               C               D              E
+Colour                Light blue          Dark Blue       Light blue      Violet         Green
+Molecular             [CuH12O6]2+         [CuH16N4O2]2+   K2[CuC4H4O10]   [CuC10H18O6]   [CuC14H12N2O4]
+formula
+  7.1.
+
+
+
+
+  7.2. Correct answer: “Precipitation of Cu(OH)2”
+  7.3. Calculation based on 𝑚𝑝𝑟𝑒𝑝 = 225.0 mg X (CuCl2) being used:
+         𝑚𝑖𝑠𝑜𝑙 = 562.0 mg expected
+         𝑀𝑊Cu(C7 H6 NO2 )2 = 𝑀𝑊Cu + 14 ∗ 𝑀𝑊C + 12 ∗ 𝑀𝑊H + 2 ∗ 𝑀𝑊N + 4 ∗ 𝑀𝑊O
+                                     g               g                g               g
+                           = 63.55     + 14 ∗ 12.01     + 14 ∗ 1.008     + 2 ∗ 14.07     +4
+                                   mol              mol              mol             mol
+                                    g
+                           ∗ 16.00
+                                   mol
+                                    g
+                           = 335.9
+                                   mol
+                           𝑚𝑠𝑜𝑙𝑖𝑑
+         𝑛Cu,𝑖𝑠𝑜𝑙 =                   = 1.67 mmol
+                      𝑀𝑊Cu(C7 H6 NO2 )2
+         The initial mass of copper is therefore calculated as:
+                                                                g
+         𝑚Cu,𝑖𝑠𝑜𝑙 = 𝑛Cu,𝑖𝑠𝑜𝑙 ∗ 𝑀𝑊Cu = 1.67 mmol ∗ 63.55            = 106.1 mg
+                                                               mol
+         The copper content is therefore calculated as:
+                      𝑚Cu,𝑖𝑠𝑜𝑙
+         𝑤𝑡%Cu,𝑖𝑠𝑜𝑙 =           = 47.2%
+                       𝑚𝑝𝑟𝑒𝑝
+  7.4. Calculation based on 𝑚𝑡𝑖𝑡𝑟 = 100.0 mg X (CuCl2) being used:

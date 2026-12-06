@@ -1,0 +1,56 @@
+                                                                                               XXX_1
+     Problem                Titration   Titration   Titration
+               Question                                         P3.1    P3.2    P3.3    P3.4    P3.5    Total
+        P3                       I           II         III
+      13% of     Points         10          10          8         4       4       2       2       2      42
+       total     Score
+
+Problem P3. Wine for keeping
+Sulfur dioxide, SO2, is used as a preservative in wine. When SO2 is added to wine, it can react with water
+leading to bisulfite ions, HSO3‒, and protons, H+. Bisulfite can also be converted to sulfite, SO32‒, by the loss
+of a second proton.
+
+                                           SO2 + H2O = H+ + HSO3‒
+                                             HSO3‒ = H+ + SO32‒
+
+These three different forms of sulfur dioxide in water can react with chemicals in wine such as acetaldehyde,
+pigments, sugars, etc. forming products P. The total concentration of sulfur dioxide is the sum of the
+concentration of the “free” forms (SO2, HSO3‒ and SO32‒) and P.
+
+The preservative concentration is regulated because sulfites and sulfur dioxide can be harmful to some
+people. In the EU, the maximum total sulfur dioxide content is set at 100 mg L‒1 for red wine and 150 mg L‒1
+for white or rosé.
+
+Your task is to determine the total sulfur dioxide concentration of the provided white wine by
+iodometric titration.
+
+
+Procedure
+
+I.      Standardization of the sodium thiosulfate solution
+
+1.     You are given a sample of ca 100 mg of pure potassium iodate KIO3. The exact mass is
+written on the label of the vial. Report it in the table below.
+
+2.     Prepare 100 mL of potassium iodate solution in the 100 mL volumetric flask, using the
+whole sample of solid potassium iodate and deionized water. This solution is called S.
+
+3.      In a 100 mL Erlenmeyer flask, add:
+       20 mL of solution S with a volumetric pipette;
+       5 mL of the potassium iodide solution (0.5 M), using a 5 mL graduated cylinder;
+       10 mL of the sulfuric acid solution (2.5 M) with a 10 mL graduated cylinder.
+
+4.     Swirl the Erlenmeyer flask, cover it with Parafilm and keep it in the cupboard for at least
+five minutes.
+
+5.      Fill the burette with the provided thiosulfate solution using a beaker. Titrate the content of
+the Erlenmeyer flask with constant swirling. When the liquid turns pale yellow, add ten drops of the
+starch solution and keep titrating until the solution becomes colorless. Record the titration volume
+V1.
+
+6.      Repeat the procedure (steps 3-5) as needed.
+
+
+
+
+51st IChO – Practical Exam                                                                                22

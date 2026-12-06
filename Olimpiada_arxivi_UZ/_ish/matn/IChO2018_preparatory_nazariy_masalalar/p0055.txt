@@ -1,0 +1,47 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 26. Ring opening polymerization (ROP)
+Prof. Otto Wichterle was a famous Czech polymer chemist and inventor of soft contact lenses.
+He also contributed to the production of an industrially important polymer poly(ε-caprolactam)
+(silon, A) by ring opening polymerization of ε-caprolactam (hexano-6-lactam).
+
+
+
+
+The polymerization reaction is usually carried out by a special type of anionic polymerization
+initiated by the addition of a small amount of acetic anhydride to an excess of ε-caprolactam.
+Compound B is formed which contains an imide bond that is more susceptible to nucleophilic
+attack than that of the amide bond in ε-caprolactam. The molar amount of B is the same as the
+molar amount of the subsequently formed polymer chains.
+26.1 Draw the structure of compound B.
+After the initial activation, a base is added to the mixture (usually an alkali metal hydride or
+an alkoxide) to deprotonate another ε-caprolactam molecule (equation 1). This initiates
+polymerization, which proceeds almost quantitatively typically within minutes. Propagation
+proceeds as follows:
+    - nucleophilic attack of ε-caprolactam anion on compound B (equation 2)
+    - ring-opening of compound B (equation 3)
+    - protonation of the product by another ε-caprolactam molecule, resulting in a further
+        unreactive N-alkyl acetamide end (equation 4).
+The other end of the molecule contains the same type of activated imide as compound B and is
+susceptible to ring opening by another ε-caprolactam anion, which is formed from ε-caprolactam
+during the proton transfer step (equation 5).
+26.2 Write an arrow-pushing mechanism of the described initiation and propagation steps.
+Poly(ε-caprolactone) is structurally similar to poly(ε-caprolactam), being a polyester instead of
+polyamide. The ring opening ε-caprolactone (hexano-6-lactone) polymerization can proceed by
+cationic, anionic or coordination mechanisms.
+26.3 Draw the structure of poly(ε-caprolactone) prepared with sodium ethoxide as the initiator
+     and water as the terminator.
+26.4 Two kilograms of ε-caprolactone were polymerized with 10 g sodium ethoxide with 83%
+     conversion. Calculate the number-average molecular weight of the obtained polymer (use
+     atomic masses of elements rounded to whole numbers). Neglect the weight contribution of
+     the initiator residue to the molecular weight of the polymer.
+Poly(ε-caprolactone) can also be prepared by radical ring opening polymerization of
+2-methylidene-1,3-dioxepane (C).
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu       54

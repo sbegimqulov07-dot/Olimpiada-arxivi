@@ -1,0 +1,60 @@
+                               Name: ______________________
+         2     1
+                               Student code:               ___________                           2    1
+
+
+
+2.1 Reaction equations:                                                                              (3 points)
+
+                     2 CO + O2                  →    2 CO2
+                     2 NO + 2 CO                →    N2 + 2 CO2
+                     2 C8H18 + 25 O2            →    16 CO2 + 18 H2O
+
+
+2.2 Questions concerning the λ probe:                                                                (3 points)
+                                                                               true      false   no decision
+                                                                                                  possible
+If the λ-value is in the range of the λ-window, carbon monoxide
+and hydrocarbons can be oxidised at the three-way catalytic
+converter.                                                                        x                 
+With λ > 1, carbon monoxide and hydrocarbons can be oxidised at
+the three-way catalytic converter.                              x                                   
+
+With λ < 0.975, nitrogen oxides can be reduced poorly.                                   x          
+
+
+2.3 a) Surface coverage:                                                                             (1 point)
+
+        0.85kPa −1 ⋅ 0.65kPa
+θ=
+           1 + 0.85 ⋅ 0.65
+
+θ = 0.356 or 35.6 %
+
+2.3 b) Pressure at which 15% of the surface is covered:                                              (2 points)
+           K ⋅p                                                                           θ
+θ =                   ⇔       K·p = θ +θ ·K·p    ⇔    p · (K - θ ·K)= θ    ⇔      p=                 (1 point)
+          1+ K ⋅ p                                                                     K −θ ⋅K
+
+θ = 0.15
+
+p = 0.21 kPa                                                                                        (1 point)
+
+2.3 c) Orders of decomposition:                                                                      (3 points)
+
+           order of the decomposition reaction at low gas pressures                     1          (1.5 points)
+           order of the decomposition reaction at high gas pressures                    0          (1.5 points)
+
+
+notes:
+                  K ⋅p                      1
+r = k ⋅θ = k ⋅            ,    p low ⇒ p <<   ⇒ r = k ⋅ K ⋅ p reaction order 1.
+                 1+ K ⋅ p                   K
+                                            1
+                               p high ⇒ p >> ⇒ r = k          reaction order 0.
+                                            K
+
+
+
+
+Final                                                                                                           4

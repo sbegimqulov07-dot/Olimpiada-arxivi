@@ -1,0 +1,36 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY   Preparatory problems: THEORETICAL
+
+
+
+    𝑘𝐵   ∆𝑆 ‡
+𝑙𝑛 ( ) +      = 𝑙𝑛𝐴
+    ℎ     𝑅
+
+Hence:
+
+∆𝐻 ‡ = 𝐸𝑎 + 𝑅𝑇 𝑙𝑛𝑇
+
+                     𝑘𝐵
+∆𝑆 ‡ = 𝑅 𝑙𝑛𝐴 − 𝑅 𝑙𝑛 ( )
+                     ℎ
+
+21.6. ∆𝐻 ‡ = 114.06 kJ/mol.
+
+21.7.
+
+𝑘𝐻           700
+   = exp (         ) = 1.33
+𝑘𝐷         298.15𝑅
+
+21.8.
+
+𝑘𝐻          700
+   = exp (       ) = 1.29
+𝑘𝐷         330 𝑅
+
+21.9. From the given equation 𝑇 = 377.29 K.
+
+
+
+
+                                                                                       142

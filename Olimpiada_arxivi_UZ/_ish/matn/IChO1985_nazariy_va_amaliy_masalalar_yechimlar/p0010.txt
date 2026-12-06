@@ -1,0 +1,41 @@
+                            THE SEVENTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Bratislava 1985, Czechoslovakia
+
+
+           c1 − c 1'
+      ln              = 2 k (t 2 − t1 )
+           c 2 − c 2'
+
+                                                                                α1
+     The measured optical rotation α is proportional to c - c'; hence ln           = 2 k (t2 - t1)
+                                                                                α2
+
+
+3)
+
+
+                               T/K        490.9       503.9   505.4     510.1
+
+
+                           4         -1
+                       10 k min            5.3        16.9    19.8      30.7
+
+
+
+           k2 E A  1   1                            k2 R T1 T2
+4)   ln       =      −                  E A = ln      ×
+           k1   R  T1 T2                            k1 T2 − T1
+
+     If e.g. the value of k for 490.9 K (the average of two measurements) is combined with
+     each of the remaining three values, three values of activation energy are obtained:
+                          -1                     -1                -1
+     183400 J mol , 177500 J mol , 190500 J mol . The average value equals 187100
+              -1
+     J mol .
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                      327
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

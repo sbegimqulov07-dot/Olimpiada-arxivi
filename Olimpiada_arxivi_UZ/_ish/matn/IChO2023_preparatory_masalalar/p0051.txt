@@ -1,0 +1,53 @@
+                                                                           Q11-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                           English (Official)
+
+Dynamic Phosphorus and Arsenic Compounds
+Compounds such as PhP(CH3 )CF3 (2) are chiral. The activation barrier for the interconversion of one
+enantiomeric form into the other (enantiomerization process) is called inversion barrier or enantiomer-
+ization barrier, Δ𝐺‡𝑒𝑛 . The calculated value for this compound in the gas phase is Δ𝐺‡𝑒𝑛 = 37.3 kcal⋅mol–1 .
+
+
+
+
+𝑘1 and 𝑘–1 are the rate constants for the corresponding first-order kinetics processes and are defined as
+follows:
+
+
+                                               𝑘1 = 𝑘−1 = 𝑘𝑒𝑛
+
+And the racemization rate constant 𝑘𝑟𝑎𝑐 :
+
+
+                                            𝑘𝑟𝑎𝑐 = 𝑘1 + 𝑘−1 = 2𝑘𝑒𝑛
+
+    11.1     Determine the absolute configuration of 2 and of its enantiomeric form ent-2.
+
+
+    11.2     Compute 𝑘𝑒𝑛 for 𝑇 = 100∘ 𝐶 using the Eyring equation:
+
+                                                                  𝑘 ⋅𝑇
+                                              Δ𝐺‡𝑒𝑛 = 𝑅 ⋅ 𝑇 ⋅ ln ( 𝐵      )
+                                                                  𝑘𝑒𝑛 ⋅ ℎ
+             where 𝑘𝐵 stands for the Boltzmann constant.
+
+
+    11.3     Compute the half-life (𝑡1/2 ) for the racemization process of 2 at 100∘ C.
+
+
+    11.4     Assume that you have an enantiomerically pure sample of 2. Calculate how long it takes
+             until this sample displays an enantiomeric excess of 90%ee when kept in the gas phase
+             at 100∘ C. Use the general form of the integrated rate law:
+
+                                                   [𝐴]𝑡 − [𝐴]∞
+                                              ln               = −2 ⋅ 𝑘𝑒𝑛 ⋅ 𝑡
+                                                   [𝐴]0 − [𝐴]∞
+             where [𝐴] represents the concentration of any of the two enantiomers (2 or ent-2), at times
+             𝑡, 0, and ∞, as indicated by the subscripts.
+
+Apicophilicity is the pronounced preference of strongly electronegative substituents to take an apical
+position, typically in trigonal-bipyramidal structures. Corresponding isomeric structures in which this is
+not the case are called anti-apicophilic.

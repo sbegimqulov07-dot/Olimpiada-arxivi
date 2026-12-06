@@ -1,0 +1,59 @@
+                                  RD
+                         THE 23        INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+d)     Procedure for the EMF measurement of the cell (EC) after the addition of the
+                                                                     2+
+       complexing agent (NH3 solution) to the Zn/Zn                       half-cell:
+
+                                       2+                                                   3
+       Leave the Cu/[Cu(NH3)4]              half-cell unchanged. Add 20 cm of NH3 solution to the
+ZnSO4 half-cell. Carry out the EMF measurement of the cell in the way described in part
+b). Write down the result (EC).
+
+
+Theoretical considerations:
+                               -1           -1
+Gas constant R = 8.314 J K mol
+                                                 -1
+Faraday constant F = 96 487 C mol
+
+
+i)     The concentrations of CuSO4, ZnSO4 and NH3 aqueous solutions written on the
+                                                      -1
+       bottles are expressed in mol kg . Therefore they must be converted into appropriate
+                                                            -3
+       concentrations expressed in mol dm . The densities (d) of the solutions as functions
+       of temperature are respectively:
+                                                 -3                              -3   -1
+       CuSO4:     d1 = 1.0923 (kg dm ) – 0.0002700 (kg dm K ) T
+                                                 -3                              -3   -1
+       ZnSO4:     d2 = 1.0993 (kg dm ) – 0.0002900 (kg dm K ) T
+                                                 -3                              -3   -1
+       NH3 :      d3 = 1.0740 (kg dm ) – 0.0002800 (kg dm K ) T
+ii)    In order to convert concentrations (ci) into ionic activities (ai), we need to calculate
+       activities of the ions using the equation ai = fi*ci . The activity coefficient values, fi, of
+       the ions involved are given in the answer sheet. The activity coefficient of ammonia
+       should be assumed to be 1.
+iii)   To simplify the calculations it should be assumed that after the addition of the excess
+                                                           2+      2+             2+            2+
+       of complexing agent (NH3) only Cu                     aq, Zn aq, [Cu(NH3)4] , [Zn(NH3)4]    ions exist in
+       the respective solutions.
+iv)    Any diffusion potential occurring between both half-cells when the salt bridge is
+       applied may be neglected in practice.
+
+
+Questions:
+                                                                            2+             2+
+2.1 Calculate the values of the concentrations of Cu                             and Zn         ions in the Daniell cell
+       before the introduction of the complexing agent (NH3).
+                                                            o
+2.2 Calculate the standard EMF value E of your Daniell cell using the Nernst equation.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                       492
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,60 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 27: Menthol synthesis
+(-)-Menthol is a major component of the taste and fragrance of peppermint and is widely
+used in cakes, cosmetics, and tooth powder, etc. (-)-Menthol is anodyne and is used as
+medicine. (-)-Menthol can be supplied from natural resources such as peppermint oil, but is
+now synthesized industrially as shown below. It is said that the synthesis supplies about 1/3
+of the world demand of (-)-menthol. A key step of the synthesis is 1,3-asymmetric hydrogen
+migration reaction from amine A to enamine B. A rhodium catalyst with a chiral bidentate
+ligand developed by Ryoji Noyori (Nobel Prize Winner, 2001, Chemistry) can precisely
+distinguish enantiotopic hydrogens, HR and HS, and selective migration of Hs provides
+optically pure enamine B.
+
+                          Li, (C2H5)2NH                            HR HS                                                    HS HR
+                                                                                    chiral Rh catalyst
+                                                                        N(C2H5)2                                                  N(C2H5)2
+      myrcene                                                  A                                                        B
+
+
+
+     H3O+                                              ZnBr2                                H2, Ni catalyst
+                                            CHO
+                                                                                   OH                                            OH
+                               C
+
+                                                                                                                   (-)-menthol
+                                                  chiral Rh catalyst
+
+                                                                   Ph2
+                                                                   P    S
+                                                                     Rh
+                                                                   P    S    Ph = phenyl
+                                                                   Ph2       S : solvent
+
+
+
+a)     Which molecules include two enantiotopic hydrogens (HA and HB) that are
+       stereochemically similar to two hydrogens (HR and HS) of amine A? Select your
+       answer(s) from all the symbols of the following molecules D-I.
+
+                                                                            HA HB
+                                                          H A HB
+                 O                     OH
+                                                  HO               OH                                OH       HO            OH
+            HA       HB      H A HB                                                         H A HB                 HA HB
+                                                          OH
+                 D                 E                      F                   G                 H                   I
+
+
+b)     Propose a reasonable reaction mechanism of hydrolysis of enamine B to aldehyde C.
+c)     Draw the most stable conformer of (-)-menthol.
+d)     Treatment of (-)-menthol with dilute sulfuric acid causes a dehydration reaction.
+       Predict the major product.
+e)     (-)-Menthol is a monoterpene composed of two isoprene units. Surround the isoprene
+       unit of (-)-menthol in a line.
+
+
+Preparatory Problems                                                                                                                   40

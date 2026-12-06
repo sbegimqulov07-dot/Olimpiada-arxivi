@@ -1,0 +1,53 @@
+                                            Problem 7
+                                                (15 points)
+
+a)      One mole of Cl2 (g), which may be assumed to obey the ideal gas law, initially at 300 K and
+        1.01325 x 107 Pa, is expanded against a constant external pressure of
+        1.01325 x 105 Pa to a final pressure of 1.01325 x 105 Pa. As a result of the expansion, the gas
+        cooled to a temperature of 239 K (which is the normal boiling point of Cl2), and 0.100 mol of
+        Cl2 condensed.
+
+
+        The enthalpy of vaporization of Cl2 (l) is 20.42 kJ mol-1 at the normal boiling point, the molar
+        heat capacity of Cl2 (g) at constant volume is Cv = 28.66 J K-1 mol-1 and the density of Cl2 (l)
+        is 1.56 g cm-3 (at 239 K). Assume that the molar heat capacity at constant pressure for Cl2 (g)
+        is Cp = Cv + R.
+         (1 atm = 1.01325 x 105 Pa, R = 8.314510 J K-1 mol-1 = 0.0820584 L atm K-1 mol-1)
+
+
+i)      Either draw a complete molecular orbital energy diagram or write the complete electronic
+        configuration of Cl2. Predict the bond order of Cl2 and thus whether this molecule will be
+        diamagnetic, ferromagnetic, or paramagnetic.
+
+
+ii)     For the changes described above, calculate the change in the internal energy (E) and the
+        change in the entropy (Ssys) of the system.
+
+
+                                    ****************************
+
+b)      For the following reactions occurring in dilute aqueous solution at 298 K:
+
+
+      [Ni(H 2O) 6] 2+ + 2NH 3                        [Ni(NH 3) 2(H 2O) 4] 2+ + 2H 2O           [1]
+                                                         o
+                                  lnKc = 11.60 and H = -33.5 kJ mol-1
+
+
+      [Ni(H 2O) 6] 2+ + en                       [Ni( en)(H 2O) 4] 2+ + 2H2O                   [2]
+                                                         o
+                                  lnKc = 17.78 and H = -37.2 kJ mol-1
+
+
+                              Note: en is ethylenediamine (a neutral bidentate ligand)
+                          (R = 8.314510 J K-1 mol-1 = 0.0820584 L atm K-1 mol-1)
+
+                     o    o
+        Calculate G , S , and Kc at 298 K for reaction [3] occuring in a dilute aqueous solution:
+
+
+      [Ni(NH 3) 2(H 2O) 4] 2+ + en                           [Ni( en)(H 2O) 4] 2+ + 2NH3       [3]
+
+
+
+                                                - 11 -                                                11

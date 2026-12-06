@@ -1,0 +1,52 @@
+                           THE EIGHTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Leiden 1986, Netherlands
+
+
+
+
+b) Express the equilibrium constant in terms of the degree of conversion and of total
+    pressure for the case that the feed to the reactor is stoichiometric. What is the value of
+    the degree of conversion when total pressure is 0.100 MPa?
+                                                                                  -1
+c) Number all flows. Calculate the composition of each flow in mol s                   for a rate of
+    production of 1 mole of C per second under the conditions of part b.
+d) In what respect can the reaction conditions influence the composition of the mixture
+    that leaves the reactor? (Refer to question b.)
+e) The process requires energy. For the conditions of b explain where energy should be
+    supplied in the flow diagram drawn in part a. Derive an expression for the total energy
+    needed.
+
+
+
+
+SOLUTION
+
+
+In order to minimize the pieces of apparatus, the liquids A and B should evaporate
+together. For complete consumption of the starting materials, A and B are recirculated as
+feed for the reactor. The scheme of figure depicts the solution.
+
+
+
+                      s3                                                                  s10
+
+A s1
+
+           s5
+                                                                             s9
+                 s7                   R                       s8
+                                    100 °C
+            s6
+    s2
+B
+                      s4
+
+
+                                      system boundary
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIAD Part I,                      358
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

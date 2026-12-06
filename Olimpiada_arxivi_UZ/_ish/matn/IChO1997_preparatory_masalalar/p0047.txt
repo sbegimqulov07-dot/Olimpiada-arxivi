@@ -1,0 +1,46 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+          dimeric Hg2++ species. Using MO theory, show why the dimeric species Hg2++ is more
+          stable than the monomer Hg+.
+
+
+PROBLEM 37
+  Benzene is an aromatic ring system in that in follows Hückel’s rule of being a closed, cyclic,
+   coplanar system with (4n + 2; n = 0, 1, 2, 3…) π electrons. Chlorophyll is also aromatic. There
+   is some controversy over how to count the number of π electrons, however
+
+
+
+                                   CH      CH2       CH3
+
+
+                       H3C                                     CH2CH3
+                                       N         N
+                                           Mg
+                         H3C           N         N
+                                                               CH3
+                           H
+
+                                    H H
+                                   CH3OOC            O
+                                   O
+                               O
+
+
+                                                         Chlorophyll
+
+
+   the total number are generally agreed to be either 18 or 22; either of which make the system
+   aromatic. Benzene and the core segment of chlorophyll are two planar species which
+   approximate a circular ring structure: a hexagon (6) for benzene and a dodecagon (12) for
+   chlorophyll. Each sp2 hybridized carbon and two of the nitrogen atoms supply one π electron to
+   the rings in these systems. Thus in benzene there are 6-π electrons, whereas in chlorophyll there
+   are 18 (or 22) π-electrons. For the purposes of this question, assume that there are 18 aromatic π
+   electrons in chlorophyll which pass through the aza nitrogens but leave out the pyrrole-type
+   nitrogens of the molecular core. Sigma (σ) electrons are in the plane of the molecule and π-
+   electrons are perpendicular to the plane of the molecule.
+
+
+
+
+   Montréal Canada, July 1997                                                                           25

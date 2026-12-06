@@ -1,0 +1,43 @@
+Problem 12. Fast determination of Vitamin C by gold colloids
+      Noble metal colloids are ancient pigments with a history of over 5000 years. A typical example
+is the Lycurgus cup, which was fabricated in the 6th century BC and now is preserved in the British
+Museum. It contains various kinds of metal colloids such as gold and silver. The glass of the Lycurgus
+cup has a magical dichroism: under natural lighting conditions, the glass is green (as shown in the
+picture, left); If the light source is placed inside the cup, the cup becomes red (right). Using modern
+analytical methods, scientists have found that the dichroism is closely associated with the type, size,
+and dispersity of the colloidal nanoparticles.
+
+
+
+
+                                    Figure 11.1 The Lycurgus cup
+
+     Gold nanoparticles are typical noble metal colloids that are widely used in analytical chemistry
+(such as immune colloidal gold technique) owing to their ultra-high extinction coefficients, ease of
+synthesis, and low cost. Generally, the synthesis of colloidal golds is based on the redox reaction
+between chloroauric acid and reducing substances (such as vitamin C) to produce nanoparticles
+composed of numerous gold atoms.
+
+12-1 The gold colloidal solution is red. In which spectral region may the maximal absorption peak
+appear?
+
+         (a) Ultraviolet           (b) Visible         (c) Infrared
+
+12-2 The density  of solid gold is 19.3 g cm−3, the mass of chloroauric acid reagent (molecular
+weight = 394) is 41 mg, the reaction volume is 100 mL, and the absorbance of the colloid solution is
+0.8. If chloroauric acid is completely converted to uniform colloid gold particles, calculate the
+number of gold atoms in colloid gold with a diameter of 10 nm, and calculate the extinction
+coefficient of the colloid gold solution.
+
+12-3 Plant extract contains a large number of reducing substances (such as vitamin C), which can be
+used for the synthesis of gold colloids. 0.20 mL of plant extract reacted with excess chloroauric acid
+to form colloidal gold solution with a particle size of 10 nm. The solution was diluted to 1 mL with
+water and the absorbance of the diluted solution was determined to be 0.3. Another 0.2 mL of the
+same plant extract was mixed with the same volume of a vitamin C standard solution (5 µg mL −1)
+and then reacted with excess chloroauric acid to form 10 nm sized gold colloids. The resulting
+solution was diluted with water to 1 mL and the absorbance of the diluted solution was determined to
+be 1.0. Try to calculate the content of vitamin C in the plant extract.
+
+
+
+   54th IChO – Preparatory Problems                                                              33

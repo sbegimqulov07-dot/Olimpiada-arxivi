@@ -1,0 +1,52 @@
+                                                                        t2
+                                               t1
+                                                                                    Y-
+                                                           X-
+               t0
+
+
+                                                                                                    tR
+
+                                                Retention Time / min
+
+                                                                                -        -
+                        Figure 1.        Liquid Chromatogram for X and Y ions
+
+where L is the length of the column. The resolution (R) of the column and the separation factor
+         -     -
+(α) for X and Y also can be estimated using the following equations:
+
+                         R = 2 (t2 - t1) / (ω1 + ω2)                                         (10)
+
+           and           α = (t2 - t0) / (t1 - t0)                                           (11)
+
+
+3-4-1     Calculate the average number of theoretical plates N of the column.
+
+3-4-2     Calculate the plate height H of the column.
+
+                                                                            -       -
+3-4-3     Calculate the resolution (R) of the column for X and Y ions.
+
+                                                                -       -
+3-4-4     Calculate the separation factor (α) for X and Y ions.
+
+                                                                                                    z+
+3-5     Some ion exchangers are derived from inorganic matters. Zeolites [(M )(Al2O3)m / (SiO2)n]
+          z+        +    +          2+         2+
+        (M = Na , K or Ca , Mg ) are the best known examples of inorganic ion exchangers.
+        Some examples of Zeolites are shown in Figure 2.
+
+      +                                    +
+A Na -Zeolite (denoted as Z-Na ) with a pore size of 13 Å is an important ion exchanger for the
+                 2+           2+
+removal of Ca           or Mg      ion from tap water. Zeolites with definite pore sizes also behave as
+highly selective adsorbents for various molecules, e.g. H2O and iso-butane.                              Thus, the zeolite
+can be used as a molecular sieve.                   The zeolite can also be used as a catalyst by adsorption of a
+petroleum component, e.g. iso-butane, in petroleum resulting in the enhancement of rate of the
+cracking of the adsorbed component.
+
+
+
+
+                                                                    6

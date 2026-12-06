@@ -1,0 +1,40 @@
+    The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+9. If we want to sketch qualitatively, then we start from DP = 1 in both cases:
+
+
+
+
+   In the second case (𝜉 > 1, blue line), propagation step accelerates by rate ratio 𝜉 after
+   every step of propagation, so eventually reaction proceeds so fast that it obtains
+   exponential character.
+
+10. So, for normal Carothers equation we have:
+                                                             1
+                                                  𝐷𝑃 = 1−𝑝
+
+   How much time is needed to form a chain of length 𝑛? Let’s find it:
+                  1     1         1                          1           1   1   1   1
+           𝑇𝑛 = 𝑘𝑐 + 𝑘𝜉𝑐 + 𝑘𝜉2 𝑐 + ⋯ = ∑𝑛−1                𝑛−1             𝑛−2
+                                        𝑖=1 𝑘𝜉 𝑖−1 𝑐 = 𝑘𝑐 ∑𝑖=1 𝜉 𝑖−1 = 𝑘𝑐 ∑𝑖=0 𝜉 𝑖
+                   0        0         0                          0       0       0
+
+
+   So we came up with the sum of geometric progression:
+
+                                                1−𝜉 −(𝑛−1)       𝜉−𝜉 −𝑛+2
+                                          𝑇𝑛 = 𝑘𝑐 (1−𝜉−1 ) = 𝑘𝑐 (𝜉−1)
+                                                 0                   0
+
+
+                                          𝜉 −𝑛+2 = 𝜉 − 𝑘𝑐0 (𝜉 − 1)𝑇𝑛
+
+                                (−𝑛 + 2) ln 𝜉 = ln(𝜉 − 𝑘𝑐0 (𝜉 − 1)𝑇𝑛 )
+
+                                 ln(𝜉 − 𝑘𝑐0 (𝜉 − 1)𝑇𝑛 )     ln(𝜉 − 𝑘𝑐0 (𝜉 − 1)𝑡)
+               𝐷𝑃 = 𝑛 = 2 −                             =2−
+                                         ln 𝜉                       ln 𝜉
+
+
+                                                  30

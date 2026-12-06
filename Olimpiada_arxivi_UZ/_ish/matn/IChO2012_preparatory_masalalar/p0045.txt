@@ -1,0 +1,58 @@
+                                             Preparatory Problems IChO 2012
+Hints: (1) the conversion of E to F involves only one methanol reactant; (2) compounds A, B, C,
+      D, and E have proton NMR spectra with two hydrogen signals above 7.8 ; these
+      absorptions are not present in compounds G, H, and I.
+Note: psi = pound per square inch; 1 psi equals 6,894.76 Pascals.
+                   O
+
+                       OCH3
+                                                           base
+                                   + CH3COOCH3                            A + CH3OH
+
+           OCH3
+
+
+                  base                       BrCH2COOCH3
+       A                            B                                 C
+                - (base)H+
+
+
+                                            base             H3O+
+      C         + CH2=CHCOOCH3                         D                  E    + CO2 + 3CH3OH
+                                                             reflux
+
+
+
+                   CH3OH                           H2, 200 psi                 Cl2
+       E                                F                             G                       H
+                 H+(selective                      Pd (catalyst)              -HCl
+                 esterification)
+
+                                                                      Cl
+                                                                                                  COOCH3
+                   HF                   CH3OOCCOOCH3
+       H                       I
+                  -H2O                        base
+                                                                                                  OH
+                                                                      OCH3 O             OH
+
+           Cl                                                                                          N(CH3)2
+                                                                              H3C        OH
+                               COOCH3                                                                       OH
+
+                               OH                                                                                NH2
+
+           OCH3 O        OH                   several steps
+                                                                                     O        OH       O    O
+
+
+
+Problem 27. Synthesis of Antiviral Drugs
+
+
+An important class of molecules comprised of both natural and designed products is the
+iminosugars. While not true carbohydrates, they are able to mimic sugars, acting as inhibitors of
+many enzymes. Due to this ability, they have been shown to have significant activity as
+antivirals, as well as in treatments of some genetic disorders such as Gaucher’s disease. Inspired
+
+                                                           45

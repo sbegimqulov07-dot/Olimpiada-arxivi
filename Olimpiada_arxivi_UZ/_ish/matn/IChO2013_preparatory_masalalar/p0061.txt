@@ -1,0 +1,45 @@
+IChO-2013                                                               Preparatory Problems
+
+
+g)     Repeat steps (b – d) for solutions D and E.
+
+Questions and Data Analysis
+
+1.     Give balanced chemical equations for the reactions taking place when the titrant is added.
+
+2.     Draw the titration curve in the coordinates “electrical conductivity – volume of titrant”
+for all the solutions studied (A – E). How many breaks of titration curves should be observed?
+Explain the resulting dependences. Which curves are practically the same and why?
+
+3.     Draw straight lines through the linear portions of the titration curves. Find the inflection
+points as the abscissa values corresponding to the intersections of the lines.
+
+4.     Calculate the concentrations of nitric acid and ammonium salt using these inflection
+points for each case. Compare the results with those calculated from the known amounts of
+HNO3 and NH3.
+
+5.     Using the obtained results, predict the curve shape for the titration of a mixture of sodium
+hydroxide and free ammonia with HCl.
+
+
+
+
+Problem 30. Analysis of fire retardants by potentiometric titration
+
+
+The purpose of the experiment is to determine the composition of a mixture simulating a fire
+retardant containing (NH4)2HPO4 and NH4Cl. First, the sample is dissolved in HCl and titrated
+with NaOH to determine the amount of phosphoric acid, the best precision being achieved if
+potentiometric titration (pH values recorded with a pH meter) is used. Generally, titration of a
+mixture of hydrochloric and phosphoric acids with an alkali results in two end points (inflexions
+in the titration curve). The first end point indicates the total amount of hydrochloric and
+phosphoric acids, while the second one corresponds to the completion of the second stage
+neutralization of phosphoric acid. In this experiment, the second end point cannot be observed
+due to the formation of ammonium buffer.
+
+To determine the concentration of the ammonium salt, the formaldehyde method is used. The
+reaction between formaldehyde and ammonium produces the hexamethylene tetrammonium
+cation (CH2)6(NH+)4, which is more acidic than the NH4+cation. Another potentiometric titration
+
+
+                                                 61

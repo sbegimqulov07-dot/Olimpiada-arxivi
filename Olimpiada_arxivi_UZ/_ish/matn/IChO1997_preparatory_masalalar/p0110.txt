@@ -1,0 +1,39 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 37
+  a)   Mg has the configuration [Ne](3s2) and does not possess any p orbitals in its valence
+          shell. It thus only has σ electrons available and cannot become involved in the π
+          bonding.
+
+     b)   The hexagon of benzene can be regarded as being made up of 6 equilateral triangles and
+                        thus the radius of the ring is equal to the length along one edge.
+
+
+
+
+                                           rb = 1.50 x 10-8 cm
+          For the chlorophyll core which is being approximated by a dodecagon, the ring can be
+          regarded as being made up of 12 isosceles triangles
+
+                                                                   C-C = r b = 2a
+                                                         rc
+
+
+
+
+          with the internal angle at the centre of each triangle thus being 360 ˚/12 = 30 ˚ and a base
+          of one C-C bond length which is equal to rb = 1.50 x 10-8 cm. Dividing the isosceles
+          triangle in half so that it is made up of two right triangles, we thus have:
+
+                                                            a
+                                             sin(30Þ/2) =
+                                                            rc
+                                     1       1
+                                       rb      rb
+                             ∴r c = 2      ≈ 2 = 2r b = 3.00 x 10-8 cm
+                                   sin(15Þ) 0.25
+
+
+
+
+88                                                                      July 1997, Montréal Canada

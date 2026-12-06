@@ -1,0 +1,59 @@
+                                 ND
+                        THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+SOLUTION
+1.1 Ca3(PO4)2 + 4 H3PO4 → Ca(H2PO4)2 + 2 HF
+      CaCO3 + 2 H3PO4 → Ca(H2PO4)2 + CO2↑ + H2O
+      Ca3(PO4)2 + 2 H2SO4 + 4 H2O → 2 CaSO4 + 2 H2O + Ca(H2PO4)2
+      CaF2 + H2SO4 + 2 H2O → CaSO4 ⋅ 2 H2O + 2 HF↑
+      CaCO3 + H2SO4 + H2O → CaSO4 ⋅ 2 H2O + CO2↑
+                                 0.284          -3
+1.2 1 g of apatite contains            = 2.00×10 mol of Ca3(PO4)2
+                                  142
+      0.034           -3
+             = 0.89×10 mol of CaF2
+      2 + 19
+      0.061          -3
+            = 1.39×10 mol of CaCO3
+       44
+      0.035          -3
+            = 0.44×10 mol of CaSO4
+        80
+      0.473 3 × 0.284 0.034 0.061 0.035
+           −         −     −     −
+                                                 -4
+                                        = 2.72×10 mol CaO that remain.
+        56     142     38    44    80
+      The amount of H3PO4 needed to react with 1 g of apatite is equal to n(H3PO4) =
+                                                                       -3
+      4 n(Ca3(PO4)2 + 2 n(CaF2) + 2 n(CaCO3) = 12.56×10 mol.
+             3                                     -3
+      50 cm of the acid contains 25×10                  mol of H3PO4, therefore 25 / 12.56 = 1.99 g
+      apatite is needed to neutralize the H3PO4 present.
+      The amount of H2SO4 needed to react with 1 g of apatite can be calculated in the
+      same way:
+                                                                                 -3             3
+      n(H2SO4) = 2 n(Ca3(PO4)2) + n(CaF2) + n(CaCO3) = 6.28×10                        mol. 50 cm of the
+                              -3
+      acid contains 5.00×10 mol of sulphuric acid. Therefore 5 / 6.28 = 0.80 g of apatite is
+      needed to neutralize the H2SO4.
+      The total amount of apatite is m0 = 1.99 + 0.80 = 2.79 g
+
+
+1.3 Formation of Ca(H2PO4)2:
+      1.99 g of apatite needed to neutralize the H3PO4 contains 1.9 × 2.00×10
+                                                                                               -3
+                                                                                                    mol of
+      Ca3(PO4)2, thus 3 × 2 × 2×10
+                                            -3              -2
+                                                 = 1.2×10        mol of dihydrogen phosphate is being
+      formed.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                         433
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,50 @@
+                                                        Preparatory Problems, Theoretical
+
+
+[H3O+]
+
+[OH ]
+
+
+
+
+Problem 25            Amides
+The amide functional group is one of the most fundamental motifs found in chemistry and
+biology. Typical acyclic amides 1 are planar and stable, while the cyclic amides (bridgehead
+lactams) are unstable.
+
+
+
+                                           N
+                        O
+                                                 O                         O
+                      R C NH 2
+                                       2-quinuclidone             norcamphor
+                         1                   2                        3
+2-Quinuclidone (2), a typical example of bridgehead lactams, is very unstable due to the
+improper alignment of nitrogen lone pair and carbonyl group for -interaction. As a
+consequence, the amide group resembles an amine as evidenced by the ease of salt
+formation. The organic synthesis of the tetrafluoroborate salt of 2-quinuclidone (2) is a six-
+step synthesis starting from norcamphor (3) and the final step being an azide-ketone
+Schmidt reaction.
+
+a) The reaction of enantiopure norcamphor (3) with m-chloroperbenzoic acid (m-CPBA)
+   gives A and B. A is formed as the major product in 78% yield, whereas the second
+   isomer B is formed as the minor product. The reaction of A with lithium aluminum hydride
+   results in the formation of C, whereas the reduction of B yields optically inactive
+   compound D. Give the structures of the compounds A, B, C, D and determine the
+   absolute configurations (R/S) of the stereogenic carbon atoms in A, B, C and D.
+
+                      m-CPBA, NaHCO3                    LiAlH 4
+                                 o
+                      CH 2Cl2, 20 C
+                                         A + B          Et2O, 20 oC
+                                                                          C + D
+                 O
+         norcamphor
+             3
+
+
+
+
+                                                 66

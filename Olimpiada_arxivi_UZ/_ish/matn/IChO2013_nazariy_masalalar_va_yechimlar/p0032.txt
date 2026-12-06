@@ -1,0 +1,53 @@
+ Problem 8. Unique life of archaea (9 points)
+
+                    Question    1     2     3        4   5   6    7     8      9a   9b   Total
+                    Marks       2     7     3        8   4   4    5     4      3     4    44
+
+ Archaea (or archaebacteria) are single-celled microorganisms. They significantly differ
+ from bacteria and eukaryotes at the molecular level.
+
+ Enzymatic reaction of methylamine with water is the major energy source for some
+ archaea. In a particular experiment, an archaea strain was cultivated at pH 7 under
+ anaerobic (oxygen free) conditions with the nutrient medium containing 13СH3NH2 as the
+ only energy source. After a certain incubation period, the gas over the archaea culture
+ was sampled and analyzed. It was found that the gas contains two substances А and B in
+ the molar ratio of 1.00:3.00 correspondingly (the sample density rel. H2 is of 12.0).
+
+ 1. Calculate the volume fractions (in %) of А and B in the mixture.
+Volume ratio of gases A and B is equal to their molar ratio (1:3).                        1p
+Volume fractions of A and B are 25 and 75%, respectively.                                 1p
+                                                                     Total:               2p
+
+ 2. Determine А and B if there is no nitrogen atoms in gas collected.
+Your work:
+Molecular mass of the A and B mixture equals 12.02.0 = 24.0 g/mol.                       1p
+
+The variant of two gases, both with molecular masses of 24.0 g/mol is
+impossible. Thus, one of the gases is lighter, whereas the other is heavier.              1p
+
+Reaction of 13С-methylamine with water under anaerobic conditions can
+theoretically lead to two nitrogen-free gases with the molecular mass lower than
+24.0 g/mol: Н2, NH3 or 13CH4. Further considerations are summed up in the
+table.
+                       Volume fraction of the      Molecular mass of the heavy
+     Light gas
+                            light gas, %                   gas, g/mol
+                                 25                           31.3
+          H2
+                                 75                           90.0
+                                 25                           27.7
+        NH3
+                                 75                           49.0
+       13                        25                           26.3
+          CH4
+                                 75                           45.0
+At neutral pH values typical of living cells, ammonia exists in the form of
+ammonium ion and does not transfer into gaseous phase. Thus, the only possible
+variant is: 13С16О2 (A) and 13C1H4 (B).                                                   5p
+                                                                           Total:         7p
+
+ 3. Write down the equation of enzymatic reaction of methylamine with water
+ described in the above experiment using predominant form of each species.
+4 13CH3NH3+ + 2H2O → 3 13CH4 + 13CО2 + 4NH4+                            Total:    3p
+                   The correct reaction products (even in case of non-protonated) 1p
+                                                32

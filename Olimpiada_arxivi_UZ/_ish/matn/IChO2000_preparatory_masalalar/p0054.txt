@@ -1,0 +1,62 @@
+32nd International Chemistry Olympiad  Preparatory Problems
+
+
+d.    Mn2+(aq) + hum(aq) = Mn(hum)2+(aq)                b = 105 M1
+
+      2 Mn(hum)2+(aq) + O2(g) + 2 H2O(l) = 2 MnO2(s) + 4 H+(aq) + 2 hum(aq)
+             [hum]2 [H+]4       K
+      K=                      = 12 = 2.24 ´ 109 M4 bar1
+           [Mn(hum)2+]2 p(O2)  b
+e.    pH = 5:
+                                 (104M)2 ´ (105M)4
+      2.24 ´ 109 M4 bar1 =
+                               [Mn(hum)2+]2 ´ 0.2 bar
+      [Mn(hum)2+] = 4.7 ´ 1010 M
+
+      pH = 8:
+                                 (104M)2 ´ (108M)4
+      2.24 ´ 109 M4 bar1 =
+                               [Mn(hum)2+]2 ´ 0.2 bar
+      [Mn(hum)2+] = 4.7 ´ 1016 M
+
+f.    Alkaline soil.
+
+
+
+5     Brønsted Acids and Bases
+a.    NH4+(aq) + OH(aq) ® NH3(aq) + H2O(l)
+
+      18.7 mmol NH4Cl and 3.17 mmol Ba(OH)2·8H2O (6.34 mmol OH-) produce
+      6.34 mmol NH3, and 12.4 mmol NH4+ is left unchanged.
+                  [NH4+]               12.4
+      [H+] = Ka          = 109.24 M ´      = 1.13 ´ 109 M
+                   [NH3]               6.34
+      pH = log(1.13 ´ 109) = 8.95
+
+b.    [NH4+] = 0.124 M
+
+      [Ba2+] = 0.0317 M
+
+      [H+] = 1.13 ´ 10-9 M
+
+      [Cl] = 0.187 M
+
+      [OH] = 8.85 ´ 106 M
+
+c.    10.0 mmol HCl is added. Of this amount 6.34 mmol is neutralised by NH3. Assuming that the
+      volume is 110 mL, and ignoring the weak acid NH4+ we get:
+               3.66 mmol
+      [H+] =             = 0.0333 M
+                110 mL
+      pH = log(0.0333) = 1.48
+
+d.    In the strong acidic solution, [NH3] will be very low.
+              18.7 mmol
+      [NH4+] =          = 0.170 M
+               110 mL
+              K [NH +]   109.24 M ´ 0.170 M
+      [NH3] = a + 4 =                        = 2.9 ´ 109 M
+                [H ]          0.0333 M
+
+
+40                                                                    Copenhagen, Denmark, July 2000

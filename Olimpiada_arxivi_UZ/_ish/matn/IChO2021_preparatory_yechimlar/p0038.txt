@@ -1,0 +1,54 @@
+Problem 18. Coordination chemistry and its application to solid-state catalysts
+
+1.   The eg orbitals are: 𝑑{ . and 𝑑m . '| . ; the t2g orbitals are: dxy, dyz, and dzx
+
+2.   The eg orbitals: +0.6ΔO; the t2g orbitals: –0.4ΔO
+
+3.   CFSE d4: –0.6ΔO; d5: 0; d6: –0.4ΔO; d7: –0.8ΔO
+                  eg                       eg                    eg                eg
+
+
+                        Δo                       Δo                    Δo                Δo
+
+                  t2g                      t2g                   t2g               t2g
+
+            d4                        d5                    d6                d7
+4.
+                    t2 (dxy, dyz, dzx)
+                   0.4ΔT
+
+                   0.6ΔT
+                    e (dz2, dx2-y2)
+
+
+5.
+     E=h
+            c
+            l
+                         (               ) (          ) (               ) (        )
+                ´ N A = 6.626 ×10 -34 ´ 2.998 ×108 ÷ 500 ×10-9 ´ 6.022 ´ 10 23 ´ 10 -3
+
+     = 2.392 ´ 10 2 = 2.39 ´ 10 2                                                             
+     2.39 ´ 102 [kJ mol−1]
+
+6.
+
+
+
+
+     Mn (group 7) supplies 7 electrons, the five CO ligands supply 10 electrons, and 1 electron is
+     supplied by the neighboring Mn atom, thus satisfying the 18-electron rule. Ir (group 9) supplies 9
+     electrons, the three CO ligands supply 6 electrons, and 3 electrons are supplied by the neighboring
+     Ir atoms, thus satisfying the 18-electron rule.
+
+7-1. [{(0.55 mL / (R × 273 × 106 /105) mL mol-1) × 195 g mol-1} / 0.010 g × 1.0] × 100 = 47.3 % =
+     47%
+
+7-2. Number of CO molecules (A): (0.55 mL / (R × 273 × 106 /105) mL mol-1) × (6.02×1023 mol-1) =
+     1.463×1019/g-cat
+     Number of CO molecules per 1.0 g of Pt (B): A / {(0.01×1)} = 1.463×1021/g-Pt
+
+7-3. Surface area per 1 g of Pt (C) [m2 g-1] = B × (8.0 × 10-2 nm2) × 10-18 = 117.0… m2 g-1 = 117 m2
+     g-1
+
+                                                            36

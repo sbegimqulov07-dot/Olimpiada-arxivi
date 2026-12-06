@@ -1,0 +1,35 @@
+                                   right          left
+
+
+left                                                                   right
+                          O                                   O
+                      O        O                         O         O
+                          Fe                                  Fe
+                      O        O                         O         O
+                          O                                   O
+
+
+
+                                   left         right
+
+(right, left, left)                          (left, right, right)
+                                      left   right
+
+
+left                                                                   right
+                          O                                   O
+                      O        O                         O         O
+                          Fe                                  Fe
+                      O        O                         O         O
+                          O                                   O
+
+
+
+                                   left         right
+
+(left, left, left)                           (right, right, right)
+
+
+
+
+                                                             62

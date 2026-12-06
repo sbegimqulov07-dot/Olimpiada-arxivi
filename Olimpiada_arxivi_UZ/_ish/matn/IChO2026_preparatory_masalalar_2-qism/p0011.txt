@@ -1,0 +1,34 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 5. Haber–Bosch process
+
+Note: Necessary thermodynamic data are at the end of the problem.
+
+In the Haber–Bosch process, ammonia (NH3) is synthesised directly from the corresponding
+elements using an iron-based catalyst.
+
+1.   Write the equation for ammonia synthesis.
+2.   Determine the temperature, T (K), of the ammonia synthesis reaction, at which Kp = 1,
+     assuming ΔrH° and ΔrS° do not depend on temperature.
+
+In reality, ΔrH° and ΔrS° depend on temperature.
+
+3.   Calculate the value of Kp at 300 ℃, assuming that heat capacities of the gases remain constant
+     while enthalpy and entropy depend on temperature.
+4.   Determine the minimum amount (moles) of hydrogen required to achieve 90% conversion of
+     1 mol of nitrogen.
+
+Ammonia synthesis is exothermic. Thus, low temperatures favour higher equilibrium yields, but
+the reaction rate decreases significantly. Industrially, the process is conducted at high temperatures
+and pressures to achieve optimal rate and conversion.
+
+5.   a) Calculate the equilibrium yield, η (%), of ammonia at 300 ℃ and a final total pressure of
+     150 bar from a stoichiometric mixture of reactants.
+     b) Explain qualitatively how the equilibrium yield would change if the total pressure were
+     increased while keeping the temperature constant.
+
+
+
+
+                                                 22

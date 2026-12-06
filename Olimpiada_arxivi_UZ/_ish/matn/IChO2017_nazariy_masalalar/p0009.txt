@@ -1,0 +1,48 @@
+                                                                     A
+ Problem 2                           Problem 2
+                                                  A1 A2 A3 A4 A5 A6 A7 A8
+                                                                                            Total
+
+ 6% of the total                        Total      2  2  7  3  3  1  5  1                        24
+                                        Score
+
+
+Problem 2: Kinetic isotope effect (KIE) and zero-point vibrational energy (ZPE)
+Calculation of ZPE and KIE
+        Kinetic isotope effect (KIE) is a phenomenon associated with a change in rate constant
+of the reaction when one of the atoms is replaced by its isotope. KIE can be used to confirm
+whether a particular bond to hydrogen is broken in the reaction. Harmonic oscillator model is
+used to estimate the difference in the rate between C-H and C-D bond activation (D = 21H).
+
+       The vibrational frequency () represented by harmonic oscillator model is
+
+                                                   1   k
+                                                         ,
+                                                  2   
+
+where k is the force constant and is the reduced mass.
+       The vibrational energies of the molecule are given by
+
+                                                      1
+                                             En   n  h ,
+                                                      2
+
+where n is vibrational quantum number with possible values of 0, 1, 2, ... The energy of the
+lowest vibrational energy level (En at n= 0) is called zero-point vibrational energy (ZPE).
+2-A1) Calculate the reduced mass of C-H (CH) and C-D (CD) in atomic mass unit. Assume
+that the mass of deuterium is twice that of hydrogen.
+
+
+   Calculation:
+
+
+
+
+ [If students are unable to calculate the values for CH and CD in 2-A1), use CH = 1.008 and
+CD = 2.016 for the subsequent parts of the question. Note that the given values are not
+necessarily close to the correct values.]
+
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand                   9

@@ -1,0 +1,43 @@
+                                                                      Q13-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                        English (Official)
+
+
+
+
+    13.3    Considering the general form of the Michaelis–Menten equation, determine the expres-
+            sion for 𝑘𝑐𝑎𝑡 for the reaction scheme above using the concept of flows.
+            Hint: In a classical Michaelis–Menten mechanism, it follows for 𝑘𝑐𝑎𝑡 : 𝑗 = 𝑘𝑐𝑎𝑡 𝐾 [𝑆]+[𝑆] .
+                                                                                           𝑀
+
+
+
+
+Switzerland is unpreceded in the production of high-quality chocolate. In that manner, Swiss children
+need to be able to differentiate the types of equally good chocolate.
+Michi is a Swiss child who loves chocolate. His favorite brand is X chocolate. However, Y, a competitor of
+X, is trying to convince Michi that their chocolate is more delicious.
+Michi has grown up to differentiate very well between X and Y chocolate. Let’s treat Michi as the enzyme
+and chocolate as the substrate using Michaelis–Menten kinetics. Michi can either take chocolate (rate
+constant 𝑘𝑎 , state I) and refuse it (rate constant 𝑘𝑑 ), or eat it (rate constant 𝑘𝑐𝑎𝑡 ).
+
+
+
+
+    13.4    Show that the relative reaction flow 𝑗 is proportional to the substrate concentration in
+            case the Michaelis constant 𝐾𝑀 ≫ [𝑐ℎ𝑜𝑐𝑜𝑙𝑎𝑡𝑒] and is constant in case 𝐾𝑀 ≪ [𝑐ℎ𝑜𝑐𝑜𝑙𝑎𝑡𝑒].
+
+
+
+Michi got a Magic Box as a present for his birthday with an equal and relatively big number of X and Y
+chocolates. After one year (ca. 52.5 weeks), Michi produced n (integer two-digit number) times more X
+chocolate papers than Y. The ratio between chocolates left in the Magic Box became 1.150. The sum of
+Michi’s 𝑘𝑐𝑎𝑡 for X and Y is 2 week–1 . Consider that the number of chocolates can only be an integer.
+
+
+
+    13.5    Find how many chocolates were initially in the Magic Box and the ratio of relative flows
+            of X and Y chocolate consumption by Michi.

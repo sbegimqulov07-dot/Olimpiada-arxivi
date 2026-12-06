@@ -1,0 +1,43 @@
+                                                                                                   Q1-4
+Theory
+
+
+
+                                                                                                    English (Official)
+
+
+                                                                                               ∘
+     1.4     Calculate the thermodynamic equilibrium constants (at 250 C) of the two re-                    5 pt
+             actions.
+             SOLUTION:
+             Let the reaction extent of the first reaction be 𝜉𝟣 and that of the second reaction
+             be 𝜉𝟤 .
+             The CO2 conversion gives the following equation: 𝜉𝟣 + 𝜉𝟤 = 𝟢.𝟥𝟢.
+             The H2 conversion gives the following equation: 𝟥𝜉𝟣 + 𝜉𝟤 = 𝟦(𝟢.𝟣𝟪𝟧) = 𝟢.𝟩𝟦.
+             Solving the system of two equations gives 𝜉𝟣 = 𝟢.𝟤𝟤 and 𝜉𝟤 = 𝟢.𝟢𝟪.
+             The equilibrium constants are given by:
+                                                                                           𝟤
+                                                   𝘯CH𝟥 OH 𝘯H𝟤 O (𝘯𝘵𝘰𝘵𝘢𝘭 )𝟤        𝘱∘
+                                  𝘒𝟣 (𝟤𝟧𝟢∘ C) =                               (            )
+                                                        𝘯CO𝟤 (𝘯H𝟤 )𝟥              𝘱𝘵𝘰𝘵𝘢𝘭
+                                                                                           𝟤
+                                          (𝜉𝟣 )(𝜉𝟣 + 𝜉𝟤 )(𝟧 − 𝟤𝜉𝟣 )𝟤   𝟣 bar
+                     ⇒ 𝘒𝟣 (𝟤𝟧𝟢∘ C) =                                 (       ) = 𝟤.𝟥 × 𝟣𝟢−𝟧
+                                       (𝟣 − 𝜉𝟣 − 𝜉𝟤 )(𝟦 − 𝟥𝜉𝟣 − 𝜉𝟤 )𝟥 𝟧𝟢 bar
+                                          𝘯CO 𝘯H𝟤 O          (𝜉𝟤 )(𝜉𝟣 + 𝜉𝟤 )
+                          𝘒𝟤 (𝟤𝟧𝟢∘ C) =             =                               = 𝟢.𝟢𝟣𝟣
+                                          𝘯CO𝟤 𝘯H𝟤    (𝟣 − 𝜉𝟣 − 𝜉𝟤 )(𝟦 − 𝟥𝜉𝟣 − 𝜉𝟤 )
+
+
+
+
+Heterogeneous copper-containing catalysts are commonly used for CO2 hydrogenation. Two specific,
+Cu-containing catalysts (A and B) showed promise for converting CO2 to methanol. These catalysts differ
+not only in their catalytic rates, but also in surface area, Cu content, and Cu dispersion (the ratio of surface
+Cu to the total Cu in the catalyst).
+
+
+Cu dispersion is important, because only Cu species at the surface are active in CO2 hydrogenation.
+Under this assumption, 1 mole of active sites corresponds to 1 mole of surface Cu. The efficiency of
+these active sites is shown by their turnover frequencies (TOF, moles of product formed per moles of
+active site in a given time).

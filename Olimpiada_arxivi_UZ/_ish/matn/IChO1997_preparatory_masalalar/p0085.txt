@@ -1,0 +1,47 @@
+                    29th International Chemistry Olympiad Preparatory Problems
+
+
+          Reaction with hydroxyapatite:
+       Ca 5(PO 4) 3OH (s)         5Ca 2+ (aq) + 3PO 43- (aq) + HO - (aq)              Ksp (hydr)
+
+
+         H+ (aq) + HO - (aq)                            H 2O (l)                      Kw-1
+
+
+    Ca 5(PO 4) 3OH (s) + H + (aq)                5Ca 2+ (aq) + 3PO 43- (aq) + H 2O (l)       K1
+                                       where K1 = Ksp(hydr.) / Kw
+
+                                     K1 = (6.8 x 10-37) / (1.0 x 10-14)
+
+                                              K1 = 6.8 x 10-23
+
+
+           Reaction with fluoroapatite:
+       Ca 5(PO 4) 3F (s)            5Ca 2+ (aq) + 3PO 43- (aq) + F - (aq)            Ksp (fluor)
+
+
+        H+ (aq) + F - (aq)                          HF (aq)                          Ka (HF) -1
+
+
+   Ca 5(PO 4) 3F (s) + H + (aq)                   5Ca 2+ (aq) + 3PO 43- (aq) + HF (aq) K2
+
+                                     where K2 = Ksp(fluor.) / Ka(HF)
+
+                                      K2 = (1.0 x 10-60) / (7.2 x 10-4)
+
+                                              K2 = 1.4 x 10-57
+
+          Since the equilibrium constant K2 is smaller, the reaction of hydroxyapatite with H+ ions
+          is preferred relative to the reaction of fluoroapatite with H+ ions.
+
+
+SOLUTION 25
+  The best way to start this problem is to write the chemical equations including the unknowns in
+   order to represent the different steps with their details.
+
+         825 ˚C
+   A (s) →     Β (g) +      C (s)                 [1]
+             44% of the     56% of the
+             mass of A      mass of A
+
+   Montréal Canada, July 1997                                                                         63

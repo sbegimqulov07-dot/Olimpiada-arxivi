@@ -1,0 +1,36 @@
+50th International Mendeleev Olympiad, 2016                                               Moscow
+2nd theoretical tour                                                                     Solutions
+    5. The complex cobalt salt precipitate partially dissolves in the stocksolution, for which
+        reason cobalt(III) passes to the titrated solution incompletely. This fact determines
+        the titration error. According to the titration results, the concentration of cobalt(III)
+        was found to be 3.125·10–2 М. Using the calculated solubility of [Co(NO2)63–] of
+        5.3·10–4 М, we can calculate the ratio of the amount of cobalt in the stock solution to
+        that one in the initial solution:
+        Δ = (S ´ Vfinal) / (сСo ´ Vinitial) = (5.3·10–4 М ´ 107 mL / (3.125·10–2 М × 100 mL)) ´
+        100% = 1.8% (1 point).
+        Thus, the error is 1.8% of the concentration determined.
+    6. Solubility of the precipitate in the washing solution (0.01М KNO3) is:
+        S = [Co(NO2)6]3– = KS / [K+]3 = 4.3·10–10/ (0.01)3 = 4.3·10–4 М.
+        The amount of precipitate dissolved in volume Vy (L) of the washing solution is
+        determined as Vy·S (mol). The titration error is proportional to this value. The result
+        of titration is underestimated and the titration error is negative (1 point).
+        The volume of the stock solution captured by the precipitate is ½m (mL, if the
+        density is equal to 1 g/mL and mass is taken in grams), or 0.0005m (liters). The
+        stock solution contained 0.2М nitrate (see p. 1), but 6 ´ 0.03125 = 0.1875М of that
+        amount was used to precipitate potassium hexanitritocobaltate. Therefore, the
+        concentration of nitrite remained is 0.0125M. Thus, the mass m of precipitate
+        captures 0.0005m ´ 0.0125 = 6.25·10–6·m mol of nitrite.
+        If each milliliter of the washing solution removes 1% of the captured stock solution
+        volume, then the amount of nitrite remained is 6.25·10–6·m·(1 – 0.01·Vy·1000) mol.
+        So the obtained titration result is overestimated and the error is positive (1 point).
+        Moreover, this error is decreasing with volume Vy increase, reaching zero at a certain
+        moment (when all nitrite is removed from the precipitate). Mass of the precipitate is
+        determined in terms of the concentration of cobalt: m = cCo ´ V ´ M(K3[Co(NO2)6])
+        ´ 1.017= 0.03125 М ´ 0.1 L × 374 g/mol ´ 1.017 = 1.19 g.
+        The minimal error equal to zero is achieved if positive and negative components of
+        the error mentioned above are counterbalanced: Vy·4.3·10–4 = 6.25·10–6·1.19·(1 –
+        0.01· Vy·1000).
+        Solving the equation one obtains Vy = 0.0147 L (15 mL) (0.5 point, total 2.5 points).
+
+
+                                                -4-

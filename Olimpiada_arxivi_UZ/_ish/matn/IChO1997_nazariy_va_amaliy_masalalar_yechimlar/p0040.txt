@@ -1,0 +1,48 @@
+                                      SOLUTION 5 (continued)
+
+i)   Details:
+
+1.   At 293 K, -iron has a bcc crystal structure.
+     Each unit cell possesses 2 atoms and one of them is in the center of the cell.
+     At 1250 K, -iron has a fcc crystal structure.
+     Each unit cell possesses 4 atoms and each side has one-half an atom at its center.
+
+     r = atomic radius of iron.
+     a = length of the diagonal on one side of the bcc unit cell.
+     b = length of the diagonal passing through the center of the bcc unit cell.
+     c = length of the diagonal on one side of the fcc unit cell.
+     d1 = length of the edge of the bcc unit cell of -iron.
+     d2 = length of the edge of the fcc unit cell of -iron.
+     V1 = Volume of the bcc unit cell of -iron.
+     V2 = Volume of the fcc unit cell of -iron.
+     Va = Volume of one atom.
+     Va1 = Volume occupied by 2 atoms in one bcc unit cell.
+     Va2 = Volume occupied by 4 atoms in one fcc unit cell.
+     R1 = Percent space filling ratio in a bcc unit cell.
+     R2 = Percent space filling ratio in a fcc unit cell.
+
+     Va = (4/3)  r3              Va1 = 2 Va               Va2 = 4 Va
+
+     b = 4r;             a2 = 2d12;              b2 = d12 + a2 = 3d12
+
+     d1 = (b2/3)1/2 = (16r2/3)1/2;              V1 = d13 = [(16r2/3)1/2]3
+
+     c = 4r;             c2 = 2d22
+
+     d2 = (c2/2)1/2 = (16r2/2)1/2;             V2 = d23 = [(16r2/2)1/2]3
+
+2.   1.000 cm3 of iron weights 7.874 g at 293 K (bcc).
+     1 mole of iron weights 55.847 g (MFe).
+     So 0.1410 mol (7.874 g/55.847 g mol-1) of iron occupy a volume of 1.000 cm3 or
+     1 mol of iron will occupy a volume of 7.093 cm3
+     1 mole corresponds to 6.02214 x 1023 atoms
+     V1 = (7.093 cm3 mol-1) x (2 atoms/unit cell) / (6.02214 x 1023 atoms mol-1)
+     V1 = 2.356 x 10-23 cm3 per unit cell
+
+3.   d1 = (V1)1/3 = (2.356 x 10-23 cm3)1/3
+     d1 = 2.867 x 10-8 cm
+
+
+
+
+                                                - 11 -

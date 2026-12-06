@@ -1,0 +1,38 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+2nd theoretical tour                                                                             Solutions
+4.    During the precipitation of potassium bitartrate, the hydrotartrate ions are removed from the
+system, resulting in the shifting of equilibria in which this ion is formed. These equilibria are the
+deprotonation of H2A and protonation of A2–:
+                                               H2A ⇄ HA– + H+
+                                                A2– + H+ ⇄ HA–
+      At pH < pHmax the concentration of Н2А is higher than of А2–, therefore the main input in the
+formation of HA– is provided by the first equilibrium, resulting in the decrease of pH. At pH >
+pHmax, on the contrary, there are more A2– ions than H2A in the solution, therefore during the
+precipitation of potassium bitartrate the second equilibrium is shifted to a greater extent and,
+consequently, the pH increases.
+      A similar conclusion may be reached if these systems with pH < pHmax and pH > pHmax are
+considered as buffer. In the first case it is a buffer solution H2A/HA–, where HA– acts as a weak
+base. The decrease of its concentration will result in the decrease of pH. In the second case it is a
+buffer solution HA–/A2–, where HA– acts now as a weak acid. Therefore, by the decrease of its
+concentration the pH will increase (1 point for the right alignment of the effects of pH changes with
+initial conditions, 1 point for equilibria equations and reasoning, total 2 points).
+      These considerations are confirmed by the experimental plots (Journal of Chemical
+Education, Vol. 81 No. 1, 2004, P. 94–96).
+
+
+
+
+5.    Using the definition of solubility product, the concentration of HA– ions can be found:
+                                                        5.00 ⋅10−5
+                                                         K sp
+                     K sp = [ K + ][ HA− ] ⇒ [ HA− ] =            == 1.95 ⋅10−3 ( М ) .
+                                                [K + ]   1.0 / 39
+      The percentage of free HA– relative to the total amount of tartaric acid (total 2 points):
+                                       [ HA− ] 1.95 ⋅10−3
+                             α ( HA− ) =       =          = 0.209 (20.9%) .
+                                      с( H 2 A) 1.4 / 150
+6.    In wine tartaric acid presents in 4 forms: H2A, HA–, A2– and complexed with other ions (not
+H+) and organic compounds. The fraction for the last one can be found using the material balance
+equation (total 2.5 points).
+
+                                                         - 31 -

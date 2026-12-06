@@ -1,0 +1,49 @@
+50th International Mendeleev Olympiad, 2016                                                        Moscow
+2nd theoretical tour                                                                              Solutions
+3.       Forming oxide and water vapor during the decomposition of the salt indicates the presence of
+oxygen in its composition. Let B through (NH4)nRmOk and write down the decomposition reaction
+                                       0
+in general form: a(NH4)nRmOk ¾t¾®
+                               C
+                                  bNH3↑ +cH2O↑ + dСO3. Calculate the amount of released
+
+                                                p × V1 101325 × 178.1 × 10-6
+ammonia (ν1) and water vapor (ν2): n 1 =              =                      = 5.98 × 10-3 » 6 × 10-3 mol ,
+                                                R ×T       8.314 × 363
+n 2 = n 1 / 2 = 3 × 10 -3 mol. From the ratio of the quantity of the formed substances and initial salt we
+find the stoichiometric coefficients of the reaction: a =1, b = 6, c = 3. Knowing the oxygen content
+by weight in O oxide, determine its molar mass, a metal C, a coefficient d and molecular formula of
+salt B. M = (3∙16)/ω(o)=144 g/mol. M(С) = 0.667∙144 = 96 g/mol. С – Mo. ν(MoO3) = 1.008/144 =
+7∙10-3 mol. d = 7. Then from the known stoichiometry of the reaction we defined the molecular
+formula of salt. k = c + 3d = 3 + 7∙3 = =24. n = b = 6. m = d = 7, so B – (NH4)6Mo7O24.
+                             0
+         MoO3 + 3H2S ¾t¾®
+                       C
+                          MoS2 + S + 3H2O. Inorganic graphene N – MoS2. Side product is
+sulfur which formed on conducting the reaction without current of hydrogen. In the presence of
+                                       t 0C
+hydrogen the reaction is H2 + S ¾¾® H2S and additional quantities of hydrogen sulfide is formed.
+(Determination B 1.9 points, C 1 point, 0.5 points for N, a byproduct of the reaction and its
+formation by 0.25 points, 2.9 points in total).
+4.       а) on the number of signals in the 15N NMR spectrum, define y = 3. x is determined from the
+value of the molecular weight: Ar (P) ∙ x + Ar (N) ∙ 3 = 104. By solving the equation, we get x = 2.
+The molecular formula of inorganic analogue of cyclopentadienyl anion is P2N–3 (1 point)
+         b) resonance structures of P2N–3 (0.75 points in total)
+
+                   P P              P P              P P             P P              P P
+                  N   N            N   N            N   N           N   N            N   N
+                    N                N                N               N                N
+         с) cyclopentadienyl anion contains 6π electrons, respectively, it is isoelectronic to the
+following ions and molecules: SN2P2, S2NP+2, N2P–3. (0.5 points for each formula, 3.25 points in
+total)
+5.       а) according to the Hückel rule, in order to be aromatic, a monocyclic planar hydrocarbons
+must have a conjugated system of double bonds containing (4n+2) number of π-electrons, where n
+– integer number. (0.15 points);
+         b) B3H6N3 (М) contains 6 π-electrons, as benzene. Cyclopentadienyl anion and P2N–3 are
+isoelectronic and contain 6 π-electrons (determination of the number of π-electrons by 0.10 points,
+0.35 points in total).
+
+
+
+
+                                                    - 12 -

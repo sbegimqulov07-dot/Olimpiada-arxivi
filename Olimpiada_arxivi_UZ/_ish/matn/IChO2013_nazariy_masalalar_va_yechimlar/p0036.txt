@@ -1,0 +1,45 @@
+Only one codon is responsible for the incorporation of X residues into proteins in
+archaea. The nitrogen bases forming this codon contain two exocyclic amino groups and
+three exocyclic oxygen atoms in total.
+
+
+
+
+ 8. Determine the nucleotide composition of the codon by filling in the hereunder table.
+ Write down the number of each nitrogen base in the codon encoding X. Tick only one
+ box in each line.
+                                   The number of bases in the codon
+Nitrogen base
+                       1            2             3            0 or 1          1 or 2
+       A               
+       C                                                         
+       G                                                         
+       U               
+A has 1 amino group and 0 oxygen atoms
+C has 1 amino group and 1 oxygen atom
+G has 1 amino group and 1 oxygen atom
+U has 0 amino groups and 2 oxygen atoms
+2 amino groups per 3 bases suggest one U.                                             1p
+There are 2 amino groups and 1 oxygen atom per two bases left. A is one of
+these.                                                                                1p
+Either G or C is the last one.                                                        2p
+                                                                        Total:        4p
+                               In case of more than one box ticked in one line:       0p
+
+ The fragment of mRNA coding sequence given below contains the codons encoding X
+ residue incorporation into an archaea enzyme:
+                  5’…AAUAGAAUUAGCGGAACAGAGGGUGAC…3’
+ 9a. Using the table of the genetic code, decide how many amino acid residues are
+ incorporated into the enzyme chain due to this fragment translation.
+ 9b. Write down the amino acid sequence translated from this fragment. Note that more
+ than one X residue is found in the fragment.
+a. The fragment contains only four U, which can be used as the starting point to
+determine the reading frame. There should be only one A in the triplet. UGA
+and UAG are the options, the latter met twice. Both are STOP codons in the
+table. But the fragment of mRNA represents coding sequence! Within definite
+nucleotide motives, the STOP codons can be responsible for amino acid
+incorporation into proteins. Therefore, 8 amino acids encoded in the fragment (if
+UGA is STOP codone, then 7 amino acids residues:
+ …AA|UAG|AAU|UAG|CGG|AAC|AGA|GGG|UGA|C…                                           3p
+Number of amino acids = _8_
+                                           36

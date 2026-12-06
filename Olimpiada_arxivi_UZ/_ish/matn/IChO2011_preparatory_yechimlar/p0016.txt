@@ -1,0 +1,51 @@
+                                                        Preparatory Problems, Theoretical
+
+
+
+h) Calculate the work done if isothermal expansion of the reaction vessel discussed in part
+   (g) occurs against the atmospheric pressure of 1 atm.
+
+ Vfinal = (0.1042  0.082  298) / 1.00 = 2.545 L
+
+ w = -P  ∆    = -1.00  (2.54-1.00) = 1.54 atm·L = 157 J
+
+
+
+
+Problem 5              Nitrogen oxides and oxoanions
+Nitrogen occurs mainly in the atmosphere. Its abundance in Earth`s Crust is only 0.002% by
+mass. The only important nitrogen containing minerals are sodium nitrate (Chile saltpeter)
+and potassium nitrate (saltpeter). Sodium nitrate, NaNO3, and its close relative sodium nitrite,
+NaNO2, are two food preservatives with very similar chemical formulae, but different
+chemical properties. Sodium nitrate helps to prevent bacterial colonization of food. Sodium
+nitrite is a strong oxidizing agent used as a meat preservative. As in the case of almost any
+food additive or preservative, sodium nitrate is linked to several adverse reactions in
+susceptible people. Consuming too much sodium nitrate can cause allergies. Excessive
+ingestion of the preservative can also cause headaches.
+
+a) Draw the Lewis structures for the anions of these two salts including all possible
+   resonance forms. Which one of these two anions has shorter N-O bond distance?
+
+                       O                O                   O
+
+                       N                N                   N
+
+                                    O       O
+ Nitrate ion       O       O                            O       O
+
+
+                       N                    N
+
+                  O        O            O       O
+ Nitrite ion
+
+ Nitrite ion has the shorter average bond distance for the N-O bond.
+
+
+
+b) Zn reduces NO3- ions to NH3 in basic solution forming tetrahydroxozincate(II) ion. Write a
+   balanced equation for the reaction between zinc and ammonia in basic solution.
+
+
+ NO3-(aq) + 4 Zn(s) + 7 OH-(aq) + 6 H2O(l)  4 [Zn(OH)4]2-(aq) + NH3(g)
+                                                16

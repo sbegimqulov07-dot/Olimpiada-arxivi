@@ -1,0 +1,45 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+      above) with moles (Yi–), we obtain Mr(Yi–) = 64.4 g mol-1 which compares with
+      Mr(C2H3O2–) = 59.0 g mol-1.
+      We can conclude that the salt formed is Na+C2H3O2–.
+      Note that if, as suggested from b), the formula of X is C4H8O4, there should be
+      (25.00 mL × 1.044 g mL-1 × 0.1 / 120.6 g mol-1 = ) 2.16 x 10-2 moles of X
+      present.
+      Therefore, conversion of C4H8O4 into 2(C2H3O2–) is essentially quantitative.
+
+e).   The results of b) and c) appear in disagreement: cyclohexane suggests a molecular
+      mass twice that obtained when water is the solvent. This could be resolved if X
+      were to dissociate fully into two ions in aqueous solution: so perhaps X is a strong
+      acid.     However, strong acids are relatively rare in organic chemistry.
+      Furthermore, we would not expect a strong acid to dissolve readily in a nonpolar
+      solvent such as cyclohexane! The results of d) suggest a further problem: both of
+      the 'dissociation products' of X, in aqueous solution, are apparently converted into
+      C2H3O2–. How is this possible, if the two products are oppositely-charged ions?
+
+      An alternative explanation, and that which offers a better account of the chemistry
+      occurring, is that the 'dissociated form' of X in H2O, in part c), is a neutral species
+      which is capable of reacting as an acid (as in d)). The calculated molar mass of
+      this "dissociated neutral" species is 60.9 g mol-1, which compares with 60.1 g
+      mol-1 expected for C2H4O2. There are few isomers of C2H4O2, and the one which
+      is most capable of acting as an acid is acetic acid (ethanoic acid), CH3COOH.
+
+      So why does X apparently give 2 molecules of acetic acid in aqueous solution?
+      This is best answered by considering that X doesn't dissociate in aqueous solution:
+      rather, it dimerizes in cyclohexane. The hydrogen-bonded acetic acid dimer
+                                       O   H         O
+
+                          CH3      C                     C   CH3
+
+                                       O       H     O
+
+      is symmetrical and therefore non-polar, and therefore soluble in a non-polar
+      solvent such as cyclohexane.
+
+PROBLEM 11.
+a).   The free-energy change is obtained using ∆G° = ∆H° – T∆S°.
+      ∆H° = ∆H°f(H) + ∆H°f(HD) – ∆H°f(H2) – ∆H°f(D) = -3.43 kJ mol-1
+
+      ∆S° = S°(H) + S°(HD) – S°(H2) – S°(D) = +4.48 J mol-1 K-1
+
+
+Melbourne, Australia, July 1998                                                           59

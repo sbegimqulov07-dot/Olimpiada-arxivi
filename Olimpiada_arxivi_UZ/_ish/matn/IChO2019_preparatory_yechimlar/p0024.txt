@@ -1,0 +1,24 @@
+     The disappearance rate of the monomer MH increases until the monomer concentration
+     reaches [MH]0 / 2 and then decreases. The rate is then the highest for [MH] = [MH]0 / 2.
+     It means that the conversion versus time curve of the monomer slowly increases (induction
+     time), then the conversion changes rapidly and then slowly increases. This degradation
+     mechanism can explain the sigmoid curve observed by Macosco.
+
+
+Problem 14. Synthesis of block copolymers followed by
+size-exclusion chromatography
+1. Correct answer: n-Butyllithium (n-BuLi)
+
+2.
+
+
+
+
+3. ka >> kp
+
+4. The rate of disappearance of the monomer corresponds to ‒d[M]/dt, and M is consumed at
+   each polymerization step i. Therefore:
+
+
+
+51st IChO – Preparatory problems – Solutions                                               24

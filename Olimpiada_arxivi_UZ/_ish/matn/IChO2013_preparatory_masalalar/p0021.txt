@@ -1,0 +1,49 @@
+IChO-2013                                                                       Preparatory Problems
+
+
+
+
+ Exp.       Input flow of reactant               Concentrations of         Concentrations of substances
+                            3
+  no.          solutions, m /s                reactants in input flows,          in output flow, mol/m3
+                                                        mol/m3
+              X                 Y                 X               Y              X          Y         P
+   1        0.0100         0.0100                1600            2100           299       48.2       501
+   2        0.0200         0.0100                1600            2100           732       30.9       335
+   3        0.0100         0.0200                1600            2100           8.87       351       524
+   4        0.0200         0.0200                1600            2100           308       66.6       492
+
+
+Using the data above, obtain as much information as possible about this system, e.g. the volume
+of the reactor, the reaction rate constant, the reaction orders, etc. If you find the reaction orders,
+propose a mechanism which is consistent with the discovered rate law.
+        Hint: because the reaction proceeds in a liquid phase, the output volumetric flow is equal
+to the sum of input volumetric flows.
+
+
+
+
+Problem 12. Chlorination of styrenes
+
+
+Addition of chlorine to styrenes is often accompanied by the formation of 2-chlorostyrene. In
+some solvents, the formation of solvent-incorporated products is also observed. For example,
+chlorination of styrene in acetic acid yields a 1-acetoxy-2-chloro derivative. The overall process
+can be illustrated by the following scheme:
+                                                                          Cl
+                                                                                  Cl
+
+
+
+
+                                    +   Cl2                                       Cl
+
+
+
+                                                  AcOH                    OAc
+                                                                                 Cl
+
+
+
+
+                                                        21

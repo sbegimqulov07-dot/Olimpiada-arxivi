@@ -1,0 +1,62 @@
+                                                                               Q8-12
+Theory
+
+
+
+                                                                                     English (Official)
+
+
+  8.9    Calculate the percentage of quenching, 𝜂𝑞 , (in %) of S1 and T1 states, when        12.0 pt
+         [Red] = 0.1 M. Note: here the values of 𝑘𝐼𝑆𝐶 and 𝑘𝑅𝐼𝑆𝐶 are negligible.
+         SOLUTION:
+         The decay process of the S1 excited state can be represented by the following
+         equation:
+          𝑑[𝑆 ]
+         − 𝑑𝑡1 = (𝑘𝐹 + 𝑘𝐼𝐶 + 𝑘𝐼𝑆𝐶 ) × [𝑆1 ] ≈ (𝑘𝐹 + 𝑘𝐼𝐶 ) × [𝑆1 ]  (eq.8.10.1)
+         According to the formula for the lifetime of the reagent in a 1st order reaction
+                   1
+         ⇒ 𝜏0 = 𝑘 +𝑘
+                      𝐹   𝐼𝐶
+         The decay process of the T1 excited state can be represented by the following
+         equation:
+          𝑑[𝑇 ]                                                            1
+         − 𝑑𝑡1 = (𝑘𝑃 + 𝑘𝑁 + 𝑘𝑅𝐼𝑆𝐶 ) × [𝑇1 ] ≈ (𝑘𝑃 + 𝑘𝑁 ) × [𝑇1 ] ⇒ 𝜏0 = 𝑘 +𝑘   (eq.8.10.2)
+                                                                         𝑃   𝑁
+         In the presence of the Red, 𝑆1 is reductively quenched by Red, and the fraction
+         of quenched molecules is as follows:
+                       𝑘𝑠 [𝑆1 ][𝑅𝑒𝑑]             𝑘𝑠 𝜏0 [𝑅𝑒𝑑]
+         𝜂𝑞 = (𝑘 +𝑘                           = 1+𝑘              (eq.8.10.3)
+                  𝐹   𝐼𝐶 )[𝑆1 ]+𝑘𝑠 [𝑆1 ][𝑅𝑒𝑑]       𝑠 𝜏0 [𝑅𝑒𝑑]
+                 2.7×109 ×2.9×10−9 ×0.1
+         𝜂𝑞 =                              = 0.44 (𝑜𝑟 44%)
+                1+2.7×109 ×2.9×10−9 ×0.1
+         In the presence of the Red, 𝑇1 is reductively quenched by it and fraction of
+         quenched molecules as follows:
+                   𝑘𝑇 [𝑇1 ][𝑅𝑒𝑑]         𝑘𝑇 𝜏0 [𝑅𝑒𝑑]
+         𝜂𝑞 = (𝑘 +𝑘 )[𝑇 ]+𝑘 [𝑇 ][𝑅𝑒𝑑]
+                                      = 1+𝑘  𝜏 [𝑅𝑒𝑑]
+                                                                 (eq.8.10.4)
+                  𝑃   𝑁    1  𝑇 1                   𝑇 0
+                 1.5×108 ×84×10−6 ×0.1
+         𝜂𝑞 =                              = 0.999 (𝑜𝑟 99.9%)
+                1+1.5×108 ×84×10−6 ×0.1
+         2 points for each correctly derived equations 8.10.1-8.10.4.
+         2 points for each correct 𝜂𝑞 value.
+
+
+  8.10   How do the emission lifetimes of S1 and T1 states change when [Red] increases?      2.0 pt
+         Tick the correct box.
+              a) increases
+              b) decreases
+              c) doesn't change
+         SOLUTION:
+         After quenching of the PS, the following equation is derived:
+          𝑑[𝑆 ]                                                1
+         − 𝑑𝑡1 = (𝑘𝐹 + 𝑘𝐼𝐶 + 𝑘𝑆 × [𝑅𝑒𝑑]) × [𝑆1 ] ⇒ 𝜏 = 𝑘 +𝑘 +𝑘
+                                                        𝐹   𝐼𝐶   𝑆 ×[𝑅𝑒𝑑]
+         As the concentration of [Red] increases, 𝜏 decreases accordingly.
+
+                                  a                       b                    c
+                                                          ×
+
+         2 points for the only correct ticking

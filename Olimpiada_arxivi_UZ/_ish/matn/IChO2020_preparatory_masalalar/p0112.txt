@@ -1,0 +1,53 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY                   Preparatory problems: PRACTICAL
+
+
+                                          [𝐼2 ] = [𝐼2(0) ] − [𝐼2 . 𝑝𝑦𝑟]
+
+K expression can be rearranged as follows:
+
+                                               [𝐼2 . 𝑝𝑦𝑟]
+                                                          = 𝐾[𝐼2 ]
+                                                 [𝑝𝑦𝑟]
+
+                                     [𝐼2 . 𝑝𝑦𝑟]
+                                                = 𝐾([𝐼2(0) ] − [𝐼2 . 𝑝𝑦𝑟])
+                                       [𝑝𝑦𝑟]
+
+                                              [𝐼2 .𝑝𝑦𝑟]
+Based on the last equation, a graph of                    vs. [𝐼2 . 𝑝𝑦𝑟] has a slope of –K.
+                                               [𝑝𝑦𝑟]
+
+
+If we know[𝐼2 . 𝑝𝑦𝑟], we can find [𝑝𝑦𝑟] with the mass balance
+
+                                  𝑝𝑦𝑟0 = [𝑡𝑜𝑡𝑎𝑙 𝑝𝑦𝑟] = [𝐼2 . 𝑝𝑦𝑟] + [𝑝𝑦𝑟]
+
+To measure[𝐼2 . 𝑝𝑦𝑟], we use absorbance values. Suppose that 𝐼2 and 𝐼2 . 𝑝𝑦𝑟 each has some
+absorbance at wavelength λ, but 𝑝𝑦𝑟 has no absorbance at this wavelength. Let us assume that
+we measure absorbance values at a path length of 1 cm so that we can omit it when writing
+Beer’s law. The absorbance at every wavelengths is the sum of absorbances of 𝐼2 and 𝐼2 . 𝑝𝑦𝑟
+
+                                        𝐴 = 𝜀𝐼2 .𝑝𝑦𝑟 [𝐼2 . 𝑝𝑦𝑟] + 𝜀𝐼2 [𝐼2 ]
+
+Substituting [𝐼2 ] = [𝐼2(0) ] − [𝐼2 . 𝑝𝑦𝑟], we can write
+
+                              𝐴 = 𝜀𝐼2 .𝑝𝑦𝑟 [𝐼2 . 𝑝𝑦𝑟] + 𝜀𝐼2 [𝐼2(0) ] − 𝜀𝐼2 [𝐼2 . 𝑝𝑦𝑟]
+
+In the last equation 𝜀𝐼2 [𝐼2(0) ] is A0, the initial absorbance before any pyr is added. Therefore,
+
+                                                                                        ∆𝐴
+                         𝐴 = [𝐼2 . 𝑝𝑦𝑟](𝜀𝐼2 .𝑝𝑦𝑟 − 𝜀𝐼2 ) + 𝐴0 and [𝐼2 . 𝑝𝑦𝑟] = ∆𝜀
+
+where ∆𝜀 = 𝜀𝐼2 .𝑝𝑦𝑟 − 𝜀𝐼2 and ∆𝐴 = 𝐴 − 𝐴0 is the observed absorbance after each addition of
+pyr minus the initial absorbance.
+
+                                                   ∆𝐴
+Substituting         [𝐼2 . 𝑝𝑦𝑟]    from      𝐴 = ∆𝜀 (𝜀𝐼2 .𝑝𝑦𝑟 − 𝜀𝐼2 ) + 𝐴0         and       writing   it    in
+[𝐼2 .𝑝𝑦𝑟]
+            = 𝐾([𝐼2(0) ] − [𝐼2 . 𝑝𝑦𝑟]) gives the following equation:
+ [𝑝𝑦𝑟]
+
+
+
+
+                                                                                                            110

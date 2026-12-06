@@ -1,0 +1,50 @@
+Country:                                        Language:
+
+Problem 7: Kinetic Behavior of Ozone
+
+                                                          Total Scores: 28oints
+                                                                    7-1    7-2    7-3     7-4     7-5
+
+                                                          Points     6      6      6       4       6
+
+
+
+Ozone (O3) is a form of oxygen.      It is a natural component of the stratosphere, where it shields the
+earth from life-destroying ultraviolet radiation.   On absorbing light in this region, ozone is converted
+to dioxygen molecules.
+
+
+For the overall reaction of ozone decomposition,
+
+            2O3 → 3O2.
+
+One of the proposed mechanisms is expressed as
+
+                      k1
+            O3                  O + O2                             (1)
+                       k -1
+
+                              k2
+           O3 + O                       2O 2                       (2)
+
+where k1, k-1, and k2 are the rate constants.
+
+
+
+
+7-1     According to the above mechanism what are the differential rate equations for the
+        formation (or consumption) of O3, O2, and O at time t, assuming step 2 is irreversible.
+
+
+
+7-2     Simplification in obtaining the rate law may be found by making appropriate
+        assumptions.       Assuming that the concentration of O atoms reaches equilibrium
+        rapidly, its concentration may be given by the equilibrium constant of the reaction (1).
+        The second step is rate determining.          Under this equilibrium approximation, deduce
+        the differential rate equation for the O3 depletion as a function of O2 and O3
+        concentrations.
+
+
+
+
+                                                     22

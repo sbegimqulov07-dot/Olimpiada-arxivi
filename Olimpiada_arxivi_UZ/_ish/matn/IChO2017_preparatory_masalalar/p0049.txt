@@ -1,0 +1,46 @@
+Task P2. Spectrophotometric Determination of Chromium and Manganese
+        According to Beer’s law, the net absorbance is an additive of each solute, provided there
+is no reaction between the two solutes.
+                   λ1
+                 A total  A λX1  A Yλ1
+                   λ2
+                 A total  A λX2  A Yλ 2
+
+       where Atotalλ1 and Atotal λ2 are the net measured absorbances at λ1 and λ2 respectively, and
+A X and A Y are the absorbances of the two solutes.
+
+
+Chemicals
+
+        0.5 mol dm-3 H2SO4
+        0.01 mol dm-3KMnO4
+        0.01 mol dm-3K2Cr2O7
+
+
+Instrument
+
+        Visible Spectrophotometer
+
+
+Glasswares
+
+        2.00 cm3 measuring pipet (2)
+        10.00 cm3 measuring pipet (2)
+        50.00 cm3 volumetric flask (13)
+        pipet bulb
+
+
+
+
+A) Determination of molar absorption coefficients of KMnO4 and K2Cr2O7
+    1. Prepare standard KMnO4 solutions of 0.5 x 10-4, 1.0 x 10-4, 2.0 x 10-4, 5.0 x 10-4 mol dm-3
+    in 0.5 mol dm-3 H2SO4 by appropriate dilution from standard 0.01mol dm-3 KMnO4 solution to
+    the final volume of 50.00 cm3 in volumetric flask.
+
+    2. Prepare standard K2Cr2O7 solutions of 2.0 x 10-4, 3.0 x 10-4, 4.0 x 10-4, 6.0 x 10-4 mol dm-3
+    in 0.5 mol dm-3 H2SO4 by appropriate dilution from standard 0.01 mol dm-3 K2Cr2O7 solution
+    to the final volume of 50.00 cm3 in volumetric flask.
+
+
+
+Preparatory problems: 49th IChO, Thailand, 2017                                                  49

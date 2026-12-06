@@ -1,0 +1,33 @@
+                                         d[M]
+                                     −        = 𝑘p ∑[AM𝑖− ][M]
+                                          d𝑡
+                                                   𝑖
+
+5. The active species concentration is constant and equal to C, so
+
+                                            ∑[AM𝑖− ] = 𝐶
+                                             𝑖
+                 d[M]
+     Therefore, − d𝑡 = 𝑘p [M]𝐶.
+
+                                𝑡
+                           −
+6. [M](𝑡) = [M](𝑡 = 0)e        𝑘p𝐶
+
+   The half-time is thus 𝑡½ = ln(2)/(𝑘p 𝐶)
+
+7.
+
+
+
+
+8. Correct answer: Yes, because of the preferential formation of one product over another (the
+   reaction selectively generates one constitutional isomer over the other). Radicals add to the
+   terminal carbon atom of styrene to form a benzyl-type radical.
+
+9.
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                 25

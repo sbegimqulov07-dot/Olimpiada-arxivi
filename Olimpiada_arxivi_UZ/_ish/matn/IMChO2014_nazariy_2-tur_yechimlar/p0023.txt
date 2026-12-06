@@ -1,0 +1,44 @@
+                                                   +
+                            NH3SO3 + NO–2 = SO2–
+                                              4 + H + N2 + H2 O
+
+4.   When added in excess, sodium aside reacts with iodideб and this leads to a negative
+bias (0.5 point for correct bias sign, 2 points for reaction, a total of 2.5 points):
+                                       2N3– + I2 = 3N2 + 2I–
+5.   а)    Fe(III) ions in alkaline medium form Fe(OH)3 (it should be noted that Mn(OH)2
+is not oxidized by Fe(III) because the solution is alkalized before the addition of manganese
+sulphate). Fe(III) in acidic medium oxidize iodide ions, which yields iodine (0.5 points):
+                                      Fe3+ + I– = Fe2+ + ½I2
+According to the conditions of this problem, this reaction is slow; therefore the amount of
+the yielded iodine may be lower than the equivalent amount. Because this reaction is slow
+(i.e. incomplete), the result was overestimated only by 1.3 mg/L, whilst the amount of
+oxygen equivalent to 30 mg/L of Fe(III) is 4.3 mg/L.
+     b)    Fe(II) compounds will react with oxygen at the first stage of Winkler test
+(fixation of oxygen) and act as “competitors” for manganese(II) (1 point):
+                            2Fe2+ + 4OH– + ½O2 + H2O = 2Fe(OH)3
+     Fe(III) will further react with iodide and “regenerate” iodine (Fe3+ + I– = Fe2+ + ½I2).
+According to the condition of the problem, this reaction is slow, thus incomplete, so the
+result will be underestimated (0.5 points).
+     с)    The sample contained 9 mg/L of О2, or 5.63∙10–4 М, which means that it could
+have reacted with 2.25∙10–3 М, or 125 mg/L, of Fe(II), i.e. all Fe(II) was transformed into
+Fe(III) at the first stage (oxygen fixation). This means that 6.71∙10–5 М (2.15 mg/L) of О2
+was consumed for oxidizing Fe(II) (1.5 points). This, in turn, means that the concentration
+of Fe(III) became 30 mg/L. According to the conditions of 5a, the results in this case would
+be positively biased by 1.3 mg/L (1.5 points), i.e. the final result was 9.0 – 2.2 + 1.3 =
+= 8.1 mg/L (0.5 points, 3.5 points in total).
+     d)    Fluoride ions (they are in excess) will bind Fe(III), but will not affect Fe(II):
+                                        Fe3+ + 6F– = FeF3–
+                                                        6
+
+Fe(II) in this problem is completely transformed into Fe(OH)3 (negative bias, see previous
+calculation): Fe2+ + OH– + ½O2 + H2O = Fe(OH)3¯, which also forms FeF3–
+                                                                     6 when acidified.
+
+To sum up, during the reaction with iodide only FeF 3–
+                                                    6 will be present in the solution
+
+(equivalent of 30 mg/L Fe(III)):
+                             Fe(OH)3 + 3H+ + 6F– = FeF3–
+                                                      6 + 3H2O
+
+                                                - 23 -

@@ -1,0 +1,42 @@
+53rd International Mendeleev Olympiad, 2019                                                    Saint Petersburg
+2nd theoretical tour                                                                                  Solutions
+Problem 3 (author Borschevsky A.Ya.)
+1.    By convention, the water (product of combustion) must be in a liquid state. Combustion
+equation (1 point):
+                                  C3H8(g) + 5O2(g) = 3CO2(g) + 4H2O(l).
+2.    According to the law of uniform distribution, each translational and rotational degree of
+freedom of a molecule contributes to the molar heat capacity CV,m contribution equal R/2.
+Molecules O2 и N2 have three translational and two rotational degrees of freedom, therefore
+CV,m(air) = 2.5 R = 20.8 J/mol∙K (1.5 points)
+3.    At constant pressure, the heat of the process coincides with the change in enthalpy. From the
+data of the table on the enthalpies of formation of participants in the combustion reaction we find:
+                ∆rH° = 4 ∙ (−285.8) + 3 ∙ (−393.5) − (−103.85) − 1 ∙ 0 = −2219.8 kJ/mol.
+The standard enthalpy of formation of oxygen as an element is zero. The molar mass of propane is
+roundly equal to 44 g/mol, hence the specific calorific value of propane qc = 2219.8/44 = 50.45 kJ/g
+(1 point)
+4.    Calculate the amount of heat Q required to heat the room. Heating occurs at constant pressure,
+therefore Q = ∆H = n0CP,m∆T, where n0 – the number of moles of air in the room before heating.
+According to the ideal gas state equation n0 = PV/RT0, where P и V – pressure in the room and
+volume of the room, respectively, T0 − initial temperature. Molar heat capacity of air CP,m = CV,m +
+R. In this way,
+
+                          PV                     PV      3.5 ⋅101325 ⋅ 50 ⋅ 30
+                     Q=       C P , m ∆ T = 3 .5    ∆T =                       = 2022.6 kJ .
+                          RT0                    T0              263
+From here we find that heating is required m(C3H8) = (2022.6/2219.8) ∙ 44 = 40.1 g of propane
+(2 points)
+5.    Propane saturated vapor pressure is the equilibrium constant for the “reaction”
+C3H8(l) = C3H8(g). Calculate the enthalpy and entropy of propane vaporization: ∆vH = (−103.9) −
+(−120.9) = 17.0 kJ/mol, ∆vS = 269.9 − 195.2 = 74.7 J/(mol⋅K). According to the well-known
+formula ∆rG° = −RT ln KP we have (2 points)
+                    1  ∆v H           1  17000           
+             ln Pнас =−     + ∆vS  =      −       + 74.7  = 1.21,  Pнас = 3.35 атм .
+                    R T            8.314  263            
+6.    In the equilibrium between saturated vapor and liquid, the number of molecules hitting the
+surface of the liquid, and "sticking" to it, is equal to the number of molecules that pass into the gas
+phase. Consequently, the number of molecules evaporating from the open surface (the conditions
+set in the problem are equivalent to evaporation from the open surface) and entering the burner can
+be calculated by the formula (1). Multiplying this expression by the evaporation area S = π(d/2)2,
+we get (3.5 points)
+
+                                                      -3-

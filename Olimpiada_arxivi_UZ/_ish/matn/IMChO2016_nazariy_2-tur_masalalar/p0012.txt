@@ -1,0 +1,36 @@
+50th International Mendeleev Olympiad, 2016                                                   Moscow
+2nd theoretical tour                                                                         Problems
+1.    Derive the equation for yield on product X using conversion of raw and selectivity on product
+X.
+      For the investigation of kinetic scheme one vary contact time of catalyst with raw. Since it is
+easier to change WHSV (weight hourly space velocity, or feed rate) without changes in catalyst
+weight, one does it by this way. After that one analyze distribution of products depending on feed
+rate and suppose kinetic scheme of reaction.
+2.    Derive the equation for contact time (τ, s) of catalyst with raw using catalyst weight (m, kg),
+its bulk density (ρ, kg/m3) and raw feed rate (V, L/min).
+      Investigation of catalytic conversion of A into B was carried out in continous flow reactor at
+200°C. The catalyst weight was 0.5 kg in all experiments and its bulk density was 1000 kg/m3. Feed
+rate was changed in the range of 1 – 30 L/min. It was discovered that by-products C, D and E are
+obtained beside B and unreacted A. For each feed rate yield of A – E products was calculated and
+given in the Table.
+3.    а) Calculate contact time of catalyst with raw for each feed rate value based on the data given
+in the Table; b) Reveal kinetic scheme of reaction using the dependence of yields on contact time.
+Consider all the transformations as irreversible first-order reactions.
+                                                            Y, %
+                       V, L/min
+                                              B       C            D       E
+                          30.0                 0       2            0       9
+                           5.0                 2      18            4      26
+                           2.5                 6      22            9      38
+                           1.5                17      15           12      46
+                           1.0                40       5            2      50
+4.    а) Calculate conversion of A for all feed rate values (fill the Table in the answer sheet);
+b) Which function describes the dependence of conversion of A on contact time if only irreversible
+A to B transformation occurs over the catalyst?
+5.    Calculate conversion of A at 210°С and feed rate 5 L/min under the same other conditions.
+Consider activation energy of A to B conversion as 50 kJ/mol.
+
+
+
+
+                                                   - 12 -

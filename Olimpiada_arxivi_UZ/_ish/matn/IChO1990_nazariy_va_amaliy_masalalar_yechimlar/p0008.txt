@@ -1,0 +1,76 @@
+                                                 ND
+                                        THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+2.4 2 Cu+ → Cu2+ + Cu
+                  [Cu2+ ]
+      K =
+                  [Cu+ ]2
+                                                                                                           6
+      0.52 – 0.16 = 0.059 log K (Nernst equation) ⇒ K = 1×10
+
+
+                                         +                 2+             -2          2+                   6   +
+2.5 At equilibrium: [Cu ] + 2 [Cu ] = 1×10 and [Cu ] = 1×10 [Cu ] so that the following
+      equation is obtained:
+              6          + 2             +                -2
+      2×10 [Cu ] + [Cu ] – 1×10                                 = 0
+      with the solution
+          +                         -5                    2+                   -3
+      [Cu ] = 7.07×10                    and [Cu ] = 4.96×10 .
+
+
+2.6 Other disproportionation reactions:
+      2 H2O2 → 2 H2O + O2
+                                                                                              3+
+                                                      (catalyzed by KMnO4, Fe                      etc.)
+      Cl2 + OH → HCl + ClO (basic conditions)
+                     –                                –
+
+
+
+
+                                                                                            1 ⋅ 10−15
+2.7 Cu2O + 2 H3O + 2 e → 2 Cu + 3 H2O
+                                +            –                                            +
+                                                                                    [Cu ] =
+                                                                                             [OH- ]
+
+      E1 = 0.52 +
+                               0.059
+                                 2
+                                                 (                    )
+                                     log [Cu+ ][H3O+ ]2 = 0.49 – 0.0885 pH
+
+      2 Cu + 3 H2O + 2 e → Cu2O + 2 H3O
+              2+                             –                                 +
+
+
+                               0.059       1× 10-4
+      E2 = 0.16 +                    log                = 0.07 + 0.0885 pH
+                                 2       [Cu+ ][H3O+ ]2
+      Cu2O is stable when E2 > E1 i.e. 0.42 < 0.177 pH, or pH > 2.4
+                                                                                          2+
+      Cu2O can be obtained by the reduction of Cu                                              in acid or basic media, e.g. by
+      Fehling's solution or reducing sugars.
+
+
+2.8 [Cu(NH3)2]+
+                                             +
+                                         Cu + 2 NH3
+                [Cu+ ] [NH3 ]2          -11
+      KD =                 +
+                                 = 1×10
+               [Cu(NH3 )2 ] 
+                              
+                                    +                                 0               +            +
+      Knowing E0(Cu /Cu) = 0.52 V, the E ([Cu(NH3)2] / Cu ) becomes:
+      Ef1 = 0.52 – 0.06 pKD = – 0.14 V
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                             437
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

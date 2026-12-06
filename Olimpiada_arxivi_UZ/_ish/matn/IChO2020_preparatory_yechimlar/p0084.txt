@@ -1,0 +1,46 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: THEORETICAL
+
+
+phosphine ligands in homogeneous catalysis. Their nucleophilicity is evidenced by their
+reactions with alkyl halides to give phosphonium salts. Phosphines are nucleophilic catalysts in
+organic synthesis, e.g., the Rauhut–Currier reaction and Baylis–Hillman reaction.
+
+Triphenylphosphine (PPh3) is a common organophosphorus compound and it is widely used in
+the synthesis of organic and organometallic compounds. When a toluene solution of compound
+1 and excess of PPh3 are heated to reflux, first compound 2 is formed and then compound 3.
+
+
+
+
+Spectral data of compounds 1–3 are given below (for 1H NMR and 13C NMR data [δ values
+(relative area)]:
+
+                     1                      2                               3
+  1             4.83          7.62–7.41 (m, 15H)              7.70–7.32 (m, 30H)
+      H NMR
+                singlet       4.19 (m, 4H)                    3.49 (s, 4H)
+                              231.0
+                224.3                                         237.1
+                              194.9
+                187.2                                         201.8
+  13                          189.9
+      C NMR     185.3                                         193.8
+                              188.9
+                184.0                                         127.7–134.0 (several peaks)
+                              129.0–134.7 (several peaks)
+                73.3                                          68.80
+                              72.2
+                              2038 cm–1
+                                                              1944 cm–1
+  IR                          1958 cm–1
+                                                              1860 cm–1
+                              1906 cm–1
+  MS (m/z)                    684.5                           919.7
+
+12.10. Identify the structures of 2 and 3.
+
+Hint: The 13C NMR signal of 1 at 224.3 ppm is similar to the chemical shift observed for carbene
+carbons; the peaks between 184 and 202 ppm correspond to carbonyls; and the peak at δ 73.3
+is typical for CH2CH2 bridges in dioxycarbene complexes.
+
+                                                                                             82

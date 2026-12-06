@@ -1,0 +1,50 @@
+                                                             Preparatory Problems, Theoretical
+
+e) Calculate the pH range where the solubility is 1.0×10 -3 mol·L-1 or lower.
+
+ In relatively low pH Pb2+ will be predominating. [Pb2+] = . ×            -3          · -1
+ Ksp   [Pb ] [OH ]           8. ×   -16
+
+
+
+ [OH-] √                                   [H O ]                    pH
+
+ [Pb(OH) ]    [       ]
+                                                           · -1, So, under acidic conditions its
+
+ concentation is negligible and Pb2+ is the predominating species.
+ In more basic pH, Pb(OH)3- will be predominating.
+
+ [Pb(OH) ]                      from Ka      [H O ]                            · -1
+
+ pH    12.00 and [OH-]
+
+ Using Ksp [Pb2+]                          · -1 and [Pb2+] << [Pb(    ) ]
+
+ The range of pH is 7.95-12.00
+
+
+Problem 11                Analyzing a mixture of calcium salts
+When a 5.000 g mixture of CaCO 3, Ca(HCO3)2, CaCl2 and Ca(ClO3)2 is heated at elevated
+temperature gaseous CO2, H2O, and O2 are evolved. The gases evolved exert a pressure of
+1.312 atm in an evacuated 1.000 L cylinder at 400.0 K. When the temperature inside the
+cylinder is decreased to 300.0 K, the pressure drops to 0.897 atm. The vapor pressure of
+water at this temperature is 27.0 torr. The gas in the cylinder is used to combust an unknown
+amount of acetylene C2H2. The enthalpy change during the combustion process is
+determined as -7.796 kJ with the use of a calorimeter.
+
+fH°(C2H2(g)) = 226.8 kJ.mol-1; fH°(CO2(g)) = -393.5 kJ.mol-1;
+
+fH°(H2O(g)) = -241.8 kJ.mol-1; vapH°298K(H2O(l)) = 44.0 kJ.mol-1
+
+a) Write balanced equations for the possible decomposition reactions generating gases.
+
+CaCO3(s) →        O(s) + CO2(g)
+Ca(HCO3)2(s) →        O(s) + 2 CO2(g) + H2O(g)
+CaCl2 → N     e ti n
+Ca(ClO3)2(s) →            2(s) + 3 O2(g)
+
+
+
+
+                                                      30

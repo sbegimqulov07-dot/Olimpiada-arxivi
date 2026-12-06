@@ -1,0 +1,64 @@
+                    +                         +              +                 -3
+        S = (Kd[M ] + [RM][H ] / Kc[M ]) × 10
+
+                    +                 +           +              +                  -3
+         = (Kd[M ] + Kd[M ][H ] / Kc[M ]) × 10
+
+                        +                 +                           -3
+           = (Kd[M ] + Kd[H ] / Kc ) × 10
+
+                        3                          +                  +
+           S Kc 10 = Kd Kc [M ] + Kd[H ]
+
+                                                  3                                       3
+           1 / Kd = [M+] / (S(10 )) + [H+] / (S Kc (10 ))                                                    (3-3-4)
+
+                                  2                                   2
+3-4-1    N1 = 16 (t1 / ω1) = 16 (10 / 1.0) = 1600
+
+                                                                      2
+         N2 = 16 (t2 / ω2)2 = 16 (14 / 1.5) = 1394
+
+
+         N = (N1 + N2) / 2 = (1600 + 1394) / 2 = 1497
+
+
+3-4-2    H = L / N = 30 / 1497 = 0.021 cm
+
+3-4-3    R = 2 (t2 - t1) / (ω1 +ω2) = 2 (14 – 10) / (1.0 +1.5) = 3.2
+
+3-4-4    α = (t2 - t0) / (t1 - t0) = (14 –1) / (10 - 1) = 1.44
+
+                +           2+                    2+         +
+3-5-1    Z-Na + Ca               = Z-Ca                + Na
+
+                +       +             +                +
+3-5-2    Z-Na + K = Z-K + Na
+
+
+
+
+Answer 4: Determination of Calcium Ion by Precipitation Followed by Redox
+          Titration
+
+                                          ∆
+4-1 (NH2)2CO + H2O ⎯
+                   ⎯→                                      CO2 + 2NH3
+
+                                                                           -             +                  2+
+4-2     titration reaction 5 H2C2O4 + 2 MnO4 + 6 H                                            ↔ 10 CO2 + 2 Mn + 8 H2O
+
+           2+                    -3
+                                                                           5
+        [Ca ] = 2.5 x 10 M x 0.02741 L x                                   2        / 0.025 L
+
+
+
+        = 6.85 x 10-3 M
+
+                                          2+                     2-                      -
+4-3     Mass-balance:             [Ca ] = [C2O4 ] + [HC2O4 ] + [H2C2O4]
+
+
+
+                                                                                         66

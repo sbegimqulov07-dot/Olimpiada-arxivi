@@ -1,0 +1,52 @@
+Practical
+                                                                                                Q3-1
+                                                                                                 English (Official)
+
+Beauty in simplicity
+
+
+                                                        11% of total
+                                Question               3.1             3.2        3.3   Total
+                                Points                 30              14         15    59
+                                Score
+
+
+
+
+Introduction
+
+You are provided with 6 solutions S1–S6 (ca. 10 mL of each) of unknown composition. Solution Sx is
+labeled “[student code] + Sx”, with x going from 1 to 6. Your task is to identify all cations and anions
+dissolved in these solutions.
+
+
+Hints:
+
+
+   • There are 7 cations and 7 anions which have been introduced in aqueous solutions S1–S6 from the
+     list:
+
+                      +    2+    2+                +         2+         +
+         – Cations: Ag , Ba , Ca , Fe , K , Mn , Na ;
+                                          3+
+
+
+
+                            −   −     −        −        3−        2−         2−
+         – Anions: CH3 COO , Cl , I , NO3 , PO4 , S , SO4 ;
+
+
+   • 2 or 3 ions in total were introduced into each solution;
+
+
+   • Each of the ions was introduced only into one solution;
+
+         +      +
+   • Na and K are present together in the same solution;
+
+
+   • In some cases, it might take up to 15 minutes before a visible change occurs; fill in the table in
+     question 3.1 with your final observations;
+
+
+   • Some solutions can get colored or attain some precipitate due to oxidation under air.

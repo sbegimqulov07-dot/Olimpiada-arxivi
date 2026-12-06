@@ -1,0 +1,52 @@
+                                                                       Preparatory Problems
+
+
+
+Theoretical problems
+
+Problem 1                Dating moon rock
+
+                    38Sr + -1β
+          87      87      0
+a)          37Rb→
+
+          87
+b)             Srnow = 87Srt=0 + 87Rbt=0 – 87Rbnow
+          87
+            Rbnow = 87Rbt=0 exp(-λt)
+
+          (87Rbt=0 /87Rbnow ) = exp(λt)
+          87
+            Srnow = 87Srt=0 + 87Rbnow (exp(λt) – 1)
+
+          (87Srnow /86Sr ) = (87Srt=0 /86Sr ) + (87Rbnow /86Sr ) (exp(λt) – 1)
+
+                   y      =        c             +       x(m)
+
+          (87Srt=0 /86Sr ) same for A and B using assumption given in question
+
+          m = (0.709 – 0.699)/(0.180 – 0.004) = 0.0568 = (exp(λt) – 1)
+
+          λt = ln(2)t/t1/2
+
+          t1/2 = 4.8 x 1010 years
+
+          t = (4.8 x 1010)ln(1.0568)/ln(2) = 3.8 x 109 years
+
+
+Problem 2                Snorkelling
+          m = 0.79 × M N 2 + 0.21× M O2 = 0.79 × 28.02 g mol −1 + 0.21× 32.00 g mol −1 =
+     a)
+          = 28.86 g mol −1 = 4.79 × 10 − 26 kg
+
+                    p                           101300 N m −2
+     b) Z =             ×t =                                             × 5 s = 1.47 × 10 28
+                  2πmkT                    − 26               − 23 −1
+                             2π × 4.79 × 10 kg × 1.3806 × 10 J K × 287 K
+
+     c) m = ρV = ρAd
+
+
+
+
+                                                     1

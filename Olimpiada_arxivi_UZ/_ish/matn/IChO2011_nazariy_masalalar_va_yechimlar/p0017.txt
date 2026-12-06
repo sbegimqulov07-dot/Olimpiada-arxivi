@@ -1,0 +1,49 @@
+Name:                                                                  Code:
+b.   For how many minutes will this system supply hydrogen gas at this rate?
+
+  1 00 × 10 L × 1 0 mol · L   = 0 10 mol a H
+ (0.10 mol a H )×4 mol H2·(mol a H )-1 = 0.40 mol H2 to be released
+                           = 98 min                                                 (3 pt)
+     ×             ·
+
+
+
+
+c.   The Arrhenius activation energy for this catalytic hydrolysis of sodium borohydride is Ea = 42.0
+     kJ·mol-1. Calculate the temperature required to achieve the same rate of hydrogen evolution
+     by using half the amount of ruthenium catalyst used at 25.0 C.
+
+ Rate = k[Ru] = (A               [Ru]
+
+              =
+                                        ×       ·
+         (        )=      ( ),              ·   ·
+                                                    (        )=        2 ,
+
+
+ T = 311 K or T = 38 C                                                             (6 pt)
+
+
+
+
+d.   A fuel cell is made up of three segments
+     sandwiched together: the anode, the
+     electrolyte, and the cathode. Hydrogen is
+     used as fuel and oxygen as oxidant. Two
+     chemical reactions occur at the interfaces of
+     the three different segments.
+
+     O2(g) + 2H2O(l) + 4e-  4OH-(aq)
+
+     H2(g) + 2OH-(aq) 2H2O(l) + 2e-
+     The net result of the two reactions is
+
+     2 H2(g) + O2(g)  2 H2O(l)
+     The hydrogen for the fuel cell is supplied from the hydrolysis of sodium borohydride.
+     Calculate the standard potential for the cathode half reaction if the standard reduction potential
+     for the anode half reaction is 0.83 V and fG (H2O(l)) is -237 kJ·mol-1.
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                            14

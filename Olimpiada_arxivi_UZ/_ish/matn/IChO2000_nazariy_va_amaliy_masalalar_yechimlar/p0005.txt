@@ -1,0 +1,40 @@
+Name                                       Student Code
+
+
+32nd IChO • Problem 2                                                                        10 points
+
+Bridge between Denmark and Sweden
+
+
+
+
+On July 1, 2000, the combined tunnel and bridge connecting Denmark and Sweden was officially opened.
+It consists of a tunnel from Copenhagen to an artificial island, and a bridge from the island to Malmö in
+Sweden. The major construction materials employed are concrete and steel. This problem deals with
+chemical reactions relating to production and degradation of such materials .
+
+Concrete is produced from a mixture of cement, water, sand and small stones. Cement consists
+primarily of calcium silicates and calcium aluminates formed by heating and grinding of clay and
+limestone. In the later steps of cement production a small amount of gypsum, CaSO4∙2H2O, is
+added to improve subsequent hardening of the concrete. The use of elevated temperatures during
+the final production may lead to formation of unwanted hemihydrate, CaSO4∙½H2O. Consider the
+following reaction:
+
+         CaSO4∙2H2O(s)          CaSO4∙½H2O(s) + 1½H2O(g)
+
+The following thermodynamic data apply at 25 C, standard pressure: 1.00 bar:
+Compound                   H /(kJ mol–1) (Hf )              S /(J K–1 mol–1)
+
+CaSO4∙2H2O(s)              –2021.0                           194.0
+
+CaSO4∙½H2O(s)              –1575.0                           130.5
+
+H2O(g)                       –241.8                          188.6
+
+
+Gas constant: R = 8.314 J mol–1 K–1 = 0.08314 L bar mol–1 K–1
+              0 C = 273.15 K.
+
+
+
+17/09/09-13:21                                                                                    5 of 56

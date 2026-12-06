@@ -1,0 +1,54 @@
+   When irradiated, diazonaphthaquinone undergoes photochemical
+   decomposition followed by rearrangement eventually producing a
+   carboxylic acid.
+
+                O                                                                                 CO2H
+                    N2
+                             h      carbene                   rearranged
+                                               + N2
+                                  intermediate                intermediate
+                                                                             + H2O
+  O    S    O                                                                        O   S    O
+       OR                                                                                OR
+
+Diazonahpthaquinone
+     derivative
+
+
+
+
+9-2-1. Draw three Lewis structures of diazoacetaldehyde (see below), the
+   simplest compound having the same active functional group of
+   diazonaphthaquinone. Indicate formal charges.
+                                                   O
+
+                                                H-C-CHN2
+
+
+                                          diazoacetaldehyde
+
+
+9-2-2. Draw a Lewis structure of the rearranged intermediate, A (see below),
+     generated from diazoacetaldehyde after losing N2. A satisfies Lewis’
+     octet rule and reacts with water to form acetic acid, CH3CO2H.
+
+
+       O
+                                       carbene
+                                                              A                 CH3COOH
+   H        CHN2         _          intermediate                      H2O
+                             N2
+
+
+
+
+9-3. Advanced photoresists were invented in 1982 based on chemical
+   amplification. The most popular chemical amplification for positive-tone
+   involves the acid catalyzed deprotection of poly(p-hydroxystyrene) resin
+   protected by various acid-sensitive protecting groups such as t-
+   butyloxycarbonyl (t-BOC).
+
+
+
+
+                                                                                                  15

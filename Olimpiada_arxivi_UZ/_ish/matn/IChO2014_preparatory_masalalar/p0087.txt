@@ -1,0 +1,36 @@
+       46th International Chemistry Olympiad                  Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+Step 1. Determine the empirical formula of the complex by Job’s-method
+1. Prepare in 100 mL beakers (should be dry and clean) a series of nine mixtures
+of the 0.0025 M iron(III) and the 0.0025 M salicylic acid solutions, plus 10.0 mL
+0.0025 M:
+
+
+ Mixture                  1     2       3       4       5        6       7       8       9
+ VmL Iron(III)         1.00    2.00    3.00    4.00    5.00     6.00    7.00    8.00    9.00
+ VmL salicylic acid    9.00    8.00    7.00    6.00    5.00     4.00     3.0    2.00     1.0
+ VmL 0.0025 M
+                      10.00   10.00    10.00   10.00   10.00    10.00   10.00   10.00   10.00
+ HCl
+(Note: Use burette to take volumes of the solution)
+
+
+2. Measure the absorbance of each mixture.
+3. Plot absorbance versus volume of Fe3+. Absorbance should be highest for the
+stoichiometric mixture.
+Step 2. Determine the molar extinction coefficient ε of the complex
+1. Pipette out 1.00, 2.00, 3.00, 4.00, 5.00, 6.00 mL of 0.0025 M iron(III) solution
+into 5 beakers (100 mL). To each beaker add 10.00 mL of saturated salicylic acid
+solution and enough 0.0025 M HCl solution to bring the total volume to 20.00 mL.
+2. Measure the absorbance of each solution.
+3. Plot absorbance versus [Fe3+] (Because the salicylic acid is in excess, it is
+assumed that the concentration of iron equals the concentration of the complex).
+4. Calculate ε from the linear plot.
+
+
+
+
+Step 3. Determine the stability constant Kf
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                              87

@@ -1,0 +1,47 @@
+                                                                       Preparatory Problems, Theoretical
+
+
+ Three factors should be considered;
+         i.       i in         → ∆S>
+         ii. reaction
+               ∆ng e e ses → ∆S <
+                   0.5 mol A + 0.25 mol B2 ie s .                B     Thus, ∆n g= - 0.25
+                      bs ute ent             B sh u      be   e te th n        → ∆S>
+                   The change in entropy may be positive or negative but must be not very significant.
+         iii. As the reaction is exothermic, the heat absorbed should be absorbed by container and the
+                ses esent n thus te e tu e in e ses → ∆S>
+          t       n be         n u e th t ∆Soverall>0
+
+
+c)       Assuming that all the gases present are ideal, calculate the final pressure at the end of
+         the reaction. The total heat capacity of two containers is 547.0 J/°C.
+
+ q = ∆ , ∆H = ∆ + ∆ng T, ∆ng = 1-1-1/2 = -1/2
+ for production of 1.0 mol AB:
+
+ ∆ = ∆H - ∆ngRT = - .                   ×   4 – (-   )  8.314  298 = -9.78×    4J =   -97.8 kJ
+
+ A(g) + ½ B2 ( ) → B ( )
+
+ 0.50 0.50                        -
+     -        0.25               0.5
+ q= 0.50 (-97.8) = - 48.9 kJ
+ Heat absorbed by the container and the gases present is qab = 4.8 ×                       4 J
+
+
+ nCv(He)(T-298) + nCv(Ar)(T-298) + nCv(AB)(T-298) + nCv(B2) (T-298) +Ccont(T-                      8) = .8 ×   4   J
+ For monatomic ideal gases Cv =3/2 R
+ For diatomic ideal gases Cv = 5/2 R
+
+     (1.0   8.314 + 2.0   8.314 + 0.5   8.314 + 0.25   8.314 + 547)  (T-298)
+
+ = .8 ×                4   J
+ T = 380 K
+          n        T
+ P= t t
+
+ ntotal = nHe + nAr + nAB + nB2 = 1.00 + 2.00 + 0.50 + 0.25 = 3.75 mol
+ P = (3.75  0.082  380) /97.74 = 1.19 atm
+
+
+                                                                40

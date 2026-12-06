@@ -1,0 +1,62 @@
+                            THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                          Torun 1978, Poland
+
+
+      p'    n                       p − p'
+         =                ⇒ α =
+      p n(1 + α )                     p'
+
+
+                276.111 − 269.930
+      α 800 =                     = 0.023
+                     269.930
+
+
+                500.748 − 337.412
+      α1000 =                     = 0.484
+                     337.412
+
+
+     The reaction takes place in gaseous phase and thus, the equilibrium constant Kp is
+     calculated according to the relation:
+             pC2H 4 pH 2
+      Kp =
+                 pC2H 6
+
+      pC2H4 = pH2 = p' α                      pC2H6 = p' (1 − α)
+
+             α2 p'
+      Kp =
+             1− α
+
+                                                  0.0232 × 269.930
+     T = 800 K                               Kp =                  = 0.146 kPa
+                                                       0.977
+
+
+                                                    0.4842 × 337.412
+     T = 1000 K                              Kp =                    = 153.18 kPa
+                                                         0.516
+5.   According to van't Hoff's equation:
+                        K1
+             2.303 log     R
+                        K2
+      ∆H =
+                    1   1
+                      −
+                   T2 T1
+     After substituting the known values:
+      ∆H = 231.36 kJ mol
+                               -1
+
+
+6.   The reaction is endothermic and the number of particles has increased in the course
+     of the reaction. Thus, the equilibrium is shifted according to Le Chatelier-Bronw's
+     principle in the sense of forward reaction when the temperature rises and on the
+     contrary, the equilibrium is shifted in the sense of reverse reaction when the pressure
+     is elevated.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             155
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

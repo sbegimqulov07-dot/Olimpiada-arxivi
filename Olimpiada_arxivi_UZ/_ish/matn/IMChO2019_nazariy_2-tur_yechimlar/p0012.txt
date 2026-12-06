@@ -1,0 +1,41 @@
+53rd International Mendeleev Olympiad, 2019                                                 Saint Petersburg
+2nd theoretical tour                                                                               Solutions
+
+
+                    SECTION III. INORGANIC CHEMISTRY
+Problem 1 (authors Rozantsev G.M., Shvartsman V.E.)
+1.    Based on stoichiometry YNX3, wХ/AХ : 42.42/14 = 3.                   The value   wХ = 9.10 AХ      is
+substituted in the equation wХ/AХ : (57.58 - wХ)/AY = 3,            obtaining AY = 19 – 3 AХ      and AХ
+should be 19/3≤6.33. Helium does not match, then AХ = 1, and                      AY = 19-3 = 16 (g/mol)
+(0.5 points). Hence, Х – Н, Y – O, YNX3 – NH2OH (hydroxylamine) (3 points). Total equation:
+HNO2 + 2HSO3– + H2O = NH2OH+ 2HSO4– (0.5 points, 4 points in total)
+
+2.    NH2OH + H2O ⇆ NH3OH+ + OH–                   KB= [NH3OH+][OH–]/[NH2OH].
+С=[NH3OH+]+[ NH2OH]=[NH3OH+]+[NH3OH+][OH–]/KB=[NH3OH+](KB+[OH–])/KB
+α=[NH3OH+]/C=KB/(KB+[OH–]) α=6.6·10–9/(6.6·10–9+1·10–11)=0.9985 (99.85%) (3 points)
+3.    νNO2–=0.08500/85=0.001;          νSO2(1)=0.0224/22.4=0.001;        νOH–=0.1·0.01=0.001(mol). In the
+solution there are SO2+OH–=HSO3– and NO2–. Then one added νSO2(2) = 0.0224/22.4=0.001(mol):
+Reaction NO2–+HSO3–+SO2=[HON(SO3)2]2– or NO2–+HSO3–+SO2=[ON(SO3)2]3–+H+ (1 point)
+νNO2–=νА and МА= mA/νA=0.1292/(0.48·0.001)=269 (g/mol) (0.5 points).               This corresponds to the
+salt А – К2[HON(SO3)2]            (0.5 points).
+At the hydrolysis [HON(SO3)2]2–+Н2О=[HONН(SO3)]–+HSO4–.
+The salt В – К[HONН(SO3)]           (0.5 points, 2.5 points in total).
+4.    НNO2+2HSO3– = [HON(SO3)2]2–                      [HON(SO3)2]2–+Н2О = [HONН(SO3)]– +HSO4–.
+[HONН(SO3)]– +H++H2O=NH3OH++HSO4–. NH3OH++NaOBu = NH2OH+Na++BuOH.
+(0.25 points for each reaction, 1 point in total).
+5.    νN:νS:νH=2.80/14:12.79/32:1.20/1=1:2:6. Because of the bond lengths are the same as in the
+[HON(SO3)2]2–, but there is no Н, then anion in Е is [ON(SO3)2]3–, and the salt Е – Rb3[ON(SO3)2]
+3Н2О (1 point). Using the principle of electroneutrality for I
+wN(–1)/MN+ (1) wH/MH + (1) wRb / MRb +wS(6)/MS + (–2) wS /=0, we obtain the equation:
+3.25(–1)/14+0/81(1)/1+49.57(1)/85.5+wS(6)/32+ (–2) wO / MO =0, of which the content of sulfur
+and oxygen is equal to: wS=14.79% and             wО=31.66% (0.5 points). Then
+νN:νS:νО:νRb:νH=3.25/14:14.84/32:31.66/16:49.51/85.5:0.81/1=2:4:17:5:7. Since I has twice as many
+N – S bonds then E, and there is a three-center O – H – O bond (0.241 nm), then in the salt I the
+anion is [(SO3)2NOHON(SO3)2]5–, and salt I – K5{[ON(SO3)2]2H}·3H2O (1 point). It was shown in
+the section 3 that in the solution anions [HON(SO3)2]2– and [ON(SO3)2]3– are possible, which can
+form a dimer with each other due to the hydrogen bond (2.5 points in total).
+6.    Using the data from the table, the structures of anions of salts can be represented as (0.5
+points for each structure, 2 points in total):
+
+
+                                                     - 12 -

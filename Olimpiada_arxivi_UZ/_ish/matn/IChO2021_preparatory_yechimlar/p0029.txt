@@ -1,0 +1,76 @@
+                  4                                                                    3.0
+                  2                                                                    3.5
+                  0                                                                    4.0
+
+
+
+
+                                                                             log c M
+     log c M
+
+
+
+                  2
+                                                                                       4.5
+                  4
+                                                                  CO2                  5.0
+                  6
+                                                                  H2 CO3               5.5
+                  8
+                                                                  HCO3
+                10                                                                     6.0
+                      0 2 4 6 8 10 12 14                                                 4.0 4.5 5.0 5.5 6.0 6.5 7.0
+                                                                  CO3 2
+                             pH                                                                      pH
+                                               Total
+      (The total concentration significantly increases on the higher pH side, whereas the change is
+     small on the lower pH side.)
+
+                                           9:;     qJ8, AqJ       AqJ<8= 'dcg,) [m>%. ]
+3.   Using the relationship pH =                 (
+                                                                 obtained in Q1,
+                  p𝐾f$ + p𝐾nop + p𝐾gfb − log$! [2𝑥W;( ] p𝐾f$ + p𝐾nop + p𝐾gfb − log$! [𝑥W;( ]
+         ΔpH =                                             −
+                                    2                                          2
+                                         log$! [𝑥W;( ] − log$! [2𝑥W;( ]
+                                      =
+                                                        2
+                                               −log$! 2
+                                            =            = −0.15
+                                                   2
+     (This is the behavior of a weak acid.)
+                                        pH = 5.60 − 0.15 = 5.45
+
+4.    [H A ] + 𝐶W': = [OH ' ] + [HCO* ' ] + 2[CO* (' ]
+     žCO* (' Ÿ is negligible as in Q1. Moreover, because the pH is ~8, [H A ] and [OH ' ] are negligible.
+     Therefore,
+         𝐶W': = [HCO* ' ]
+                      J8, J9:; J<8= m>%.
+                  =         [07 ]
+                                    J8, J9:; J<8= m>%.
+               pH = − log$! ¢                r>0$
+                                                         £
+                                        J8, J9:; J<8= ((m>%. )               J8, J9:; J<8= m>%.
+               ΔpH = − log$! ¢                  r>0$
+                                                                 £ + log$! ¢           r>0$
+                                                                                                  £
+         = − log$! 2 = −0.30
+      (This behavior is based on the Henderson–Hasselbalch equation, and the pH change is double
+     that in the pure water case in Q3.)
+
+5.      2[Mg (A ] + [H A ] + 𝐶W': = [OH ' ] + [HCO* ' ] + 2žCO* (' Ÿ
+     Similar to Q4, žCO* (' Ÿ, [H A ], and [OH ' ] are negligible.
+        2[Mg (A ] + 𝐶W': = [HCO* ' ]
+                   $                          '
+        2𝐶sg          .0 + 𝐶W': = [HCO* ]
+                      $AJB tW;/     u
+               2𝐶sg (1 − 𝐾v žCO* (' Ÿ) + 𝐶W': = [HCO* ' ]
+               2𝐶sg + 𝐶W': = [HCO* ' ] + 2𝐶sg 𝐾v žCO* (' Ÿ
+                                        J8, J9:; J<8= m>%.                J8, J9:; J<8= m>%. J8.
+               2𝐶sg + 𝐶W': =                  [07 ]
+                                                             + 2𝐶sg 𝐾v             [07 ]      [07 ]
+
+
+
+
+                                                                        27

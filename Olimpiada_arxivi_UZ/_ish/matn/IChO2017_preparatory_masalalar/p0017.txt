@@ -1,0 +1,30 @@
+Task 9. Avogadro’s Number
+        An internationally accepted procedure is as follows.
+
+        We start with a “perfect” sphere of pure 28Si isotope. The weight of this sphere is W g. The
+volume V of the sphere is found from the accurate measurement of the diameter of the sphere. The
+unit cell of a crystal of silicon is a “diamond cubic lattice”, i.e. a face-centered unit cell but with
+4 Si atoms inside the cube. The length of the unit cell can be determined precisely from X-ray
+crystallographic measurements of a single crystal of 28Si isotope.
+        The experimental data are as follow:
+        Weight of sphere, W: 1000.064 543(15) g
+        Volume of sphere: 431.049 110(10) cm3
+        Length of unit cell, α: 543.099 619(20) pm
+        Atomic weight of 28Si, A: 27.976 970 029(23) g mol-1
+        Number of Si atoms in unit cell, n:
+
+
+      9.1) Write down the equation for calculating Avogadro’s number NA in terms of the
+parameters.
+
+
+        9.2) How many silicon atoms are in the unit cell?
+
+
+        9.3) Calculate Avogadro’s number using the above data. Give answer to 7 significant
+figures.
+
+
+
+
+Preparatory problems: 49th IChO, Thailand, 2017                                                     17

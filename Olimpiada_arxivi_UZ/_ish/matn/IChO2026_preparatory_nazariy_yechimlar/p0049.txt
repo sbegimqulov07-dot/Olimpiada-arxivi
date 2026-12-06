@@ -1,0 +1,50 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 13. Interested in micelles?
+   1.
+
+                                       1 2
+ For cone-shaped molecules:       𝑉C 3 𝜋𝑟 𝐿C 1
+                                     =      = 𝑎0
+                                  𝐿C    𝐿C   3
+
+
+                                This will form a spherical
+                                         micelle.
+
+
+
+For rectangular wedge-shaped
+         surfactants:                   1
+                                   𝑉C 2 𝑎0 𝐿C 1
+                                      =      = 𝑎0
+                                   𝐿C     𝐿C  2
+
+
+                               This will form a cylindrical
+                                         micelle.
+
+
+
+
+    For cylinder-shaped
+        molecules:                  𝑉C 𝜋𝑟 2 𝐿C
+                                       =       = 𝑎0
+                                    𝐿C   𝐿C
+
+
+                                 This will form a bilayer
+                                       structure.
+
+
+
+
+   2. We can find the ratio of atoms in A1 – 26.73/31:12.09/14:61.18/35.45 = 1:1:2. So, the
+      empirical formula of A1 is PNCl2. The structure N≡PCl2 does not have a threefold
+      symmetry axis, but the cyclic trimer of it demonstrates possesses such a symmetry axis.
+      So, A1 is P3N3Cl6.
+
+
+
+                                             49

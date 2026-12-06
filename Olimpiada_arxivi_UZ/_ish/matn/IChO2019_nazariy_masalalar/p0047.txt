@@ -1,0 +1,34 @@
+                                                                                           Candidate: AAA-1
+
+
+Problem T7: Ring motion in a [2]catenane
+
+    Problem     Question      1     2     3     4     5     6     7      8        9   10     11   Total
+      T7          Points      4    12     2     2     2     5     5      8        4   5      5     54
+      6%          Score
+
+In 2016, the Nobel Prize in Chemistry was awarded to J.-P. Sauvage, Sir J. F. Stoddart and
+B. L. Feringa "for the design and synthesis of molecular machines". An example of these is
+[2]catenane, a molecule consisting of two interlocked rings. In this system, one macrocycle contains a
+single phenanthroline (bidentate) ligand and the second contains two ligands: a phenanthroline and a
+terpyridine (tridentate) ligand. A copper ion is coordinated by one ligand from each macrocycle.
+Depending on the oxidation state of the copper (+I or +II), two configurations are obtained (Fig. 1).
+
+
+
+
+                           Fig. 1 – Multi-stability of a ring in a [2]catenane.
+
+The synthesis of the macrocycle is the following:
+
+
+
+
+1. Draw the structure of B.
+
+B
+
+
+
+
+51st IChO – Theoretical Exam                                                                              47

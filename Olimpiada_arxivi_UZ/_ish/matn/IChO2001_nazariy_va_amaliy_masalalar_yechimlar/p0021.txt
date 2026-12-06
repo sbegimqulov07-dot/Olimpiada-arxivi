@@ -1,0 +1,47 @@
+33rd IChO  Problem 5                                        Student code:
+The most reactive halogen, fluorine, reacts with other halogens, Cl 2, Br2, and I2 under
+controlled conditions giving a tetraatomic, hexaatomic and an octaatomic
+molecule, respectively.
+
+5.4    Write the formulae and 3 dimensional structures of these interhalogen
+       molecules on the basis of VSEPR theory. Show the disposition of the lone
+       pairs on the central atom, where appropriate.
+
+            Formula                                 Structure
+
+
+                                                                  F                          (1)
+                   ClF3   (0.5)
+                                                     :
+                                                     :       Cl           F
+
+
+                                                              FF
+
+                   BrF5 (0.5)                    F                    F
+                                                             Br               F            (0.5)
+                                                     F
+                                                             ..
+
+                                                                  F
+
+                                                         F
+                                                                              F
+                    IF7 (0.5)                    F                I                       (0.5)
+                                                                                  F
+                                                         F
+                                                                  F
+                                                                              3.5 marks
+
+A mixture of iodine vapour and chlorine gas when fed into a mass spectrometer gave
+two sets (A and B) of mass spectral peaks corresponding to molecular ions of two
+chemical species at m/z :
+
+       A:     (162,164)
+
+       B:     (464, 466, 468, 470, 472, 474, 476)
+
+
+
+
+Official version                                                                      Page 21 of 58

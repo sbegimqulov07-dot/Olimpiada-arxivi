@@ -1,0 +1,60 @@
+33rd IChO  Problem 4                                             Student code:
+
+
+              x  e0.693 t / t1/ 2  1
+
+
+
+
+                                                                                    2 marks
+
+4.3    Thorium–232 is a fertile material for nuclear energy. In thermal neutron
+       irradiation, it absorbs a neutron and the resulting isotope forms 233U by
+       successive – decays. Write the nuclear reactions for the formation of 233U
+       from 232Th.
+
+                          (n,)                          
+             232                  233               233         233
+                 Th                  Th               Pa          U
+
+                                                                                      1 mark
+
+In nuclear fission of 233U a complex mixture of radioactive fission products is formed.
+The fission product 101Mo initially undergoes radioactive decay as shown below:
+
+        101                                101                  101
+        42
+           Mo                     43 Tc                   Ru
+                  t1/2 = 14.6 min       t1/2 = 14.3 min 44 101
+4.4    A freshly prepared radiochemically pure sample of Mo contains 5000 atoms
+       of 101Mo initially. How many atoms of
+                    101
+       i)              Mo
+                    101
+       ii)             Tc
+                    101
+       iii)            Ru
+
+       will be present in the sample after 14.6 min?
+
+
+       (i)          The number of atoms of 101Mo (N1) in the sample after one half–life
+                    is :
+                          N1 = 2500                                      (0.5)
+
+                                            101
+       (ii)         The numberλ1of
+                                 N0atomsof
+                                         λ t Tc(N
+                                                 λ 2t) is given by
+                        N2           (e 1  e 2 )
+                             λ 2  λ1
+                            where N0 (  5000) is the initial number of atoms of 101Mo.
+
+                                     0.693
+                              λ1          min 1
+                                     14.6
+Official version                                                                  Page 18 of 58
+                                     0.693
+                              λ2          min 1
+                                     14.3

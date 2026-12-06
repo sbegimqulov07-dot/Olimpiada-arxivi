@@ -1,0 +1,46 @@
+4. CCM
+Caustic calcined magnesia (CCM) is a valuable product from Saudi Arabia, primarily
+composed of magnesium oxide. CCM with lower purity finds use in industrial applications
+like wastewater treatment, while higher-purity CCM serves roles in pharmaceuticals,
+cattle feed supplements, fertilizers, adhesives, tires, and magnetic materials.
+Ali was tasked with quickly determining the mass percentage composition of a CCM
+sample. His measuring equipment (a balance and a thermometer) and chemicals were
+very limited, so he was thinking about a thermochemical method for this analysis. He was
+informed that the CCM sample had detectable quantities of calcium oxide and silicon
+dioxide alongside magnesium oxide. He also located the necessary data.
+
+              ∆ f H°                      ∆ f H°                             cp
+              (kJ mol–1)                  (kJ mol–1)                         (kJ kg–1 K–1)
+
+ CaO(s)       –636             H+(aq)     0.0                    H 2 O(l)*   4.178
+ MgO(s)       –602             Cl–(aq)    –168                   CaO(s)      0.918
+ SiO 2 (s)    –854             Ca2+(aq)   –543                   MgO(s)      0.877
+ HCl(g)       –92.5            Mg2+(aq)   –462                   SiO 2 (s)   0.736
+ H 2 O(l)     –286
+ CaCl 2 (s)   –796                                                       ∆ r H°(kJ mol–
+                                                                         1)
+
+ MgCl 2 (s) –641                         H (aq) + OH (aq) = H 2 O(l)
+                                          +         –                    –56.0
+* He assumed that all aqueous solutions have the same specific heat capacity as the water.
+To begin, he set up a calorimeter with improvised isolation and proceeded to measure its
+heat capacity the following way. He introduced 200 cm3 of 0.500 M HCl solution (density:
+1.007 g cm–3) into the calorimeter and 300 cm3 of 0.400 M NaOH solution (density:
+1.016 g cm–3) into a separate beaker. Both solutions were initially at 24.2 °C. After pouring
+the alkaline solution into the calorimeter, he observed the highest temperature reached
+after the reaction, which was recorded as 26.3 °C.
+4.1.     Calculate the heat capacity of the calorimeter Ali improvised.
+Subsequently, Ali carefully weighed out a 12.81 g sample of the CCM. Following a thorough
+cleaning of the calorimeter, he introduced 500 cm3 of 2.000 M hydrochloric acid (density:
+1.033 g cm–3) into it and waited for the temperature to stabilize at 24.4 °C (consistent with
+the lab temperature). He then added the CCM sample into the hydrochloric acid, stirring
+the solution until it reached its peak temperature of 40.5 °C. Following this reaction, Ali
+filtered the contents of the calorimeter. After washing and drying, he isolated a solid
+insoluble material with a mass of 0.51 g.
+4.2.     Write balanced ionic equations for the relevant processes happening during the
+         dissolution of CCM in hydrochloric acid. Calculate their standard enthalpy
+         change.
+Ali started to analyze his result and the various factors determining it.
+
+
+56th IChO Preparatory Problems                                                               28

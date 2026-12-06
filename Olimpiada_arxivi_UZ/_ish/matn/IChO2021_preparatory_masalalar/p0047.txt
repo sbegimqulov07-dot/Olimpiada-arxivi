@@ -1,0 +1,50 @@
+Problem 11. Silver electroplating
+
+Silver electroplating, in which silver is deposited on a metal surface, has been used to decorate objects
+and to increase their electrical conductivity. In silver electroplating, usually an aqueous alkaline
+solution containing Ag 3 and CN . is used. The metal to be plated is used as the cathode, and silver ions
+are deposited on the metal surface by reductive deposition. Pure silver is used as the anode, from which
+silver ions are supplied to the solution by oxidative dissolution. The half reaction and standard
+electrode potential 𝐸° of the reductive deposition/oxidative dissolution of Ag 3 are as follows:
+
+                       Ag 3 + e. ⇌ Ag(s)                              𝐸° = 0.799 V
+
+In the solution, Ag 3 forms several kinds of complexes with CN . and OH . . The complex formation
+reactions and formation constants are as follows:
+
+                       Ag 3 + CN . + OH . ⇌ Ag(OH)(CN).               𝐾I9@J = 104K./(
+                       Ag 3 + 2CN . ⇌ Ag(CN)./                        𝛽/ = 10/(.8(
+                       Ag 3 + 3CN . ⇌ Ag(CN)/.
+                                             K                        𝛽K = 10/4.8(
+                       Ag 3 + 4CN . ⇌ Ag(CN)K.
+                                             8                        𝛽8 = 10/(.L(
+
+                                                                 M<N(@J)$ O
+where the overall formation constants 𝛽1 are defined as 𝛽1 = P[<N%][@J#$]# S.
+Answer the following questions. Unless otherwise noted, [CN . ] = [OH . ] = 1.00 M, and the total
+concentration of Ag-related dissolved species is 1.00 mM. Use the absolute temperature 𝑇 = 298.2 K.
+
+1.   Write the five Ag-related dissolved species in this solution in order of concentration. Calculate
+     the concentration of the species with the highest concentration.
+
+                 >         >         >         >
+
+2.   Write the half reaction in which the Ag-related dissolved species with the highest concentration
+     in Q1 is reduced to Ag(s). Calculate the 𝐸° of the half reaction.
+
+3.   If [CN . ] varies from 1.00 M, the relative order of the species in Q1 will also vary. Calculate the
+     concentration range of [CN . ] within which the relative order in Q1 holds.
+
+4.   Calculate the equilibrium potential of the cathode, assuming that the cathode surface is covered
+     with Ag(s).
+
+5.   The reductive deposition reaction of silver competes with the hydrogen evolution reaction (HER).
+     The potentials at which the HER occurs depend on the pH of the solution; the higher the pH, the
+     more negative the potentials for the HER. By comparing the equilibrium potential calculated in
+     Q4 with that for the HER, calculate the lower pH limit above which the reductive deposition
+     reaction of silver is more thermodynamically favorable than the HER.
+
+
+
+
+                                                   44

@@ -1,0 +1,56 @@
+51th International Mendeleev Olympiad, 2017                                                  Astana
+2nd theoretical tour                                                                       Solutions
+                                 A340 (2) = e 340 ( NADH ) × c( NADH) × l
+      We can also notice that the quantity of NAD+ reacted is equal to the NADH quantity formed.
+It implies that the sum of these two concentrations is always equal to the initial concentration of
+NAD+. As solution 1 was diluted 200-fold to obtain solution 2, the total concentration of these two
+compounds is 0.125 mМ. From the first equation we can calculate ε260:
+                     (                            )
+           A260 (2) = c( NADH) + c( NAD+ ) × e 260 ( NADH) × l Þ
+                                            A260 (2)              0,981
+           e 260 ( NADH) = e 260 ( NAD+ ) =                  =               = 15700
+                                              (                        )
+                                    c( NADH) + c( NAD ) × l 0.125×10-3 × 0.5
+                                                       +
+
+
+      Though we do not know the exact concentration of diluted NADH in solution 3, we can use
+the fact that the ratio of absorbances at two different wavelengths is equal to the ratio of the
+corresponding extinction coefficients:
+                      A340 (3) e 340 ( NADH) × c × l e 340 ( NADH)
+                              =                     =              Þ
+                      A260 (3) e 260 ( NADH) × c × l e 260 ( NADH)
+                                  A260 (3)                   0.433
+                     Þ e 260 ( NADH) =     × e 340 ( NADH) =       ×15700 = 6500
+                                  A340 (3)                   1.047
+      Now we can calculate the NADH concentration:
+                                   A340 (2)     0.325
+                         c( NADH) =           =          = 10-4 M = 0.1 mM
+                             e 340 ( NADH) × l 6500× 0.5
+                +
+      Hence, NAD concentration is 0.025 mМ, as the sum of the two concentrations is 0.125 mM.
+Knowing that the concentrations in solution 1 are 200 times larger, we can obtain the initial
+concentrations for NADH and NAD+: 20 and 5 mМ.
+      Results (0.5 points for each of 6 values in the table, 3 points in all; 0.25 points in case
+of an arithmetic error):
+                     Form of NAD с, mМ ε260, М–1cm–1 ε340, М–1сm–1
+                        NAD+           20.0        15700             0
+                        NADH            5.0        15700           6500
+      An alternative way of calculation involves taking into account the ratio of absorbances for
+solution 2:
+                                  c( NADH)      A (2) e ( NADH)
+                                             +
+                                               = 340 × 260
+                            c( NADH) + c( NAD ) A260 (2) e 340 ( NADH)
+      Using the relation for solution 3:
+                                              A340 (3) e 340 ( NADH)
+                                                      =
+                                              A260 (3) e 260 ( NADH)
+      we obtain:
+            c( NADH)       A (2) e ( NADH) A340 (2) A260 (3) 0.325 1.047
+                        +
+                          = 340 × 260            =        ×        =     ×      = 0.80
+       c( NADH) + c( NAD ) A260 (2) e 340 ( NADH) A260 (2) A340 (3) 0.981 0.433
+
+
+                                                      - 22 -

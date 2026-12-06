@@ -1,0 +1,59 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 7. Designing a photoelectrochemical cell
+One of the most challenging issues for future technologies is to maximize the energy gain from
+renewable sources: solar, wind, hydropower, geothermal and biomass. Although they represent
+clean and highly abundant sources of energy with a tremendous physical potential, they are
+intermittent, which applies mainly to solar energy. This means that they are not available when
+and where needed, or at least not all the time: the sun sets, wind does not blow, etc. One of the
+possible solutions to this problem is to store energy in a medium that is long-lasting and
+dispatchable. Chemical bonds represent such a medium. In general, this is the concept of solar
+fuels.
+Such a system is already readily available in nature: photosynthesis. Plants use sunlight to
+make fuel (carbohydrates) out of water and carbon dioxide. To be able to do that, however,
+plants need fertile soil, water and favourable climate. On the other hand, artificial photosynthetic
+systems are not limited by such constraints and are capable of producing a fuel with a higher
+energy density, like hydrogen. Photoelectrochemical (PEC) water splitting is a powerful, yet
+complex process. By completing the upcoming tasks, you will get a basic insight into
+photoelectrochemistry.
+7.1   Which of the following half-reactions have reduction potentials dependent on pH?
+                           a) Br2 + e− → 2Br −
+                           b) NO−       +      −
+                                  3 + 3H + 2e → HNO2 + H2 O
+                           c) ClO−      +      −      −
+                                  3 + 6H + 6e → Cl + 3H2 O
+                                    2−
+                           d) Cr2 O7 + 14H + 6e → 2Cr 3+ + 7H2 O
+                                             +      −
+
+                           e) 2CO2 + 2e− → (COO)2−  2
+                           f) 2IO−3 + 12H +
+                                            + 10e −
+                                                    → I2 + 6H2 O
+                                   2−    −        2−
+                           g) S2 O8 + 2e → 2SO4
+                           h) TiO2+ + 2H+ + e− → Ti3+ + H2 O
+
+7.2   Using the Nernst-Peterson equation and considering [Aox] = [Ared], derive a formula for the
+      dependence of the reduction potential of the following reaction on pH:
+                                                       𝑛
+                               𝐀ox + 𝑧e− + 𝑛H+ → 𝐀red + H2 O
+                                                       2
+      What is the nature of this dependence (logarithmic, exponential, quadratic, etc.)?
+7.3   Let us consider two possible reactions occurring in an electrolyte:
+                              𝐁ox + 3e− → 𝐁red      𝐸𝐁° = +0.536 V
+                              𝐂ox + 2e− → 𝐂red      𝐸𝐂° = +0.824 V
+
+      a)   Which of the two possible reactions will occur under the conditions of p = 1 atm,
+           T = 298.15 K? Will substance B oxidize C or will substance C oxidize B? Write
+           a balanced chemical equation for the reaction between substances B and C.
+      b)   Determine the standard potential for such a reaction.
+      c)   Calculate the equilibrium constant for this reaction.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu          19

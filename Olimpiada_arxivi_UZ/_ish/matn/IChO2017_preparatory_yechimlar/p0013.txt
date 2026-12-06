@@ -1,0 +1,75 @@
+                                                           𝐾 𝐾 [𝐻 + ]
+        [HL]                        = 𝐶𝐻𝐿 ([𝐻+]3 +𝐾 [𝐻+]21+𝐾
+                                                           2
+                                                             𝐾 [𝐻 + ]+𝐾 𝐾 𝐾
+                                                                            )
+                                                       1         1 2     1 2 3
+
+
+                                    Where; CHL=0.342 M
+        [HL] = 0.250 M
+                             [𝐿− ][𝐻 + ]
+        Ka3 =                  [𝐻𝐿]
+
+                                        𝐾𝑎3 [𝐻𝐿]   10−10.54 (0.250)
+         [L-] =                         [𝐻 ]+   =   1.59𝑥10−10
+                                                                    = 0.0453 mol dm-3
+
+                             [𝐻2 𝐿+ ][𝑂𝐻 − ]
+        Kb2 =                     [𝐻𝐿]
+
+                                            𝐾   [𝐻𝐿]   1.15×10−5 (0.25)
+         [H2L+] = [𝑂𝐻
+                    𝑏2
+                       −] =                               6.29𝑥10−5
+                                                                        = 0.0457 mol dm-3
+
+                                                                                 𝐾𝑊    10−14
+        𝐻2 𝐿+ + 𝐻2 𝑂                               𝐻3 𝐿2+ + 𝑂𝐻 −         Kb3 =       = −2.16 = 1.45 × 10−12
+                                                                                 𝐾𝑎1  10
+
+                             [𝐻3 𝐿2+ ][𝑂𝐻 − ]
+        Kb3 =
+                                 [𝐻2 𝐿 + ]
+
+                                            𝐾𝑏3 [𝐻2 𝐿+ ]   1.45×10−12 (0.0457)
+         [H3L2+] =                               −      =                     = 1.05 × 10−9 mol dm-3
+                                              [𝑂𝐻 ]            6.29𝑥10−5
+
+
+
+
+Task 11. Amperometric Titration: Titration of Pb2+ with Cr2O72-
+11.1) By extrapolating the two straight lines, the titration end-point is located.
+
+                                   12
+            Current, microampere
+
+
+
+
+                                   10
+
+                                    8
+
+                                    6
+
+                                    4
+
+                                    2
+
+                                    0
+                                        0        5       10         15   20
+                                                  Volume titrant, mL
+
+
+
+
+11.2) Pb2+(aq) + Cr2O72-(aq)                                    PbCr2O7(s)
+
+
+11.3) mol Pb = mol dichromate
+        0.0020 mol dm-3 x 8.0 cm3 = 20.0 cm3 x Clead
+        Therefore, [lead] = 0.0020 x 8.0 / 20.0 = 8.0x10-4 mol dm-3
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                               13

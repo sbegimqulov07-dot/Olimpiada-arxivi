@@ -1,0 +1,22 @@
+                                                             Student Code:
+
+QUESTION 30: Gas velocity (5 points)
+The experiment described here gives a simple way to determine the mean velocity u
+of the molecules in the gas phase of a volatile liquid. A wide shallow container (a
+Petri dish) half filled with ethanol is placed on an electronic balance with its lid next
+to it and the balance is zeroed at time t=0. Balance readings are recorded as shown on
+
+
+
+
+the diagram. At t = 5 min the lid is placed over the dish. The liquid no longer
+evaporates, but the trapped molecules push against the lid, hence lowering the
+measurement of the balance by m. Therefore, the force exerted on the lid is f =
+m g. The force is also equal to the rate of change of the momentum of the
+evaporating molecules, i.e., f = ½ u dm/dt. Using the data provided determine the
+mean velocity of ethanol molecules at 290 K. Assume g = 9.8 m s2.
+
+
+
+
+                                           14

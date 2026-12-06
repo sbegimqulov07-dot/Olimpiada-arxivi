@@ -1,0 +1,59 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+       ii.           At lower temperatures, the third term can be greater (in magnitude)
+                     than the second term. It may be greater (in magnitude) than the fourth
+                     term also, provided P is not too large. Since the third term has a
+                     negative sign, this implies that Z can be less than unity.
+
+       iii.          For a = 0
+
+                                  bP
+                      ý = 1+
+                                  RT
+                     which shows that Z increases linearly with P.
+
+b.     Helium has negligible value of a. Graph (1) corresponds to He and (2)
+       corresponds to N2.
+
+c.     Above T > Tc, only one phase (the gaseous phase) exists, that is the cubic
+       equation in V has only one real root. Thus isotherm (2) corresponds to T < Tc .
+
+d.     At T = Tc , the three roots coincide at V = Vc This is an inflexion point.
+
+
+       dP                        d2P
+                       =                =    0
+       dV V                      dV 2 V
+                 c                       c
+
+       The first condition gives
+                 RTc        2na
+                          =                                             (1)
+              (Vc − nb) 2
+                            Vc
+                               3
+
+
+
+       The second condition gives
+          RTc         3na
+                    =                                                     (2)
+       (Vc − n b) 3
+                      Vc
+                         4
+
+
+       These equations give
+                                    8a
+       Vc = 3 n b and Tc =
+                                   27b R
+       For He, Tc           =    5.2 K
+
+       For N2, TC = 128K
+
+       Since, Tc (N2) is greater than Tc (He), N2 is liquefied more readily than He.
+
+
+
+
+5656                                                                     Mumbai, India, July 2001

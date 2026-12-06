@@ -1,0 +1,43 @@
+                          THE THIRTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Burgas 1981, Bulgaria
+
+
+
+
+PROBLEM 6
+      The catalytic decomposition of isopropanol on the surface of a V2O5 catalyst,
+leading to the products in the scheme, satisfies a first order kinetic equation.
+                              k2      C3H6O       (B)
+
+          C3H7OH              k1      C3H6       (C)
+            (A)
+                              k3      C3H8       (D)
+
+      Five seconds after initiation of the reaction at 590 K, the concentrations of the
+components in the reaction mixture are:
+      cA = 28.2 mmol dm-3
+      cB = 7.8 mmol dm-3
+      cC = 8.3 mmol dm-3
+      cD = 1.8 mmol dm-3
+1. What is the initial concentration c0 of C3H7OH in the system?
+2. What is the value of the rate constant k for the process:
+                    k
+     C3H7OH                   products ?
+
+3. What is the interval of time (τ 1/2) in which the concentration of C3H7OH will reach the
+     value c = c0/2?
+4. What are the values of rate constants k1, k2, and k3?
+5. What are the values of concentrations cB, cC, cD at t = τ 1/2?
+     The equation describing the concentration changes of A with time t for the first
+     order reaction has the form:
+     cA = c0 exp(-k t)
+     or
+     log (c0 / cA) = 0.4343 k t
+or
+     ln (c0 / cA) = k t
+Fill in the table with the answers obtained.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,            235
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

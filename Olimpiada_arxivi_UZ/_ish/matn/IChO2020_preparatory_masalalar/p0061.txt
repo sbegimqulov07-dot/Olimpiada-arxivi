@@ -1,0 +1,47 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY        Preparatory problems: THEORETICAL
+
+
+molecule(s), metal ion, and nitrate ion(s). Elemental analysis of the spinel provided the
+following data: 6.538 g metal A and 11.786 g metal B. Assume the end product is a diamagnetic
+solid matter. Considering the information provided above. Answer the following questions.
+
+13.1. Suggest formulas for the salts of A and B.
+
+13.2. Draw the structure of one of the complex ions i) without and ii) with one of the nitrates
+being in the coordination sphere as a bidentate ligand and identify if the inversion center is
+present in the complexes. Inversion is a symmetry operation that translates every atom through
+the center to the opposite side.
+
+13.3. Place the metal ions in an appropriate location in the crystal structure and suggest if it is
+a normal or inverse spinel.
+
+The x-ray diffraction data of AB2O4 provides a unit cell parameter of 8.085 Å, which is
+constructed from 8 fcc units and corresponds to a length of the edges of the cube.
+
+13.4. Sketch one of the ffc units of AB2O4 and place the atoms in the unit.
+
+
+13.5 What is the density of AB2O4? (hint: 1 Å is 1.0 x 10-10 m)
+
+
+Reacting this spinel with other transition metals (M) produces M doped AB2O4, where M has a
+choice of occupying the place of either A or B-sides. The side product is AO (mono-oxide of
+A).
+
+13.6. M is Mn2+ in compound C and Ni2+ in compound D, suggest the location of Mn2+ and
+Ni2+ ions in the structure of C and D, respectively. Assume splitting energy in Ni2+ and B3+ are
+11500 cm-1 and 20800 cm-1 in the octahedral field, respectively, and the pairing energy is 19500
+cm-1.
+
+
+If the doping is in a small quantity or in some cases the doped metal ion behaves like a free ion
+in the lattice (it means, electrons of M only feel the surrounding atoms and localized to M and
+its 1 shell of atoms in the structure). Assume Mn2+ is behaving like a free ion in the lattice and
+creating its own localized electronic energy levels.
+
+13.7. Draw the d-orbital splitting and identify if the Mn2+ species are paramagnetic or
+diamagnetic.
+
+Magnetic susceptibility could be calculated from the spin only formula:
+
+                                                                                                59

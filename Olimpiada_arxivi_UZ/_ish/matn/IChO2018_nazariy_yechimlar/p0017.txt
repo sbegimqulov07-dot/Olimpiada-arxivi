@@ -1,0 +1,60 @@
+                                                                             XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+       a) Before boiling
+       Calculation:
+       Before boiling, the de is:
+              [L ]0 − [D ]0
+       de =                 × 100(%)
+              [L ]0 + [D ]0
+       Because [D ]0= 0, the de of native L-isoleucine before boiling is 100%.
+
+       de =           % (with three significant figures)
+       b) After boiling
+       Calculation:
+                                                               [L]
+       First, we have to calculate the concentration ratio          from the first-order rate equation
+                                                               [L]0
+                                                [L]
+                                                     = e–k1 t = 0.839
+                                                [L]0
+
+                                                so [D] = 0.161 [L]0
+                  0.839 – 0.161
+       and de = 0.839 + 0.161 × 100% = 67.8% (with three significant figures)
+
+       de =            % (with three significant figures)
+       Number of significant figures is not evaluated
+       2 points for the de before boiling
+       No additional explanation is needed to score full marks.
+       After boiling:
+       1 point for the equation for the concentration ratio from the first-order rate equation
+       1 point for the relation between the concentration of D-allo-isoleucine and L-isoleucine
+       2 points for the numerical result
+       If de is given as 0.678, full marks are scored.
+       Some of the steps may be performed implicitly. As long as the result is correct, full marks are scored
+       for all elementary steps.
+       No points are scored if the calculations are not provided
+
+
+
+2.6   How long does it take to convert 10% of L-isoleucine to D-allo-isoleucine at 298 K?
+
+       Calculation:
+       We need to evaluate the rate constant at 298 K. It can be evaluated from the Arrhenius
+       equation:
+                                                       Ea
+                                         ln k = ln A –
+                                                       RT
+       We get ln A and Ea from the values of k at two temperatures (374 K and 421 K)
+                                                                                      Ea
+                          ln k (374 K) = ln 9.02 × 10–5 [h–1 ] = – 9.313 = ln A –
+                                                                                    R × 374
+                                                                                      Ea
+                          ln k (421 K) = ln 1.18 × 10–2 [h–1 ] = – 4.444 = ln A –
+                                                                                    R × 421
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                    16

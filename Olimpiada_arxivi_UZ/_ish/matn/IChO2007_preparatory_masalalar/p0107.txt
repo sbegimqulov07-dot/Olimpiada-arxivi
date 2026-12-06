@@ -1,0 +1,50 @@
+c) As in the case (b), all the molar fractions change after the addition of hydrogen to the
+system. After simple rearrangements of the equation (6) one gets
+
+                    DG        n¢       nH + nN2 + nNH3
+                       = - 3ln H2 - 2ln 2                 ,                             (7)
+                    RT        nH2      nH¢ 2 + nN2 + nNH3
+where n is the number of moles of reactants or product. The first term in the right side of
+(7) is negative ( n¢H 2 > nH 2 ) while the second one is positive.
+
+
+Let us solve the inequality DG < 0:
+                               nH2 + nN2 + nNH3       n¢
+                       - 2ln                     < 3ln H2                         (8)
+                               n¢H2 + nN2 + nNH3      nH2
+
+Let n¢H 2 = nH2 + D H2 , where D H 2 is the number of moles of hydrogen added to the system.
+
+Since D H 2 is small, D H 2 = nH 2 . The inequality (8) can be written in the form:
+                                                          2                   3
+                             æ            D H2       ö          æ DH ö
+                             çç1 +                   ÷÷       < ç1 + 2 ÷ .
+                                                                ç
+                              è    nNH 3 + nN2 + nH2 ø          è   nH2 ÷ø
+
+Terms with the second and third powers of D H 2 can be neglected, then:
+
+                                           2D H 2                 3D H2
+                                                              <           ,
+                                     nNH3 + nN2 + nH2             nH2
+or
+                                                          3
+                                               xH2 <
+                                                          2
+This inequality is always valid, since molar fractions are less than one. It means that in the
+case (c) DG < 0, no matter what the initial composition of the mixture was. After addition of
+a small amount of hydrogen to the system the reaction will proceed predominantly in the
+direction of ammonia synthesis.
+
+
+d) Both hydrogen and nitrogen are reactants. Their roles in the reaction (1) are similar. It is
+reasonable to expect that in cases (c) and (d) the answer to the problem will be the same.
+However, let us look at equation (9) which is similar to equation (8):
+
+                    DG       n¢       nH + nN 2 + nNH3
+                       = - ln N2 - 2ln 2                 .                              (9)
+                    RT       nN2      nH2 + nN¢ 2 + nNH3
+
+In the right side of (9) the first term is negative ( n¢N 2 > nN 2 ), while the second is positive.
+
+                                                    107

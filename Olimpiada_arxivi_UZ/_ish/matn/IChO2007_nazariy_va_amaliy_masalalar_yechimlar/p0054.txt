@@ -1,0 +1,52 @@
+Problem 2. Determination of carbonate and hydrogen phosphate in an
+abrasive sample
+Na2CO3, CaCO3 and Na2HPO4 are the main constituents of abrasive powders. In this task you
+will have to determine carbonate and hydrogen phosphate ions in an abrasive sample by two
+acid-base titrations.
+
+First, the exactly known amount of hydrochloric acid (taken in an excess) is added to the sample.
+As a result, hydrogen phosphates are transformed into H3PO4, whereas carbonates into CO2
+which is further removed by boiling. Calcium ions initially present in the sample pass into the
+solution. Because of possible interference in subsequent analysis, they are precipitated as
+CaC2O4 and filtered off prior to the titration.
+
+Next, the phosphoric acid formed is subjected to two titrations with pre-standardized NaOH
+solution and two different indicators: Bromocresol Green (BCG) and Thymolphthalein (TP).
+First, H3PO4 (and excess of HCl) is titrated to H2PO4- ion, the endpoint lying in slightly acidic
+medium (pH of ~4.5). It corresponds to the color change of BCG from yellow to blue. The
+second titration proceeds till HPO42- is formed. The endpoint of the second titration corresponds
+to the color change of TP from colorless to blue (moderately alkaline medium, pH of ~10).
+
+The content of CO32- ions in the sample is calculated by finding the difference between:
+   a) the amount of the titrant equivalent to the initial amount of HCl (taken for the sample
+       dissolution) and
+   b) the amount of the titrant corresponding to the second endpoint (TP).
+The content of HPO42- is calculated by finding the difference between the amounts of the titrant
+consumed to achieve two endpoints (TP and BCG).
+
+                                          Procedure
+
+Step 1. Dissolution of the sample and removal of CO2
+To the sample of the abrasive powder in a beaker covered with watch glass add 10.00 mL
+(exactly, with a pipette! Carefully, not removing the glass and avoiding losses because of
+splashing!) of ca. 1 mol/L HCl (see the exact concentration of the acid on the label). After the
+most intensive stage of gas evolution is completed, heat carefully the solution in the beaker
+(covered with watch glass) on a heating plate until the gas evolution stops. Then bring the
+solution to boiling and boil it carefully for 2-3 min.
+
+Step 2. Precipitation of calcium
+Remove the beaker from the plate; wash the steam condensate from the watch glass down to the
+beaker with distilled water. Add 1-2 mL of 15% K2C2O4 solution with measuring cylinder. Put
+the beaker aside until the most part of the precipitate is formed (usually takes 10 to 20 min).
+Spend this time for standardization of the titrant solution of NaOH (see the procedure
+hereunder).
+
+Step 3. Standardization of NaOH solution
+Place with a pipette 10.00 mL of HCl solution into a 100 mL volumetric flask, make up to the
+mark with distilled water and mix. Fill the burette with NaOH solution. Transfer with a pipette
+10.00 mL of the diluted HCl solution from the volumetric flask to an Erlenmeyer flask. Add 1-2
+drops of Thymolphthalein solution and titrate with NaOH solution until blue coloration stable on
+swirling for 5-10 s appears.
+
+
+                                               54

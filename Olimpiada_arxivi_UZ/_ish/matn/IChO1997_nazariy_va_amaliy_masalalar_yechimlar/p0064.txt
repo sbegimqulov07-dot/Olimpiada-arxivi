@@ -1,0 +1,40 @@
+                                              SOLUTION8
+i)     Reaction(s) at the anode:                                                             1 mark
+       2 H2 O  4 H   O2  4 e
+       Reactions(s) at the cathode:
+       2 H   2 e  H 2 Two reactions occur simultaneously at the cathode                  2 marks
+       Cu2   2 e  Cu
+ii)    Moles of H2:           8.9230 x 10-6                                                  1 mark
+       P VH 2  nH 2 R T
+                10132. 5  2. 0000  106
+       nH 2                               8. 9230  106 mol
+                  8. 314510  273.15
+       Moles of Cu:      1.4412 x 10-6                                     3 marks (see breakdown)
+       charge necessary to generate 8.9230 x 10-6 moles H2
+       QH = 2 x 8.9230 x 10-6 x NA x 1.60218 x 10-19 = 1.7219 C                              1 mark
+       charge available for Cu deposition
+       QCu = 2.0000 - QH = 2.0000 - 1.7219 = 0.2781 C                                        1 mark
+       moles of Cu (requires 2e equivalents) = 0.2781 C/2 F = 1.4412 x 10-6                   1 mark
+iii)   Monolayers of Cu:             668                                    (8 marks; see breakdown)
+       calculation of surface Pt atoms in the (100) face
+       surface area of the fundamental unit:
+       Au = (aPt)2 = (3.9236 x 10-8)2 = 1.5395 x 10-15 cm2                                    1 mark
+       number of atoms per fundamental (100) unit: nu = 2                                     1 mark
+       surface atom concentration: Pt(100) = nu/Au = 1.2991 x 1015 cm-2                      1 mark
+        for epitaxial growth the number of Cu atoms equals the number of Pt atoms
+        Cu(100) = Pt(100) = 1.2991 x 1015 cm-2                                           1 mark
+        charge for the formation of one monolayer (ML) of Cu
+        qML = 2 x e x 1.2991 x 1015 = 4.1628 x 10-4 C                                     2 marks
+        number of monolayers equals charge/charge per monolayer
+        0.2781/4.1628 x 10-4 = 668.1 = 668                                                2 marks
+Alternate method:
+Surface atom concentration and epitaxial requirement (as above)                           4 marks
+                                                           -6                   17
+One can also calculate the number of Cu atoms (1.4412 x 10 x NA =8.6802 x 10 ) formed from the
+number of moles produced and divide this by the number of atoms (1.2991 x 1015) on the exposed Pt
+surface to also arrive at 668 monolayers.                                                 4 marks
+
+
+
+
+                                                - 12 -

@@ -1,0 +1,48 @@
+                                                                           Q7-9
+Theory
+
+
+
+                                                                                         English (Official)
+
+
+  7.7    Identify the empirical formulae of 7 – 10. Specify the composition of anions S          13.0 pt
+         and T.
+         SOLUTION:
+         For binary nitride Z3 N𝑛 (we can suggest nitrogen as trivalent for the start):
+                      14.007 × 𝑛(N)                  14.007     1
+         𝑤(N) =                          , so 𝑀(Z) =               −1 ×𝑛
+                14.007 × 𝑛(N) + 𝑀(Z) × 3                3   ( 𝑤(N)   )
+         For analysing mass fraction data let's create a table:
+
+              n             𝑀(Z7 )                  𝑀(Z8 )                 𝑀(Z9 )
+              1              46.30                  20.03                   7.02
+              2              92.61              40.07 (Ca3 N2 )            14.04
+              3         138.909 (LaN)               60.105                 21.063
+              4             185.21                  80.14              28.08 (Si3 N4 )
+              5             231.52                  100.18                 35.11
+              6             277.82                  120.21                 42.13
+              7             324.12                  140.24                 49.15
+              8             370.42                  160.28                 56.19
+
+         After calculations and the use of the common chemical sense we get only 3
+         possibilities: 7 = LaN, 8 = Ca3 N2 , 9 = Si3 N4 . Now let’s convert mass ratios to
+         molar ones:
+         𝑛(LaN) ∶ 𝑛(Ca3 N2 ) ∶ 𝑛(Si3 N4 ) ∶ 𝑛(SiO2 )
+             5.09           2.96            3.27            1
+                     ∶               ∶               ∶
+         138.91+14.01 40.07⋅3+14.01⋅2 28.08⋅3+14.01⋅4 28.08+16.00⋅2
+                                                                    = 10 ∶ 6 ∶ 7 ∶ 5
+
+         So, the reaction of formation of 10 looks like:
+
+         10 LaN + 6 Ca3 N2 + 7 Si3 N4 + 5 SiO2 ⟶ …
+
+         Thus, the formula of 10 should be La10 Ca18 Si26 N50 O10 . T should have a
+         tetrahedral configuration, which is really unlikely for both nitrogen and oxy-
+         gen, so anion T should have the formula SiX4 𝑛− (𝑋 might be different). As
+         we need to have two identical monoatomic anions, which cannot be obtained
+         from one atom of nitrogen, T = SiO3 N5− , S = O2− . So, the final answer is
+         10 = La5 Ca9 (O)2 (NSiO3 )[Si12 N24 ].
+         for 7, 8, 9: 3 pt each (for 9 = Li3 N 1 pt);
+         for 10: 4 pt if both S and T are emphasised, 2 pt for empirical formula.

@@ -1,0 +1,50 @@
+53rd International Mendeleev Olympiad, 2019                                                 Saint Petersburg
+2nd theoretical tour                                                                               Problems
+
+                   Figure 2. Dependence of X-ray energy on the nuclear charge of elements
+                          ½        ½
+                   95   E , (eV)
+                   90
+
+                   85
+
+                   80
+
+                   75
+
+                   70
+
+                   65
+
+                   60
+
+                                                                                       Z
+                              21                           A                      30
+         The main sources of X-ray radiation are X-ray tubes and radioisotopes. The voltage (U)
+between the electrodes of the tube determines the minimum wavelength of bremsstrahlung
+radiation.
+5.       Determine the voltage (kV) between the electrodes of the X-ray tube that was applied when
+recording the X-ray spectrum shown in Figure 1. Assume that all the energy eU (e − electron
+charge) imparted to the electron flux is spent on the generation of X-ray radiation with the energy
+hνmax.
+6.       а) Calculate the energy that must be given to an atom of the last element (Z = 30) from the
+series shown in Figure 2 for removing an electron from the inner shell.
+         b) Which of the radioisotopes listed in the table can be used to record the spectra of a number
+of elements from Figure 2?
+                    Radioisotope          Energy emitted in a nuclear reaction, keV
+                        26
+                           Al                          1809 and 511
+                        56
+                          Со                            122 and 14
+                       241
+                           Am                               59.2
+         c) For 26Al and 56Co two values of energy are given, since their nuclei can undergo both β+
+decay and electron capture. Write the equations for the corresponding reactions for 26Al.
+7.       Give an example of the sequence of arrangement of elements in the periodic table, which
+didn’t agree with the choice of atomic mass as a criterion of the periodicity of chemical properties.
+         Physical constants: h = 6.63⋅10−34 J⋅s, c = 2.998⋅108 m⋅s−1, 1 eV = 1.6∙10−19 J, е = 1.6⋅10−19 C.
+
+
+
+
+                                                     -2-

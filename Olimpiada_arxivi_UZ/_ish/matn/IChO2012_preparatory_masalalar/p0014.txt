@@ -1,0 +1,36 @@
+                                     Preparatory Problems IChO 2012
+strength.
+  Silicon hydrides SinH2n+2 are called silanes. Most of them contain Si–Si bonds, but they
+become increasingly unstable as the number of silicon atoms increases.
+a) Calculate the Si–Si bond dissociation enthalpy of Si 2H6 from the following information:
+  Bond dissociation enthalpy for H–H = 436 kJ/mol
+  Bond dissociation enthalpy for Si–H = 304 kJ/mol
+  ∆fH [Si(g)] = 450 kJ/mol
+  ∆fH [Si2H6(g)] = 80.3 kJ/mol
+b) Compare the calculated Si–Si bond energy with that for the carbon-carbon single bond
+  (bond dissociation enthalpy = 347 kJ/mol). What implications does this have for the
+  thermodynamic stability of silanes with n = 2 or greater as compared to analogous alkanes?
+
+
+Problem 7. Lewis Acid-Base Chemistry
+
+
+A unifying idea in chemistry is the theory of acid-base behavior put forward by G. N. Lewis
+(1875–1946) early in the 20 th century. That is, acids are electron-pair acceptors, whereas bases
+are electron-pair donors. There are thousands of molecules that can be classified as Lewis
+acids or bases, and hundreds of studies of the quantitative aspects of Lewis acid-base
+chemistry were carried out in the 20 th century. One person deeply involved in such work was
+H. C. Brown (1912–2004), who received the Nobel Prize (1979) for his work using Lewis base
+complexes of the Lewis acid borane (such as C 4H8O–BH3) in synthetic organic chemistry.
+  Trisilylamine, N(SiH3)3, like all amines, is potentially a Lewis base. This question explores
+this function with this interesting compound.
+a) The NSi3 framework of the compound is essentially planar. Account for this observation.
+b) Consider the following reaction enthalpies, ∆rHo, for acid-base reactions of trimethylborane
+  [B(CH3)3] with given Lewis bases.
+  Lewis Base                         ∆rHo (dissociation) (kJ/mol)
+  NH3                                57.5
+  N(CH3)3                            73.7
+  N(C2H5)3                           about 42
+  C7H13N (quinuclidine)              83.4
+
+                                                14

@@ -1,0 +1,39 @@
+50th International Mendeleev Olympiad, 2016                                                  Moscow
+2nd theoretical tour                                                                        Problems
+
+
+                      SECTION I. ANALYTICAL CHEMISTRY
+Problem 1
+Conductometry is the one of the oldest electrochemical methods of analysis. It is based on
+the measurement of conductivity σ [S/m]. Conductivity is related to the existence of ions in
+solution. Each ion is characterized by the molar conductivity λ [S·m2/mol], which depends
+on its charge z and mobility μ [S·m2/C]: λ = |z|·μ·F, where F is Faraday constant. The total
+conductivity is the sum of the conductivities of each ion: s = å s i =å li × ci where ci is the
+concentration of the ion [mol/m3].
+      1. The mobilities of ОН– and Н+ are 2.07·10–7 and 3.63·10–7 S·m2/C, respectively.
+Calculate the molar conductivities λ(ОН–), λ(Н+) and the conductivity (σ) of pure water.
+         In the first experiment, 50.0 mL of
+strong acid HA was titrated by a 0.500М
+solution of alkali. The graph represents the
+conductivity as function of the volume of
+the alkali solution (see Figure).
+      2. Which     ions     contribute        to   the
+conductivity before equivalence point, in
+the     equivalence     point    and     after     the
+equivalence point? Consider the water dissociation as negligible.
+      3. Determine the acid НА (HCl, HClO4 or HBr) and alkali (LiOH, KOH or NaOH),
+taking into account that the molar conductivities of ions [mS·m2/mol] are as follows:
+   λ(K+) = 7.35, λ(Na+ )= 5.01, λ(Li+) = 3.86, λ(Cl–) = 7.63, λ(Br–) = 7.80. λ(ClO4–) = 6.52.
+      4. Calculate the solution conductivity after addition of 6.0 mL of the alkali solution.
+In the second experiment, 20 mL of a mixture of HCl with a weak organic acid НnВ (Ка ~
+10–5) was diluted to 100 mL and titrated by a 0.600М KOH solution. The results of titration
+are given in the table:
+ V, mL         0        1        2            3      4         5   6   7      8       10        12
+ σ, S/m 0.600 0.489 0.377 0.267 0.233 0.278 0.324 0.489 0.655 0.985 1.312
+      5. How many protons of the weak acid НnВ have been titrated?
+      6. Calculate the concentration of both acids in the non-diluted (initial) solution.
+
+
+
+
+                                                         -1-

@@ -1,0 +1,67 @@
+51th International Mendeleev Olympiad, 2017                                                                                                                Astana
+2nd theoretical tour                                                                                                                                     Problems
+
+
+                                 SECTION II. ORGANIC CHEMISTRY
+Problem 1
+          Cyclic α,α-disubstituted-α-amino acids having the increased conformational rigidity and
+stability to proteases form the important class of unnatural amino acids. One of the most efficient
+methods for the synthesis of such amino acids based on the use of allyl cyanate to isocyanate
+rearrangement scheme of which is given below.
+                           O                   O        O
+
+                                NH2     F 3C       O        CF3                    O    [3,3]                        O    HX                        O
+                       O
+                                                                                                        1                              1
+                                                   R 3N               R1                            R                C   base      R
+          R1      R2                                                       N                                     N                              N        X
+                                                                        R2                              R2                             R2       H
+          This approach was used, in particularly, for the synthesis of compound Z which is efficient
+inhibitor of the synthesis of cathepsin C and, as a result, demonstrates high efficiency in the
+treatment of bronchiectasis and vasculite (inflammation of blood vessels).
+                  O         O
+     O
+                            P OEt
+            EtO                         i-Bu2AlH                      1) ClSO2NCO               1) (F3CCO)2O, R3N
+                            OEt
+                                     A                           B                         C                                 D
+                  NaH              C9H14O3                            2) K2CO3/H2O                 2) R2NLi, t-BuOH
+     O                                                                                                                     C12H21NO3
+                                                                                                                               1) O3, CH2Cl2, -78°C
+                                                                                           O                                   2) NaOH, H2O2
+                                                                                                   H                           3) H3O+
+                            Y                                              O                       N            O    X, HATU
+                                         DMP                LiBH4                      N
+                  H             G                       F                                                                     E
+         H3O+                                                                  O
+                                                                                       H                O              R3N
+                            C15H26N2O5
+   Z                                                             O                             O                                             AcO
+C20H27N3O3                                                                                                                                 AcO I OAc
+                                                                        Br                                                                       O
+                                  1) Ph3P                   Br
+                            Y                       I                                                                     DMP =
+                                  2) Et3N                        R3N                       N
+                                                                                           H                                                                 O
+1.        Write down structural formulae of compounds A – I, X, Y and Z, accounting for: a) reagent
+HATU is widely used for the formation of the peptide bond –CO–NH–, b) Dess-Martin periodinane
+(DMP) is mild oxidant, c) Y could be considered as zwitter-ion.
+          Allyl cyanate-to-isocyanate rearrangement was also applied in the synthesis of ketamine
+(Ketalar), medication used for anesthesia in human and animal medicine.
+            O         O
+                                                                 CN            NaOH
+                           OC2H5 Cl                                                                t-BuOK                1) MeMgI
+                                                                       K                   L                         M                     Cl                O
+                                           NaH, NaI                            H2O, t                       t             2) H2O
+            Cl
+
+
+                                1) O3                        LiAlH4             (F3CCO)2O                       1) Cl3C(O)NCO                   LiAlH4
+      ketamine                                     Q                       P                           O                           N
+                       2) Zn, CH3CO2H                                              R3N, 0°C                     2) K2CO3, H2O
+     C13H16ClNO
+2.        Write down structural formulae of ketamine and compounds K – Q.
+
+
+
+                                                                               -5-

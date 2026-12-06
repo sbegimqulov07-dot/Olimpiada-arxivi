@@ -1,0 +1,27 @@
+                                                                                S4-9
+Theory - SOLUTIONS
+
+
+                                                                                    English (Official)
+
+
+
+  4.9   Determine how fast the IF2 group can in principle rotate at room temperature        5.0pt
+        (298K). Consider this process as if it were a chemical reaction for which you are
+        determining the rate constant. Write your answer on the answer sheet. The
+        unit of the constant should be given in 𝑠−1 .
+
+                                                                                      (1)
+        lnk1 = -E𝑎 /RT1 + lnA and lnk2 = E𝑎 /RT2 + lnA 1.0 pt
+        lnk1 - lnk2 = E𝑎 /R (1/T2 - 1/T1 )
+        lnk2 = lnk1 - E𝑎 /R ( 1/T2 - 1/T1 ) 2.0 pt
+        for k1 = 2500 s−1 , T1 = 228 K, T2 = 298 K, and E𝑎 = 30 kJ·mol−1 : 1.0 pt
+        k2 = 1.03 · 105 s−1 1.0 pt
+
+           • use of Arrhenius law +1.0 pt
+           • expression of k2/k1 as a function of temperature and activation (free) en-
+             ergy +2.0 pt
+           • correct assignment for k2 and k1 +1.0 pt
+           • numerical answer WITH correct unit +1.0 pt
+
+        only answers with the correct unit 𝑠−1 will be marked as correct.

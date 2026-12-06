@@ -1,0 +1,60 @@
+                                                                  beta-oxidation
+                                                       COOH                                         COOH
+                               HOOC           (R)                                       HOOC (S)
+
+                                                                  beta-oxidation
+                                                       COOH                                         COOH
+                                HOOC           (S)                                      HOOC (R)
+
+
+
+At the same time, five β-oxidation cycles of the dicarbonic acid (giving intermediate (1)) do
+not lead to inversion of the stereochemical configuration of the chiral carbon atom nearest
+to the initial carboxyl group. Since the R>S ratio is retained as a result of A metabolism to
+C, metabolite (1) is the final choice. Even an assumption that metabolite (2) is an AMCAR
+substrate will not allow treating this substance as appropriate (AMCAR will not alter the
+S>R ratio).
+
+
+Thus, the number of steps needed on the way from A to C:
+                              β-oxidation                     five steps
+                              ω-oxidation                     one step
+                              (ω-1)-oxidation                 zero (the pathway impossible)
+
+
+8. The enzyme catalyzing the first step of ω-oxidation is not stereospecific, thus a mixture
+of diastereomers will be obtained in the case of phytanic acid:
+       pro-(R)-methyl
+
+                                                              omega-oxidation    COOH
+                                                       COOH                                                        COOH
+                  (R)            (R)                                                       (S)       (R)
+                                             (R,S)                              (R,S)                      (R,S)
+ pro-(S)-methyl
+
+
+
+
+Therefore, acyl CoA formed by the product of ω-oxidation (15R-epimer) will be trans-
+formed by AMCAR into corresponding S-epimer.
+
+
+As can be seen from the above scheme, ω-oxidation alters the absolute configuration of
+C-11 due to the changes in substituents priority, which makes AMCAR catalyzed reaction
+prior to the third β-oxidation cycle unnecessary. Similar considerations are true for C-7, the
+absolute configuration of which is changed after second β-oxidation cycle:
+
+CoA S                                                              cycle №2       CoA S                            COOH
+                        (S)            (R)
+                                                        COOH                                  (S)    (S)
+                                                                                                           (R,S)
+                                               (R,S)
+                                                                                          O
+         O
+
+
+
+Thus, the only AMCAR substrate is:
+
+
+                                                                   147

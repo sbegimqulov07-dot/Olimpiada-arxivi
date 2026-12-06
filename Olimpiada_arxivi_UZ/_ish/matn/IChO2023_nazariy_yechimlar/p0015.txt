@@ -1,0 +1,50 @@
+                                                                                                 S2-1
+Theory - SOLUTIONS
+
+
+                                                                                                          English (Official)
+
+Electrochemical CO2 Reduction - Solutions
+
+
+                                                    5% of total
+                Question      2.1     2.2       2.3      2.4      2.5        2.6        2.7          Total
+                Points        2       8         3        3        5          8          4            33
+                Score
+
+
+
+In recent years, the electrochemical conversion of CO2 into higher value products has been considered
+a promising and technologically feasible approach to mitigate the negative climatic effects caused by
+its increasing levels in the atmosphere. Several technologies have been developed to achieve this goal.
+Among these, CO2 reduction through electrochemical means (CO2 RR) warrants particular attention due
+to its ability to be powered by renewable energy to transform environmentally harmful CO2 into platform
+chemicals.
+
+
+Electrocatalysts are essential not only to accelerate the intrinsically slow CO2 RR but also to direct the
+electrolysis reaction towards the desired reaction products (product selectivity). In this context, it is not
+only the chemical nature of the catalyst itself which governs the resulting CO2 RR product distribution but
+also its morphological characteristics on various length scales. A new concept of CO2 RR catalyst design
+relies on the electrodeposition of foam-type materials, which offer a large surface area that is accessible
+to reactants (e.g. H2 O, H2 , and CO2 ). Copper-based materials are the only known metallic CO2 RR catalysts
+that can produce hydrocarbons and alcohols in significant amounts from CO2 electrolysis.
+
+
+Given below are thermodynamic data of selected substances:
+
+
+
+                                                    ⊖        −1          ⊖             −1       −1
+                                            △𝑓 H kJ mol                 S , J mol           K
+                   H2 O (l)                 -285.83                     69.95
+                   O2 (g)                   0                           205.15
+                   H2 (g)                   0                           130.68
+                   CO2 (g)                  -393.52                     213.79
+                   ethanol (l)              -276.00                     159.86
+                   n-propanol (l)           -302.54                     192.80
+
+
+                                                    ⊖                              ⊖
+  Table 1. Standard formation enthalpy △𝑓 H and standard entropy S for some substances under
+                           standard conditions (T = 298.15 K, p = 1 bar).

@@ -1,0 +1,63 @@
+                                                                                 XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+  Note 2: In some cases, two additional spots of side products of a very low intensity may be seen
+  in combined organic phase O1 and O2. In this case, calculate the Rf value for the most intense
+  spot(s).
+  Note 3: If the organic layer O2 still contains both starting material A and product B, repeat the
+  extraction with the Na2CO3 solution and water (steps No. II.5 and II.6). In this case, submit also
+  another TLC plate after the repeated extraction (Plate 2), spotting only standard A and organic
+  phase O2. Mark number 2 in a circle and your student code on the top of this TLC plate. Use a
+  fresh batch of eluent to develop TLC Plate 2.
+
+
+P1.2 Answer the following questions about your Plate(s). From Plate 1, calculate the Rf values of
+     standard A and product B. Provide the results rounded to 2 decimal places.
+
+       Based on the TLC analysis, your organic layer O1 contains:
+                           YES NO
+       Starting material A        
+       Product B                  
+
+       0.5 point for correct observation about starting material on Plate 1 (in accordance with TLC)
+       0.5 point for correct observation about product B (in accordance with TLC)
+
+       Based on the TLC analysis, your final organic layer O2 contains:
+                           YES NO
+       Starting material A        
+       Product B                  
+
+       0.5 point for correct observation about starting material on final plate (in accordance with
+       TLC)
+       0.5 point for correct observation about product B (in accordance with TLC)
+
+       Max 2 points for the correct preparation and development of the TLC plate 1:
+       (labelling of the plate with number 1 and student code, start line and eluent front line, initial
+       position of the spots, labels of the spots, developed spots in circles)
+       −0.5 points for any from the above missing, no negative total points
+
+       Calculation of the Rf(A) = distance of the spot from start line/distance between the
+       start and eluent front lines
+       Rf(A) = reported by the student
+       Rf(A)* Rf value calculated by the Scientific Committee (SciC) for the starting material based
+       on the submitted TLC plate 1
+       1 point for the calculation of the Rf value
+       1 point for the agreement with the SciC result:
+       Rf(A)* + 0.02 ≥ Rf(A) ≥ Rf(A)* − 0.02 1 point
+       Rf(A)* + 0.02 > Rf(A) 0 points
+       Rf(A)* − 0.02 < Rf(A) 0 points
+
+       Master value (MV) = 0.67 (determined from parallel data collected on practical exam day)
+       Max 4 points for the calculated Rf value
+       MV – 0.07 ≤ Rf(A)* ≤ MV + 0.07        4 points
+       MV − 0.07 > Rf(A)* > MV – 0.14
+                                                    Rf (A)* –- (MV –- 0.14)
+                             Number of points = (                           ) × 4 points
+                                                              0.07
+       MV + 0.07 < Rf(A)* < MV + 0.14
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                               11

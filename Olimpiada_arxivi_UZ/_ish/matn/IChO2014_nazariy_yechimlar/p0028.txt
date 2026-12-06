@@ -1,0 +1,40 @@
+Similarly, for HB:
+
+Solving the equation gives:  = 0.573
+- The percentage of dissociation of HA = 65.5 %
+- The percentage of dissociation of HB = 57.3 %                   2 points
+
+
+4. A buffer solution is added to solution Y to maintain a pH of 10.0. Assume no
+change in volume of the resulting solution Z.
+Calculate the solubility (in mol·L–1) of a subtancce M(OH)2 in Z, given that the anions
+A– and B– can form complexes with M2+:
+M(OH)2         M2+ + 2OH–          Ksp = 3.10 ×10-12
+M2+ + A–              [MA]+            K1 = 2.1 × 103
+[MA]+ + A–            [MA2]            K2 = 5.0 × 102
+M2+ + B–               [MB]+           K’1 = 6.2 × 103
+[MB]+ + B–             [MB2]           K’2 = 3.3 × 102
+
+Solution:
+M(OH)2           M2+ + 2OH–                    Ksp = 3.10 ×10-12
+H2O          H+ + OH–                          Kw = 1.00 × 10-14
+M2+ +       A–       [MA]+                     K1 = 2.10 × 103
+[MA]+ + A–           [MA2]                     K2 = 5.00 × 102
+M2+    + B–          [MB]+                     K’1 = 6.20 × 103
+[MB]+ + B–           [MB2]                     K’2 = 3.30 × 102
+Solubility of M(OH)2 = s = [M2+] + [MA+] + [MA2] + [MB+] + [MB2]
+pH of Z = 10.0
+
+                                               M                       Eq.1
+
+At pH = 10.0
+
+
+
+[MA+] = K1[M2+][A-–] = 2.1 × 103 × 3.10 × 10–4 ×[A–] = 0.651 ×[A–]            Eq. 3
+[MA2] = K1K2[M2+][A-]2 = 325.5× [A–]2                                        Eq. 4
+
+
+                                                                                      28
+      th
+The 46 IChO – Theoretical Examination. Official English Version

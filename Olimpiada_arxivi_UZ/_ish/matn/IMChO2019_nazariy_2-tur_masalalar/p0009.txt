@@ -1,0 +1,45 @@
+53rd International Mendeleev Olympiad, 2019                                                               Saint Petersburg
+2nd theoretical tour                                                                                             Problems
+                                                                    Y       Y-CH3
+                                                        S2
+                                                  (C15H23N6O5S)                        S3
+                                                                    methylase
+                  O                  O   O
+                  P                  P   P
+               HO   O        +    HO   O   O                                                      NH2
+                  O                  O   O
+                                                                             hydrolase        N             N
+
+                                                              transferase                         N         N
+                                                                                                                O
+                                   O   O   O                                                      HO
+                                   P   P   P                                                                         OH
+          N          O
+               N                 O   O   O   O                        synthase                         HO
+H2N                                O   O   O              S1                           S4
+                                                                                                       adenosine
+              N HO         OH
+      N
+                         adenosine triphosphate               C19H23N7O6    C20H25N7O6
+
+4.        Determine the charge of S2 (note that substrates S1, S3, and S4 are neutral species).
+Determine the structures of S1 – S4 (note that S1 is a zwitter ion in an aqueous solution at
+pH 7). Select two substrates of S1 – S4 that can be encoded by the compound X.
+5.        Determine the structures of A, B, and M.
+      Treatment of 0.001 mol of M with equivalent amount of propylamine led to the formation of a
+polymer with the molar mass of 36050, the monomer conversion being 90%. Note that the
+mechanism of polymerization of M is similar to that of the product formation in the hereunder
+scheme.
+                                              O
+
+      S       O NaOH              O               O       O             O        HCl          O              HO
+                         S            O               O         S           O            HO           S             O
+
+6.        Write down the two-step mechanism of the chain growth (propagation) observed
+upon polymerization of M and determine the yield at each of the steps (following the
+direction corresponding to the chain growth).
+
+
+
+
+                                                          -9-

@@ -1,0 +1,50 @@
+22. Organonitrogen Compounds:
+The Compounds of Life
+Nitrogen-containing compounds, such as amino acids, proteins, dyes, and medicines play
+a crucial role in different aspects of our everyday lives. We shall explore some of their
+classes in this task.
+Amines are used as organic bases, for example in polymer and drug synthesis. Historically,
+amines were made using the Gabriel synthesis, which was developed by Siegmund Gabriel
+in 1887. In this reaction, a primary alkyl halide reacts with potassium phthalimide in an
+S N 2 reaction, which is followed by reaction with hydrazine. Gabriel synthesis is a key step
+in the synthesis of the 2,3-dihydro-1H-indolizinium salt as shown below.
+                         O
+
+                K    N
+
+     Cl                                            [Pd] catalyst           N 2H 4
+                         O
+                                            A                I
+                                                                    B                 C
+                                                                                    C11H13N
+
+
+
+                                  N
+
+
+
+                                      BF4
+
+
+             2,3-dihydro-1H-indolizinium salt
+
+
+
+                             Palladium-catalyzed cross-coupling reaction
+                                       (Sonogashira coupling)
+
+                                      +               [Pd] (cat.)
+                    R1        H             R2 X                    R1         R2
+                                                        base
+   Note: More commonly, the reaction employs a palladium catalyst as well as copper co-catalyst.
+
+
+22.1.     Draw the structures of compounds A–C.
+22.2.     Determine the number of signals in the 1H NMR spectrum of the final compound
+          (indolizinium salt)?
+
+
+
+
+56th IChO Preparatory Problems                                                                104

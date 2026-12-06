@@ -1,0 +1,36 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 11. Fluorescence, phosphorescence and quenching
+
+Molecules can exist in different electronic spin states known as singlet and triplet states. A singlet
+state has all electron spins paired (total spin, S = 0), while a triplet state has two unpaired electrons
+with parallel spins (S = 1). Transitions between these states govern important luminescence
+processes such as fluorescence (singlet → singlet) and phosphorescence (triplet → singlet).
+Understanding the decay kinetics of these excited states is essential for interpreting emission
+lifetimes, nonradiative losses, and designing efficient photonic materials.
+
+When a molecule absorbs a photon (hv), an electron is promoted to a higher energy level, called
+an excited state (S1). This process is called excitation (Exc. with rate Iabs). From this excited state
+(S1), the molecule can lose energy in different ways. It can undergo internal conversion (IC with
+rate constant kIC), where energy is lost non-radiatively as heat through changes in vibrational states.
+Alternatively, it can return to the ground state (S0) by emitting a photon (hv); this process is
+called fluorescence (Fluo. with rate constant kF). The excited singlet state (S1) can also convert to
+an excited triplet state (T1) through intersystem crossing (ISC with rate constant kISC). The triplet
+state has a longer lifetime, and the molecule may return to the ground state (S0) by emitting a
+photon (hv), known as phosphorescence (Phos. with rate constant kP), or by losing energy as heat
+through non-radiative decay (Non.rad. with rate constant kN). If a quencher is present, it can
+accept the excitation energy, causing the molecule to return to its ground singlet state (S0) without
+emitting light.
+
+
+
+
+1.   Choose the correct option: “For electron excitation, the wavelength of the absorbed photon
+     must be …”:
+     a) higher than that of the fluorescence wavelength
+     b) equal to that of the fluorescence wavelength
+     c) lower than that of the fluorescence wavelength
+
+
+                                                   43

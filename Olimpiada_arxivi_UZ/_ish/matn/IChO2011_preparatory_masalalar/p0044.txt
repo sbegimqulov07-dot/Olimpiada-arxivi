@@ -1,0 +1,39 @@
+                                                      Preparatory Problems, Theoretical
+
+Besides [4+2] cycloadditon reaction, the compound 1 can also undergo [2+2] cycloadditon
+reactions. For example, the dienophile 1 undergoes a cycloaddition reaction with ketene
+(general formula, R2C=C=O). When the dienophile 1 is reacted with 2,2-dichloroacetyl
+chloride (ketene equivalent) in the presence of a base, an isomeric mixture of H and I is
+formed.
+
+           CH3                     O
+                   O
+                           Cl2HC       Cl
+               N
+          S
+                                            H + I
+                              Et3 N
+          O O
+
+           1
+
+a) Draw the structures of compounds A, B, C, D, E, and F with the correct stereochemistry.
+b) Draw the structure of ketene obtained in situ from 2,2-dichloroacetyl chloride.
+c) Draw the structures of H and I.
+Part B (Synthesis of left side of ascochlorin)
+In order to synthesize the left side of the molecule (Part B), the aromatic compound J is used
+as starting material (PG is a protecting group for OH). Reaction of J with strong base
+(butyllithium, BuLi) forms the lithiated compound K. Treatment of this intermediate with
+copper(I) iodide and then with epoxide gives compound L. Reaction of this compound with
+thionyl chloride (SOCl2) produces compound M. In order to combine part A and part B, Wittig
+reaction is planned. For this purpose compound M is reacted with triphenylphosphine (PPh 3)
+and then the product of this reaction is treated with BuLi to get the intermediate Wittig
+reactant N. Finally coupling is achieved by reaction of N with aldehyde G, which yields O, the
+main skeleton of ascochlorine. In order to remove (CH 3)3Si group, O is treated with dilute
+acid solution which gives compound P. The ascochlorine synthesis is completed by five
+more steps.
+
+
+
+
+                                                 44

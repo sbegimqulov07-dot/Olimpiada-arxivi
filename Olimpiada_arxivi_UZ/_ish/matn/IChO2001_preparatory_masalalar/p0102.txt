@@ -1,0 +1,47 @@
+                                33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+       vii.   Generally, the fcc structure with a six coordination number is stable in
+              the cation/anion radius ratio range 0.414 to 0.732. That is, if 0.414 <
+              r+/r- < 0.732 then, the resulting ionic structure will generally be NaCl
+              type fcc.
+
+b.
+
+       i.     Bragg's law states λ = 2dhkl Sin(θ)
+
+              154 pm = 2 × d200 Sin(15.8° )
+                          154 pm       154 pm
+              d200 =               °
+                                     =          = 283 pm
+                       2 × Sin(15.8 ) 2 × 0.272
+              Thus, the separation between the (200) planes of NaCl is 283 pm.
+
+       ii.    Length of the unit cell edge, a = d 100 = 2 × d200
+
+              a = 2 × 283pm = 566 pm.
+
+       iii.   Since it is an fcc lattice,
+
+              cell edge, a = 2(rNa+ + rCl-)
+
+              radius of sodium ion r Na+ = a - 2 rCl- = 566 - 362 = 102 pm
+                                             2             2
+
+c.
+
+       i.     The difference in an hcp and a ccp arrangement is as follows:
+
+              The two 'A' layers in a hcp arrangement are oriented in the same
+              direction making the packing of successive layers ABAB.. and the
+              pattern repeats after the second layer whereas, they are oriented in the
+              opposite direction in a ccp arrangement resulting in a ABCABC…
+              packing pattern which repeats after the third layer.
+
+              The unit cell in a ccp arrangement is based on a cubic lattice whereas
+              in a hcp arrangement it is based on a hexagonal lattice.
+
+       ii.    Packing fraction = Volume occupied by 4 atoms
+                                     Volume of unit cell
+
+
+82Mumbai, India, July 2001                                                             82

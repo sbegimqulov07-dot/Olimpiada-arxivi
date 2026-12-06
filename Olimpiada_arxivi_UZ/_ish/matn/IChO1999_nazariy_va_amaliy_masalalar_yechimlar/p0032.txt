@@ -1,0 +1,50 @@
+                               Ts of solution is           4.54           C
+                                                                                            6 marks
+                                                                  -1 mark for incorrect temperature.
+                                                                -1 mark for incorrect heat of fusion.
+
+Problem 2                                                                                   20 points
+
+
+                                              PART   A
+2-1.    On adding 1.00 mL of HCl, what species reacts first and what would be the product?
+         Species which reacts first is                 A 2-                      0.5 mark
+
+         The product is                               HA—                        0.5 mark
+
+2-2.    What is the amount (mmol) of the product formed in (2-1)?
+
+         mmol of product =                  1.00 x 0.300 = 0.300                    0.5 mark
+
+
+2-3.    Write down the main equilibrium of the product from (2-1) reacting with the solvent?
+                                   HA- + H2O           H2A + OH-
+                                                                                              1 mark
+2-5.    What are the amounts (mmol) of Na2A and NaHA initially present?
+
+        Calculation:
+
+         At pH 8.34 which is equal to (pKa1 + pKa2)/2 all A2- are protonated as HA—.
+         Therefore no. of A2- initially present in the solution = 0.300 x 10.00
+                                                                    = 3.00 mmol
+         At pH 10.33 , the system is a buffer in which the ratio of [A2-] and [HA—] is equal to
+         1. Thus
+         [HA—] initial + [HA—] formed    =       [A2- ]initial - [HA— ]formed
+                                    —
+         The amount of initial HA = 3.00 – 0.300 - 0.300 mmol = 2.40 mmol
+
+         mmol of Na2A =                                  3.00                         2.0 marks
+
+         mmol of NaHA =                                  2.40             2.5 marks
+
+2-5.    Calculate the total volume of HCl required to reach the second equivalence point.
+        Calculation:
+         Total volume of HCl required              = [(2 x 3.00) + 2.40]/0.300
+                                                   = 28.00 mL
+
+PART B
+
+2-7.    Calculate the absorbance at 400 nm of Solution III.
+        Calculation:
+
+Version 22.30   Page 3 of 69

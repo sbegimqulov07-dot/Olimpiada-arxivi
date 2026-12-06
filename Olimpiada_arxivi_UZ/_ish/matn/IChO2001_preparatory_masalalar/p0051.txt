@@ -1,0 +1,50 @@
+                                 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+Problem 22 Coenzyme chemistry
+
+The protective outer cell wall in bacteria has D-alanine as one of the building blocks.
+However, metabolically only L-amino acids are available. Bacteria make D-alanine by
+inverting the L-alanine. The structure of L-alanine is given below :
+
+      H
+ Me         COOH
+
+
+          NH2
+
+ L-alanine
+
+
+The abstraction of α-proton from L-alanine and reprotonation of the resultant
+carbanion from the opposite side appears to be a simple process. However, it is not
+easy to deprotonate alanine unless its NH2 group is masked and Cα-H is activated as
+an acid.
+
+Both these steps are brought about by the coenzyme pyridoxal phosphate (PLP) in
+the presence of the enzyme alanine racemase. The following observations made in
+certain model reactions will help you appreciate the role of PLP as the coenzyme.
+
+Under favorable experimental conditions, benzaldehyde can be used as a reagent to
+racemize alanine. In other words, it can mask the amine group and activate the Cα-
+H of alanine making it more acidic.
+
+
+                       CHO
+
+
+
+ L-alanine                       D / L-alanine
+                      Base
+
+a.         Propose a stepwise mechanism for this base catalyzed racemisation of L-
+           alanine involving benzaldehyde as the reagent.
+
+Compared to benzaldehyde, PLP is a somewhat complex molecule. With the help of
+a few carefully designed aromatic aldehydes, good insight about the role of PLP as a
+coenzyme can be obtained.
+
+
+
+
+ Mumbai, India, July                                                                      31
+                                                                                         31

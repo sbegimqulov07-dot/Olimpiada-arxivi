@@ -1,0 +1,49 @@
+30th International Chemistry Olympiad Preparatory Problems
+                          OCH 3                   OCH 3                   OCH 3
+
+
+
+
+                                  CH 3                    CH 3                    CH 3
+
+                         C-1                     C-2                      C-3
+
+
+      Of these three structures only two, C-1 and C-2 fit the NMR data. Hence C-3 is
+      discarded at this stage at least as far as the final answer is concerned.
+c).   Any three Diels Alder products derived from C-1 to C-3 would be acceptable as
+      an answer to part three since they will all contain an intramolecularly bonded
+      hydroxyl. Whilst this is relatively easy to answer the unique solution to the
+      problem requires more thought.
+      Distinguishing between C-1 and C-2 as the correct answer for C is not possible at
+      this stage of the problem. At the end however it becomes clear that answers
+      which have been generated through either D-1 or D-11, that is the cycloadducts of
+      C-1 are not acceptable since they will not be demethylated with BCl3. This
+      reagent at least at -10o is selective for cleaving methyl ethers peri to a carbonyl;
+      in this regard it is more selective than BBr3 The full solution, shown above, is
+      worked through for the correct isomer C.
+                    OH    O                                      OH   O         CH 3
+                                         OCH 3
+
+
+                                                                                         OCH 3
+                          O       CH 3                                O
+                                                                      D-11
+                         D-1
+
+
+      However even here there is the possibility of another outcome but not one which
+      can yield chrysophanic acid. The regiochemistry of the cycloaddition shown
+      above is in fact the one found in practice but the Diels Alder reaction could have
+      proceeded to give the alternative isomer as shown below. This would not lead to
+      chrysophanic acid and since this structure was given in the question the student
+      can deduce the answer. However it is worth pointing out that as a synthesis this is
+      not truly unambiguous and could not have been used as a proof of the structure of
+      chrysophanic acid. Given this information it is possible to answer Question d)
+      which really addresses the regiochemistry of the cycloaddition of C-2 and the 5-
+      hydroxynaphthalene-1,4- dione
+
+
+
+
+90                                                               Melbourne, Australia, July 1998

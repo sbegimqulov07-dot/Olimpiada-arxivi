@@ -1,0 +1,49 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 3
+  a)   Determination of the spontaneous direction of the reaction.
+
+          Oxidation process (process 1): Zn → Zn2 + + 2 e
+                                               1
+          Reduction process (process 2): 2 H+ + O 2 + 2 e → H 2 O
+                                               2
+
+          The reduction potentials for the two above processes are: E1o = − 0.762 V and
+          E o2 = 1.229 V . The standard potential of the overall process (the concentrations of Zn2+
+          and H + equal unity) is:
+
+          E o = Eo2 − E o1 = 1. 991 V.
+
+
+          The Gibbs free energy, ∆Go , of the process equals:
+
+          ∆Go = − n F Eo = − 3.842 × 105 J mol−1
+
+
+          Because ∆Go is negative, Zn undergoes spontaneous dissolution.
+
+
+   b)     During the dissolution of Zn the concentration of Zn2 + increases and that of H +
+          decreases. The process ceases when the concentrations of Zn2 + and H + reach such
+          values that the newly established potential of the process, E, as established through the
+          Nernst equation, equals zero.
+
+                     R T cZn2 +
+          E = Eo −      ln 2
+                     nF    c H+
+
+                               R T cZn2 +                       c 2+
+          E = 0. 000 V when        ln 2 = 1. 991 or when ln Zn2 = 155. 0 . The latter relation
+                               nF     c H+                       c H+
+                                                        c 2+
+          gives after rearrangement the following ratio: Zn2 = 2. 068 × 1067 .
+                                                         cH +
+          Based upon the above ratio, one may evaluate the concentrations of Zn2 + and H + when
+          the process ceases. The concentration of H + decreases twice as fast as the concentration
+          of Zn2 + increases. Thus the new concentration of Zn2 + and H + can be described through
+          the following equations:
+
+
+
+
+   Montréal Canada, July 1997                                                                          39

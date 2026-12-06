@@ -1,0 +1,56 @@
+                              31st International Chemistry Olympiad Preparatory Problems
+             XC              :       0.20              0.40 0.60 0.80
+                        o
+             aC = PC/ P C :          0.12 0.28 0.48 0.75
+             XA              :       0.80 0.60 0.40 0.20
+             aA = PA/ P oA :         0.78 0.53 0.29 0.11
+             The activities of both chloroform and acetone are less than the mole fractions
+             indicating negative deviation from ideal behavior.
+
+b)    (i)    From the Gibbs-Helmholtz equation,
+                    dlnX1       ∆H οfus
+                            =                                                    (1)
+                      dT        RT 2
+             Where X1 is the mole fraction of the liquid solvent and ∆H ofus , the heat of
+
+             fusion of pure solvent. If ∆H ofus is independent of T over a moderate range of
+                                                               °
+             temperature, we my integate Eq.(1) from Tf , the freezing point of pure
+             solvent at X1 = 1, to T, the temperature at which solid solvent is in
+             equilibrium with liquid solvent of mole fraction X1. The result is
+                                    ∆H οfus 1 1
+                     ln X1    =             ( o− )                              (2)
+                                      R       Tf   T
+
+             By expressing X1, in terms of X2, the mole fraction of the solute:
+                                    ∆H οfus T − Tfo
+                     ln (1-X2) =            (        )                          (3)
+                                      R        T.Tfo
+             If X2 is small (corresponding to a solution), then
+                     ln (1-X2) ~ -X2
+             The freezing point depression is T of - T = ∆Tf . Since ∆Tf is small in
+             comparison to T of , we may set the product TT of ~ T of 2 . These changes
+             convert Eq. (3) to
+                             ∆H οfus ∆T f
+                    X2 =            .                                            (4)
+                                R     o2
+                                       Tf
+             In dilute solution, X2 = n2/(n1 + n2) ~ n2/n1 .
+                                                                                n2
+             The molality m2 is related to the amount of n2 of solute by m2 =      x 1000
+                                                                                w1
+             where w1 is the mass in grams of solvent.
+
+             For the solvent n1 = w1/M1 , where M1 is its molar mass.
+             Then X2 = m2M1/1000.
+             Rearrangement of Eq. (4) and substitution for X2 yields
+                                       2
+                             M 1 RTfo
+                    ∆Tf ~                . m2                                   (5)
+                             ∆H f . 1000
+             The freezing point depression or cryoscopic constant Kf defined as
+
+
+
+
+Bangkok, Thailand, July 1999                                                             29

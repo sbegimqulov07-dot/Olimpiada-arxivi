@@ -1,0 +1,47 @@
+                                                             Preparatory Problems, Theoretical
+
+c) When a strong base is gradually added to a solution containing Zn 2+ ions a white
+   precipitate of Zn(OH)2 first forms (Ksp = 1.2×10-17 for Zn(OH)2). To a 1.0 L solution of
+   5.0×10-2 mol Zn2+ ions, 0.10 mol OH- is added. Calculate the pH of this solution.
+
+
+Zn(OH)2 (s)              Zn2+(aq) + 2 OH-(aq)                  Ksp = 1.2 10-17 = 4x3
+
+       [OH-]     2.89 10-6 Thus, pOH           5.54 and pH     8.46
+
+
+d) When more base is added to the solution, the white precipitate of Zn(OH)2 dissolves
+   forming the complex ion Zn(OH)42-. The formation constant for the complex ion is
+   4.6×1017. Calculate the pH of the solution in part (c) when 0.10 mol OH- ion is added
+   (assuming the total volume does not change).
+
+
+ Zn(OH)2 (s)              Zn2+(aq) + 2 OH-(aq)        s
+
+ Zn2+(aq) + 4 OH-(aq)              Zn(OH)42-(aq)
+ Zn(OH)2(s) + 2 OH-(aq)              Zn(OH)42-(aq)   K = KspKp = 1.210-174.61017= 5.5 = (   )
+               , [OH-]          0.060    Thus, pOH        1.22 and pH   12.78
+
+
+e) A mixture containing only NaCl and NaNO3 is to be analyzed for its NaNO 3 content. In an
+   experiment, 5.00 g of this mixture is dissolved in water and solution is completed to 100
+   mL by addition of water; then a 10 mL aliquot of the resulting solution is treated with Zn
+   under basic conditions. Ammonia produced during the reaction is passed into 50.0 mL of
+   0.150 M HCl solution. The excess HCl requires 32.10 mL of 0.100 M NaOH solution for
+   its titration. Find the mass % of NaNO3 in the solid sample.
+
+
+ nH
+
+ nN OH
+ nNH     (                  )
+ In 100.0 mL solution                       NH3 is produced
+ n(NaNO3) used       n(NH3) formed =
+ Amount of NaNO3 present in the solution= 4.2910-2 mol85.0 g·mol-1= 3.65 g
+
+  % NaNO3 in the mixture = (            )  100 = 72.9% NaNO3 by mass.
+
+
+
+
+                                                     17

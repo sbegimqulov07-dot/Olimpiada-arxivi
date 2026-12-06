@@ -1,0 +1,46 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY     Preparatory problems: THEORETICAL
+
+
+
+ Problem 25. Spectrophotometric Determination of an
+ Antihistaminic Drug
+Spectrophotometric procedures are simple, rapid, and accurate methods that can be utilized for
+the determination of drug molecules. The method is based on formation of a complex between
+two reagents. Many complexes are colored and absorb in the visible region; thus they can be
+determined spectrophotometrically.
+
+An antihistaminic drug, D, acts as an electron donor group and complexes with a π-acceptor, S.
+Absorbance of the resulting complexes recorded at relevant maxima (460 nm) with respect to
+drug concentration shows a linear tendency with good correlation coefficients.
+
+                                           𝐷 + 𝑆 ⇌ 𝐷𝑆
+                                                   [𝐷𝑆]
+                                           𝐾=
+                                                  [𝐷][𝑆]
+
+where [DS], [D], and [S] represent the equilibrium concentrations of the DS complex, D, and S,
+respectively.
+
+                                       𝐶𝐷 = [𝐷] + [𝐷𝑆]
+
+where CD is the overall concentration of the drug.
+
+At a wavelength where only the formed DS complex absorbs light, the following expression
+holds:
+
+                                          𝐴 = 𝜀𝐷𝑆 𝑙[𝐷𝑆]
+
+where l is the length of the measuring cuvette.
+
+The binding equilibrium constant of the complexation can be calculated using the Benesi–
+Hildebrand equation, which depends on the experimental conditions where one of the
+component species should be present in large excess so that its concentration is not altered on
+formation of complex.
+
+                                   𝐶D     1    1     1
+                                       =    +      ×
+                                   𝐴DS   DS DS K   𝐶S
+
+
+
+                                                                                            93

@@ -1,0 +1,61 @@
+                               𝑘1 [𝐼][𝑀− ] = 𝑘2 [𝐴1 ] + 𝑘3 [𝑀𝐻][𝐴1 ]
+                             𝑘1 [𝑃1 ][𝑀− ] = 𝑘2 [𝐴2 ] + 𝑘3 [𝑀𝐻][𝐴2 ]
+                                                 ⋯
+                            𝑘1 [𝑃𝑛−1 ][𝑀− ] = 𝑘2 [𝐴𝑛 ] + 𝑘3 [𝑀𝐻][𝐴𝑛 ]
+
+3. The rate of disappearance of the monomer MH is:
+                                                        𝑛
+                                     𝑑[𝑀𝐻]
+                                   −       = 𝑘3 [𝑀𝐻] ∑[𝐴𝑖 ]
+                                       𝑑𝑡
+                                                       𝑖=1
+    From the previous question, we have:
+                                          𝑛                             𝑛
+
+                         (𝑘2 + 𝑘3 [MH]) (∑[A𝑖 ]) = 𝑘1   [M − ]   ([I] + ∑[P𝑖 ])
+                                         𝑖=1                           𝑖=1
+    hence, from the relation obtained at question 1:
+                                𝑛
+                                                  𝑘1 [M − ][I]0
+                               ∑[A𝑖 ] =
+                                           𝑘1 [M − ] + 𝑘2 + 𝑘3 [MH]
+                                  𝑖=1
+    The concentration of [M-] is related to the ion pair [MNa] via the equilibrium constant
+           [Na+ ][M− ]
+    𝐾° =                 . If we neglect the concentration of the intermediates Ai, the
+             [MNa]
+    electroneutrality condition imposes [Na+] = [M-]. Hence:
+                                        [M − ] = √𝐾°[MNa]
+    Finally, the disappearance rate of monomer MH is:
+                              d[MH]        𝑘1 𝑘3 [MH]√𝐾°[MNa][I]0
+                            −         =
+                                 d𝑡     𝑘1 √𝐾°[MNa] + 𝑘2 + 𝑘3 [MH]
+
+4. If we assume that the acid base reaction between A1 and MH is the rate determining step,
+   then k2 >> k3[MH] and 𝑘1 √𝐾°[MNa] ≫ 𝑘3 [MH], so the rate expression can be simplified
+   as:
+                             d[MH]        𝑘1 𝑘3 √𝐾°[MNa]
+                           −         =                      [I]0 [MH]
+                                d𝑡      𝑘1 √𝐾°[MNa] + 𝑘2
+    In this case, the monomer reaction order is equal to 1 and the conversion rate of the
+    monomer is:
+                      [MH]0 − [MH]                   𝑘1 𝑘3 √𝐾°[MNa]
+                  𝜏=                  = 1 − exp (−                     [I]0 𝑡)
+                          [MH]0                     𝑘1 √𝐾°[MNa] + 𝑘2
+
+    On the contrary, if we assume that k2 << k3[MH] and 𝑘1 √𝐾°[MNa] ≪ 𝑘3 [MH], the rate
+    can be rewritten as:
+                                   d[MH]
+                                −          = 𝑘1 √𝐾°[MNa][I]0
+                                     d𝑡
+    The monomer reaction order is then equal to 0 and the conversion rate of the monomer is:
+                                 [𝑀𝐻]0 − [𝑀𝐻] 𝑘1 √𝐾°[𝑀𝑁𝑎]
+                            𝜏=               =            [𝐼]0 𝑡
+                                    [𝑀𝐻]0         [𝑀𝐻]0
+
+5. The conversion of monomer versus time of the two limiting cases is thus:
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                             22

@@ -1,0 +1,32 @@
+                               (200) plane           (110) plane
+
+
+
+Problem 3
+     High-energy radiation can cause chemical reactions in substances. Radiolysis of water
+is one of the most important radiation-chemical processes. In particular, hydrogen gas is
+evolved. Release of H2(g) from aqueous solution of radium bromide was first observed by
+German scientist F. Giesel in 1902. Marie Curie compared this phenomenon with
+"electrolysis without electrodes".
+     In the first experiment water was subjected to g-radiation from 60Со source, weighting
+2 g. The half-life period of 60Со equals t½ = 5.3 years. Contribution of g-decay to overall
+radiation constitutes 0.1% (there is also b-decay). The energy of one g-quantum equals
+1.332 MeV. The radiation-chemical yield of hydrogen G = 0.047 μmol∙J-1. Assume that
+radiolysis occurs under the action of g-rays only, and they are completely absorbed by the
+water. 1 eV = 1.6∙10–19 J.
+     In the second experiment hydrogen was produced by electrolysis with the current 8 A.
+Faraday constant F = 96485 C×mol–1. The duration of both processes was 1 hour.
+1.   a) Write down the equations of the processes at anode and cathode; b) Compare the
+volumes of hydrogen (at normal conditions), evolving in radiolysis and electrolysis of
+water.
+     If a diluted solution of Fe(HSO4)2 is exposed to ionizing radiation one can get Fenton’s
+reagent - a mixture of hydrogen peroxide and a salt of Fe(II), which is used for water
+purification from organic pollutants of phenol series. Below are the reactions of oxidation of
+p-hydroxybenzoic acid (B):
+                              Н2О2 + Fe2+ ® Fe3+ + OH– + OH·                    (k1)    (1)
+                                         B + Н2О2 ® Bох                         (k2)    (2)
+                                         В + OH· ® Bох                          (k3)    (3)
+                                 Н2О2 + OH· ® НО2· + Н2О                        (k4)    (4)
+                                     OH· + Fe2+ ® Fe3+ + OH–                    (k5)    (5)
+
+                                              -3-

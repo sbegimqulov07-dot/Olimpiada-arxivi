@@ -1,0 +1,42 @@
+30. Polyurethane network
+We aim to create a novel polyurethane network using hexamethylene diisocyanate (HDI,
+OCN-(CH 2 ) 6 -NCO), poly(ethylene glycol) (HO-(CH 2 CH 2 O) n -H, M n = 500 g/mol), and a
+"homemade" polyol crosslinker. Initially, we convert the hydroxyl groups of the cross-
+linking polyol into acetates using acetic anhydride. Subsequently, the obtained product,
+i.e., the acetylated polyol, along with the initial polyol, undergoes gel permeation
+chromatography. The results are as follows:
+
+              M n / g/mol M w / g/mol        Ip
+   Sample 1       1383        2531          1.83
+   Sample 2       1240        2232          1.80
+
+For the polyurethane synthesis, we mix 1.6820 g of HDI, 4.0000 g of poly(ethylene glycol),
+and a sufficient amount of cross-linking polyol to ensure an equal number of hydroxyl and
+isocyanate groups.
+30.1.   Determine the average number of hydroxyl groups per molecule in the cross-
+        linking polyol.
+30.2.   Calculate the mass of cross-linking polyol required for the polyurethane
+        synthesis?
+The reaction between isocyanate and hydroxyl groups is modeled by the following
+equation. Moving forward, we disregard changes in volume and temperature, and assume
+equal reactivity between identical groups in different chemical environments:
+        ~~~NCO + HO~~~ → ~~~NHCOO~~~
+You can model the time evolution of the process using a simple kinetic law with an order
+of 1 for each reactant.
+After 3 hours of the reaction, a sample was withdrawn, and the subsequent GPC result is
+as follows:
+
+              M n / g/mol M w / g/mol        Ip
+   Sample 3       1227        3288          2.68
+
+
+30.3.   Calculate the conversion after 3 hours?
+Crosslinking polymers leads to gelation, a sudden increase in viscosity. A simple model
+predicts that this gel point occurs when M n becomes infinitely high.
+30.4.   Identify the conversion corresponding to the gel point in this model.
+30.5.   Determine the reaction time at which the reaction reaches the gel point.
+
+
+
+
+56th IChO Preparatory Problems                                                       132

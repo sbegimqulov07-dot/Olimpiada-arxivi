@@ -1,0 +1,48 @@
+                                                           Preparatory Problems, Practical
+
+Problem 34 Synthesis and analysis of Aspirin
+Aspirin, acetylsalicylic acid is both an organic ester and an organic acid. It is used
+extensively in medicine as an analgesic, pain releiver and as a fever-reducing drug. It is
+generally prepared by reaction of salicylic acid with acetic anhydride according to the
+following reaction.
+                                                              O
+        O                     O
+                                                                      H
+                 H                CH 3                            O                  O
+            O
+                      +      O                                            +   CH 3
+                                  CH3                         O                      OH
+         OH
+                             O
+                                                          O       CH3
+
+salicylic acid            acetic anhydride          acetylsalicylic acid      acetic acid
+
+
+The amount of acetylsalicylic acid can be determined by titrating with a strong base such as
+sodium hydroxide.
+
+
+CH3CO2C6H4CO2H(aq) + OH-(aq) → CH3COOC6H4COO-(aq) + H2O(l)
+
+However, being an ester acetylsalicylic acid is easily hydrolyzed, hence, during a normal
+titration with a strong base the alkaline conditions break it down leading to errors in analysis.
+Thus, a back titration method is applied, in which in the first step, all the acid present in
+solution is completely hydrolyzed by excess strong base such as NaOH. The aspirin/NaOH
+acid-base reaction consumes one mole of hydroxide per mole of aspirin. The slow
+aspirin/NaOH hydrolysis reaction also consumes one mole of hydroxide per mole of aspirin,
+Thus, the number of moles of NaOH added should be more than twice that of aspirin. Then,
+the amount of excess hydroxide is determined by titration with standard acid solution.
+
+In this experiment, acetylsalicylic acid will be prepared. The total amount of acid present will
+be determined by using a back titration method.
+Chemicals and reagents
+
+   Salicylic acid, CH3CO2C6H4CO2H
+   Acetic anhydride, CH3C2O3CH3
+   Phosphoric acid, H3PO4 or sulfuric acid, H2SO4, concentrated
+   Ethanol, C2H5OH
+   Sodium hydroxide, NaOH 0.50 mol·L-1
+
+
+                                              101

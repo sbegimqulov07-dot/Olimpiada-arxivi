@@ -1,0 +1,54 @@
+                                                                               Q2-2
+IChO
+
+
+
+                                                                                          English (Official)
+
+
+
+    A.1     The enthalpy change, Δ𝐻, of eq. 3 is positive regardless of the temperature.          8pt
+
+
+
+
+            Calculate the equilibrium constants, 𝐾, for eq. 3 at very low (think of 𝑇 → 0) and
+            very high (think of 𝑇 → +∞) temperatures. Assume that the reaction remains
+            unchanged at these temperatures and that Δ𝐻 converges to a constant value
+            for high temperatures.
+
+
+                                                Δ𝐻 ∘   Δ𝑆 ∘
+  Δ𝐺∘ = Δ𝐻 ∘ − 𝑇 Δ𝑆 ∘ = −𝑅𝑇 ln 𝐾 → ln 𝐾 = −          +
+                                                𝑅𝑇      𝑅
+                Δ𝐻 ∘         Δ𝑆 ∘
+  (𝐾 = exp [−        ] exp [      ])
+                𝑅𝑇            𝑅
+  𝑇 → 0: As Δ𝐻 ∘ > 0, ln 𝐾 converges to −∞ and therefore 𝐾 = 0.
+                     Δ𝑆 ∘
+  𝑇 → +∞: ln 𝐾 →
+                      𝑅
+  Given that Δ𝑆 ∘ per 1 mole is 𝑁A 𝑘B ln 𝑊 = 𝑅 ln 2, 𝐾 = 2.
+  8 points in total:
+  3 points for the correct answer for 𝑇 → 0,
+  5 points for the correct answer for 𝑇 → +∞.
+  Partial points:
+  If neither the correct answer for 𝑇 → 0 nor that for 𝑇 → +∞ is obtained: 2 points for showing that
+            Δ𝐻 ∘    Δ𝑆 ∘
+  ln 𝐾 = −        +      .
+             𝑅𝑇      𝑅
+  If the correct answer for 𝑇 → +∞ is not obtained: 2 points for showing that 𝑊 = 2.
+
+The ΔH of the following process can be explained by molecular vibrations.
+
+
+
+
+At 𝑇 = 0 K, the vibrational energy of a diatomic molecule whose vibration frequency is 𝜈 [s−1 ] is expressed
+as:
+
+
+
+
+Wherein 𝑘 is the force constant and 𝜇 the reduced mass, which is expressed in terms of the mass of the
+two atoms in the diatomic molecule, 𝑚1 and 𝑚2 , according to:

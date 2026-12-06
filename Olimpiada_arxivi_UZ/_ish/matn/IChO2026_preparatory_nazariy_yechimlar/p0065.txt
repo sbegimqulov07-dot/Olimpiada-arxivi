@@ -1,0 +1,23 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 19. Carbohydrates as chiral pools
+1. When azide acts on A, a nucleophilic substitution reaction occurs with an inversion of
+configuration, and B is formed. When the protecting groups are removed, C is obtained, and then
+upon reduction, X is obtained.
+
+
+
+
+2. Reactions: MeOH, HCl with D-glucose leads to the formation of methyl glucoside, which then
+yields benzylidene acetal D. Reaction of D with TsCl: OH group (3-OH) reacts with TsCl and
+then in basic conditions, the other OH group (2-OH) attacks the tosylate and forms the epoxide
+E. Next, E is reduced with LiAlH4, forming an OH, which upon benzoylation leads to F. The
+reaction of F with H2, Pd(OH)2/C leads to hydrogenolysis of the benzylidene group, which is
+followed by protection of the OH with TBDPSCl. Further oxidation in the Swern reaction yields
+G, which through the Wittig reaction yields H. After reduction and hydrolysis, H yields I.
+
+
+
+
+                                              65

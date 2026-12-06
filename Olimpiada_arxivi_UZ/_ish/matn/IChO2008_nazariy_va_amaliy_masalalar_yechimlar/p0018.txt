@@ -1,0 +1,48 @@
+Name:                                                               Code: XXX-
+
+Problem 6                                                    7% of the
+total
+         6a 6b 6c 6d 6e 6f 6g Task 6
+         3 5 3 6 6 12 10 45
+
+
+
+A feathery, greenish solid precipitate can be observed if chlorine gas is bubbled into water
+close to its freezing point. Similar precipitates form with other gases such as methane and
+noble gases. These materials are interesting because vast quantities of the so-called
+methane-hydrates are supposed to exist in nature (comparable in quantity with other
+natural gas deposits).
+These precipitates all have related structures. The molecules of water just above its
+freezing point form a hydrogen-bonded structure. The gas molecules stabilize this
+framework by filling in the rather large cavities in the water structure forming clathrates.
+The crystals of chlorine and methane clathrates have the same structure. Their main
+characteristics are dodecahedra formed from 20 water molecules. The unit cell of the
+crystal can be thought as a body-centered cubic arrangement built from these
+dodecahedra which are almost spherical objects. The dodecahedra are connected via
+additional water molecules located on the faces of the unit cell. Two water molecules can
+be found on each face of the unit cell. The unit cell has an edge dimension of 1.182 nm.
+There are two types of cavities in this structure. One is the internal space in the
+dodecahedra (A). These are somewhat smaller than the other type of voids (B), of which
+there are 6 for each unit cell.
+
+a)       How many type A cavities can be found in a unit cell?
+
+     2
+
+b)       How many water molecules are there in a unit cell?
+
+     46 = 20x2 (dodecahedra) + 6x2 /2 (faces)
+
+c)       If all cavities contain a guest molecule, what is the ratio of the number of water to the
+         number of guest molecules?
+
+     46:8 = 5.75
+
+d)       Methane hydrate is formed with the structure in c) at temperatures between 0-10 °C.
+         What is the density of the clathrate?
+
+    A unit cell has a volume of 1.1823 nm3 = 1.651 nm3. 2 pt
+    It contains 8 methane and 46 water molecules with a mass of 957 g mol –1/ NA =
+    1.589·10-21 g.       2 pt
+    The density is 1.589/1.651 = 0.962 g/cm3.      2 pt
+40th IChO Theoretical Problems, Official English version                                      18

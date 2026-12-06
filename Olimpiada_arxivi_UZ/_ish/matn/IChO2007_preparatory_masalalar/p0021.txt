@@ -1,0 +1,48 @@
+5. Obtain the rate equation for toluene formation. Determine the reaction order. Express
+the effective activation energy via the activation energies of elementary steps.
+
+
+
+
+Problem 10. ASYMMETRIC AUTOCATALYSIS – AMPLIFICATION OF CHIRAL ASYM-
+METRY
+
+
+Living nature is homochiral: almost all natural amino acids have L-configuration, sugars –
+D-configuration. One of the possible explanations of this phenomenon is based on the
+concept of asymmetric autocatalysis. In some reactions chiral products can serve as cata-
+lysts of their own formation: the larger is the content of one of the enantiomers the faster is
+its synthesis.
+
+
+1. The simplest equation for autocatalysis is: A + P ® 2P, where P is product. Reaction
+can be performed under various conditions: either in a closed system when reagents are
+mixed only once, or in an open system where reagent A is being continuously added to the
+mixture so that its concentration is maintained constant.
+
+
+Write the kinetic equations and draw the kinetic curves for product P in the closed and
+open systems. Assume that the initial concentration of P is non-zero but small.
+
+
+The first reaction of asymmetric autocatalysis was discovered in the early 1990-s. Addition
+of diisopropylzinc to pyrimidine-5-carbaldehyde in toluene leads to the mixture of enanti-
+omers X1 and X2, which after hydrolysis is transformed to enantiomeric alcohols Y1 and Y2:
+
+                  N             O      (i-Pr)2Zn                 1 M HCl
+                                                      X 1, X 2             Y 1, Y 2
+                                             o
+                      N             toluene, 0 C
+
+
+
+2. Draw the structure of enantiomeric pairs X and Y, and show the configuration of the
+stereocenter.
+
+
+It turned out that the presence of small amounts of any product (Y1 or Y2) selectively ac-
+celerates the formation of that specific product which leads to enantiomeric enrichment of
+
+
+
+                                                 21

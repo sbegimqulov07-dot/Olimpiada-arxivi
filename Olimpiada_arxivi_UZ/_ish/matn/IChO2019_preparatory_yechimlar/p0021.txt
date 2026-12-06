@@ -1,0 +1,56 @@
+4. Replace [2] in the above equation by [1] + [“excess”] and the relation is found.
+
+                                   𝑘1 𝑘2 [1]([1] + ["excess"])
+                          𝑟=                                        [4]
+                               𝑘−1 + 𝑘1 [1] + 𝑘2 [1] + 𝑘2 ["excess"] tot
+
+    It is easy to show that
+                            𝑎                       𝑘1 𝑘2
+                                  =
+                         1 + 𝑏[1]   𝑘−1 + 𝑘1 [1] + 𝑘2 [1] + 𝑘2 ["excess"]
+
+5. The rate of the reaction is expressed as r = 1 / V × (dn / dt) where dn is the amount of matter
+   that has been transformed in the reaction with molar heat rH during the time dt.
+   Consequently, the heat flow during time dt is dq = dnrH = rH V r dt.
+
+6. Correct answer: Experiment A because the initial concentration in reactant was higher.
+
+7. Correct answer: Experiment A because if more product has been formed, it implies that
+   more catalyst turnovers have been achieved.
+
+8. Correct answer: True because in the case of product inhibition, the formation of the product
+   would hamper the reaction and thus the more product the less efficient the reaction.
+
+9. Correct answer: True because catalyst deactivation is occurring with time and therefore the
+   more turnovers have been achieved the more likely catalyst deactivation is to happen.
+   Moreover, catalyst deactivation implies that less catalyst is present and thus the rate
+   decreases.
+
+10. Correct answer: True because the rates of the two reactions with same excess but different
+    initial concentration do overlap.
+
+11. Correct answer: True; in that case, the reaction of Experiment C with the same excess but
+    larger initial concentration has a rate lower rate than that of Experiment D. Therefore, either
+    catalyst deactivation or product inhibition is taking place. If product inhibition is the reason
+    for the observed behavior, then setting an experiment for Experiment D where more product
+    is present right from the start would create a situation similar to that observed in Experiment
+    C and thus the curves should overlap. If the curve obtained remains similar to that observed
+    for Experiment D then product inhibition is not the investigated factor and catalyst
+    deactivation is.
+
+
+
+
+Problem 13. Nylon 6
+1. The initial initiator concentration is equal to the sum of the concentrations of the remaining
+   initiator in solution and of the initiator in the ionic or neutral polymer chain:
+                                                𝑛          𝑛
+
+                                [𝐼]0 = [𝐼] + ∑[𝑃𝑖 ] + ∑[𝐴𝑖 ]
+                                               𝑖=1        𝑖=1
+
+2. If we apply the steady state approximation to all the Ai we obtain:
+
+
+
+51st IChO – Preparatory problems – Solutions                                                     21

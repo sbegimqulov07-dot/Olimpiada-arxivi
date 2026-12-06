@@ -1,0 +1,41 @@
+30th International Chemistry Olympiad Preparatory Problems
+      arises via the dependence of vibrational energy spacings, in molecules, on the
+      masses of the molecule's constituent atomic nuclei. While the details of this
+      mechanism need not concern us here, it is useful to note that compounds featuring
+      light isotopes (eg. 1H19F) have slightly lower bond strengths than analogous
+      compounds featuring heavier isotopes (e.g. 2H19F).
+      This "isotope effect" is often of little or no importance at room temperature, but it
+      can be crucial in the chemistry of low-temperature regions. One type of widely-
+      studied environment which is characterized by very low temperatures (typically
+      10 K – 20 K) is that of the dense interstellar clouds, which are the large clouds of
+      gas and dust from which stars ultimately form. Deuterium fractionation in cold
+      interstellar clouds occurs by a variety of processes, including the following
+      mechanism:
+                         H2 + D           →       HD + H                     (1)
+
+                         HD + D           →       D2 + H                     (2)
+
+      Thermochemical parameters relevant to reaction (1) are:
+               ∆H°f(H2(g)) = 0 kJ mol-1               S°(H2(g)) = 130.57 J K-1 mol-1
+               ∆H°f(HD(g)) = 0.33 kJ mol-1            S°(HD(g)) = 143.69 J K-1 mol-1
+               ∆H°f(H(g)) = 216.00 kJ mol-1           S°(H(g)) = 114.60 J K-1 mol-1
+               ∆H°f(D(g)) = 219.76 kJ mol-1           S°(D(g)) = 123.24 J K-1 mol-1
+
+      [Enthalpies of formation are zero Kelvin values (more appropriate to interstellar
+      temperatures than would be 298 K measurements); entropies are 298 K values,
+      but for our purposes can be assumed temperature-independent].
+a).   Determine the free-energy change ∆G° for reaction (1), at T = 20 K and at T =
+      1000 K. In which direction is this reaction spontaneous, if the initial
+      concentrations of all reactants and products are equal?
+b).   What does the sign of ∆H° (i.e., positive or negative) tell us about the respective
+      bond strengths of H2 and HD? What does the sign of ∆S° tell us about reaction
+      (1) in the forward direction, and what is the physical basis for the sign of ∆S°?
+c).   Now consider reaction (2). What is the sign of ∆H°, and of ∆S°, for reaction in
+      the forward direction? If you assume that the enthalpy and entropy changes are
+      equal in magnitude to those found in a), calculate the free energy change and
+      predict the direction of spontaneous reaction at 20 K, and at 1000 K.
+d).   Molecular hydrogen (in its various isotopic forms) is present in much higher
+      concentrations than atomic hydrogen (and atomic deuterium) in interstellar
+
+
+12                                                       Melbourne, Australia, July 1998

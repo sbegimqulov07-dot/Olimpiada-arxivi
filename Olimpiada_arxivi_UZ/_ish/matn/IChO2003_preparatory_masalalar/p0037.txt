@@ -1,0 +1,70 @@
+3. Yes
+4. 85.6 kcal/mol
+5. (171.9 − 85.6) kcal/mol = 86.3 kcal/mol or (86.3/NA) kcal/molecule = 1.43 x 10-23
+kcal/molecule.
+6. ~1.1 Å
+7. ~1.6 Å
+Problem 4: Electrochemistry: Nicad batteries
+2NiO(OH) (s) + 2H2O + 2e−       2Ni(OH)2 (s) + 2OH−           Ec0 = −0.490 V
+           RT          2
+Ec = Ec0 −    ln OH − 
+           2F        
+Cd (s) + 2OH−      Cd(OH)2 (s) + 2e−                          Ea0 = +0.809 V
+           RT       1
+Ea = Ea0 −    ln
+           2 F OH −  2
+                      
+Cd (s) + 2NiO(OH) (s) + 2H2O ←            → 2Ni(OH)2 (s) + Cd(OH)2 (s)
+                                   disch arg e
+                                        
+                                      ch arg e
+
+E = Ea – Ec = Ea0 − Ec0 = 0.809 V – (-0.490 V) = 1.299 V.
+700 mAh = 0.700 A x 3600 s = 2520.0 C
+               2520.0
+2520.0 C →               moles of Cd = 0.013 moles of Cd → 0.013x112.4 = 1.47 g of
+              2 ⋅ 96485
+Cd.
+Problem 5: Boiler
+Tank capacity: m = V ρ = 4 m3 x 0.73 g cm-3 = 2920 kg
+Heating power P = 116 kW
+                                                      116 kJ s −1
+Consumption rate
+                                 m
+                                  t
+                                     =
+                                          ∆h
+                                             P
+                                                  =         7     −1
+                                                                                 (                )
+                                                                      = 2.70 x 10 -3 kg s −1 = 9.73 kg h −1
+                                                    4.3x10 J kg
+                                               m
+                                           m           2920 kg
+Operation duration t =                         =                   −1
+                                                                       = 1.08 x 10 8 s = 300 h = 12.5 days
+                                         m                  -3
+                                                  2.70 x 10 kg s
+                                             t
+CnH2n+2 + ½(3n+1) O2 → nCO2 + (n+1)H2O
+  m CO 2               44n               22
+                 =                =                 This ratio does not depend heavily on n; for a
+ m C n H 2 n + 2 14n + 2                     1
+                                      7+
+                                             n
+representative value of n = 10, the ratio takes the value of 3.1.
+            m Cn H2n +2
+Since                         = 9.73 kg h -1 ,
+                  t
+                m C n H 2 n + 2 m CO 2
+m CO 2 =                                      = 9.73 kg h -1 x3.1 = 30.2 kg h -1
+                     t          m Cn H 2n +2
+
+Problem 6: Ammonium nitrate
+Mixing is endothermic and the process is adiabatic, thus heat has to be provided by
+the solution itself. Since water is at its freezing point, it will tend to freeze, but the
+solution created will experience a depression of freezing point due to the presence of
+
+
+
+                                                   43

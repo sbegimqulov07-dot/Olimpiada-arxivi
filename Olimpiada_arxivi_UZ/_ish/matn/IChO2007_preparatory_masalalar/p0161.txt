@@ -1,0 +1,54 @@
+                                                Cl
+                                                                       CH3
+                                                     R
+
+                                                             O     O
+                                                             CH3
+
+its brutto-formula being either (C7H6Cl)-(C5H8O2)n-(C5H7O2) or (C7H6Cl)-(C5n+5H8n+7O2n+2).
+From the ratio of intensities of a + (b or c) to those of (c or b) + d + e + f + g = 6:111 one
+concludes that the peak of (C5n+5H8n+7O2n+2) corresponds to 111×6/6 = 111 protons. So, 8n
++ 7 = 111, or n = 13. Finally, the polymer structure is:
+                                       Cl            CH3
+                                                                         CH3
+
+
+
+                                                             13
+                                            O                O     O             O
+
+                                            CH3                                  CH3
+
+
+
+
+Problem 26. IONIC POLYMERIZATION
+
+
+1. All compounds containing double bonds (including cyclic unsaturated compounds thio-
+phene (e) and pyrrole (l)) can be polymerized according to radical mechanism. In case of
+aromatic heterocycles, the radical on a propagating chain is stabilized by interaction with
+the conjugated system of double bonds:
+
+
+                 R•                     S                S
+                                                                             S             S
+                                                                   R
+                                C                                                      S       C
+                      R
+          S                 S
+
+
+
+
+Thus, radical polymerization is possible for compounds a-f, h, j-l.
+
+
+Electron acceptors, such as nitrile (a), carbonyl (f), or nitro (k) groups stabilize negatively
+charged macroions (see structure below). Compounds containing such groups can be po-
+lymerized according to anionic mechanism.
+
+
+
+
+                                                 161

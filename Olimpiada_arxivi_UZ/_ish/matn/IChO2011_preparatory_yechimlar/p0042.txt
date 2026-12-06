@@ -1,0 +1,56 @@
+                                                                           Preparatory Problems, Theoretical
+
+d) Show that the suggested mechanism is consistent with the rate law determined
+     experimentally.
+
+                                                  [B]
+                                                              [ ][B][ ]
+                                                    t
+
+                                [ ]          √          √[     ]
+
+
+                                                   (√ ⁄            )[A2]1/2[ ][ ]
+
+                                     [   ]              [ ]        [   ]
+ Since rate of reaction is
+
+ Rate of reaction              (√ ⁄              )[A2]1/2[ ][ ]                 [A2]1/2 [B2]
+
+
+                  (√ ⁄          )[ ]
+
+ Therefore, suggested mechanism is consistent with experimental results.
+e) Calculate the dissociation enthalpy of A2 bond using the following information:
+         At 400 K, when [A2] is 1.0×10-1 mol·L-1, [A] is 4.0×10-3 mol·L-1.
+
+         When the first experiment is repeated at 425 K, the initial reaction rate increases to a
+          three-fold value.
+
+         Activation energy of the slowest step is 45.0 kJ.
+
+
+ Since                        (√ ⁄           )[ ]
+
+ To find dissociation enthapy of A2 we should find k2 both at 400 and 425 K.
+
+         (4.0         )2/0.10
+
+                 √                                                              (       )
+
+ k2 at 425 K          n                             (          )            (       )
+
+ At 425 K rate of first experiment increases 3 times. Therefore;
+
+ koverall at 425 K;                          ⁄
+
+
+
+
+                                         √
+
+
+ √                                K(425)
+
+ n                        (      )                       H
+                                                                   42

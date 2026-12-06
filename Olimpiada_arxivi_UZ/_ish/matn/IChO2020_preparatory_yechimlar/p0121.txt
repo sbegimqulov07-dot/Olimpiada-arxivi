@@ -1,0 +1,35 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: THEORETICAL
+
+
+iii) The standard rutin solutions of 1.0, 5.0, 10.0, 20.0, 30.0, and 50.0 mM have been prepared
+and Ipa values of these solutions have been obtained from related CVs as demonstrated in the
+following Table.
+
+                     Table. Ipa values for various rutin standard solutions.
+                                   Crutin/mM        Ipa/A
+                                       1.0            1.11
+                                       5.0            6.43
+                                      10.0           12.62
+                                      20.0           24.73
+                                      30.0           36.20
+                                      50.0           58.55
+
+Note that all of the CVs have been obtained by using same working electrode beyond this
+experiment.
+
+17.8. Draw a calibration curve for the rutin determination method.
+
+17.9. Write a mathematical equation for the calibration curve.
+
+17.10. Calculate the rutin amount in the vitamin P tablet as wt %.
+
+17.11. Calculate the calibration sensitivity and limit of detection (LOD) of this method for a
+signal to noise ratio (S/N) of 3.0.
+
+                                        𝑘×𝑠𝑏𝑙𝑎𝑛𝑘
+Note: Limit of detection:      𝐿𝑂𝐷 =       𝑚
+
+
+
+
+                                                                                           119

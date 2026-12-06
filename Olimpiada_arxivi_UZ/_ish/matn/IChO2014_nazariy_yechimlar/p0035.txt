@@ -1,0 +1,40 @@
+                                                                           ( Equation 3)
+
+Substitute Equation 2 into Equation 3:
+
+                                                                                 (Eq. 4) 1pt
+
+Substitute Equation 4 into Equation 1:
+
+
+
+                                                                                (Eq.5)
+
+The material balance equation with respect to the catalyst is
+[NiLL’]0 = [NiLL’] + [NiL] + [NiLAr(Cl)] + [NiLAr(Cl)NHR]                                2 pts
+
+
+
+
+                                                                                         3 pts
+
+
+
+
+                                                                                 Equation 6
+Substituting Equation 6 into the differential rate for [ArCl]:
+
+                              , results in the following predicted rate law expression for
+
+the reaction mechanism:
+d[ArNHR]/dt = - d[ArCl]/dt =
+ k2[ArCl] [NiL] = k1k2k3k4 [ArCl][NiLL’]0[NaOtBu][NH2R]
+/{k-1k3k4[NH2R][NaOBu][L’] + k1k3k4[NaOBu][NH2R] + k1k2k4[ArCl] + k1k2k3 [ArCl]
+[NH2R][NaOBu]}                                                     4 pts
+
+
+
+
+                                                                                             35
+      th
+The 46 IChO – Theoretical Examination. Official English Version

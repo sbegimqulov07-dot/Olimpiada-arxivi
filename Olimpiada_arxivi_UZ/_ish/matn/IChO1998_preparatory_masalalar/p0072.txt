@@ -1,0 +1,38 @@
+30th International Chemistry Olympiad Preparatory Problems
+       Using Mr(X) obtained in b), we determine that 50 mL of X is equivalent to 0.433
+       moles.
+       M = 0.433 moles / 0.4503 kg = 0.961 mol kg-1.
+       We can now evaluate the 'dissociation factor' i:
+       i = 1.903/0.961 = 1.980.
+       Thus, the dissociation of X into two fragments appears virtually quantitative in
+       aqueous solution. Alternatively, if we assume that i = 1, we can say that the molar
+       mass of X obtained by this method is 120.6 g mol-1 / 1.980 = 60.9 g mol-1.
+d).    First, calculate the number of moles of hydroxide consumed by this reaction:
+       Moles (OH–) = 1.247 mol L-1 × 33.60 × 10-3 L = 4.190 x 10-2 moles.
+       Now, since the reaction is monitored by pH, we can assume that this is in some
+       sense an acid-base titration. Therefore, the number of moles of OH– have reacted
+       with an equal quantity of H+, yielding water. (This argument is necessary to help
+       determine the mass of solvent):
+       Mass of solution = vol. × density = 58.50 mL × 1.003 g mL-1 = 58.68 g
+       Mass of solute = (mass of Yi–) + (mass of Na+)
+       Mass of Yi– = mass (X) – mass (H+) × moles (OH–)
+        = (25.00 mL × 1.044 g mL-1 × 0.1*) – 1.00797 g mol-1 × 0.0419 moles = 2.57 g
+       Mass of Na+ = 22.990 × 0.0419 moles = 0.96 g
+       So mass of solvent = 58.68 g – (2.57 g + 0.96 g) = 55.15 g.
+       Now, using i M = ∆Tf / Kf, we obtain:
+
+       i M = 2.78 °C / 1.86 °C kg mol-1 = 1.495 mol kg-1.
+       The parameter i M represents the number of moles of dissolved species per kg of
+       water. These dissolved species are Na+ and Yi–. By multiplying through by the
+       mass of solvent, we obtain
+       moles (Na+) + moles (Yi–) = 1.495 mol kg-1 × 5.515 × 10-2 kg = 8.24 × 10-2
+       moles.
+       We have already determined moles (Na+) = moles (OH–) consumed, so
+       moles (Yi–) = 8.24 × 10-2 moles – 4.19 × 10-2 moles = 4.05 × 10-2 moles.
+       Since moles (Yi–):(Na+) = 1:1.03, we determine from the freezing-point analysis
+       that the salt formed has the formula Na+Y–. By comparing the mass of Yi– (found
+
+* 0.1 = dilution factor [50 mL X diluted to 500 mL, in c)]
+
+
+58                                                           Melbourne, Australia, July 1998

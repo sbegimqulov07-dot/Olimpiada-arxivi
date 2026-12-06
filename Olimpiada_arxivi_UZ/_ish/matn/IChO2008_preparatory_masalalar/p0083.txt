@@ -1,0 +1,49 @@
+40th International Chemistry Olympiad                               Preparatory Problems
+
+k)   It is practically the same, but the efficiency of the fuel cell is higher at higher
+     temperature.
+
+
+Problem 23
+a)   The atoms have analogous valence electron configurations, therefore the ionization
+     energy decreases with increasing size.
+
+b)   The superoxide ion is easily (and exothermically) formed by the addition of an
+     electron to a neutral molecule. To form a peroxide ion, another electron must be
+     added to this negative ion which requires considerable energy. In the oxide ion, the
+     double negative charge must be accommodated by a single atom and, in addition,
+     the O-O bond must also be broken.
+
+c)   The results are summarized in the following table. All values are in kJ/mol.
+
+             Energy required for the formation of Lattice   ∆rH
+                                                  energy (reaction)
+     Product metal ions    oxygen ions      total
+      Li2O         1336             904         2240     –2972       –732
+      Li2O2        1336             553          1889    –2578       –689
+     2 LiO2        1336             –86          1250    –1829       –579
+      Na2O         1190             904         2094     –2653       –559
+     Na2O2         1190             553          1743    –2335       –592
+     2 NaO2        1190             –86          1104    –1646       –542
+       K2O          996             904         1900     –2309       –409
+      K2O2          996             553          1549    –2064       –515
+      2 KO2         996             –86          910     –1446       –536
+
+d)   Li2O, Na2O2, KO2.
+
+e)   The energy required for the formation of the anion from O2 steeply increases in the
+     sequence O2– → O22– → O2– and so does the lattice energy released during the
+     formation of the corresponding ionic compound. (Peroxide has a greater charge than
+     superoxide, and oxide is smaller in size than peroxide.) The smaller the cation, the
+     greater are the lattice energies and also the differences between those of oxide,
+     peroxide, and superoxide. In the case of Li, the difference between the lattice
+     energies is large enough to compensate for the higher energy required to form the
+     oxide ion, thus Li2O is the most stable product. For larger cations, the lattice energy
+     differences are smaller and do not cover this energy requirement, so the anions with
+     progressively lower formation energies become preferred.
+     The preferred product in the reaction of Rb or Cs with O2 should be the superoxide,
+     even more so than for K. Indeed, this is actually the case.
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                         83

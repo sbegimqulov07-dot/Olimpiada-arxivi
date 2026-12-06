@@ -1,0 +1,45 @@
+                                      Predicting Indices
+
+19.1.       Starting from 𝑡6 = 100 s, all retention times can be calculated by iterative multiplication
+    with factor 𝑓 = 1.6:
+    𝑡7 = 1.6 ∗ 𝑡6 = 1.6 ∗ 100 s = 160 s
+    𝑡8 = 1.6 ∗ 𝑡7 = 1.6 ∗ 160 s = 256 s
+    𝑡9 = 1.6 ∗ 𝑡8 = 1.6 ∗ 256 s = 410 s
+    𝑡10 = 1.6 ∗ 𝑡9 = 1.6 ∗ 410 s = 655 s
+    Given the multiplicative nature, the formula log(𝑡𝑛 ) = 𝑎 ∗ 𝑛 + 𝑏 can be assumed. Using any two
+    data points, the following relationship can be found:
+
+    log(𝑡𝑛 ) = 0.204 ∗ 𝑛 + 0.775
+19.2.        Subtracting two consecutive data points, the following formula can be found:
+
+    log(𝑡𝑛+1 ) = log(𝑡𝑛 ) + 0.204
+19.3.       Based on the retention time, the leading and trailing n-alkanes are C7H16 and C8H18,
+    respectively. Using the formula, the retention index can be calculated:
+                      log (𝑡𝐗 /𝑡7 )             log (200 s/160 s)
+    𝑅𝐗 = 100 ∗ 𝑛 +                  = 100 ∗ 7 +                   = 747.5
+                      log (𝑡8 /𝑡7 )             log (256 s/160 s)
+19.4.        Using the formula, the retention time can be calculated:
+
+            𝑡′8 − 𝑡′7                           200 s − 180 s
+    𝑡′𝐗 =             ∗ (𝑅′𝐗 − 100 ∗ 𝑛) + 𝑡′7 =               ∗ (747.5 − 100 ∗ 7) + 180 s = 189.5 s
+               100                                  100
+    Using the hint, 𝑡𝐗 = 184.0 s is found instead.
+
+19.5.        (C15H31CO2)3C3H5 + 3 C2H5OH → 3 C15H31CO2C2H5 + C3H8O3
+
+19.6.      The linear series is 16.43, 17.38, 18.33, 19.28, and 20.23 min where the retention times
+    correspond to the formula: 𝑡′′𝑛+1 = 𝑡′′𝑛 + 0.95. They correspond to the n-alkanes with C18 to C22.
+
+    Thus, the retention indices of the three other peaks are:
+
+    18.13 min:       𝑅′′ = 1900 + 100 ∗ (18.13 − 17.33)/(18.33 − 17.38) = 1979
+    19.75 min:       𝑅′′ = 2100 + 100 ∗ (19.75 − 19.28)/(20.23 − 19.28) = 2149
+    19.99 min:       𝑅′′ = 2100 + 100 ∗ (19.99 − 19.28)/(20.23 − 19.28) = 2175
+
+    The peaks at 18.13 min and at 19.99 min have retention indexes 1979 and 2175, which are
+    “exactly” 200 in difference: they belong to the same family of saturated ethyl n-carboxylates. Using
+    rule 2), they are ethyl palmitate (C15H31CO2C2H5) and ethyl stearate (C17H35CO2C2H5).
+
+    Based on rules 1) and 2), the peak at 19.75 min is neither an n-alkane nor a saturated ethyl n-
+    carboxylate. As its retention index is 29 less than ethyl stearate, it corresponds to ethyl oleate
+    (CH3(CH2)7CH=CH(CH2)7CO2C2H5, exact location of double bond not important) based on rule 3).

@@ -1,0 +1,63 @@
+                                                                                               S7-6
+Theory - SOLUTIONS
+
+
+                                                                                                        English (Official)
+
+
+3. When E is saturated with SA , SB , SC , the catalytic turnover number (TON) for SC per site is 10200 min−1 ,
+and 2023 PA , PB , PC product molecules in total are synthesized per second. At the same time, no more
+than 5.94 ⋅ 106 molecules of PA and PB are detected to form per hour.
+
+
+4. At equimolar concentrations of SA , SB , SC , which are at least 1000 times lower than corresponding 𝐾𝑀
+values, the PA , PB , PC concentrations become proportional to the catalytic efficiency (𝜀𝑖 = 𝐾𝑘𝑖3 ), and their
+                                                                                                𝑀,𝑖
+ratio is 3 ∶ 2 ∶ 5, respectively.
+
+
+5. Two ESi complexes have equal rate constants for dissociation to E and Si . The activation barrier for
+                                                            −1
+the reaction of ESC into the initial compounds is 1266 J mol higher than for the reaction into the final
+products. Assume that the pre-exponential factors are equal for both reactions and 𝑇 = 25 ∘ C.
+
+                                             −1
+6. For E + Si reaction: 𝑘𝑐1 = 1.57 ⋅ 107 M s−1 and 𝑘𝑎1 = 𝑘𝑏1 .
+
+     7.5     Fill in the table on the answer sheet and provide your calculations.                                17pt
+             Hints:
+                  • Use information from 1. and 2. to find the relation between 𝐾𝑀,𝐴 , 𝐾𝑀,𝐵
+                    and 𝐾𝑀,𝐶 (<, >, =).
+                  • Information from 3. and 5. allows you to complete the first column (num-
+                    ber of active sites for each substrate) and the last row (all the constants for
+                    substrate SC ) of the table. Check that the sum of active sites is equal to 5.
+             From the information given in 1., we get that 𝐾𝑀,𝐶 < 𝐾𝑀,𝐵 (1pt), because the
+             lower the constant is, the higher affinity is observed.
+             From 2., the slope of the Eadie–Hofstee plot is −𝐾𝑀 as the corresponding linear
+             form of the MM equation is 𝑣0 = 𝑣𝑚𝑎𝑥 − 𝐾𝑀 [𝑆]           𝑣0
+                                                                         . We see two parallel lines on
+                                                                       0
+             the plot, thus, two 𝐾𝑀,𝑖 values are equal. The absolute value of the third slope
+             is smaller, therefore, it corresponds to 𝐾𝑀,𝐶 , and univocally we obtain 𝐾𝑀,𝐴 =
+             𝐾𝑀,𝐵 (1pt).
+             From the information given in 3., we obtain directly that 𝑘𝑐3 = 10200 min−1 =
+             170 s−1 (1pt) as the meaning of this constant is turnover number (TON) (when E
+             is saturated by S), i.e., the formation of a given number of product molecules by
+             one site per given time.Also, we could write the relation: 𝑥𝑘𝑎3 +𝑦𝑘𝑏3 +𝑧𝑘𝑐3 = 2023
+             s−1 ⟹ 𝑥𝑘𝑎3 +𝑦𝑘𝑏3 +𝑧⋅170 = 2023 (1pt), where 𝑥, 𝑦 and 𝑧 are the numbers of SA ,
+             SB , and SC active sites, respectively, with the sum of 5. The other condition tells
+             us that 𝑥𝑘𝑎3 +𝑦𝑘𝑏3 ≤ 5.94⋅106 /3600 s−1 = 1650 s−1 . From these two expressions,
+             we get 𝑧 ≥ 2023−1650
+                               170     = 2.19, i.e., there are 3 active sites for SC (𝑧 = 3) (1pt) in
+             enzyme E, and all joker active sites are responsible for the transformation of SC .
+             Consequently, there is just 1 active site for substrate SA (𝑥 = 1) (1pt) and 1 active
+             site for substrate SB (𝑦 = 1) (1pt).
+             Analysis of the information given in 4. gives the following. For low concentra-
+             tions of SA–C , we have [𝑆𝑖 ]0 ≪ 𝐾𝑀,𝑖 (𝑖 = A–C), and the rate equation (per active
+             site) can be converted to: 𝑣0 = 𝑘𝐾𝑖3 [𝐸]+[𝑆0 [𝑆𝑖 ]0
+                                                                 ≈ 𝐾𝑘𝑖3 [𝐸]0 [𝑆𝑖 ]0 . As [𝑆𝑖 ]0 are all equal,
+                                                    𝑀,𝑖     𝑖 ]0     𝑀,𝑖
+             and E is the same enzyme, we obtain that the concentration of a product Pi is
+             directly proportional to the ratio 𝜀𝑖 = 𝐾𝑘𝑖3 , known as catalytic efficiency. Con-
+                                                               𝑀,𝑖
+             sidering the number of sites, we get the following:

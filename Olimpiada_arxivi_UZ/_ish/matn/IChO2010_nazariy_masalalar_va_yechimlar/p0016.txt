@@ -1,0 +1,28 @@
+        42nd International Chemistry Olympiad
+               Tokyo, July 19-28, 2010
+
+
+
+
+c)   Calculate the maximum energy generated per mass of the lithium ion battery cell [kJ
+     kg-1]. Assume that the correct ratio for complete reaction between the cathode and
+     anode materials is used and the sum of the mass of electrodes is 50.0% of the total
+     mass of the battery cell. In comparison, the energy density of lead-acid batteries used
+     for vehicles is about 200 kJ kg-1.
+The mass of 1 mol LiCoO2 is 97.87 g
+The mass of 6 mol C is 12.01 × 6 g = 72.06 g
+The total mass of the electrode is (97.87 + 72.06) g = 169.93 g
+The mass of the cell is 169.93 / 0.500 g = 340 g
+The maximum energy generated is 357 kJ.
+Thus, the maximum energy per unit mass of the cell is 1050 kJ kg-1     (2 pts)
+
+
+d)   Because an aqueous solution cannot be used as an electrolyte, an organic solution is
+     used in the lithium ion battery cell. Give the chemical formula of the gas generated if
+     water is present in the electrolyte.
+H2 or H2 and O2 (1 pt)
+
+
+
+
+Theoretical Problems                                                             15/32

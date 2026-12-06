@@ -1,0 +1,51 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+NH4Cl              Ammonium chloride             Solid               H302, H319
+H2O2               Hydrogen peroxide             Aqueous solution    H271, H302, H314, H333, H402
+C20H12N3O7SNa      Eriochrome black T            Solid               H319
+C8H8N6O6           Murexide                      Solid               Not classified
+C15H15N3O2         Methyl red                    Solution            H225, H319, H371
+
+       Equipment and Glassware
+       Laboratory stand with burette clamp
+       Volumetric flasks, 250 cm3 (1) and 100 cm3 (4)
+       Titration flasks, 250 cm3 (3)
+       Burette, 25 cm3
+       Pipettes, 5, 10, 25 and 50 cm3 with pipette filler
+       Spectrophotometer with cuvettes (2, l = 1 cm)
+       Ion exchange chromatography column (recommended diameter ca 1.5 cm)
+       Hotplate
+
+       Procedure
+I. Determination of the metal ion concentration by alkalimetry and photometry
+When a solution of copper and zinc ions is passed through a column packed with a cation
+exchange resin, the ions are trapped on the resin, releasing an equivalent amount of H+ ions
+into the eluate. One of these ions forms a coloured species that enables its determination in the
+mixture by spectrophotometry.
+1. Fill the column with the strongly acidic cation exchange resin. A suitable height for the resin
+   in the column is 12–15 cm (recommended volume of the resin is 10–15 cm3).
+2. Add 50 cm3 of 2 M hydrochloric acid solution to the column and let the solution pass through
+   the column with a flow rate of 2 drops per second. Allow the level of the solution to fall just
+   above the level of the resin. Discard the eluate. Wash the column at the same flow rate with
+   deionised water until a neutral pH of the eluate is obtained. Check the pH of the dropping
+   eluate using the pH indicator paper. Allow the level of water to fall just above the level of the
+   resin. The column is now ready for use in the H+ cycle.
+3. Add 10.00 cm3 (V) of a sample stock solution to the column and let the level of the solution
+   drop just above the level of the resin. Then wash the column with deionised water at a flow
+   rate of 2 drops per second and collect the eluate into a 250 cm3 (Vel) volumetric flask. After
+   filling half of the flask, check the pH of the dropping eluate. If the pH = 7, the ion exchange is
+   finished; if the pH < 7, continue washing the column. After a neutral pH has been reached, fill
+   the flask up to the mark with deionised water.
+4. Alkalimetric titration: Pipette 50.00 cm3 (V1at) of the eluate stock solution into the titration flask
+   and add methyl red indicator. Titrate with the standard sodium hydroxide solution until the
+   first visible colour change of the indicator (V2at). Repeat the titration as necessary.
+5. Prepare two diluted standard Cu2+ solutions containing ammonia solution: pipette 5.00 cm3 of
+   the standard Cu2+ solution into one 100 cm3 volumetric flask and 10.00 cm3 of standard Cu2+
+   solution into the second 100 cm3 volumetric flask. Add 10 cm3 of the ammonia solution into
+   each flask and then fill each flask to the mark with deionised water. Label the flasks with the
+   concentrations of the prepared solutions as cmin and cmax.
+
+
+PREPARATORY PROBLEMS: PRACTICAL                                       www.50icho.eu             5

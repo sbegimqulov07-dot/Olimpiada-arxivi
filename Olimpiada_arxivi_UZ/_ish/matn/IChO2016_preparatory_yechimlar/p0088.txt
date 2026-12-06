@@ -1,0 +1,53 @@
+                        k3 (T2 ) A exp( −E A / (RT2 ))       ⎡ E ⎛ 1 1 ⎞⎤
+                                =                      = exp ⎢ A ⎜ − ⎟ ⎥ = 1.26
+                        k3 (T1 ) A exp( −E A / (RT1 ))       ⎣ R ⎝ T1 T2 ⎠ ⎦
+                        The concentration ratio has to be multiplied by 1/1.26 = 0.79, so the new value is
+                        0.342.
+
+
+Problem 27
+a)
+                                                                     O
+                              O
+                                      + Br2              Br                       + Br− + H+
+
+
+b)                      Br2 is the limiting reagent.
+
+c)                      The plot of the kinetic curve:
+
+                         600
+
+                         500
+
+                                                       y = -24.945x + 520.64
+     [Br2] (mmol/dm )
+ 3
+
+
+
+
+                         400
+                                                            R2 = 0.9996
+                         300
+
+                         200
+
+                         100
+
+                            0
+                                0             5    10         15             20        25      30      35
+                                                                   t (min)
+                        The kinetic curve is a straight line; therefore the process is zeroth-order with respect
+                        to Br2.
+
+d)                      As the process is zeroth-order with respect to Br2, and all the other reagents are in
+                        large excess, the rate is constant in each experiment. It can be simply calculated as
+                        v = [Br2]0 / tbreak
+                        where tbreak is the reaction time. The dependence of the rate on the reagent
+                        concentrations can be studied directly using this formula. Plotting the rate as a
+                        function of acetone concentration at constant acidity (0.100 mol/dm3) gives:
+
+
+
+88

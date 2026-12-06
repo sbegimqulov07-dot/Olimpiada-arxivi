@@ -1,0 +1,34 @@
+2. Monomers possess equal reactivity (r1 = r2 = 1). Thus, fraction of units A in the polymer
+is the same as that of monomers in the reaction mixture and is equal to ½. Besides, distri-
+bution of units along the chain is random. So we conclude that fractions of dyads AA, AB,
+BA and BB are equal (¼).
+
+
+Solution 1.
+Let us consider a long polymeric chain of N units. It contains N/2 of units A (with accuracy
+to one unit). The total number of dyads AB and BA is (N–1)/2, as there are N–1 dyads in
+the whole chain. The number of blocks in the chain exceeds the total number of dyads AB
+and BA by 1, and is equal to (N+1)/2, half of the blocks being composed of A. Thus, there
+are (N+1)/4 blocks of A in the chain. Then the average number of A units per block is:
+((N+1)/2) : ((N+1)/4) ≈ (N/2) : (N/4) = 2.
+
+
+Solution 2.
+Average lengths of blocks composed of A and B are equal due to symmetry of problem
+with respect to permutation (A, B). In the chain containing N units there are (N+1)/2 ≈ N/2
+blocks (see calculations in solution 1). Thus, the average length of block is N:(N/2) = 2.
+
+
+
+
+Problem 28. TUNNELING IN CHEMISTRY
+
+
+1. Energy profile is the symmetric double-well curve, where the minima correspond to sta-
+ble pyramidal geometries of ammonia and the maximum – to the unstable planar geome-
+try.
+
+
+
+
+                                             167

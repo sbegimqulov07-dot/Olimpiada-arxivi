@@ -1,0 +1,45 @@
+                                                          eg
+
+
+                                                                Δo
+
+                                                          t2g
+
+
+While six-coordinate octahedral complexes are the most common among the transition-metal
+complexes, four-coordinate complexes are also very frequently encountered. There are two types of
+four-coordinate complexes, tetrahedral and square planar complexes. Of these two, tetrahedral
+complexes have a lower steric repulsion between the ligands, and similarly to octahedral complexes,
+the energy splitting of their d-orbitals can be considered using crystal-field theory. In the tetrahedral
+crystal field (Figure 1b), the energy of the five degenerate d-orbitals is split into two sets of orbitals, e
+and t2 orbitals.
+
+4.   Draw the energy separation between the e and t2 orbitals with ΔT as the crystal-field splitting
+     parameter, where the subscript T signifies a tetrahedral arrangement. Classify the five d-orbitals
+     into e and t2 orbitals. Write the energies of e and t2 orbitals relative to the barycenter in units of
+     ΔT .
+
+When an aqueous solution containing the octahedral complex [Ti(H2O)6]3+ is irradiated with visible
+light, a d-electron is excited from the t2g to the eg orbital, which is accompanied by the absorption of
+green light (λ = 500 nm). Consequently, the aqueous solution takes on a red-purple color, which is the
+complementary color of green.
+
+5.   Calculate the energy separation ΔO (kJ mol–1) between the eg and t2g orbitals in [Ti(H2O)6]3+.
+
+Transition-metal complexes with carbon monoxide (CO) as a ligand are called metal carbonyls.
+Representative examples are the octahedral Cr(CO)6 and tetrahedral Ni(CO)4 complexes. The total
+number of electrons provided by the metal and ligands in a transition-metal complex is called the
+effective atomic number (EAN), and the 18-electron rule states that a complex is stable when the EAN
+is equal to the atomic number of noble gases. For instance, Cr and the CO ligands in Cr(CO)6 supply
+6 and 2 × 6 = 12 electrons, respectively; similarly, Ni and the CO ligands in Ni(CO)4 supply 10 and 2
+× 4 = 8 electrons, respectively, satisfying the 18-electron rule for each metal carbonyl. In addition to
+mononuclear metal carbonyls with one metal atom, there are also multinuclear metal carbonyls with
+multiple metal atoms and metal–metal bonds.
+
+6.   Draw the molecular structure of Mn2(CO)10 and Ir4(CO)12 and show that the EAN per metal atom
+     is 18.
+
+
+
+
+                                                     64

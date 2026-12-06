@@ -1,0 +1,35 @@
+In the following we note: M the monomer, A the initiator, and AMi the growing polymer with
+a degree of polymerization i. The rate constant for the propagation kp is the same for each stage
+of the chain growth. ka is the rate constant for the initiation stage. We assume that the initiation
+reaction is fast and goes to completion.
+3. Compare ka and kp.
+4. Express the disappearance rate of monomer M as a function of the rate constant kp, the
+   growing polymer concentration [AMi], the monomer concentration [M], and i.
+
+We consider that the active species concentration is constant and equal to C.
+5. Rewrite the disappearance rate of monomer M obtained in question 4 as a function of C,
+   [M], and kp.
+6. Deduce from this equation the half-life time denoted t½ of the polymerization reaction as a
+   function of kp and C.
+7. We now consider different synthesis conditions for styrene polymerization. Fill in with
+   molecules the mechanism presented below.
+
+
+
+
+8. Is this polystyrene synthesis regioselective? (Yes/No)
+
+Synthesis of Polydimethylsiloxane (PDMS)
+
+We now examine the synthesis of polydimethylsiloxane (figure below), also known as silicone.
+These polymers are usually used in sealants, adhesives, lubricants, medicine, cooking utensils,
+and thermal insulation.
+
+
+
+
+We will also consider cyclic and short polydimethylsiloxane molecules written Dn with n the
+number of Si atoms. For example, D5 is pictured below.
+
+
+51st IChO – Preparatory problems                                                                 40

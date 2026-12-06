@@ -1,0 +1,55 @@
+                                    TH
+                           THE 25        INTERNATIONAL CHEMISTRY OLYMPIAD, 1993
+
+
+
+PROBLEM 3
+      The interest of this problem lies in its relevance to the risk of poisoning by carbon
+monoxide owing to faulty or ill-adjusted heating systems. Cases of poisoning due to this
+cause are rather common. The student may be aware that the acceptable concentration of
+CO in air is ≤ 5 ppm and the maximum tolerable level is 50 ppm.
+      The following reactions occur in methane burner:
+      CH4(g) + 2 O2(g) → CO2(g) + 2 H2O(g)                           (I)
+      CH4(g) + 3/2 O2(g) → CO(g) + 2 H2O(g)                          (II)
+
+
+
+
+             Compound          CH4              O2        CO2       CO        H2 O
+
+                ∆H f
+                   0
+
+                     -1
+             (kJ mol )         –74.9             0      –393.5    –110.5    –241.8
+                   0
+                  S
+                 -1  -1
+             (J K mol )        186.2           205.0     213.6     197.6     188.7
+
+
+
+
+Questions:
+3.1   Calculate the equilibrium constants for both reactions at T = 1500 K assuming that
+      the values ∆H and ∆S are independent of the temperature.
+                       o            o
+
+
+3.2   Find the relationship between the mole numbers of oxygen and carbon monoxide at
+      equilibrium (T = 1500 K, p = 1 atm) when air is admitted into the burner in such
+      amount that the mole ratio CH4 : O2 is 1 : 2.
+      Assume the following volume composition of air: 80 % N2 and 20 % O2.
+      Make the approximation that n(CH4) ≅ 0 at equilibrium and justify it on the bases of
+      the answers to the question 3.1.
+3.3   Calculate the equilibrium mole fraction x of CO in the conditions given in the question
+      3.2. Assume that the mole fraction of CO is very small in comparison with that of
+      CO2 and consequently, the total number of moles does not appreciably vary during
+      the combustion. Justify this assumption.
+
+
+
+
+ THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2           531
+ Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

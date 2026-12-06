@@ -1,0 +1,44 @@
+                                                                Preparatory Problems
+
+
+
+
+f)         If the peaks in the 1H NMR spectrum of mod in organic solvent are numbered
+           1 to 6 from low to high chemical shift then the assignment is as follows:
+
+
+
+
+       Candidates are not expected to be able to completely assign peaks 1 and 3.
+
+
+
+Problem 28           A fossilized peptide
+a)         The mass of ion y1 can be used to determine the identity of the last amino
+           acid in the polypeptide. The y1 ion is one mass unit larger in size than the
+           corresponding amino acid; therefore the last amino acid must be Arg.
+
+           The y-series of ions is the most complete, comparison of the masses of
+           consecutive y-ions can be used to determine the sequence:
+
+
+     ion           m/z          Mass difference       Corresponding   Mass of amino acid
+                            between y(n) and y(n-1)    amino acid
+
+
+     y1            175.1
+
+
+     y2            272.2             97.1                  18               115.1
+
+
+     y3            401.2            129.0                  17               147.0
+
+
+     y4
+
+
+     y5            611.4
+
+
+                                             31

@@ -1,0 +1,49 @@
+nucleophilic substitution. 2-deoxy-2-(18F)fluoro-D-glucose once injected into the patient actively
+accumulates in cells of malignant tumors; this process is accompanied by decomposition of
+fluorine-18. This radionuclide is a β+ emitter – nucleus emits a positron (anti-electron). Positron
+interacts with an electron and after that annihilation occurs, which can be detected. This allows
+determining precisely the tumor sizes and type.
+
+
+2.1. Complete the nuclear reactions leading to various fluorine isotopes.
+                  18
+          a)           O + 11 H → …+ 18F                  n                     0.5 points
+
+          b)      … + 12 D → 18F + α                      20
+                                                               Ne               0.5 points
+                  19
+          c)           F + 12 D → 20F + …                 
+                                                                              0.5 points
+                  16
+          d)           O + … → 18F + 11 H + n             α or              0.5 points
+
+
+2.2. The decay mode of unstable light nuclei depends on the ratio between the number of neutrons
+and protons in them. If this ratio is greater than that for a stable isotope then the nucleus decays in a
+β–-mode, if it is smaller – in a β+-mode.
+Determine the type of decay for the nuclei in the table:
+
+
+                           11               20                17          14
+      Nucleus                С                   F                 F        C
+Decay mode                 β+               β-                 β+         β–
+                        0.5 points    0.5 points     0.5 points        0.5 points
+
+
+When nuclear reaction (a) is used for fluorine-18 preparation, the target material is presented as
+water enriched with H218O. The presence of usual water H216O leads to a side nuclear reaction with
+16
+     O, leading to the formation of isotope 17F.
+
+
+2.3. It is known that within five minutes after completion of irradiation of the target the ratio of
+radioactivities of 18F and 17F is 105. Assuming that irradiation time is short, the radioactivity of each
+isotope is proportional to the nuclear reaction yield and the mole fraction of a component in the
+irradiated target, calculate the mass fraction of H218O in the target. t1/2(18F) = 109.7 minutes,
+t1/2(17F) = 65 seconds. The ratio between nuclear reactions yields is   /          = 144.7.
+Radioactivity is:
+          A = λN, where N is the number of atoms, λ = ln 2 / t1/2                      1 point
+The initial ratio of radioactivities:
+
+
+                                                     27

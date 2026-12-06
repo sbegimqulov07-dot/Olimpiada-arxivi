@@ -1,0 +1,54 @@
+Task 12. Conductometric Titration
+         Conductivity detector is an electrochemical technique which applies alternating current
+(AC) signal to two identical electrodes. The applied AC signal induces ions to move in solution
+and switching of polarity of the AC voltage avoids electrolytic reaction at the electrode. As a result,
+the mobility of ions in solution relates to the conductivity of ions in solution. Conductivity probe
+was used in acid-base titration of 25.00 cm3 HCl vs 0.100 mol dm-3 NaOH. The conductivity signal
+was recorded during NaOH addition. The conductometric titration setup is shown in Fig 1. When
+standard NaOH solution was dropped under gravity force to the titration cell at 3 drops per second
+and the conductivity value from conductometer recorded, the plot of conductivity of solution vs
+titration time is shown in Fig 2.
+
+
+
+                                                                                              HCl vs NaOH
+                                                                        4000
+
+      NaOH
+                                                                        3000
+                                                  Conductivity, uS/cm
+
+
+
+
+                         Conductometer
+
+                                                                        2000
+
+
+
+                             Recorder                                   1000
+
+
+   HCl                    Conductivity probe                               0
+                                                                               0   50   100   150       200       250   300   350   400
+             Magnetic                                                                          Titration time, second
+              stirrer
+
+
+
+
+ Fig 1. Conductometric titration setup.                                 Fig 2. Plot of conductivity of an initial 25.00 cm3
+                                                                                         HCl vs titration time.
+
+
+         12.1) Explain why the slope of titration curve before and after the turning point is different.
+
+
+       12.2) Calculate the concentration of HCl, if the volume of NaOH of each drop is
+0.029 cm3 and the turning point is at 108 second.
+
+
+
+
+Preparatory problems: 49th IChO, Thailand, 2017                                                                                       20

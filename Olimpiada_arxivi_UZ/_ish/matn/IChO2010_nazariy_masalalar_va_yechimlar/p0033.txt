@@ -1,0 +1,55 @@
+              42nd International Chemistry Olympiad
+                     Tokyo, July 19-28, 2010
+
+
+
+
+e)       The signals of HTAB in 1.0 x10-2 mol L-1/1.0 x10-2 mol L-1 αCyD/HTAB are positioned
+         at 0.815 ppm. Calculate, to 2 significant figures, K for the complexation of
+         αCyD/HTAB.
+In 1.0 x10-2 mol L-1/1.0 x10-2 mol L-1 αCyD/HTAB,
+
+           s10/10 – sfree      0.815 – 0.740
+f10/10 = ------------------- = ---------------------- = 0.625
+           scomplex – sfree     0.860 – 0.740
+                                                                                                             3 pts
+     sfree, scomplex: chemical shift of HTAB in free, and complexed state
+     s10/10: chemical shift of HTAB in 10.0 mM/10.0 mM αCyD/HTAB
+     f10/10: mole fraction of complexed HTAB in 10.0 mM/10.0 mM αCyD/HTAB
+
+     [HG]
+K = ---------
+     [H][G]
+                 [HTAB]0 × f10/10                                       1.0 x10-2 mol L-1 × 0. 625
+     = ---------------------------------------------------------- = -------------------------------------------
+        {[αCyD]0 – f10/10 [HTAB]0}[HTAB]0(1 – f10/10) [1.0 x10-2 mol L-1 × (1 – 0. 625)]2
+                               2 pts                                        2 pts
+                  2
+     = 4.4 × 10
+
+K: 4.4 × 102                  1 pt                                                        8 pts in total
+
+f)       At 40.0 ºC and 60.0 ºC, K for the complexation of αCyD/HTAB are 3.12 × 102 and
+         2.09 × 102 respectively. Calculate, to 2 significant figures, the enthalpy change, ΔHº
+         [kJ mol-1], and the entropy change, ΔSº [J K-1 mol-1]. (Ignore the temperature
+         dependence of ΔHº and ΔSº.)
+From ΔGº= –RT ln K,
+  ΔGº (40.0 oC) = –8.314 × 313.2 ln (3.12 × 102) = –14.94 × 103 J mol–1
+  ΔGº (60.0 oC) = –8.314 × 333.2 ln (2.09 × 102) = –14.79 × 103 J mol–1
+                                                                                                     2 pts each
+
+From ΔGº=ΔHº-TΔSº
+  –14.94 × 103 = ΔHº – 313.2 × ΔSº
+  –14.79 × 103 = ΔHº – 333.2 × ΔSº                                                                       2 pts
+
+ ΔSº = –7.5 J K–1 mol–1, ΔHº = –17 kJ mol–1
+
+
+
+ ΔSº: –7.5 J K–1 mol–1               1pt
+ ΔHº: –17 kJ mol–1                   1pt                                                          8 pts in total
+
+
+
+
+Theoretical Problems                                                                                       32/32

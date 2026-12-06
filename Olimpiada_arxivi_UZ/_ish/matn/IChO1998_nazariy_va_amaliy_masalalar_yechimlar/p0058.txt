@@ -1,0 +1,56 @@
+                                                                             Laboratory Task 2
+
+   Cobalt complex solution: Blue Red Green Orange                                (circle one)
+
+
+
+   Aliquot of cobalt complex solution used for ion-exchange: .............. 25 ........... mL
+
+
+
+                          titration number:           1            2            3
+initial burette reading                           26.25       16.10         3.80                 mL
+final burette reading                             48.50       38.40        26.20                 mL
+volume of ion-exchanged acid solution             22.25       22.30        22.40                 mL
+Calculations
+average titre of eluted acid = 22.32 mL ±0.06 mL av. dev. ( ± 0.25% rel. av. dev.)
+[H+ collected in 100 mL vol flask]
+        =    (0.01206 mol NaOH/L)(25.00 mL)/(22.32 mL)                 =      0.01351mol/L
+total n(H+) collected from column
+                                                                                          -3
+         =   0.01351mol/L (100.0 mL)/(1000 mL/L)                       =      1.351 x 10 mol
+n(H+) from aliquot put onto column
+                                                                                          -4
+        =   0.00500 mol/L (25.00 mL)/(1000 mL/L)                       =      1.250 x 10 mol
+                                                                        -1 mark for neglect of HCl
+n(H+) ion-exchanged from complexes in aliquot put onto column
+                            -3                -4                                          -3
+              =   1.351 x 10 mol - 1.250 x 10 mol                      =      1.226 x 10 mol
+let x = mass [Co(NH3)5NO2]Cl2 in 25.00 mL aliquot of mixture added to column
+mass of mixture added to column = (25.00 mL/40 mL)(0.2000 g) = 0.1250 g
+                                                              -1 mark for use of 0.2g only
+then mass [Co(NH3)6]Cl3 in aliquot = (0.1250 - x) g
+
+n(H+) ion-exchanged from [Co(NH3)5NO2]Cl2
+              = 2 (x g) / 261.00 g/mol = 0.007663 x mol                -2 for more than 4 sig figs
+n(H+) ion-exchanged from [Co(NH3)6]Cl3
+              = 3 (0.1250 - x) g / 267.50 g/mol
+              = (0.001402 - 0.011214 x) mol               -1 mark for neglect of cation charges
+so 0.007663 x + (0.001402 - 0.011214 x) = 0.001226                     or x = 0.04956 g
+so % [Co(NH3)5NO2]Cl2 = 100 (0.04956 g / 0.1250 g) = 39.6% w/w
+                                                                5 marks for correct calculation
+Accuracy (max 10 marks) - recalculated using student’s data
+
+Sliding scale. 10.00 marks for 0 to 2.00% deviation, zero marks for greater than 20%deviation.
+
+
+
+   Average percentage [Co(NH3)5NO2]Cl2 in sample: ............. 39.6 ........... % w/w
+
+
+                                                                                     15 marks
+
+
+
+
+                                                                                               4 of 9

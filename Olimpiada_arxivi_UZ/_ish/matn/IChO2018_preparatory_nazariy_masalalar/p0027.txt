@@ -1,0 +1,43 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 11. Weak and strong cation exchange resin
+The total cation exchange capacity of catex B has been determined experimentally by the
+following procedure. The volume of 4 cm 3 of swollen catex was rinsed with the excess of
+sodium chloride solution to get a resin with sodium cations at all cation exchange sites.
+Afterwards, all unbound sodium cations were removed by rinsing with water. Next, the column
+was rinsed with a solution of acetic acid and all the effluent was collected in a 1 000 cm 3
+volumetric flask which was then filled with water to the mark (solution A). During this
+procedure, H+ ions were bound to all weak exchange sites and to some strong exchange
+sites. Subsequently, the column was rinsed with water to remove the excess acetic acid. In
+the next step, the column was rinsed with a neutral solution of MgSO 4 and all the effluent was
+collected in a 500 cm3 volumetric flask which was then filled with water to the mark (solution
+B). In this case, Mg 2+ was bound to all strong exchange sites.
+
+
+
+
+                           Structure of catex B (R = H, COOH, SO3H).
+The amount of sodium ions in 100 cm3 of solution A was determined by direct potentiometry
+with a sodium ion-selective electrode (ISE); the measured potential was E1 = −0.2313 V,
+whereas the corresponding potentials of the electrode in the solutions of c(Na+) =
+10.0 mmol dm−3 and c(Na+) = 0.100 mmol dm−3 were E2 = −0.2283 V and E3 = −0.3466 V,
+respectively.
+The amount of sodium ions in 100 cm3 of solution B was determined by the same procedure as
+described above. In this case, the measured potential of the electrode in solution B was
+E4 = −0.2534 V. The concentration of hydrogen ions in 100 cm3 of solution B was determined by
+alkalimetry. The volume of sodium hydroxide of c = 0.1000 mol dm−3 at the equivalence point
+was 12.50 cm3.
+All potentials were measured at a temperature of 298 K.
+Hint: For the determination of sodium ion concentration use the equation E = k + S log10[Na+],
+where E is the potential of ISE and k and S are constants.
+11.1 Calculate the ion exchange capacities of the catex, QV, which correspond to sulfonyl and
+     carboxyl ion exchange groups, respectively. Provide the results in mmol cm−3.
+11.2 Calculate total ion exchange capacity, QV,total, in mmol cm−3.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu     26

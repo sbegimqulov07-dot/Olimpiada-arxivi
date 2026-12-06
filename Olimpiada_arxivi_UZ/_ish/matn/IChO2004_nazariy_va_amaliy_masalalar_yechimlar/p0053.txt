@@ -1,0 +1,50 @@
+   P2            2
+                            Grading scheme for mentors only
+                                                                                    P2     2
+
+
+2.4 Mass (in mg) of copper in your parent solution,
+    mass (in mg) of lanthanum in your parent solution.                                   (3)
+
+
+
+[M(Cu) = 63.55 g mol-1; M(La) = 138.91 g mol-1]
+
+Amount of copper:
+10,50 mL · 0.01 mol L-1 · 4 · 10 · 63.55 g mol-1 = 266.9 mg                              (1)
+
+
+
+
+Amount of lanthanum:
+[11.60 - (10.50/10 · 4)] mL · 0.1 mol L-1 · 10 · 138.91 g mol-1 = 1028 mg                (2)
+
+
+
+
+   mass Cu             m(Cu) = 266.9 mg
+   mass La             m(La) = 1028 mg
+
+
+
+2.5 Assume a fictive consumption of 39.90 mL of 0.1000 mol L-1 EDTA solution and 35.00 mL of
+    0.01000 mol L-1 Na2S2O3 solution. Calculate the coefficient x in the formula LaxM(2-x)CuO4
+    (M = Ca and/or Sr and/or Ba) and give the exact formula of the superconductor           (5)
+
+
+
+
+consumption for lanthanum        = [39.90 – (35.00/10 · 4)] mL    = 25.90 mL             (2)
+consumption for copper           = (39.90 – 25.90) mL             = 14.00 mL             (2)
+
+
+
+
+n(La) : n(Cu) = 25.90 : 14.00 = 1.85 : 1
+
+coefficient x:       1.85                               formula: La1.85Ba0.15CuO4        (1)
+
+
+
+
+                                                                                           3

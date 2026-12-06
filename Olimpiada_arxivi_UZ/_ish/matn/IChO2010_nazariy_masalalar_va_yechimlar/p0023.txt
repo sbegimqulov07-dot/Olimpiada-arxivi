@@ -1,0 +1,61 @@
+         42nd International Chemistry Olympiad
+                Tokyo, July 19-28, 2010
+
+
+
+
+Problem 7                                          7% of the total
+     7a 7b 7c 7d Task 7
+      4 9 6 5      24
+
+
+Certain varieties of puffer fish, Fugu in Japanese, are highly prized as foods in Japan.
+Since the viscera (especially ovaries and livers) of the fish contain a potent toxin
+(tetrodotoxin), food poisoning often results from its ingestion. Studies on tetrodotoxin (1)
+have been performed from the beginning in the 20th century; its chemical structure was
+elucidated in 1964.
+                                                      O–
+                                            HO
+                                            H                  O
+                                  H2N        H             O
+                                             N        OH
+                                           N                       H
+                                           H HO
+                                                           H            OH
+                                                      H
+                                                  H                OH
+                                               tetrodotoxin (1)
+
+a)   The guanidine group in tetrodotoxin exhibits strong basicity. The guanidinium ion
+     resulting from protonation on the guanidine group is stabilized by the existence of the
+     following resonance. Draw two resonance structures B and C.
+
+                              NHR1
+                                                           B                 C
+                        H2N       NHR2
+                              A
+
+     B                        C
+                                    NHR1
+            NHR1
+                              H2N       NHR2
+     H 2N    NHR2
+
+
+
+     2 pts each.
+
+b)   Many derivatization reactions were performed in structure studies of tetrodotoxin.
+     Treatment of tetrodotoxin (1) with ethanolic potassium hydroxide upon heating
+     afforded quinazoline derivative 2, which provided an insight into the nature of the
+     fundamental skeleton of tetrodotoxin. The reaction mechanism can be described as
+     follows. First, tetrodotoxin is hydrolyzed into carboxylate 3. Then the hydroxyl group
+     highlighted with a frame is eliminated by the base to give intermediate D. A retro-
+     aldol reaction of D cleaves a carbon-carbon bond to provide intermediates E and F.
+     Finally, dehydration and aromatization from E produce quinazoline derivative 2. Draw
+     structures of the postulated intermediates D, E, and F.
+
+
+
+
+Theoretical Problems                                                             22/32

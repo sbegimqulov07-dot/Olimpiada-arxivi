@@ -1,0 +1,52 @@
+                                                                                                 20
+       1,2-dichloro:
+          Cl                      Cl                              Cl                      Cl
+                   Cl                     Cl                                Cl                   Cl
+
+
+
+
+                  enantiomers                   ~1:3                enantiomers
+
+
+       1-acetoxy-2-chloro:
+          OAc                      OAc                            OAc                     OAc
+                   Cl                     Cl                                Cl                   Cl
+
+
+
+
+                  enantiomers                   ~1:1                enantiomers
+
+
+       2-chlorostyrene:
+                                               Cl
+
+                                                                       Cl
+
+                                                ~1:3
+The achiral sorbent is unable to separate enantiomers, so only 6 different fractions can be
+obtained. The chiral sorbent allows full separation, so in this case the determined number of
+products is 10.
+
+
+
+
+Problem 13. The dense and hot ice
+
+
+1.     The boiling point of water and the melting point of ice V increase, and the melting point
+of ordinary ice decreases with the increasing pressure. This can be easily explained using the Le
+Chatelier principle. In the phase transitions
+                                                 
+                                          H2O(l) 
+                                                  H2O(g)
+
+and
+                                                    
+                                         H2O(ice,V) 
+                                                     H2O(l)
+
+the volume increases and heat is absorbed (V > 0, H > 0). Hence, with the increasing pressure
+both equilibria are shifted to the left; consequently, temperature should be increased to keep the
+equilibria.

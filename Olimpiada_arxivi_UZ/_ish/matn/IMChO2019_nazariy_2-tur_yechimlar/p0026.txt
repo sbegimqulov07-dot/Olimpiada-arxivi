@@ -1,0 +1,41 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+2nd theoretical tour                                                                             Solutions
+
+
+                     SECTION V. ANALYTICAL CHEMISTRY
+Problem 1 (author Dubenskiy A.S.)
+1.    When boiling a mixture of Reineke salt with alkali, ammonia will be released and then
+absorbed in the receiver by boric acid (reaction 1):
+                          2NH3 + 4H3BO3 = (NH4)2B4O7 + 5H2O (0.25 points).
+      When the receiver content is titrated with hydrochloric acid in the presence of bromocresol
+green, reaction 2 occurs (0.25 points):
+       B4O72− + 2H+ + 5H2O = 4H3BO3 или (NH4)2B4O7 + 5H2O + 2HCl = 2NH4Cl + 4H3BO3
+2.    Adding formaldehyde to a solution containing a weak acid (ammonium ions) produces an
+equivalent amount of a strong acid (reaction 3), which can be titrated with an alkali solution
+(0.75 points):
+      4NH4+ + 6CH2O = (CH2)6N4 + 4H+ + 6H2O or 4NH4+ + 6CH2O = (CH2)6(NH)44+ + 6H2O
+3.    Method 1 was used to determine the nitrogen content in the complex, both as an ammonium
+cation and as neutral ammonia molecules (0.25 points). According to the results of the titration by
+method 1:
+     n(NH3)total = 4n((CH2)6N4) = n(H+) = 14.13 / 1000 · 0.0600 = 8.478·10–4 mol (0.75 points).
+      According to method 2, only the content of ammonium nitrogen was determined (0.25
+points), therefore, based on the results of titration we can obtain:
+           n(NH4+) = n(H+) = n(ОН−) = 5.65 / 1000 · 0,0500 = 2.825·10–4 mol (0.75 points).
+4.    In the equivalence point the pH of the solution will be higher than 7 (0.5 points), since there is
+a weak base in the solution (hexamethylene tetramine). In this regard, the indicator bromocresol
+green with a pH of the color transition of 3.8–5.4 is not suitable for visual indication of the titration
+end point using method 2 (0.25 points).
+5.    In the Volhard method, silver nitrate is used as a titrant most frequently for the determination
+of halide or pseudohalide ions (thiocyanate, cyanate, cyanide). Since the addition of Fe3+ ions to the
+reaction mixture resulted in a red color of the solution, we are talking about determination of the
+thiocyanatate ion (SCN‒) (0.75 points).
+6.    According to the results of the determination by Folgard:
+                 n(SCN−) = n(Ag+) = 22.60 / 1000 · 0.0500 = 1.13·10–3 mol (0.75 points).
+7.    At a temperature of about 100°C, water evaporates, i.e., perhaps, salt P is a crystalline
+hydrate.
+      m(H2O) = 1.000 ∙ 0.05085 = 0.05085 g
+      n(H2O) = 0.05085 / 18 = 2.825·10–3 mol (0.5 points).
+
+
+
+                                                  - 26 -

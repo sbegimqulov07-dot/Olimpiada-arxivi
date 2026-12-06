@@ -1,0 +1,40 @@
+                                                                        XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+                                               v = k [H2 O2 ]p
+       use your experimental data to calculate the partial reaction order p with respect to H2O2. Write
+       down your answer with 2 decimal places and show your calculation.
+
+        Answer:                p=
+        Calculation:
+
+
+
+
+       An expression of the rate law of cysteine consumption that is closer to reality is more
+       complicated and takes the following form:
+                                      v = k1 [H2 O2 ][Cu] + k2 [Cu]
+
+P2.5   Using the data from P2.3, evaluate the dependence of v on [H2O2] as a linear function to find
+       the slope and the intercept. Write down both answers with 4 significant figures. If you cannot
+       find the answer, write down the value of 11.50 – for further calculations.
+        Answers (do not include the calculation, but include units):
+
+           v = a[H2 O2 ] + b           a=                        b=
+
+
+P2.6   Use the numeric values from P2.5 to evaluate the rate constants k1 and k2. Write down their
+       values with 3 significant figures.
+
+        Answers (including units):
+                  k1 =                                 k2 =
+
+        Calculations:
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                       18

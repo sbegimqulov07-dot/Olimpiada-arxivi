@@ -1,0 +1,43 @@
+53rd International Mendeleev Olympiad, 2019                                                  Saint Petersburg
+2nd theoretical tour                                                                                Problems
+Problem 2
+      Mellor et al. explained the big difference in the period of the half-life of racemization in the
+acidic medium of d-Co(EDTA)– (A) ⇆ l-Co(EDTA)– (B) (t½ = 2 weeks (30ºС) and 170 minutes
+(100ºС)) by the formation of the intermediate Сo[N2(CH2COO)3CH2COO]–(A′) with the cleavage
+of the Co–O bond.
+1.    Calculate kobs (s−1) at 100ºС and show that in r = kobs∙[A], [A] and kobs depend on pH,
+
+considering equilibria A ⇆ A′ (k1; k−1); A′H ⇆ A′ + H+ (Ka) and material balance.
+      In 1962, Busch et al. denied this mechanism, showing that at pH ≤ 2 kobs does not depend on [H+]
+and equals to 4.018∙10−6 s−1 (100ºС); 3.110∙10−10 s−1 (45ºС). They explained this by trigonal twisting in
+
+the intramolecular mechanism (Bailar) A ⇆ A′ (k1; k−1); A′ → B (k2) with the formation of the trigonal
+prismatic intermediate A′.
+2.    Calculate Ea and ∆H#, ∆S#, K#= k1/k−1 at 100ºС for A ⇆ A′ (k1; k−1).
+
+3.    Describe the mechanism of A ⇆ A′ → B with structural formulas, derive the kinetic equation
+using the method of stationary approximations.
+      In alkaline medium, the racemization rate is much higher and depends on the pH. Thus, at 45°C
+and CA = 0.01 mol/L, the rate is described by a second-order reaction equation, which is possible in
+the case of the mechanism: A + OH– ⇆ A′OH− (k3; k−3), A′OH– → B (k4) with the formation of
+monocapped trigonal prism A′OH−.
+                           pH            10.30            11.50       12.26       13.02
+                       r, mol/L·s      1.08∙10–6        1.71∙10–5   9.83∙10–5   5.65∙10–4
+4.    Derive the kinetic equation of racemization using the method of stationary approximations,
+and calculate kobs (L/mol·s).
+5.    According to the derived equation, calculate the racemization rate at pH = 5 (mol/L·s) and
+compare it with the experimental 8.50∙10−10 mol/L·s.
+      As a result, Busch et al came to the conclusion that, at any pH, racemization is described by a
+two-step mechanism, in which each stage includes two elementary stages, the intermediate is a
+monocapped trigonal prism, and kobs = k + k′ СOH–
+6.    Suggest a mechanism common to any pH, derive the kinetic equation.
+7.    By calculation using this equation, show that the calculated rate for 45ºС and the experimental
+one at pH = 5 coincide.
+                  С0                          k   E 1     1                                         k
+For reference: ln С = kt; k = Ae−Ea/RT; lnk21 = Ra(T1 − T2); Ea – ∆H# = nRT; ∆S# = R(lnA – lnТ – ln hB – n),
+
+where n – molecularity of the reaction; t – time; kB = 1.381∙10−23 J/K; h = 6.626∙10−34 J·s.
+
+
+
+                                                        -3-

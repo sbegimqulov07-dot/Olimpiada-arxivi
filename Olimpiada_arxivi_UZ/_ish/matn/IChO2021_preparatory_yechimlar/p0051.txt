@@ -1,0 +1,50 @@
+Problem 27. Cyclobutadiene
+
+1.
+       A            B
+
+
+
+
+       A; Friedel-Crafts acylation. B; Vilsmeier formylation.
+       Both reactions furnish more electron-deficient products so that the subsequent second substitution
+       is much slower than the first.
+
+2.
+
+
+
+
+       The reaction is a [2+2]-cycloaddition-like reaction to give a [2.2.0]-bicycle. The stereochemistry
+       is not known exactly, as the reaction mechanism has not yet been elucidated unequivocally. So
+       the stereochemistry is not required. In fact, the cis isomer is produced exclusively on account of
+       the bicyclic ring strain.
+3-1.
+
+
+
+       The target compound is obtained from a [4+2] cycloaddition reaction followed by decarboxylative
+       aromatization.
+3-2.
+       G                 H
+
+
+
+
+       Compound G is formed via an electrophilic substitution reaction, wherein Me2N-H works as a
+       leaving group.
+
+                        This product (G’) was actually obtained (total yield 67%, G/G’ = 3/1)
+
+
+
+
+       Compound H is an ammonium salt generated in situ that undergoes a substitution reaction with
+       an alkoxide.
+
+3-3.
+
+
+
+
+                                                    49

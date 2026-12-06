@@ -1,0 +1,62 @@
+Problem 28: Synthesis of peptides
+1
+                                                                               C6H5
+                                H                                                   H
+                                N          CO2H                                     N       CO2H
+            H2N                                                      H2N
+                           O                                                    O
+                                                                                            C6H5
+                                                                             Dipeptide II
+                        Dipeptide I
+
+
+
+                                                                               C6H5
+                               H                                                  H
+                               N        CO2H                                      N         CO2H
+                H2N                                                 H2N
+                           O                                                   O
+                                        C6H5
+                        Dipeptide III                                        Dipeptide IV
+The cyclic dipeptides (diketo piperazines) must also be considered:
+                                                                    C6H5
+                                        C6H5
+            O                                  O                         O
+    HN                             HN                        HN
+           NH                  O           NH                       NH
+O                                                           O
+                                        C6H5
+    DP-I                           DP-II                        DP-III
+2. Best answers are 5 and 2.
+3.
+                           O                                       O
+
+                               N                                         N
+
+4. Benzyl chloroformate, reagent No 4, would react easily with an amine in the
+following way:
+                                         base
+C6H5CH2OCOCl + H2NR                                          C6H5CH2OCONHR + HCl
+
+
+5. If we assume the intermediate formation of a carbonium ion, the ease of formation
+of such ion would parallel its stability. Electron delocalization is most extensive in
+case D:
+                H                                       H
+                    +                                                                         H
+
+
+CH3O
+                                           CH3O+                                MeO
+
+And least effective in case A:
+
+    O               CH2                            O              CH2
+     N                                              N
+    O                                              O
+
+In the same way the cation from B is better stabilized than the cation from C.
+Therefore, the order of increasing lability is: A<C<B<D.
+
+
+                                                        62

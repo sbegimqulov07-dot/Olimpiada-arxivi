@@ -1,0 +1,12 @@
+7.5. Based on the provided information, the anion of an anhydrous Cu(II) salt needs to be identified:
+                   𝑀𝑊Cu
+    𝑤𝑡%Cu =
+               𝑀𝑊𝑎𝑛𝑖𝑜𝑛 + 𝑀𝑊Cu
+                          1 − 𝑤𝑡%Cu          g 1 − 0.473          g
+    𝑀𝑊𝑎𝑛𝑖𝑜𝑛 = 𝑀𝑊Cu ∗                = 63.55     ∗        = 70.81
+                            𝑤𝑡%Cu           mol   0.473          mol
+    This corresponds to twice the molecular weight of chlorine (𝑀𝑊 = 35.45 g/mol). Therefore, it
+    can be concluded that the sample was anhydrous Cu(II) chloride, CuCl2. Near misses such as
+    carbonate (𝑀𝑊 = 60.01 g/mol) or azide (𝑀𝑊 = 42.03 g/mol) can be excluded by their Cu(II)
+    salts being insoluble in water.
+7.6. Answer depends on student’s preformance and should be consistent with their observations.

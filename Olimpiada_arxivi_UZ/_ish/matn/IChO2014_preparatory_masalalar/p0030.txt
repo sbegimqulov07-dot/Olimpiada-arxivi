@@ -1,0 +1,42 @@
+          46th International Chemistry Olympiad              Preparatory Problems
+              Hanoi, Vietnam - 2014
+3. Determine the rate constant for the reaction (1).
+4. The rate constant k for (1) at 45 oC is of 5.02×10-4 s−1. Calculate the activation
+energy (Ea) and pre-exponential factor (A) for the reaction (1) assuming that the
+activation energy and pre-exponential factor are temperature independent.
+
+5. The following mechanism is proposed for the reaction (1):
+
+N2 O5                            NO2 + NO3             (2)
+NO2 + NO3                        NO2 + O2 + NO         (3)
+NO + NO3                          2 NO2                (4)
+Using this mechanism, derive the rate law for -d[N2O5]/dt assuming that the
+intermediate concentrations can be treated by the steady-state approximation.
+
+
+
+Problem 13. Kinetics of the decomposition of hydrogen peroxide
+
+
+   In order to decompose hydrogen peroxide (H2O2) with iodide ion as catalyst in
+neutral solution, the 3 % H2O2 solution (which approximately corresponds to 30 g
+of H2O2 in 1 L of solution) is mixed with 0.1 M KI solution and water at different
+volumetric ratios; and the volume of the oxygen gas released VO (mL) is measured.
+                                                                    2
+
+
+
+
+        Experiment VH O (mL) VKI (mL) VH O (mL)
+                        2   2                2
+                                                              VO2 (mL / min)
+
+                                                         at 298 K and 1 atm
+            1               25      50           75                4.4
+            2               50      50           50                8.5
+            3            100        50           0                17.5
+            4               50      25           75               4.25
+            5               50      100          0                16.5
+
+
+ Chemistry: The flavor of life                                                    30

@@ -1,0 +1,27 @@
+       46th International Chemistry Olympiad                    Preparatory Problem
+            Hanoi, Vietnam – 2014                               Solutions
+
+Problem 28. NMR Spectroscopy
+
+1. A molecule can undergo fluxional process by interchanging two or more sites. If
+the rate of exchange is faster than the NMR time scale, the two different groups
+will appear at an average shift. As temperature decreases the rate becomes lower
+and separate shift can be obtained.
+Rapid equilibration at room temperature between chair conformations leads to one
+peak. As one lowers the temperature, the interconversion is slowed down until, at
+temperatures below -66.7 °C, peaks due to the axial and equatorial hydrogens are
+observed. Axial and equatorial hydrogens have different chemical shifts under
+these conditions.
+                               Ha           k
+                                              1
+                                                                     He
+                                      He
+                                            k−1
+                                                                Ha
+                                k at coalescence (at -61 oC):
+                                       kc = π∆ν/√2
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014               159

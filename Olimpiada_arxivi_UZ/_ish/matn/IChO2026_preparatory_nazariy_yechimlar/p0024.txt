@@ -1,0 +1,67 @@
+               The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 7. 150 Years of Urease
+       1. The rate of product formation is as follows:
+𝑑[P]
+         = 𝑘2 [Urease ∗ CO(NH2 )2 ]
+𝑑𝑡
+
+Use the steady-state approximation for [Urease ∗ CO(NH2 )2 ]:
+                            𝑑[Urease ∗ CO(NH2 )2 ]
+                                                   =
+                                     𝑑𝑡
+                                         = 𝑘1 [Urease][CO(NH2 )2 ] − 𝑘−1 [Urease ∗ CO(NH2 )2 ]
+                                         − 𝑘2 [Urease ∗ CO(NH2 )2 ] = 0
+Derive an equation for [Urease ∗ CO(NH2 )2 ]:
+                                               𝑘1
+[Urease ∗ CO(NH2 )2 ] =                              [Urease][CO(NH2 )2 ]
+                                          𝑘−1 +𝑘2
+
+Express the rate of product formation in terms of the equilibrium concentrations: [Urease] and
+[CO(NH2 )2 ]:
+𝑑[P]           𝑘 𝑘
+         = 𝑘 1+𝑘2 [Urease][CO(NH2 )2 ]
+𝑑𝑡             −1       2
+
+Use mass balance for [CO(NH2 )2 ]total considering [CO(NH2 )2 ]total ≫ [Urease]total :
+[CO(NH2 )2 ]total = [CO(NH2 )2 ] + [Urease ∗ CO(NH2 )2 ] ≈ [CO(NH2 )2 ]
+Use mass balance for [Urease]total considering acid-base equilibrium:
+                                                                                         𝑘1
+                               [Urease]       [Urease∗CO(NH2 )2 ]          [Urease]+           [Urease][CO(NH2 )2 ]
+                                                                                       𝑘−1 +𝑘2
+[Urease]total =                           +                            =                                              ,
+                                𝛼HU−                 𝛼HU−                                    𝛼HU−
+
+                            [Urease]total 𝛼HU−
+[Urease] =                     𝑘1
+                        1+           [CO(NH2 )2 ]
+                             𝑘−1 +𝑘2
+
+Determine 𝛼HU− :
+                             [HU− ]                           [HU− ]                          1
+𝛼HU− = [H U]+[HU−]+[U2−] = [H+][HU−]                                𝐾 [HU− ]
+                                                                                    = [H+]      𝐾
+                                                                                                         .
+                    2                                       +[HU− ]+ 𝑎2 +                    +1+ 𝑎2
+                                                                                                  +
+                                                    𝐾𝑎1               [H ]             𝐾𝑎1        [H ]
+
+Express the rate of product formation in terms of the total concentrations of Urease, CO(NH2)2
+and H+:
+𝑑[P]           𝑘 𝑘                  [Urease]total                     1
+   = 𝑘 1+𝑘2 ∙                     𝑘1                        ∙ [H+]      𝐾
+                                                                                 [CO(NH2 )2 ]total =
+𝑑𝑡             −1       2    1+         [CO(NH2 )2 ]total            +1+ 𝑎2
+                                𝑘−1 +𝑘2                       𝐾𝑎1         +
+                                                                          [H ]
+
+           𝑘 [Urease]total [CO(NH2 )2 ]total
+= 𝑘−1+𝑘22                                       [H+ ] 𝐾𝑎2
+     (              +[CO(NH2 )2 ]total )(1+          +    )
+          𝑘1                                    𝐾𝑎1 [H+]
+
+
+
+
+                                                                            24

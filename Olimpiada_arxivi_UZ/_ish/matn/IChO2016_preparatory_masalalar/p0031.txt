@@ -1,0 +1,53 @@
+48th International Chemistry Olympiad                             Preparatory Problems
+
+present rate of use in a relatively short time on a historical scale. Many experts believe that
+alternative sources, like hydrogen or methanol could find widespread use as
+environmentally friendly substitutes for fossil fuels.
+Hydrogen is not a primary energy source; it would have to be produced using another
+source of power, e.g. nuclear or solar power. The best way would be to produce hydrogen
+from water, a process popularly called water splitting.
+
+a)   Calculate how many kWh of electricity is needed to produce 1 kg hydrogen if the
+     electrolysis operates at a voltage of 1.6 V and 90 % efficiency. Evaluate this process
+     economically based on current industrial electricity and hydrogen prices (use average
+     prices of 0.10 euro/kWh for electricity and 2 euro/kg for H2).
+In addition to production, storage and transport of hydrogen also presents some
+challenges. In this respect, volumetric and gravimetric energy densities are central
+concepts. The volumetric energy density is the recoverable energy from a source divided
+by its total volume. The gravimetric energy density is the recoverable energy from a source
+divided by its mass.
+
+b)   Calculate the volumetric and gravimetric energy density of hydrogen at atmospheric
+     pressure and 298 K. (Assume that hydrogen follows the ideal gas law under these
+     conditions.)
+Hydrogen is often transported in cylinders which are normally filled to 200 bar. A typical big
+gas cylinder, made of steel (density 7.8 g/cm3) has a useful volume of 50 dm3 and weighs
+93 kg when empty. At this high pressure, hydrogen no longer follows the ideal gas law.
+A better description can be obtained from the van der Waals equation:
+          a 
+      p  2  (Vm  b )  RT
+         Vm 
+where p is the pressure, Vm is the molar volume, R is the gas constant, T is the
+thermodynamic temperature, a and b are gas-specific constants. For hydrogen, a =
+2.48·102 Pa m6mol2 and b = 2.66·105 m3mol1. Compressed hydrogen cannot be
+transported without a cylinder.
+
+c)   Estimate the volumetric and gravimetric energy density of compressed hydrogen.
+Hydrogen can also be transported in the form of metal hydrides. NaBH4 is a promising
+substance in this respect, as it reacts with water in the presence of a catalyst to give
+hydrogen.
+
+d)   How many moles of hydrogen can be produced from 1 mol of NaBH4?
+As water is a ubiquitous substance, it does not have to be transported together with the
+metal hydride.
+
+e)   Estimate the volumetric and gravimetric energy density of NaBH4 as a hydrogen
+     source. Its density is 1.07 g/cm3.
+It is also important to compare these data with those of more conventional energy sources.
+
+f)   To put the previously calculated energy densities in perspective, determine the
+     volumetric and gravimetric energy densities of the following energy sources:
+       i. Graphite as a model of coal. Calculate the density based on the fact that the
+          bond length in graphite is 145.6 pm and the interlayer distance is 335.4 pm.
+
+Tbilisi, Georgia, 23 July – 1 August, 2016                                            31

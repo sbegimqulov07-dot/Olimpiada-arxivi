@@ -1,0 +1,65 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P3. Determination and identification of organic acids
+I. Determination of sodium thiosulfate concentration in solution
+P3.1              I2 + 2 S2O32− → 2 I− + S4O62−
+P3.2 c(S2O32−) = n(S2O32−) / V2
+            n(S2O32−) / n(I2) = 2/1
+            n(S2O32−) = 2 × n(I2) = 2 × c(I2) × V1
+            c(S2O32−) = 2 × c(I2) × V1 / V2
+
+II. Identification of an unknown acid in sample solutions A and B and determination of its
+    concentration
+P3.4 Table of the titration results (the data serve as an example only).
+                     Volume of sample solution A or B added to the titration flask
+                                                                        V11 = 20.00 cm3
+                     Volumes read from burette (perform only the necessary analyses)
+    Procedure a
+
+
+
+
+                     Sample A    V3a = 21.00 cm3 V3b = 21.00 cm3
+                     Note/Observation: fast reaction = sharp and stable end point of titration
+                     Sample B     V4a = 18.00 cm3 V4b = 20.00 cm3
+                     Note/observation: slow reaction = after the first colour change, the solution
+                     resumes its original colour
+                   Accepted
+                                       V3 = 21.00 cm3                    V4 = –
+                   volumes
+                     Volume of sample solution A or B added to the titration flask
+                                                                        V12 = 20.00 cm3
+                     Volumes read from burette (perform only the necessary analyses)
+    Procedure b
+
+
+
+
+                     Sample A      V5a = –                        V5b =
+                     Note/Observation: the experiment was omitted based on the results in
+                     procedure a
+                     Sample B      V6a = 22.00 cm3                      V6b = 22.00 cm3
+                     Note/Observation: fast reaction = sharp and stable end point of titration
+                     Accepted
+                                        V5 = 21.00 cm3 (from procedure a) V6 = 22.00 cm3
+                     volumes
+                     Volume of sample solution A or B added to the titration flask
+                                                                        V13 = 20.00 cm3
+    Procedure c
+
+
+
+
+                     Volumes read from burette (perform only the necessary analyses)
+                     Sample A       V7a = –                             V7b = –
+                     Note/Observation: Not measured, it is a strong acid, as proved in procedure a
+                     Sample B        V8a = 17.00 cm3                      V8b = 17.00 cm3
+                     Note/Observation: This measurement is necessary as according to the results
+                     in procedures a and b the acid is neither strong nor a hydroxy derivative
+
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                             www.50icho.eu           6

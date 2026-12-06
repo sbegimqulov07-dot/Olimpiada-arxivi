@@ -1,0 +1,46 @@
+     Problem                            Quest.   1     2   3   4    5   6   7   8   9    Total
+                 Student code_______
+        2                                Marks   27    0   5   25   0   4   8   1   9     79
+
+In this task you will have to determine the LI value of the given water sample. Note that
+hardness is expressed as the equivalent to the concentration of CaCO 3 (expressed in mg/L).
+Total alkalinity being the acid equivalent to the total amount of carbonate and hydrocarbonate,
+also expressed in mg/L of CaCO3, whereas TDS is recalculated as NaCl concentration (mg/L).
+
+Procedures
+Calcium hardness is determined by complexometric titration with EDTA (Na 2H2Y). This is
+performed in a strongly alkaline medium to mask magnesium (large amounts of Mg 2+ interfere
+due to the co-precipitation of calcium with Mg(OH) 2; moreover, the complexometric indicator is
+also adsorbed on Mg(OH)2, which impairs the observation of its color change). When the alkali
+is added, titration should be carried out immediately to avoid the deposition of CaCO 3.
+1.1. Write down equation of the reaction occurring during titration with Na2H2Y:
+
+
+
+
+         Procedure for calcium determination
+a)       Put the standard solution of EDTA (exact concentration of 0.0443 M) in the burette.
+b)       Pipette a 20 mL aliquot of the Water sample into an Erlenmeyer flask.
+c)       Add 3 mL of 2M NaOH solution with the 10-mL measuring cylinder.
+d)       Add murexide indicator with spatula to obtain noticeably pink solution.
+e)       Within few minutes titrate the mixture with EDTA until the indicator color changes from
+      pink to purple.
+1.2. Fill in the table 2.
+Table 2
+                                                                Titration No
+ Calcium titration
+
+ Initial reading of the burette, mL
+ Final reading of the burette, mL
+ Consumed volume, mL
+
+                            Accepted volume, mL_____
+
+2. Calculate the hardness of the water sample in mg/L CaCO 3. Write down the result in Table 4
+(see question 7).
+ Your work:
+
+
+
+
+                                                 11

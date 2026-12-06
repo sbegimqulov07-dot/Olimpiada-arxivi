@@ -1,0 +1,47 @@
+                                            Problem 8
+                                               (15 points)
+
+An electrolyte is prepared from H2SO4, CuSO4 and distilled water and its volume is
+100.0 cm3. The concentrations of H+ and Cu2+ in the electrolyte are cH+ = 1.000 M
+(mol dm-3) and cCu2+ = 1.000 x 10-2 M (mol dm-3), respectively. Two cubic platinum electrodes are
+immersed in the electrolyte. Both of the electrodes are single crystals with only one face (100) exposed
+to the electrolyte (the other five faces are blocked physically by an insulator which is stable in the
+electrolyte). The exposed surface area of each electrode is equal to 1.000 cm2. During an electrolysis a
+total charge of 2.0000 C is passed between the cathode and the anode. At the cathode, two
+simultaneous processes are occurring: deposition of an epitaxial (layer-by-layer) Cu layer and H2 gas
+generation. At the anode, O2 gas is generated. The H2 gas is collected in a flask under the following
+conditions (assume ideal gas behaviour):
+
+         T = 273.15 K and PH2 = 1.01325 x 104 Pa; the volume of H2 is equal to 2.0000 cm3
+
+
+
+
+i)      Write equations of the processes taking place at the electrodes.
+
+
+ii)     Calculate the number of moles of H2 gas generated at the cathode and the number of moles of
+        Cu deposited on the electrode.
+
+
+iii)    Calculate the number of Cu monolayers formed on the Pt (100) cathode.
+
+        Note that the lattice constant of Pt is aPt = 3.9236 x 10-8 cm.
+        Both Pt and Cu have the fcc (face centered cubic) crystallographic structure.
+
+
+Molar masses and constants
+
+MH = 1.00795 g mol-1
+MCu = 63.546 g mol-1
+e = 1.60218 x 10-19 C
+F = 96485.3 C mol-1
+R = 8.314510 J K-1 mol-1 = 0.0820584 L atm K-1 mol-1
+Vm = 22.4141 dm3
+1 atm = 1.01325 x 105 Pa
+NA = 6.02214 x 1023 mol-1
+
+
+
+
+                                                - 12 -                                                   12

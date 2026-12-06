@@ -1,0 +1,51 @@
+11. Enzyme Reaction                                                                      (7 pts)
+
+Shikimic acid biosynthesis is an important pathway for amino acids, alkaloids
+and heterocyclic natural product production. Nature converts shikimic acid to
+chorismic acid through a cascade of enzymatic reactions. Then chorismate
+mutase catalyzes the conversion of chorismic acid to prephenic acid at the
+branch point for the biosynthesis of aromatic amino acids such as tyrosine and
+phenylalanine.
+                           O
+
+            CO2H               COOH
+                       pyruvic acid       CO2H
+
+                                                          Chorismate mutase
+       HO          OH                                                         Prephenic Acid
+                                                 O    COOH
+            OH
+                                          OH
+       1    2      3              2H2O
+                                         Chorismic Acid
+        Shkimic Acid
+
+
+
+   11-1. During the transformation of shikimic acid to chorismic acid,
+        dehydration is occurring. Choose the hydroxyl group in shikimic acid
+        that is lost through above dehydration among all possible reactions.
+
+
+   11-2. Chorismate mutase rearranges chorismic acid into prephenic acid
+        without changing the molecular formula. Chorismic acid becomes
+        prephenic acid through the Claisen rearrangement, a concerted
+        pericyclic process like the Cope rearrangement as shown below:
+
+                                  D                   D                       D
+
+
+                                  D                   D                       D
+
+   Based on the following spectral data, propose the structure of prephenic
+   acid.
+
+   1
+    H-NMR (D2O, 250 MHz): 6.01 (2H, d, J = 10.4 Hz), 5.92 (2H, dd J = 10.4,
+   3.1 Hz), 4.50 (1H, t, J = 3.1 Hz), 3.12 (2H, s). Note that there are three
+   protons, which have been exchanged by D2O very fast, and two protons at
+   3.12, which are exchanged slowly in prephenic acid.                 13
+                                                                              C-NMR (D2O, 75
+
+
+                                                                                               21

@@ -1,0 +1,43 @@
+50th International Mendeleev Olympiad, 2016                                                     Moscow
+1st theoretical tour                                                                           Solutions
+Problem 1 (author M.K. Beklemishev)
+1.    2I– + ½O2 + 2H+ = H2O + I2 (1 point).
+2.    According to the equation of the reaction between thiosulfate and iodine:
+                                                                –
+                                          2S2O2–          4–
+                                              3 + I2 = S4O6 + 2I
+
+one atom of molecular iodine requires one thiosulfate anion in titration. For this reason, the volume
+of thiosulfate shown in the problem situation corresponds to 0.39 mmol of I, and 3.9 mmol of I
+correspond to the whole amount of the precipitate (accounting for the volume of the flask and
+aliquote) (1 point). Then the molar weight of the compound containing in the precipitate will be
+equal to 1.205 / 0.0039 ∙ n = 309∙n (where n is the number of iodine atoms in the molecule), which
+can be 309, 618, 927, ... g/mol. The molecular weight of CTMA cation is 284 g/mol, that is, we
+have to consider the values starting from 618 g/mol. In that case, the anion weight should be
+334 g/mol, and since it should contain two iodine atoms, the rest of mass of the anion will equal
+334 – 2 ∙ 127 = 80 g/mol (1 point), which is close to the weight of bromide ion. In that case, the
+simple formula of the precipitate will be CTMAI2Br, with I2Br being a part of the anion. We can
+suppose that I2Br– is an analogue of triiodide ion I3–. Then the reaction of formation of CTMA salt
+will look like the following:
+                                CTMA+ + I2 + Br– = CTMAI2Br↓ (2 points)
+3.    The amount of iodine extracted form 100 g of algae was 0.0039 mol, or 0.495 g
+~ 0.5 g/100 g (0.5 points).
+4.    Based on the given quantities of substances, iodide is in twofold excess to iodate:
+2NaI + NaIO3 + nHBr → B. Fading color was caused by iodine formed by the reaction of
+5I– + IO–3 + H+ → 3I2, however, there was an excess of iodate, so the oxidation passed on. By problem
+situation, only one product was formed, that can only be iodine monobromide: 2I– + IO–3 + 6H+ =
+= 3IBr + 3H2O, or, if a possibility of complexation of B with bromide ion is taken into account,
+2I– + IO–3 + 6H+ + 6Br– = 3IBr–2 + 3H2O (that particulat form of I+ is actually present in the solution;
+1.5 points for any of the equations of formation of IBr).
+5.    The amount of IBr (or IBr2–) formed was equal to 8 mmol (iodide) + 4 mmol (iodate) =
+= 12 mmol. IBr reacts with 12 mmol of iodide, hence the equation of that reaction may only look
+like that: IBr + I– = I2 + Br– or I2Br– (1.5 points). Next, А is formed again: CTMA+ + I2 + Br– =
+= CTMAI2Br↓ (0 points, if this equation has been already written above, and 2 points, if not).
+6.    Hydrolysis of В: IBr + H2O = HOI + H+ + Br– (1 point). Since the acid is formed, the
+equilibrium of hydrolysis is shifted to the right by the alkali: IBr + 2OH– = OI– + Br– + H2O
+(0.5 points).
+
+
+
+
+                                                   -1-

@@ -1,0 +1,46 @@
+                            H3C            CH3                                                    H3C             CH3
+                                  (CH2)3                                                                (CH2)3
+                          H3C                                                                   H3C
+                                           CH3                                                                   CH3
+                H3C
+                                            sunlight                            [1,7] H-shift
+                                                           provitamin D3 (F)
+                      H     H                                                                      H
+         HO
+
+                7-dehydrocholesterol (E)                                                                vitamin D3 (G)
+                                                                                           HO
+
+14-2      Of the two compounds 7-dehydrocholesterol (E) and vitamin D3 (G), which would you
+          expect to absorb light with the higher energy?                 (E or G)
+
+14-3      What is the chemical structure of F?
+
+This principle has been elaborated to develop photochromic materials. For example, irradiation
+of colorless compound H with UV light gives colored compound I.                             The color change is reversed
+upon exposure to visible light.
+
+14-4      Give the structure of colored compound I.
+                                           CH3   CH3
+                                            H 3C     O             UV light
+                                                                                       I
+                                                       O        visible light      colored
+                                                   O                              compound
+                                              H
+                                           colorless
+
+Aromatic hydrocarbons are usually highly fluorescent.                               However, a neighboring amino
+substituent may quench the fluorescence.                   This quenching mechanism is due to Photoinduced
+Electron Transfer (PET), which can be clearly illustrated by the molecular orbital diagrams shown
+below.        Upon irradiation with a light of suitable wavelength (step 1), the initial aromatic
+chromophore (state a) will pump an electron from the highest occupied molecular orbital (HOMO)
+up to the lowest unoccupied molecular orbital (LUMO) (state b).                                  In the presence of a
+neighboring amino group, one of the lone-pair electrons at the nitrogen atom moves to the HOMO
+of the excited chromophore (step 2), and thus blocks the normal fluorescent pathway (state c).
+Coordination of the amine lone-pair electrons to proton or metal ions efficiently inhibits the PET
+process, and retrieves the fluorescence of the aromatic chromophore (step 3).
+
+
+
+
+                                                              20

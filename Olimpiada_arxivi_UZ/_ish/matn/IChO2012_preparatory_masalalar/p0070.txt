@@ -1,0 +1,38 @@
+                                      Preparatory Problems IChO 2012
+Problem 33. Synthesis of a Mannich Base: a Mannich Mystery
+
+
+  The Mannich condensation is a widely used reaction to form highly substituted amines. In
+the key step in this reaction, an enolate or its equivalent adds to an iminium ion that is often
+formed in situ from an amine and an aldehyde. In this way, three molecules are condensed to
+form the final product. In particular, reactions of phenols and formaldehyde in the presence of
+primary or secondary amines gives rise to benzylic amines, with reaction taking place
+exclusively in the activated positions ortho or para to the phenol group:
+               OH                                                 OH
+       R1                             H                    R1
+                     + CH2O +         N                                     NRR'
+                                                                                     + H2O
+                                  R       R'
+
+               R2                                                 R2
+
+  In this experiment, you will explore the Mannich reaction between 2,2-dimethyl-1,3-
+diaminopropane with excess 2,4-di-tert-butylphenol and formaldehyde. Because the starting
+amine has two primary amino groups, one could envision many different possible Mannich
+products that could be formed in this reaction. In fact, one product is formed selectively and
+can be isolated in moderate yield. You will be asked to suggest a structural formula of this
+product based on its 1H NMR spectra provided below.
+
+
+Materials
+• 2,2-Dimethyl-1,3-diaminopropane, NH2CH2C(CH3)2CH2NH2
+• 2,4-di-tert-butylphenol, C6H3(C[CH3]3)2OH
+• Aqueous formaldehyde, 37% (w/v)
+• Ethanol
+• Methanol
+• Hexane/ethyl acetate mixture for TLC (3:1 v/v)
+
+
+
+
+                                                70

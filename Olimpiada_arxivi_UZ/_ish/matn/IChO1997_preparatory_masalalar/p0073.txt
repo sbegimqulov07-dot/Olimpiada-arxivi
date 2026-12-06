@@ -1,0 +1,53 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+  d)
+                           CH 3                                         CH 3
+
+                                            1) O 3                                            O        H
+                                                                           O
+                                                                                         +
+                                            2) Zn-H 2O                     O
+                                                                                              O        H
+
+                     H3C         CH 3                          H3C         CH3
+
+                     α-terpinene                      6-methylheptane-2,5-dione                glyoxal
+
+
+SOLUTION 15
+
+                                                     H
+                 O         HCl                       O          Cl      SN2                                Cl
+                                                                                    HO
+
+                 A                                                                           HCl
+
+
+
+                                                                  SN2          Cl
+                      CN                               Cl                                                   Cl
+                        Cl                                                          H2O
+                                        B
+
+                                            SN2
+                                                                  SN2
+                                                       Cl                                               CN
+                           NC                                                   NC
+                                                                                             C
+                                                         CN
+
+  Nitrile reduction converts nitrile groups into amino groups:
+                                                                                                           H H
+                                 C N           cat. hydrogenation                                          C N
+       N     C                                                                 N    C
+                     C           H H                                                                       H H
+                                                                                                   cat. hydrogenation
+
+                                                            repeat of
+       H2N                                                                     N     C                          NH 2
+                                        NH 2
+                                                     cat. hydrogenation
+                      D
+
+
+  Montréal Canada, July 1997                                                                                            51

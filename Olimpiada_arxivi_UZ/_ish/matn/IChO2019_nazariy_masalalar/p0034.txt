@@ -1,0 +1,33 @@
+                                                                                       Candidate: AAA-1
+
+
+Determination of the association constant Kc
+
+In tasks 7 to 9, we will determine by kinetic studies the association constant Kc, corresponding to the
+formation of the inclusion complex with Mcis, CMcis. A sample containing only Mtrans is irradiated,
+thus producing a known amount of Mcis, [Mcis]0. Mcis (free or within the inclusion complex) then
+thermally isomerizes into Mtrans. In the absence of C, the isomerization follows a first order kinetics
+with a rate constant k1. All complexation equilibria are faster than the isomerization processes. The
+kinetic scheme corresponding to this experiment is provided in Fig. 4.
+
+
+
+
+               Fig. 4 – Kinetic scheme for the isomerization of Mcis in the presence of C.
+
+The rate of disappearance r for the total amount of Mcis (free and complexed) is defined as
+                                         r = k1[Mcis] + k2[CMcis]
+
+Experimentally, r follows an apparent first order kinetic law with an apparent rate constant kobs:
+                                       r = kobs([Mcis] + [CMcis])
+
+                               𝛾+𝛿∙𝑘2 [𝐂]
+7.   Demonstrate that 𝑘obs =              and express γ and δ in terms of known constant(s).
+                                1+𝐾c [𝐂]
+
+Demonstration:
+
+
+
+
+51st IChO – Theoretical Exam                                                                         34

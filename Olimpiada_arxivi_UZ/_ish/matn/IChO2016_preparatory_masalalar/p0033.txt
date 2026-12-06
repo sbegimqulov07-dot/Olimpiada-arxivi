@@ -1,0 +1,52 @@
+48th International Chemistry Olympiad                              Preparatory Problems
+
+a)   Explain the trend in the ionization energies of the metals.
+
+     Oxygen anions         O2–           O22–         O2–
+           ΔfH         904 kJ/mol 553 kJ/mol –43 kJ/mol
+       Ionic radius      140 pm         173 pm      158 pm
+
+b)   The enthalpy of formation of the free ions dramatically increases in the sequence
+     superoxide  peroxide  oxide. Why?
+We know the energy required to convert the elements into separated ions. How much
+energy is released when these ions combine to form ionic crystals? The lattice energy of
+an ionic solid can be estimated by the Kapustinskii equation. In its simplest form,
+                              z z
+     ΔU(lattice) = 107000
+                              r  r
+where  is the total number of ions in the empirical formula, z+ and z– are the charges of
+the individual ions, r+ and r– are the ionic radii in pm, and the result is given in kJ/mol.
+
+c)   Calculate the molar lattice energies of the oxides, peroxides, and superoxides of the
+     three lightest alkali metals.
+     Calculate the amount of energy released in each of the nine possible reactions
+     leading to the oxides, peroxides, or superoxides of the elements. Always assume that
+     2 mols of a solid alkali metal react with oxygen to form a single product.
+This simplified approach is by no means expected to give accurate estimates of the
+enthalpy of formation. It does, however, correctly reflect the main factors influencing the
+course of these reactions even without considering entropy changes. If your calculations
+were error-free, your conclusions will be in line with the experimental observations.
+
+d)   For the reaction of each alkali metal with an excess of oxygen, which is the
+     energetically most favoured product?
+
+e)   Rationalize your results and try to explain, in terms of basic factors, why the
+     composition of the most favoured product changes as we move down Group IA.
+     What products do you expect from the reaction of Rb and Cs with oxygen?
+
+f)   Does this mean that peroxides and superoxides, which are powerful oxidizers,
+     cannot be reduced by one of the most powerful reducing agents, metallic potassium?
+Let’s now turn to the rest of the periodic system. Most other elements that form ionic
+oxides have multiply charged cations of relatively smaller size – properties that are
+generously rewarded in lattice energies.
+
+g)   The alkali metals do not have this option. Why?
+
+h)   Consider a metal that forms a cation M2+ with a radius of 100 pm (the cations of most
+     metals are smaller than this). Compare the lattice energies of its oxide and peroxide.
+     What products do you expect from the reaction of such metals with oxygen?
+
+
+
+
+Tbilisi, Georgia, 23 July – 1 August, 2016                                             33

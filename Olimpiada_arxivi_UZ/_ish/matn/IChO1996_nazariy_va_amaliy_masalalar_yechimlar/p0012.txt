@@ -1,0 +1,76 @@
+                                       TH
+                              THE 28        INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+3.9 Using the solutions of the above questions calculate a better approximation to:
+      a)      the number of helium atoms formed;
+      b)      the Avogadro’s number.
+_______________
+
+
+SOLUTION
+3.1   226
+       88   Ra → 222      4
+                  86 Rn + 2 He
+
+      222
+       86   Rn → 218      4
+                  84 Po + 2 He
+
+      218
+       84   Po → 214      4
+                  82 Pb + 2 He
+
+      214
+       82   Pb → 214
+                  83 Bi + e
+
+      214
+       83   Bi → 214
+                  84 Po + e
+
+      214
+       84   Po → 210      4
+                  82 Pb + 2 He
+
+
+3.2 a)        The correct answer: 4
+
+              Number of helium atoms (rough 1.9×10
+                                                               17
+      b)                                                            estimate)
+
+              NHe = 4 x m t = 1.9×10
+                                              17
+
+
+
+3.3 The first estimate of Avogadro’s number: 6.4×10
+                                                                     23     -1
+                                                                          mol
+      Solution: The Avogadro’s number NA is the number of particles in one mole.
+      NA = NHe / νHe, where NHe is number of helium atoms, and νHe is the number of moles
+      of helium formed within time t. If we assume that all radon atoms formed from radium
+      atoms decayed during the time of experiment (this assumption follows from the
+      assumption that radon half-life can be neglected in comparison with 83 days, that
+      introduces an error of about 5 %), then we obtain that during time t the number of
+      helium atom emitted is NHe = 4xmt, and
+
+               4x mt          4 × 3.42×1010 × 0.192 × (83 × 24 × 3600)
+      NA =              =                                              = 6.4 ×1023 mol-1 .
+                 ν He                        6.58 ×10 −6
+
+
+                                                22.4
+
+3.4 Correct answer: C.
+      The number of radon atoms reaches a quasi-stationary state which is sometimes
+      called as the radioactive equilibrium.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,               603
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,41 @@
+Table 1. Standard reduction potential (range 298-308 K)
+        Half-reaction                                                       E๐ (V)
+        Ba2+(aq) + 2e-                             Ba(s)                    -2.912
+        Sr2+(aq) + 2e-                             Sr(s)                    -2.899
+        Ca2+(aq) + 2e-                             Ca(s)                    -2.868
+        Er2+(aq) + 2e-                             Er(s)                    -2.000
+        Ti2+(aq) + 2e-                             Ti(s)                    -1.630
+        Mn2+(aq) + 2e-                             Mn(s)                    -1.185
+        V2+(aq) + 2e-                              V(s)                     -1.175
+        Cr2+(aq) + 2e-                             Cr(s)                    -0.913
+        Fe2+(aq) + 2e-                             Fe(s)                    -0.447
+        Cd2+(aq) + 2e-                             Cd(s)                    -0.403
+        Co2+(aq) + 2e-                             Co(s)                    -0.280
+        Ni2+(aq) + 2e-                             Ni(s)                    -0.257
+        Sn2+(aq) + 2e-                             Sn(s)                    -0.138
+        Pb2+(aq) + 2e-                             Pb(s)                    -0.126
+        2H+(aq) + 2e-                              H2(g)                     0.000
+        Sn4+(aq) + 2e-                             Sn2+(aq)                 +0.151
+        Cu2+(aq) + e-                              Cu+(aq)                  +0.153
+        Ge2+(aq) +2e-                              Ge(s)                    +0.240
+        VO2+(aq) + 2H+(aq) +e-                     V3+(aq) + H2O(l)         +0.337
+        Cu2+(aq) + 2e-                             Cu(s)                    +0.340
+        Tc2+(aq) + 2e-                             Tc(s)                    +0.400
+        Ru2+(aq) + 2e-                             Ru(s)                    +0.455
+        I2(s) + 2e-                                2I-(aq)                  +0.535
+        UO22+(aq) + 4H+(aq)+ 2e-                   U4+(aq) + 2H2O(l)        +0.612
+        PtCl42-(aq) + 2e-                          Pt(s) + 4Cl-(aq)         +0.755
+        Fe3+(aq) + e-                              Fe2+(aq)                 +0.770
+        Hg22+(aq) + 2e-                            2Hg(l)                   +0.797
+        Hg2+(aq) + 2e-                             Hg(l)                    +0.851
+        2Hg2+(aq) + 2e-                            Hg22+(aq)                +0.920
+        Pt2+(aq) + 2e-                             Pt(s)                    +1.180
+        MnO2(s) + 4H+(aq) + 2e-                    Mn2+(aq) + 2H2O(l)       +1.224
+        Cr2O72-(aq)+ 14H+(aq) + 6e-                2Cr3+ (aq) + 7H2O (l)    +1.360
+        Co3+(aq) + e-                              Co2+(aq)                 +1.920
+        S2O82-(aq) + 2e-                           2SO42-(aq)               +2.010
+
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand            20

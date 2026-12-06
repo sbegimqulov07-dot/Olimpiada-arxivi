@@ -1,0 +1,53 @@
+Problem 27: Electrochemistry
+     The cell potential E of the following battery:
+
+              Hg(l)|Hg 2 Br2 (s)|KBr(0.1 mol dm-3 ) ┊┊ KCl(0.1 mol dm-3 )|Hg 2Cl2 (s)|Hg(l)
+changes with temperature T under the relationship E = a − bT , where the unit of E is V, the unit of
+temperature is K, a = 0.1318 V , and b = 1.58 10−5 V K −1 . At a certain temperature of T，the cell
+potentials of a calomel electrode with a concentration of 0.1 mol dm−3 KCl solution are
+ECl− |Hg Cl |Hg = 0.3335 V and EHg2+ |Hg = 0.799 V 。
+      2   2                       2
+
+
+
+
+27-1 Write the electrode half-reactions and cell reaction of this cell when there are two electrons
+involved in the reactions.
+
+27-2 The temperature coefficient of the standard cell potential could be used to calculate the standard
+                                                       dEcell Δ r S
+entropy of the cell reaction, with the equation of           =      . Calculate the  r H m of the cell
+                                                        dT     zF
+reaction at 298.15 K.
+
+27-3 Calculate the solubility (with the unit of mol dm-3) and solubility product, K sp , of a saturated
+Hg2Br2 solution at 298.15 K.
+
+
+
+Problem 28. -conjugated systems
+     Particle in a box and Hückel molecular orbital (HMO) theory are the two simple models to
+describe the state of  electrons in conjugated molecules.
+     The  electrons in linear polyenes can be viewed as particles moving in a one-dimensional box.
+Assuming that a linear polyene molecule is composed of 2k C atoms, the lengths of all the C=C
+double bonds and C-C single bonds are d, the length of the one-dimensional box l is (2k + 1)d, and
+                                                                            n2 h2
+the energies of the electrons in the box are defined by the formula En =          (n = 1, 2, …), where
+                                                                            8ml 2
+m is the mass of electron and h is Planck’s constant.
+
+28-1 Calculate the energy differences of the lowest unoccupied molecular orbital (LUMO) and the
+     highest occupied molecular orbital (HOMO), i.e. ΔE = ELUMO − EHOMO, of (a) 1, 3-butadiene, (b)
+     1, 3, 5-hexatriene, (c) 1, 3, 5, 7-octatetraene.
+
+28-2 Sort the max. wavelengths of the absorption spectra, a, max, b, max and c, max, of these three
+    molecules in increasing order.
+
+     Based on experimental evidence, the max calculated from the above model has non-negligible
+errors, thus the ΔE should further be modified by the formula:
+                                           1 
+     E  = ELUMO − EHOMO + 3.25 10−19 1 −  J .
+                                         2k 
+
+
+   54th IChO – Preparatory Problems                                                              67

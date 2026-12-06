@@ -1,0 +1,26 @@
+            The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+Problem 36. Khodja Nasreddin’s secret message
+Q1. The final image in a 96-well plate after completion of titration according to the method given in
+the text of the problem as Figure 6.1:
+
+
+
+
+                                              Figure 6.1.
+
+The pattern looks as “ICHO LVIII” (LVIII stands for 58 in Roman numerals), which means “The
+58th International Chemistry Olympiad”. It is important to consider that incorrect titration of even one
+solution will lead to damage to the entire drawing.
+
+There is an alternative approach. To do this, you first “titrate” each solution I-VIII, then determine
+how many wells there are and what color each will be during the “titration”. Results of “titrations” of
+100 μL of solutions I-VIII with 0.05 M NaOH or 0.05 M HCl by increasing the volume of the titrant
+solution by 20 μL and moving to the next well until color of the solution changes as Figure 6.2:
+
+
+
+
+                                              Figure 6.2.
+
+                                                  17

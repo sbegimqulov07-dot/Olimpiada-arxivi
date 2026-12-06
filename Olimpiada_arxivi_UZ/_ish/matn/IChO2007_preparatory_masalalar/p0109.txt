@@ -1,0 +1,34 @@
+b) On the phase diagram of water the line of phase equilibrium between liquid and vapor
+terminates at the critical point. The corresponding temperature is “the temperature of the
+absolute boiling” (see figure).
+
+
+
+
+c) Critical temperature Tc can be calculated from the parameters a and b of the Van-der-
+Waals equation of state:
+                                                 8a
+                                         Tc =
+                                                27 Rb
+For H2O this equation gives
+                                    8 × 5.464 ×101.3
+                    Tc (H 2O) =                        = 647 K = 374 oC
+                                  27 × 8.314 × 0.03049
+One can see that Mendeleev overestimated the temperature of absolute boiling of water
+significantly. His value was 170 degrees above the real one.
+
+
+2. From weight percent we calculate molar ratio:
+                                        W (%)
+                       n(C 2 H 5OH)        46          18W
+                                    =             =
+                         n(H 2O)      100 - W (%)   46(100 - W )
+                                          18
+There are three break points in the figure, namely at W = 17.5, 46 and 88%. They corre-
+                            n(C 2 H 5OH)
+spond to the molar ratios                = 1:12; 1:3; 3:1 . According to Mendeleev the bi-
+                              n(H 2O)
+
+
+
+                                             109

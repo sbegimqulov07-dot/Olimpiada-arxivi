@@ -1,0 +1,32 @@
+                                                                                 Q5-2
+Theory
+
+
+
+                                                                                             English (Official)
+
+
+     5.1     Tick one correct statement regarding the value of n (number of type a frag-             1.0 pt
+             ments).
+             (a) n is an even number,
+             (b) n is an odd number,
+             (c) n can be either an odd or an even number.
+             SOLUTION:
+             Each bond involves two atoms, so the total number of atoms with broken bonds
+             (indicated by the wavy line on the fragments of the molecule) must be an even
+             number. For fragments with a known number of repeats in the PL1 molecule,
+             the total number of atoms with broken bonds is 17 (2·2 + 3·3 + 4). Thus the
+             total number of hydrogen atoms with broken bonds must be an odd number.
+             Therefore, n is an odd number.
+
+
+
+
+             Correct answer: 1 point.
+
+Some cardiolipins are chiral molecules, even if they contain four identical fatty acid residues, as in the case
+of PL1. One enantiomer of PL1 is found in prokaryotes and eukaryotes, and the other only in archaea. All
+other diastereomers of PL1 are achiral molecules, since they have a plane of symmetry. Do not consider
+the chirality of phosphorus atoms as stereocentres.
+PL1 is a diprotic acid with the same acidic groups. Its second deprotonation is less favourable
+(𝑝𝐾𝑎2 ≫ 𝑝𝐾𝑎1 ) due to the special, stable structure of monoanion Y.

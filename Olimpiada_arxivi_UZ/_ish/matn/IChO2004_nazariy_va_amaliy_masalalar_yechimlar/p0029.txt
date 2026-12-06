@@ -1,0 +1,60 @@
+                           Name: ______________________
+        5     2
+                           Student code:                         ___________                        5    2
+
+
+
+5.3 ∆G°’ and K’ of reaction (3), ratio c(glucose 6-phosphate) / c(glucose):                             (4 points)
+
+                           ∆G°’(3) = ∆G°’(1) + ∆G°’(2)                                                   (0.5)
+                                   = -30.5 kJ mol-1 + 13.8 kJ mol-1
+                                   = -16.7 kJ mol-1                                                        (0.5)
+
+                           ∆G°’    = -RT·lnK’                                                                (0.5)
+                           K’      = e-∆G°’/RT
+                                   = e16700 J/mol / (8.314 J/(mol K) · 298.15 K)                             (0.5)
+                                   = 843                                                                     (0.5)
+
+                                             c(glucose 6-phosphate).c(ADP3-)
+                           K’      =                                                                         (0.5)
+                                                     c(glucose).c(ATP4-)
+        c(glucose 6-phosphate)               c( ATP 4 − )
+                                   = K’ ·                                                                    (0.5)
+            c(glucose)                       c( ADP 3 − )
+                                   = 843 · 2.25 mmol L-1 / 0.25 mmol L-1
+                                   = 7587                                                                    (0.5)
+
+
+  ∆G°’ = -16.7 kJ mol-1 (Σ 1)           K’ = 843 (Σ 1.5)                  c(glucose 6-phosphate)
+                                                                                                 = 7587 (Σ 1.5)
+                                                                                 c(glucose)
+
+5.4 a) Mass of ATP produced per day:                                                                   (2 points)
+
+    Energy available for ATP synthesis:        8000 kJ day-1 · 0.5 = 4000 kJ day-1        (0.5)
+                                                          -1
+    Energy required for synthesis of ATP:      52 kJ mol
+    Amount of ATP produced:        4000 kJ day-1 / 52 kJ mol-1 = 76.9 mol day-1           (0.5)
+                                               -1            -1              -1        -1
+    Mass of ATP produced:          76.9 mol day · 503 g mol = 38700 g day = 38.7 kg day    (1)
+
+          mday-1 = 38.7 kg day-1
+
+5.4 b) Mass of ATP in the human body:                                                                   (1 points)
+
+    Average lifetime:                  1 day = 1440 min    1 min = 1440–1 day                                (0.5)
+    Mass of ATP in the body:           38.7 kg day-1/(1440 min day–1) · 1 min = 26.9 g                       (0.5)
+
+          mbody = 26.9 g
+
+5.4 c) What happens to the rest of the free energy? Mark one correct answer:                            (2 points)
+
+    It is used to reduce the entropy of the body.                                                            
+    It is released from the body in the O-H bonds of the water molecule and
+                                       the C=O bonds of the carbon dioxide molecule.                         
+    It is used to regenerate the state of the enzymes which act as catalysts
+                                              in the production of ATP.                                    
+
+    It heats the body of the person.                                                                         x
+
+Final                                                                                                            12

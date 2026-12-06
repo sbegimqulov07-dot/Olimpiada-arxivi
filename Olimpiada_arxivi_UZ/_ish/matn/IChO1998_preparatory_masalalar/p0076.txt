@@ -1,0 +1,41 @@
+30th International Chemistry Olympiad Preparatory Problems
+      This is the correct assignment, as is evident from the constancy of the RHe+ value
+      obtained.
+c).   IE(He+) is equal to RHe+. To convert this into electronvolts, multiply by 6.02205
+      × 1023 mol-1 and divide by 96486 J mol-1 eV-1: IE(He+) = 54.44 eV.
+d).   IE(He+) / IE(He) = 2.180, so IE(He) = 24.97 eV.
+      Thus AE(He2+) = 79.41 eV ≡ 1.272 × 10-17 J.
+      We can calculate the frequency, ν = E/h = 1.920 × 1016 s-1, and the wavelength, λ
+      = c/ν = 15.61 nm, of the least energetic photon capable of the double-ionization.
+      This is clearly a much shorter wavelength than the visible spectrum (300 nm < λ <
+      700 nm): the sun isn't a hot enough 'black body' to produce many such photons,
+      and most would be absorbed by the atmosphere before they reached the surface.
+
+PROBLEM 13.
+a).   The student is essentially seeking to determine the molar mass of each sample,
+      Mr(MX), by exchanging M+ with H+ from the ion-exchange column and by
+      determining the quantity of H+ by titration.
+      Reactions involved are:
+               M+ + [RSO3H]          →       H+ + [RSO3– M+]
+               H+ + OH–         →    H2O
+
+b).   Analysis of results:
+      moles M+ in 5 g = moles OH– × (250 mL / 50 mL) × (100 mL / 40 mL)
+      = titre volume × 0.326 mol L-1 × 5 × 2.5
+      Mr(MX) = sample mass (5 g) / moles M+ in 5 g
+      This yields the following:
+
+        Sample       Mr/ g mol-1           Possible MX
+          A              58.01             NaCl(58.44), KF(58.10)
+          B              41.88             LiCl(42.39), NaF(41.99)
+          C             165.81             KI(166.00), RbBr(165.37), CsCl(168.36)
+          D              57.88             NaCl(58.44), KF(58.10)
+          E             119.13             KBr(119.00), RbCl(120.92)
+          F             42.09              LiCl(42.39), NaF(41.99)
+         KBr            119.71             KBr(119.00), RbCl(120.92)
+
+      A problem should be evident with the above results: some aspect of the
+      experimental technique is apparently too inaccurate to identify the salts
+
+
+62                                                       Melbourne, Australia, July 1998

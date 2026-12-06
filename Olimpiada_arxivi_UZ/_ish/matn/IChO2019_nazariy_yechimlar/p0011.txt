@@ -1,0 +1,40 @@
+                                                                                            Candidate: AAA-1
+
+
+                                    𝐿            1               𝐿           2
+𝜓1 (0) = 0      (0.5 point) ; 𝜓1 ( ) = √ (1 point) ; 𝜓1 ( ) = √ (1 point)
+                                    4            𝐿               2           𝐿
+                                    𝐿            2                   𝐿
+𝜓2 (0) = 0       (0.5 point) ; 𝜓2 (4) = √𝐿 (1 point) ; 𝜓2 (2) = 0                 (0.5 point)
+Total: 4.5 points
+9.   Within model 3, give the value of the π electron density at positions 0, L/4 and L/2.
+                  𝐿     6       𝐿       4
+𝜌(0) = 0 ; 𝜌 (4) = 𝐿 ; 𝜌 (2) = 𝐿
+      0.5 point for the first value, 1 point for each other calculation.
+Total: 2.5 points
+10. Draw the π electron density between 0 and L.
+
+
+
+
+        1 point if the graph is symmetric
+        1 point if values at 0, L/4 and L/2 are correctly reported from Q9
+        1 point if the general trend is correct
+Total: 3 points
+11. Sort the following CC bonds (B1, B2, …, B5) by increasing length, using the symbols = or <:
+     B1:        C1C2 in the butadiene molecule
+     B2:        C2C3 in the butadiene molecule
+     B3:        C3C4 in the butadiene molecule
+     B4:        CC in the ethane molecule
+     B5:        CC in the ethene molecule
+
+                              B5    <       B1       =   B3 <   B2       <   B4
+        +2×0.5 points for the position of B4 and B5
+        +1 point for B1 = B3
+        +1 point for the order between B1/B3 and B2
+Total: 3 points
+
+
+
+
+51st IChO – Theoretical Exam                                                                             11

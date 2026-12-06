@@ -1,0 +1,44 @@
+                                                      Preparatory Problems, Theoretical
+
+Problem 10           Amphoteric lead oxide
+In aqueous media, Pb2+ ions form a precipitate, PbO, which is an amphoteric oxide. In acidic
+medium, only Pb2+ species is present; with increasing pH, PbO and Pb(OH) 3- are formed in
+appreciable quantities. The important equilibria for lead species in aqueous medium are
+given below:
+Reaction 1     PbO(s) + H2O(l)       Pb2+(aq) + 2 OH-(aq)                  Ksp = 8.0×10-16
+
+Reaction 2     PbO(s) + 3H2O(l)        Pb(OH)3-(aq) + H3O+(aq)             Ka = 1.0×10-15
+
+a) The amphoteric PbO completely dissolves when pH is sufficiently low. When initial
+   concentration of Pb2+ is 1.00×10-2 mol·L-1, what is the pH at which PbO starts to
+   precipitate?
+b) Starting from the value in (b), when pH is increased to a certain value, precipitate is
+   redissolved. At what pH value does the precipitate dissolve completely?
+c) Write a general expression for molar solubility, s, of PbO.
+d) Theoretically, the minimum solubility is achieved when pH is 9.40. Calculate the molar
+   concentration of all the species and the molar solubility at this pH.
+e) Calculate the pH range where the solubility is 1.0×10 -3 mol·L-1 or lower.
+
+
+
+Problem 11           Analyzing a mixture of calcium salts
+When a 5.000 g mixture of CaCO 3, Ca(HCO3)2, CaCl2 and Ca(ClO3)2 is heated at elevated
+temperature gaseous CO2, H2O, and O2 are evolved. The gases evolved exert a pressure of
+1.312 atm in an evacuated 1.000 L cylinder at 400.0 K. When the temperature inside the
+cylinder is decreased to 300.0 K, the pressure drops to 0.897 atm. The vapor pressure of
+water at this temperature is 27.0 torr. The gas in the cylinder is used to combust an unknown
+amount of acetylene C2H2. The enthalpy change during the combustion process is
+determined as -7.796 kJ with the use of a calorimeter.
+
+fH°(C2H2(g)) = 226.8 kJ.mol-1; fH°(CO2(g)) = -393.5 kJ.mol-1;
+
+fH°(H2O(g)) = -241.8 kJ.mol-1; vapH°298K(H2O(l)) = 44.0 kJ.mol-1
+
+a) Write balanced equations for the possible decomposition reactions generating gases.
+b) Write a balanced equation for the combustion of C2H2.
+
+c) Calculate the total number of moles of gases produced in the cylinder.
+
+
+
+                                              19

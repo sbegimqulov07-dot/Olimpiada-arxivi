@@ -1,0 +1,47 @@
+                                                                            XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                               Question           3.1    3.2      3.3      3.4        3.5
+                                Points            3          20    2        2         16
+          Practical                Score
+          Problem 3
+        13% of the total       Question           3.6    3.7      3.8      3.9        3.10         Total
+                                Points             4      20       2        4          2             75
+                                   Score
+
+
+
+Problem P3. Mineral water identification
+Many mineral and thermal water springs are registered in Slovakia. Mineral waters with a balanced
+composition and natural or modified carbon dioxide content are sold for daily consumption. These
+waters do not contain nitrites, nitrates, phosphates, fluorides and sulfides and are also free of iron
+and manganese.
+
+The mass concentration of the most important ions is reported on the packaging.
+
+Your task is to identify the trade brand (from Table P3.1) of your mineral water sample.
+Note: CO2 has been removed from the sample.
+
+
+Table P3.1. Mass concentrations of ions in selected Slovak mineral waters. (As reported by the supplier.)
+                                                  Mass concentration of ion, mg dm−3
+  No.     Trade brand
+                             Ca2+          Mg2+         Na+       K+            Cl−          SO42−        HCO3−
+   1       Kláštorná         290           74           71         16            15           89           1 341
+   2       Budišská          200           50           445        50            25          433           1 535
+   3       Baldovská         378           94           90         0             78          215           1 557
+   4       Santovka          215           67           380        45           177          250           1 462
+   5         Slatina         100           45           166        40           104          168            653
+   6         Fatra            45           48           550        16            36          111           1 693
+   7      Ľubovnianka        152           173          174        5             10           20           1 739
+   8       Gemerka           376           115          85         0             30          257           1 532
+   9        Salvator         473           161          214        30           116          124           2 585
+  10      Brusnianka         305           101          187        35            59          774            884
+  11         Maxia           436           136          107        18            37          379           1 715
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                                  20

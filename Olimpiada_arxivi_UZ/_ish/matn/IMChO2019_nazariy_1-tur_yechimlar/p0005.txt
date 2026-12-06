@@ -1,0 +1,44 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+1st theoretical tour                                                                             Solutions
+6.      The maximum battery capacity will be achieved when the charge capacity is equal and fully
+used. Then, 1 g of the cathode material should correspond to 1 g/(372 mА∙h/g)·160 mА∙h/g = 0.43 g
+of the anode material, the specific capacity of this combination of the electrodes being equal to
+160 mА∙h/(1 g + 0.43 g) = 111.9 mА∙h/g. The total capacity of the battery of 3∙3500 mA∙h required
+therefore the use of 93.8 g of the electrode materials, and finally, the total mass of the battery is
+93.8/0.8 = 117.3 g (1 point).
+
+
+Problem 4 (author Kuzin S.V.)
+1.      Calculation of instantaneous rates in case (a):
+        r1 = k1[X]2 = 2.44 M/min; r2 = k2[X] = 0.164 M/min; r3 = k3[X][Y] = 2.0∙10–4[Y] M/min
+It is clear that as X reacts in parallel ways the fastest step 1 determines the rate (1 point). In case
+(b):
+     r1 = k1[X]2 = 6.1∙10–5 M/ min; r2 = k2[X] = 8.2∙10–4 M/min; r3 = k3[X][Y] = 1.0∙10–6[Y] M/min
+Step 1 cannot be rate-determining. Steps 2 and 3 are consecutive and at any reasonable
+concentration of Y (not greater than several mol/L) the step 3 will be the slowest and will be rate-
+limiting (1 point).
+2.      Reaction 1: CH3COOH → CH4 + CO2 (0.5 points)
+        Reaction 2: CH3COOH → CH3OH + CO (0.5 points).
+3.      The slope of the plot lnk vs 1/T equals to −Ea/R. The continuation of the lines to the
+intersection with the y-axis shows logarithm of pre-exponential factors, so the line with the slope
+−17000 corresponds to the 1st reaction (A1 > A2) and with the slope −5300 to the 2nd reaction. A1 and
+A2 can be calculated from coordinates of intersection of two straight lines:
+                       E 1
+                lnA1 – Ra1T = lnA1 – 17000∙6.25∙10–4 = 5.4 ⇒ lnA1 = 16 ⇒ A1 = 9∙106 H–1
+
+The same calculation for A2.
+        Finally: Ea1 = 141 kJ/mol, A1 = 9∙106 h–1, Ea2 = 44 kJ/mol, A1 = 6∙103 h–1.
+(0.75 points for each correct result, 3 points in total)
+4.      (0.5 point for each structure)
+                                         O-                  H2O +
+                                              NH2+                   NH
+
+                                  S                        TH+
+
+5.      The mechanism has two slow steps (with rate constants k1 and k2) and it can be rewritten in
+equivalent scheme with 2 consecutive steps only (see next point). This means that rate-determining
+step is the slowest one. With pH decrease amine is significantly protonated, so the 1st reaction slows
+down. Simultaneously equilibrium K2 is shifted to TH+ side, which increases the rate of the 2nd step.
+
+
+                                                     -5-

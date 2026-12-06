@@ -1,0 +1,90 @@
+           PQ3
+
+
+                0 pt: TLC is absent or uninformative
+
+                -1 pt: the sketch con     icts with the real TLC
+
+                +1 pt: the sketch does not con        ict with the real TLC after heating (compare with TLC
+
+                in 3.11)
+
+
+
+                Since there is no photo of the TLC before heating, it is necessary to imagine what it
+
+                might have looked like. This means that the number of spots on the sketch should
+
+                be equal to the number of spots on the real TLC, or be less, but not more.
+
+
+
+                The most common situation is that there is no spot of B on the sketch, but there is
+
+                one on the real TLC.
+
+
+
+                3.3 Ticking PS TLC after heating 1 pt
+
+
+
+                0 pt: TLC is absent or uninformative
+
+                -1.0: A is chosen
+
+                +1.0: B is chosen
+
+                -1.0: C is chosen
+
+                -1.0: D is chosen
+
+                -1.0: N is chosen because no additional spots (compare 3.2 and 3.4)
+
+
+
+                3.4 Sketch PS TLC after heating 1pt
+
+
+
+                0 pt: TLC is absent or uninformative
+
+                -1.0: the sketch con     icts with the real TLC
+
+                +1.0: sketch conforms to real TLC after heating (compare with 3.11)
+
+
+
+                3.5 Ticking AS TLC before heating 1 pt
+
+
+
+                0 pt: TLC is absent or uninformative
+
+                -1.0: A is chosen
+
+                -1.0: B is chosen
+
+                -1.0: C is chosen
+
+                -1.0: D is chosen
+
+                +1.0: N is chosen
+
+
+
+                3.6 Sketch AS TLC before heating 1 pt
+
+
+
+                0 pt: TLC is absent or uninformative
+
+                -1 pt: the sketch con     icts with the real TLC
+
+                +1 pt: “N” is chosen and no spots on the sketch (compare with 3.5)
+ fl
+      fl
+           57th IChO 2025, UAE                                                                     Page 13 of 18
+fl
+           Practical Marking Scheme, English (Official)
+ fl

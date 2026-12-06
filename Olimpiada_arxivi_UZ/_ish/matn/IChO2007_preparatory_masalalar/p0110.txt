@@ -1,0 +1,49 @@
+nary solution consists of the weakly bonded associates of ethanol with water. The compo-
+sitions of these “hydrates of ethanol” are given by the molar ratios mentioned above.
+
+
+However, the special compositions found by Mendeleev have nothing in common with the
+recipe of vodka. The volume percent V % of the ethanol in vodka is 40. The corresponding
+weight percent is:
+                                        40 × 0.794
+                        W% =                             × 100 = 34.6%
+                                 40 × 0.794 + 60 × 1.000
+
+
+There is nothing special in this part of the graph! From the point of view of physical chem-
+istry there is nothing special in the recipe of vodka.
+
+
+
+
+Problem 9. KINETICS OF A FREE RADICAL REACTION
+
+
+1.
+                                  d [2]
+                                        = 0 = k1[S] - k 2 [S][2]
+                                   dt
+                                      r = k2 [S][2] = k1[S]
+2.
+                              d [1]
+                                    = 0 = k1[S] - k3[S][1] + k4 [3]
+                               dt
+               d [3]
+                     = 0 = k2 [S][2] + k3[S][1] - k4 [3] = k1[S] + k3[S][1] - k4[3]
+                dt
+
+
+The first step is the slowest, therefore k1[S] << k3[S][1] , by neglecting k1[S] term, we get:
+
+                                       k3[S][1] = k4 [3];
+                                          [1]   k
+                                              = 4
+                                          [3] k3[S]
+
+
+3. Since the rate of radicals generation is small, the concentrations of radicals is low, and
+the rate of chain propagation which is proportional to the radical concentration is much
+higher than the rate of recombination which is proportional to the square of the radical
+
+
+                                               110

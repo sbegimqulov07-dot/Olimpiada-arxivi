@@ -1,0 +1,24 @@
+The dissociation reaction of the indicator is: [HIn]          [H+] + [In-] and thus
+[H+] = [In-]                              (1)
+[HIn] + [In-] = 1.8 x 10-3 M              (2)                                           1 mark
+              
+       [H ][In ]
+Ka                                       (3)
+         [HIn]
+                                                [In  ]2               -5
+Substitute (1) and (2) into (3)       Ka           -3   -  2.93 x 10                  1 mark
+                                           1.8 x 10 - [In ]
+Rearrangement yields: [In-]2 + 2.93 x 10-5[In-] - 5.27 x 10-8 = 0
+which results in
+[In-] = 2.15 x 10-4 M                                                                 1.5 marks
+[HIn] = 1.80 x 10-3 M - 2.15 x 10-4 M = 1.58 x 10-3 M                                 1.5 marks
+The absorbance is thus
+A490 = (9.04 x 102 x 1 x 1.58 x 10-3) + (1.08 x 102 x 1 x 2.15 x 10-4 ) = 1.45         2 marks
+b)       Absorbance at 625 nm:           A = 0.911                                      1 mark
+Similar substitution to v-a above yields:
+A625 = (3.52 x 102 x 1 x 1.58 x 10-3) + (1.65 x 103 x 1 x 2.15 x 10-4) = 0.911
+
+
+
+
+                                          -6-

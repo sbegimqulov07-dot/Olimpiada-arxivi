@@ -1,0 +1,51 @@
+31st International Chemistry Olympiad Preparatory Problems
+                                  6.022 x 10 23 mol −1
+        (iii) Energy per gram =                        x 3.32 x 10-11 J
+                                      235 g mol −1
+
+                                     = 8.51 x 1010 J g-1
+
+              1W = 1 J s-1
+              1 kW-hour = (1000 W)(3600 s)          = 3.60 x 106 Ws
+                                                    = 3.60 x 106 J
+                                                            8.51 x 1010 J
+              Power in kW-hour                      =
+                                                      3.60 x 10 6 J/kW - hour
+                                                    = 2.36 x 104 kW-hour
+Problem 4
+       (i)    Average initial rate (M-1 min-1)
+              0.00330/25.0 = 0.000132
+              0.00390/15.0 = 0.000260
+              0.00770/7.50 = 0.000103
+              When [B] is doubled, the rate is doubled, hence the reaction is first order in
+              B. When [A] is doubled, the rate is quadrupled, hence the reaction is second
+              order in A.
+
+                                Rate = k[A]2[B]
+
+       (ii)
+                     Entry     k =     rate
+                                     [A] 2 [B]
+
+                       1           0.000132       = 0.264
+                               (0.100) 2 (0.0500)
+
+                                   0.00026        = 0.260
+                       2
+                               (0.100) 2 (0.0100)
+
+                       3           0.000103        = 0.258
+                               (0.200) 2 (0.100)
+
+       The average of k is 0.261 L2mol-2min-1 = 4.34x10-3 L2mol-2s-1.
+
+Problem 5
+       (i)    Mechanism I :          rate = k1[OCl-][I-]
+              Mechanism II :
+                                   rate = k2 [HOCl][I-]       (slow step)        (1)
+              steady-state Approximation
+                                   rate = 0 = k1[OCl-] - k2[HOCl][I-]
+
+
+
+32                                                            Bangkok, Thailand, July 1999

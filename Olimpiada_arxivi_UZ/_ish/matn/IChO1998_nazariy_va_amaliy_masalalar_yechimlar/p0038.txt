@@ -1,0 +1,53 @@
+Name:                                                                  Team Code:
+
+
+Problem 5                                                                              15 points
+5-1. Write balanced ionic equations for the two reactions.
+     reaction 1:
+         4Au + 8CN- + O2 + 2H2O  4[Au(CN)2]- + 4OH- 1.5 marks
+
+
+
+     reaction 2:
+         Zn + 2[Au(CN)2]-          [Zn(CN)4]2- + 2Au                             1.5 marks
+                                                                                         3 marks
+5-2. Five hundred litres (500 L) of a solution 0.0100 M in [Au(CN)2]- and 0.0030 M
+     in [Ag(CN)2]- was evaporated to one third of the original volume and was treated
+     with zinc (40 g). Assuming that deviation from standard conditions is
+     unimportant in this case and that all these redox reactions go essentially to
+     completion, calculate the concentrations of [Au(CN)2]- and of [Ag(CN)2]- after
+     reaction has ceased.
+         E°Ag/Zn = -0.31 - (-1.26) = 0.95 V
+         E°Au/Zn = -0.60 - (-1.26) = 0.66 V
+         E°Ag/Zn > E°Au/Zn        Therefore the Ag(I) complex will be reduced first.
+
+
+         (i)     mol Ag(I) in 500 L = 500 x 0.0030 = 1.5 mol
+         (ii)    mol Au(I) in 500 L = 500 x 0.010 = 5.0 mol
+         (iii)   mol Zn in 40 g     = 40 / 65.38   = 0.61 mol
+
+
+         1 mol zinc reacts with 2 mol of Ag(I) or Au(I)
+
+         Therefore 0.61 mol Zn will consume 1.2 mol [Ag(CN)2]-
+         [Ag(CN)2]- remaining = 1.5 - 1.2 = 0.3 mol
+
+         [Au(CN)2]- will not be reduced.
+
+
+
+         Concentration of [Au(CN)2]- when reaction has ceased = 0.010 x 3 = 0.030 M
+
+         Concentration of [Ag(CN)2]- when reaction has ceased = 0.3 x 3/500 = 0.002 M
+
+
+
+
+         [Au(CN)2]- =               0.030 M               [Ag(CN)2]- =                 0.002 M
+                                                                                         5 marks
+     [Zn(CN)4]2- + 2e-  Zn + 4CN-                        E° = -1.26 V
+     [Au(CN)2]- + e-  Au + 2CN-                          E° = -0.60 V
+
+
+
+Official version                                                                         16 of 17

@@ -1,0 +1,42 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+ 2. Ammonium fluoride is used for the quantitative recover of Al3+ from the Al(III)-EDTA
+   chelate complex. Fluoride ions react readily with aluminum ions to create a highly
+   stable complex, [AlF6]3-. Adding a large amount of ammonium fluoride to the titration
+   mixture and heating result in a quantitative exchange of EDTA ligands in the
+   Al(III)-EDTA chelate with fluoride ions, as follows:
+                            [Al(III)(edta)]- + 6F- → [AlF6]3- + edta4-
+   (The change in color of the XO indicator upon heating indicates that the free EDTA was
+   released from the Al(III)-EDTA chelate complex by the reaction.)
+      Hence, the contents of Al3+ in the mixture can be determined by titrating the released
+   free EDTA ligands with the Zn2+ standard solution.
+
+
+ 3. The total molar amount of Al3+ and Zn2+ in a 10 mL sample solution is given by
+   equation 33-1:
+
+         Al3+ + Zn2+ [mol] = 0.01 [mol L-1] × fedta fZn × (6.00-A) [mL] × 0.001
+
+                                                                                   (eq. 33-1)
+
+   where fedta and fZn are the factors for the standard solutions of 0.01 mol L-1 EDTA and
+   0.01 mol L-1 Zn2+ used, respectively.
+
+
+   The concentration of Al3+ in the sample solution is given by equation 33-2:
+
+         Conc. of Al3+ [mol] = 0.01 [mol L-1] × fZn × B [mL] × 0.001 / 0.010 [L]
+
+                                                                                   (eq. 33-2)
+
+
+   The concentration of Al3+ in the sample solution is given by equation 33-3:
+         Conc. of Zn2+ [mol] = 0.001×0.01 [mol L-1] × fZn{fedta (6.00 - A) [mL]
+                               - 0.01 [mol L-1] × B [mL]} / 0.010 [L]              (eq. 33-3)
+
+
+
+
+Preparatory Problems                                                                      25
+Solutions

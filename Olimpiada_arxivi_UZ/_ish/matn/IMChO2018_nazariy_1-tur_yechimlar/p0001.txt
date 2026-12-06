@@ -1,0 +1,47 @@
+52nd International Mendeleev Olympiad, 2018                                                           Minsk
+1st theoretical tour                                                                               Solutions
+Problem 1 (author Kandaskalov D.V.)
+1.      The iron electrode is oxidized, so the left half-cell is the anode, then the right is the cathode.
+The first half-cell consists of a metal (Fe) and a solution containing ions of the same metal (Fe3+),
+an electrode of the first kind. The second electrode is graphite, which is not involved in the reaction,
+the solution has a redox Fe3+/Fe2+ couple thus it is an electrode of the third kind (0.25 points for
+each right question, 1 point in total).
+2.      (-)Fe|Fe3+||Fe2+, Fe3+|C(+)       (0.5 points)
+3.      The two half-reactions and total reaction (0.25 points for each reaction, 0.75 points in total):
+        (A)       Anode (oxydation):             Fe = Fe3+ + 3e
+        (B)       Cathode (reduction):            Fe3+ + e = Fe2+
+        (C)       Total reaction:         Fe + 2Fe3+ = 3Fe2+             (C) = (A) + 3∙(B)
+4.      For the salt bridges, the most advantageous is to use salts in which the cation and the anion
+have the same mobility which assure the absence of so-called diffusion potential in the half-cell
+boundary. Thus, the most suitable salts are KNO3 and NH4NO3 (0.75 points)
+5.      a) This ion is H+(aq) (0.5 points); b) The higher the charge of the ion, the stronger its
+electrostatic field, and therefore the better the ordering of the dipole molecules of the solvent
+located near the ion (0.5 points); c) The entropy change of the reaction Fe + 2Fe3+ = 3Fe2+:
+
+     D r S 0 = 3S 0 (Fe3+ ) - S 0 (Fe) - 2S 0 (Fe3+ ) = -3 ×137.7 - 27.3 + 2 × 316 = 191.6 Дж/(моль× K) .
+Let’s calculate the reaction enthalpyDrH0:
+
+
+                  0                      1 æç D r H 0        0ö
+                                                              ÷    K1 D r H 0 æ 1 1 ö
+              D r G = - RT ln K ® ln K =      -       + D r S ® ln    =       ç - ÷.
+                                         R çè    T            ÷
+                                                              ø    K2    R çè T2 T1 ÷ø
+We find
+                         T1T2      K              298.15 × 318.15
+                Dr H 0 = R      ln 1 = 8.314 ×                    × ln 85 = - 175182 J/mol .
+                       T1 - T2 K 2                     20
+Gibbs energy at 25°С is:
+          D rG 0 (298.15) = D r H 0 - TD r S 0 = -175182- 298.15 ×191.6 = - 232308 J/mol .
+(DrS0 - 1 point, DrH0 - 1 point, DrG0 - 0.5 points, 3.5 points in total)
+6.      We have the half-reactions:
+        (1)       Fe2+ + 2e = Fe          E10 = -0.447 В
+        (2)       Fe3+ + 3e = Fe          E20 º Ean0
+        (3)       Fe3+ + e = Fe2+         E30 º Ecat0             (3) = (2) – (1)
+        The initial EMF of the EC cell is the difference between the potentials of the cathode and the
+anode at initial concentrations (C is the potential-forming reaction, see subsection 3). We write:
+
+
+
+
+                                                        -1-

@@ -1,0 +1,51 @@
+The intensity of the light beam was determined by ferrioxalate actinometry. A
+0.00600 mol/dm3 solution of K3[Fe(C2O4)3] was prepared in 0.05 mol/dm3 H2SO4.
+25.00 cm3 of this solution was measured into the photoreactor. Previously, the absorbance
+of this solution was measured to be 1.41 at 460 nm in a 1.000 cm quartz cell. The sample
+was illuminated for 30.00 minutes. The following process takes place in the solution:
+     2 [Fe(C2O4)3]3− + hν → 2 Fe2+ + 2 CO2 + 5 C2O42−
+The quantum yield for the formation of iron(II) is 1.12.
+After illumination, a 1.000 cm3 sample from the solution was measured into a 5.000 cm3
+volumetric flask, which was then filled with a solution that contained 0.0100 mol/dm3 1,10-
+phenanthroline and 0.50 mol/dm3 1:1 acetate/acetic acid buffer. The absorbance of this
+solution at 510 nm was measured in a 1.000-cm cell, the absorbance reading was 0.3823.
+The molar absorption coefficient of the complex Fe(phen)32+ is ε = 1.10·104 dm3 mol−1 cm−1
+at 510 nm and nothing else absorbs light in this solution at this wavelength.
+
+h)   What is the concentration of the iron(II) complex in the cell?
+
+i)   How much iron(II) formed during the illumination?
+
+j)   What is the intensity of the 460 nm light in mol photon/s and W units?
+
+k)   Determine the quantum yield in the reaction of chlorine dioxide with iodine for both
+     the loss of chlorine dioxide and iodine.
+
+
+Problem 29
+The following table displays energy data for selected atoms and diatomics in kJ/mol:
+
+            1st excitation 1st ionization 2nd ionization Electronaffinity
+                 (Eex)           (EI)          (EII)          (EA)
+     Na               51.1            496          4564            53.1
+     Hu*            100.0             200            500          250.0
+     Cl               29.0          1251           1148           348.0
+     NaCl                             860                          70.1
+     *hypothetical atom
+
+The interaction energy of two point charges (q1 and q2) separated by a distance R is
+           kq1q2
+     E=−
+            R
+where k = 8.99·109 m/F. The charge of the electron (e) is 1.602·10–19 C.
+
+a)   Na and Cl atoms are approaching each other in the gas phase. Find the minimal
+     distance at which they still do not react.
+
+b)   Is this distance smaller or larger if the Na atom is in its first excited state? Show your
+     calculations.
+
+
+
+
+40

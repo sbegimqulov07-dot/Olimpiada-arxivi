@@ -1,0 +1,43 @@
+                                                        Preparatory Problems, Theoretical
+
+
+ E=Erotation + Evibration
+ Erotation(J=0 to 1)=2B
+ Evibration(v=0 to 1)=
+ Hence, E=+2B, and the wavelength of IR radiation that can be absorbed is one with
+ =hc/E.
+ Due to the different reduced masses,  and B values of the 4 molecules are different, and
+ therefore E will also be different. The  values have been calculated above; they need to be
+ converted from kJmol-1 to J. The rotational constants Bi have been calculated in part A in
+ Jmol-1 unit; they must also be converted to J.
+ The results are summarized in the following table.
+
+       Molecule no.                  1             2               3                 4
+
+        (10-20 J)                4.3108      4.2062            4.1082            4.2145
+       B (10-23 J)                3.8384      3.6552            3.4860            3.6692
+
+       E (10-20 J)               4.3185      4.2135            4.1152            4.2218
+        (nm)                      4600        4714              4827              4705
+
+
+
+
+Problem 22                Particle in a box: Cyanine dyes and polyenes
+In quantum mechanics, particle in a one dimensional box model describes a particle moving
+between two impenetrable walls separated by a distance L. The allowed energies for a
+particle in one dimensional box are
+
+En =                  for n = 1, 2, 3, ....
+
+where h is Plank’s constant, m is the mass of the particle, and L is the box length.
+
+The electronic absorption spectra of conjugated linear molecules can be simulated by the
+one dimensional particle in a box model. The delocalized π electrons are treated as free
+electrons and they are distributed into the allowed energy levels obeying the Pauli Exclusion
+Principle. If the molecule contains N delocalized π electrons, then the levels from n = 1 to n =
+N/2 are occupied in the ground state. Figure given below exhibits the energy levels for a
+conjugated molecule with N = 8.
+
+
+                                                   57

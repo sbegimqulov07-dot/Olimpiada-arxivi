@@ -1,0 +1,52 @@
+                         THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Veszprém 1975, Hungary
+
+
+     Content of Cr:
+      17.20 × 0.020 = 0.344 mmol KMnO4
+            × 0.344 = 1.72 mmol Fe
+                                           2+
+      5
+     Reacted: 25 × 0.1 − 1.72 = 0.78 mmol Fe
+                                                       2+
+
+
+     It corresponds:
+      0.78
+           = 0.26 mmol Cr in 150 mg of the alloy
+        3
+     m(Cr) = 2.6 mmol × 52 g mol = 135.2 mg in 1500 mg of the alloy
+                                      -1
+
+
+     % Cr = 9.013
+
+
+     Content of Cu and Ag:
+     Q = 40.575 mF / 1500 mg                                (1087.4 mAh)
+     QCr = 2.6 × 3 = 7.8 mF                                 (209 mAh)
+     Q(Cu+Ag) = 40.575 − 7.8 = 32.775 mF                    (878.4 mAh)
+     (F = Faraday's charge)
+     m(Cu + Ag) = m(alloy) − m(Cr) = 1500 − 135.2 = 1364.8 mg
+                                             2x
+     For deposition of copper:                    mF
+                                            63.55
+                                            1364.8 − x
+     For deposition of silver:                         mF
+                                             107.87
+                   2x     1364.8 − x
+      32.775 =          +
+                  63.55     107.87
+     x = 906.26
+     m(Cu) = 906.26 mg in 1500 mg of the alloy
+     m(Ag) = 458.54 mg in 1500 mg of the alloy
+
+
+     % Cu = 60.4             % Ag = 30.6
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,   84
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

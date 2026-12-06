@@ -1,0 +1,36 @@
+As shown in Q5-2, most of the protons added as CH+ are transferred to R1–NH2 and exist in the form
+of R1–NH3+. Similarly, the protons produced in reaction S1 also bind to R1–NH2. As the resulting
+chemical species, R1–NH3+, does not react with the active ester, the reaction rate decreases as the
+reaction proceeds.
+
+5-3. Reaction S1 is started once 100 μmol of R2–CO–NHS have been dissolved in the solution from
+     Q5-2. Calculate the concentrations of HB, CH+, C, R1–NH3+, and R1–NH2 when the concentration
+     of R2–CO–NHS become 8.00 × 10−3 mol L−1.
+
+5-4. To avoid a decrease in the reaction rate, the concentration of HB should remain constant. When
+     CH+/B− and C are dissolved together, the concentration of HB is determined by the ratio of the
+     concentrations of C and CH+. Express [HB] in terms of [C], [CH+], and KaC.
+
+A buffer solution is prepared by adding the appropriate amount of C to 0.10 mol L−1 of CH+/B− solution
+using CM+/B− as the solvent. The reaction progress of a mixture of 20 μmol R1–NH2 in 10 mL of the
+buffer solution and 200 μmol of R2–CO–NHS in 10 mL of the buffer solution is monitored. The
+variation in [–NH–CO–] over time can be expressed by:
+           [–NH–CO–] = ([R1–NH2]0 + [R1–NH3+]0)(1 − exp(−kI’ fa t) )                          (19)
+
+5-5. The time at which one third of the added R1–NH2 will have reacted is 2000 s when kI′ = kI[R2–
+     CO–NHS] = 8.0 × 10−4 s−1. Calculate the concentration of C in the buffer solution.
+
+[Note] The reaction control technique explained above has already been applied to the condensation
+of the two polymers shown in Figure 4. As a result, high-strength gels with homogeneous network
+structures were prepared from both aqueous solutions and ionic liquids (for an example, see: T. Sakai
+et al., Macromolecules 2008, 41, 5379).
+
+
+
+
+         Figure 4. Conceptual illustration of the controlled synthesis of high-strength gels.
+
+
+
+
+                                                 41

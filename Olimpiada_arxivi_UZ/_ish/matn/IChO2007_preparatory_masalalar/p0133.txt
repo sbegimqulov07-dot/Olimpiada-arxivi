@@ -1,0 +1,46 @@
+Problem 19. THE ANALOGY IN ORGANIC CHEMISTRY
+
+
+1. Echenmoser’s salt is an iminium salt, which involves a heteroanalogue of carbonyl
+group. Thus, Echenmoser’s salt is an electrophile with electrophilic carbon center similar to
+the carbonyl carbon. Formally, it should behave as a stabilized carbenium ion, as is well
+seen by considering the resonance forms
+
+                               H2C NMe2               H2C NMe2
+
+
+Due to very high p-donicity of dimethylamino group, the first form predominates, and thus
+nucleophilic properties, which may be attributed to the second form, are virtually missing. It
+can be considered a Lewis acid, as any C-electrophile is, due to apparent ability to com-
+bine with bases, e.g. hydroxide ion or water.
+
+
+Thus, electrophile is the true answer, and Lewis acid and/or nucleophile can be regarded
+as valid additional answers.
+
+
+2. No catalyst is required because iminium salt is already strongly polarized, and carbon
+atom is sufficiently electrophilic to attack carbonyl group without any additional activation
+by catalysts. In the reactions with aldehydes or ketones the iminium salt serves as a het-
+eroanalogue of the protonated carbonyl compound, with the double carbon-nitrogen bond
+strongly polaryzed due to the positive charge at heteroatom. Therefore, the iminium salt is
+already reactive enough to take part in electrophilic attack at enol to form the so called
+Mannich base, which is itself a heteroanalogue of the aldols.
+
+                                                                           NMe2
+                                          H2C NMe2
+              O                   OH                                 O
+
+
+
+3. In the Cope rearrangement, it is highly important to realize that the reaction is an equi-
+librium, which is perfectly evident from the fact that the reactant and product are the same
+compound (or the same type of compound, if a substituted diene is used). Thus, the for-
+ward and the reverse transformations are the same reaction.
+
+
+In the case of degenerate reaction (when reactant and product are the same, if isotope ef-
+fects are neglected), it is evident that equilibrium constant is unity.
+
+
+                                               133

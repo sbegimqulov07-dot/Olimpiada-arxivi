@@ -1,0 +1,42 @@
+       d[H 2SO4 ]                      k k [SO3 ] [H2 O] 2
+                   k 2 [SO3 • 2H 2O] = 1 2                                                  2 marks
+          dt                                k -1 + k 2
+                                             OR
+       However, since k2 << k-1 the above reduces to:
+       d[H 2SO 4 ] k1k 2 [SO 3 ][H 2 O]2
+                                         K eq k 2 [SO 3 ][H 2 O]2  k[SO 3 ][H 2 O]2
+          dt               k -1
+       which is also third order
+iii)   For Proposal A:
+              Arrhenius relationship: k = A e A       Ae
+                                                 -E /RT       -80000/RT
+                                                                                             1 mark
+       The rate constant for the reaction:                                                   1 mark
+       The answer must be consistent with the form of the Arrhenius equation given above.
+       
+       
+           Increases with increasing temperature
+       p   Decreases with increasing temperature
+       p Is independent of the temperature
+
+       For Proposal B:
+              Arrhenius relationship: k = Ae -E B / RT  Ae +20000/ RT                       1 mark
+       The rate constant for the reaction:                                                   1 mark
+        The answer must be consistent with the form of the Arrhenius equation given above.
+       p Increases with increasing temperature
+       
+       
+           Decreases with increasing temperature
+       p Is independent of the temperature
+iv)    The dominant mechanism in the upper atmosphere must be:                               2 marks
+       p Proposal A due to the temperature dependence of the rate constant
+       p Proposal B since k2 << k1 or k-1
+       p Proposal A since the probability of the necessary collision in Proposal B is too small
+                
+                
+                     Proposal B due to the temperature dependence of the rate constant
+
+
+
+
+                                                -4-

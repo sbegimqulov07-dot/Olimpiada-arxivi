@@ -1,0 +1,21 @@
+      shielding.
+(vi) For the electrons in an [nd] or [nf] group, electrons within same group contribute 0.35 to the
+      shielding. All electrons in higher groups of [nd] and [nf] orbitals are ignored.
+(vii) For the electrons in an [nd] or [nf] group, the electrons in the lower groups contribute 1.00 to the
+      shielding.
+For example, according to Slater’s rule, in the case of silicon (14Si), which exhibits an electron
+configuration of (1s)2(2s)2(2p)6(3s)2(3p)2, the effective nuclear charge for the valence electrons ZVEeff
+(Si) can be estimated as 4.15 [= 14–(0.35×3)–(0.85×8)–(1.00×2)].
+
+2-3. The covalent radii of nitrogen and chlorine are r(N) = 70.0 [pm] and r(Cl) = 99.0 [pm],
+     respectively. Using the effective nuclear charge ZVEeff estimated with Slater’s rules, calculate the
+     Allred–Rochow electronegativities χAR(N) and χAR(Cl) of nitrogen and chlorine.
+
+The electronegativity values based on the Allred–Rochow definition can explain the products in the
+hydrolysis reaction of monochloroamine. Thus, ‘electronegativity’ is a concept that was qualitative in
+nature and whose numerical values vary depending on the definition.
+
+
+
+
+                                                   55

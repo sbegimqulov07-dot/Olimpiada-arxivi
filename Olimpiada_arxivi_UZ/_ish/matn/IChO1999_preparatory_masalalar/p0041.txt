@@ -1,0 +1,46 @@
+                                31st International Chemistry Olympiad Preparatory Problems
+
+
+                                                                ∆0 or 10 Dq
+
+
+
+
+      3d orbitals           average of 3d orbitals        3d orbitals splitting in
+      in free ion           in octahedral ligand field    octahedral ligand field
+
+
+
+
+Different ligands split the d-orbital energies to different extents. Strong field ligands lead to
+a larger crystal field splitting energy (larger ∆0) ; weak field ligands lead to a smaller
+splitting energy (smaller ∆0). In the case of [CoF6]3- ion , ∆0 is smaller than that of
+[Co(en)3]3+ ion. The splitting energy (∆0) and the orbital occupancy for these two complex
+ions are shown below.
+
+
+                                                                          eg
+
+
+                Energy                          eg                              ∆0
+                                                  ∆0
+                                                  t2g                          t2g
+
+                                    [CoF 6]3-                  [Co(en) 3]3+
+
+The complex ion [CoF6]3- has all its six electrons distributed in the high spin configuration ,
+as a result there are four unpaired electrons so it is paramagnetic. Its magnetic moment, µ,
+can be estimated from the ‘spin-only’ formula.
+
+                            µ   =     n( n + 2)                B.M.
+
+where n is the number of unpaired electron. For [CoF6]3- , n = 4 ,therefore, µ = 4.89 B.M.
+
+While in [Co(en)3]3+ ion all electrons are paired in the low spin configuration leading to a
+diamagnetic property. Since, for [Co(en)3]3+, n = 0, therefore, µ = 0 B.M.
+
+The complex ion [CoF6]3- has smaller ∆0 , so it should absorb at longer λ .
+
+
+
+Bangkok, Thailand, July 1999                                                                  41

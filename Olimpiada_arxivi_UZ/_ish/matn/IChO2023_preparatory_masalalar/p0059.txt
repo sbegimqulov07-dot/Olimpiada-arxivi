@@ -1,0 +1,34 @@
+                                                                      Q14-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                       English (Official)
+
+
+cated mechanism might be in operation. When experiments were conducted with enzyme E, it appeared
+that only in the case of a constant concentration of A the reaction kinetics could be described with the
+Michaelis–Menten mechanism. When the concentration of B was kept constant ([𝐵]0 ) and the concen-
+tration of A varied, the following graph was obtained:
+
+
+
+
+    14.5    Complete the mechanism of the enzymatic reaction presented at the beginning of the
+            task with one additional step, that would explain the inhibition of the reaction at high
+            concentrations of A. Note that 1 molecule of the enzyme E can bind only up to 2 molecules
+            of substrates.
+
+The maximum value for the initial rate presented on the graph can be expressed as:
+
+                                                      𝑘3 ⋅ [𝐸]0
+                                       𝑣max =    𝛼                                                    (1)
+                                                [𝐵]0 ⋅ (1 + 2𝛽) + 1
+
+
+where 𝛼 and 𝛽 are some constants derived from rate (or equilibrium) constants.
+
+    14.6    Following the same steps as in task 1, derive the expressions for 𝛼 and 𝛽 and find [𝐴]max
+            corresponding to 𝑣max .
+            Hint: The function 𝑎𝑥 + 𝑥𝑏 has extrema at those values of 𝑥 that correspond to the inter-
+            section of functions 𝑎𝑥 and 𝑥𝑏 .

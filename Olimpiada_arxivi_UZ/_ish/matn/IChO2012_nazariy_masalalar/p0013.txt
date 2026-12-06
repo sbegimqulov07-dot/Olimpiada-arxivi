@@ -1,0 +1,53 @@
+Name:                                                        Code:
+
+
+b.    Kinetic Studies of Substitution Reactions of Square Planar Complexes
+Substitutions of the ligand X by Y in square planar complexes
+                               ML3X + Y  ML3Y + X
+can occur in either or both of two ways:
+
+• Direct substitution: The incoming ligand Y attaches to the central metal, forming a
+five-coordinate complex, which then rapidly eliminates a ligand, X, to give the product,
+ML3Y.
+
+
+                               +Y                      –X
+                      ML3X              [ML3XY]                    ML3Y
+                             **
+** = rate determining step, Rate constant = kY
+
+• Solvent-assisted substitution: A solvent molecule S attaches to the central metal to
+give ML3XS, which eliminates the X to give ML3S. Y rapidly displaces S to give
+ML3Y.
+
+
+                      +S                     –X                        +Y
+    ML3X                       [ML3XS]                [ML3S]                 ML3Y
+                      **                                               –S
+** = rate determining step, Rate constant = kS
+
+The overall rate law for such substitutions is
+                            Rate = ks[ML3X] + kY[Y][ML3X]
+When [Y] >> [ML3X], then Rate = kobs[ML3X].
+
+The values of ks and kY depend on the reactants and solvent involved. One example is
+the displacement of the Cl– ligand in a square planar platinum(II) complex, ML2X2, by
+pyridine (C5H5N). (The ML3X scheme above applies to ML2X2.)
+
+
+
+             N        Cl                                 N        N
+                                         CH3OH
+                 Pt        +                                 Pt              + Cl-
+
+             N        Cl       N                         N        Cl
+
+
+
+
+Data for reaction at 25 ˚C in methanol where [pyridine] >> the concentration of the
+platinum complex are given in the table below.
+
+                                                                                     12
+        th
+The 44 IChO – Theoretical Examination. The official English version

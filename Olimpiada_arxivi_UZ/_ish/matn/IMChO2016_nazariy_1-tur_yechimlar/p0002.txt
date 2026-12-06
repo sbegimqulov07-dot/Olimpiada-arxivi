@@ -1,0 +1,45 @@
+50th International Mendeleev Olympiad, 2016                                                      Moscow
+1st theoretical tour                                                                            Solutions
+Problem 2 (author D.M. Volochnyuk)
+1.    It is clear that elements forming compounds A and B are carbon and hydrogen. Then brutto-
+formula of А is (СН2)n. Accounting for gaseousness of A, n should be between 2 and 4. To
+determine structure of А we need consider its biosynthesis presented in problems. The
+transformation of S-adenosyl-L-methionine (SAM) into 5¢-methylthioadenosine (MTA) proceeds
+with elimination of amino acid residue. Therefore, structure of C consists of a-amino acid
+fragment. This is partially supported by results of the oxidation of C. There are two amino acids
+with formula of C4H7NO2, one of them is chiral, another one is achiral. The last one is the
+compound С. Analyzing biochemical oxidation of C (formation of CO2 and HCN requires two
+carbon atoms) we can conclude than n = 2, and A is ethene, H2C=CH2.
+                                           O                        O
+                                               *
+                                                                 HO
+                                       HO          NH2             H2 N   C
+      From the content of hydrogen in compound В it is possible to determine that brutto-formula
+of В is (С2Н3)n. In this case n should be equal to 2 (formula is senseless for odd n, if n > 2, B cannot
+be gaseous). Let us write down possible isomers having formula of С4Н6. Only compounds 4 – 6
+have the carbon skeleton identical to that of compound С. Among them, compound 4 has the lowest
+symmetry than 5 and 6. Therefore, 4 is compound В (1-methylcyclopropene, 1-MCP). The choice
+between 5 and 6 should be based on the number of double bond “migrations” during its formation
+from methallyl chloride as well as thermodynamic consideration (in 5 only one sp2 carbon has
+abnormal valence angle, in 6 both sp2 carbon atoms have these strains). Both considerations lead to
+the conclusion that В¢ is compound 5 (structural formulae of А and В – 2 points for each; structural
+formulae of В¢ and С – 1 point for each, 6 points in total).
+
+                                                                                        C
+
+              1             2          3           4        5         6       7   8         9
+                                                   B         B'
+2.    Considering molecular formulae of D and E, it is possible to conclude that D is alcohol, and E
+is its mesylate. Accounting for high affinity of silicon to fluorine, the generation of 1-MCP can be
+represented by reaction below.
+                                    Bu4N+ F-
+                             E                             + Bu3Me2SiF + Bu4N+ MeSO3-
+                        C11H24O3SSi
+                                                       B
+      For the regioselective formation of 1-methylcyclopropene the eliminating fragments should
+be connected to the carbon atoms forming the double bond. We know that D is formed by the
+cyclopropanation of BuMe2SiCH=CH2. Therefore, silyl group should be connected to СН–moiety.
+
+
+
+                                                           -2-

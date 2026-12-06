@@ -1,0 +1,50 @@
+Safety
+Participants in the Olympiad must be prepared to work in a chemical laboratory and be aware of all
+relevant rules and safety procedures. The organizers will strictly enforce the safety rules given in
+Appendix A of the IChO Regulations during the Olympiad.
+
+The Preparatory Problems are designed to be carried out in properly equipped chemical laboratories
+under competent supervision only. We did not include specific and detailed safety and disposal
+instructions as regulations are different in each country. Mentors must carefully adapt the problems
+accordingly.
+The GHS hazard statements (H-phrases) associated with the materials used are indicated in the
+problems. Their meanings are as follows:
+
+Physical Hazards
+H225 Highly flammable liquid and vapor.
+H226 Flammable liquid and vapor.
+H227 Flammable liquid.
+H228 Flammable solid.
+H271 May cause fire or explosion; strong oxidizer.
+H272 May intensify fire; oxidizer.
+H290 May be corrosive to metals.
+
+Health Hazards
+H301 Toxic if swallowed.
+H302 Harmful if swallowed.
+H303 Maybe harmful if swallowed.
+H304 May be fatal if swallowed and enters airways.
+H305 May be harmful if swallowed and enters airways.
+H311 Toxic in contact with skin.
+H312 Harmful in contact with skin.
+H313 May be harmful in contact with skin.
+H314 Causes severe skin burns and eye damage.
+H315 Causes skin irritation.
+H316 Causes mild skin irritation.
+H317 May cause an allergic skin reaction.
+H318 Causes serious eye damage.
+H319 Causes serious eye irritation.
+H320 Causes eye irritation.
+H331 Toxic if inhaled.
+H332 Harmful if inhaled.
+H333 May be harmful if inhaled.
+H334 May cause allergy or asthma symptoms or breathing difficulties if inhaled.
+H335 May cause respiratory irritation.
+H336 May cause drowsiness or dizziness.
+H351 Suspected of causing cancer.
+H361 Suspected of damaging fertility or the unborn child.
+H361d Suspected of damaging the unborn child.
+H361f Suspected of damaging fertility.
+H362 May cause harm to breast-fed children.
+H370 Causes damage to organs.
+                                                 9

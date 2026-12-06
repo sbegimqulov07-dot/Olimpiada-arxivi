@@ -1,0 +1,56 @@
+50th International Mendeleev Olympiad, 2016                                                                Moscow
+2nd theoretical tour                                                                                      Solutions
+        The graphic dependences of titration error on the volume of washing solution used
+        are shown below (0.5 point for each, total 1.5 points):
+       Error caused by the dissolution         Error caused by the capture of
+                of precipitate                   nitrite ions from the stock                Total error
+                                                           solution
+      +
+
+
+
+
+                                                                                +
+                                           +
+       Error
+
+
+
+
+                                                                                Error
+                                            Error
+
+
+
+
+                                                                                |
+       |
+
+
+
+
+                                            |
+
+
+
+
+Problem 3 (author V.N. Nikitina)
+1. As the wave height is directly proportional to the concentration, one can calculate the
+    lead concentration:
+                            c 2 ´ V2 ´ h1           3 mg / L ´ 4.5 mL ´ 5 mm
+               cx =                            =                               = 0.001 g/L (1 point).
+                      h2 ´ (V2 + V1 ) - h1 ´ V1 8.1 mm ´ 14.5mL - 5 mm ´ 10 mL
+
+The corresponding unknown mass is mx = 0.001 × 100 = 0.10 mg (1 point).
+2. а) The concentration of Pb2+ in its saturated solution is:
+с = 5.0 × 43.2 / 13.6 = 15.9 mM (1 point).
+KS (PbCl2) =[Pb2+]·[Cl–]2 = 15.9 / 1000 × (2 × 15.9/1000)2 = 1.6·10–5 (1 point).
+3. а) The required curves № 1 and № 2 are shown in the graph:
+
+
+
+
+                                                                                    (1 point for each curve)
+
+
+                                                        -5-

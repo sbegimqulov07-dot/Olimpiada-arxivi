@@ -1,0 +1,50 @@
+6. Both peaks in the mass spectrum of Z1 correspond to monoprotonated fragments of it.
+Let us determine which fragment is missing in the species corresponding to the peak with
+lower m/z value. Difference in m/z values is: 307 – 191 = 116. Analysis of this data along
+with nucleoside structure strongly suggests deoxyribose residue, indicating that the most
+vulnerable N-glycoside bond is subjected to fragmentation (ribose residue as well as other
+conventional bases have different molecular masses). Thus, Z is a deoxyribonucleoside
+found in DNA.
+
+
+Molecular mass of the other component of Z1 is equal to 191. Since deoxyribose residue
+is intact (according to FAB-MS data), it is a conventional base modified by Y. The following
+table is of use for determination of the base (note that the reaction of Z with Y gives solely
+product Z1).
+
+
+    The number (N) of acrolein residues (molecular mass of
+                                                                      1       2          3
+    56) in the adduct
+    Molecular mass of the base in Z (191 – N·56)                     135      79        23
+
+
+Only adenine (M = 135, N = 1) is in agreement with the data in the table. Finally, Z is de-
+oxyadenine:
+                                                       NH2
+                                                  N        N
+                                                  N    N        Z
+                                   HO
+                                             O
+
+                                        OH
+
+
+
+7. The fragment given in the task can be inserted into deoxyadenine molecule only as
+shown below:
+                                                           OH
+
+                                                       N
+                                                 N         N
+                                                 N
+                                                                Z1
+                                                       N
+                                  HO
+                                         O
+
+                                        OH
+
+
+
+                                                 151

@@ -1,0 +1,39 @@
+                                                                                       Candidate: AAA-1
+
+
+
+
+                           Fig. 1 – Possible reactants for the synthesis of M.
+
+2.   M can be synthesized in two steps from simple reactants (Fig. 1). Choose among the suggested
+     reactants (N to Q) the ones that can provide M with very high regioselectivity. Sodium nitrite
+     (NaNO2) in cold aqueous hydrochloric acid is used as reagent for the first step of the synthesis.
+
+Reactants:                       N                and                     P
+Total: 4 points (1 point for O + Q)
+
+Determination of the association constant Kt
+
+
+β-cyclodextrin (C, Fig. 2) is a cyclic heptamer of glucose, which can form inclusion complexes with
+azo compounds. In tasks 3 to 6, we will determine by spectroscopy the association constant Kt,
+corresponding to the formation of the inclusion complex CMtrans as depicted in Fig. 2.
+
+
+
+
+                         Fig. 2 – Formation of the CMtrans inclusion complex.
+
+Several solutions are prepared by mixing C and Mtrans in different proportions to reach initial
+concentrations [C]0 and [Mtrans]0. While [Mtrans]0 is identical for all solutions, [C]0 varies. We follow,
+at a fixed wavelength, the evolution of the difference in absorbance A between the absorbance of
+each solution and the pure Mtrans solution. We note the molar absorption coefficients of CMtrans and
+Mtrans, εCMtrans and εMtrans, respectively. L is the path length of the beam through the sample. The
+absorbance of C (εC) is negligible.
+
+3.   Demonstrate that ΔA=  ·[CMtrans] and express α in terms of known constant(s).
+
+Demonstration:
+
+
+51st IChO – Theoretical Exam                                                                           30

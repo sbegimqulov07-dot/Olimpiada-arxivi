@@ -1,0 +1,50 @@
+52nd International Mendeleev Olympiad, 2018                                                                      Minsk
+2nd theoretical tour                                                                                          Solutions
+other macromolecules. Hence the number of radicals forming the linkages should be twice the
+number          of          macromolecules,               nrad = 0.02 mol.          G = 3 radicals/100 eV            =
+(3 radicals/100 eV)/1.6·10-19J/eV/100/6.02·1023 radicals/mol = 3.11·10-7 mol/J. Hence, the energy
+required for generation of the radicals is E = nrad/G = 0.02 mol/3.11·10-7 mol/J = 64.3 kJ. Gel dose
+D = E/m = 64.3 kJ/1 kg = 64.3 kJ/kg (2.5 points)
+
+
+Problem 3 (author Gulevich D.G.)
+1.    Wavelength of de Broglie l = h / 2mEK , therefore for the same kinetic energy, the
+
+tunneling probability for light particles is larger: e- > H > D > C > Cl (0.75 points)
+
+2.    By replacing l in the Gol'danskii equation by the expression l = h / 2mE , and solving the
+inequality with respect to temperature, we obtain (2 points):
+
+                                                  h     E
+                                                   TK =
+                                                k Б d 2m
+3.    The width of the energy barrier is d = d0 – df = 0.320 – 0.0155 = 0.305 nm. After substituting
+the numerical values, we get (1 point for each d and ТK, 2 points in total):
+
+                                6.63 ×10-34                        0.1×1.6 ×10-19
+            TK =                                                                          = 13.6 » 14 K
+                     2 × 3.14 ×1.38 ×10-23 × 0.320 ×10-9      2 × 30 ×10-3 / 6.02 ×1023
+        t    E (T - T ) 8.4 ×103 × 70
+4.    ln 02 = a 1 2 =                  = 88.4 , t 02 = t 01 × e88.4 = 2.5 ×1033 с » 8 ×10 25 years (2 points)
+        t 01   RT1T2    8.314 × 80 ×10
+5.    Isomerization reaction A ↔ B was carried out by irradiating
+                                                                                                           0.096H
+the reaction medium with light of the wavelength 465 nm, therefore                     F3C                O
+the transferred energy E = hc / l = 4.28 × 10 -19 J = 2.68 eV , which is                          0.096         d
+                                                                                                          H
+2.4 times larger than the energy barrier for reaction 1. The width of the
+barrier is determined from the data on the length of the O–H bond. By the cosine theorem d2 =
+0.0962+ 0.0962– 2∙0.096∙0.096∙cos111° = 0.024, d = 0.15 nm. To determine the height of the
+reaction      barrier         А → С,          at     first         we        will     calculate      the        value
+k = ln 2 / t1 / 2 = 0.693 /(72 × 24 × 3600) = 1.11 × 10 -7 s -1 . Substituting this value in the formula for
+
+calculating k by the classical theory of the transition state, we determine ∆G≠ = 44.4 kJ/mol = ∆H≠ +
+Т∆S≠, hence ∆Н≠ = 130 kJ/mol or 1.35 eV. The completed table:
+                                  № reaction d, nm ∆Н≠, eV
+                                  1    A↔B      0.15      1.15
+                                  2    A→C      0.13      1.35
+                                  3    B→C      0.20      1.18
+      From the obtained data it can be concluded that tunneling is possible for reaction 2, since in
+this case the width of the barrier is the smallest and the height is the largest and considerably
+
+                                                          - 26 -

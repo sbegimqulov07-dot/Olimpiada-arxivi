@@ -1,0 +1,38 @@
+5.     Determine the temperature in Baikal lake at the depth of 372 m. The enthalpy of
+fusion of ice is 6.01 kJ·mol–1.
+From the Hess’s law, the enthalpy of the process CH4·6H2O = CH4 + 6H2O(l) is equal to
+17.47 + 6·6.01 = 53.53 kJ·mol–1.
+                                                                                   2p
+
+From the previous question we know that at T0 = 272.9 К and p0 = 2.58 MPa there is an
+equilibrium between methane, water and methane hydrate.
+                                        2p for the idea of starting from the triple point
+
+Since that we can calculate the temperature of decomposition T at pressure p =
+                                                              1 1   R   p
+9.8·1000·372 + 101000 = 3746600 Pa using the equation               ln 0 . We obtain
+                                                              T T0 H    p
+T = 277.3 К, or about 4°C (which is in agreement with the measured temperature of
+Baikal water at such depth).
+                                                                               2p
+
+                    T = 277.3 К                                                     Total 6p
+
+Total amount of methane in hydrates on Earth is no less than 5·1011 tons.
+
+6.     By how many degrees would the Earth atmosphere heat up, if such amount of
+methane is burned by reacting with atmospheric oxygen? The enthalpy of combustion of
+methane is –889 kJ·mol–1, the total heat capacity of the Earth’s atmosphere is about
+4·1021 J·К–1.
+
+                            500 109 103
+Upon burning of methane,                    889 103  2.78 1022 J of heat is released. Earth
+                               0.016
+atmosphere will heat up by 2.78 1022 / 4 1021  7 К.
+
+ΔT = 7 K.                                                                                 2p
+
+
+
+
+                                               6

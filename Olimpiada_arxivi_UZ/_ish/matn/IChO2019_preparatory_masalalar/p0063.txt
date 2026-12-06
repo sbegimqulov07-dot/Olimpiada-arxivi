@@ -1,0 +1,38 @@
+          Solution           1          2          3            4          5          6
+       Cu2+: x mL          2.50        3.00       3.50        3.75       4.00       4.25
+       NH3: (20-x) mL      17.50      17.00      16.50       16.25      16.00      15.75
+       A                   0.224      0.262      0.305       0.327      0.329      0.326
+          Solution           7          8          9           10         11         12
+       Cu2+: x mL          4.50        5.00       5.50        6.00       12.0       20.0
+       NH3: (20-x) mL      15.50      15.00      14.50       14.00       8.00       0.00
+       A                   0.319      0.309      0.295       0.275      0.134      0.080
+
+2. Show that, if the absorbance of ammonia and sulfate ion can be neglected at λ1, the
+   corrected absorbance A’ can be written:
+                            A’ = A – x/20 A12 = (εZ - εCu) × [Z] × l
+where A12 is the absorbance of the 12th solution, εZ the molar absorption coefficient of the amine
+aqua copper (II) complex Z, εCu the molar absorption coefficient of free copper ion and [Z] the
+amine aqua copper (II) complex Z concentration, and l the cuvette path length.
+3. Plot the corrected absorbance A’ with respect to x.
+4. Assuming that the copper ion is the limiting reagent, determine the corrected absorbance
+   A’ with respect to x.
+5. Assuming that the ligand is the limiting reagent, determine the corrected absorbance A’
+   with respect to x.
+6. Show that the intersection of the two straight lines occurs when xmax = 20/(1+n).
+7. Deduce the molecular formula of the amine aqua copper (II) complex Z.
+
+Electronic study of the complexes
+8. Assuming a regular octahedral frame of the ligands around the copper center, draw and
+   fill the electronic levels of the d orbitals along an energetic axis.
+9. Draw and fill the diagram if a manganese (II) ion is used instead of a copper (II) ion
+   (Mn(H2O)62+ complex). Give the maximum value of the spin for this complex.
+10. Draw and fill the diagram if cyano ligands are used instead of water ligands (Mn(CN)64‒
+    complex). Give the maximum value of the spin for this complex.
+11. Using arrows, illustrate the evolution of the electronic levels of the copper (II) complex
+    when water is replaced by ammonia during the transformation studied in question 1. The
+    involved ligands will be taken on the z axis.
+
+
+
+
+51st IChO – Preparatory problems                                                               63

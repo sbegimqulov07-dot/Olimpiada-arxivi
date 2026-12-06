@@ -1,0 +1,64 @@
+The 1H-NMR spectra of the hex-1-ene and the reaction mixture after 30 min of
+reaction and after the removal of the catalyst are shown in the Fig. 5.
+                                                12
+
+3.5                                             11
+
+                                                10
+3.0
+                                                9
+
+
+2.5                                             8
+
+                                                7
+2.0
+                                                6
+
+                                                5
+1.5
+
+                                                4
+
+1.0
+                                                3
+
+                                                2
+0.5
+
+                                                1
+
+0.0                                             0
+          5       4      3      2      1
+                                                         5      4       3      2      1
+                    (a)                                          (b)
+                       1
+Figure 5. 300 MHz H-NMR spectra of (a) hex-1-ene and (b) the solution of the
+reaction after 30 min of reaction and after the elimination of the catalyst and the
+solvent.
+The relative integrals of the 1H-NMR spectra are given in the table below:
+                                      δ / ppm          relative integral
+        Hex-1-ene                    0.88-0.96                 3
+        (Fig. 5a)                    1.15-1.32                 4
+                                     1.99-2.08                 2
+                                     4.85-4.98                 2
+                                     5.65-5.79                 1
+       Solution of the reaction      0,88-0.96                 9
+       (Fig. 5b)                     1.12-1.37                12
+                                     1.99-2.08                 2
+                                     4.85-4.98                 2
+                                     5.65-5.79                 1
+Calculate the % conversion of hex-1-ene to hexane after 30 min.
+Problem 20: Drug kinetics
+The absorption of a drug by an organism often follows simple kinetics though the
+mechanism is very complicated. Consider a drug delivered orally in a common
+capsule. Let [A]s be its concentration in the stomach and assume that the rate of its
+introduction into the blood stream is first order with respect to this [A]s. Also assume
+that the rate by which the drug is metabolized or removed from the blood stream is
+proportional to its concentration in the blood, [A]b. Give the plot of [A]s as a function
+of time and write the equation representing d[A]b/dt. After one hour 75% of [A]s have
+been removed from the stomach. What percentage of the initial [A]s will remain in the
+stomach two hours after taking the drug?
+
+
+                                           12

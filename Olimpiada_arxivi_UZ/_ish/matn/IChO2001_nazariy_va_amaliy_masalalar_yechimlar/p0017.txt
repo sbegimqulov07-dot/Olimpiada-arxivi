@@ -1,0 +1,53 @@
+Name:                                               Student code:
+
+33rd IChO            Problem 4                                               9 Points
+
+
+
+
+Beach Sand Mineral in Kerala
+
+Beach sand mineral, monazite, is a rich source of thorium, available in large
+quantities in the state of Kerala in India. A typical monazite sample contains about
+9% ThO2 and 0.35% U3O8. 208Pb and 206Pb are the stable end-products in the
+radioactive decay series of 232Th and 238U, respectively. All the lead (Pb) found in
+monazite is of radiogenic origin.
+
+
+The isotopic atom ratio 208Pb/232Th, measured mass spectrometrically, in a
+monazite sample was found to be 0.104. The half–lives of 232Th and 238U are
+1.41  1010 years and 4.47  109 years, respectively. Assume that 208Pb, 206Pb, 232Th
+and 238U remained entirely in the monazite sample since the formation of monazite
+mineral.
+
+4.1    Calculate the age (time elapsed since its formation) of the monazite sample.
+
+           N  Noe0.693 t / t1/2
+            No  N
+                    e 0.693 t / t1/2  1
+              N
+                                                                              (1)
+
+           (No – N) = Total number of 232Th atoms decayed.
+
+                  = Total number of 208Pb atoms formed.
+            No  N
+                    0.104
+              N
+                                10
+           e0.693 t / 1.41  10       1.104
+                                                                              (1)
+           t  2.01 10 years.
+                            9
+
+                                                                                3 marks
+
+4.2    Estimate the isotopic atom ratio 206Pb/238U in the monazite sample. (1)
+
+          Let x be the required ratio.
+Official version                                                          Page 17 of 58
+
+            The age
+           where      of monazite
+                 t = 2.01         mineral is 2  109 years.
+                           109 years,

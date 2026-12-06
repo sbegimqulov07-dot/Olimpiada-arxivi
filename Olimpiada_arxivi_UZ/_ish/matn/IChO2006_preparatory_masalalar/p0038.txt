@@ -1,0 +1,51 @@
+                                   38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 20: Total synthesis (Organic synthesis – 2)
+
+The first total synthesis of an organic compound was accomplished in the 19th century
+by Kolbe starting from carbon and sulfur as depicted in the following scheme.
+
+
+                            heat                                Cl2
+       C     +    S8                            CS2                              CCl4
+                                                               light
+
+                                                                                     heat
+
+
+                                      Zn                         OH-        Cl          Cl
+             acetic acid                              A
+                                                                            Cl          Cl
+
+
+Even in modern organic synthesis, a similar synthetic strategy has been applied in the
+synthesis of amino acids.
+
+
+                               O
+      O                     N B                     OH
+                                                                 OH-
+           CCl3                                       CCl3                  B       (C8H6OCl2)
+                             O
+                                 BH
+                             O                                                    N3-
+
+
+                                                                 MeOH
+                                        D     (C9H9N3O2)                    C       (C8H6N3OCl)
+
+                                                                                  i) H2O
+                                                                                  ii) H2, Pd/C
+
+                                                                             E       (C8H9NO2)
+
+
+Draw the structures of A-E and designate the absolute stereochemistry of D and E
+using the R/S convention.
+
+
+
+
+                                               38

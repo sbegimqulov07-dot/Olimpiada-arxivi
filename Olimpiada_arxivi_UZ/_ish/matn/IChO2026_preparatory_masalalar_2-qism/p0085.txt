@@ -1,0 +1,40 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+3.   Based on the information provided, qualitatively explain why menaquinone was displaced by
+     ubiquinone in the ancestors of modern eukaryotes and is currently not found in eukaryotes,
+     with a few exceptions.
+Natural ubiquinol (reduced form of ubiquinone), obtained from eukaryotic cell culture, is a
+hydrophobic unsaturated compound that can be incorporated into the standard method for
+determining bromine value (strictly in the dark!).
+4.   Suggest at least two chemical structural features of natural samples of ubiquinol that
+     distinguish it from, for example, the triacylglycerol of linoleic acid, often called linolein, and
+     that should be considered when analysing the obtained results of interaction with molecular
+     bromine.
+The unique habitat of archaea, from their very inception, has led some species to possess an
+enzyme involved in the metabolism of extremely intriguing substrates – substances X, Y, and Z,
+which exhibit similar chemical properties. Thus, structural isomers X and Y react in vitro with
+menaquinol (MKH2-7), catalysed by an enzyme commonly referred to as Z-reductase, according
+to the following reaction equations:
+                              X + MKH2 → X1 + X2 + MK                (1)
+                              Y + MKH2 → Y1 + Y2 + MK                (2)
+For the molar masses of unknown substances rounded to the nearest integer, three strict inequalities
+hold: M(X) < 250 g/mol; M(X1) > M(X2); M(Y1) > M(Y2).
+5.   Using only the information above, find the upper limit of the range of possible integer molar
+     masses of X2.
+X1 and X2 each contain 22% of element E1 and 1.0% of element E2 by mass, while X contains
+23.4% oxygen by mass.
+6.   Calculate the percentage by mass of E2 in X to the nearest whole number.
+7.   Without disclosing any elements other than E2, narrow the range of possible whole-number
+     molecular masses of X2 as much as possible, taking into account the mass fractions given
+     above.
+8.   Suggest two potential explanations for the apparent logical inconsistency between the equal
+     mass fractions of elements in two compounds despite different whole-number molecular
+     masses; discriminate against one of them for the purposes of the problem.
+Despite the lack of any direct information, the problem statement provides sufficient information
+to unambiguously determine the structures of Y1 and Y2.
+9.   Draw the molecular formulae of Y1 and Y2, and propose the structural formulae of substrates
+     X and Y.
+Compounds X and Y, unlike compound Z, are not found in nature.
+10. Based on the principles of enzymatic catalysis, propose the molecular formula of Z.
+                                                  96

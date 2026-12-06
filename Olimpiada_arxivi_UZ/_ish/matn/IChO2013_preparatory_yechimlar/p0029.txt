@@ -1,0 +1,38 @@
+                                                                                               29
+both result in 1 mol of CH3COOH and 2 mоles оf HCHО, while all these butanes meet the task
+requirements, as they require 8 mmol equivalents оf KMnО4 for their oxidation. Compound
+HC(CH2ОH)2CH2NH2 is nоt оxidized with periоdate. If ОН and NH2 groups are nоt vicinal,
+fоrmaldehyde and an aldehyde are fоrmed, but no necessary carbоxylic acid is produced. If B
+cоntains a C=О group (for instance, O=CH–CH(OH)–CH(NH2)–CH3), its fоrmula is C4H9NО2
+(mоlecular weight 103), which is not consistent with the problem conditions.
+        Scheme of periodate oxidation for the linear butane derivatives:
+                CH2NH2–CH(OH)–CH(OH)–CH3  CH2O + HCOOH + CH3CHO
+For the branched butanes:
+                  HОCH2–C(CH3)NH2–CH2ОH  CH2O + CH3COOH + CH2O
+
+
+
+
+Problem 17. Analysis of Chrome Green
+
+
+1.      PbCrO4 + 4Na2CO3 + 4H2O  Na2Pb(OH)4 + Na2CrO4 + 4NaHCO3
+      2Fe3[Fe(CN)6]2 + 12Na2CO3 + 12H2O → 6Fe(OH)2 + 4Na3[Fe(CN)6] + 12NaHCO3
+and then
+      6Fe(OH)2 + 4Na3[Fe(CN)6] + ½O2 + 4Na2CO3 + 5H2O  6Fe(OH)3 + 4Na4[Fe(CN)6]
+      + 4NaHCO3
+Totally:
+     2Fe3[Fe(CN)6]2 + ½O2 + 16Na2CO3 + 17H2O  6Fe(OH)3 + 4Na4[Fe(CN)6] + 16NaHCO3
+Ferric hydroxide is left on the filter.
+
+2.      Direct oxidation of thiosulfate with dichromate is not stoichiometric. The reactions
+normally used are:
+                            Cr2O72– + 6 I– + 14H+  2Cr3+ + 3I2 + 7H2O
+                                     I2 + 2S2O32–  2I– + S4O62–
+
+3.      If reaction B is induced by reaction A, it implies that reaction A produces some
+intermediates active with the components of reaction B. In our case, the reduction of Cr(VI)
+occurs via the formation of intermediate oxidation states of chromium, predominantly Cr(V)
+species. (At the same time, the oxidation of I– to I0 may not require any iodine-containing
+intermediates.) A reasonable reaction scheme is as follows:
+                       H2Cr2O7 + I–  Cr(V) + I; Cr(V) + O2  Cr2O72–, etc.

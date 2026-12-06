@@ -1,0 +1,48 @@
+                                                                             Q3-2
+Theory
+
+
+                                           NLD-1 T-3 Q-2
+                                                                                        English (Official)
+
+
+
+
+                        Figure 3.1 Schematic drawing of the experimental setup
+
+
+
+The electrochemical cell contains three compartments: an anode region (A), an acidifying region (B),
+and a cathode region (C). They are separated by ion-selective permeable membranes M1 and M2. Dur-
+ing the operation, protons produced from H2 oxidation at the anode are transported to the acidifying
+compartment where the spent solution (Na2 CO3 -NaHCO3 ) coming from the air contactor is fed. The de-
+creasing pH of the solution leads to the conversions of carbonate to hydrocarbonate (reaction 1) and
+hydrocarbonate to carbonic acid (reaction 2). When the solution is saturated by dissolved CO2 (solubility:
+0.033 mol L−1 ), a further pH decrease leads to the release of CO2 gas (reaction 3). H2 generated in the
+cathode is introduced to the anode and the solution from the cathode can be reused as a DAC absorbent.
+
+    3.3     Write the electrode reactions in the anode (A) and the cathode (C) respectively.    2.0 pt
+
+
+    3.4     Write the balanced equations for the reactions 1–3 in the acidifying region (B).    3.0 pt
+
+
+    3.5     Check all that correctly describe the movement of cations during the system         2.0 pt
+            operation.
+            (a) H+ ions permeate through M1 from A to B.
+            (b) H+ ions permeate through M2 from B to C.
+            (c) Na+ ions permeate through M1 from B to A.
+            (d) Na+ ions permeate through M2 from B to C.
+            (e) Both H+ and Na+ ions can permeate through M1and M2.
+
+
+
+The cell works at a steady state when the current passing through the cell is 2.00 A and the flow rate of
+the solution (0.050 mol L−1 Na2 CO3 - 0.10 mol L−1 NaHCO3 ) into the region B is 10.0 mL min−1 . The pH in
+the anode compartment is maintained at 1 in the steady state.
+
+    3.6     Calculate the generation rate of CO2 gas (in mmol min−1 ).                          8.0 pt
+
+
+
+Zeolitic imidazolate frameworks (ZIFs), a sub-class of metal–organic frameworks (MOFs) are promising

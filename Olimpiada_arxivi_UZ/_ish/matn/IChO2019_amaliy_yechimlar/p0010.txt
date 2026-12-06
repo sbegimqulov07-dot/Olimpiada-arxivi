@@ -1,0 +1,51 @@
+                                                                                                 XXX_1
+     Problem   Question       Yield         Purity         TLC           P1.1             P1.2       Total
+        P1
+                Points          12            12             8             2               3          37
+      13% of
+       total    Score
+
+Problem P1. Greening the oxidation of nitrobenzaldehyde
+For the last decades, chemists have tried to replace harmful reagents in oxidation processes in order to reduce
+hazardous waste treatment. In this problem, potassium peroxomonosulfate has been chosen as oxidizing
+agent, because it only produces non-toxic and non-polluting sulfate salts. It is provided here as Oxone®.
+Furthermore, the reaction itself is performed in a mixture of water and ethanol, which are classified as green
+solvents.
+Your task is to perform the oxidation of 4-nitrobenzaldehyde, to recrystallize the product, to compare
+TLC eluents and to check the purity of the product using TLC.
+
+Note: Ethanol waste and eluent must be disposed of in the “Organic waste” bottle.
+
+Procedure
+
+I.        Oxidation of 4-nitrobenzaldehyde
+
+1.        Mix 20 mL of water and 5 mL of ethanol.
+
+2.        Insert the magnetic bar in the 100 mL ground-joint Erlenmeyer flask.
+
+3.     Transfer the pre-weighed 1.51 g of 4-nitrobenzaldehyde into the Erlenmeyer flask. Add all
+of the water/ethanol mixture prepared previously. Clamp the Erlenmeyer flask to the stand. Start
+stirring the mixture, then add the pre-weighed 7.87 g of Oxone®.
+
+4.     Attach the reflux condenser by loosening the large clamp and adjusting the ground joints
+(see Figure 1). Raise your HELP card. A lab assistant will come to turn on the water and set the
+hotplate.
+
+5.    Heat the reaction mixture with a gentle reflux (ca 1 drop refluxing per second) for 45
+minutes. The mark on the heater corresponds to the necessary power to get a gentle reflux.
+
+
+
+
+                                                                          large clamp
+
+
+
+                                                                          small clamp
+
+
+
+
+                          Figure 1. Setup for heating the reaction mixture under reflux
+51st IChO – Practical Exam                                                                               10

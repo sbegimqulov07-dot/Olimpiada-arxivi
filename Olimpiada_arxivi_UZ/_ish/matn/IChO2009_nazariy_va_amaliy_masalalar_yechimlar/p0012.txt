@@ -1,0 +1,39 @@
+                                       NAME:
+
+                                       STUDENT CODE:
+
+
+
+
+Problem 2                                                    9% of the total
+Interstellar production of H2
+2a   2b    2c   2d    2e   2f   2g    2h   2i   Total
+ 2    2     4    2    6    6     3     2   6     33
+
+
+
+If two atoms collide in interstellar space the energy of the resulting molecule is so
+great that it rapidly dissociates. Hydrogen atoms only react to give stable H2
+molecules on the surface of dust particles. The dust particles absorb most of the
+excess energy and the newly formed H2 rapidly desorbs. This question examines
+two kinetic models for H2 formation on the surface of a dust particle.
+
+In both models, the rate constant for adsorption of H atoms onto the surface of dust
+particles is ka = 1.4×10–5 cm3 s–1. The typical number density of H atoms (number of
+H atoms per unit volume) in interstellar space is [H] = 10 cm–3.
+
+[Note: in the following, you may treat numbers of surface-adsorbed atoms and
+number densities of gas-phase atoms in the same way as you would normally use
+concentrations in the rate equations. As a result, the units of the rate constants may
+be unfamiliar to you. Reaction rates have units of numbers of atoms or molecules
+per unit time.]
+
+
+
+a)    Calculate the rate at which H atoms adsorb onto a dust particle. You may
+      assume that this rate is constant throughout.
+
+
+
+
+                                     Page 12 / 15

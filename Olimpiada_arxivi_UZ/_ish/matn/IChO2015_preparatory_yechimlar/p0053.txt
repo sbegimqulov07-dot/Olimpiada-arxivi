@@ -1,0 +1,52 @@
+IChO-2015                                                       Solutions to Preparatory Problems
+
+      αM, the molar fraction of uncomplexed metal ion, which is influenced by competing
+reactions (like hydrolysis) taking place at the reaction pH.
+At pH > 10, the formation of insoluble magnesium hydroxide decreases the molar fraction of free
+Mg2+. Thus, the value of pH 10 is considered optimal.
+
+
+5.     The molar fractions of the EDTA forms (Y4-, HY3–) are determined by the equations:
+                   [Y 4  ]                     [HY 3 ]
+         Y4 =                      HY3 =
+                  [EDTA]                       [EDTA]
+
+       [EDTA]  [H 4 Y]  [H 3Y  ]  [H 2 Y 2 ]  [HY 3 ]  [Y 4 ] .
+
+At pH 10, concentrations of the first three forms of EDTA can be neglected, so:
+                        [Y 4 ]                       K4                             [H  ]
+        Y4 =                       or       =              = 0.355,        =             = 0.645.
+                  [Y 4 ]  [HY 3 ]              [H  ]  K 4                     [H  ]  K4
+                                            4                                3
+                                          Y                               HY
+
+
+[HY3–] > [Y4–] at pH = 10.
+
+
+6.     Concentration of Ni in the sample solution taken for the precipitation (50 mL):
+                VEDTA  СEDTA  VMgSO4  CMgSO4
+       CNi                                        ,
+                               Va
+CNi is the concentration of nickel in the aliquot, M,
+VEDTA is the volume of Na2H2EDTA solution taken for titration, mL,
+CEDTA is the concentration of the standard Na2H2EDTA solution, M,
+VMgSO4 is the volume of magnesium sulfate solution consumed in the back titration, mL,
+CMgSO4 is the determined concentration of magnesium sulfate solution, M.
+
+
+Mass of Ni in the test solution (or dissolved alloy solution):
+                CNi  Vd
+        mNi             V0  M Ni ,
+                  Vs
+
+taking into account the dilution (according to the protocol, Vd / Vs = 2)
+        mNi  2  CNiV0  M Ni ,
+
+V0 is the volume of the graduated flask with Ni2+ (test solution or dissolved alloy), L
+Vs is the volume of the test solution or dissolved alloy solution taken for precipitation (50 mL),
+Vd is the volume of the graduated flask with the dissolved nickel dimethylglyoximate precipitate
+(100 mL)
+The mass fraction of Ni in the alloy:
+
+                                                           53

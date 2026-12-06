@@ -1,0 +1,47 @@
+5. Determine the amount of impurity E (mol. % compared to Ca).
+6. Show that the potential at the equivalence point Ee.p. can be expressed as:
+                                     1
+                           𝐸e.p. =     (𝐸°(𝐄3+ /𝐄2+ ) + 𝐸°(Ce4+ /Ce3+ ))
+                                     2
+7. According to the following table, determine which compounds would be the two best
+   indicators in this titration.
+                                                                          Color
+                  Indicator                    Eo (V /SCE)
+                                                             Oxidized form    Reduced form
+ diphenylamine-4-sulfonic acid, sodium salt       0.60           blue           colorless
+ 5,6-dimethyl,10-phenanthroline                   0.73          yellow             red
+ 3,3’-dimethoxybenzidine                          0.54            red           colorless
+ safranin T                                       0.00          purple          colorless
+ 4-ethoxychrysoidine hydrochloride                0.76            red            yellow
+ 1,2-benzanthracene                               1.00         colorless        colorless
+
+Zeolites are widely used as materials in heterogeneous catalysis because of their large specific
+surface area, their structural framework and their large number of acid sites. The structured
+porous system of zeolites provides a molecular sieve effect. This effect leads to an increase of
+the selectivity of some reactions in which the reactants and products have a kinetic diameter
+(the typical length under which the corresponding molecule will collide with an obstacle)
+similar to the pore size of the zeolite. For laumontite, the largest pores present a diameter
+dmax = 0.604 nm. As a comparison, the kinetic diameter of benzene, 1,4-dimethylbenzene and
+toluene is 0.585 nm and that of 1,2-dimethylbenzene is d = 0.680 nm.
+Let us study the following reaction:
+
+
+
+
+8. Draw the two main products F and G.
+9. This reaction can also be catalyzed by laumontite. Determine which product will mainly
+   be formed in the pore system of the mineral.
+
+Data at T = 298 K:
+
+Eo(E3+/E2+) = 0.53 V /SCE
+Eo(NO3‒/NO2) = 0.56 V /SCE
+Eo(Zn2+/Zn) = ‒1.00 V /SCE
+Eo(Ce4+/Ce3+) = 1.09 V /SCE
+E(SCE) = 0.24 V
+Eo(Ox/Red) (V /SCE) = Eo(Ox/Red)(V /SHE) ‒ E(SCE) (V)
+
+
+
+
+51st IChO – Preparatory problems                                                             32

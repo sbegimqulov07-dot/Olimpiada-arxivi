@@ -1,0 +1,55 @@
+                          THE THIRD INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Budapest 1970, Hungary
+
+
+
+
+PROBLEM 5
+
+      An amount of 20 g of cooper (II) oxide was treated with a stoichiometric amount of a
+warm 20% sulphuric acid solution to produce a solution of copper (II) sulphate.
+
+
+Problem:
+1. How many grams of crystalline copper(II) sulphate (CuSO4 . 5 H2O) have crystallised
+     when the solution is cooled to 20 °C?
+Relative atomic masses: Ar(Cu) = 63.5; Ar(S) = 32; Ar(O) = 16; Ar(H) = 1
+                           o
+Solubility of CuSO4 at 20 C: s = 20.9 g of CuSO4 in 100 g of H2O.
+
+
+
+
+SOLUTION
+
+CuO + H2SO4 → CuSO4 + H2O
+
+
+                  m(CuO)       20 g
+      n(CuO) =            =              = 0.2516 g
+                  M (CuO)   79.5 g mol-1
+
+
+      n(H2SO4) = n(CuSO4) = 0.2516 mol
+
+
+Mass of the CuSO4 solution obtained by the reaction:
+      m(solution CuSO4) = m(CuO) + m(solution H2SO4) =
+                      n(H2SO 4 ) × M (H2SO 4 )          0.2516 mol × 98 g mol-1
+      = m(CuO) +                               = 20 g +
+                           w (H2SO4 )                           0.20
+      m(solution CuSO4) = 143.28 g
+Mass fraction of CuSO4:
+a)    in the solution obtained:
+                         m(CuSO4 )          n(CuSO 4 ) × M (CuSO 4 )
+      w (CuSO4 ) =                        =                          = 0.28
+                      m(solution CuSO 4 )     m(solution CuSO4 )
+                                             o
+b)    in saturated solution of CuSO4 at 20 C:
+                       20.9 g
+      w (CuSO 4 ) =           = 0.173
+                      120.9 g
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,            30
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

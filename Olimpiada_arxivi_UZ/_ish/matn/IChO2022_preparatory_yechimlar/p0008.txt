@@ -1,0 +1,45 @@
+coupling reaction make the reaction possible.
+6-4-1    3TiO2+ Al + 6H → 3Ti3 + Al3 + 3H2O；
+
+                      28.30  0.08770  79.88
+6-4-2 w(TiO2 )                                98.05%
+                          0.2022 1000
+6-5-1     BaCl2 + TiCl4 + 2H2C2O4 + 5H2O → BaTiO(C2O4)2•4H2O↓+ 6HCl
+
+          BaTiO(C2O4)2•4H2O 
+                              BaTiO3 + 2CO2↑+ 2CO↑+ 4H2O
+
+6-5-2    (b), (c)
+
+
+
+Problem 7. Kaolinite and Sodalite
+7-1     K2Al2Si6O16 + 2 H2O + CO2  Al2Si2O5(OH)4·+ 4 SiO2 + K2CO3
+7-2     Mg3Si2O5(OH)4
+7-3-1 Si3Al4O12
+    Tips for solving the problem: According to the information, the detective chemical formula can
+be written as [Si0.750.25]T[Al1.330.67]OO4 here represents empty, T for tetrahedral, and O for
+Octahedral positions, then the corresponding stoichiometric presentation is Si3Al4O12.
+7-3-2
+     stage 1:       Al2Si2O5(OH)4 ·Al2Si2O7 + 2 H2O
+     stage 2:       2 Al2Si2O7  Si3Al4O12 + SiO2
+     stage 3:       3 Si3Al4O12  2 Si2Al6O13 + 5SiO2
+7-4-1    [Si24O60]24−
+        Tips for solving the problem: There are 14 faces, 24 corners and 36 edges (14 + 24 2 = 36)
+in the -cage, so there are 24 silicon atoms (at the corners). Since the SiO4 tetrahedra are linked by
+vertex-sharing, the number of the oxygen atoms is 36 + 24 = 60.
+7-4-2    Na6Al6Si6O24
+      Tips for solving the problem: let see the content of the unit cell: it can be seen that there is a
+cage inside the cell and six squares are just on the six plane faces, and each is shared by two cells.
+Therefore, there are 24/2=12 T (Si, Al) atoms each cell. Since the chemical formula is NaAlSiO4,
+there should be 6 Al and 6 Si in the framework with the composition Al6 Si6 O6           +
+                                                                             24 , and 6 Na are needed
+to compensate the negative charge. Then the composition of the unit cell should be Na6Al6Si6O24.
+
+
+Problem 8. Mars Chemistry
+8-1     6Fe2SiO4 + 2H2O + CO2 → 4Fe3O4 + 6SiO2 + CH4
+
+8-2     2.511013 g
+
+                                                                                                       7

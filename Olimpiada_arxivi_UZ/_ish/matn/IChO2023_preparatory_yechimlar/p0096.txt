@@ -1,0 +1,75 @@
+                              Solution: Cantons of Switzerland
+Chemicals
+ Chemical                          Hazards                  GHS Hazard Statements
+                                                            H302, H319, H410
+Zinc formate, Zn(HCOO)2 (557-      Harmful
+                                                            P264, P280, P301+P330+P331,
+41-5)                              Environmental hazard
+                                                            P312, P337+P313
+                                                            H302
+Sodium tungstate dihydrate,                                 P280, P301+P312,
+                                   Harmful
+Na2WO4·2H2O (10213-10-2)                                    P303+P361+P353,
+                                                            P305+P351+P338
+                                                            H314
+Strontium hydroxide
+                                                            P280, P301+P330+P331,
+octahydrate, Sr(OH)2·8H2O          Corrosive
+                                                            P303+P361+P353,
+(1311-10-0)
+                                                            P305+P351+P338, P310
+                                                            H290, H301, H314, H332, H400
+                                   Toxic                    P260, P273, P280,
+Barium sulfide, BaS (21109-95-
+                                   Corrosive                P303+P361+P353,
+5)
+                                   Environmental hazard     P304+P340+P310,
+                                                            P305+P351+P338
+                                                            H314
+                                                            P260, P280, P301+P330+P331,
+Aluminium iodide, AlI3 (7784-
+                                   Corrosive                P303+P361+P353,
+23-8)
+                                                            P304+P340+P310,
+                                                            P305+P351+P338
+                                                            H315, H318, H410
+Ammonia solution, NH3, 1 M         Corrosive
+                                                            P264, P273, P280, P302+P352,
+(1336-21-6)                        Environmental hazard
+                                                            P305+P351+P338, P332+P313
+                                                            H290, H315, H319
+Sulfuric acid, H2SO4, 1 M (7664-
+                                   Corrosive                P234, P264, P280, P302+P352,
+93-9)
+                                                            P305+P351+P338, P332+P313
+                                                            H302, H319, H371, H373
+Cesium formate, CsHCOO             Harmful
+                                                            P301+P312+P330,
+(3495-36-1)                        Health hazard
+                                                            P305+P351+P338, P308+P311
+                                   Toxic                    H301+H331, H351, H373, H410
+Cadmium formate, Cd(HCOO)2
+                                   Health hazard            P202, P260, P264, P273,
+(4464-23-7)
+                                   Environmental hazard     P301+P310, P304+P340+P311
+Calcium formate, Ca(HCOO)2                                  H318
+                                   Corrosive
+(544-17-2)                                                  P280, P305+P351+P338+P310
+                                                            H410
+Zinc dust, Zn (7440-66-6)          Environmental hazard
+                                                            P273, P391, P501
+                                                            H302, H315, H318, H335, H410
+Copper(II) formate                 Harmful                  P280, P301+P330+P331,
+tetrahydrate, Cu(HCOO)2·4H2O,      Corrosive                P302+P352, P304+P340,
+(5893-61-8)                        Environmental hazard     P305+P351+P338, P310,
+                                                            P332+P313
+                                                            H301, H411
+Vanadyl sulfate hydrate,           Toxic
+                                                            P264, P270, P273, P301+P310,
+VOSO4·xH2O (123334-20-3)           Environmental hazard
+                                                            P391, P405
+                                   Oxidizing                H272, H302, H314, H361d,
+Potassium permanganate             Corrosive                H373, H410
+solution, KMnO4, 1 wt% (7722-      Harmful                  P210, P260, P273, P280,
+64-7)                              Health hazard            P303+P361+P353,
+                                   Environmental hazard     P305+P351+P338

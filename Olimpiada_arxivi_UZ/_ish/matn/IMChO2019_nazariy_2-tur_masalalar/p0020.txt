@@ -1,0 +1,43 @@
+53rd International Mendeleev Olympiad, 2019                                                             Saint Petersburg
+2nd theoretical tour                                                                                           Problems
+      For diluted aqueous solutions the impact of ionic strength and activity coefficients are usually
+not considered, but for the investigated buffer–acetonitrile system it can be significant. Therefore,
+the expression for acid dissociation constant should be written as:
+                                                aH + a A−   aH + γ A− [ A− ]
+                                         Ka =    =              .
+                                           aHA         [ HA]
+2.    Get the expression for the dependence of retention factor k from Ka and aH + .
+
+      The activity coefficient γ A− can be estimated from the Debye–Hückel equation and the
+
+expression for ionic strength of a solution I, which takes into account the impact of all ions Xi
+
+                                                                    A I
+presented in the solution and their charge zi: − lg γ =                     , I = 0.5∑ zi 2 [ X i ] .
+                                                                 1 + a0 B I
+      For the investigated mixture of solvents: A = 0.6476 M–1/2, a0B = 1.5918 M–1/2.
+      In the performed chromatographic experiment three buffer–acetonitrile systems with pH
+values 3.15, 3.93 and 4.35 were used. The total concentration of HCOONa and HCOOH in these
+solutions was 0.010 M.
+3.    Fill in the following table, which describes the composition of analyzed solutions:
+                          №      pH      cHCOONa, M         cHCOOH, М           I, M      γ A−
+                          1     3.15
+                          2     3.93
+                          3     4.35
+      The retention time of unretained component tm (0.01% solution of KBr) was 100.0 s, while
+the retention times of ferulic acid were 233.3, 229.7 and 223.3 s for solutions 1, 2 and 3,
+respectively.
+4.    Calculate the retention factors k for three investigated solutions.
+5.    Using the expression obtained in question 2, determine the pKa of ferulic acid and the
+retention factors for its protonated and deprotonated forms k HA and k A− . If you did not get the
+
+answer on questions 3 and 4, use the following values for γ A− : 0.90, 0.85, 0.80 and k: 1.482, 1.350,
+
+1.151 for solutions 1, 2 and 3, respectively.
+6.    What will be the value for pKa of ferulic acid in aqueous solution in comparison with buffer–
+acetonitrile system (higher, lower or the same)?
+
+
+
+
+                                                        - 20 -

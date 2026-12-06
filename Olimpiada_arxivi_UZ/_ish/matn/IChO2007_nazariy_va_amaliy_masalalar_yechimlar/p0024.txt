@@ -1,0 +1,56 @@
+2.2.1
+The standard Gibbs energy for reaction (1) involving nanoparticles of cobalt is
+                                                                2Co-gas
+                              r G500 (1, ra ) =  r G500 (1)           V (Co)
+                                                                  ra
+  r G500 (1) is 20.7 kJ/mol. For spherical cobalt particles with ra = 1 nm r G500 (1, ra ) is 18.6 kJ/mol.
+Solid cobalt oxide can be formed spontaneously when Gibbs energy of reaction (1) is negative. The
+inequality for bulk cobalt is:
+                                                     p(H 2 )                            p(H 2O) 
+                    r G(1) =  r G500 (1)  RT ln             =  r G500 (1)  RT ln           0
+                                                     p(H 2O)                            p(H 2 ) 
+and for spherical cobalt nanoparticles with ra = 1 nm:
+                                                p(H 2 )                   2Co-gas                 p(H 2O) 
+      r G(1, ra ) =  r G500 (1, ra )  RT ln           =  r G500 (1)           V (Co)  RT ln          0
+                                                p(H 2O)                     ra                     p(H 2 ) 
+ r G500 (1) is 20.7 kJ/mol. For spherical cobalt particles with ra = 1 nm r G500 (1, ra ) is 18.6 kJ/mol.
+                         p (H 2 O)
+The minimum ratios                 are 145.6 (a) and 87.7 (b), respectively.
+                          p (H 2 )
+The hydrogen pressure is
+                                         1bar0.0015 = 1.510–3 bar
+The minimum pressures of water are
+1.510–3145.6 = 0.218 bar (a) and 1.510–387.7 = 0.132 bar (b), for the bulk cobalt and for
+nanoparticles, respectively.
+
+ H2O%(bulk Co) = 21.8%                                      H2O%(nanoparticles with ra = 1*10–9 m) = 13.2%.
+We assume that bulk cobalt oxide is formed.
+                                                                                                 4 marks maximum
+
+2.2.2
+For the spontaneous oxidation
+                                                       2Co-gas                   p(H 2O) 
+                       r G(1, ra ) =  r G500 (1)               V (Co)  RT ln          0
+                                                            ra                    p(H 2 ) 
+and
+                                                 2Co-gas       p(H 2O) 
+                                 r G500 (1)   V (Co)  RT ln          
+                                            ra                  p(H 2 ) 
+The left hand side of the last inequality becomes more positive with the increase of ra. At certain
+point the inequality will be disturbed and the spontaneous oxidation will not take place. So, to
+protect cobalt nanoparticles from the spontaneous oxidation in this case one has to lengthen the
+radius ra. The answer (a) is correct.
+                                                                                   2 marks maximum
+
+2.3.1
+The equation for the standard molar Gibbs function of CoO (external layer) reads:
+                                         2CoO-gas                       2CoO-gas
+           0
+          Gsph (CoO,rb ) = Gbulk (CoO)            V (CoO) = G (CoO,s)            V (CoO)
+                                           rb                              rb
+                                                                                                          1 mark
+
+
+
+
+                                                                                                               24

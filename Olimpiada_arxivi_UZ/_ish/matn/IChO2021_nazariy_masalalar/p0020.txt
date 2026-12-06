@@ -1,0 +1,54 @@
+                                                                                 Q4-2
+IChO
+
+
+
+                                                                                             English (Official)
+
+
+The solubility, 𝑆, of zinc (concentration of zinc in a saturated aqueous solution) is given in eq. 5.
+
+
+
+
+    A.1      When the equilibria in eq. 1–4 are established, calculate the pH range                  6pt
+             in which [Zn(OH)2 (aq)] is the greatest among [Zn2+ (aq)], [Zn(OH)2 (aq)] and
+             [Zn(OH)2−
+                     4 (aq)].
+
+
+
+    A.2      A saturated aqueous solution of Zn(OH)2 (s) with pH = 7.00 was prepared and             5pt
+             filtered. NaOH was added to this filtrate to increase its pH to 12.00. Calculate
+             the molar percentage of zinc that precipitates when increasing the pH from 7.00
+             to 12.00. Ignore the volume and temperature changes.
+
+
+Part B
+Next, the recovered zinc hydroxide is heated to obtain zinc oxide according to the reaction below:
+
+
+
+
+The zinc oxide is then reduced to metallic zinc by reaction with hydrogen:
+
+
+
+
+    B.1      In order for reaction (7) to proceed at a hydrogen pressure kept at 1 bar, it is nec-   4pt
+             essary to reduce the partial pressure of the generated water vapor. Calculate
+             the upper limit for the partial pressure of water vapor to allow reaction (7)
+             to proceed at 300 ∘ C. Here, the Gibbs formation energies of zinc oxide and
+             water vapor at 300 ∘ C and 1 bar for all gaseous species are Δ𝐺ZnO (300∘ C) =
+             −2.90 × 102 kJ mol−1 and Δ𝐺H2 O (300∘ C) = −2.20 × 102 kJ mol−1 , respectively.
+
+
+Metallic zinc is used as a negative electrode (anode) material for metal-air batteries. The electrode con-
+sists of Zn and ZnO. It uses the following redox reaction to generate electricity with the electromotive
+force (e.m.f.) at 25 ∘ C and pressure of 1 bar, 𝐸 ∘ .
+
+
+
+
+    B.2      A zinc–air battery was discharged at 20 mA for 24 hours. Calculate the change           3pt
+             in mass of the negative electrode (anode) of the battery.

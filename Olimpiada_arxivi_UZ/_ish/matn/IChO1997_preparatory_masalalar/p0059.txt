@@ -1,0 +1,49 @@
+                      29th International Chemistry Olympiad Preparatory Problems
+
+         The number of Au atoms in the 1. 000 cm3 cube equals:
+
+          NAu = N × nu = 1. 476 × 1022 × 4 = 5. 904 × 1022
+
+   b)    The weight of one Au atom (mAu ) equals:
+
+                  MAu    196.97
+          mAu =       =              = 3.271 × 10−22 g
+                  NA 6.002214 × 1023
+
+
+         The mass of the unit cell equals:
+
+          Mu = n u mAu = 4 × 3. 271 × 10−22 = 1.308 × 10−21 g
+
+   c)    The density of Au, thus the weight of the 1. 000 cm3 cube, equals the number of unit cells
+         within 1. 000 cm3 times the mass of the cell:
+
+
+          dAu = N M u = 1. 476 × 1022 × 1. 308 × 10−21 = 19.31 g cm−3
+
+
+
+SOLUTION 2
+  i)   Determination of the number of Au atoms within the 1. 000 cm long square having the
+         (100) surface structure.
+
+
+         The area of the Au(100) surface unit equals:
+
+          A u = a Au = (4.077 × 10 cm ) = 1.662 × 10
+                  2               −8     2             −15        2
+                                                             cm
+
+
+         There are two Au atoms per surface unit cell; the atoms in the corners belong to four unit
+         cells, thus 1 / 4 of each corner atom belongs to the (100) surface unit cell, and the atom in
+         the middle of the cell belongs to the cell.
+
+                      1
+          nu = 4 ×      +1=2
+                      4
+
+
+
+
+   Montréal Canada, July 1997                                                                            37

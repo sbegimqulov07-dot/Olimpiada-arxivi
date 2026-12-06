@@ -1,0 +1,62 @@
+                                                         𝐾 𝐾 𝐾
+        mol L- = total molH3 L2+ ([𝐻+]3 +𝐾 [𝐻+ ]2 1+𝐾2 𝐾3 [𝐻 +]+𝐾 𝐾 𝐾 ) = 6.27 x 10-4 mol
+                                                   1         1 2         1 2 3
+
+
+
+
+Titration reaction to convert H3L2+ to the desired forms;
+
+        H3L2+ + OH-  H2O + H2L+
+
+        H2L+ + OH-  H2O + HL
+
+        HL + OH-  H2O + L-
+
+
+
+        mol of KOH required = (2.497 x 10-3) + 2(6.88 x 10-3) + 3(6.27 x 10-4)
+
+                                           = 1.814 x 10-2 mol
+                                              1000 cm3
+        cm3 of KOH required = = ( 0.5 𝑚𝑜𝑙 )(1.813 x 10−2 𝑚𝑜𝑙) = 36.28 cm3
+
+
+10.4) In this case, Ka1 is carboxylic acid Ka, Ka2 is ammonium Ka, and Ka3 is substituent Ka.
+        HL is the second intermediate form
+                   𝐾 𝐾 [𝐻𝐿]+𝐾𝑎2 𝐾𝑤
+        [H+] = √ 𝑎2 𝑎3
+                      𝐾𝑎2 +[𝐻𝐿]
+
+        Since Ka2 and Ka3 are small;
+                              1 𝑚𝑜𝑙
+                 (5.00 𝑔)(            )
+                             146.19 𝑔
+        [HL] =        0.100 dm3
+                                          = 0.342 mol dm-3
+
+                  [10−9.06 10−10.54 (0.342)]+[10−9.06 10−14 )
+        [H+] = √               10−9.06 +0.342
+                                                              = 1.59𝑥10−10 mol dm-3
+
+        pH = 9.80
+
+
+
+        The alternative calculation is pH = (pKa2 + pKa3)/ 2 = (9.06 + 10.54)/2 = 9.80.
+
+
+
+10.5) 𝐻𝐿         𝐿− + 𝐻 +                                    Ka3 = 10-10.54
+                                                                   𝐾       10−14
+        𝐻𝐿 + 𝐻2 𝑂              𝐻2 𝐿+ + 𝑂𝐻 −                  Kb2 = 𝐾𝑊 = 10−9.06 = 1.15 × 10−5
+                                                                    𝑎2
+
+
+        From question 10.4; [H+] = 1.59𝑥10−10 mol dm-3
+                  𝐾             10−14
+        [OH-] = [𝐻𝑊+ ] = 1.59𝑥10−10 = 6.29 × 10−5 mol dm-3
+
+        At equilibrium;
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                 12

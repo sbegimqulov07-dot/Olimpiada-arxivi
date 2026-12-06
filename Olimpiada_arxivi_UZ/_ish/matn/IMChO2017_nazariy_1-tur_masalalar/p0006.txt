@@ -1,0 +1,45 @@
+51th International Mendeleev Olympiad, 2017                                                        Astana
+1st theoretical tour                                                                             Problems
+Problem 5
+      Ladderanes form very interesting class of hydrocarbons, unusual structural fragment of which
+is present in the Nature in lipids of planctomycetes that realize anammox, i.e. ANaerobic
+AMMonium OXidation. The molecular formula of [2]-ladderane, the simplest representative of this
+class, is С6Н10. This compound can be produced in low yield by photolysis of norbornan-2-one or
+1,5-hexadiene.
+                          O        hu       [2]-ladderane       hu
+                              Hg, gas phase     (C6H10)   Hg, gas phase
+                                   5%                          4%
+1.    Write down structural formula of [2]-ladderane if it is known that: a) it has no free rotating
+bonds; b) its 1Н NMR spectrum consists of 3 signals, c) two signals are present in its 13С NMR
+spectrum. Write name of [2]-ladderane using IUPAC nomenclature.
+      Molecular formula of [3]-ladderane is С8H12; it has two stereoisomers: anti-[3]-ladderane,
+having one plane of symmetry, and syn-[3]-ladderane, having two planes of symmetry. Both
+isomers were synthesized from cis-3,4-dichlorocyclobut-1-ene. Its treatment with sodium amalgam
+produces very active intermediate А (С4Н4) which dimerizes immediately affording compound В.
+The catalytic hydrogenation of В yields syn-[3]-ladderane. On the another hand, treatment of cis-
+3,4-dichlorocyclobut-1-ene with lithium amalgam gives rise to organolithium compound С
+(LiC8H8Cl) which spontaneously eliminate lithium chloride with formation of hydrocarbon D, the
+catalytic hydrogenation of which accomplishes synthesis of anti-[3]-ladderane.
+                                        Na/Hg      Cl   Li/Hg
+                                 [A]                               [C]              D
+                   B
+                                C4H4    Et2O            Et2O    LiC8H8Cl   -LiCl
+     syn-[3]-ladderane                                                             anti-[3]-ladderane
+          (C8H12)                                  Cl                                    (C8H12)
+
+2.    Decipher structures of [3]-ladderanes. Write down structural formulae of compounds В, D as
+well as reactive intermediates А and С.
+3.    Write down the general structural formula of [n]-ladderanes no accounting for
+stereochemistry of these compounds.
+      Anaerobic bacteria Candidatus Brocadia anammoxidans use the transformation of NO2- and
+NH4+ into N2 and H2O as the source of energy. This process proceeds in organelle that has very
+unusual membrane: 90% of lipid component of this membrane is formed by pentacycloanammoxic
+acid, C20H30O2. The key structural element of this acid is [5]-ladderane which has only anti-
+arrangement of rings. It is also known that this acid has 9 tertiary carbon atoms, has no quaternary
+carbons; carbon atom of the ladderane scaffold, bearing a substituent, has (S)-configuration.
+4.    Write down structural formula of pentacycloanammoxic acid.
+
+
+
+
+                                                  -6-

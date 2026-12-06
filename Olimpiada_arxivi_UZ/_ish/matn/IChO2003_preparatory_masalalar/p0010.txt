@@ -1,0 +1,56 @@
+When a species S (solute) is distributed between two solvents 1 and, then we have the
+following equilibrium
+                                            KD
+                                      (S)1      (S)2
+where KD is the distribution coefficient given by
+                                                  (a )
+                                            KD = s 2                                             (1)
+                                                  (a s )1
+where (aS)1 and (aS)2 are the activities of S in phases 1 and 2. For a given system of
+solvents and species S, KD depends practically solely on temperature.
+Separations by extraction are commonly
+performed with a separatory funnel (Fig. 1), a
+common and easy to use glass apparatus found
+in any chemical laboratory.
+Equation 1.1 is valid only if the solute S is
+present in both phases in the same form.
+Otherwise, if any dissociation, dimerization,
+complexation of the solute takes place, the
+distribution ratio, D, is used instead, which is
+given by
+              D = (CS)2 / (CS)1             (1.2)
+where (CS)1 and (CS)2 are the analytical
+concentrations of S in phases 1 and 2 (rather
+than equilibrium concentrations of given
+species).
+By convention, when one of the two solvents is
+water, Equation 1.2 is written with the aqueous
+concentration in the denominator and the
+organic solvent concentration in the numerator.           Figure 1. A typical separatory funnel.
+D is a conditional constant dependent on a
+variety of experimental parameters like the concentration of S and of any other
+species involved in any equilibria with S in either phase and most likely on the pH of
+the aqueous phase (e.g. if S participates in any acid-base type equilibrium).
+If W0 g of S is initially present in V1 mL of solvent 1 and S is extracted successively
+with equal fractions of V2 mL of solvent 2, the quantity Wn of S that remains in phase
+1 after n such extractions is given by
+                                                           n
+                                                V1     
+                                       Wn =            W0                                   (3)
+                                              DV2 + V1 
+or
+                                                                 n
+                                            W          V1     
+                                       fn = n =                                              (4)
+                                            W0  DV2 + V1 
+where fn is the fraction of S that remains in solvent 1 after n extractions.
+One can derive from Equations 1.3 and 1.4 that for a given volume of extractant,
+successive extractions with smaller individual volumes of extractant are more
+efficient than with all the volume of the extractant.
+
+1      Prove Equation (3).
+2      Substance S is distributed between chloroform and water with a distribution
+       ratio D = 3.2. If 50 cm3 of an aqueous solution of S is extracted with (a) one
+
+
+                                             16

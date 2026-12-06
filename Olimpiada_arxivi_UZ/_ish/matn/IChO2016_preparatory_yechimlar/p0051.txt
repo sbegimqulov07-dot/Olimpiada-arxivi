@@ -1,0 +1,43 @@
+     The reactions are:
+     1. 2 NH4VO3(s) → 2 NH3(g) + V2O5(s) + H2O(g)
+     2. V2O5(s) + 2 H3O+(aq) → 2VO2+(aq) + 3 H2O(l)
+     3. 2 VO2+(aq) + 3 Zn(s) + 8 H3O+(aq) → 2 V2+(aq) + 3 Zn2+(aq) + 12 H2O(l)
+     4. NH4VO3(s) → NH4+(aq) + VO3–(aq)
+     5. VO3–(aq) + 2 H3O+(aq) → VO2+(aq) + 3 H2O(l)
+     6. 2 VO3–(aq) + SO2(g) + 4 H3O+(aq) → 2 VO2+(aq) + SO42–(aq) + 6 H2O(l)
+     7. VO2+(aq) + V2+(aq) + 2 H3O+(aq) → 2 V3+(aq) + 3 H2O(l)
+     8. V(s) + 2 Cl2(g) → VCl4(l)
+     9. 2 VCl4(l) → 2 VCl3(s) + Cl2(g)
+     10. 2 VCl3(s) + H2(g) → 2 VCl2(s) + 2 HCl(g)
+     11. VCl4(l) + 3 H2O(l) → VO2+(aq) + 4 Cl–(aq) + 2H3O+
+     12. 2 VCl3(s) → 2 V3+(aq) + 6 Cl–(aq)
+     13. VCl2(s) → V2+(aq) + 2 Cl–(aq)
+     14. 2 VCl3(s) → VCl2(s) + VCl4(l)
+
+b)   3, 6, 7, 8, 9, 10, 14
+
+c)   Since V has an 4s23d3 configuration, the loss of 2, 3 or 4 electrons leads to species
+     having unpaired d electrons. Only compounds in the +5 oxidation state do not have
+     these: A, B, C, D.
+
+d)   The reduction of VO2+ ions with zinc in acidic medium can be stopped at V3+:
+     2 VO2+(aq) + Zn(s) + 4 H3O+(aq) → 2 V3+(aq) + Zn2+(aq) + 6 H2O(l)
+
+e)   Production of SO3, then sulfuric acid: 2 SO2 + O2 = 2 SO3. V2O5 is a catalyst.
+
+f)   The probability of no 35Cl atoms being in a VCl4 molecule is 0.994 = 96.06 %. Thus
+     the probability of 35Cl being present, i.e. the mole fraction of 35Cl containing products
+     is 3.94 %.
+
+g)   The same reasoning gives the probability of a 35Cl atom being present in a VCl3
+     molecule as 2.97 %.
+
+
+Problem 3
+a)   In the cubic system we can have simple cubic, face-centered cubic (fcc) and body-
+     centered cubic (bcc) lattices. These unit cells contain 1, 4 or 2 atoms, respectively.
+     We can determine how the lattice constant depends on the metallic radius utilizing
+     the fact that in each lattice the atoms touch each other. We obtain for simple cubic
+     a = 2R; for fcc: a = 2R√2; for bcc a = 4R/√3.
+     If the lattice is simple cubic, then we have 1 atom in a unit cell. Using the density
+     value we obtain M(Cr)/(ρ·NA) = 1.209·107 pm3 for the volume of a unit cell. The lattice

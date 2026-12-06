@@ -1,0 +1,50 @@
+                                                                              Q3-4
+Theory
+
+
+
+                                                                                        English (Official)
+
+
+    3.3     Fill all the table cells with either new examples of monomer combinations that      23.0 pt
+            give the topologies shown above or with “XXX” if you are certain that no addi-
+            tional combinations satisfy that topology. Both the combinations and the “XXX”
+            entries will be graded. Incorrect answers (both combinations and “XXX” entries)
+            will be penalised. Blank table cells will not be graded.
+
+
+
+                                                                                               Tetra-
+              Tetragonal   Tetragonal    Hexagonal     Hexagonal      Trigonal    Kagome
+                                                                                               hedral
+                   1            2            1             2
+                                           A2 + B3       E1 + D2                  C2 + D4
+
+
+
+
+            SOLUTION:
+
+
+
+                                                                                               Tetra-
+              Tetragonal   Tetragonal    Hexagonal     Hexagonal      Trigonal    Kagome
+                                                                                               hedral
+                   1            2            1             2
+                                           A2+B3         E1+D2                     C2+D4
+                C3+D4          XXX         A1+B2         A1+B3        C1+D1        A3+B2       C1+D3
+                A2+B1          XXX         C1+D2          XXX           XXX         XXX        A4+B2
+
+            E1 + D4 in Hexagonal 1 is considered correct
+            2 pt for correct combination in correct topology
+            1 pt for XXX in correct topology
+            -1 pt for incorrect placing of X or combination
+            0 pt for acetal from the correct combination only
+            0 pt for blank box
+
+Whilst imine-based COFs are easily synthesised, they are also vulnerable to hydrolysis under strongly
+acidic and basic conditions. The addition of hydroxy groups to the aldehyde or amine monomers can
+overcome this. IR spectrum of COF-3 contained stretches corresponding to the imine functional group,
+but COF-4 did not. COF-4 contains a different type of C=N bonds, and elemental analysis revealed a loss
+of six additional hydrogen atoms per repeat unit relative to COF-3 as the only change. COF-5 irreversibly
+isomerises to COF-6, which did not contain imine stretches in its IR spectrum.

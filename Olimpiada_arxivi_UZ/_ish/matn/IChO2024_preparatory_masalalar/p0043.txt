@@ -1,0 +1,41 @@
+17. MOFs: The Ultimate
+Coordination Network
+Metal Organic Frameworks (MOFs) are coordination polymers typically built up from a
+transition metal and an organic linker featuring multiple coordinating functional groups.
+They play a significant role in hydrogen or ammonia storage and catalysis due to their
+large cavities and high porosity. The wide range of linker variations in size, shape, and
+coordinating functional group, coupled with the diverse metals available, results in
+numerous MOFs with distinct properties and applications. Their cavities make them
+excellent for storing various gases (hydrogen, ammonia, carbon dioxide, etc.).
+The copper-based MOF-a holds promise in ammonia storage. The synthesis of the
+structure starts by combining copper(II) salt A with an equimolar amount of the double
+linker B in DMF (N,N-dimethylformamide), resulting in a blue solution. This solution is
+stirred for 16 hours at 90°C, leading to the formation of a green-blue precipitate. After
+filtration, the precipitate was washed three times with DMF, followed by soaking in
+methanol for 24 hours. This soaking process is repeated with fresh methanol before final
+storage in a separate portion of methanol.
+To analyze A, slow heating was applied under a flow of inert gas, and the weight loss was
+monitored. Around 120 °C, a 19.4% weight loss was observed, attributed to water loss.
+After reaching 250 °C, a black material C remained, and a reddish gas mixture evolved.
+The total mass loss up to this point, including water, amounted to 65.8% by weight.
+Switching the gas flow to hydrogen, and continuing heating, the black material lost 20.1%
+weight and copper was left behind.
+17.1.   Give the formula of A and C. Support your result by calculations.
+Linker B is a symmetrical molecule containing only 3 elements and has a molar mass of
+172 g/mol. It has an inversion center, and it does not decolorize bromine water. Titrating
+the distinctly acidic solution of 0.500 g of B needed 11.6 mL of 0.500 M NaOH solution. B
+has 3 different signals in 13C-NMR.
+17.2.   Draw the structure of B. Does it have any stereoisomers?
+One method to estimate the surface area of a porous material consists of flooding nitrogen
+gas on the evacuated sample and monitoring pressure and adsorption. For MOF-a, the
+nitrogen uptake flattened out around 5.0‧10−3 mol/g before further increase. This region
+is interpreted to correspond to the formation of a monolayer on the surface.
+17.3.   Calculate the specific surface area of MOF-a in m2/g if we know that the cross-
+        sectional surface area of a nitrogen molecule is 0.162 nm2.
+MOF-a has a unique metal coordination environment resulting in a 3D framework. Each
+copper atom is linked to 4 oxygen atoms from 4 different linkers in an approximately
+square planar way. That places two Cu atoms in each other’s vicinity, and an oxygen atom
+from a 5th linker is attached to each copper.
+
+
+56th IChO Preparatory Problems                                                        84

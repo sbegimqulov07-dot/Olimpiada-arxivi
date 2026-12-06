@@ -1,0 +1,40 @@
+                                                                           Code: XXX-01
+
+Below are shown the results of two experiments measuring the observed potential as a
+function of added number of moles of silver ion. Experiment A (solid circles) was carried
+out with 1.000 dm3 of solution containing 1.00∙10−5 mol/dm3 iodide and no chloride ion.
+Experiment B (open circles) was done using 1.000 dm3 of solution containing
+1.00∙10−5 mol/dm3 iodide and 1.00∙10−1 mol/dm3 chloride.
+
+
+
+                                                                μmol Ag+    |E|, V   |E|, V
+                                                                 added      exp. A   exp. B
+                                                                  1.00      0.637    0.637
+                                                                  3.00      0.631    0.631
+                                                                  5.00      0.622    0.622
+                                                                  7.00      0.609    0.610
+                                                                  9.00      0.581    0.584
+                                                                  10.0      0.468    0.558
+                                                                  11.0      0.355    0.531
+                                                                  12.0      0.337    0.517
+                                                                  13.0      0.327    0.517
+                                                                  15.0      0.313    0.517
+
+
+
+                             μmol Ag+ added
+
+3.2.1.   Select an appropriate data point from the experiments and use it to calculate the
+         solubility product of AgI (KspI).
+3.2.2.   Select an appropriate data point from the experiments and use it to calculate the
+         solubility product of AgCl (KspCl).
+3.2.3.   Select an appropriate data point from the experiments and use it to calculate Kf.
+         You may need to use values of KspI or KspCl to do this calculation. If you were
+         unable to carry out the calculations in 3.2.1. or 3.2.2., you may use the arbitrary
+         values of KspI = 1.00∙10−15 and KspCl = 1.00∙10−9 without penalty.
+
+
+
+
+48th IChO Theoretical Problems, Official English version                                  8

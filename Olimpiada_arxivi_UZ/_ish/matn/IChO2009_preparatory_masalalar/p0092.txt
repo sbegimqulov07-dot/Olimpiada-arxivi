@@ -1,0 +1,47 @@
+                                                                Preparatory Problems
+
+minutes (180 s). The plot made is of the points {x,y} = {0, ln[G(180)-G(0)]},
+{30, ln[G(210)-G(30)]}, {60, ln[G(240)-G(60)]}, ...
+
+The Apparatus
+Cheap conductivity meters are commercially available, for example the Primo5
+conductivity stick meter from Hanna instruments works well with this practical. These
+simply dip into the solution and the conductance of the solution can be read off the
+digital display.
+
+      www.hannainst.co.uk/product/PRIMO5-Conductivity-stick-meter/PRIMO5/
+
+Procedure
+You are provided with the following solutions, all in ethanol: 0.15, 0.20 and 0.25
+mol dm–3 DABCO, and approx. 0.6 mol dm–3 benzyl bromide (this must be freshly
+made up). You should measure kapp for each of these solutions by measuring the
+conductance as a function of time and then analysing the data using the
+Guggenheim method. From the three values of kapp, the order with respect to
+DABCO can be found by plotting ln kapp against ln [DABCO], as shown by Eqn. [3].
+
+Ideally we ought to keep the reagents and the reaction mixture in a thermostat.
+However, as the heat evolved is rather small, the temperature will remain sufficiently
+constant for our purposes.
+
+Kinetic Runs
+1.     Rinse the conductivity dipping electrode with ethanol from a wash bottle,
+catching the waste in a beaker. Allow the excess ethanol to drain off and gently dry
+the electrode with tissue.
+
+2.     Transfer 10 cm3 of the DABCO solution to a clean dry boiling tube.
+
+3.     Add 100 μl of the benzyl bromide solution.
+
+4.     Insert and withdraw the dipping electrode of the conductance meter a few
+times in order to mix the solution and then, with the electrode in place, start the stop-
+watch.
+
+5.    Record the conductance at 30 second intervals (it is essential to make the
+measurements at regular intervals), starting with the first reading at 30 seconds and
+continuing until there is no further significant change in the conductance, or for 10
+minutes, whichever is the shorter time.
+
+6.     From time to time, gently lift the electrode in and out so as to stir the solution.
+
+
+                                           P12

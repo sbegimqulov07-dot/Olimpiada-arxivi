@@ -1,0 +1,52 @@
+51th International Mendeleev Olympiad, 2017                                                                      Astana
+2nd theoretical tour                                                                                           Problems
+
+
+                 SECTION III. LIFE SCIENCES AND POLYMERS
+Problem 1
+        Wine flavor and properties are mostly predetermined during the yeast fermentation of wine
+materials. Carbohydrates known to be the major source for ethanol production and thus recognized
+as the key substances in fermentation are also involved in the formation of glycosides. The latter are
+molecules in which a sugar residue is bound to another molecule residue (known as aglycone) via a
+glycosidic bond.
+        An alcohol X (13.10% O by mass) is behind the flavor of vintage wines and cognacs. It can
+be formed from the amino acid L-phenylalanine via three enzymatic steps (decarboxylation,
+reduction, and transamination given in an arbitrary order) and from sugars.
+                             O                                                                       CHO
+                                                                                                   H    OH
+                                  OH                                 X2           X               HO    H
+                                                   X1
+                            NH2                                                                    H    OH
+                 L-phenylalanine                                                                   H    OH
+                                                                                                     CH2OH
+                                                  Sugars                                           D-glucose
+        In wines X exists in the form of its glycoside with D-glucose.
+1.      Draw the Haworth projection of D-glucopyranoside of X. Use R- for the aglycone.
+        Usually glycosides are easily hydrolyzed by acids, but not by alkalis. However, under aqueous
+alkali treatment D-glucoside of X affords the aglycone and an extremely stable substance X0 with
+the molecular formula coinciding with the empirical one of starch.
+2.      Draw the most stable chair conformer of X0.
+3.      Deduce the composition and draw the structures of X, X1, and X2, if all of these contain
+oxygen, whereas phenylalanine is the only chiral compound in the reaction sequence.
+        Flavonoid aglycones such as resveratrol are assumed to possess antioxidant and cancer
+preventative properties. Such aglycones are also formed from sugars:
+     CoASH - coenzyme A
+                                                                                                                     OH
+                                        O                                   1. aldol
+                                                + 3 malonyl-CoA           condensation   HO
+Sugars
+                                            SCoA                 Y
+                                                 -3 CoASH, -3CO2          2. - CoASH, -CO2             resveratrol
+             HO
+                                                                                              OH
+                                                                      Z
+        Malonyl-CoA is a typical two-carbon source in biosynthesis:
+                                    H
+             O                  O       O                            O-    O                      O    O
+                        +                                      R
+         R       SCoA       O                SCoA -H+, -CO2 CoAS               SCoA -CoAS-    R            SCoA
+
+                                  malonyl-CoA
+
+
+                                                              -9-

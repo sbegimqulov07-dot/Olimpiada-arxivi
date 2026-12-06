@@ -1,0 +1,34 @@
+Code:                                            Name:
+
+
+7-3
+
+                d [O]
+              −        =0
+                  dt
+              − k1 [O3 ] + k −1 [O][O2 ] + k 2 [O3 ][O] = 0
+
+
+Thus            d [O3 ]                       2k1 k 2 [O3 ] 2
+              −         = 2k 2 [O3 ][O] =
+                   dt                     k −1 [O2 ] + k 2 [O3 ]
+
+
+
+
+7-4    ClO(g) + O3(g)→ Cl(g) + 2O2(g)
+
+
+
+
+7-5
+
+According to equation
+k=A exp (-Ea/RT),
+the ratio of rate constants yields
+Ratio=exp[(14.0-2.1)x1000/(8.314x298)]=122.
+
+
+
+
+                                                       22

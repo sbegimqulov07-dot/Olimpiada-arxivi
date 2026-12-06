@@ -1,0 +1,49 @@
+53rd International Mendeleev Olympiad, 2019                                                  Saint Petersburg
+1st theoretical tour                                                                                Solutions
+2.    According to the task, if we know the metal mass fractions in complexes, we can easily match
+the reactions with the compounds, which catalyze them (0.25 points for each catalyst matching,
+2.5 points in total):
+
+Reaction         1         2         3         4           5             6     7      8       9        10
+               [Sc]      [Ti]      [Mn]       [Au]       [Ru]       [Co]      [Zn]   [W]     [Ni]     [Ta]
+ Catalyst
+               (VI)      (II)     (VIII)      (VII)       (V)        (I)      (IX)   (III)   (IV)     (X)
+
+3.    The next part of the solution of this problem is the determination of reaction products using
+data from the table. Moreover, you will find some information about the properties of the catalysts
+and the types of reactions. But this information was NOT required for the solution of the task and it
+is given here to open the mind of future participants of the Olympiad.
+      Reaction 1. Based on the molecular mass of the product (M+ = 84) and the fact that only
+hydrocarbon and hydrogen participated in the reaction, the molecular formula of А is С6Н12. The
+degree of unsaturation is 1, i.e. there is either one double bond or one cycle in the structure. Among
+the compounds with a double bond, there are no compounds that have 4 signals in 13C NMR
+spectrum; moreover, their formation is unlikely, since the reaction occurs in hydrogen atmosphere.
+Among the cycles, two compounds 1 and 9 have 4 signals in 13C NMR spectrum. Compound 1 can
+be discarded, as cyclopropanes can “open up” under harsh catalytic hydrogenation conditions. So,
+the compound A is methylcyclopentane.
+
+
+
+
+Indeed, the compound VI catalyzes this reaction. The compound VI (abbreviated in scientific
+literature as DpSc-H) is a Ziegler-Natta polymerization catalyst. The process is driven by the
+activation of C=C bond by the addition of Sc-H with a subsequent metathesis through a four-
+membered transition state. When dienes with “separated” double bonds are used, their isomerization
+is possible (see the figure), and carrying out a similar reaction in hydrogen atmosphere leads to the
+hydrogenation of Sc–C bond.2
+
+                                                                   tBu
+                                               Me
+                                                  Si        Sc H
+                                               Me
+                                                                         VI
+                                                                  tBu
+                                               DpSc-H
+
+                                                   H2
+                                                           PhMe
+                                                                               A
+
+
+
+                                                       - 11 -

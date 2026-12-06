@@ -1,0 +1,49 @@
+          47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.     ABC-1
+
+                            r5
+2.2. Calculate ∆G(5) and       under such conditions.
+                           r−5
+
+
+Calculations
+
+
+
+
+       ∆G(5) =
+
+
+
+
+        r5
+           =
+       r−5
+
+
+
+(III) ”Second law of thermodynamics restricts coupling”
+
+According to the Second Law of thermodynamics, two simultaneously occurring chemical reactions
+                                                 ∆GSyst
+should decrease the system’s Gibbs energy Gsyst,        < 0.
+                                                  ∆t
+
+One of these reactions may have positive Gibbs energy and still proceed in the forward direction
+due to the coupling with the second reaction. This second reaction must have negative Gibbs energy
+and the requirements of the Second law must be fulfilled! Consider the example.
+
+
+The synthesis of urea under specific conditions
+               2NH3 + CO2 → (NH2)2CO + H2O                               (7)
+                      –1
+∆G(7) = 46.0 kJ⋅mol
+
+
+is supposed to be coupled with the complete oxidation of glucose (under the same conditions)
+
+
+               1/6 C6H12O6 + O2 → CO2 + H2O                              (8)
+∆G(8) = –481.2 kJ⋅mol–1,
+
+
+                                                  16

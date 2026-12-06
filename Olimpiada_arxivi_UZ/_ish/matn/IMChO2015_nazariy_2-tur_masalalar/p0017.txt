@@ -1,0 +1,59 @@
+                              SECTION V. ORGANIC CHEMISTRY
+Problem1
+         Organic compounds with N–N bond occur sparsely in Nature. In 1966 bioactive achiral
+compound W (C12H12N2) was isolated from the roots of Withania somnifera (ashwagandha,
+Indian giseng); the important component in Ayurvedic medicine. This compound received
+name withasomnine. In 1994 from Newbouldia laevis a dihydro derivative of withasomnine
+was isolated. This compound N (C12H14N2), which is referred to as newbouldine, exists in
+Nature as (S,S)-isomer. Methods for the syntheses of compounds W and (±)-N are given in
+the Scheme below. The key steps of syntheses are dipolar [3+2]-cycloadditions.
+                                                                      O
+                                                    Si            B                         PhI
+               O
+              NaNO2                  (CF3CO)2O                        O          Bu4NF   PdCl2(PPh3)4
+     N                         A       B                     C                D           W
+     H     OH HCl/H2O    CF3COOH             180°C, -CO2          K3PO4         THF/H2O
+                                    C5H6N2O2
+          HO  O                   N    S                         DDQ             Raney Ni
+                              HN                                             H
+                                                                 CHCl3
+                1) LiAlH4       N N                  hn                  C13H14N2S
+                            E                 F            G
+                 2) H2O         DIAD, PPh3        MeCN
+        Cl   Cl                                         C13H16N2S
+                                  THF     C13H16N4S
+                                                             HCl     N     H     Cp2ZrHCl
+DDQ = O         O                                                  HN                      N
+                      Cp = cyclopentadienyl                  H2O                     THF
+                                                                                    -20°C
+       NC    CN DIAD = i-Pr-OOC             COO-i-Pr                   O
+         В is bicyclic mesoionic compound, i.e., heterocyclic compound with exocyclic atom(s)
+wherein charges are delocalized and a completely uncharged structure cannot be written.
+Both W and N have 10 signals in 13С NMR spectra; 1Н NMR spectrum of W is given below.
+                   7.82       1
+                               Н NMR spectrum of withasomnine (CDCl3, 400 MHz)
+                     A
+          10                                               4.18                   2.67
+                              7.34                                        3.10
+                                                                                         G
+                                     C
+                              B                                               F           2.69
+                                     7.32                  4.16                            2.65
+                                                          4.20             3.08
+           5                             7.19                             3.12
+
+                                         7.21
+                                                            E
+                                         7.17                     4.14                    2.70
+                                                           4.24    4.12                   2.63
+                                          D               4.26      4.10                   2.61
+
+           0
+                          8              7      6    5            4                 3             2     1   0
+1.       Decipher scheme. Write down structural formulae of compounds А – Н, N, W.
+2.       Assign signals in 1Н spectrum of withasomnine (see answer sheets).
+3.       How many isomers of F can be formed in reaction of E with 5-( methylsulfanyl) tetrazole?
+
+
+
+                                                         - 17 -

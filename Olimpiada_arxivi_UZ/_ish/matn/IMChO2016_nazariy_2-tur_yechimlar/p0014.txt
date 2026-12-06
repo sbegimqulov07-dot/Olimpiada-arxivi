@@ -1,0 +1,48 @@
+50th International Mendeleev Olympiad, 2016                                                                 Moscow
+2nd theoretical tour                                                                                       Solutions
+8.     For H2 2I + 1 = 2·1 + 1 = 3, for о-Н2 and 2·0 + 1 = 1 for р-Н2. The content of isomers cо =
+3/(1 + 3) = 0.75 (75%), χp = 0.25 (25%). For D2: 2I + 1 = 2·2 + 1 = 5 and 2I + 1 = 2·0 + 1 = 1, for
+o-D2, 2·1 + 1 = 3 for p-D2. Then cо = (5+1)/(5+1+3) = 0.67 (67%), χp = 0.33 (33%). The stable ones
+will be p-H2 and о-D2. (0.5 points for each mole part and giving isomers, in total 2.5 points).
+
+
+Problem 2 (author D.G. Gulevich)
+1.     The thermochemical equation for dehydration: ACl2∙6H2O = ACl2 + 6H2O(g) – 344.3 kJ (for
+1 mole of hexahydrate). From the standard enthalpies of formation we determine the enthalpy of
+formation of ACl2 for further calculating the lattice energy. ∆fH(ACl2) = ЕI = ∆rH – 6∆fH(H2O) +
+∆fH(ACl2∙6H2O) = 344.3 – 6x(-241.8) + (-2624) = -828.9 kJ/mol (0.5 points). а) From the Hess
+law the lattice energy: Еlat(ЕVII) = -2EVI – EV – EIV – EIII – EII + EI = -2x(-349) – 243 – 1064 – 549
+– 164 – 828.9 = –2151 kJ/mol (2.75 points). b) The particles corresponding to the state B:
+A2+ + 2Cl- (0.25 points, total 3.5 points).
+2.     a) In the face-centered cubic lattice of metal A one unit cell contains 4 atoms, their mass m =
+4×Ar(A)/NA. The density of the metal ρA = m/V = 4×Ar(A)/(NA×a3). Express the known atomic
+
+radius through the parameter a of the unit cell: а2 + а2 = 16r2, r = a 2 / 4 (2 points)
+
+b) V = r 3 ´ 83 / 2 .
+     Ar (A) = (r ´ r 3 ´ 83 / 2 ´ N A ) / 4 = (2.54 ´ 10 6 ´ (0.217 ´ 10 -9 ) 3 ´ 83 / 2 ´ 6.02 ´ 10 23 ) / 4 =
+     = 88.1 g/mol
+Metal A – strontium (2 points, total 4 points).
+3.     b = ∆fHo348(Sr2+) + 2∆fHo348(Cl-); d = [2Сp(HCl, g) + Сp(Sr, s)]∆T; e = = [Сp(H2, г) + Сp(Cl2,
+g) + Сp(A, s)]∆T (1 point for each expression for b, d and e, total 3 points).
+4.     The easiest way to express ∆rHo348: -2а + b – c.
+                                                                                              T2
+
+                                                 D f H 348
+                                                       o
+                                                           (HCl, g ) = D f H 298
+                                                                             o
+                                                                                 (HCl, g ) + ò D r C p dT .
+                                                                                              T1
+
+                                               For the reaction ½H2(g) + ½Cl2(g) = HCl(g) ∆rСр =
+                                        -2.175 J/mol∙K. From this ∆fH°348(HCl, g) = -92300 +
+                                        (-2.175×50) = -92.41 kJ/mol (0.5 points). ∆rH°348 = -2×(-92.41)
+                                        – 2976 – (-2151 + 3×8.314×348×10-3) = -648.86 kJ/mol
+                                        (1 point). ∆rH°298 can be expressed as ∆rH°298 = ∆rH°348 + d – g.
+                                        Then g = [Ср(SrCl2, s) + Ср(H2, g)]∆T = [54.42 + 28.83]×50 =
+                                        4.163 kJ/mol. ∆rH°298 = -648.9 + 4.171 – 4.163 = -648.89 kJ/mol
+Face-centered cubic lattice of          ≈ ∆rH°348 (1 point).
+          metal А
+
+                                                      - 14 -

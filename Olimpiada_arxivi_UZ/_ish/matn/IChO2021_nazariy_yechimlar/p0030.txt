@@ -1,0 +1,48 @@
+                                                                             Q4-4
+IChO
+
+
+
+                                                                                        English (Official)
+
+
+
+
+  Zn + 12 O2 → ZnO, Δ𝐺ZnO (300∘ C) = −2.90 × 102 kJ mol−1
+  H2 + 12 O2 → H2 O, Δ𝐺H2 O (300∘ C) = −2.20 × 102 kJ mol−1
+  Thus,
+  ZnO + H2 → Zn + H2 O, Δ𝐺 = Δ𝐺H2 O (300∘ C) − Δ𝐺ZnO (300∘ C) (1')
+  = 7.0 × 101 kJ mol−1
+            𝑝H O      Δ𝐺
+  ln𝐾 = ln 2 = −          (2')
+             𝑝H2      𝑅𝑇
+  From 𝑇 = 573.15 K,
+  𝑝H2 O = 4.14 × 10−7 bar = 4.1 × 10−7 bar
+
+  4 points in total:
+  1 point for the correct formulation of (1′).
+  2 point for the correct formulation of (2′).
+  1 point for the correct final answer.
+
+Metallic zinc is used as a negative electrode (anode) material for metal-air batteries. The electrode con-
+sists of Zn and ZnO. It uses the following redox reaction to generate electricity with the electromotive
+force (e.m.f.) at 25 ∘ C and pressure of 1 bar, 𝐸 ∘ .
+
+
+
+
+    B.2      A zinc–air battery was discharged at 20 mA for 24 hours. Calculate the change      3pt
+             in mass of the negative electrode (anode) of the battery.
+
+
+  The reaction Zn → ZnO occurs at the negative electrode and consumes 2 mol electrons per mol Zn
+  oxidized.
+  Thus, the weight change is:
+        0.02 × 24 × 60 × 60 × 16
+  𝑊 =                            (1')
+                   2𝐹
+  = 0.14 g
+
+  3 points in total;
+  2 points for the correct formulation (1').
+  1 point for the correct final answer.

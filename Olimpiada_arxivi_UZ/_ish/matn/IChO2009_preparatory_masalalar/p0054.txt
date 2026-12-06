@@ -1,0 +1,51 @@
+                                                                        Preparatory Problems
+
+
+                                                          k1
+                        [CH 4 ]' = k2 [Me][AcH] = k2         [AcH]3/2
+                                                          k6
+                        [C2 H 6 ]' = k6 [Me]2 = k1[AcH]
+                        [H 2 ]' = k5 [H][AcH] = k1[AcH]
+                                                                        k1
+                        [CO]' = k3[Ac]+k4 [HCO] = 2k1[AcH]+k2              [AcH]3/2
+                                                                        k6
+
+e)        Find this by analysing the rates of formation of the different products: the
+          formation of ethane and hydrogen is first order in ethanal with equal rates,
+          and the formation of methane is order 3/2. Both routes form CO. The first
+          order route forms CO at twice the rate of ethane and hydrogen, and the order
+          3/2 rate forms it at the same rate as methane.
+
+          To get the activation energies use the Arrhenius equation. Because the
+          activation energy is the exponent, when the effective rate constant is a
+          product of elementary rate constants, their activation energies must be added
+          (with related rules for division and powers).
+
+          (i) 2CH3CHO → C2H6 + H2 + 2CO                   order 1         Ea = 358 kJ mol–1
+          (ii) CH3CHO → CH4 + CO                          order 3/2       Ea = 187 kJ mol–1
+
+
+Problem 10           Enzyme kinetics
+           d [ES]
+a)   i)           = k1[E][S] − (k −1 + k 2 )[ES]
+              dt
+
+           d [ P]
+     ii)          = k 2 [ES]
+            dt
+
+                [S][ E]0
+b)   [ES] =
+                K M + [S]
+
+     d [ P] k 2 [ E] 0 [ S ]
+c)         =
+      dt     K M + [S ]
+
+     d [P] Vmax [ S ]
+d)        =
+      dt    K M + [S ]
+
+e)        The extinction coefficient of the product is calculated to be 9000 mol dm3cm-1
+
+                                                9

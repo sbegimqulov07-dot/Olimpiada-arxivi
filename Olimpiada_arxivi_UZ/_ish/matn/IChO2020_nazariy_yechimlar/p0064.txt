@@ -1,0 +1,51 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                 Problems & Solutions
+
+
+
+                                             𝐾2    ∆𝑟 𝐻° 1 1
+                                        𝑙𝑛      =−      ( − )
+                                             𝐾1     𝑅 𝑇2 𝑇1
+ Correct answers obtained by using this equation will be graded over 6 points with 2 points for 𝜟𝑺° ,
+ 2 points for 𝜟𝑯°, 2 points for 𝜟𝑮°(𝟐𝟗𝟖 𝑲)
+ However;
+ For ΔH°, if student gives incorrect answer due to miscalculation, 1 point will be deducted.
+ For ΔS°, if student gives incorrect answer due to miscalculation, 1 point will be deducted.
+ For ΔS°, if student gives incorrect answer due incorrect ΔH° obtained by using equation above, zero
+ point will be deducted. If there are miscalculations, 1 point will be deducted.
+ ********************************************************************************
+                       Students may calculate ΔS° after finding ΔH° by using;
+                                                     ∆𝑟 𝐻° ∆𝑟 𝑆°
+                                          𝑙𝑛𝐾 = −         +
+                                                      𝑅𝑇    𝑅
+ If student gives incorrect answer due to miscalculation, 1 point will be deducted.
+ If student gives incorrect answer due incorrect ΔH° obtained by in this part, zero point will be
+ deducted. If there are miscalculations, 1 point will be deducted.
+ ********************************************************************************
+ For ΔG°, if student gives incorrect answer due to miscalculation, 1 point will be deducted.
+ For ΔG°, if student gives incorrect answer due to incorrect ΔH° obtained in this part, zero point will
+ be deducted. If there are miscalculations, 1 point will be deducted.
+ For ΔG°, if student gives incorrect answer due to incorrect ΔS° obtained in this part, zero point will
+ be deducted. If there are miscalculations, 1 point will be deducted.
+ For ΔG°, if student gives incorrect answer due to incorrect ΔS° and ΔH° obtained in this part, zero
+ point will be deducted. If there are miscalculations, 1 point will be deducted.
+ If student uses any incorrect value for 𝛥𝐺° and/or Kp obtained from 6.9 and 6.10 or given in this
+ question, no points will be deducted. If there are miscalculations, the grading scheme above
+ will be applied
+
+ If any other unit than asked unit is used in the answer, 0.5 points will be deducted.
+
+6.12. Tick the correct answer on the table by determining whether combustion reactions are
+favored or not at given T below under standard pressure (1 bar).
+
+                                       Favored                             Unfavored
+          298 K                          ☒                                    ☐
+         8930 K                           ☒                                     ☐
+         9005 K                           ☐                                     ☒
+         9100 K                           ☐                                     ☒
+
+                               8 points. Each correct answer is 2 points.
+
+
+
+
+                                                                                                            62

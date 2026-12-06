@@ -1,0 +1,20 @@
+Half-life for a first order process:           t1/2 = ln 2 k
+                                                          1
+Half-life for a second order process:          t1/2 =
+                                                      k  A 0
+                                                 k     E 1 1
+Temperature dependence of the rate constant:   ln 2 = − a ( − )
+                                                 k1    R T2 T1
+Lambert–Beer equation:                         A = εlc
+
+Acidic effective coefficient                   αY(H) = 1 + [H+]β1H + [H+]2β2H + … + [H+]6β6H
+
+Coexisting ion effect coefficient              αY(N) = 1 + [N]KNY
+
+Concentration of metal ion at stoichiometric   pMsp = 1/2(lgKMY – lg cMsp )
+point
+
+
+
+
+   54th IChO – Preparatory Problems                                                      8

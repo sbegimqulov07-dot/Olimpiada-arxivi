@@ -1,0 +1,53 @@
+Physical constants and equations
+Avogadro Constant:                            NA = 6.022  1023 mol−1
+Universal gas constant:                       R = 8.314 J mol−1 K−1
+Standard pressure:                             p d = 1 bar = 105 Pa
+Standard atmospheric pressure:                Patm = 1 atm = 1.013 bar = 1.013  105 Pa
+Zero of the Celsius scale:                    273.15 K
+Faraday constant:                             F = 9.6485 ∙104 C mol−1
+Planck's constant:                            h = 6.626 × 10−34 J s
+Mass of electron:                             me = 9.109 × 10−31 kg
+Speed of light:                               c = 2.998 × 108 m s−1
+
+Energy of a photon:                           E = hc 
+Ideal gas equation:                           pV = nRT
+The first law of thermodynamics:              ΔU = q + w
+Enthalpy H:                                   H = U + PV
+Entropy S:                                    S = kB lnW
+The change of entropy:                        S = qrev T
+Gibbs free energy:                            G = H − TS
+                                              G d = – RT ln K d
+                                              G d = – zFEcell
+                                                           d
+
+
+                                              G = G d + RT ln Q
+Reaction quotient:                                 [C]c [D]c
+                                              Q=
+For a reaction a A + b B ⇌ c C + d D               [A]a [B]b
+Variation of the enthalpy with temperature:   Δ r H d (T2 )=Δ r H d (T1 )+Δ r C pd (T2 − T1 )
+Variation of the entropy with temperature:    Δ r S d (T2 )=Δ r S d (T1 )+Δ r C pd ln (T2 T1 )
+                                                       RT cred
+Nernst equation:                              E = Ed −      ln
+                                                        zF cox
+                                                 p2 Δ vap H
+                                                            d
+                                                                1 1
+Clausius-Clapeyron equation:                  ln    =          ( − )
+                                                 p1     R       T2 T1
+                                                 p 2 M
+Kelvin equation:                              ln    =
+                                                 p0  RTr
+Temperature coefficient of standard cell          d
+                                              dEcell   Δ Sd
+                                                     = r
+potential:                                      dT       zF
+Langmuir isotherm equation:                   θ = aP/(1 +aP)
+Arrhenius equation:                           ln k = ln A − Ea RT
+Integrated rate law:
+    Zero order:                                A =  A0 − kt
+    First order:                              ln  A  = ln  A 0 − kt
+                                                1     1
+    Second order:                                  =       + kt
+                                               A   A 0
+   54th IChO – Preparatory Problems                                                              7

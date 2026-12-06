@@ -1,0 +1,83 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 12. Uranyl extraction
+12.1 First, [HA]org is calculated:
+      𝑐HA,org,0 = 2[(HA)2 ]org + [HA]org + [HA]aq + [A− ]aq
+
+      The concentration of UO2A2 is omitted as recommended in the introductory text.
+      From the definition of Kp,HA, KD,HA and Ka,HA, [HA]org can be obtained by solving the quadratic
+      equation
+                                           1          𝐾a,HA
+      2𝐾p × [HA]2org + [HA]org × (1 +         +                  ) − 𝑐HA,org,0 = 0
+                                        𝐾D,HA 𝐾D,HA × [H + ]aq
+      i.e.
+                                                                                            2
+                                1              𝐾a,HA                   1       𝐾a,HA
+                    − (1 +             +                   ) + √(1 +      +                ) + 8𝐾p × 𝑐HA,org,0
+                               𝐾D,HA       𝐾D,HA × [H+ ]aq           𝐾D,HA 𝐾D,HA × [H+ ]aq
+       [HA]org =
+                                                     4𝐾p
+      Considering that the proton concentration corresponds to the analytic concentration of
+      HNO3, [H+]aq = 𝑐HNO3 = 2.00 × 10−2 mol dm−3, we get [HA]org = 3.41 × 10−3 mol dm−3. Next,
+      the uranyl ion distribution ratio, 𝐷c,UO2+
+                                              2
+                                                 is expressed as:
+                  𝑐UO2+
+                     2 ,org
+                                                    [UO2 A2 ]org
+      𝐷c,UO2+ =                 =
+           2        𝑐UO2+
+                       2 ,aq
+                                    [UO2 ]aq + [UO2 A2 ]aq + ∑4𝑖=1[UO2 (OH)2−𝑖
+                                       2+
+                                                                           𝑖 ]aq
+
+      Using 2,UO A , 𝐾D,UO2 A2 , 𝐾a,HA and i for [UO2(OH)i]2–i complexes, 𝐷c,UO2+
+                                                                                 2
+                                                                                    can be expressed as
+                    2 2
+
+                                                    𝐾D,UO2 A2
+      𝐷c,UO2+ =                  2
+           2                   𝐾D,HA       [H + ]2aq
+                  1+                     ×           × (1 + ∑4𝑖=1 𝛽𝑖 × [OH − ]𝑖aq )
+                          2,UO A × 𝐾a,HA [HA]2org
+                                2 2
+                                     2
+
+
+      The concentration of hydroxyl ions is obtained from the concentration of protons,
+                      𝐾w
+      [OH − ]aq =
+                    [H + ]aq
+      For [H+]aq = 𝑐HNO3 = 2.00 × 10−2 mol dm−3, we get
+                     1014
+      [OH − ]aq =          = 5 × 10−13          mol dm−3
+                    2×10−2
+
+      Casting this value, [HA]org = 3.41 × 10−3 mol dm−3 and all the necessary constants into the
+      expression for the distribution ratio, we obtain
+      𝐷c,UO2+
+           2
+              = 5.61
+
+      Then, the yield R defined as
+               𝑛,org                𝐷c,UO2+
+                                         2
+      𝑅=                =
+           𝑛,org + 𝑛,aq                 𝑉aq
+                               𝐷c,UO2+
+                                    2
+                                       +𝑉
+                                              org
+
+      can be calculated, providing the final result of
+             5.61
+      𝑅=            = 84.9%
+           5.61 + 1
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                            www.50icho.eu             22

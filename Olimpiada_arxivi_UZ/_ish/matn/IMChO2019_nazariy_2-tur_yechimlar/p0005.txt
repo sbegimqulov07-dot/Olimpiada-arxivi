@@ -1,0 +1,45 @@
+53rd International Mendeleev Olympiad, 2019                                                  Saint Petersburg
+2nd theoretical tour                                                                                Solutions
+
+
+               SECTION II. LIFE SCIENCES AND POLYMERS
+Problem 1 (author Garifullin B.N.)
+1.    Singlets with chemical shifts of 9.24 and 9.74 ppm can only correspond to the hydrogen
+atoms of the amide groups of the peptide bonds. However, a dublet should typically be observed,
+since hydrogen atom is found at α-carbon atom of nearly all amino acids (note that all atoms of the
+peptide chain are involved in the multiplet splitting according to the given conditions). This is not
+true for the A and В residues, leading to the hereunder peptide chain fragment (R1, R2 ≠H) (1 point
+for the fragment, 0.5 point for the signal, 1.5 point in total):
+                                                      H     O
+                                          chain1      N             chain2
+                                                           N
+                                                   O R1 R2 H
+2.    The C to H molar ratio in C is:
+                                                   C(C)    C(H)
+                           n(C):n(H) = Ar(C) : Ar(H) = 1:1.75 = 4:7
+      The sum of atoms 1 N + 2O typical of amino acids (C is found in a cyclic heptapeptide)
+accounts for the rest 45.51 % of the mass fraction. Close inspection of the 1H-NMR spectrum of the
+amino acid A (three H atoms with the chemical shift of 1.83 ppm and one H atom with the chemical
+shift of 6.26 ppm) isomeric to С suggests that the elementary formula coincides with the true one.
+Thus, the molecular formula of C is С4H7NO2 (1.5 points, including 0.5 point for calculation of the
+C to H ratio, and 0.75 point for calculation of the group of atoms 1 N + 2O).
+3.    α-Amino acids A and B also have the molecular formula of С4H7NO2. Representing the
+amino acids as it was done in i. 1, one concludes that substituents R1 and R2 contain 2 С + 4 H in
+total. With due account of the 1H-NMR spectroscopy data, only the hereunder structures are valid
+for A and B:
+
+
+                                   H2 N       COOH                H2 N   COOH
+      You have been provided with the spectra of A and B residues incorporated into cyclic
+peptides. Differing in the amino acid composition and geometry, the latter can alter the theoretical
+values of chemical shifts calculated for individual A and B. Thus, it is impossible to unambiguously
+attribute E- and Z-isomers to A and B (1.5 points for each structure, 3 points in total, 1 point penalty
+for unambiguously attributed structure of A and/or B).
+4.    The following ratios of integral intensities of signals in the 1H-NMR spectrum are possible for
+C: 3:3:1 (variant 1) or 3:1:1:1:1 (variant 2). Information about the properties of C allows making
+the final choice in favor of variant 2 (note that H atoms at the methylene group are not equal) (2 points):
+
+                                                                    C
+                                                HN        COOH
+
+                                                          -5-

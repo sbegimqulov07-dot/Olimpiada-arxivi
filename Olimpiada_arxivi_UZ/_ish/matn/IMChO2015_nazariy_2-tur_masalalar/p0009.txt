@@ -1,0 +1,44 @@
+                        The splitting of d-orbitals in the octahedral field
+                                                                                        eg
+                 E
+                                                                              3
+                                                                              -D
+                                                                              5 0
+                                                                                      D0
+                                                                               2
+                                                                               -D
+                                                                               5 0
+                                                                                           t2g
+                                                      Metal ion
+                                                  in spherical field
+                                                                              Metal ion
+                     Metal ion in vacuum                                 in octahedral field
+4.   a)    Write down the configuration of d-electrons of Cu2+ ion. b) Write down the
+configuration (in terms of t and e) of d-electrons Cu2+ ion in [Cu(D2O)6]2+. c) Calculate the
+ligand field stabilization energy in cm–1. d) Calculate the wavelength absorbed by the
+complex and specify the color of copper sulfate in heavy water D2O. e) Is this complex
+paramagnetic or diamagnetic?
+     If the presence of oxygen isotopes is ignored, there are three isotopic species of water:
+H2O, HDO and D2O. In the mixture, the high rate isotope exchange takes place according to
+the reaction H2O + D2O = 2HDO with the equilibrium constant Kx = 4.
+5.   Calculate the molar fraction of each species in natural water. Natural abundance
+(mol %) of isotopes H and D is equal to 99.985 and 0.015, respectively.
+     Many believe that prolonged boiling of drinking water is dangerous to health since the
+concentrations of heavy forms (HDO, D2O) significantly increase due to higher volatility of
+ordinary water (H2O).
+6.   Verify the validity of this statement by calculating for how many times the initial
+volume of water Vi exceeds the final volume Vf, remaining after evaporation, so that the
+concentration of HDO would increase by 15%. The liquid - vapor partition coefficient α at
+given temperature does not depend on the isotopic ratio D : H, and at the boiling point
+a = 1.013. At the beginning of evaporation the mole fraction HDO was 3∙10–4.
+     Notes: 1) Coefficient α shows, for how many times the evaporation rate of pure
+ordinary water H2O exceeds the rate for pure water HDO. 2) Neglect the presence D2O in
+water. 3) Assume that H2O – HDO solution is perfect and that the molar volumes of these
+substances are equal. Physical constants: gas constant R = 8.314 J/mol∙K, Plank constant
+h = 6.63∙10–34 J∙s, Avogadro's number NA = 6.02∙1023 mol–1, speed of light in vacuum
+c = 3∙108 m/s.
+
+
+
+
+                                                   -9-

@@ -1,0 +1,54 @@
+Name:                                                            Code: XXX-
+In similar experiments, chlorine, bromate ion, hydrogen peroxide and chromate ion have
+all been used as oxidizing agents at 75 °C. The rate equations for these processes are
+analogous to the one observed with bromine, the units of all rate constants are the same,
+the values are 2.53·105 (Cl2), 2.60·105 (BrO3), 2.56·105 (H2O2), and 2.54·105 (Cr2O72).
+Experiments were also carried out in acidic sodium dithionate solution without any
+oxidizing agent. When following the processes by UV spectrophotometry, the slow
+appearance of a new absorption band around 275 nm was observed. Although hydrogen
+sulphate ion is a detectable product of the reaction, it does not absorb any light above 200
+nm.
+
+f)   Give the formula of the major species causing the new absorption band and write the
+     balanced equation of the chemical reaction occurring in the absence of oxidants.
+
+             SO2 (or H2SO3)     3pts (2 pt for HSO3 or SO32)
+Species:
+             S2O62 + H+  HSO4 + SO2 2pts (if sulfur(IV) product is different but
+Reaction:
+             consistent with the previous answer also 2 pts)
+
+An experiment was carried out to follow the absorbance at 275 nm with initial
+concentrations: [Na2S2O6] = 0.0022 mol/dm3, [HClO4] = 0.70 mol/dm3, and the temperature
+was 75 °C. A pseudo first-order kinetic curve was found with a half-life of 10 hours and 45
+minutes.
+
+g)   Calculate the rate constant of the reaction.
+
+                    t½ = 10 h 45 min = 3.87·104 s
+                    kobs = ln2 / t½ = 1.79·105 s1          2 pts
+                    k = kobs/[H+] = 2.56·105 dm3mol1s1    2 pts (other consistent
+                    units also acceptable)
+
+k:
+Suggest a balanced chemical equation for the rate determining step of the reactions that
+used an oxidizing agent.
+
+Rate determining step:
+                            S2O62 + H+  HSO4 + SO2 4 pts
+
+
+
+
+When periodate ion (which is present as H4IO6 in aqueous solution) was used as an
+oxidant for dithionate ion, the two kinetic curves depicted in the graph were detected at
+75 °C in the same experiment at two different wavelengths. The initial concentrations were
+[H4IO6] = 5.3·104 mol/dm3, [Na2S2O6] = 0.0519 mol/dm3, [HClO4] = 0.728 mol/dm3 At
+465 nm, only I2 absorbs and its molar absorption coefficient is 715 dm3mol1cm1. At 350
+nm, only I3 absorbs and its molar absorption coefficient is 11000 dm3mol1cm1. The
+optical path length was 0.874 cm.
+
+
+
+
+40th IChO Theoretical Problems, Official English version                                23

@@ -1,0 +1,43 @@
+35% to 40% of the dihydrogen thus obtained is used in ammonia synthesis. However, one sulfur atom
+per 1000 nickel atoms is sufficient to poison the nickel-based catalyst. Since acidic gases (H2S and CO2)
+contained in natural gas can also damage the pipelines, natural gas must be deacidified and desulfurized.
+
+Steam reforming from natural gas
+1. Give the chemical reaction of steam reforming for an alkane CnH2n+2.
+2. Calculate the equilibrium constant K° of reaction (1) at 900 °C.
+
+Removal of acidic gases
+
+A common method to remove acidic gases from natural gas is to use an amine solution. Some
+amine solutions can solubilize all the acidic gases, whereas others are selective due to kinetic
+differences between H2S and CO2. This process is modeled below, replacing the hydrocarbons
+by N2. The following experiments aim to study deacidification with two different amines:
+monoethanolamine (MEA) and methyl-diethanolamine (MDEA), using the apparatus depicted
+below.
+
+
+
+
+Flask F1 initially contains 100 mL of a 0.5 mol L‒1 amine solution (n0 = 50 mmol: large
+excess).
+Flask F2 initially contains 100 mL of a 0.5 mol L‒1 NaOH solution (large excess too).
+
+Step. 1: a gas sample (gas 1) is driven by N2 into a flask containing an amine solution; the
+outgoing gas (gas 2) bubbles in a second flask containing a NaOH solution; the final gas (gas
+3) no longer contains acidic gas.
+Step. 2: the liquid contents of each flask are titrated by an HCl solution (cHCl = 1.0 mol L‒1).
+Both pH and conductivity are recorded along the titration, so that two curves are obtained for
+each experiment (see below).
+
+The sample of gas 1 contains n1 mmol of CO2, n2 mmol of H2S and n3 mmol of CH3SH. The
+first experiment is carried out with the primary amine MEA; the second one with the tertiary
+amine MDEA.
+3. Write down the thermodynamic quantitative (K° >> 1) reactions between the different
+   gases and (i) the amine solution and (ii) the NaOH solution.
+
+We first study the experiment with MEA. There is no kinetic blockage with this amine.
+
+
+
+
+51st IChO – Preparatory problems                                                                      23

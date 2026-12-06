@@ -1,0 +1,46 @@
+CF3CF=CH2
+COP = ∆Hvap / (CV(gas)(T2 – T1)) = 1.59                                                         1p
+
+
+COP = 1.59
+
+
+                              Yes                                         No                  0.5p
+
+
+
+Unlike household appliances, industrial refrigeration systems are often still using ammonia. It does
+not contribute to the greenhouse effect nor does it destroy the ozone layer. Industrial units can have
+a huge size and a large cost. Prior to their construction, they should be carefully modeled taking into
+account many different factors. In real systems, some part of the refrigerant at the start of the heat
+exchange with the environment is in the vapor phase (point 0 in the diagram below), and at the end
+(point 1) it is always overheated above the boiling point.
+
+                             p
+
+                                             3 (T3)              2 (T2)
+                              p2
+                                    liquid      liquid +   gas
+                                                   gas
+                              p1
+                                             0 (T0)        1 (T1)
+
+                                                                           U
+                       Diagram 2. Dashed line indicates the phase boundaries
+Consider a cycle with 1 mole of ammonia. Its thermodynamic properties are the following: enthalpy
+of vaporization ∆Hvap = 23.35 kJ·mol–1 at Tvap = 239.8 К (boiling temperature at 1 bar pressure).
+Heat capacity of the liquid phase CV(liq) = 77 J·K–1·mol–1, of the gas phase CV(gas) = 26.7 J·K–1·mol–1.
+Assume that the heat capacities are temperature-independent and the vapor behaves like an ideal
+gas. The temperature dependence of the saturated vapor pressure of ammonia can be described by
+the empirical equation:
+
+                               log (p/bar) = 4.87 – 1114 / (T/K – 10.4).
+
+
+During the first step of the cycle (line 0-1 in diagram 2), the equilibrium mixture of liquid
+refrigerant and its vapor receives heat from the environment at constant pressure p1 = 3.0 bar. The
+refrigerant completely evaporates and overheats up to the temperature T1 = 275 K. In the beginning
+of the process (point 0), the molar fraction of gaseous ammonia is x = 0.13.
+
+
+                                                      8

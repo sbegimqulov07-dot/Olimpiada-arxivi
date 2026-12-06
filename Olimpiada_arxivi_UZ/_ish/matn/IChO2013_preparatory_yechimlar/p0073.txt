@@ -1,0 +1,66 @@
+                                                                                                                73
+Polystyrene/methyl ethyl ketone, the solvent flow time t0 = 26.0 s
+Concentration           Flow time
+                                       rel 
+                                               t
+                                                       sp 
+                                                             t  t0                                  sp
+of the polymer c, g/L t, s                                                                              , L/g
+                                              t0               t0                                    c
+          10               36.0             1.38            0.38                                     0.0385
+           5               30.8             1.18            0.18                                     0.0369
+          3.3              28.8             1.11            0.11                                     0.0326
+           2               27.7             1.07            0.07                                     0.0327
+
+2,3,4. The intrinsic viscosity [η] can be found by either graphical extrapolation to 0
+concentration (as the Y-intercept), or by linear fitting (as an absolute term) of the reduced
+viscosity data.
+
+                                                       Polystyrene solutions
+
+                                     0,25
+
+
+
+                                      0,2
+                                                      Toluene
+                                                y = 0,0113x + 0,084
+                                     0,15
+                            L/gl/g
+                    sp/c,Vsp/c,
+
+
+
+
+                                      0,1
+
+                                                                         Methylethylketone
+                                                                        y = 0,0008x + 0,0313
+                                     0,05
+
+
+
+                                       0
+                                            0     2          4          6          8           10     12
+                                                                      c,c, g/l
+                                                                           g/L
+
+
+Analysis of the data given in i. 1) leads to [η] equal to 0.0840 and 0.0313 L/g for the toluene and
+methyl ethyl ketone solutions, respectively. (Three significant digits are left in both cases based
+on the typical amplitude of the measured flow times).
+
+5.       The viscosity-average molecular weights as calculated from the Mark-Kuhn-Houwink
+equation are of 226000 and 125000 g/mol for the toluene and methyl ethyl ketone solutions,
+respectively.
+
+6.       The polydispersity index equals 226000/125000 = 1.81.
+
+
+
+
+Problem 35. Cooperative interactions in polymer solutions
+
+
+1.       Experimental flow times and the calculated specific viscosities are given in the hereunder
+table.

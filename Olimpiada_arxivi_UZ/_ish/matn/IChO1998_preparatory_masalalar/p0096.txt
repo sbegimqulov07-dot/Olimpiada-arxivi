@@ -1,0 +1,46 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+                         2              3.712 × 10-14              8.26 × 10-16
+                         6              2.249 × 10-6               5.01 × 10-8
+                        10                 0.3548                  7.90 × 10-3
+
+      The anion concentrations are determined using CT(EDTA) = 0.02226 mol L-1
+      (Mr(C10H16N2O8) = 292.25 g mol-1).
+
+b).   We need to determine the ratio [MY2–] / [M2+], which (by the definition of the
+      complex formation constant) has the value KY [Y4–]. We can determine [Y4–]
+      from x determined in a). This yields values:
+
+        pH            [Y4–]         [HgY2–] / [Hg2+]      [FeY2–] / [Fe2+]    [CaY2–] / [Ca2+]
+         2        1.856 × 10-16        1.17 × 106               0.039              9.28 × 10-6
+         6        1.1245 × 10-8        7.08 × 1013           2.36 × 106               562
+        10        1.774 × 10-3         1.12 × 1019           3.73 × 1011           8.87 × 107
+
+      It can be seen that, at pH = 2, only Hg2+ forms a complex in essentially
+      quantitative yield; at pH = 6, both Hg2+ and Fe2+ do so, while at pH = 10, all three
+      metal ions form complexes with high efficiency.
+c).   Since HCl is a strong acid, the equilibrium between Hg2+ and Cl– should be pH-
+      independent: we can calculate that [HgCl42–] / [Hg2+] will have a value of 2.488 ×
+      1014 for [Cl–] = 0.5 mol L-1. Using the [HgY2–] / [Hg2+] values obtained in b), we
+      find
+
+             pH     [HgY2–] / [Hg2+]     %(Hg2+)       %(HgY2–)      %(HgCl42–)
+              2       1.17 × 106         4 × 10-13      5 × 10-7        > 99.9
+              6       7.08 × 1013        3 × 10-13        22.2           78.8
+             10       1.12 × 1019        9 × 10-18       > 99.9       2.2 × 10-3
+
+d).   The results from b) indicate that, at pH = 2, the EDTA complexation of Ca2+ is
+      negligible: we can presume that at pH = 2.6 this will still be the case, and so the
+      EDTA is reacting only with Hg2+ at such a low pH. At pH = 10, the complexation
+      of both Hg2+ and Ca2+ is essentially quantitative, and so at pH = 9.5 the titration
+      tells us the total quantity of Hg2+ and Ca2+. We must assume that EDTA does not
+      significantly react with Na+.
+      At a pH of 2.6, moles Y4– = 5.391 × 10-4 moles.
+      This is equal to moles (Hg2+) in 25 mL; so moles (Hg2+) in 500 mL = 1.078 × 10-4
+      moles. Since the atomic mass of Hg is 200.59 g mol-1, this indicates a mass of
+      mercury, within the sample, of 2.163 g.
+      At a pH of 9.5, moles Y4– = 7.006 × 10-4 moles.
+
+
+
+82                                                         Melbourne, Australia, July 1998

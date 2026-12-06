@@ -1,0 +1,58 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                               Problems & Solutions
+
+
+
+9.8. Calculate the minimum pH value for starting the precipitation of Ni2+ ions in the solution
+obtained in step 5 by passing H2S gas into the solution until saturation. If you cannot solve
+question 9.7, use 20 mg/L Ni2+ sample for this question. Note: You must show all works.
+
+
+ Calculation:
+
+                                                                             0.01233 𝑔 𝑁𝑖2+
+              0.0021 𝑚𝑚𝑜𝑙 𝑁𝑖 2+                                                58.7 𝑔/𝑚𝑜𝑙
+ [𝑁𝑖 2+ ] =                       = 2.1 × 10−4 𝑀 or [𝑁𝑖 2+ ] =                                  = 2.1 × 10−4 𝑀
+               10 𝑚𝐿 𝑠𝑎𝑚𝑝𝑙𝑒                                                   1 𝐿 𝑠𝑎𝑚𝑝𝑙𝑒
+ (6 points)
+
+ 𝑁𝑖𝑆 ⇄ 𝑁𝑖 2+ (𝑎𝑞) + 𝑆 2− (𝑎𝑞)
+ 4.0 × 10−20 = 2.1 × 10−4 × [𝑆 2− ]
+ [𝑆 2− ] = 1.905 × 10−16 𝑀 (6 points)
+
+                                                                    [𝐻𝑆 − ][𝐻3 𝑂+ ]
+ 𝐻2 𝑆 + 𝐻2 𝑂 ⇄ 𝐻𝑆 − + 𝐻3 𝑂+ 𝐾𝑎1 = 9.6 × 10−8 =                                             (1 point)
+                                                                           [𝐻2 𝑆]
+
+
+                                                                        [𝑆 2− ][𝐻3 𝑂 + ]
+ 𝐻𝑆 − + 𝐻2 𝑂 ⇄ 𝑆 2− + 𝐻3 𝑂+ 𝐾𝑎2 = 1.3 × 10−14 =                                            (1 point)
+                                                                            [𝐻𝑆 − ]
+
+
+ 0.1=[𝐻2 𝑆] + [𝐻𝑆 − ] + [𝑆 2− ] (1 points)
+
+ [𝐻2 𝑆] ≫ [𝐻𝑆 − ] + [𝑆 −2 ] and [𝐻2 𝑆] = 0.1 𝑀 (1 points)
+
+                                       [𝑆 2− ][𝐻3 𝑂 + ]2
+ 𝐾𝑎1 × 𝐾𝑎2 = 1.25 × 10−21 =                                (7 points)
+                                             [𝐻2 𝑆]
+
+
+                     1.905×10−16 [𝐻3 𝑂+ ]2
+ 1.25 × 10−21 =                              (4 points)
+                              0.1
+
+
+ [𝐻3 𝑂+ ] = 8.1 × 10−4 𝑀
+ 𝑝𝐻 = 3.09 (3 points)
+
+ If Ni2+ concentration is taken 20 mg/L, the result is pH = 2.99
+
+ –3 points for each calculation error.
+ –3 points for each wrong unit.
+ –3 points for each wrong conversion factor.
+
+
+
+
+                                                                                                                          90

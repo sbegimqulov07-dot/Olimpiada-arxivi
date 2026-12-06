@@ -1,0 +1,52 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+b) In the case of a single central carbon-carbon triple bond, the equation transforms as follows:
+
+                                  𝟒𝒙 + 𝟐𝒙 + 𝟐 − 𝟒 + 𝟐𝒛 = 𝟐𝟒𝟔
+
+and after rearrangement: 𝟑𝒙 + 𝒛 = 𝟏𝟐𝟒
+
+For example, for z = 4, the value of x is even, and the formula is C40H78O4.
+
+At the crossroads of chemistry and math: In fact, the formulations in the problem are a veiled
+application of graph theory in chemistry. An alternative solution to the first two questions is as
+follows.
+
+The molecule A is a connected graph 𝑮 = (𝑽, 𝑬), where vertices are atoms and edges are
+covalent bonds. The graph has x vertices 𝒗𝒄 , such that 𝐝𝐞𝐠(𝒗𝒄 ) = 𝟒, y vertices 𝒗𝒉 𝐝𝐞𝐠(𝒗𝒉 ) = 𝟏,
+and z vertices 𝒗𝒐 𝐝𝐞𝐠(𝒗𝒐 ) = 𝟐. E (the number of edges) is equal to 123 by assumption.
+
+1a) An edge can be removed from graph G such that two identical connected graphs 𝑮 =
+(𝑽, 𝑬), remain. For G’, 𝒗′𝒄 , 𝒗′𝒉 , 𝒗′𝒐 are called vertices that were inherited from 𝒗𝒄 , 𝒗𝒉 , 𝒗𝒐 of
+graph G. x', y', z' are the numbers of vertices of the form 𝒗′𝒄 , 𝒗′𝒉 , 𝒗′𝒐 , respectively.
+
+                2𝑥 ′ = 𝑥; 2𝑦 ′ = 𝑦; 2𝑧 ′ = 𝑧 (by construction) => 𝑥, 𝑦, 𝑧 − 𝑒𝑣𝑒𝑛
+
+1b) By the well-known handshaking lemma:
+
+                           ∑ deg(𝑣) = 2 ∙ 𝐸 => 4𝑥 + 2𝑧 + 𝑦 = 246.
+
+Suppose the contrary. Let x > 60. Then, considering the parity, x >= 62.
+
+                              4𝑥 + 2𝑧 + 𝑦 ≥ 248 + 2𝑧 + 𝑦 ≥ 246
+
+We arrive at a contradiction, since z and y are non-negative.
+
+2a) We define the graph G'' = (V'', E'') similarly to the graph G', but obtained by deleting two
+edges. Then:
+
+                                 2 ∗ 𝐸 ′′ = 𝐸 + 2 => 𝐸 ′′ = 60.5
+
+E'' is a natural number. We arrive at a contradiction. Accordingly, this is impossible.
+
+3. The odd molecular mass of a compound composed of carbon, oxygen, and hydrogen can be
+explained only in one way: the calculations used precise atomic masses of the elements, which
+have a small deviation from the whole number (0.01 for carbon and 0.008 for hydrogen). With a
+total number of these atoms close to 100, a surplus of one unit is added to the molecular mass of
+A, which is cleared of tenths and hundredths when rounding. Taking this into account, we can
+write a system of equations:
+
+
+
+                                                97

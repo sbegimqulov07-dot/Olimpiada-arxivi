@@ -1,0 +1,40 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Problem 9: Electronic structure of condensed
+                                 matter
+The electronic structure of condensed matter is usually
+different from that of an isolated atom. For example, the
+energy levels of a one-dimensional (1D) chain of Na atoms
+are illustrated in Figure 1. Here, the energy-level changes of
+the 3s-derived states of Na are shown. The energy-level
+spacing decreases as the number of Na atoms (N)
+increases. At an extremely large N, the energy-level
+spacing becomes negligibly smaller than the thermal
+energy, and the set of 3s-derived levels can be considered
+as a “band” of energy levels (last image in Figure 1). Na 3s
+electrons occupying the band of energy levels delocalize
+over the chain leading to a metallic character. Therefore,
+the 3s electrons can be assumed to be free particles
+confined in a 1D box.
+
+
+d) The eigenenergy of the free particles confined in a 1D
+   box is described as                                                   Fig. 1
+                n2h2
+         En =          ( n = 1, 2, 3, ···)
+                8mL2
+    where n is the quantum number, h is the Planck constant, m is the weight of the
+    electron, and L is the length of the 1D Na chain. Assuming that the chain length L =
+    a0(N-1), where N is the number of Na atoms and a0 is the nearest-neighbor interatomic
+    distance, calculate the energy of the highest occupied level.
+e) We assume that 1.00 mg of Na forms a 1D chain with a0 = 0.360 nm. Calculate the
+   energy width from the lowest occupied level to the highest occupied level.
+f) If the thermal energy at room temperature is assumed to be 25 meV, how many Na
+   atoms are required when the energy gap between the highest occupied level and the
+   lowest unoccupied level is smaller than the thermal energy (25 meV)? Calculate the
+   least number of Na atoms required assuming that the number is even.
+
+
+
+Preparatory Problems                                                                  17

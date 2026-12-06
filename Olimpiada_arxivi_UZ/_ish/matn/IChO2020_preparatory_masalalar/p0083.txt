@@ -1,0 +1,34 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: THEORETICAL
+
+
+Moreover, in this future, the Earth will have a very unstable climate. The surface temperature
+could increase or decrease all of a sudden. Suppose that you travelled through time to the era in
+which the Earth’s climate is extremely unstable. Your task in this era is to observe the
+thermodynamics of phase transitions of water, the most precious substance where all life has
+originated. Suppose that the temperature suddenly decreased to −20 °C.
+
+One mole of water becomes supercooled liquid water at −20 °C and 1 bar pressure and then
+turns into ice at the same temperature (note that the temperature of the surroundings is constant
+at −20 °C).
+
+By using the following data for water:
+
+The heat of fusion (ΔmH°) of ice at 0 °C and 1 bar is 6020 J mol−1
+
+𝐶𝑝,𝑚 (𝐻2 𝑂(𝑠)) = 37.7𝐽 𝑚𝑜𝑙 −1 𝐾 −1
+𝐶𝑝,𝑚 (𝐻2 𝑂(𝑙)) = 75.3 𝐽 𝑚𝑜𝑙 −1 𝐾 −1
+
+During the conversion of supercooled liquid water to ice at −20 °C:
+
+
+20.7. Calculate the total entropy change in the system.
+20.8. Calculate the total entropy change in the surroundings.
+20.9. Calculate the total entropy change in the universe.
+            𝑇                   𝑞
+∆S = 𝐶𝑝 𝑙𝑛 𝑇 𝑓𝑖𝑛𝑎𝑙 and ∆S = − 𝑡𝑟𝑎𝑛𝑠𝑖𝑡𝑖𝑜𝑛
+             𝑖𝑛𝑖𝑡𝑖𝑎𝑙             𝑇
+
+
+
+
+                                                                                              81

@@ -1,0 +1,49 @@
+☒ Oxidation creates sites in the modified polymer that are more susceptible to forming radicals.
+
+(this is likely, since radicals are formed faster after the first oxidation period and more radicals are formed
+at this fast rate after additional oxidation periods)
+
+☒ Some of the formed radical sites are stable in the presence of 2% oxygen.
+
+(there is clearly a non-zero spin count during the oxidation periods)
+
+
+
+8.8
+
+The irradiated volume is V = 0.26·10-6 m · 1.5·10-4 m2 = 3.9·10-11 m3. The polymer mass is thus m = 950 kg
+· m-3 · 3.9·10-11 m3 = 3.705·10-8 kg. The molar mass of the PDMS repeat unit is M = (28.09 g/mol + 16.00
+g/mol + 2·12.01 g/mol + 6·1.0079 g/mol) = 74.16·10 -3 kg/mol. The number of irradiated repeat units is
+thus N = NA · 3.705·10-8 kg / 74.16·10-3 kg/mol = 6.0221·1023 mol-1 · 5.00·10-7 mol = 3.01·1017. The number
+of ·CH2Si radicals is 2·1015·(8/9) = 1.78·1015. Hence, the percentage of PDMS repeat units that had been
+that had been transformed into ·CH2Si radicals is 100 % · 1.78·1015 / 3.01·1017 = 0.6 %.
+
+
+
+8.9
+
+With n(t) = n (1 - e-k t) we have n = n(t)/ (1 - e-k t). We insert n(t) = 2·1015 and k t = 0.48 and obtain n =
+5.25·1015.
+
+
+
+8.10
+
+From nA(1 h) = nA, [1 – exp(-48)] = nB(1 h) = nB, [1 – exp(-4)] we obtain nB, = 1.019·nA,. After 15 min, we
+have nA(0.25 h) = nA, [1 – exp(-12)]  nA, and nB(0.25 h) = 1.019·nA, [1 – exp(-1)] = 0.644· nA,. Hence, the
+ratio is RAB = 1/0.644 = 1.55.
+
+
+
+8.11
+
+The ratio C:Si:H:O is 0.406/12.01:0.356/28.09:0.102/1.0079:0.136/16.00 = 3.98:1.49:11.9:1. We can thus
+expect an elemental formula (C8Si3H24O2)n. All protons are aliphatic and, given the chemical shifts,
+probably methyl protons. The number of protons per heavy atoms excludes multiple bonds or a ring. We
+have 18n protons of one type and 6n protons of the other type. The 18n equivalent protons must be
+attached to carbon atoms (6n equivalent methyl groups). With n > 1, it is impossible to realize that many
+equivalent methyl groups. Since there are no splittings in the 1H NMR spectrum, the heavy atoms to which
+the hydrogen atoms are bound, must be separated by more than one bond. The 6 equivalent methyl
+groups can be bound only to two silicon atoms. The remaining 6 equivalent protons then must belong to
+two more methyl groups. Thus, only the following structure is consistent with the spectra and elemental
+composition:

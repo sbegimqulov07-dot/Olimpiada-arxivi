@@ -1,0 +1,53 @@
+            42nd International Chemistry Olympiad
+                                                               NAME:
+                   Tokyo, July 19-28, 2010
+                                                               STUDENT CODE:
+
+
+
+Task 3                                                                        16% of the total
+Polymers in Analysis
+3.1a        3.1b           3.1c     3.1d       3.1e    3.1f   3.2    Total
+ 4            10              1       10           1    4     20      50
+
+
+
+
+3.1
+1a) Report the PVSK solution volume (in mL) consumed in the standardization of PDAC.
+
+ PVSK solution volume consumed in                                          MV(z) = 20.06 mL
+ the standardization of PDAC:
+
+                                                       z mL
+
+A full score of 4 points will be awarded if the answer is MV(z) ± 0.15 mL. (MV: Master Value)
+A score of zero will be given if the answer is less than (MV(z) – 0.5) mL or greater than
+(MV(z) + 0.5) mL. A linear point scale will be applied for answers in between.
+Two points will be subtracted if the value is not reported down to the 2nd decimal place (in
+mL).
+
+                           mark
+
+
+
+
+‐0.5 ‐0.4 ‐0.3 ‐0.2 ‐0.1   0 0.1 0.2 0.3 0.4 0.5
+                           ΔV
+
+
+1b) Report the PVSK solution volume (in mL) consumed in the titration of the
+polysaccharide under basic conditions.
+
+ PVSK solution volume                              consumed         Sample A: MV(x) = 13.14 mL
+ under basic conditions:
+                                                                    Sample B: MV(x) = 12.07 mL
+                                                       x mL         Sample C: MV(x) = 10.91 mL
+
+A full score of 10 points will be awarded if the answer is MV(x) ± 0.25 mL.
+A score of zero will be given if the answer is less than (MV(x) – 0.6) mL or greater than
+(MV(x) + 0.6) mL. A linear point scale will be applied for answers in between.
+Two points will be subtracted if the value is not reported down to the 2nd decimal place (in
+mL). A score of zero will be applied if the value becomes negative after the subtraction.
+
+Practical Problems Answer Booklet                                                                8 / 12

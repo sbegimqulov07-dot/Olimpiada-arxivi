@@ -1,0 +1,44 @@
+        46th International Chemistry Olympiad                                     Preparatory Problem
+             Hanoi, Vietnam – 2014                                                Solutions
+                        1 d [ H 2O2 ]
+                 v=−
+                        2     dt
+Consider three different cases:
+a) If step (1) is slow and determines the overall rate, the rate of the overall reaction
+(*) will be the same as the rate of step (1):
+                        1 d [ H 2O2 ]
+                 v=−                  = k1[ H 2O2 ][ I − ]
+                        2     dt
+   which corresponds to the overall rate law as determined in section 2.
+b) If step (2) is slow, hence
+                        1 d [ H 2O2 ]
+                 v=−                  = k2 [ H 2O2 ][ IO − ]      (a)
+                        2     dt
+Assume that the steady-state approximation is applied for IO-, we have
+        d [ IO − ]                                                             k
+                   = k1[ H 2O2 ][ I − ] − k2 [ IO − ][ H 2O2 ] = 0 → [ IO − ] = 1 [ I − ]   (b)
+            dt                                                                 k2
+
+   Replace [IO-] from (b) in (a), we have:
+                        1 d [ H 2O2 ]
+                 v=−                  = k1[ H 2O2 ][ I − ]
+                        2     dt
+   which is also appropriate to the overall rate law.
+c) If the two steps have similar rates:
+
+                                     = (k1[ H 2O2 ][ I − ] + k2 [ H 2O2 ][ IO − ])
+                        1 d [ H 2O2 ] 1
+                 v=−
+                        2     dt      2
+Let us assume that the concentration of IO- is in steady-state condition. Similar to
+the case b), we have:
+                        1 d [ H 2O2 ]
+                 v=−                  = k1[ H 2O2 ][ I − ]
+                        2     dt
+  which corresponds to the overall rate law.
+Among the three cases, case a) is the most appropriate to the overall rate law
+because no assumption is made. Besides, in the case b) the assumption of the
+steady-state IO- is not valid since the step (2) is considered slow.
+
+
+Chemistry: The flavor of life                                                                      128

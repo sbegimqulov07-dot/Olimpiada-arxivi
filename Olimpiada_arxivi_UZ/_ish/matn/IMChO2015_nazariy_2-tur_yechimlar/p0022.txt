@@ -1,0 +1,46 @@
+G is a bicyclic compound. The comparison of its structure and structure of F shows that
+during the irradiation, the tetrazole fragment lost N2 molecule. The formed 1,3-zwitter-ion
+participated in the intramolecular [3+2]-cycloaddition affording a five-membered ring.
+                                                                                                 H
+                                               hn
+                               N                                                           N
+                             N        S     MeCN              N
+                         F                                        N                        N
+                             N N                                          S                          G
+                                                                                                 S
+     In the upper part of the scheme, the first step is the nitrosation of the glycine nitrogen
+atom furnishing compound А (С5Н8N2O3). So, В is formed as a result of the
+A dehydration. In this case, it is possible only if the ketene is formed. However, such
+ketene is not bicyclic mesoionic compound. Therefore, the ketene moiety reacts with the
+nitroso group producing a new ring. Elimination of СО2 proceeds during the next step.
+Evidently, this fragment is present in В in the latent form. The formed intermediate reacts
+with alkyne affording the product of [3+2]-cycloaddition which has a core of
+withasomnine. The transformation of С into D is the cross-coupling reaction. The product
+is transformed into W under treatment with Bu4NF. This reagent can efficiently remove a
+silyl group but not a boronic ester moiety. These conclusions allow for writing structural
+formulae of A – D.
+               O NaNO2                O (CF3CO)2O
+     N                   N                                        N       C O        N     O
+     H       OH HCl/H2O            OH CF3COOH                                         N O B
+                        AN    O
+                                                                  N
+                                                                      O
+
+                    O
+      Si        B                 O                   PhI
+                    O                 B O          PdCl2(PPh3)4                          Bu4NF
+           180°C, -CO2                                K3PO4                              THF/H2O
+                                          Si                                    Si
+                              N N              C                          N N        D                   N N W
+(2 points for structure of В, other structural formulae – 1 point for each, 11 points in total)
+2.   The upper-field signal (2.7 ppm) belongs to CH2 group which is the most distal from
+the pyrazole ring. The signal of protons of СН2 group connected to the nitrogen atom
+(4.2 ppm) is in lower field than the signal of СН2 group connected to the carbon atom
+(3.10 ppm). In aromatic region, proton А only is appeared as singlet. So, it is the proton of
+the pyrazole ring. Intensity of the signal D demonstrates clearly that this corresponds to
+the proton in para-position of the benzene ring. The selection of signals for ortho- and
+meta-protons is the less clear. Pyrazole fragment is a weak donor. Therefore, the signal of
+ortho-, protons is located in the upper field than the signal of meta-protons.
+
+
+                                                        - 22 -

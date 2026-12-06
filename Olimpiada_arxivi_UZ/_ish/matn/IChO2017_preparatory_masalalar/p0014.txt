@@ -1,0 +1,43 @@
+Task 4. Vibrational Frequency of a Diatomic Molecule
+       For the vibrational motion of a diatomic molecule using a harmonic oscillator model, the
+allowed vibrational energy levels can be described as
+                                 1
+                           E    h          ;   0, 1, 2, ...
+                                 2
+where υ is the vibrational quantum number and ν is the vibrational frequency. The vibrational
+frequency represented by the harmonic oscillator model is
+                      1     k
+                              , where k is the force constant and μ is the reduced mass.
+                      2    
+        For molecule CX, where X is an unknown atom, the vibrational absorption energy from
+vibrational ground state to the first vibrational excited state is 2170.0 cm-1 and the force constant
+is 1.903 × 103 kg s-2.
+        4.1) Find the reduced mass of CX in amu.
+
+
+        4.2) What is atom X?
+
+
+Task 5. Water-gas-shift Reaction
+       In a drive toward cleaner energy production, fuel cell holds great promise because of its
+capability of generating electricity directly from chemical reactions with environmentally-benign
+byproducts. In particular, for hydrogen fuel cell, the only waste produced by the device is just
+water.
+
+        In order to use fuel cell at an industrial scale, continuous production of hydrogen that
+directly feeds into a fuel cell module is required. One option to mass produce hydrogen for this
+purpose is the conversion of hydrocarbon fuel using hot steam. However, this kind of reaction
+often leads to mixed products that consist of H2, CO2, and CO. Moreover, CO is not only hazardous
+to human health, but it also degrades fuel cell’s active material. The reversible water-gas-shift
+(WGS) reaction, CO + H2O ⇌ CO2 + H2, provides one method of converting toxic CO into CO2
+and useful H2. The efficiency of this reaction strongly depends on the solid catalyst used.
+
+
+       5.1) In one process, an equimolar mixture of CO and steam is continuously passed to a
+WGS reactor containing catalyst at atmospheric pressure and 0 °C. Assuming that the catalyst is
+95.0% efficient in converting the reactants into the products and that the reaction in the reactor is
+approximately at equilibrium in this condition, estimate the free energy change for this reaction?
+
+
+
+Preparatory problems: 49th IChO, Thailand, 2017                                                   14

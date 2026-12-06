@@ -1,0 +1,41 @@
+52nd International Mendeleev Olympiad, 2018                                                        Minsk
+2nd theoretical tour                                                                            Problems
+      There are noticeable differences in the values of Еav obtained from the electrostatic model and
+the semi-empirical method for all electronic configurations except d0, d10, d5 (weak field).
+7.    Specify the name of the energy, which is not included in the calculation of the electrostatic
+model.
+
+
+Problem 2
+      Electron spin resonance (ESR) spectroscopy is a powerful method to study paramagnetic
+species (these containing one or several unpaired electrons), widely used in physics, chemistry, and
+biology. Intensity of the ESR signal is proportional to the number of unpaired electrons in the
+sample, therefore quantitative measurements using ESR method are possible without additional data
+on the substance, in contrast to other spectroscopy methods.
+1.    Which of the species listed in the Answer Sheet (OH, H, H2, TiCl3, H[CuCl2], VOSO4,
+ZnCl2), can be observed by means of ESR?
+      ESR is of special importance in radiation chemistry (a branch of science studying the
+processes occurring under the action of ionizing radiation). The irradiation induces the formation of
+radicals, structure and concentration of which can be determined by means of ESR. To answer this
+and following questions, use the definitions and reference data given in the end of the task.
+2.       Calculate the steady-state concentration of radicals formed upon irradiation and indicate
+whether they can be detected by means of ESR. Assume that the radicals disappear only via
+bimolecular reaction between them. Radiation-chemical yield G = 2 radicals/100 eV, dose rate I =
+10 J/kg·s, sample volume 10 µL, sample density r = 1 g/mL, rate constant of radicals
+recombination k = 1010 L/mol·s, temperature 298 K, sensitivity of the ESR spectrometer 1011 spins
+in a sample.
+      To study the short-living radicals, the measurements are performed on cooling, and the
+radicals recombination can be neglected for.
+3.       Estimate the radiation-chemical yield of radicals at 77 K if the measured intensity of the
+ESR signal is 0.0366, dose rate 10 J/(kg·s), irradiation duration 20 min, sample density
+r = 0.98 g/mL, intensity of ESR signal of the reference sample (150 mg of CuCl2·2H2O) 52.4. The
+ampoule with the sample is a cylinder with diameter d = 4 mm and height l = 1.5 cm.
+4.       UV absorption spectrum of the irradiated sample (see i. 3) was recorded. The detected
+absorbance in the absorption maximum was A = 1.33. Calculate the molar absorptivity ε if only a
+single type of radicals is stabilized in the sample, and the absorption is due to the presence of these
+radicals. Optical path goes along the ampoule diameter. If you have failed to solve i. 3, take the
+number of radicals in the sample equal to 5·1017.
+
+
+
+                                                 - 14 -

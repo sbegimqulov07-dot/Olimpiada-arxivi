@@ -1,0 +1,40 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Problem 23: Introduction to macromolecular
+                                 chemistry
+  The presentation of concepts of macromolecules (often called “polymers”) in 1925 by the
+Nobel Prize chemist, Dr. H. Staudinger (Germany), opened a fascinating world of new
+organic materials presently utilized as plastics, fibers, rubbers and so on.
+Macromolecules are roughly classified into two categories, vinyl and non-vinyl polymers.
+Unlike the former, which are usually prepared from corresponding vinyl monomers (=
+α-olefins) by the chain polymerization processes in the presence of initiators or catalysts,
+the latter are usually obtained by the step polymerizations of (combination of) bifunctional
+monomers, such as H2N-R-COOH (to give polyamides), HO-R-COOH (polyesters),
+H2N-R-NH2 + HOOC-R’-COOH (polyamides), HO-R-OH + HOOC-R’-COOH (polyesters),
+etc. As easily understood from the last two instances of the step polymerization between
+the bifunctional monomers, the stoichiometric balance of component monomers is one of
+the most important factors in obtaining high molecular weight polymers.
+  When the elementary processes of step polymerization are reversible, such as
+esterification equilibria, it is also a matter of importance to shift the equilibria rightward.
+Here, we’d like to discuss the relation between the equilibrium state and the length of
+polymers derived from the stoichiometric mixture of bifunctional monomers. Eq.(1) is a
+typical example of an esterification reaction where the equilibrium constant is relatively
+small, such as Ｋ ≒ 4.20 at 78 oC (boiling temperature of ethanol).
+
+
+                             Ｋ
+CH3COOH     +   HOCH2CH3      ⇆     CH3CO-OCH2CH3     +    H2 O                      (1)
+(acetic acid)   (ethanol)         (ester: ethyl acetate)
+
+
+a) When the esterification reaction of eq.(1) is equilibrated from each 1.00 mol of
+  starting material, calculate the amount of ethyl acetate (g).
+
+
+  Replace the monofunctional molecules in eq.(1) with a dicarboxylic acid and a diol, the
+corresponding polycondensation reaction may produce linear chain polyesters.
+  Although the polycondensation is composed of multi-step equilibria, the representation is
+often simplified as eq.(2) supposing the same equilibrium constant in each step.
+
+Preparatory Problems                                                                        33

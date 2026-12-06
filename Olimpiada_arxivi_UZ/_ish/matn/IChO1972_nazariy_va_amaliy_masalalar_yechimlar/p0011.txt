@@ -1,0 +1,43 @@
+                            THE FOURTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Moscow 1972, Soviet Union
+
+
+
+
+PROBLEM 5
+      Only one product was obtained by the reaction of bromine with an unknown
+hydrocarbon. Its density was 5,207 times as great as that of the air.
+
+
+Problem:
+1. Determine the structural formula of the unknown hydrocarbon.
+     Relative atomic masses: Ar(H) = 1;      Ar(C) = 12;    Ar(Br) = 80.
+
+
+
+
+SOLUTION
+1.    Relative molecular mass of the initial hydrocarbon can be calculated from the density
+      value:
+      Mr(RBr) = 29 × 5.207 = 151
+      Monobromo derivative can only come into consideration because the relative
+      molecular mass of dibromo derivative should be greater:
+      Mr(RBr2) > 160
+      Mr(RH) = 151 - 80 + 1 = 72
+      The corresponding summary formula: C5H12
+      The given condition (the only product) is fulfilled by 2,2-dimethyl propane:
+
+
+                                               CH3
+
+                                     CH3      C       CH3
+
+
+                                               CH3
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             44
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

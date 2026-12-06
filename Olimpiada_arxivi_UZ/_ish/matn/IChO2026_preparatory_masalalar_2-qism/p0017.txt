@@ -1,0 +1,42 @@
+                     The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+5.   Match the following conditions (1)–(3) with the phase portraits (a)–(c):
+     (1) Urease in buffer solution with CO(NH2)2;
+     (2) Urease in neutral solution with CO(NH2)2 without any buffer;
+     (3) Urease in liposomes with a permeable membrane with CO(NH2)2 and without any buffer
+         inside. Assume that Urease doesn’t leave the liposome, while CO(NH2)2 and products can
+         pass through the membrane.
+
+
+
+
+               (a)                               (b)                                (c)
+Biocatalytic calcification by Urease shows potential in innovative engineering applications, such
+as preparation of advanced carbonate materials, cleaning wastewaters/groundwaters of Ca2+ and
+90 2+
+  Sr , and most excitingly, sealing cracks and fissures in buildings and other historical stone
+monuments of cultural heritage during their restoration.
+6.   Calculate the minimum concentration of Ca2+, at which CaCO3 begins to precipitate from
+     solution in question 4-a)? Ignore the dissolution of atmospheric CO2.
+     Ksp(CaCO3) = 3.36 × 10−9 at 25 ℃.
+In agriculture, Urease in soil plays a crucial role in nitrogen uptake by plants in the form of NH3
+produced from the hydrolysis of the fertiliser CO(NH2)2. However, if too rapid, the hydrolysis may
+lead to overproduction of NH3 resulting in detrimental effects, such as losses of nitrogen by
+ammonia volatilisation, and ammonia- and alkaline-induced plant damage. One way to counteract
+this is to suppress the ureolytic activity of soil with the use of Urease inhibitors. Urease inhibition
+can also be exploited as an analytical technique in Urease-based biosensors for the analysis of
+substances that act as inhibitors of the enzyme.
+Boric acid is a competitive inhibitor of Urease and their complex, [Urease·B(OH)3], also behaves
+as a diprotic acid with the same acidity constants:
+                                                 𝐾𝐼
+                              [Urease·B(OH)3] →←       Urease + B(OH)3
+
+7.   Rederive the dependence of the rate of the enzymatic reaction on the total concentrations of
+     Urease, CO(NH2)2, B(OH)3, and H+. Note: [CO(NH2)2]total and [B(OH)3]total ≫ [Urease]total.
+     Ignore the acid-base properties of B(OH)3.
+
+
+
+
+                                                  28

@@ -1,0 +1,55 @@
+Theory IChO 2020
+
+
+
+                                                                                 Q6-2          English (Oﬃcial)
+
+               (1) B2 H6 (g) + 6 Cl2 (g) → 2 BCl3 (g) + 6 HCl(g)     Δ𝑟 H(1)= -1326 kJ mol−1
+               (2) BCl3 (g) + 3 H2 O(l) → H3 BO3 (g) + 3 HCl(g)      Δ𝑟 H(2)= -112.5 kJ mol−1
+               (3) B2 H6 (g) + 6 H2 O(l) → 2 H3 BO3 (s) + 6 H2 (g)   Δ𝑟 H(3)= -493.4 kJ mol−1
+               (4) 12 H2 (g) + 12 Cl2 (g) → HCl(g)                   Δ𝑟 H(4)= -92.3 kJ mol−1
+
+
+    6.1     Calculate the molar enthalpy of sublimation (in kJ mol−1 ) for H3 BO3 at 300 K.           5.0pt
+
+
+    6.2     Calculate the Δ𝑟 U (internal energy) in terms of kJ mol−1 at 300 K for the re-            12.0pt
+            actions (2) and (4) given above (assume ideal gas behavior for each gaseous
+            species in each reaction).
+
+
+    6.3     Calculate the amount of overall work produced by a heat engine (|w|) in terms             6.0pt
+            of J and the amount of overall heat released to the cold sink (|q𝐶 |) in terms of
+            J.
+
+
+    6.4     Calculate the eﬃciency of the heat engine described above.                                3.0pt
+
+
+    6.5     Calculate the entropy change (ΔS) for A→B and D→C processes in the heat                   6.0pt
+            engine in terms of J K−1 .
+
+
+    6.6     Calculate the Gibbs energy change (ΔG) in terms of J for A→B and D→C pro-                 6.0pt
+            cesses in the heat engine.
+
+
+    6.7     Calculate the ratio of pressure at point A to the pressure at point B in the cycle        5.0pt
+            cycle (standard pressure: 1 bar).
+
+
+    6.8     Calculate the amount of H2 (g) (in moles) produced according to the reaction              3.0pt
+            given at the beginning of the task for one cycle of the engine.
+
+Part 2
+
+
+Interstellar journeys can be done by using diborane as rocket fuel. Combustion of diborane is shown
+below:
+
+
+                                  B2 H6 (g)+ 3O2 (g) → B2 O3 (s) + 3H2 O (g)
+
+
+Combustion of diborane is experimented in a 100 L closed container at different temperatures and the
+equilibrium conditions were recorded.

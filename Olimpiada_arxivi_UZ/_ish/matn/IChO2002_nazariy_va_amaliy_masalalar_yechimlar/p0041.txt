@@ -1,0 +1,53 @@
+Name:                                                           Student Code:
+
+Problem I-2 Nitrogen Cycle in Nature                                           Score: 7 points
+                                                                                   1    2    3    4       5
+                                                                         Marks     15 15 20 25 25
+
+Ammonia is a toxic substance to marine animals at levels exceeding 1 ppm. Nitrifying bacteria play an
+important role in the conversion of NH3 first to nitrite and then to nitrate, the storage form of nitrogen
+in the soil.
+                                        Nitrosomonas           -             +
+        NH3 + 2 O2 + NADH                                   NO2 + 2 H2O + NAD
+                                          bacteria
+
+NADH is the biochemical reducing agent of the coenzyme nicotinamide dinucleotide (NAD), NAD+ is
+the oxidized form of the coenzyme NAD.
+
+             -               Nitrobacter               -
+         2 NO2 + O2                               2 NO3
+                              bacteria
+
+
+
+
+I-2-1   Give the oxidation states of N in the following series: (Use the boxes below the compounds)
+
+                                   -                       -
+         NH3                    NO2                     NO3
+
+           -3                      +3                      +5
+
+
+5 + 5 + 5
+
+The spectrophotometric analysis of nitrite is based on a reaction with an indicator. The coloured
+product then obtained has an absorbance maximum at  = 543 nm.
+
+
+
+For quantitative analyses a calibration curve has to be made, in which absorbance at the maximum
+absorbance wavelength  = 543 nm is plotted against nitrite concentration in a series of standards.
+
+I-2-2   The measurements are performed at the wavelength with the maximal absorbance because:
+         There is no interference of impurities
+         There is no contribution of stray light
+         There is optimal accuracy of the measurement
+         None of these statements
+        Mark the correct answer.
+15
+
+
+
+
+Unofficial Version - Answers and grading                                                              4

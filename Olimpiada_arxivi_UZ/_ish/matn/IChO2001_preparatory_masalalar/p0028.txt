@@ -1,0 +1,51 @@
+    33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+
+
+                                6.0 x 10−6 M s−1
+
+
+               Initial rate →
+                                                          T = 310 K
+
+                                     3.0 x 10−6 M s-1
+
+
+                                     8.0 x 10−5 M
+
+
+                                 Substrate concentration [S] →
+
+
+
+
+c.       One interesting application of the ideas above is the way enzyme catalysed
+         reactions inactivate antibiotics. The antibiotic penicillin is, for example,
+         inactivated by the enzyme penicillinase secreted by certain bacteria. This
+         enzyme has a single active site. Suppose, for simplicity, that the rate
+         constants obtained in a above apply to this reaction. Suppose further that a
+         dose of 3.0 µmol of the antibiotic triggers the release of 2.0 x 10−6 µmol of the
+         enzyme in a 1.00 mL bacterial suspension.
+
+         i.          Determine the fraction of the enzyme that binds with the substrate
+                     (penicillin) in the early stage of the reaction.
+
+         ii.         Determine the time required to inactivate 50% of the antibiotic dose.
+
+d.       To control the inactivation of penicillin, suppose a substance is introduced
+         which has a similar structure to penicillin and is able to occupy the enzyme
+         site, but is otherwise completely unreactive. This naturally inhibits the
+         enzyme-catalysed reaction. The degree of inhibition i is defined by
+                        r
+          i = 1−
+                       r0
+
+         where r and r0 are the initial rates of reaction with and without the inhibitor
+         respectively.
+
+
+
+
+    8                                                                   Mumbai, India, July 2001
+8

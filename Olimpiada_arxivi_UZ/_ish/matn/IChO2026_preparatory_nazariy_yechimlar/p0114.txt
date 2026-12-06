@@ -1,0 +1,23 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+9. General formula for arithmetic progressions:
+                                        𝑎𝑛 = 𝑎1 + 𝑑(𝑛 − 1)
+where d is common difference
+Formula for given progression with molar masses:
+                                        𝑀𝑛 = 𝑀1 + 𝑑(𝑛 − 1)
+                                     𝑀2 = 𝑀1 + 𝑑 = 146 g mol−1
+                                 {
+                                     𝑀3 = 𝑀1 + 2𝑑 = 178 g mol−1
+Hence, d = 32
+                              𝑀1 = 𝑀1 + 32(1 − 1) = 114 g mol−1
+                              𝑀4 = 𝑀1 + 32(4 − 1) = 210 g mol−1
+If P1 is synthesised from alliin, then it should contain a sulfur atom and an allyl substituent. If we
+check it with molar mass, 114 – 32 – 41 = 41, it indicates that there are two allyl groups attached
+to the sulfur atom. So, with respect to planes of symmetry, we can propose the following
+structures:
+
+
+
+
+                                                 114

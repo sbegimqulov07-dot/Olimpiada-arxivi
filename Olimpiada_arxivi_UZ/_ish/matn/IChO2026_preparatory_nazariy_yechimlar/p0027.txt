@@ -1,0 +1,77 @@
+                 The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+                                     [Urease]       [Urease∗CO(NH2 )2 ]       [Urease∗B(OH)3 ]
+[Urease]total =                                 +                         +                               =
+                                      𝛼HU−                𝛼HU−                          𝛼HU−
+
+                             𝑘1                           [Urease][B(OH)3 ]
+    [Urease] +                     [Urease][CO(NH2 )2 ] +
+                           𝑘−1 +𝑘2                               𝐾I
+=                                                                                   ,
+                                                𝛼HU−
+
+                                 [Urease]total 𝛼HU−
+[Urease] =                      𝑘1                   [B(OH)3 ]     ,
+                           1+         [CO(NH2 )2 ] +
+                              𝑘−1 +𝑘2                   𝐾I
+
+                                [HU− ]                           [HU− ]                               1
+𝛼HU− = [H U]+[HU−]+[U2−] = [H+][HU−]                                   𝐾 [HU− ]
+                                                                                         = [H+]        𝐾
+                                                                                                                 .
+                       2                                       +[HU− ]+ 𝑎2 +                        +1+ 𝑎2
+                                                                                                         +
+                                                         𝐾𝑎1             [H ]                 𝐾𝑎1         [H ]
+
+Express the rate of product formation in terms of the total concentrations of Urease, CO(NH2)2,
+B(OH)3, and H+:
+𝑑[P]             𝑘 𝑘                          [Urease]total                                   1
+   = 𝑘 1+𝑘2 ∙                        𝑘1                       [B(OH)3 ]total    ∙ [H+]          𝐾
+                                                                                                         ∙ [CO(NH2 )2 ]total =
+𝑑𝑡               −1        2    1+         [CO(NH2 )2 ]total +                               +1+ 𝑎2
+                                   𝑘−1 +𝑘2                         𝐾I             𝐾𝑎1             +
+                                                                                                  [H ]
+
+                            𝑘2 [Urease]total [CO(NH2 )2 ]total
+= 𝑘−1+𝑘2                  [B(OH)3 ]total                          [H+ ] 𝐾𝑎2
+                                                                                         .
+    (                 (1+                )+[CO(NH2 )2 ]total )(1+      +    )
+            𝑘1                  𝐾I                                𝐾𝑎1 [H+]
+
+
+        8. Make the linear function as follows:
+                              𝑘2 [Urease]total [CO(NH2 )2 ]total                                           𝑟max [CO(NH2 )2 ]total
+𝑟 = 𝑘−1+𝑘2                  [B(OH)3 ]total                         [H+ ] 𝐾𝑎2
+                                                                                             =           [B(OH)3 ]total                       ,
+        (               (1+                )+[CO(NH2 )2 ]total )(1+     +     )                   𝐾M (1+                )+[CO(NH2 )2 ]total
+                 𝑘1               𝐾I                                𝐾𝑎1 [H+ ]                                 𝐾I
+
+                       [B(OH)3 ]total                                                                     [B(OH)3 ]total
+1       𝐾M (1+                           )           1            1            𝐾M (1+                                      )
+                                𝐾I                                                        𝐾I
+  =                                          ∙ [CO(NH ) ]      +𝑟    → slope =                                                 .
+𝑟                      𝑟max                          2 2 total   max                  𝑟𝑚𝑎𝑥
+
+Using the ratio of the slopes we find the value of 𝐾I :
+                       3.0∙10−4
+                 1+
+                          𝐾I
+2.48 =                 7.5∙10−5
+                                     → 𝐾I = 7.7 ∙ 10−5 .
+                 1+
+                           𝐾I
+
+
+        9. It is necessary to solve the following system of equations:
+                                                       1
+      ∆r 𝐻° − 298.15 ∙ ∆r 𝑆° = −𝑅 ∙ 298.15 ∙ 𝑙𝑛 (             )
+                                                  7.7 ∙ 10 −5       ∆ 𝐻° = −54.42 kJ mol−1
+    {                                                            →{ r
+                                                       1           ∆r 𝑆° = −103.8 J mol−1 𝐾 −1
+      ∆r 𝐻° − 308.15 ∙ ∆r 𝑆° = −𝑅 ∙ 308.15 ∙ 𝑙𝑛 (              )
+                                                  1.57 ∙ 10−4
+
+
+
+
+                                                                               27

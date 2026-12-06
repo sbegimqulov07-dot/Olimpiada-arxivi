@@ -1,0 +1,66 @@
+53rd International Mendeleev Olympiad, 2019                                                       Saint Petersburg
+2nd theoretical tour                                                                                     Solutions
+
+
+                        SECTION I. PHYSICAL CHEMISTRY
+Problem 1 (author Gulevich D.G.)
+1.    Since Kα-radiation corresponds to the transition of an electron from the energy level m = 2 to
+                               2   1
+                   = R (Z − σ ) 1 −  and С(α) = 3/4R. For Kβ-radiation m = 3, n = 1 and
+                 1
+n = 1, then
+                 λ               4
+              2   1
+   = R(Z − σ ) 1 −  , С(β) = 8/9R (1 point for each constant, total 2 points).
+ 1
+λ               9
+2.    We obtained that λα > λβ. The transition from the L-shell to K is energetically more favorable
+than the transition M → K. Hence, peak 2 corresponds to Kα-radiation, and peak 1 corresponds to
+Kβ-radiation (0.5 points for each peak, total 1 point).
+3.    a) By the transition from wavelength to energy, the expression for Moseley's law will be
+rewritten as E = 0.75hcR (Z − σ ) or          E = 0.75hcR (Z − σ ) , where h – Planck's constant, c – is
+                                 2
+
+
+
+the speed of light in vacuum (0.5 points). σ = −a/b = −(−3.74)/3.22 = 1.16 (1 points).
+      b) Rydberg constant will be equal to (1.5 points, 3 points in total)
+
+                      4b 2 ⋅ 1.6 ⋅ 10 −19       4 ⋅ 3.22 2 ⋅ 1.6 ⋅ 10 −19
+                      R=                  =               −34
+                                                                            = 1.12 ⋅ 10 7 м −1 .
+                             3hc            3 ⋅ 6.63 ⋅ 10 ⋅ 2.998 ⋅ 10    8
+
+4.    According to the graph we determine the energy of X-ray radiation corresponding to the
+element А: E(A) = 802 = 6.4 keV = 1.024∙10−15 J. From the expression for the Moseley law we get
+
+            E                             1.024 ⋅ 10 −15
+     Z=          +σ =                                                       + 1.16 = 24.8 + 1.16 = 25.96 ≈ 26 .
+         0.75hcR          0.75 ⋅ 6.63 ⋅ 10 −34 ⋅ 2.998 ⋅ 10 8 ⋅ 1.12 ⋅ 10 7
+In this way А – Fe (3 points).
+5.    Considering that eU = hνmax = hc/λmin, we have (1 point)
+                               hc      6.63 ⋅ 10 −34 ⋅ 2.998 ⋅ 10 8
+                               U=    =                              = 40 kV
+                              eλ min   1.6 ⋅ 10 −19 ⋅ 0.31 ⋅ 10 −10
+6.    а) Electron remove from the inner shell can be described as a transition from n = 1 to
+m = ∞.Then the energy to be spent is equal to ∆E = −hcR(Z – σ)2 ≈ −11.3 keV.
+      b) For elements with a smaller atomic number, the corresponding energy will be even less.
+This means that all the radioisotopes listed in the table can be used to generate X-rays in a selected
+series of elements (Z = 21 – 30).
+
+                           13 Al + −1 e → 12 Mg ;
+      c) Electron capture: 26                                       13 Al → 12 Mg + + e + ν e .
+                                                          β+-decay: 26
+                                    0     26                                26      0
+
+
+
+(Calculation of ∆E − 2 points, determination of the radioisotopes − 0.5 points, each nuclear reaction
+equation − 1 point, total 4.5 points)
+      18
+7.         Ar(39.95), 19K(39.10), 27Co(58.98), 28Ni(58.71), 52Te(127.6), 53I(126.9) (0.5 points).
+
+
+
+
+                                                      -1-

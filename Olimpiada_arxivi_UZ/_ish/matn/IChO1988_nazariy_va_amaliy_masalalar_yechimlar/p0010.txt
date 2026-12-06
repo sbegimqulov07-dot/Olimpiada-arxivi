@@ -1,0 +1,49 @@
+                          THE TWENTIETH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                          Espoo 1988, Finland
+
+
+PROBLEM 3
+                                                                                          3
+        A typical family car has four cylinders with a total cylinder volume of 1600 cm and a
+fuel consumption of 7.0 l per 100 km when driving at a speed of 90 km/h. During one
+second each cylinder goes through 25 burn cycles and consumes 0.4 g of fuel. Assume
+that fuel consists of 2,2,4-trimethylpentane, C8H18. The compression ratio of the cylinder is
+1:8.
+                                                  3
+a) Calculate the air intake of the engine (m /s). The gasified fuel and air are introduced
+       into the cylinder when its volume is largest until the pressure is 101.0 kPa.
+       Temperature of both incoming air and fuel are 100 °C. Air contains 21.0 % (by
+       volume) of O2 and 79.0 % of N2. It is assumed that 10.0 % of the carbon forms CO
+       upon combustion and that nitrogen remains inert.
+b) The gasified fuel and the air are compressed until the volume in the cylinder is at its
+       smallest and then ignited. Calculate the composition (% by volume) and the
+       temperature of the exhaust gases immediately after the combustion (exhaust gases
+       have not yet started to expand). The following data is given:
+
+
+
+               Compound                         ∆Hf (kJ/mol)          Cp (J/mol K)
+
+               O2(g)                                  0.0                29.36
+               N2(g)                                  0.0                29.13
+               CO(g)                              -110.53                29.14
+               CO2(g)                             -395.51                37.11
+               H2O(g)                             -241.82                33.58
+               2,2,4-trimethylpentane             -187.82
+
+c) Calculate the final temperature of the leaving gases assuming that the piston has
+       moved to expand the gases to the maximum volume of the cylinder and that the final
+       gas pressure in the cylinder is 200 kPa.
+d) To convert CO(g) into CO2(g) the exhaust gases are led through a bed of catalysts
+       with the following work function:
+                                      T
+       n(CO) 1  n(CO)             −
+                                      T0
+              = k              v e
+       n(CO 2) 4  n(CO 2 ) 1
+
+       where [n(CO) / n(CO2)]1 is the molar ratio before the catalyst, v is the flow rate in
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                    391
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

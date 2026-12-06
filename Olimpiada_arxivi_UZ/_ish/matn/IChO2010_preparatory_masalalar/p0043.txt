@@ -1,0 +1,52 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+     unsaturated alkyl group of urushiol was determined. Draw the structure of the
+     synthetic intermediates A and C.
+
+              OCH3
+                  OCH3                                     Zn-Hg, HCl
+       (I)                               AlCl3
+                        CH3(CH2)13COCl              A                          B
+                                                          Clemmensen
+                                                          reduction
+
+               OCH3
+                   OCH3
+                                 CH3(CH2)9C   CNa          H2              Zn-Hg, HCl
+       (II)                                                                              D
+                   (CH2)2COCl
+                                                     C
+                                                          catalyst         Clemmensen
+                                                                           reduction
+
+
+c)   To determine a number and a position of the double bonds of the unsaturated alkyl
+     chain of urushiol, ozonolysis of dimethylurushiol was carried out. Because urushiol
+     was a mixture, various carbonyl compounds were provided by this experiment
+     (question 4, see below). However, carbonyl compounds with three carbons
+     (OHC-CH2-CO2H and HOOC-CH2-COOH) are not detected by this experiment. This is
+     because both carbonyl compounds decompose as in the following equations. Show
+     the chemical formula of E, F, and G.
+
+
+                             OHC CH2 COOH                 E          F
+
+                            HOOC CH2 COOH                 G          F
+
+
+ d) Carbonyl compounds obtained by ozonolysis of dimethylurushiol are shown below.
+     You may assume that all of the double bonds and benzene rings were cleaved. Based
+     on the experiment results, draw three structures of urushiol among possible urushiols.
+     Show the unsaturated alkyl chain to determine the position of the double bond as in
+     (CH2)nCH=CH(CH2)nCH3. You do not need to consider the geometry of the double
+     bond (cis or trans).
+
+                   O3           HOOC(CH2)7COOH      CH3(CH2)5COOH        (COOH)2   CO2   HCHO
+dimethylurushiol
+                                HOOC(CH2)4COOH      CH3(CH2)5CHO         CH2CO2H   CH3CHO HCOOH
+
+
+
+
+Preparatory Problems                                                                         42

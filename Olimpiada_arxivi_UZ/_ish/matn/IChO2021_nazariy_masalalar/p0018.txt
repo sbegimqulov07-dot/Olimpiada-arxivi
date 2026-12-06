@@ -1,0 +1,42 @@
+                                                                                  Q3-2
+IChO
+
+
+
+                                                                                             English (Official)
+
+
+Part B
+Let us consider the following equilibrium in the gas phase.
+
+
+                                                   D ⇌ 2M                                                   (2)
+
+Pure gas D is filled into a cuboid container that has a transparent movable wall with a cross-section of 𝑆
+(see the figure below) at a pressure 𝑃 , and equilibrium is established while the total pressure is kept at 𝑃 .
+The absorbance of the gas is 𝐴 = 𝜀(𝑛/𝑉 )𝑙, where 𝜀, 𝑛, 𝑉 , and 𝑙 are the absorption coefficient, amount of
+the gas in moles, volume of the gas, and optical path length, respectively. Assume that all components
+of the gas mixture behave as ideal gases.
+
+
+
+
+Use the following definitions if necessary.
+
+
+                                                Initial state         After equilibrium
+                                               D            M           D            M
+                     Partial pressure         𝑃             0           𝑝D          𝑝M
+                    Amount in moles           𝑛0            0          𝑛D           𝑛M
+                         Volume                      𝑉0                       𝑉
+
+
+     B.1     The absorbance of the gas at 𝜆B1 measured from direction 𝑥 (𝑙 = 𝑙𝑥 ) was 𝐴B1            6pt
+             both at the initial state and after the equilibrium. Determine the ratio 𝜀D /𝜀M
+             at 𝜆B1 , where 𝜀D and 𝜀M represent the absorption coefficients of D and of M,
+             respectively.
+
+
+     B.2     The absorbance of the gas at 𝜆B2 measured from direction 𝑦 was 𝐴B2 both at              6pt
+             the initial state (𝑙 = 𝑙𝑦0 ) and after the equilibrium (𝑙 = 𝑙𝑦 ). Determine the ratio
+             𝜀D /𝜀M at 𝜆B2 .

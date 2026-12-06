@@ -1,0 +1,47 @@
+Name:                                                             Code:
+
+
+ii. William Lipscomb received the Nobel Prize in Chemistry in 1976 for “studies on the
+structures of boron hydrides illuminating the problems of chemical bonding.” Lipscomb
+recognized that, in all boron hydrides, each B atom has a normal 2-electron bond to at
+least one H atom (B–H). However, additional bonds of several types occur, and he
+developed a scheme for describing the structure of a borane by giving it a styx number
+where:
+
+   s = number of B–H–B bridges in the molecule
+   t = the number of 3-center BBB bonds in the molecule
+
+
+
+
+   y = the number of two-center B–B bonds in the molecule
+   x = the number of BH2 groups in the molecule
+
+The styx number for B2H6 is 2002. Propose a structure for tetraborane, B4H10, with a styx
+number of 4012.
+
+
+
+                           H
+
+                     H            H             H        H    H
+                                                                          H        H
+             H             B                H
+                 B                      B            B        B      B        B
+             H             B                H
+                     H            H             H        H                H        H
+                                                                     H
+                            H
+                     actual structure               unknown but acceptable structure
+
+
+
+
+2 points for either of these structures
+
+
+
+
+                                                                                        5
+        th
+The 44 IChO – Theoretical Examination. The official English version

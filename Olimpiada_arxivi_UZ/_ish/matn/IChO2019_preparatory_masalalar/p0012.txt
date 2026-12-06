@@ -1,0 +1,42 @@
+                                                  𝑜𝑐𝑐
+
+                                     𝑞j = 1 − ∑ 𝑛i 𝑐ij 2
+                                                  𝑖=1
+where the sum runs over the occupied MOs, ni is the number of electrons in the ith MO, and cij
+is the coefficient of the jth carbon atom in the ith MO.
+5. Calculate the net charges q1 and q2 of the butadiene carbon atoms 1 and 2. Deduce the
+   values of q3 and q4.
+
+The bond order I is an estimate of the number of π chemical bonds between two atoms. For
+instance, a pure single bond would have a bond order I = 0, a pure double bond would
+correspond to I = 1, etc. The bond order Irs between two neighboring atoms r and s can be
+obtained from the MOs as:
+                                            𝑜𝑐𝑐
+
+                                      𝐼rs = ∑ 𝑛i 𝑐ir 𝑐is
+                                            𝑖=1
+where Irs is defined as the sum over the occupied MOs of the product of the number of electrons
+in the MO by the coefficient of each of the two atoms r and s in this MO.
+6. Calculate for each bond the associated bond order: I12, I23, and I34. Identify the bond(s)
+   that has (have) the strongest double-bond character.
+7. Draw alternative Lewis structures of butadiene to reflect the previously obtained results
+   (charges and bond orders).
+
+The MO diagram of the hypothetical cyclobutadiene is provided below. The size of each atomic
+orbital is proportional to its coefficient in the considered MO, and its color (grey or white)
+reflects the sign of the wavefunction.
+
+
+
+
+8. Fill in the MO diagram of cyclobutadiene.
+9. Using the provided diagram and considering the symmetry of the molecule, determine the
+   missing coefficients (cij) in the following MO expressions.
+                       𝛹1 = 0.500 𝜑1 + 𝑐12 𝜑2 + 𝑐13 𝜑3 + 𝑐14 𝜑4
+                       𝛹2 = 0.707 𝜑1 + 𝑐22 𝜑2 + 𝑐23 𝜑3 + 𝑐24 𝜑4
+                       𝛹3 = 𝑐31 𝜑1 + 0.707 𝜑2 + 𝑐33 𝜑3 + 𝑐34 𝜑4
+                       𝛹4 = 0.500 𝜑1 + 𝑐42 𝜑2 + 𝑐43 𝜑3 + 𝑐44 𝜑4
+
+
+
+51st IChO – Preparatory problems                                                            12

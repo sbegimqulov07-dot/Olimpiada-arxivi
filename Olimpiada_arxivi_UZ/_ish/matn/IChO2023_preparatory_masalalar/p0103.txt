@@ -1,0 +1,33 @@
+                                                                        Q29-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                           English (Official)
+
+Diarylethenes as Photoswitches
+Switzerland is famous for its high-performance chronometers. These very sophisticated master pieces
+of top-notch engineering require very small gears and contactors. However, there are natural limits
+regarding the size of these macroscopic components. Chemists found a way to surpass engineers in the
+struggle to find even smaller switches that can be used in logic devices or implemented in smart drug
+molecules.
+A commonly encountered class of molecular switches are diarylethenes with A being a rather simple
+example. A can be switched with UV-light to the closed version B following an electrocyclic reaction.
+From a logical perspective, the open state A could be assigned the value 0 while B would represent 1 in
+the binary system. Irradiation of B with visible light reverts the reaction and gives A via an electrocyclic
+ring-opening.
+
+
+
+
+The photochemical reaction interconverting A and B follows general rules for chemical reactions, formu-
+lated by Robert Burns Woodward and Roald Hoffmann in the 1960s. Based on symmetry considerations
+of the orbitals involved in these electrocyclic reactions, a simplified version of these rules can be used to
+evaluate their feasibility under thermal or photochemical conditions as well as predict their stereochem-
+ical outcome.
+To apply the simplified Woodward-Hoffmann rules, one first needs to determine the number of electrons
+(𝑁𝑒 ) directly involved in the reaction. As a bond consists of two electrons, this number equals double the
+number of all breaking bonds in the starting material or all newly formed bonds (σ- and π-type bonds)
+in the product, respectively. Following up on that, the reaction conditions determine the rotation of the
+carbon cycle in the ring-closing or ring-opening reaction, as can be taken from the table below and the
+following figure.

@@ -1,0 +1,55 @@
+Name:                                                           Student Code:
+
+Problem II-2 Production of Methanol                     Score: 6 points
+                                                                                     1       2   3   4    5
+                                                                        Marks        15 20 15 25 25
+
+Methanol (CH3OH) is a chemical that is used for the production of additives in gasoline and many
+common plastics. A factory, producing methanol, is based on the reaction:
+
+        CO + 2 H2                   CH3OH
+Hydrogen and CO are obtained by the reaction:
+        CH4 + H2O                   CO + 3 H2
+The three units of the factory, namely, the “reformer” for the hydrogen / carbon monoxide production,
+the “methanol reactor” and a “separator” to separate methanol from CO and H2, are schematically
+shown in Figure 1. Four positions are indicated by , ,  and .
+
+                                                                   CO           H2
+                                                                                         
+       CH4                       CO
+                                           methanol                                          CH3OH
+      H2O         reformer        H2                                 separator
+                                           reactor
+
+                                                          
+       Figure 1
+The flow of methanol at position  is n [CH3OH, ] = 1000 mol s-1. The factory is so designed that 2/3
+of the CO is converted to methanol. Excess CO and H2 at position  are used to heat the first reactor.
+Assume that the reformer reaction goes to completion.
+
+II-2-1 Calculate the flow of CO and H2 at position .
+
+       n[CO, ] = (3/2) × n[CH3OH, ] = 1500 mol s-1
+       n[H2, ] = 3  n[CO, ] = 4500 mol s-1
+       15 (only one -10)
+
+
+
+
+II-2-2 Calculate the flow of CO and H2 at position .
+       n[CO, ] = n[CO, ] - n[CH3OH, ] = 1500 - 1000 = 500 mol s-1
+       n[H2, ] = n[H2, ] - 2 × n[CH3OH, ] = 4500 - 2 × 1000 = 2500 mol s-1
+       10 + 10
+
+
+
+
+II-2-3 Calculate the flows of CH4 and H2O needed at position .
+       n[CH4, ] = n[CO, ] = 1500 mol s-1
+       n[H2O, ] = n[CO, ] = 1500 mol s-1
+       15 (only one -10)
+
+
+
+
+Unofficial Version - Answers and grading                                                                 10

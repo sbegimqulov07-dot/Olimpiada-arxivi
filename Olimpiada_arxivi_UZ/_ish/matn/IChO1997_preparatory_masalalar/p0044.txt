@@ -1,0 +1,45 @@
+                       29th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 32
+  a)  One mole of O2(g), initially at a temperature of 120K and under a pressure of 4 atm, is
+            expanded adiabatically to 1 atm in such a way that the temperature of the gas falls to
+            infinitesimally above the normal boiling point of the liquid (90K). You may assume
+             Cp (g) = 28.2 J K-1 mol-1 and is constant over the required temperature range and that
+            O2(g) behaves ideally.
+
+            Calculate q, w, ∆H, ∆Ssys and ∆Ssurr for this process.
+
+
+     b)     The one mole of O2(g), now at 90K and 1 atm pressure, is liquified by application of a
+            pressure infinitesimally greater than 1 atm. The liquid O2 is then cooled at constant
+            pressure to the normal melting point of 55K, solidified reversibly, and the solid cooled to
+            10K. Determine ∆Hsys and ∆Ssys for the sum of these events.
+
+      Cp (l) = 54 JK-1 mol-1, Cp (s) = 41 JK-1 mol-1, ∆H˚vap = 6.82 KJ mol-1, ∆H˚fus = 0.42 KJ mol-1
+
+
+
+PROBLEM 33
+  Some standard enthalpies of formation and standard third law entropies (all at 298K) are:
+
+                             CO2 (aq)     H2O(l)         NH3(aq)         (H2N)2C=O(aq)
+     ∆H˚f (kJ mol-1)          -412.9      -285.8          -80.8              -317.7
+     S˚ (JK-1 mol-1)          121.0         69.9          110.0               176.0
+
+     In aqueous solution, urea ((H2N)2C=O) is hydrolysed according to the following reaction:
+
+                          (H2N)2C=O(aq) + H2O(l) → 2NH3(aq) + CO2(aq)
+
+
+     a)     Calculate ∆G˚ and the equilibrium constant for this reaction at 298K.
+
+
+     b)     Determine whether or not the hydrolysis of urea will proceed spontaneously at 298K
+            under the following conditions:
+
+                       [(H2N)2C=O] = 1.0 M; [H2O] = 55.5 M; [CO2] = 0.1 M; [NH3] = 0.01 M
+
+
+
+
+22                                                                      July 1997, Montréal Canada

@@ -1,0 +1,40 @@
+32nd International Chemistry Olympiad  Preparatory Problems
+
+
+Absorption of light takes place in accordance with the Lambert-Beer Law:
+        A=e l c
+A is the absorbance (no unit), c is the concentration (M), l is the light path through the
+sample (cm) and e is the molar absorptivity or molar absorption coefficient (M1 cm1).
+In a protein containing several aromatic amino acids, the sum of the molar absorptivities
+per amino acid, Seamino acid , is approximately equal to the molar absorptivity, eprotein , for
+the protein.
+a.    Calculate the molar absorptivity elysozym at 280 nm.
+The absorption of a solution of lysozyme is measured using a cuvette with a 1 cm light
+path. The absorbance is measured as being 1.05.
+b.    Calculate the the concentration of lysozyme in the sample.
+c.    Calculate the mass concentration in g/L.
+The frequency of the aromatic amino acids in an average protein is calculated from
+known amino acid sequences from 1021 proteins:
+
+
+      Amino acid         Frequency
+      Phenylalanin       3.9 %
+      Tryptophan         1.3 %
+      Tyrosin            3.4 %
+
+
+d.    Calculate the absorbance of a 1 g/L solution of Lysozyme and calculate the
+      absorbance of a 1 g/L solution of an average protein
+      (the average mass of the amino acids in lysozyme is the same as in an average
+      protein).
+A solution of a mixture of lysozyme and an unknown protein is provided. The unknown
+protein consists of 219 amino acids, of which 14 are phenylalanine, 11 are tyrosine and
+2 are tryptophan. Using a lysozyme-specific analysis the mass concentration of
+lysozyme is calculated to 0.24 g/L.
+e.    Calculate the concentration of the unknown protein when the the absorbance of
+      the mixture is measured to be 1.85 at 280 nm and a light path of 1 cm is used.
+
+
+
+
+22                                                             Copenhagen, Denmark, July 2000

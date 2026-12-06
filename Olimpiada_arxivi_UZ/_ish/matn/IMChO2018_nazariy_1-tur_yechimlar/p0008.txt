@@ -1,0 +1,39 @@
+52nd International Mendeleev Olympiad, 2018                                                       Minsk
+1st theoretical tour                                                                           Solutions
+corresponds to the carboxylic group. Thus, the oxidation of unsaturated fats with permanganate under
+severe conditions causes the break of double bonds with the formation of two carboxylic groups:
+         5R–CH=CH–R' + 8MnO4– + 24H+ ® 5R–COOH + 5HOOC–R' + 8Mn2+ + 12H2O
+(1 point for the formulas of carboxylic acids. The products of the ester hydrolysis are also possible).
+      b) In this experiment, permanganate oxidizes double bonds, as in (a), for which 0.48 mmol of
+permanganate will be spent also. Secondly, oxidation of hydroperoxides formed during thermal
+destruction at 50°C will occur. Oxidation of hydroperoxide proceeds similarly to the oxidation of
+hydrogen peroxide (with the loss of two electrons):
+                     5R–OOH + 2MnO4– + 6H+ ® 5R–OH + 2Mn2+ + 5O2 + 3H2O
+Thirdly, it is necessary to take into account the oxidation of the group С–О, belonging to the
+hydroperoxide, to the keto group:
+                            5R–OH + MnO4– + 3H+ ® 5R=O + Mn2+ + 4H2O
+Overall (1 point):
+                        5R–OOH + 3MnO4– + 9H+ ® 5R=O + 3Mn2+ + 5O2 + 7H2O
+      This reaction required 0.54 – 0.48 = 0.06 mmol of permanganate, hence the amount of the
+oxidized hydroperoxide groups is 5/3 ∙ 0.06 mmol = 0.1 mmol, i.e., on average, each molecule of fat
+acquired one hydroperoxide group (0.5 points for the calculations, 3.5 points in total for paragraph
+4).
+
+
+
+
+Problem 6 (author Bakhtin S.G.)
+1.    The band in the IR spectrum of III at ν = 1715 cm–1 indicates the presence of the carbonyl
+group С=О (CH3CH2CHO or CH3COCH3). On the basis of formulas of III and IV, the McMurry
+reaction consists in doubling the carbonyl compound molecules, probably with the participation of
+C=O carbon atoms, to form an alkene. Then the singlet in the 1H NMR spectrum corresponds to
+2,3-dimethyl-but-2-ene, which means that the substance III is acetone (0.75 points each substance,
+1.5 points in total):
+                                       O      TiCl3, Zn/Cu
+                                 III                                  IV
+
+2.    In/out-stereoisomerism is characteristic of bicyclic systems having sufficiently long bridged
+carbon chains, which allows the bond (unshared pair of electrons) in the head of the bridge to
+occupy a position inside (in) or out the structure. This can be guessed from an analysis of the
+
+                                                   -8-

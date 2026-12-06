@@ -1,0 +1,41 @@
+                                                                              Q1-4
+Theory
+
+
+
+                                                                                         English (Official)
+
+Chromatography also revealed it was substance Z that gave the elixir its blue colour. Z is a derivative
+of the well-known substance A, which has two perpendicular planes of symmetry. When heated, A iso-
+merises into aromatic compound B, which has three mutually perpendicular planes of symmetry. When
+substance Z is chlorinated, a pair of peaks with an intensity ratio of 3:1 is observed in the mass spectrum
+at m/z 218 and 220, respectively.
+
+    1.2     Identify Z and draw the structures of substances A and B.                            4.0 pt
+            SOLUTION:
+            Chlorination of compound Z yields a monochlorinated product whose mass
+            spectrum shows peaks at m/z 218 and 220 in a 3:1 ratio, characteristic of a
+            molecule containing one chlorine atom (reflecting the natural abundance of
+            35 Cl and 37 Cl). Therefore, the molecular ion (M) of the 35 Cl monochlorinated
+            product is 218, indicating that the non-chlorinated precursor Z has a molec-
+            ular mass of 184 (218 – 35 + 1 = 184). Compound A is azulene, a hydrocar-
+            bon distinguished by its deep blue colour – an uncommon property among or-
+            ganic molecules. Compound Z (𝑀 = 184 𝑔 mol−1 ) is identified as chamazulene.
+            Upon heating, azulene (A) isomerises into naphthalene (B), a thermodynami-
+            cally more stable isomer.
+
+
+
+
+            Z: 1 pt
+
+               □1             □2               □3             □4               □5
+               □6             ✓7               □8             □9               □ 10
+
+            1 pt for A
+            2 pt for B
+
+The chemist extracted W from the elixir. When W was added to an aqueous Fe3+ solution, a charac-
+teristic colour change was observed. Mass spectrometric analysis of W revealed the intensity ratio of
+[M]+ ∶ [M + 1]+ = 9:1, where M is the molecular ion. Assume carbon consists exclusively of 12 C and 13 C,
+the natural isotopic abundance of 12 C is 98.9%, and all other elements are monoisotopic.

@@ -1,0 +1,44 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY     Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 9. NMR, Symmetry, and Structural Analysis
+
+Naphthalene halides: Key compounds for many applications
+
+Besides benzene, naphthalene is one of the best-known aromatic hydrocarbons. Therefore, the
+chemistry of naphthalene (1) has been extensively studied and many naphthalene derivatives
+have been synthesized. Halogen derivatives of this kind of compound are key for many
+transformations. For this reason, nearly all halogenated derivatives of naphthalene are known
+in the literature. Both 1H and 13C NMR spectra of symmetric compounds are characteristic, and
+allow researchers to exclude possible non-symmetrical structures to analyze the correct
+structures. Let us consider naphthalene tetrabromide isomers 2.
+
+
+
+
+9.1. Draw the structures of all naphthalene tetrabromide(s) with 3 signals in 13C NMR and one
+signal (singlet) in 1H NMR spectra.
+
+9.2. Draw the structures of all naphthalene tetrabromide(s) with 5 signals in 13C NMR spectra.
+
+9.3. Draw the structures of all naphthalene tetrabromide(s) with 6 signals in 13C NMR and a
+doublet (J = 8–9 Hz) in 1H NMR spectra.
+
+9.4. Draw the structures of all naphthalene tetrabromide(s) with 6 signals in 13C NMR and a
+doublet (J = 1.5–2.0 Hz) in 1H NMR spectra.
+
+Dynamic NMR: fast transformation between tautomeric forms and identical nuclei in
+NMR
+
+Bullvalene (3) is very suitable for degenerate Cope rearrangements. Without counting
+enantiomers, the number of possible valence tautomers of a bullvalene with ten distinguishable
+positions is 10!/3 = 1,209,600. This arrangement enables all carbon and hydrogen atoms to
+appear equivalent on the NMR timescale. At sufficiently high temperature, both 1H NMR and
+13
+  C NMR spectra of bullvalene show only one signal, average to a rounded peak. However, at
+−60 °C, as Cope rearrangements do not take place, olefinic and aliphatic protons are observed
+separately.
+
+                                                                                           41

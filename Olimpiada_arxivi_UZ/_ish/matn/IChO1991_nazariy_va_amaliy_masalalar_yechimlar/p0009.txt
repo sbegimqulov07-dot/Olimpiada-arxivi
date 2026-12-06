@@ -1,0 +1,44 @@
+                                                  RD
+                                   THE 23              INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+                                       ∆E 0                   ∆E 0  
+      ∆H = ∆G + T∆S = – n F E + T n F        = – n F  E – T         =
+                                       ∆t                     ∆t  
+           = – 96487 C mol (0.0455 V – 298 K × 3.38×10 V K ) = 5.36 kJ mol
+                                             -1                                            -4   -1   -1
+
+
+
+
+                               +                               o                       +
+3.4 For the Ag│ Ag electrode: E = E + 0.0591 log[Ag ]
+                                         -                         +
+      For the Ag,AgCl│ Cl electrode [Ag ] is determined by the solubility product:
+
+           +         K sp
+      [Ag ] =
+                    Cl− 
+                o                            -           o              +
+               E (Ag, AgCl│ Cl ) = E (Ag│ Ag ) + 0.0591 log Ksp = 0.799 – 0.577 = 0.222 V
+
+
+       o                             -             o               2+       0.0591
+3.5 E (Hg, Hg2Cl2│ Cl ) = E (Hg│ Hg ) +                                            log Ksp(Hg2Cl2)
+                                                                               2
+      The standard potential of the calomel electrode is equal to 0.0455 + 0.222 =
+      = 0.2675 V.
+      Thus, log Ksp(Hg2Cl2) can be calculated as:
+                                         2 ( 0.2675 – 0.798 )
+      log Ksp (Hg2Cl2) =                                                    = –17.99
+                                                         0.0591
+      Ksp = 1.03×10
+                               -18
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                             479
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

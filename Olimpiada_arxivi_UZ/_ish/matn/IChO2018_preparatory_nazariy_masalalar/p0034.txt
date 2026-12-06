@@ -1,0 +1,48 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 16. Iron chemistry
+For historical, political, economic, technological as well as biological and biochemical reasons,
+iron is one of the most important elements on the periodic table. In the following task some
+general aspects concerning the chemistry of iron will be discussed from the viewpoint of
+physical chemistry.
+First, let us explore the available redox states of iron in detail.
+16.1 Sketch the Latimer diagram for iron species (pH 0), using the following standard redox
+     potentials: E°(FeO42−, H+/Fe3+) = 1.90 V, E°(Fe3+/Fe2+) = 0.77 V, E°(Fe2+/Fe) = −0.44 V.
+     Calculate also the redox potentials for couples FeO42−/Fe2+, FeO42−/Fe and Fe3+/Fe and
+     add them to the diagram.
+16.2 Determine the voltage equivalents for individual redox states of iron and plot the Frost
+     diagram. Decide whether the mixture of FeO42− and Fe2+ at pH = 0 will interact
+     spontaneously.
+Another frequently used type of redox (and acid-base) equilibrium plot is the Pourbaix diagram.
+It involves individual pH-dependent redox potentials. Let us look into the problem more deeply.
+For simplicity, activities will be replaced with equilibrium concentrations even though such
+description does not always adequately correspond to reality. Potentials are given in volts. The
+notation of the cationic species in the text and equations ignores the water molecules in the
+coordination sphere, i.e. Fe2+ means [Fe(H2O)6]2+, [Fe(OH)]+ means [Fe(H2O)5(OH)]+, etc.
+Therefore, e.g. [Fe(OH)3] must not be considered as solid iron(III) hydroxide but it denotes
+dissolved neutral [Fe(OH)3(H2O)3] complex species.
+Each line in the Pourbaix diagram originates from the assumption that the activities
+(concentrations) of both species participating in the given equilibrium are equal.
+(a) If only redox equilibria are considered, the resulting plot contains horizontal lines (Figure
+    1a). A typical example is the redox pair Tl+/Tl with E° = −0.34 V (in the pH range 0 to 12; in
+    more basic solutions hydroxido complexes are formed). The mathematical expression of
+    the given line is simple, eq. (1):
+    line a The potential at which activities/concentrations of Tl+ and Tl(s) are equal, i.e.
+    a(Tl,s)/[Tl+] = 1:
+    (Tl+/Tl): E = E° − (0.059 / n) log(a(Tl,s) / [Tl+]) = −0.34 − 0 = −0.34 V             (1)
+(b) When the same approach is applied to a system in which only protolytic (e.g. hydrolytic)
+    processes occur (with no redox contribution within the selected potential limits) leads to
+    vertical lines (Figure 1b). For instance, the stepwise hydrolysis of Ga3+ ion occurs according
+    to four overall stability constants of complex hydroxido species, eq. (2–5).
+    Ga3+ + OH− = [Ga(OH)]2+, logβ1 = [Ga(OH)2+] / ([Ga3+] × [OH−]) = 11.4                 (2)
+    Ga3+ + 2 OH− = [Ga(OH)2]+, logβ2 = [Ga(OH)2+] / ([Ga3+] × [OH−]2) = 22.1              (3)
+        3+        −                                         3+        − 3
+    Ga + 3 OH = [Ga(OH)3], logβ3 = [Ga(OH)3] / ([Ga ] × [OH ] ) = 31.7                    (4)
+    Ga3+ + 4 OH− = [Ga(OH)4]−, logβ4 = [Ga(OH)4−] / ([Ga3+] × [OH−]4) = 39.4              (5)
+    The final expressions (6–9) can be derived and calculated as follows:
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                     www.50icho.eu       33

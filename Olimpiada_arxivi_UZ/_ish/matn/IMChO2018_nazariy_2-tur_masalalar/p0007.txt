@@ -1,0 +1,47 @@
+52nd International Mendeleev Olympiad, 2018                                                                  Minsk
+2nd theoretical tour                                                                                      Problems
+Problem 2
+      Sumanene (from Hindi "flower") is a conjugated hydrocarbon X (C21H12), which can be
+considered as a fullerene fragment. Attempts to synthesize X began in 1993 with the pyrolysis of
+the corresponding substance A. However, during this sythesis, only compounds B and C were
+isolated with a low yield.
+
+
+                      NBS         850°C, 10-4 Torr
+                              A                        B + C
+                      DMF               FVP          C21H16 C21H14
+                                                       3%     17%     Mass Spectrum of A in the Molecular Ion
+                                                                                     Region
+1.    Give the structures of sumanene Х and compounds A – C
+      Successful synthesis of Sumanene X was realized only 10 years later, in 2003. The synthesis
+began from hydrocarbon F, which has 3 signals in the 1H NMR spectrum (int 2:1:1) and 3 signals in
+the 13C NMR spectrum. In his turn, hydrocarbon F is obtained by the reaction of equimolar addition
+of hydrocarbon D and gas E (wC = 92.3%). A further step was the modification of F to form a
+bifunctional compound G, which, under the action of copper (I) salts, gives a mixture of
+hydrocarbons H1 and H2 in a ratio of 1:3 with the brute formula C21H18. The major H2 isomer
+under olefin metathesis conditions leads to hydrocarbon J. At the same time, the minor isomer of H1
+under similar conditions leads to compound I, which during oxidation gave the desired sumanene X.
+                                                                              DDQ                 J
+                                                                      X             I
+                                                                                                 C23H22
+                                                                          O             [Ru]=CHPh    [Ru]=CHPh
+                                       1. BuLi, KOtBu, THF                               CH2=CH2     CH2=CH2
+                t         E              2. BrCH2CH2Br,          S        OCu
+                     D             F                        G                       H1       +      H2
+                         350oC            3. Bu3SnCl    C19H33BrSn
+2.    Give the structural formulae of compounds D – J.
+      The sumanene which was synthetized, possesses a number of interesting properties. Thus,
+there are two doublets in the 1H NMR spectrum of sumanene at 25°C at 3.42 and 4.71 ppm, which,
+when heated to 140°C, merge into a wide signal. For a more detailed study of this phenomenon, a
+deuterated derivative of Y was obtained according to the scheme given below. Compound Y at
+room temperature in the NMR spectrum gave two singlets at 3.42 and 4.71 ppm. with equal
+intensities, which indicated the existence of Y in two forms. In addition, it was found that the
+transition frequency between these two forms was 0.066 s–1 and 0.007 s–1 at 318 K and 298 K,
+respectively.
+                                        excess of t-BuLi
+                                         - 100 °C, THF        CD3OD
+                                       X                 Z                Y
+3.    Draw the structural formulae of Y and anion Z.
+
+
+                                                        -7-

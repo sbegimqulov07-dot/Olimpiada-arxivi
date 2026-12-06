@@ -1,0 +1,84 @@
+                                           THE NINETEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                    Veszprém - Budapest 1987, Hungary
+
+
+SOLUTION
+
+a)   β2 indicates that the complexation of Ag+ with CN- occurs easily. Thus A denotes the
+                                                +
+     point where all Ag is present in the complex form, having a higher potential than
+          +
+     Ag , B shows the point where the precipitation of AgCN starts, thus leading to a
+                               +                                                       -
+     constant Ag                       concentration until all CN is precipitated. Now at point C the
+     precipitation of the more soluble AgCl begins:
+                  Ag + 2 CN → [Ag(CN)2]
+                       +                   -                         -
+     A:
+                  [Ag(CN)2] + Ag → 2 AgCN ↓
+                                       -            +
+     B:
+                  Ag + Cl → AgCl ↓
+                       +           -
+     C:
+
+
+     2 × 2.47 cm = 4.94 cm
+                           3                                3
+b)
+
+
+     [CN ] = (4.94 × 0.1 × 40)/1000 mol dm = 1.98 × 10 mol dm
+              -                                                          -3                           -2        -3
+c)
+     [Cl ] = ((10 - 4.94) × 0.1 × 40)/1000 mol dm = 2.02 × 10 mol dm
+          -                                                                           -3                   -2             -3
+
+
+
+
+                                                        +                                                  +
+d)   For the system Ag/Ag at point A: E = Eo + 0.059 log[Ag ].
+     The following equations are derived from the equilibrium conditions:
+              +     [Ag(CN− )2 ]
+     [ Ag ] =
+                     [CN− ]2 β 2
+                                                    2.47 ×0.1
+     [ Ag ] + [Ag(CN− )2 ] =
+              +
+
+                                                    25 + 2.47
+     [CN− ] = 2 [ Ag ]
+                               +
+
+
+                                                                                  +
+     It yields an equation of third degree in [Ag ]:
+     4 β 2[ Ag ]3 + [Ag(CN− )2 ] = 0
+                   +
+
+
+
+     [Ag(CN− )2 ] can be assumed to be (2.47 × 0.1) / 27.47 mol dm , and therefore [Ag ]
+                                                                                                                     -3         +
+
+
+     equals 1.213 × 10 mol dm .
+                                               -8               -3
+
+                                                                              +
+     The emf will be: E = 0.8 + 0.059 log[Ag ] - 0.285 = 0.048 V
+
+
+                                                    K sp (AgCl) = 1.333 × 10
+                                                                                           -5
+     At point C: [Ag+] =                                                                        and
+                                                        +
+     E = 0.8 + 0.059 log[Ag ] - 0.285 = 0.227 V
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS PART I,                                                    370
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

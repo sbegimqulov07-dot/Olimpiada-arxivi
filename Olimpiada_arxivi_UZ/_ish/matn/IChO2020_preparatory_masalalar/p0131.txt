@@ -1,0 +1,58 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: PRACTICAL
+
+
+
+
+ Problem P8. Activation Energy of Bromide / Bromate Reaction
+
+Activation energy is the minimum amount of energy which is required for a chemical reaction
+to occur. Activation energy can be defined also as the energy difference between the reactants
+and the activated complexes.
+
+
+In this experiment, you are asked to calculate the activation energy of the following reaction:
+
+                 𝐾𝐵𝑟𝑂3 + 5𝐾𝐵𝑟 + 3𝐻2 𝑆𝑂4 → 3𝐾2 𝑆𝑂4 + 3𝐵𝑟2 + 3𝐻2 𝑂
+
+In this reaction, the reaction order for KBrO3 and KBr is the same and is observed to be one. By
+using Arrhenius equation:
+
+                                           𝐸𝑎
+                                                                 𝐸
+                               𝑘 = 𝐴 . 𝑒 −𝑅𝑇 or 𝑙𝑛 𝑘 = 𝑙𝑛 𝐴 – 𝑅𝑇𝑎
+
+
+For a first rate reaction where A 
+                                   products ;
+                                     k
+
+
+
+                                               𝑑[𝐴]
+                                          − 𝑑𝑡 = 𝑘[𝐴]
+                                           𝐴           𝑡
+                                            𝑑[𝐴]
+                                      −∫         = 𝑘 ∫ 𝑑𝑡
+                                         𝐴0 [𝐴]       0
+                                         [𝐴]0
+                                      𝑙𝑛      =𝑘×𝑡=𝑝
+                                          [𝐴]
+
+𝑝 = 𝑘 × 𝑡 and it is a constant. Logarithm of this equation:
+
+                                         ln𝑝 = ln𝑘 + ln𝑡
+                                         ln𝑘 = ln𝑝 − ln𝑡
+
+If we use ln k  ln p  ln t for Arrhenius equation then;
+                                                          𝐸𝑎
+                                    ln 𝑝 − ln 𝑡 = ln 𝐴 −
+                                                         𝑅𝑇
+                                                            𝐸𝑎
+                                  − ln 𝑡 = (ln 𝐴 − ln 𝑝) −
+                                                           𝑅𝑇
+Consider, ln 𝐴 − ln 𝑘 = 𝐾 then;
+                                                      𝐸𝑎
+                                         ln 𝑡 =          −𝐾
+                                                      𝑅𝑇
+
+                                                                                             129

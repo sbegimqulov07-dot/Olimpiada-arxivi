@@ -1,0 +1,58 @@
+                                      TH
+                        THE 24             INTERNATIONAL CHEMISTRY OLYMPIAD, 1992
+
+
+
+
+PROBLEM 6
+      The concentration of carbon dioxide in the atmosphere has increased substantially
+during this century and is predicted to continue to increase. The [CO2] is expected to be
+about 440 ppm (440×10 atm) in the year 2020.
+                             -6
+
+                                                             -3
+6.1 Calculate the concentration (in mol dm ) of CO2 dissolved in distilled water
+      equilibrated with the atmosphere in the year 2020.
+6.2 Calculate the pH-value of the solution in 6.1.
+6.3 Calculate the enthalpy of reaction between CO2 (aq) and H2O.
+6.4 If the temperature of an equilibrated solution of CO2 is increased and the
+      concentration of dissolved carbon dioxide is maintained constant, the pH of the
+      solution may change. Predict whether the pH will increase or decrease.
+
+
+Data:
+                                                                  3         -1   -1
+Henry's Law constant for CO2 at 298 K: 0.0343 dm mol atm
+Thermodynamic values, in kJ/mol at 298 K are:
+
+
+
+
+                                                   ∆fG                ∆fH
+                                                         0               0
+
+
+
+
+                       CO2 (aq)                  –386.2           –412.9
+
+
+                       H2O (l)                   –237.2           –285.8
+
+
+                                  -
+                       HCO3 (aq)                 –587.1           –691.2
+
+
+                         +
+                       H (aq)                      0.00               0.00
+
+
+_______________
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2         507
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

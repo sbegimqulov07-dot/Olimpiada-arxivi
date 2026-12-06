@@ -1,0 +1,55 @@
+deprotonated form (NHS−). Ignore the degradation reaction of the active ester. The temperature of the
+solutions is 25 °C.
+
+First, let us consider reaction S1 in a buffered aqueous solution. In an aqueous solution, the acid–base
+equilibrium of R1–NH2 is expressed by:
+            R1–NH3+ + H2O ⇄ R1–NH2 + H3O+                                                        (9)
+            Ka = [R1–NH2] [H3O+] / [R1–NH3+] = 10−9.27                                           (10)
+The reaction rate of S1 is expressed as a second-order reaction:
+            d[–NH–CO–]/dt = k [R1–NH2][R2–CO–NHS]                                                (11)
+The variation of [–NH–CO–] over time is obtained by integrating eq. 11, which gives:
+            [–NH–CO–] = ([R1–NH2]0 + [R1–NH3+]0)(1 − exp(−k[R2–CO–NHS] fa t) )                   (12)
+[R –NH2]0 and [R1–NH3+]0 represent the initial concentrations of R1–NH2 and R1–NH3+, respectively,
+  1
+
+while fa represents the ratio of the deprotonated form of the amine, which is defined by:
+            fa = [R1–NH2] / ([R1–NH2] + [R1–NH3+])                                               (13)
+When the reaction occurs in a buffered aqueous solution, fa remains constant during the reaction
+because the pH of the solution is constant.
+
+4.   The reaction progress in a mixture of 20 μmol of R1–NH2 in 10 mL of the buffer solution and 200
+     μmol of R2–CO–NHS in 10 mL of the buffer solution is monitored via the absorption of NHS− in
+     the ultraviolet region. In this case, the concentration of R2–CO–NHS is regarded constant during
+     the reaction, because it is significantly higher than that of R1–NH2 (pseudo-first-order reaction).
+     Reaction S1 proceeds only for the deprotonated amine, R1–NH2. The protonated amine,
+     R1–NH3+, does not react with the active ester.
+
+4-1. Calculate the time at which half of the added R1–NH2 will have reacted when k′ = k[R2–CO–
+     NHS] = 5.0 × 10−2 s−1 and pH = 9.27.
+
+4-2. In a differently buffered solution, the time at which one-third of the added R1–NH2 has reacted is
+     500 s when k′ = 5.0 × 10−2 s−1. Calculate the pH of the buffer solution in this case.
+
+Then, let us consider reaction S1 in the ionic liquid CM+/B−. In CM+/B−, the acid–base equilibrium of
+R1–NH2 is expressed as follows:
+          R1–NH3+ + B− ⇄ R1–NH2 + HB                                                           (14)
+          KaA = [R1–NH2] [HB] / [R1–NH3+] = 10−16.40                                           (15)
+The reaction rate of S1 is expressed as a second-order reaction:
+          d[–NH–CO–]/dt = kI [R1–NH2][R2–CO–NHS]                                              (16)
+
+5.   As shown in Q4, to control the reaction rate of S1, the ratio of [R1–NH2] should be set to the
+     appropriate value by adjusting the proton concentration in the solution. However, the ionic liquid
+     CM+/B− does not contain a proton. To solve this problem, let us use the ionic liquid CH+/B−, which
+     was considered in Q2 and Q3, as a proton source for CM+/B−. The acid–base equilibrium of CH+
+     in CM+/B− can be expressed by:
+          CH+ + B− ⇄ C + HB                                                                    (17)
+            C                   +      −14.90
+          Ka = [C] [HB] / [CH ] = 10                                                           (18)
+
+5-1. Calculate the [HB] of a 6.00 × 10-3 mol L−1 CH+/B− solution dissolved in the ionic liquid CM+/B−.
+
+5-2. A R1–NH2 solution is prepared using the solution from Q5-1 as the solvent. The [HB] of the
+     solution of 100 μmol R1–NH2 in 10 mL of the solvent is 5.39 × 10-17 mol L−1. Calculate the
+     concentrations of CH+, C, R1–NH3+, and R1–NH2.
+
+                                                  40

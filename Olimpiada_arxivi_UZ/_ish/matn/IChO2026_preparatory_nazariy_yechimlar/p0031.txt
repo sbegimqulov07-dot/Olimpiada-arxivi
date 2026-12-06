@@ -1,0 +1,41 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 9. Host-guest chemistry of cucurbiturils as Uzbek hospitality
+1. Mass spectra, one type of carbon and hydrogen and positive Tollens reaction of B correspond
+to the aldehyde group - CHO. This means B is glyoxal. From the figure, you can see that
+cucurbit[6]uril has six rotating links. Formaldehyde connects these fragments. Then C has the
+structure:
+
+
+
+
+where most likely X is oxygen, Y is carbon and Z is nitrogen. In the synthesis of C, 1 mol of
+glyoxal and 2 mol of A are used. If we take this from the structure of C, then A should contain
+eight atoms, of which one atom is most likely oxygen and one carbon atom bound to it, and two
+are nitrogen, which condenses with the aldehyde. Then four atoms remain for hydrogen. Thus,
+the formula of A should be NH2CONH2. This corresponds to urea, meaning salt Y will be
+NH4OCN.
+
+Y: NH4OCN, A: CO(NH2)2, B: (CHO)2.
+
+
+
+
+2. The molar mass of tropicamide is 284 g/mol, and for CB8 1328 g/mol. 285 corresponds to
+[TRH]+ (m/z = (284+1)/1). The peak with 665 with z = 1 does not have a suitable answer, then
+with z = 2 m = 1330 which corresponds to [CB8+2H]2+. Similarly, for peak 807 with z = 1 there
+is no answer, and for z = 2, m = 1614. This corresponds to [TR‧CB8+2H]2+.
+
+3. The equilibria that occur:
+
+TRH+ ⇌ TR + H+                         𝑝𝐾𝑎
+
+TRH+ + CB8 ⇌ TRH+‧CB8                 𝐾TRH+
+
+TR + CB8 ⇌ TR‧CB8                      𝐾TR
+
+
+
+
+                                              31

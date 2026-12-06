@@ -1,0 +1,42 @@
+51th International Mendeleev Olympiad, 2017                                                    Astana
+1st theoretical tour                                                                         Problems
+4.    Calculate LSF for Portland cement of the above composition. Show your calculations.
+      In all calculations, use atomic masses rounded to the nearest integer. The final answers should
+have at least three significant figures.
+
+
+
+
+Problem 8
+      Hydrogen is a promising renewable energy
+source. One of the ways of production of hydrogen is
+photocatalytic decomposition of water. The mechanism
+of the process is presented in figure. Titanium dioxide
+can serve as an example of such a photo-catalyst.
+Under light excitation with photon energy, greater than
+the band gap of the semiconductor (Eg) electrons transfer
+to the conduction band, leaving holes (h+) in the valence band. The efficiency of the process
+decreases because of rapid recombination of the pairs e--h+. For charge separation the catalyst is
+doped by transition metals.
+1.    Choose the metals in the table, addition of which can improve the efficiency of photo-
+catalytic decomposition of water.
+                      Ion       E0(Men+/Me), V                  Ion    E0(Men+/Me), V
+                      Fe3+         -0.037                       Pt2+      1.12
+                      Mn2+         -1.19                        Ru2+      0.445
+                      Co2+         -0.28                        Cu2+      0.521
+                      Ce3+         -2.34                        Ag+       0.7996
+      In the systems, having particles smaller than 100 nm, size effects are often observed –
+dependence of physical-chemical properties of substances from the size of the particles.
+Dependence of the band gap on the size of nanoparticles for an oxide semiconductor is expressed by
+the formula
+                                                                a b
+                                           E g ( R) = E g 0 +     -
+                                                                R2 R ,
+where Eg0 – band gap of the bulk phase, μ = me*∙mh*/(me* + mh*) – reduced mass of the effective
+masses of electron (me*) and a hole (mh*), ε0 – electric constant, ε – dielectric permittivity, е –
+electron charge, R – radius of the particle, a = h2/8m, b = 1.8e2/4pεε0.
+2.    а) Calculate the band gap energy value for TiO2 nanoparticles with R = 2 nm, if Eg0 = 3.0 eV,
+ε = 184, μ = 0.74 me; b) In what direction shifts the wavelength of radiation which initiates
+
+
+                                                       -9-

@@ -1,0 +1,51 @@
+                                                                        Q12-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                           English (Official)
+
+
+
+    12.5     Select the equations that use analogous sets of axes for their linear plots. Give the ex-
+             pression to calculate the slope for every chosen equation:
+             a) First-order kinetics;
+             b) Zero-order kinetics;
+             c) Clausius–Clapeyron equation for phase equilibrium (liquid–gas);
+             d) Clapeyron equation for phase equilibrium (solid–liquid);
+             e) Nernst equation (for potential as a function of one of the concentrations);
+             f) Arrhenius equation.
+
+
+    12.6     Define which set of axes should we use to obtain a linear plot for the equilibrium constant
+             as a function of pressure 𝐾 = 𝑓(𝑃 ). State what is the slope in this case.
+
+
+C. Example mathematical function
+Let’s take another interesting function 𝑦 = 𝑏+𝑥
+                                             𝑎⋅𝑥
+                                                 . Three different linearization techniques could be applied
+to it. The first of these linearization methods gives a slope 1/𝑎, another gives the horizontal intercept
+–1/𝑏, and the third gives 𝑎 as the interception with the vertical axis (see table below).
+
+
+              No.   Linearized equation     Slope   Horizontal intercept    Vertical intercept
+              1                             1/𝑎
+              2                                     –1/𝑏
+              3                                                             𝑎
+
+
+    12.7     Complete this table.
+
+
+
+D. Helix function
+In 1908, an astonishing spiral railway known as the Brusio spiral viaduct was built in the Canton of Switzer-
+land called Graubünden. It became a World Heritage Site of UNESCO in 2008.
+
+
+
+
+A well-known molecule with a similar spiral structure is DNA, which adopts a double helix form.
+The mathematical three-dimensional function describing each helix in DNA is known as a circular helix
+with constant values of radius 𝑟 and pitch 𝑝 (helix height during one complete turn of the helix).

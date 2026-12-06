@@ -1,0 +1,40 @@
+53rd International Mendeleev Olympiad, 2019                                                Saint Petersburg
+2nd theoretical tour                                                                              Solutions
+closeness of the spectrum signal to that of the Si(CH3)4 reference). Substituents other than CH3 in
+the structure of G should be hydrogen-free, and at least one of them should contain nitrogen.
+Running over the number of methyl groups from 1 to 3, one can find a possible solution:
+Si(CH3)3N3 (M 115.2 g/mol). Reaction 8 of formation of oxovanadium(V) azide (indeed, thermally
+unstable compound) becomes evident (0.5 point for each equation, 0.5 point for each compound, 3.5
+points in total).
+                           (8) VOF3 + 3Si(CH3)3N3 → VO(N3)3 + 3Si(CH3)3F
+5.     Compound J is the easiest to be determined, in view of the ratio between the fused V2O5 and
+Cs2CO3:                          V2O5 + 3Cs2CO3 → 2Cs3VO4 + 3CO2
+and J is cesium orthovanadate. The interaction of N2F2 with SbF5 may give a hexafluorostibate(V)
+salt with N2F+ or N22+ as cation. The calculation of the mass fraction of fluorine in (N2F)SbF6 (H)
+supports the former possibility:         N2F2 + SbF5 → (N2F)SbF6
+Mass fraction of fluorine in I is significantly lower than in H. Hence, the I → H transformation
+should be either addition reaction (but mass fraction of fluorine in the hypothetic product N5HSbF7
+is not equal to the given in the task) or substitution of a lighter fragment with a heavier one. A
+reasonable possibility considering that I should contain nitrogen (since it is contained in A5, a
+product of the I + Cs3VO4 interaction) is:
+                                  (N2F)SbF6 + HN3 → (N5)SbF6 (I) + HF
+Correctness of this suggestion is confirmed by the calculation of the mass fraction of fluorine in I
+and the fact that the transformations have been started with cis-isomer of N2F2 (such orientation of
+the substituents facilitates the formation of cyclic cation N5+ in the interaction with linear azide ion).
+It is now evident that the preparation of A5 was attempted via the following exchange reaction:
+                               Cs3VO4 + (N5)SbF6 → (N5)3VO4 + 3CsSbF6
+(the substitution should be complete in view of the qualitative composition of A5) (0.5point for
+each compound, 2 points in total)
+
+
+Problem 3 (author Likhanov M.S.)
+1.     Tetrahedrite is a complex sulfide, so when decomposed by nitric acid, copper turns into
+copper sulfate, and the unknown element falls as an insoluble precipitate. The reaction of the
+precipitate with zinc in hydrochloric acid with the emission of gas and its subsequent decomposition
+during heating and the formation of a metal mirror is a well-known Marsh test, which is a sensitive
+reaction for the detection of arsenic. However, arsenic is soluble in alkaline sodium hypochlorite
+solution, which does not satisfy the conditions of the problem. Another element that, like arsenic,
+behaves in the Marsh test is antimony. It is easy to distinguish arsenic from antimony by dissolving
+the antimony in a sodium hypochlorite solution or in an ammonia solution of hydrogen peroxide.
+
+                                                  - 15 -

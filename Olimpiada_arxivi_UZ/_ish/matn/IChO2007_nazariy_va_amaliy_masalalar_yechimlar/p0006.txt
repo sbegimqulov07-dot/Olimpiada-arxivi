@@ -1,0 +1,43 @@
+Problem 2. Nanochemistry
+Metals of the iron subgroup are effective catalysts of hydrogenation of СО (Fischer-Тropsch
+reaction)
+                                              Fe, Co
+                            CO   + 3H2                     CH 4   + H2 O
+Catalyst (e.g. cobalt) is often used in the form of solid nanoparticles that have a spherical
+structure (fig.1). The reduction in size of the catalyst increases catalytic activity significantly.
+The unwanted side-reaction however involves the oxidation of the catalyst:
+
+                 Co(s)   + H2O (gas)                   CoO(s)     +   H2 (gas)                    (1)
+
+
+Solid cobalt oxide (bulk) is formed in the reaction vessel. This causes an irreversible loss of the
+catalyst’s mass. Solid cobalt oxide can also be deposited on the surface of Co(s). In this case the
+new spherical layer is formed around the surface of the catalyst (see figure 2) and the catalytic
+activity drops.
+
+
+
+
+Let us see how formation of nanoparticles affects the equilibrium of reaction (1). Useful
+equation:
+                                                             2
+                                      G 0 (r ) = G 0 (bulk)  V
+                                                              r
+2.1.1 Calculate the standard Gibbs energy  r G (1) and the equilibrium constant for the
+                                                          0
+
+
+reaction (1) at T = 500 K.
+2.1.2 Calculate the equilibrium constant for reaction (1) when the cobalt catalyst is dispersed
+in the form of spherical particles (Fig.1) of radius
+                      (a) 10–8 m,
+                      (b) 10–9 m.
+The surface tension at the Co-gas interface is 0.16 J/m2. CoO forms a bulk phase.
+
+The mixture of gases involved in the Fischer-Tropsch reaction (CO, CН4, Н2, Н2O) was put into
+a reaction vessel containing the cobalt catalyst. The total pressure is р = 1 bar, temperature is T =
+500 K. The mole fraction of hydrogen (%) in the mixture is 0.15%.
+
+
+
+                                                                            Official English version

@@ -1,0 +1,47 @@
+32nd IChO • Problem 4                                        Student Code
+Table 1
+                           1
+                               H Chemical Shift 
+                           Hydrogens attached to carbon
+
+Methyl                         CH3–C–                     0.9 – 1.6 ppm
+                               CH3–C=O–                   2.0 – 2.4 ppm
+                               CH3–O–R                    3.3 – 3.8 ppm
+                               CH3–OCOR                   3.7 – 4.0 ppm
+Methylene                      CH2–C–                     1.4 – 2.7 ppm
+                               CH2–C=O–                   2.2 – 2.9 ppm
+                               CH2–OR                     3.4 – 4.1 ppm
+                               CH2–OCOR                   4.3 – 4.4 ppm
+Methine                        CH–                        1.5 – 5.0 ppm
+                                                          depending on the
+                                                          substituents. Generally
+                                                          higher than for methyl
+                                                           and methylene
+Alkene                                                    4.0 - 7.3 ppm
+                                                          depending on the substituent
+Aldehyde                       RCHO                      9.0 – 10.0 ppm
+                           Hydrogens attached to oxygen
+
+Alcohols                       ROH                        0.5 -5.0 ppm
+
+Phenols                        ArOH                       4.0 - 7.0 ppm
+
+Carboxylic acids               RCOOH                      10.0 - 13.0 ppm
+
+
+
+                   Selected spin-spin coupling constants
+
+Alkanes                        H-C-C-H vicinal            6 - 8 Hz
+(free notation)
+Alkenes                        trans                      11 - 18 Hz
+                               cis                        6 - 12 Hz
+                               geminal                    0 - 3 Hz
+Aromates                       ortho                      6 - 10 Hz
+                               meta                       1 – 4 Hz
+                               para                       0 – 2 Hz
+
+
+
+
+Final version 17/09/09-13:21                                                      21 of 56

@@ -1,0 +1,51 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 27. Archaeal metabolism
+1. In the 3.5-4 billion years since the emergence of archaea, the Earth's appearance has changed
+dramatically. Moreover, a number of physical parameters, such as temperature, have fluctuated
+cyclically due to alternating glacial and interglacial periods. Radioactivity has gradually
+decreased over this time, as long-lived isotopes gradually decayed, reducing natural background
+radiation. According to the standard model of stellar evolution, the Sun's luminosity increases
+continuously throughout the main sequence.
+
+The chemical composition of the environment has also undergone significant changes: initially,
+there was virtually no oxygen on Earth, the planet's early atmosphere was denser than it is today
+(and therefore had higher atmospheric pressure), the salt composition and pH of the water were
+largely determined by violent volcanic activity, etc. Thus, it is impossible to propose any
+chemical parameter that has been constant for as long as there is life on Earth.
+
+In fact, the only physical parameter that has remained approximately constant throughout the
+entire era of life on Earth is gravitational force. Changes in gravity would only be possible as a
+result of catastrophic events, such as a collision between Earth and a large celestial body,
+ejecting a significant portion of the planet's mass into outer space, but archaea would not have
+survived such a catastrophe. It should be noted that studies in microgravity conditions have
+demonstrated the influence of gravity on the metabolic rate of archaea, including through
+changes in gene expression. Moreover, since gravitational forces have an indirect effect on
+archaea (changes in sedimentation, convection, and nutrient/waste distribution in aquatic
+environments), archaea can easily adapt to changes in these forces, unlike other factors: for
+example, a sharp increase in radiation is more likely to destroy the archaea population.
+
+2. The two-electron reduction of menaquinone essentially corresponds to the conversion of the
+quinone to hydroquinone:
+                                            OH
+
+
+
+                                                          H
+                                            OH            7
+
+                                            MKH2-7
+
+3. Menaquinone is found predominantly in anaerobic organisms (although it is not an obligate
+signature) because its low standard redox potential corresponds to the low standard potential
+terminal electron acceptors (e.g., fumarate, 𝐸°' = +0.03 V) typical of anaerobic respiration. This
+ensures efficient electron transfer under energy-limited conditions. Ubiquinone is characteristic
+of aerobes (which include the vast majority of eukaryotes), in which oxygen (𝐸°' = +0.82 V)
+serves as the terminal electron acceptor in the respiratory chain. Ubiquinone's higher potential
+allows for efficient electron transfer in the aerobic respiratory chain. Thus, menaquinone is
+suitable for the low-potential systems of anaerobes, while ubiquinone is suitable for the high-
+potential systems characteristic of aerobes.
+
+
+                                                 91

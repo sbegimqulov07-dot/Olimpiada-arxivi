@@ -1,0 +1,23 @@
+                                                                         Q8-11
+Theory
+
+
+
+                                                                                            English (Official)
+
+Photosensitisers (PS) offer some advantages over C3 N4 for the reduction of CO2 . Mn(I)-containing com-
+plexes combined with PS can achieve ~23% quantum yield. In this system, reductive quenching of the
+singlet (S1 ) and triplet (T1 ) excited states of a PS by reductant (Red) forms PS•− , which donates electrons
+to CO2 through the Mn(I)-containing complex.
+              𝑘𝑆
+PS(S1 ) + Red −−−→ PS•− + Red•+ 𝑘𝑆 = 2.7 × 109 M−1 s−1
+
+              𝑘𝑇
+PS(T1 ) + Red −−−→ PS•− + Red•+ 𝑘𝑇 = 1.5 × 108 M−1 s−1
+
+The following Jablonski diagram describes the processes occurring in the PS:
+
+
+
+
+𝜏0 (S1 ) = 2.9 ns and 𝜏0 (T1 ) = 84 𝜇s, where 𝜏0 is the emission lifetime in the absence of the quencher.

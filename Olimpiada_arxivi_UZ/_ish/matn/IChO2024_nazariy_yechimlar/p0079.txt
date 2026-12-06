@@ -1,0 +1,56 @@
+                                                                                            Q9-7
+Theory
+
+
+
+                                                                                             English (Official)
+
+
+  9.10   Select how the splitting (i.e., the energy between antibonding and bonding                  4.0 pt
+         orbitals) changes for each type of orbital interaction during the conversion of
+         eclipsed conformation into staggered:
+         a) increases;
+         b) remains unchanged;
+         c) decreases (not to zero);
+         d) decreases to zero.
+         SOLUTION:
+
+
+          E                 x
+                                                    s*
+                       y
+                                            z
+
+
+
+                                                    p*
+
+
+
+
+                                d 2                              d 2
+                                    z                                z
+              d        d                                                  d        d
+                  xz       yz                                                 xz       yz
+
+
+                                                    d*
+                                d                                d
+                                    xy                               xy
+
+                                                    d
+
+                                                    p
+
+
+                                                    s
+
+
+                                        M       M        M   M
+
+
+
+
+         𝜎/𝜎∗ : b (remains unchanged) – 1 pt.
+         𝜋/𝜋∗ : b (remains unchanged) – 2 pt.
+         𝛿/𝛿 ∗ : d (decreases to zero, i.e., d𝘹 𝘺 and d𝘹 ′ 𝘺 ′ are non-bonding) – 1 pt.

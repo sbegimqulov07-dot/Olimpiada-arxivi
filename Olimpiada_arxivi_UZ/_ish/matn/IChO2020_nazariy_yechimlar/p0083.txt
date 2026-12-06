@@ -1,0 +1,56 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                     Problems & Solutions
+
+
+
+8.14. Assuming the catalytic reaction is performed under standard conditions, calculate the
+TOF of the CuPt/C catalyst in terms of only Pt atoms in the hydrolysis of BNH6 by considering
+the volume of the hydrogen gas generated.
+
+                                         67.25 𝑚𝐿
+ 𝑚𝑜𝑙𝑒𝑠 𝑜𝑓 𝐻2 𝑔𝑎𝑠 𝑔𝑒𝑛𝑒𝑟𝑎𝑡𝑒𝑑 = 22.41 𝑚𝐿 = 3.0 𝑚𝑚𝑜𝑙 = 3 × 10−3 𝑚𝑜𝑙 (1 point)
+
+                         0.005×8.2
+ 𝑚𝑜𝑙𝑒𝑠 𝑜𝑓 𝑃𝑡 = [(                )/195.1] = 2.1 × 10−6 𝑚𝑜𝑙 (1 point)
+                           100
+
+
+                  3×10−3 𝑚𝑜𝑙 𝐻
+                         2
+ 𝑇𝑂𝐹 = (2.1×10−6 𝑚𝑜𝑙 𝑃𝑡)×5.0     = 286 𝑚𝑖𝑛−1 (2 points)
+                             𝑚𝑖𝑛
+
+
+ (4 points in total)
+
+ No partial point given if any mistake occurs in the calculation of TOF.
+
+
+8.15. Determine the composition of the alloy nanoparticles by finding x and y in the Cux Pt y
+
+ In a regular fcc unit cell,
+                 8×1
+ 𝐶𝑜𝑟𝑛𝑒𝑟𝑠 = 8 = 1 𝑃𝑡 𝑎𝑡𝑜𝑚
+          6×1
+ 𝐹𝑎𝑐𝑒𝑠 =        = 3 𝑃𝑡 𝑎𝑡𝑜𝑚𝑠
+             2
+ After the replacement surface Pt atoms with Cu atoms,
+
+                 8×1
+ 𝐶𝑜𝑟𝑛𝑒𝑟𝑠 =             = 1 𝑃𝑡 𝑎𝑡𝑜𝑚 (1 point)
+                  8
+            6×1
+ 𝐹𝑎𝑐𝑒𝑠 =          = 3 𝐶𝑢 𝑎𝑡𝑜𝑚𝑠 (1 point)
+             2
+
+
+ Alloy composition = 𝐶𝑢3 𝑃𝑡 (2 points), Cu75Pt25 is also accepted
+
+ (4 points in total)
+
+ No penalty will be given if the calculation of Pt atoms in a regular fcc unit cell or after
+ replacements is not shown.
+
+
+
+
+                                                                                                81

@@ -1,0 +1,61 @@
+                                                    O
+                                      HO
+                                                N
+                                                H
+
+
+
+
+                                                Anandamide
+
+Anandamide has a short-duration neurological effect and has attracted scientists to use
+its structural variants as therapeutic agents to treat neuropathic pain. A series of
+anandamide analogues were synthesized by solid phase synthesis technique, in which the
+starting material is attached to a solid support. After a sequence of reactions building
+larger molecules, the product can be easily separated from the reaction mixture by a
+simple filtration. Then, the solid support is removed by an appropriate reagent.
+The synthetic scheme below depicts the preparation of an analogue (M) of anandamide.
+Solid support is represented as a black ball. CuI and NaI serve as catalysts.
+
+                             Copper-catalyzed cross-coupling reaction
+                                     (Sonogashira coupling)
+
+                                                         CuI (cat.)
+                   R1         H        +   R2 X                            R1          R2
+                                                          base
+   Note: More commonly, the reaction employs a palladium catalyst as well as copper co-catalyst.
+
+
+
+                                                          Cl
+                                      OH
+
+                                  O                                       OH                 PBr3
+        CH2OH
+                      DIC, DMAP
+                                                E             CuI, NaI, K2CO3
+                                                                                     F                      G
+
+
+                               PBr3                                                    TFA
+          OH
+                      H                     I                                   J                   K
+CuI, NaI, K2CO3                                     CuI, NaI, K2CO3
+
+
+                            H2
+  SOCl2
+                  L     Lindlar cat.
+                                           M
+    N                                                   DIC                     DMAP           TFA
+    H
+
+                                                                                 N
+                                                                                                   O
+                                                    N C N
+                                                                                             F3C       OH
+                                                                                 N
+
+
+
+56th IChO Preparatory Problems                                                                          111

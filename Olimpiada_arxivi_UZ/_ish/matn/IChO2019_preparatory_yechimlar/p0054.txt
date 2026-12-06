@@ -1,0 +1,47 @@
+Problem P3: Aspirin® tablet
+8. Let us take V1 = 19.80 mL as a typical value for V1.
+   The reaction equation for the standardization of the sodium hydroxide solution is:
+                                HO−(aq) + H3O+(aq) = 2 H2O(l)
+   At the equivalence point:
+                                         𝑛HO− = 𝑛H3 O+
+                                   𝑐HO− × 𝑉HO− = 𝑐H3 O+ × 𝑉1
+                                               𝑉1 × 𝑐H3 O+
+                                      𝑐HO− =
+                                                  𝑉HO−
+                                          19.80 mL × 0.200 M
+                                 𝑐HO− =
+                                                10.00 mL
+                                        𝑐HO− = 0.396 M
+
+9. During step 2., 2 equivalents of hydroxide ions react with acetylsalicylic acid (1 equivalent
+   for the saponification and 1 equivalent for the reaction with the carboxylic acid).
+
+
+
+
+    With phenolphthalein as indicator, salicylate and acetate ions are not titrated.
+    Let us take V2 = 11.75 mL as a typical value for V2.
+    In the titration flask:
+                                        𝑛remaining HO− = 𝑐H3 O+ × 𝑉2
+                                 𝑛remaining HO− = 0.200 M × 11.75 mL
+                                        𝑛remaining HO− = 2.35 mmol
+    Therefore:
+                          𝑛remaining HO− = 𝑛added HO− − 2𝑛acetylsalicylic acid
+                                                    𝑛added HO− − 𝑛remaining HO−
+                            𝑛acetylsalicylic acid =
+                                                                  2
+                                                 20.00 mL × 0.396 M − 2.35 mmol
+                       𝑛acetylsalicylic acid =
+                                                                  2
+                                     𝑛acetylsalicylic acid = 2.79 mmol
+    The mass amount is derived directly:
+                     𝑚acetylsalicylic acid = 𝑀acetylsalicylic acid × 𝑛acetylsalicylic acid
+                          𝑚acetylsalicylic acid = 180.2 g mol−1 × 2.79 mmol
+                                       𝑚acetylsalicylic acid = 503 mg
+
+15. TLC obtained:
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                 54

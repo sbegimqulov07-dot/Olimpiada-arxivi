@@ -1,0 +1,63 @@
+      H3C    CH 2   CH     CH2    D   D           H3C   CH2       CH   CH2   D   D
+                                                                  .    .
+                                                                             .   .
+                    catalyst
+
+
+
+
+                                                                                            H3C   CH        CH   CH2 D
+
+
+                                                                                                        1
+
+                                             -H
+
+
+
+
+                                                                                            H3C   CH2       CH   CHD
+
+                                                                                                        2
+
+
+
+The fraction of surface sites that are occupied by adsorbed gas molecules (θ) may be
+described in a simple way by using the Langmuir isotherm:
+        K⋅p
+θ=                               p: gas pressure, K: adsorption-desorption equilibrium constant
+       1+ K ⋅ p
+7.5         Write down a corresponding formula for the fraction θ(i) of surface sites that are
+            occupied by the gas i, if two or more gases are adsorbed on the catalyst.
+
+
+
+
+Problem 8: Kinetics of an Enzymatic Reaction
+The mechanism of an enzymatic reaction may be described as:
+
+
+
+S is the substrate, E is the enzyme, ES is the complex formed by S and E, and P is the
+product. k1, k-1 and k2 are the rate constants of the elementary reactions.
+The rate of the enzymatic reaction, r, can be expressed as a function of the substrate
+concentration, c(S):
+
+
+       dc( P )                   c( S )
+r =            = k 2c T ( E )
+         dt                   K M + c( S )
+                                                              r
+
+
+
+
+t is the time,
+c(P) is the product concentration,
+cT(E) is the total enzyme concentration
+and KM = (k-1 + k2)/k1.                                                              c(S)
+
+
+
+
+14

@@ -1,0 +1,44 @@
+IChO-2015
+
+
+     5            4.0                    1.0                 5.0                  5.0
+     6            1.0                    0.8                 5.0                  5.0
+     7            1.0                    1.0                 5.0                  5.0
+     8            1.0                    4.0                 5.0                  5.0
+     9            1.0                    6.0                 5.0                  5.0
+  10              1.0                    8.0                 5.0                  5.0
+  11              1.0                    1.0                 1.0                  5.0
+  12              1.0                    1.0                 2.0                  5.0
+  13              1.0                    1.0                 5.0                  5.0
+  14              1.0                    1.0                 6.0                  5.0
+  15              1.0                    1.0                 8.0                  5.0
+  16              1.0                    1.0                 10.0                 5.0
+
+
+C.       Determination of the reaction orders
+1) Adjust the temperature of the thermostated cell unit to 25 oC.
+
+
+2) Place the flasks with the stock solutions in the thermostat and let the solutions attain the desired
+temperature. Check the temperatures inside the flasks from time to time with the thermometer.
+Always carefully wash the thermometer with water before placing it in the next flask.
+
+
+3) When ready with the temperature of the solutions, use the spectrophotometer cell to prepare the
+mixture containing KMnO4, NaOH, and NaClO4 in concentrations as indicated in the corresponding
+line in the Table. Add the Norfloxacin solution last (note that its introduction initiates the reaction)
+and promptly place the cell into the thermostated cell holder.
+
+
+Note. If a thermostated cell holder is not available, fulfill the task at room temperature having in
+mind that temperature alterations will produce only slight effect on the results of kinetic studies.
+
+
+4) Immediately start recording the absorbance at the wavelength of 525 nm. Continue measuring
+till the absorbance remains constant (A∞).
+
+
+5) Plot the obtained data as the dependence of log(At – A∞) on time (At is the reaction mixture
+absorbance at time t).
+
+                                                  68

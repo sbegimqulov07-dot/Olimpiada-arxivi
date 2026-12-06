@@ -1,0 +1,41 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+1st theoretical tour                                                                             Solutions
+Problem 1 (author Likhanov M.S.)
+1.    The problem can be solved in different ways, knowing the chemical properties of an unknown
+metal, or by calculating from the given data of the interaction of substance C with sodium fluoride
+in hydrochloric acid solution. It is easy to assume that the first two reactions are the sequential
+decomposition of X oxalate crystallohydrate, the first one passed with splitting out of water
+molecule (up to 100ºC) and the last one is subsequent formation of X oxide (substance C). Looking
+through the oxidation state of an unknown metal, we find that with an oxidation state of +3, we can
+write down the following reactions with 6 and 12 equivalents of sodium fluoride:
+                              X2O3 + 6NaF +6HCl = 2XF3 + 6NaCl +3H2O
+                           X2O3 + 12NaF + 6HCl = 2Na3XF6 + 6NaCl + 3H2O
+Solving the equation of the ratio of weights for complex and simple fluoride of X, we find the mass
+                          3∙23 + x + 6∙19
+of an unknown metal:         x + 3∙19     = 2.235, x = 44.98, therefore, unknown metal – Sc. This is also
+
+confirmed by the properties of scandium, since its fluoride and oxalate are insoluble in water.
+      Thus C – Sc2O3, D – ScF3, E – Na3ScF6. Stepwise decomposition of scandium oxalate
+crystallohydrate:
+                                  Sc2(C2O4)3∙nH2O = Sc2(C2O4)3 + nH2O
+based on the calculation of the mass loss of 20%, we get that n = 5, then A – Sc2(C2O4)3∙5H2O,
+B – Sc2(C2O4)3. Decomposition of scandium oxalate on the air:
+                                   2Sc2(C2O4)3 + 3O2= 3Sc2O3 + 12CO2
+Synthesis of scandium from fluoride by calcium thermic reaction:
+                                        2ScF3 + 3Ca = 3CaF2 + 2Sc
+(0.6 points for each compound and 0.5 points for each equation of reaction, 6.1 points in total)
+2.    The easiest way to determine the composition of subchloride F:
+                             4ScCl3 + 3Sc = Sc7Cl12, F – Sc7Cl12 or ScCl1.714
+      It is interesting to note that the crystal structure of Sc7Cl12 contains a cluster fragment of
+Sc6Cl18. Scandium atoms form an octahedron, and chlorine atoms occupy bridged or terminal
+positions:
+
+
+
+
+      From the loss of mass during the decomposition of Sc7Cl12, it is not difficult to show the
+composition of compound I: Sc7Cl12 = 7ScClx + yCl2. Thus, decomposition of 1 mol of Sc7Cl12
+leads to formation of 2.5 mol of Cl2, from that formula of I – ScCl immediately follows.
+
+
+                                                   -1-

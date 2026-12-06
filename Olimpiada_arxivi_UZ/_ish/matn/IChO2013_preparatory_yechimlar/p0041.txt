@@ -1,0 +1,42 @@
+                                                                                                                    41
+Problem 22. Introduction to translation
+
+
+1.     There are 43=64 different three-nucleotide combinations of 4 nucleotides. Only 61 codons
+encode amino acids added to the growing polypeptide chain. 3 remaining combinations are
+STOP codons determining termination of the translation process.
+
+2.     No, because of redundancy of the genetic code: most amino acids are encoded by several
+codons.
+
+3.     Leucine is encoded by 6 different codons, thus it is delivered to a ribosome by 6 different
+tRNAs. Being encoded by only 1 codon, methionine is transported by a sole tRNA. In some
+organisms the latter codon is also responsible for the translation start, encoding the N-terminal
+amino acid N-formylmethionine. Still, methionine and N-formylmethionine are transported by
+different tRNAs.
+
+4.     The equations of consecutive reactions are:
+amino acid + ATP = aminoacyl adenylate + PPi (inorganic pyrophosphate)                                        (1)
+aminoacyl adenylate + tRNA = aminoacyl tRNA + AMP                                                             (2)
+
+
+
+                                         O   O             O
+                        O                                                                   A
+                                    O    P O P O           P   O
+              H3N   CH C    O
+                                +                O                     CH2
+                                         O                 O                    O
+                    R                                                      H            H               (1)
+                                                                       H                 H
+                                                                           OH           OH
+
+                                             O        O
+                                                                                    A
+                                H3N CH C         O    P    O
+                                                                                                    O     O
+                                                      OH       CH2
+                                     R                                     O
+                                                                   H           H            +   O   P O P O
+                                aminoacyl adenylate            H                H                   O     O
+                                                                   OH          OH

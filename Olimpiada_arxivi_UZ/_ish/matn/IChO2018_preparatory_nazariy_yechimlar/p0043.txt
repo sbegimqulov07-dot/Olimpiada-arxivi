@@ -1,0 +1,34 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 21. Fluorinated radiotracers
+21.1 18O (18-fluorine is synthesized by the following reaction: 18O + p → 18F + n)
+21.2 𝜏1/2 (18F) = 6 586 s
+       k = ln 2 / (6 586 s) = 1.052 × 10−4 s−1
+       n = N / NA = 300 MBq / (1.052 × 10−4 s−1 × 6.022 × 1023 mol−1) = 4.73 × 10−12 mol
+21.3 Heat of combustion of glucose = 2 800 kJ mol−1
+       Chemical energy of one glucose molecule:                 Ec = 2 800 kJ / NA = 4.650 × 10−18 J
+       Energy of γ-photons per one glucose molecule:            Ep = 2 × me × c2 = 1.637 × 10−13 J
+       Calculation of time:
+       Total chemical energy of 18O-glucose = Total energy of not yet released γ-photons
+       Ec × N(glucose) = Ep × N(18F)
+       Ec × [N0(18F) − N(18F)] = Ep × N(18F)
+       Ec × N0(18F) × (1 − e−kt) = Ep × N0(18F) × e−kt
+       Ec = Ep × e−kt + Ec × e−kt
+       Ec / (Ec + Ep) = e−kt
+       ln [Ec / (Ec + Ep)] = − k × t
+       t = ln [(Ec + Ep) / Ec] × (1 / k) = ln (35 213) / (1.052 × 10−4 s−1) = 9.95 × 104 s = 27 h 38 min
+21.4 See structures below. X can be any K+ chelator (e.g. 18-crown-6 ether), not only
+     [2.2.2]cryptand shown below.
+
+
+
+
+21.5
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                     www.50icho.eu             42

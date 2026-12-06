@@ -1,0 +1,33 @@
+                                                                                     Q6-2
+IChO
+
+
+
+                                                                                                 English (Official)
+
+
+Let ΔO and CFSEO be the energy separation of the d-orbitals of Mn+ and the crystal-field stabilization
+energy in a 𝑂h field, respectively. Let ΔT and CFSET be those in a 𝑇d field.
+
+    A.1     Calculate |CFSEO −CFSET | = ΔCFSE in terms of ΔO for Cr2+ , Mn2+ , and Co2+ ;                6pt
+            assume ΔT = 4/9ΔO .
+
+
+ The d-orbitals of a six-coordinate octahedral complex split into two groups eg (d𝑥2 −𝑦2 , d𝑧2 ), and t2g
+ (d𝑥𝑦 , d𝑦𝑧 , d𝑧𝑥 ) with an energy separation of ΔO . The energies of the eg and t2g orbitals relative to the
+ barycenter are +0.60ΔO and –0.40ΔO , respectively. Likewise, the d-orbitals of a four-coordinate tetra-
+ hedral complex split into two groups t2 (d𝑥𝑦 , d𝑦𝑧 , d𝑧𝑥 ) and e (d𝑥2 −𝑦2 , d𝑧2 ) with an energy separation
+ of ΔT . The energies of the t2 and e orbitals relative to the barycenter are +0.40ΔT and –0.60ΔT , re-
+ spectively. Therefore, in the case of a high-spin electron configuration, CFSEO and CFSET for Cr2+
+ (3d4 ∶ t2g 3 eg 1 or e2 t2 2 ) are –0.60ΔO and –0.40ΔT (= –0.18ΔO ), respectively. CFSEO and CFSET for Mn2+
+ (3d5 ∶ t2g 3 eg 2 or e2 t2 3 ) are both zero. CFSEO and CFSET for Co2+ (3d7 ∶ t2g 4 eg 3 or e4 t2 3 ) are –0.80ΔO
+ and –1.2ΔT (= –0.53ΔO ), respectively. Accordingly, |CFSEO −CFSET | = ΔCFSE values for each metal ion
+ are,
+ Cr2+ : |–0.60ΔO – (–0.18ΔO )| = 0.42ΔO , Mn2+ : 0, Co2+ : |–0.80ΔO – (–0.53ΔO )| = 0.27ΔO
+
+ 6 points in total: 2 points each for ΔCFSE of the three divalent metal ions.
+
+
+    A.2     A linear relationship is observed by plotting ln𝐷 against ΔCFSE / ΔO in the Carte-           3pt
+            sian coordinate system shown below.
+            Estimate 𝐷 for Co2+ .

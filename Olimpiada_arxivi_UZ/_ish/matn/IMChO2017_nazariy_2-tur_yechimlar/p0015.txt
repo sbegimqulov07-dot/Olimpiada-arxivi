@@ -1,0 +1,50 @@
+     th
+51 International Mendeleev Olympiad, 2017                                                          Astana
+2nd theoretical tour                                                                             Solutions
+                                                                                           OH
+
+                                                                   HO            O
+
+
+
+                                                               Z       OH O
+             Y
+6.        Since the anomeric configuration is not specified, both a- and b-pyranosides are possible.
+With an account for two types of phenolic hydroxyl groups in resveratrol, 2×2= 4 different structures
+are possible (0.5 points).
+7.        A is a monosaccharide with the general formula of (CH2O)n, containing 6.71% H by mass. A
+is a ketose. According to the Acetobacteraceae metabolism, the carbonyl group is formed by
+oxidation of the hydroxyl one (note the ethanol→acetaldehyde transformation). B can be
+represented as CnH2n+2On. Then:
+                               1.008∙(2∙n + 2) 6.71 + 2.05
+                                               =
+                               30.03∙n + 2.016     100
+and n = 3. Thus, A is dihydroxyacetone (the only ketose with 3 C atoms), and B is glycerol
+(0.5 points for the calculations, 1 point for each of A and B, 2.5. points in total).
+                     HO          OH
+                           O
+                                A
+8.        Formation of hemiketal is behind dimerization of A (1 point):
+                                                     O
+                                              HO              OH
+                                                         O
+                                                OH            OH
+
+
+
+
+Problem 2 (author Garifullin B.N.)
+1.        Since the HCV RNA fragment is given in the 5'→3' direction, the miR-122 must follow the
+reverse 3'→5' direction due to anti-parallel orientation of complementary chains (0.5 point).
+2.        Let us rewrite the miR-122 sequence according to the answer in i. 1:
+                               3'-UGUUUGUGGUAACAGUGUGAGGU-5'.
+          Next, one can exclude from consideration the stem-loop fragment of the viral RNA containing
+six consecutive G-C pairs, since their disruption is thermodynamically unfavorable. Rewriting the
+rest parts as the totally complementary RNA chain, one gets:
+                 3'-UGGA-…-AUUAU-…-CUGUGAGGUGGUACUUAGUGAGGGG-5'
+          The matching is unambiguous for the first molecule:
+miR-122           3'-UGUUUGUGGUAACAGUGUGAGGU-5'
+compl. RNA 3'-UGGA-…-AUUAU-…-CUGUGAGGUGGUACUUAGUGAGGGG-5'
+          With due account for the fragment left, there is only one option for the second molecule:
+
+                                                     - 15 -

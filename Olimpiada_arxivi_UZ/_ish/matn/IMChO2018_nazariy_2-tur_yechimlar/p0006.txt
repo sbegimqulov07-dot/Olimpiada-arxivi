@@ -1,0 +1,46 @@
+52nd International Mendeleev Olympiad, 2018                                                                        Minsk
+2nd theoretical tour                                                                                            Solutions
+consideration compounds containing fragments of saturated ethers. Thus, either primary or
+secondary hydroxyl group must be present in B.
+      Decarboxylation of D affords an aldehyde or ketone (the compound E). Monoaldehydes
+always contain at least two types of hydrogen atoms. Thus, it is dimethylketone (acetone) formed as
+a result of acetoacetic acid (D) decomposition, the latter being the product of β-hydtroxybutyric
+acid (B) oxidation:
+                                 COOH                               COOH
+                           OH              B              O                D                       O E
+The compounds B – D form the so-called group of ketone bodies.
+      Since it is not clear from the text which of alcohol groups in butanediol-1,3 (A) is involved in
+the ester bond formation, there are two valid structures of X:
+                            O                                                          O             OH
+                                               (1)                                                        (2)
+                     OH O                OH                             OH O
+      For your information: the isomer (1) was used to prepare Ketone (1 point for each of A and
+two X structures, 3 points in total).
+4.    The equation of acetyl-CoA formation is:
+                                     S                                                         S
+                                         CoA + HS CoA                              2               CoA
+                           O     O                                                         O
+Thus, two molecules of acetyl-CoA are formed from one molecule of B, and four molecules of
+acetyl-CoA from one molecule of X. 25 g or 0.14 moles of X (M=176 g/mol) are found in one
+Ketone bottle. Disregarding all other processes but complete aerobic oxidation of acetyl-CoA, one
+gets the energy value of one bottle as:
+                          E (bot.) = 4 ∙ 0.14 mol ∙ 360 kJ/mol = 135 kJ
+Maintaining a constant speed is the most rational strategy leading to the best possible result. The
+average speed that allows being within the desired time at the marathon distance is 42.2 km / 2.3 h
+≈ 18 km/h, which corresponds to the energy consumption of 95 kJ/min. Then, the number of bottles
+needed is:
+                                                     95 kJ/min ∙ 140 min
+                                         n(bot.) =         135 kJ        ≈ 100
+
+Of course, this is an overdone estimation, since organism of a running man switches on various
+mechanisms of energy generation, oxidation of exogenic ketone bodies hardly being the major one.
+However it was found that using Ketone allowed top cyclers covering by 400 meters (2%) longer
+distance in 30 minutes as compared to that after conventional energetic drink based on
+carbohydrates and fats (3 points).
+5.    (0.5 points)                                                             O
+                                                                H
+                                                                    O              OH
+                                                                                   n
+
+
+                                                          -6-

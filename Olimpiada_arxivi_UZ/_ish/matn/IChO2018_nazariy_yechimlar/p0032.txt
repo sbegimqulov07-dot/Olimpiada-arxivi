@@ -1,0 +1,52 @@
+                                                                               XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+       Calculation:
+       The mole fraction is the sum of the distribution coefficients of [CuCl3]− and [CuCl4]2−:
+       ([[CuCl3]−] + [[CuCl4]2−]) / c(Cu2+) = (3 [Cl−]3 + 4 [Cl−]4) / (1 + 1 [Cl−] + 2 [Cl−]2+ 3 [Cl−]3 +
+       4 [Cl−]4) = (0.69 × 43 + 0.055 × 44) / (1 + 2.36 × 4 + 1.49 × 42 + 0.69 × 43 + 0.055 × 44) =
+       = 58.24 / 92.52 = 0.63
+
+
+
+
+       Mole fraction: 0.63
+                                                               (answer with 2 digits after decimal point)
+       4 points for completely correct answer; −1 point for the wrong mole fraction obtained by the correct
+       procedure
+
+
+
+The mixture containing Cu2+ and Zn2+ ions and their respective chlorido complexes was separated
+with an anion exchange resin. Dry resin in OH− form was dispersed in water and the suspension was
+transferred into a column. To occupy all sites with Cl− ions (i.e. to obtain resin in a Cl− form), the resin
+was washed with hydrochloric acid and then with deionized water to wash out all the unbound Cl−
+ions.
+4.3   Everything was initially at laboratory temperature before washing with hydrochloric acid. Does
+      the column temperature change during the washing with hydrochloric acid?
+      ☐ No.
+      ☐ Yes, the temperature decreases.
+      ☒ Yes, the temperature increases.
+      1 point for the correct answer
+
+
+
+The mixture containing Cu2+ and Zn2+ ions and their respective chlorido complexes was transferred
+onto the resin-filled column. Hydrochloric acid solution was used as an eluent.
+Using the simple experimental formula below, you can calculate quantities that determine average
+elution properties of both copper species and zinc species on the column.
+The retention volume VR (the mobile phase volume at which 50% of the compound has been eluted
+from the column) can be calculated as follows:
+                                          VR = Dg × mresin,dry,OH form + V0
+4.4   Using the average mass distribution coefficients Dg (Dg(Cu species) = 17.4 cm3 g−1,
+      Dg(Zn species) = 78.5 cm3 g−1), calculate the retention volumes VR in cm3 of both copper
+      species and zinc species. The mass of dry resin in OH− form mresin,dry,OH form = 3.72 g and the
+      void volume of a column V0 = 4.93 cm3.
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                       31

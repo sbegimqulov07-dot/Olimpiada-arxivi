@@ -1,0 +1,33 @@
+Here, A collides with a diatomic molecule BC, producing a new diatomic molecule AB and monatomic
+C. Assuming that the three atoms are always on the same line, two degrees of freedom allow us to
+completely determine the arrangement of the three atoms in the reaction process. In Figure 3, the
+vertical axis represents the internuclear distance of AB while the horizontal axis represents the
+internuclear distance of BC.
+Thus, the structural change in the reaction can be interpreted as a pathway on the potential energy
+plane. Fukui has defined this pathway as the intrinsic reaction coordinate (IRC).
+
+6.        As a reaction path, consider a path that always minimizes the potential energy in any direction
+          other than the reaction path. Sketch this path in the figure below.
+
+           5.0
+
+           4.0
+
+           3.0
+R (A-B)
+
+
+
+
+           2.0
+
+           1.0
+
+
+              0         1.0       2.0 3.0 4.0                 5.0
+                                     R (B-C)
+
+
+
+
+                                                      30

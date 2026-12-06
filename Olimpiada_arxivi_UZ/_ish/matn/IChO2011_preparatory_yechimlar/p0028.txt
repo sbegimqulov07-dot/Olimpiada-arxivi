@@ -1,0 +1,53 @@
+                                                            Preparatory Problems, Theoretical
+
+
+
+d) Calculate the molar concentration(s) of arsenic(III) species suggested in (b).
+
+
+For H3AsO3, single predominant species, concentration will be
+
+
+e) Calculate the molar concentration(s) of predominant arsenic(V) species suggested in (c).
+
+
+                  [H sO   ]
+pH pKa2           [       ]
+                              [H sO ] [H             sO ]
+
+[H sO ]
+
+6.50 6.96         (                   )
+
+x = [HAsO42-] = 1.48 x 10-8    · -1       [H    sO ] 5.74
+
+
+f)Other species will
+    arsenic(III)     be at insignificant
+                 is known                concentration
+                            to be significantly        levels.
+                                                more toxic to human as compared to arsenic(V). Is
+   it advantageous or disadvantageous to have oxidizing agents such as dissolved oxygen
+   in water?
+
+
+As(III) will be oxidized to As(V) if oxidants are added. The content will become less toxic, thus
+it is advantageous to have oxidants in the medium.
+
+
+
+
+Problem 10            Amphoteric lead oxide
+In aqueous media, Pb2+ ions form a precipitate, PbO, which is an amphoteric oxide. In acidic
+medium, only Pb2+ species is present; with increasing pH, PbO and Pb(OH) 3- are formed in
+appreciable quantities. The important equilibria for lead species in aqueous medium are
+given below:
+Reaction 1     PbO(s) + H2O(l)            Pb2+(aq) + 2 OH-(aq)               Ksp = 8.0×10-16
+Reaction 2     PbO(s) + 3H2O(l)                Pb(OH)3-(aq) + H3O+(aq)       Ka = 1.0×10-15
+
+a) The amphoteric PbO completely dissolves when pH is sufficiently low. When initial
+   concentration of Pb2+ is 1.00×10-2 mol·L-1, what is the pH at which PbO starts to
+   precipitate?
+
+
+                                                     28

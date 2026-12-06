@@ -1,0 +1,58 @@
+                                                                        Q16-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                           English (Official)
+
+Diffusion of Oxygen Isotopes
+Perovskites, a class of oxides with general formula ABO3 , where A and B are metals, have long been
+proposed as cathodes in solid oxide fuel cells. One way in which perovskites are studied is through solid
+state isotope exchange experiments. Solid state isotope exchange is conducted by allowing perovskite
+to come into contact with isotopically labelled oxygen at a defined temperature for a certain period of
+time. After the experiment, the isotopic composition of the gas phase is studied.
+In a particular experiment, 0.4860 g of SmCoO3 with a density of 8.06 g·cm−3 were reacted with 18 O2 in a
+reactor with a volume of 1.500 L at a pressure of 528.56 mbar for two hours at a constant temperature of
+298.0 K. After the reaction, the gas mixture consisted of three different compounds with partial pressure
+of p(18 O2 ) = 512.70 mbar, p(16 O2 ) = 2.640 mbar and m(18 O16 O) = 27.21 mg.
+
+    16.1     Calculate how many oxygen atoms were exchanged during the reaction and write a sto-
+             ichiometric formula of the isotope-exchanged perovskite in form of SmCo16 O𝑥 18 O𝑦 (𝑥, 𝑦
+             not necessarily integers). Assume that the perovskite initially contained only 16 O oxygen
+             atoms and neglect the volume of the solid.
+
+The isotope exchange reaction between the solid and the gas phase takes place on the surface of the
+perovskite. In the first step of the exchange process, molecules containing 18 O isotopes travel, or diffuse,
+from the areas with a higher fraction of 18 O isotopes, to the area near the solid, where the 18 O isotope
+fraction is lower due to the continuous isotope exchange with the perovskite.
+The rate of diffusion can de described using diffusion coefficient 𝐷(𝑚2 ⋅ 𝑠−1 ). The average time needed
+for a molecule in gas phase to travel to the distance 𝐿 by diffusion mechanism is related to 𝐷 as 𝑡 = 𝐿𝐷 ,
+                                                                                                        2
+
+
+
+and for gaseous oxygen the diffusion coefficient may be calculated as follows: 𝐷 = 𝐴 ⋅ √1𝑀 ⋅ 𝑇 𝑝 , where
+                                                                                                3/2
+
+
+
+𝐴 = 2.23 ⋅ 10−3 m2 s−1 mol−1/2 g1/2 K−3/2 Pa, where 𝑀 , 𝑇 , 𝑝 correspond to molar mass (g·mol−1 ), absolute
+temperature (K) and total pressure (Pa), respectively.
+
+    16.2     Select the correct ratio between the diffusion coefficients of different dioxygen isotopo-
+             logues.
+                 □ 𝐷(16 O2 ) > 𝐷(16 O18 O) > 𝐷(18 O2 )
+                 □ 𝐷(18 O2 ) > 𝐷(16 O18 O) > 𝐷(16 O2 )
+                 □ 𝐷(16 O2 ) = 𝐷(16 O18 O) = 𝐷(18 O2 )
+
+
+    16.3     Calculate the average time needed for a 18 O2 molecule to travel from the center of the
+             reactor to the wall in the experiment described in task 1. Assume that the reactor has a
+             spherical shape and neglect the volume of the perovskite.
+
+Once in the vicinity of the surface, an oxygen molecule first has to adsorb to the surface before isotope
+exchange can take place. This adsorption can be measured via infrared vibrational spectroscopy.
+When 16 O2 is contacted with a perovskite, one often observed peak in the infrared spectrum can be found
+at 2237 cm−1 , which indicates that a superoxide-anion O−
+                                                        2 was formed that coordinates to a surface metal
+species.

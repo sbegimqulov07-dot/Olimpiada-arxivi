@@ -1,0 +1,71 @@
+IChO-2015                                                  Solutions to Preparatory Problems
+
+(here water is not a solvent but a product, therefore, it enters the expressions for equilibrium
+constants).
+
+
+The equilibrium yield of monoester is:
+                                                 [A][E]
+                                                      K1
+          [M]          [M]                       [H 2O]                          1
+       =      =                 =                                  =
+          [A]0   [A]  [M]  [D]            [A][E]         [A][E] 2
+                                                                      [H 2O]
+                                                                              1  K2
+                                                                                       [E]
+                                   [A]  K1         K1K 2       2
+                                            [H 2O]         [H 2O]     K1[E]           [H 2O]
+
+                                             1
+Denote [H2O] / [E] = x, then ( x ) =                 . By differentiating with respect to x, we find that
+                                          x     K
+                                             1 2
+                                          K1     x
+                                                                     1
+this function has maximum value at x =       K1K2 : max =               . At K1 = K2 = 20, the maximum
+                                                                   K
+                                                              1 2 2
+                                                                   K1
+
+yield of monoester is: max = 1/3.
+
+
+Substituting the optimal ratio [H2O] / [E] into the equilibrium constants, we find the relations:
+
+                    K1
+       [M] = [A]       ,      [D] = [A].
+                    K2
+
+From the material balance with respect to water we get:
+                                          K1 
+       [H2O] = [M] + 2[D] = [A]  2          ,
+                                          K2 
+
+                [H 2O]        2      1 
+       [E] =           = [A]             
+                 K1K 2        KK     K 2 
+                               1 2
+
+
+The initial concentrations of ethanol and acid are:
+                                      2      1           K
+       [E]0 = [E] + [M] + 2[D] = [A]               [A] 1  2[A] ,
+                                      KK     K 2        K2
+                                       1 2
+
+
+                                                 K1
+       [A]0 = [A] + [M] + [D] = [A]  [A]            [A] .
+                                                 K2
+
+And the optimal ratio is:
+
+                         2     1    K1
+                                     2
+               [E]0     K1K 2 K 2   K2                      1
+        X =         =                              = 1          .
+               [A]0                  K1                    K1K 2
+                             2
+                                     K2
+
+                                                     13

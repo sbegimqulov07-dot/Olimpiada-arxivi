@@ -1,0 +1,39 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+
+
+
+      Both PAHs have fully conjugated carbon-carbon bonding: redraw coronene and
+      corannulene, ensuring that your drawings have as many C=C bonds as is
+      consistent with complete conjugation (including conjugation of each carbon atom
+      on the central polygon). Now, from the number of C atoms, rings, and double
+      bonds, predict the number of hydrogens on each molecule, and draw in the
+      hydrogen atoms to satisfy any valence-unsatisfied C atoms. Does the number of
+      H atoms added tally with the prediction of the formula derived in b)?
+e).   The two PAHs drawn above are shown as though they were both flat: in fact, one
+      is flat, while one is not [though it is not very severely distorted from planarity].
+      Which PAH is not flat, and why?
+f).   Now, using your flat drawing of a non-flat PAH as inspiration, draw cubane as
+      thought it were flat: do not attempt to introduce any perspective, but preserve the
+      integrity of all C-C and C-H bonds which cubane possesses. The drawing which
+      you produce may well look quite distorted [and so it should - you are drawing a
+      highly 3-dimensional structure as though it occupied only two dimensions!], and
+      it should not feature any instances of bonds crossing other bonds. From your flat
+      drawing of cubane, tally the number of rings present in this molecule. Does this
+      agree with your answer in a)? Does it agree with b)?
+g).   A further check: determine the maximum number of C-C bonds which may be
+      broken in each of coronene and corannulene before the molecule must fall into
+      two fragments ie. without fragmenting the carbon skeleton. [Do not make any
+      distinction between double bonds and single bonds in doing this.] Redraw the
+      carbon skeletons of these PAHs, minus these bonds, to ensure that all carbon
+      atoms are still connected. Is there a relationship between the number of bonds
+      which may be broken and the number of rings (and if so, what is the
+      relationship)?
+h).   How many bonds in cubane can be broken without fragmenting the carbon
+      skeleton? Does this give a ring number, r, in agreement with a), c), and f)?
+i).   Now consider dodecahedrane, C20H20:
+
+
+
+
+16                                                       Melbourne, Australia, July 1998

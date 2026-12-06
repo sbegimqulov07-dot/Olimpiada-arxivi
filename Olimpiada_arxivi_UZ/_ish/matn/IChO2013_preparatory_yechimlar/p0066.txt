@@ -1,0 +1,58 @@
+                                                                                                   66
+
+
+Problems 31-33. Melting points and yields of the products
+
+
+     Problem #                    Product                      Melting point, °С        Yield, %
+        31           N-[(E)-Phenylmethylene]aniline                 51-53                  85
+        32           Osazone of D-glucose                          205-207                 62
+        33           Acetone derivative of mannose                 118-120                 79
+        33           Acetone derivative of cysteine                148-150                 68
+
+
+
+
+Problem 31. Formation of double carbon-nitrogen bond
+
+
+1.     Hemiaminal.
+
+
+                                       O
+                                                                        OH
+
+                                 R           R                  R                 R
+
+
+                                                                H       N         H
+
+           NH3                                                          R'
+                                       NH2
+
+           R'           H+             R'
+
+                                                           H            H
+                                 OH                             O
+
+                        R             R          H+        R            R
+
+                                 N                              N
+                H+                                                                    H2O
+                         H            R'                   H            R'
+
+                        hemiaminal
+
+
+
+
+                             R        R                        R             R
+
+
+
+                                                      H+            N
+                                 N
+                            H         R'                                     R'
+
+
+The rate-determining steps are:

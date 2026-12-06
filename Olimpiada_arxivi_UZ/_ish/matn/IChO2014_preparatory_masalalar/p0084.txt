@@ -1,0 +1,41 @@
+        46th International Chemistry Olympiad                                               Preparatory Problems
+            Hanoi, Vietnam - 2014
+                                                                       COO-
+
+
+
+                                                                        O
+
+                                                                   O        CH3
+
+   The following mechanism has been proposed to account for the base catalyzed
+hydrolysis of aspirin. Based on the order with respect to aspirin, and given the order
+with respect to [OH–] = 1, derive the rate law and indicate which of the following
+reactions is the rate - determining step.
+
+                    COO-                                       COO-
+                               + OH-        k1                                       (1)
+
+                    O                       k-1                O
+
+                                                       -           CH3
+                O        CH3                               O
+                                                                OH
+                    COO-                          COO-                          O
+                                       k2
+                                                               +       H3 C C         (2)
+                    O                                                           OH
+                                                  O-
+            -            CH3
+                O
+                     OH
+                    COO-                          COO-
+                                       k3
+                           + H2 O                              + OH-                 (3)
+
+                    O-                            OH
+
+
+
+
+ Chemistry: The flavor of life                                                                                84

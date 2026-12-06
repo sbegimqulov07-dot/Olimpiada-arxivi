@@ -1,0 +1,45 @@
+           46th International Chemistry Olympiad                    Preparatory Problem
+                Hanoi, Vietnam – 2014                               Solutions
+n H3PO4 = 0.2 × 0.050 = 0.010 mol
+
+n NH3 = 0.4 × 0.050 = 0.020 mol
+
+Hence the following reaction occurs: H3PO4 + 2 NH3 → (NH4)2HPO4
+                                 0.010
+And [(NH 4 ) 2 HPO 4 ] =               = 0.1 M
+                                 0.100
+
+In solution B: (NH4)2HPO4 → 2 NH4+ + HPO42-
+                                             0.2 M          0.1 M
+We have the following equilibria:
+                        NH4+        NH3 + H+
+                        HPO42- + H+          H2PO4-
+                        H2PO4- + H+          H3PO4
+                        HPO42-         H+ + PO43-
+A conservation of protons requires:
+                        [H+] + 2[H3PO4] + [H2PO4-] = [OH-] + [PO43-] + [NH3]   (1)
+In which [NH3] + [NH4+] = 0.2 M
+                        [H3PO4] + [H2PO4-] + [HPO42-] + [PO43-] = 0.1 M
+We also have:
+           K NH+ × 0.2
+[NH3 ] =           4
+
+               h + K NH +
+                          4
+
+
+
+
+                                    h3 × 0.1
+[H 3PO 4 ] =
+                       h3 + h 2 K1 + hK1 K 2 + K1 K 2 K 3
+
+           −         h 2 K1 × 0.1
+[H 2 PO ] = 3
+           h + h 2 K1 + hK1 K 2 + K1 K 2 K 3
+           4
+
+
+
+
+Chemistry: The flavor of life                                                        122

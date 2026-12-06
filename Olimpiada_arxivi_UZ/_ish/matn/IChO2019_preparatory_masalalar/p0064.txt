@@ -1,0 +1,35 @@
+Problem 23. Synthesis and study of a molecular motor
+    In 2016, the Nobel Prize in Chemistry was jointly awarded to J.-P. Sauvage, J. F. Stoddart and
+B. L. Feringa for the “design and synthesis of molecular machines”. Within this area, the synthesis of
+a new type of molecular motor which allows the conversion of an electron flow into a controlled
+unidirectional rotary motion was reported in 2008 (G. Vives et al., Tetrahedron, 2008).
+
+
+
+
+      The structure of this molecular motor is based on a ruthenium (II) complex featuring a
+cyclopentadienyl ligand (the rotating subunit called a rotor, in blue) and a tris(indazolyl)borate ligand
+(motionless subunit called a stator, in green) functionalized with thioether groups, which provide a tight
+anchor on gold surfaces. In this problem, the preparation of the ruthenium complex G, the key
+intermediate of the synthesis, will first be examined. The synthetic sequence leading to
+tris(indazolyl)borate ligand Q will then be detailed and the redox properties of the whole molecular
+motor will finally be addressed.
+
+Synthesis of the intermediate ruthenium complex G
+
+
+
+
+1. Draw the structure of the first reaction intermediate resulting from the action of KOH on
+   compound A.
+2. In these types of reactions, can KOH be used in catalytic amounts? (Yes/No)
+3. Draw the structure of a possible reagent D that would lead to the formation of the alcohol
+   E from C.
+
+In the third step (E → F + F’ + F’’), compound E is treated with HBr in glacial acetic acid to
+give the corresponding product as a mixture of three regioisomers (and their enantiomers) F,
+F’ and F’’ (molecular formula: C36H23Br5).
+
+
+
+51st IChO – Preparatory problems                                                                       64

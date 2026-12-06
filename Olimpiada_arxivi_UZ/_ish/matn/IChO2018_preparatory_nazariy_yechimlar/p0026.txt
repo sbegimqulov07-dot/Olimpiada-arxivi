@@ -1,0 +1,40 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 14. Chemical elements in fireworks
+14.1 An aqueous sample is introduced to a hot, non-luminous flame, where the tested compound
+     is partially evaporated, atomized and free atoms are excited. During de-excitation, the
+     energy difference between the atomic energy levels is emitted as a photon of an appropriate
+     wavelength, characteristic of the particular chemical element. In this case, all three
+     wavelengths are in the visible region of the spectrum and the corresponding colours for
+     sodium, barium and lithium are yellow, lime green and red, respectively.
+14.2 The structure of a metal–EDTA complex is
+
+
+
+
+     δ(HY3−) = [HY3−] / c(EDTA) = β1 [H+] / (1 + β1 [H+] + β2 [H+]2 + β3 [H+]3+ β4 [H+]4)
+     δ(Y4−) = [Y4−] / c(EDTA) = 1 / (1 + β1 [H+] + β2 [H+]2 + β3 [H+]3+ β4 [H+]4),
+     where β1 = 1 / Ka4, β2 = 1 / (Ka4 Ka3), β3 = 1 / (Ka4 Ka3 Ka2), β4 = 1 / (Ka4 Ka3 Ka2 Ka1)
+     δ(HY3−) = 1.82 × 1010 × 10−10 / (1 + 1.82 × 1010 × 10−10 + 2.63 × 1016 × 10−20 + 1.23 × 1019 × 10−30 +
+     + 1.23 × 1021 × 10−40) = 0.6453, i.e. 64.53%
+     δ(Y4−) = 1 / (1 + 1.82 × 1010 × 10−10 + 2.63 × 1016 × 10−20 + 1.23 × 1019 × 10−30 + 1.23 × 1021 × 10−40) =
+     = 0.3546, i.e. 35.46%
+     δ(HY3−) + δ(Y4−) = 99.99% , hence other forms are present at molar ratios lower than 0.5%.
+14.3 Ammonium buffer is a mixture of ammonia and ammonium chloride. Ions of alkaline earth
+     metals form weak complexes with EDTA (log KMY between 7.7 and 10.7) and are present
+     only in alkaline media (pH  9).
+14.4 Zn2+ + 4 CN− → [Zn(CN)4]2−
+     [Zn(CN)4]2− + 4 HCHO + 4 H2O → Zn2+ + 4 HOCH2CN + 4 OH−
+14.5 2,3-Disulfanylpropan-1-ol is used for masking lead ions.
+14.6 Step i: Zinc is masked in the cyanide complex, lead and magnesium react with EDTA
+     n(Pb) + n(Mg) = n1(EDTA)
+     Step ii: EDTA released from its complex with lead ions reacts with magnesium standard solution
+     n(Pb) = nstd(Mg)
+     Step iii: Zinc released from cyanide complex reacts with EDTA
+     n(Zn) = n2(EDTA)
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                        www.50icho.eu                25

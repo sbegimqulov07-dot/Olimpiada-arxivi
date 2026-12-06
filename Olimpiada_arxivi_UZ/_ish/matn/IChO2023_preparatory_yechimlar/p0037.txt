@@ -1,0 +1,42 @@
+                           Solution – Sweet Michaelis-Menten Kinetics
+13.1
+Let us write down the concentrations of the intermediates and reaction rate constants as follows:
+                                k1               k              k              k
+                     [ B] =         [ A]; [C ] = 2 [ B]; [ D] = 3 [C ]; [ A] = 4 [ D]
+                                k−1             k−2            k−3            k−4
+
+Deriving [ A] , we obtain:
+
+                               k4        k k        k k k        k k k k
+                  [ A] =           [ D] = 4 3 [C ] = 4 3 2 [ B] = 4 3 2 1 [ A]
+                               k−4       k−4 k−3    k−4 k−3 k−2  k−4 k−3 k−2 k−1
+
+From this, it follows that the product of the rate constants clockwise is equal to the product of
+the rate constants anti-clockwise:
+                                              k1k2 k3k4 = k−1k−2 k−3k−4
+
+13.2
+From the detailed balance property, it follows that:
+
+                     k1  200 M −1s −1  40s −1 100s −1 = k−1  40 M −1s −1 100s −1 100s −1
+                                    k1  800 000 M −1s −3 = k−1  400 000 M −1s −3
+                                    k1 400000 M −1s −3 1
+                                        =                =
+                                    k−1 800000 M −1s −3 2
+To calculate the equilibrium constant from the detailed balance, we have the following:
+                                                          [ P]eq        k1 1
+                                                 K eq =             =      =
+                                                          [ S ]eq       k−1 2
+
+As K eq  1 , the reverse rate constant is higher than the forward: k−1  k1 . Thus, the equilibrium
+lies towards the formation of the substrate, i.e., the backward reaction.
+                  [ P ] free
+The given ratio                = 10 with respect to Keq indicates only that according to Le Chatelier’s
+                  [ S ] free
+principle, in order to keep K eq = 0.5 , the same will decrease, i.e., the net flow will be P → S .
+
+13.3
+Using steady-state approximation, we can write the following expressions for the absolute flows
+at each step:
+                                             J 0 = ka [ E ][S ] − kd [ ES1 ]
+                                                    J1 = k1[ ES1 ]

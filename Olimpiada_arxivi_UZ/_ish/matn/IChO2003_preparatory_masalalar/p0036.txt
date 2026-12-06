@@ -1,0 +1,74 @@
+Problem 1: Proton – antiproton atom
+We can use the expression for hydrogen-like atoms to calculate the energy levels.
+          2πZ 2 e 4 µ
+ En = −                   where Z is the total number of charges in the nucleus (= 1), e is
+        (4πε 0 )2 h 2 n 2
+the electron charge (= 1.6022 x 10 –19 C), μ is the reduced mass of the system with
+    (
+µ = m1−1 + m −21)
+                −1
+                   and m1 = m2 = mp = 1.6726 x 10-27 kg, thus μ = ½ mp, ε0 is the
+permittivity of vacuum (= 8.8542 x 10-12 C2 J-1 m-1) [note: (4πε0)-1 is Coulomb's
+constant], h is the Planck constant (= 6.626076 x 10-34 J s) and n is the principal
+quantum number of the system taking values 1, 2, …
+                                    2
+                          e2                                                    E
+For n = 1, E 1 = − m p           = −2.00129 x10 −15 J and for n = 2, E 2 = 1 , hence
+                          4 h ε0                                                4
+                   3
+∆E ≡ E 2 − E1 = E1 = 1.50097 x10 −15 J
+                   4
+                       ∆E       1.50097 x10 −15 J
+ΔE = h ν ,hence ν =         =                −34
+                                                  = 2.2652 s −1 .
+                        h      6.626076x10 J s
+                                  c 2.997925x10 8 m s −1
+c = λ ν, hence λ = c / ν = λ = =                           = 1.3234 x10 −10 m = 1.3234 Å.
+                                  ν        2.2652 s −1
+The Bohr radius is given by
+     h 2 (4πε 0 ) 2h 2 ε 0
+α=               =          = 5.76397 x10 −14 m which is 1836/2 times smaller than the
+      4π µe
+          2  2
+                   πm p e 2
+
+
+hydrogen radius due to the difference in reduced mass of the "atom".
+Problem 2: Annulene
+The number of π electrons is 18. Two electrons can occupy each state due to the Pauli
+exclusion principle. Each state above the lowest is two-fold degenerate. Based on
+these pieces of information, we can fill this table:
+N     max number of       total e- up
+       -
+      e per state         to this state
+0     2                   2
+1     4                   6
+2     4                   10
+3     4                   14
+4     4                   18
+States up to N = 4 are fully occupied with 18 electrons. The lowest possible transition
+is from state N = 4 to state N = 5. The path forming a circular well is L = 18 x 1.4 Å.
+Hence
+
+                    (
+∆E = E 5 − E 4 = 5 − 4  2   2
+                                )       (6.6260755x10   −34
+                                                              Js   )
+                                                                   2
+
+                                                                              = 3.415x10 −19 J
+                          2 x (18x1.4 Å ) x 9.109389x10 kg
+                                              2                        − 31
+
+
+The transition frequency is ν = ΔE/h = 5.1544 x 1014 s-1 and the corresponding
+wavelength is λ = c/ν = 581.6 nm.
+
+Problem 3: Chemical bonding: The molecular ion O 2+
+                                                 2
+
+1. 171.9 kcal/mol
+2. No
+
+
+                                                  42

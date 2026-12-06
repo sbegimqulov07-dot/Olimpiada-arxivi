@@ -1,0 +1,3 @@
+### IChO2020_preparatory_yechimlar, 1–20-bet: masalalar nashri bilan bir xil betlar
+**Muammo:** 1–20-betlar "IChO2020_preparatory_masalalar" (143-qism) bilan deyarli bir xil; farqi faqat sarlavha ("& Solutions"), nashr sanasi (10.02.2020), so'zboshidagi sanalar va mundarijadagi bet raqamlarida. Yechimlar 20-betdan keyin boshlanadi.
+**Yechim:** 143-qism tarjimasi har bir bet PDF tasviri bilan solishtirilib qayta ishlatildi; farqlar (sarlavha, nashr, sanalar, mundarija raqamlari) yangilandi, 10-betdagi sis/trans ^3^J qiymatlari rasm izohiga qo'shildi. Bir xil matn ikki hujjatda izchil bo'lishi uchun shunday qilindi.

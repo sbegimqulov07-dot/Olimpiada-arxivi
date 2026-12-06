@@ -1,0 +1,29 @@
+                                                                     Q6-11
+Theory
+
+
+
+                                                                                        English (Official)
+
+
+  6.7    Based on Hückel’s rule, find the minimum number of electrons, n(e), from P6            4.0 pt
+         that should be removed to achieve global aromaticity. Write the total number
+         of π electrons, n(t), in the global aromatic system.
+         SOLUTION:
+         We should count electrons around the abbreviated structure of P6 as shown
+         below:
+
+
+
+
+         The total number of 𝜋-electrons is 14 × 6 = 84 in the ground state.
+         To achieve global aromaticity by Hückel's rule, we need 4𝑛 + 2 𝜋-electrons.
+         The minimum number of 𝜋-electrons that need to be lost is two electrons and
+         the total number of 𝜋-electrons is 82.
+
+                        n(e)                              2
+                        n(t)                             82
+
+         4 pts for fully correct.
+         2 pts if total number of electrons is wrong but it satisfies Hückel's 4𝑛 + 2 rule.
+         No partial points for the loss of two electrons.

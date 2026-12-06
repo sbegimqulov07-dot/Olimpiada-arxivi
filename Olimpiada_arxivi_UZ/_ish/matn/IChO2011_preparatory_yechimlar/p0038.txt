@@ -1,0 +1,50 @@
+                                                                      Preparatory Problems, Theoretical
+
+      Derive an equation for the rate of formation of I3-(aq) assuming that the steady-state
+      approximation can be applied to all intermediates. Is the given mechanism consistent
+      with the rate law found in part (a)?
+
+                                     [   ]
+ Rate of formation of I3- ;                          ⌈ ⌉[ ]
+
+ For the reaction intermediates, steady-state approximation is applied.
+  [ ]
+              ⌈ ⌉[ ]        ⌈ ⌉[ ]
+
+  [ ]
+                 [      ]       ⌈ ⌉[ ]
+
+  [          ]
+                     [ ][        ]           [           ]
+
+                                                 [   ]
+ Thus, rate of formation of I3- ;                            ⌈ ⌉[ ]    [ ][     ]
+
+
+
+e) Ascorbic acid is a weak diprotic acid. In order to find its first acid dissociation constant,
+      Ka1, 50.0 mL of 0.100 M ascorbic acid solution is titrated with 0.200 M NaOH solution.
+      The pH of solution is measured as 2.86 after addition of 1.00 mL NaOH solution.
+      Calculate acid dissociation constant Ka1 for ascorbic acid.
+
+
+
+
+pH               Therefore [H3O+] 1.38 10-3 M
+n(ascorbic acid)       50.010-3  0.10 =5.010-3 mol
+n(NaOH)added =1.010-3  0.20 = 0.2010-3 mol
+n(ascorbic acid)left = 5.0010-3 - 0.2010-3 = 4.8010-3 mol
+         (             )
+                                     =7.910-5
+             (              )
+
+
+
+
+f) Give the predominant species present at pH = 7.82 if Ka2 for ascorbic acid is 2.5×10-12.
+
+Ka2 2.5 10-12 and pH=7. 82 Thus, HA- will be present
+
+
+
+                                                               38

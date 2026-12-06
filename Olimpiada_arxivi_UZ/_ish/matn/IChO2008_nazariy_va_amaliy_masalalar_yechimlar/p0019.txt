@@ -1,0 +1,40 @@
+Name:                                                           Code: XXX-
+
+
+
+
+Density:
+
+e)    The density of chlorine hydrate is 1.26 g/cm3. What is the ratio of the number of water
+      and guest molecules in the crystal?
+
+     The mass of a unit cell with this density is: 1.651 nm 3·1.26 g/cm3 = 2.081·10–21 g,
+     meaning 1253 g/mol for the contents.
+     Substracting the waters, this means 424.3 g/mol for the chlorine atoms, giving
+     11.97 chlorine atoms in a unit cell.                                         2 pts
+     The ratio is then 6 (5.98) chlorine molecules for the 46 waters, or a ratio of 7.68.
+                                                                                  1 pts
+     It is expected that only the 6 larger B type cavities contain chlorine.      3 pts
+
+
+
+
+Ratio:
+
+Which cavities are likely to be filled in a perfect chlorine hydrate crystal? Mark one or
+    more.
+           Some A       Some B        All A         All B
+Covalent radii reflect atomic distances when the atoms are covalently bonded. Nonbonded
+or van der Waals radii give a measure of the atomic size when they are not bonded
+covalently (modeled as hard spheres).
+
+      Atom Covalent radius (pm) Nonbonded radius (pm)
+        H          37                   120
+        C          77                   185
+       O           73                   140
+       Cl          99                   180
+
+
+
+
+40th IChO Theoretical Problems, Official English version                                    19

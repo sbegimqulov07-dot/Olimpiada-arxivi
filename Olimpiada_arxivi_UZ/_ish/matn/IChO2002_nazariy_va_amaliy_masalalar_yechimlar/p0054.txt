@@ -1,0 +1,57 @@
+Name:                                                               Student Code:
+
+III-1-1 (a) How many stereoisomers are possible for compound A?
+
+                2
+                              10
+        (b) How many stereoisomers are possible for the trialkylphosphate B?
+                                           R       O
+                                               C       CH2
+                                                                                        -
+                                           R   O O     CH       O                    Cl
+                4                              C                           H2        +
+                                                     H2C        P          C         NMe3     R = n-C17H35
+                                               O            O        O          C
+                                                                O               H2
+                                                                    CH3
+                                                                B
+                                 10
+A precursor for the synthesis of compound A is the acetonide C derived from glycerol. Part of the 1H-
+NMR spectrum of compound C is shown below.
+
+III-1-2 Which signal number in the 1H-NMR spectrum corresponds to proton Hc ?
+                                                                                              OH
+                                                                                        Ha
+                                                                                                      O
+                                                                                         Hb
+                                                                                             Hc
+                                                                                            Hd        O
+                                                                                             He
+                                                                                                     C
+
+
+
+                             Hc = 1
+                                 20
+
+The bilayer of a liposome can be characterized by V (the volume of the hydrocarbon chains), a0
+(optimal cross-sectional surface area of the head groups of the phospholipid in the aggregate) and lc
+(the maximum chain length that the alkyl group can assume). A good approximation for unbranched
+alkyl tails containing n carbon atoms yields:
+        V = (27.4 + 26.99 n) x 10-3 nm3
+        lc = (0.154 + 0.1265 n) nm
+For very large n values, the intertail interactions dominate over the head group repulsions.
+
+
+
+III-1-3 Calculate the minimum cross-sectional surface area of the head groups for such very large n
+        values.
+
+Answer: 0.213 nm2                                                         10
+
+Calculation:
+
+
+
+
+Unofficial Version - Answers and grading                                                                     17

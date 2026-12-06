@@ -1,0 +1,36 @@
+                                     Preparatory Problems IChO 2012
+Problem 28. Analysis of Sodium Sesquicarbonate (Trona)
+
+
+
+
+                                        An image of trona
+
+
+The common mineral trona, sodium sesquicarbonate, is used in detergents and in glass making.
+The mineral is composed of sodium carbonate, sodium bicarbonate, and water
+[xNa2CO3∙yNaHCO3∙zH2O]. The objective of this experiment is to determine the formula of the
+mineral.
+  To determine the formula, three experiments can be done. The first is the titration of a sample
+of the compound to determine the relative amounts of carbonate and bicarbonate ions.
+  x CO32–(aq) + x H+(aq)  x HCO3–(aq)
+  (x + y) HCO3–(aq) + (x + y) H+(aq)  (x + y) H2CO3(aq)
+A second experiment can be done in which the sample is thermally decomposed to sodium
+carbonate, carbon dioxide, and water.
+xNa2CO3∙yNaHCO3∙zH2O(s)  [x + (y/2)] Na2CO3(s) + (y/2) CO2(g) + [(y/2) + z] H2O(g)
+Finally, a third experiment can be done in which the sample is reacted with aqueous HCl.
+  xNa2CO3∙yNaHCO3∙zH2O(s) + (2x + y) HCl(aq) 
+                              (2x + y) NaCl(aq) + (x + y) CO2(g) +6y (x + y + z) H2O(liq)
+Combining the results of these three experiments will give the values of x, y, and z.
+
+
+Note: This experiment was adapted from N. Koga, T. Kimura, and K. Shigedomi, J. Chem.
+Educ., 2011, 88, 1309.
+
+
+Chemicals and Reagents
+• Sodium sesquicarbonate
+• HCl (aq), hydrochloric acid
+• Indicators for titration (phenolphthalein and methyl orange)
+
+                                                49

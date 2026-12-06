@@ -1,0 +1,58 @@
+Problem 7. Atherosclerosis and intermediates of cholesterol
+biosynthesis
+
+Cholesterol is a lipid wide-spread in living nature. Disruption of its metabolism leads to
+atherosclerosis and related potentially fatal diseases.
+
+Substances Х and Y are two key intermediates of cholesterol biosynthesis in animals.
+
+Х is an optically active monocarbonic acid composed of atoms of only three elements. It is
+formed in organisms from (S)-3-hydroxy-3-methylpentanedioyl-coenzyme A (HMG-CоА). This
+reaction is catalyzed by enzyme Е1 (which catalyses two types of reactions) and does not
+involve water as a substrate. Х is further metabolized into Х1 through a three-stage process
+requiring enzymes E2, E3, E4, which catalyze reactions of one and the same (and only one)
+type. Finally, Х1 spontaneously (non-enzymatically) decomposes to give isopentenyl
+pyrophosphate (3-methylbut-3-enyl diphosphate, IPP) and inorganic products:
+HO                 S         E1               E2, E3, E4                              O    O    O-
+                                                                                         P   P
+     O      OH O
+                       CoA
+                                       X                     X1                     * O -
+                                                                                         O   O-
+                                                                                                O
+                                             Scheme 1                          *
+         HMG-CoA                                                                      IPP
+7.1.1 In the Answer Sheet, choose the reaction type(s) for Е1 and Е3.
+7.1.2 Draw the structure of X with stereochemical details and indicate absolute configuration (R
+or S) of the stereocenter.
+
+Y is an unsaturated acyclic hydrocarbon. Its reductive ozonolysis leads to a mixture of only three
+organic substances Y1, Y2 and Y3 in a molar ratio of 2:4:1. Y is formed as a result of a number
+of successive coupling reactions of two isomeric substances: IPP and dimethyl allyl
+pyrophosphate (3-methylbut-2-enyl diphosphate, DAP) with subsequent reduction of a double
+bond in the final coupling product Y5. Carbon atoms IPP and DAP involved in the formation of
+C-C bonds during biosynthesis of Y are marked with asterisks.
+                                                 O   O   O-
+                                                   P   P
+                                               * O       O
+                                                   O- O-
+                                                 DAP
+7.2.1 Write down the overall reaction equation for reductive ozonolysis of DAP, if dimethyl
+sulfide is used as the reducing agent.
+
+The product of the final coupling reaction (hydrocarbon Y5) is formed when two hydrocarbon
+residues (R) of intermediate Y4 are combined:
+
+                              O   O                             +2H
+                        2 R O P O P O-                     Y5         R R
+                              O-  O-
+                                  Y4                                    Y
+                                                  2PPi       Scheme 2
+At each coupling stage but that shown in Scheme 2, pyrophosphate is released in a molar ratio of
+1:1 to the coupling product.
+
+7.2.2 Determine molecular formula of Y, if it is known that Y2 and Y3 contain 5 and 4 carbon
+atoms, respectively.
+7.2.3 Calculate the number of IPP and DAP molecules needed to give Y5, if it is known that all
+carbon atoms of isomeric pyrophosphates are incorporated into Y.
+                                                                      Official English version

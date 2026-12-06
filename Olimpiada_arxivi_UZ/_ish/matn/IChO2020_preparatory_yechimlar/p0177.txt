@@ -1,0 +1,48 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY         Preparatory problems: PRACTICAL
+
+
+Part B. Release of Paracetamol from the Polymeric Hydrogel System
+
+In this section, at different time intervals (0, 10, 20, 30, 40, and 50 min), absorbance of the
+release solution is recorded in Table 2.
+
+The paracetamol calibration equation has been found as 𝑦 = 0.0745 𝑥 + 0.105 in Part A. In
+this equation, the absorbance values in Table 1 are written as y and x values found. x values are
+the concentration of paracetamol that is released from the PBS solution. The concentration
+values are recorded in Table 3.
+
+Table 2. Data for the release of paracetamol from the hydrogel system depending on time.
+
+    Time (min)        Absorbance (A)
+        0                  0.15
+       10                  0.35
+       20                  0.50
+       30                  0.65
+       40                  0.80
+       50                  0.95
+
+P1.1. Cumulative drug delivery is calculated using the equation below:
+
+                                  𝑣 𝑥 𝑐𝑖 +𝑣2 ∑ (𝑐𝑖−1 )
+Cumulative drug release ratio = 1                      × 100%
+                                          𝑚
+In this equation:
+v1: total volume of PBS solution (100 mL),
+ci: concentration in the release medium,
+v2: volume of the measured sample (2 mL),
+m: the amount of paracetamol loaded into the hydrogel system initially (2 mg)
+
+Table 3. Experimental data.
+
+ Time (min) Paracetamol concentration Cumulative drug release (%)
+     0                0.60                       3.02
+    10                3.29                      16.50
+    20                5.30                      26.84
+    30                7.32                      37.11
+    40                9.33                      47.38
+    50               11.34                      57.64
+
+
+
+
+                                                                                             175

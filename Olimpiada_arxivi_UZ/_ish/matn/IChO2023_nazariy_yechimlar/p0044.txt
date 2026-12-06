@@ -1,0 +1,52 @@
+                                                                                    S6-4
+Theory - SOLUTIONS
+
+
+                                                                                            English (Official)
+
+
+
+     6.4     Write down the (pseudo) rate law for the oxidation of CH4 that is consistent with      2pt
+             the experimental data under the given conditions. Note that it may depend on
+             the concentrations of CH4 as well as of sites S1 and S2 and on the rate constants.
+             v = -d[CH4 ]/dt = kS1 [S1] + kS2 [S2]
+             Because of the large excess of methane (small relative pressure drop), the con-
+             centration [CH4 ] does not feature in the rate law. It is not obvious from the
+             plot, but the rate must of course depend on the concentration of the catalytic
+             sites (they are consumed). As S1 is visited sequentially, the S1 rate should be
+             proportional to [S1] and not [S1]2 .
+
+             if correct and two different rate constants are specified
+             (with any reasonable notation); 2pt
+             if v = -d[CH4 ]/dt = kS1 [CH4 ][S1] + kS2 [S2] [CH4 ] is given 1pt
+             if both rate constants assumed to be equal or if only one term on right-hand-
+             side is given or if [S1]2 instead of [S1]; 1pt
+
+             Further clarification of marking scheme:
+             (k1+k2)[CH4] 0pt
+             two errors 0pt
+
+
+     6.5     Tick the boxes with correct statements on the answer sheet.                            4pt
+             Two processes with different rates are observed. At least for the faster process
+             (S2 sites), it is seen in Figure 1 that the slope increases with increasing tempera-
+             ture. What fraction of the copper sites reacts, cannot be determined from these
+             plots.
+
+             ⊠ At least two types of copper sites react, each with a different rate constant.
+             ⊠ The overall methane oxidation by copper-loaded zeolite is faster at higher
+             temperature.
+             □ At higher temperature, a larger fraction of the copper sites will have reacted
+             with methane after completion of the reaction.
+             □ One of the reactions becomes slower at higher temperature.
+
+             if all correctly ticked/unticked 4pt
+             if only one error 2pt
+
+
+
+Paramagnetic sites S1 can be observed by electron paramagnetic resonance (EPR) spectroscopy, whereas
+diamagnetic sites S2 do not give an EPR signal. EPR spectroscopy measures the number of electron spins.
+Thus, the number of S1 sites is proportional to the double integral I 2 of the EPR spectrum, i.e. [S1] ∝ I 2 .
+Spectra were measured at different temperatures T and at each temperature at different times, t, after
+initiating the reaction.

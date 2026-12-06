@@ -1,0 +1,48 @@
+                                                                                         Q9-3
+Theory
+
+
+
+                                                                                                    English (Official)
+
+
+
+
+                                          N    HN                     N     HN
+
+
+                                          NH   N                      NH       N
+
+
+
+
+                                                                 2+
+To produce dicationic planar boron porphyrin complex [X3] , either BCl3 or another binary compound
+X1 can be used as a precursor:
+
+
+
+                                               X2
+                             2 eq. BCl3              Na/K        Cl
+                    LiHMDS                     X1            N B           N            Na[BArF4]
+           H2OEP                Li2OEP                                                              [X3]2+
+                                                             N        B N
+                                                                      Cl
+                                                    F
+                     (LiHMDS = LiN(SiMe3 )2 ; Na[BAr4 ] = Na[B{(3,5)−(CF3 )2 C6 H3 }4 ])
+
+
+
+                                                                                                    2+
+    9.4     Draw the structures of X1, intermediate complex X2 and the product [X3] .                         3.0 pt
+            SOLUTION:
+
+
+
+
+                                                        n+       n+                n+                        n+
+Phosphorus forms porphyrin cationic complexes [Y1] , [Y2] , and [Y3] . The complex [Y3] has one
+                                          n+         n+
+less plane of symmetry compared to [Y1] and [Y2] (ignore ethyl substituents in OEP ligand when
+considering symmetry). Pyridine (Py) is used here as a basic solvent, “Hal” is one of the halogens: F, Cl,
+or Br:

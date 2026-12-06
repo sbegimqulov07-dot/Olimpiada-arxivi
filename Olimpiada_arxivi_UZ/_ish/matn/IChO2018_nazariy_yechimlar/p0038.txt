@@ -1,0 +1,57 @@
+                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+Andradite is another garnet mineral; its chemical composition is Ca3Fe2(SiO4)3. A double cation
+substitution – TiIV for FeIII in the octahedral position and FeIII for SiIV in the tetrahedral position – gives
+rise to black             schorlomite. Its chemical composition can be expressed as
+                      tet
+Ca3[Fe,Ti]oct
+           2 ([Si,Fe] O4)3.
+
+
+
+
+5.9   Calculate the percentage of SiIV ions in a sample of schorlomite that must be substituted with
+      FeIII, if we know that 5% of FeIII ions in octahedral position are substituted with TiIV.
+
+       Both substitutions change the charge by 1 unit per ion. Taking total number of ions in formula
+       into consideration we get:
+       5%  2 = p  3
+       p = 3.33 %
+       2 points
+       correct starting consideration in the form of an equation 1 point, correct numerical calculation 1
+       point
+
+
+
+The colour of the mineral is caused by two chromophores: [FeIIIO6]oct and [FeIIIO4]tet. The central ions
+of both chromophores have equal number of unpaired electrons.
+5.10 Draw the d-orbitals splitting diagrams for both chromophores and fill in the electrons.
+
+       [FeIIIO6]oct:                                         [FeIIIO4]tet:
+
+
+
+
+       5 points in total
+       correct octahedral splitting 1 point, correct tetrahedral splitting 1 point, correct number of electrons
+       1 point, correct high-spin configurations 1 + 1 points; orbital marking is not evaluated.
+
+
+                                                                                       4
+Tetrahedral field causes a smaller splitting than the octahedral field (∆tet = 9 ∆oct). Surprisingly for
+the FeIII ion, the energy of the first d–d transition (although very weak) for the octahedral
+chromophore is smaller (11 000 cm−1) than for the tetrahedral one (22 000 cm−1).
+5.11 Calculate the size of pairing energy (P) and the sizes of Δoct and Δtet splitting. Assume that the
+     pairing energy is equal in both chromophores.
+
+       Because Δoct < P (high-spin configuration in tetrahedral as well as in octahedral field), the
+       wavenumber corresponds to electron transition from the upper to the lower level in both
+       cases and thus:
+       11 000 cm−1 = P − Δoct
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                        37

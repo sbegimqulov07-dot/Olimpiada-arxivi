@@ -1,0 +1,63 @@
+                                                                                               57
+
+                                           1.4
+
+
+                                           1.2
+
+
+                                           1.0
+
+
+
+
+                            [Ab*Ag]/[Ag]
+                                           0.8
+
+
+                                           0.6
+
+
+                                           0.4
+
+
+                                           0.2
+                                                 2   4   6     8     10    12   14   16   18
+
+                                                             [Ab*Ag], mol/L
+
+
+
+
+The experimental data fit a straight line with a slope of -0.0660 (corresponding to Kb = 6.6·104
+L/mol) and an intercept of 1.46. Thus, 1.46 = K 𝑏 ∙ N · C𝐀𝐛 = 6.6 ∙ 104 ∙ 𝑁 ∙ 1.1 ∙ 10−5 ⇒ 𝑁 = 2.
+
+5.     A clear way to determine CAb follows from the fact that the Kb value influences both the
+slope and the intercept of the plot in Scatchard coordinates. As soon as Kb is determined from the
+slope of the curve, CAb can be immediately calculated, provided the antibody valence N is
+known. For instance, for the set A, N=1, Kb = 2·104 L/mol; CAb = 1.64 / 2·104 ≈ 82 mol/L,
+which reasonably corresponds to the given value of 80 M. It can be concluded, thus, that the
+ADP protein does not contain any functionally inactive antibodies or other impurities.
+
+The same analysis for the set B is impossible, because the real enzyme valence is not known a
+priori. (Value N = 2 determined above has been obtained under assumption of 100% enzyme
+purity.)
+
+
+
+
+Problem 27. Inorganic polymers: polyphosphates and polysilicones
+
+
+1.     Well known examples are: C (acethylenic carbon), S (various forms of polymeric sulfur),
+Se (grey selenium), P (red phosphorus), As (black arsenic), Sb (black antimony). Not all of these
+substances consist of perfectly linear chain molecules, but for sure these elements are capable of
+forming quite long polymers.
+
+2.     2HPO2−      4−
+           4 ⇄ P2 O7 + H2 O (ionization state of the phosphate precursor depends on pH).
+
+
+3.     With Pi standing for a polyphosphate with the degree of polymerization of i, for the
+reaction
+                                                 Pm OH + Pn OH ⇄ Pm OPn + H2 O

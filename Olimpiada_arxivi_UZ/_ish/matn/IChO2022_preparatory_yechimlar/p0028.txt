@@ -1,0 +1,61 @@
+By comparing the three activation energies in mechanism b, the first step is fast, but the second step
+is slow, then:
+       r2  k2  A *
+According to equilibrium approximation: k1  A   k1  A *
+
+Then r2  k2  A *   k1k2 / k1   A   kb  A  , where kb  k1k2 / k1
+                                                               1
+So Ea ,b  Ea ,1  Ea ,1  Ea ,2  172.58 kJ mol ,
+and rb / ra  kb / ka  exp  Eaa  Eab  / RT   5017
+
+
+
+Problem 27: Electrochemistry
+27-1 The half-reactions and the overall cell reaction:
+       ( )          2Hg(l)+2Br  (a Br  )  Hg 2 Br2 (s)+2e 
+       (+)           Hg 2 Cl2 (s)+2e   2Hg(l)+2Cl (a Cl )
+              Hg 2 Cl2 (s)+2Br  (a Br  )  Hg 2 Br2 (s)+2Cl (a Cl )
+
+                                                      5
+27-2 E (298.15 K)  0.1318  1.58 10  298.15  0.1271 V
+
+                                                                dE
+which means the temperature coefficient k                          1.58 105
+                                                                dT
+                     dE
+        r Sm  zF       1.58 105 zF J mol1 K 1
+                     dT
+
+        r H m   zFE  T  r Sm   zFE  zFTk
+        2  96485  (1.58 105  298.15  0.1271)  25436 J mol 1
+
+27-3
+
+       E (298.15)  0.1271  ECl |Hg Cl |Hg  EBr  |Hg Br |Hg  0.3335  EBr  |Hg Br |Hg
+                                              2   2                     2   2                  2   2
+
+
+                                                                                RT
+      EBr |Hg Br |Hg  0.3335  0.1271  EBr  |Hg Br |Hg                       ln aBr2 
+                 2   2                                              2   2
+                                                                                zF
+                                       RT
+      EBr |Hg Br |Hg  0.2064          ln(0.1 0.772)2  0.1406 V
+                 2   2
+                                       zF
+Given:
+
+       Hg 2 Br2 (s)  Hg 22+ (aHg 2+ )+2Br  (aBr  )
+                                   2
+
+
+                                                           
+Design a battery: Hg(l)|Hg 2+
+                           2 (aHg 2+ ) ┊┊
+                                          Br (aBr  )|Hg 2 Br2 (s)|Hg(l)
+                                          2
+
+
+
+
+                                                                                                       27

@@ -1,0 +1,58 @@
+Step 3: Dissolve Fmoc-Ser(OBut)-OH (383 mg, 1 mmol) and HOBt (135 mg, 1 mmol) in a
+sample vial in the minimum volume of DMF. Then add dropwise DIC (156 μL, 1 mmol) and
+stir the mixture for 20 minutes. This results in the formation of the corresponding active ester,
+which has the structure shown below:
+
+                                               O
+                                    Fmoc           O
+                                           N           N
+                                           H   O
+                                                       N N
+Add this solution to the resin, which has been swollen in 1 cm3 DMF. Agitate gently for 1
+hour and then filter, wash with DMF (3x2 cm3) and DCM (3x2 cm3). Then, perform a Kaiser
+test to ascertain the completeness of the reaction, as described below.
+Kaiser test:
+Prepare the following solutions:
+1. Dissolve 5 g of ninhydrin in 100 cm3 EtOH.
+2. Dissolve 80 g of liquified phenol in 20 cm3 of EtOH.
+3. Add 2 cm3 of a 0.001 M aqueous solution of potassium cyanide to 98 cm3 pyridine.
+4. Transfer a few resin beads to a small glass tube and add 2 drops of each of the solutions
+     above.
+5. Mix well and heat in boiling water for 5 minutes. A positive test indicated by blue resin
+     beads means that the coupling step should be repeated until a negative Kaiser test is
+     achieved.
+Step 4: Removal of Fmoc-protecting group is accomplished using the same procedure
+described in Step 2.
+Step 5: Wash resin with isopropanol and ether (3x2 cm3) and air-dry it by application of
+vacuum for 10 minutes. Add to the dry resin the cleavage reagent (3 cm3 0.5% TFA/DCM)
+and leave to stand at room temperature with occasional agitation for 1 1/2 hours. Collect the
+filtrate and wash the resin with the cleavage reagent (3x2 cm3). Evaporate the combined
+filtrates until dryness. Add cold ether (5 cm3) and agitate the solid precipitated with a spatula.
+Leave for 10 minutes, decant the supernatant liquid and repeat once more with 5 cm3 of ether.
+The product H2N-Ser-Ala-OH is obtained by filtration through a sintered glass funnel.
+PROBLEMS - Report
+a. Record the following data:
+I. The weight of your product:                               8 mg
+II. The calculated theoretical yield: 12.3 mg (for level of first residue attachment 0.35)
+III. The obtained yield as a percentage of the theoretical: 65%
+IV. The melting point of the product:                        210-213°C
+b. Give a design of the thin layer chromatographic plateof the following
+compounds using CHCl3/MeOH=(9/1) as the eluent system:
+i)      Fmoc-Ala-OH
+ii)     Fmoc-Ser(OBut)-OH
+iii)    H2N-Ser-Ala-OH
+c. Estimate the Rf value of the above products:       i) 0.25, ii) 0.40, iii) 0
+d. Report the observed angle of rotation α and the specific rotation [α ]D of your product using
+                                                                            t
+
+
+a polarimeter and applying the following equation:
+[α]Dt = α , where: t = temperature (25 oC), D refers to the sodium D line (589.0 nm), l = 1 dm,
+        lc
+and c = 6 g/100 cm3 in aq HCl.                        α = 1.91°, [α ]D = −31.8 o dm-1 g-1 cm3
+                                                                      t
+
+
+
+
+                                               35

@@ -1,0 +1,31 @@
+                                             SOLUTION 2 (continued)
+
+
+
+                                                                   -E/ RT
+iii)   Knowing the Arrhenius relationship:                k = Ae
+
+                                  -E A / RT          -83.6/ RT
+       for Proposal A: k = A e                 Ae               which increases with increasing T
+
+
+       For Proposal B only the slow step is critical in determining the dependence of the rate constant
+       on the temperature.       The complexation step is very stable which explains the negative
+       activation energy.
+
+                                 -E B / RT        +83.60/ RT
+       for Proposal B: k = Ae                  Ae               which decreases with increasing T
+
+
+iv)    Assuming that the pre-exponential factors are comparable in magnitude as is usually the case,
+       the reaction will be faster at the lower temperatures found in the upper atmosphere due to the
+       temperature dependence deduced above, and thus Proposal B must be operating. The rational
+       for Proposal B which involves the relative sizes of the rate constants is nonsense and was
+       included to balance the choices. The rational for Proposal A involving collision probabilities
+       appears plausible but is not a factor — it is the massive negative activation energy which
+       controls the situation.
+
+
+
+
+                                                           -6-

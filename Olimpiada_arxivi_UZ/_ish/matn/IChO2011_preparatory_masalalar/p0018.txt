@@ -1,0 +1,43 @@
+                                                      Preparatory Problems, Theoretical
+
+Problem 9             Arsenic in water
+Arsenic is known as a pollutant in environment and a toxic element. However, in December
+2010 researchers of the National Aeronautics and Space Administration (NASA) of USA
+reported a species of bacterium in Mono Lake, California, that can use arsenic instead of
+phosphorus in biological molecule structures. It seems that monitoring concentration and
+identities of arsenic species in water will become even more important in near future.
+In natural waters, arsenic is present in the form of oxoacids: Arsenous or arsenic acid with
+oxidation states of +3 and +5, respectively. The source of arsenic in natural waters is often of
+geological origin. Arsenous acid and arsenic acid have the following dissociation constants.
+
+H3AsO3         Ka1 = 5.1×10-10
+H3AsO4         Ka1 = 5.8×10-3        Ka2 = 1.1×10-7         Ka3 = 3.2×10-12
+
+In aqueous systems, oxidation state of arsenic is dependent on the presence of oxidants and
+reductants, dissolved oxygen plays an important role. World Health Organization (WHO) has
+established a maximum total arsenic concentration of 10 µg/L in drinking water; this value
+has been adapted by many countries.
+
+In a water sample obtained from a river as a potential source of drinking water, pH value is
+found to be 6.50. Using atomic absorption spectrometry, speciation analysis is also
+performed and arsenic(III) and arsenic(V) concentrations are found to be 10.8 µg/L and 4.3
+µg/L, respectively.
+a) Calculate the total molar concentration for arsenic(III) and arsenic(V) inorganic species in
+   the system, assuming that these are the only arsenic species present.
+
+b) What will be the predominant molecular or ionic species for arsenic(III) at pH = 6.50?
+   Write the formula(s).
+
+c) What will be the predominant molecular or ionic species for arsenic(V) at pH = 6.50?
+   Write the formula(s).
+d) Calculate the molar concentration(s) of arsenic(III) species suggested in (b).
+
+e) Calculate the molar concentration(s) of predominant arsenic(V) species suggested in (c).
+f) arsenic(III) is known to be significantly more toxic to human as compared to arsenic(V). Is
+   it advantageous or disadvantageous to have oxidizing agents such as dissolved oxygen
+   in water?
+
+
+
+
+                                              18

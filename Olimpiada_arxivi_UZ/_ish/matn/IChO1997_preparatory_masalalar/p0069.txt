@@ -1,0 +1,50 @@
+                 29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 9
+
+  a) Below are the two chair conformations for the two anomers of D-idose:
+
+
+
+
+            HO
+                  CH2OH OH                                         CH2OH
+                               O            α− anomer
+                                                                                            OH
+                                                                              O
+                                                        HO                             OH
+                                                                  HO
+                  OH                OH
+                                                            more stable conformer because
+                                                             more equatorial substituents
+            HO
+                  CH2OH OH                                         CH2OH               OH
+                               O                β -anomer
+                                                                              O
+                                           OH           HO                        OH
+                                                                HO
+                  OH
+                                                        more stable conformer because
+                                                         more equatorial substituents
+
+  b) The two furanose forms of D-sorbose are shown below.
+
+                 HOH 2C         O          CH2OH HOH 2C               O           OH
+                             OH        H                           OH     H
+                        H                  OH                 H                   CH2OH
+                             H    OH                               H    OH
+                             α-anomer                              β-anomer
+
+  c) The indicated conformer of the β-anomer can cyclize internally to form the anhydro-
+     derivative. Glucose cannot undergo this reaction because it requires the C-6 substituent to
+     be axial, and this conformation is too unstable for the glucose molecule.
+
+                         CH 2OH             OH                      CH2                 O
+
+                                   O                -H 2O
+                                                                              O
+               HO                           OH              HO                         OH
+                        HO                                          HO
+
+
+  Montréal Canada, July 1997                                                                       47

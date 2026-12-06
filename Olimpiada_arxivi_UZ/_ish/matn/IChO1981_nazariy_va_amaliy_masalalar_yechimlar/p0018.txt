@@ -1,0 +1,36 @@
+                           THE THIRTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                          Burgas 1981, Bulgaria
+
+
+            ∆cB  c − 0 cB     k   7.8
+     (2)        = B     =   = 1 =     = 0.940
+            ∆cC  c C − 0 cC  k2   8.3
+
+
+            ∆cB  c − 0 cB    k   7.8
+     (3)        = B    =   = 1 =     = 4.33
+            ∆cD  cD − 0 cD  k3 1.8
+     From equations (1) – (3):
+                     -1
+     k1 = 0.0428 s
+                     -1
+     k2 = 0.0455 s
+                      -1
+     k3 = 0.00988 s
+
+
+5.   At t = τ 1/2 = 7.05 s
+                   c0
+     (4)    cA =      = cB + cC + cD = 23.05 mmol dm-3
+                   2
+     From equations (2) – (4):
+     cB = 10.0 mmol dm-3
+     cC = 10.7 mmol dm-3
+     cD = 2.32 mmol dm-3
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,   237
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

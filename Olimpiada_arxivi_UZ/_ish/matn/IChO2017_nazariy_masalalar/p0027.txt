@@ -1,0 +1,37 @@
+Part C. Determination of PO43- and SiO44- in alkaline extract
+Both phosphate and silicate ions can react with molybdate in alkaline solution, producing the
+yellow molybdophosphate and molybdatosilicate. Further reduction with ascorbic acid
+produces intense color molybdenum blue compounds. Both complexes exhibit maximum
+absorption at 800 nm. Addition of tartaric acid helps preventing interference from silicate in
+the determination of phosphate.
+Two series of phosphate standard are treated with and without tartaric acid whereas a series of
+silicate standard is not treated with tartaric acid. Linear equations obtained from those
+calibration curves are as follows:
+  Conditions                                        Linear equations
+  Phosphate with and without tartaric acid          y = 6720x1
+  Silicate without tartaric acid                    y = 868x2
+y is absorbance at 800 nm,
+x1 is concentration of phosphate as mol dm-3,
+x2 is concentration of silicate as mol dm-3
+
+Absorbance at 800 nm of the alkaline fraction of the soil extract after treated with and without
+tartaric acid are 0.267 and 0.510, respectively.
+5-C1) Calculate the phosphate concentration in the alkaline soil extract in mol dm-3 and
+calculate the corresponding phosphorous in mg dm-3.
+      Calculations
+
+
+
+
+       concentration of PO43- =                       mol dm-3
+
+
+
+
+       concentration of P =                 mg dm-3
+       (answer with 2 digits after decimal point)
+
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand                    27

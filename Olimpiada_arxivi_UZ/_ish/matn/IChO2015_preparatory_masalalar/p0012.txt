@@ -1,0 +1,51 @@
+IChO-2015
+
+
+No solid products of interaction of Pt with F were found on the surface. Gaseous species PtF4 и PtF2
+                                                                              2
+                                                                             pPtF
+were detected in the flow desorbed from the surface. The ratio                   2
+                                                                                     was equal to 10–4 bar and did
+                                                                             pPtF4
+
+not vary with the change of the incident atomic fluorine flow.
+
+
+Use the data in the Table to answer the following questions:
+
+
+2.1. Find the maximum partial pressure of molecular fluorine near the platinum surface under the
+given experimental conditions. Assume first that gasification does not proceed.
+                              2
+                             pPtF
+2.2. Why is the ratio            2
+                                     = 10–4 bar constant near the surface?
+                             pPtF4
+
+2.3. Make the necessary assumptions and estimate the partial pressure of atomic fluorine in the
+desorbed flow.
+2.4. Put forward the quasi-equilibrium model to account for the rate of gasification of Pt with
+atomic fluorine,
+                 dnPt
+         rPt         {mol of Pt / Pt surface area / time}
+                  dt
+Make use of the dimensionless equilibration probability,, which is equal to the fraction of incident
+fluorine flow involved in gasification. Consider other steps of gasification as quasi-equilibrium. The
+flow ρi of each gaseous species i is related to its partial pressure pi as
+                    pi
+         i  c
+                  (mi )1/2
+where mi is a molecular mass, c is constant.
+2.5. Estimate the equilibration probability  under the experimental conditions, described in the
+Table.
+2.6. How many grams of Pt will be gasified from 1 cm2 of the Pt surface in 15 minutes, if the
+incident flow of atomic fluorine is 21018 atoms/cm2/s?
+
+
+Table
+                    Reaction                Kр (900 К), bar–1    Gaseous species          р(900 K), bar
+                  2F(g) = F2(g)                  1.7103               PtF2                   210–6
+          Pt(s) + 2F(g) = PtF2(g)                 5108                PtF4                   410–8
+
+
+                                                           12

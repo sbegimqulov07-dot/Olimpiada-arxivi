@@ -1,0 +1,96 @@
+                   N
+                                                                                                    N
+                       C
+                               CH3                                                                      C
+                           C                                                                                        CH3
+                   H3C                                           CH3                                        C
+                                             CH3                                                H3C                                             H3C
+                                                                                                                                CH3
+                                    CH2 C             CH2
+                                                      n
+                                                                 C
+                                                                                         +                              CH2 C             CH2       C
+                                                                     C       O                                                            m
+                                             C                                                                                                          C       O
+                                                                                                                                C
+                                     O               O           O                                                      O               O           O
+                                     CH3                             CH3
+                                                                                                                        CH3                             CH3
+
+                                              N
+                                                                                                                                 N
+                                                     C
+                                                               CH3                                                                    C
+                                                         C                                                                                        CH3
+                                             H3C                                                                                          C
+                                                                         CH3                  CH3                               H3C
+                                                                                                                                                            CH3                      CH3
+                                                                 CH2 C           CH2 HC
+                                                                                 n
+                                                                                                                        +                           CH2 C           CH               C
+                                                                                        C               O                                                           m
+                                                                         C                                                                                                               C     O
+                                                                                                                                                            C
+                                                                 O             O           O                                                        O               O            O
+                                                                 CH3                           CH3
+                                                                                                                                                      CH3                                CH3
+
+
+
+
+Chain transfer to α-chlorotoluene:
+   N                                                                                                                N
+       C                                                                                                                C
+               CH3                                                                       Cl                                     CH3
+           C                                                                                                                C                                                                              Cl
+   H3C                                   CH3                                                                    H3C                                                                                  HC
+                         CH3                                                                                                                  CH3               CH3
+
+                   CH2 C        CH2      C                       +                                                                  CH2 C           CH2 HC                           +
+                                n                                                                                                                   n
+                                                 C        O                                                                                                         C        O
+                         C                                                                                                                    C
+                   O           O         O                                                                                            O             O           O
+
+                   CH3                           CH3                                                                                  CH3                           CH3
+
+
+
+
+                                                                                                                                                                        Cl
+                               Cl
+                                                                                   CH3                                                                                           CH3
+                       HC
+                                                                     H2C                                                                                                         C
+                                                             +
+                                                                                          O                                                                                                  O
+                                                                               O                                                                                                 O
+                                                                                   CH3                                                                                               CH3
+
+
+
+
+Chain transfer to the monomer:
+       N                                                                                                        N
+           C                                                                                                        C
+                   CH3                                                                                                          CH3
+                                                                                                                        C                                                                            CH2
+               C                                                                       CH3
+    H3C                                                                                                     H3C
+                               CH3                       CH3                                                                                CH3                     CH3              H2C         C
+                                                                         H2C       C
+                                                                                                                                                                                                     C     O
+                       CH2 C         CH2          C                      +             C       O
+                                                                                                                                    CH2 C           CH2 HC                +
+                                     n                                                                                                              n                                            O
+                                                         C       O                                                                                                  C            O
+                               C                                                   O                                                        C
+                       O             O                                                                                              O               O           O                                    CH3
+                                                     O
+                                                                                       CH3
+                       CH3                                CH3                                                                       CH3                                 CH3
+
+
+
+
+                                                                                                156

@@ -1,0 +1,40 @@
+Name:                                                                           Code:
+Task 1
+Analysis of Chloride Mixtures
+Composition of a solution containing only MgCl2 and NaCl can be determined by an indirect titration
+method by performing a precipitation titration to determine the total amount of chloride present, followed
+by a complex formation titration to determine the amount of magnesium ions. A common precipitation
+titration technique used to determine the amount of chloride ions present in a solution is the Fajans
+method. In this argentometric procedure, silver nitrate is used as the titrant to precipitate the chloride
+ions present in the solution. The end point is detected through the use of an adsorption indicator,
+typically dichlorofluorescein, a weak organic acid. Prior to the end point, silver chloride particles are
+negatively charged because of the adsorption of excess chloride ions present in solution. The indicator
+anions are repelled by the negatively charged surface of the silver chloride particles imparting a yellow-
+green color to the solution. Beyond the equivalence point, however, silver chloride particles adsorb silver
+ions. Thus a positively charged layer is formed and it attracts the dichlorofluoresceinate ions displaying a
+pink-red color. Dextrin is used to stabilize the silver chloride particles against the coagulation.
+
+On the other hand, the amount of magnesium ions present in a solution can be determined by
+complexometric titration with ethylenediaminetetraacetic acid, EDTA. As a hexadentate ligand, EDTA
+forms chelates with all metal ions, except alkali metal ions, in a 1:1 ratio regardless of the charge of the
+cation. Eriochrome Black T (EBT) is a common indicator used for EDTA titrations. When pH > 7.00 EBT
+imparts a blue color to the solution in the absence of metal ions and forms a red color when coordinated
+to metal ions.
+
+In this experiment the chloride content of the solution containing MgCl2 and NaCl will be determined by
+Fajans method. Magnesium ion concentration will be determined by EDTA titration.
+A 100 mL solution prepared by dissolving MgCl2 and NaCl in water is given as the unknown sample. The
+objective is to determine the concentration of MgCl2 and NaCl in g/100 mL.
+
+A. Determination of total chloride by Fajans Method
+   1. Using a 10-mL pipette, transfer 10.0 mL aliquot from the bottle labeled as unknown solution into
+      a 250-mL Erlenmeyer flask. Complete the volume to approximately 100 mL by adding distilled
+      water.
+   2. Take one of the Eppendorf tubes given in the zipper bag labeled as dextrin and transfer all its
+      content into the Erlenmeyer flask.
+   3. Add 5 drops of dichlorofluorescein indicator solution.
+   4. Record the exact concentration of AgNO3 in standard solution.
+   5. Fill one of the burettes with the standard AgNO3 solution.
+
+
+43rd IChO Practical Tasks, Official English version                                                    1

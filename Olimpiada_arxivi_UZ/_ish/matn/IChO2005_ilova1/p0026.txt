@@ -1,0 +1,28 @@
+Country:                                    Language:
+
+
+The kinetics of unfolding and refolding of a protein has recently become an intense area of study.
+We could rewrite the chemical equation for the process as follows:
+
+
+                         kf
+           N                           U
+                          kb
+where kf and kb denote the forward and backward reaction rate constants, respectively., assuming
+that both the forward and reverse processes are elementary steps that follow first-order kinetics.
+
+
+
+
+8-6    For the simple chemical equation and elementary kinetic steps used to describe the
+       protein folding-unfolding process outlined above, what is the relationship between
+       equilibrium constant K and the rate constants kf and kb?
+
+
+8-7    Derive a rate law for the overall process, that is dCU/dt in terms of only rate
+       constants, CU and (CU)eq.
+
+
+
+
+                                                 26

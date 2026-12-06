@@ -1,0 +1,49 @@
+                                                                                                                         36
+Problem 20. Heterocycles
+
+
+1.          Interaction of ketone with arylhydrazine affords hydrazone, which isomerizes into
+enhydrazine under acidic conditions.
+
+X                                                     R2                                     R2
+                           R2                                                  X
+                                               X               R1                                   R1
+                                    R1   H+                          H+
+                NH2 +
+            N                                              N                                      NH
+            H                   O                     N                                      N
+                                                      H                                      H
+                                                                                         A
+
+
+2.          Mechanism a includes the electrophilic attack of aminoalkyl cation at the aromatic
+moiety. This attack is very susceptible to electron properties of the aryl group (attack on the
+electron-enriched aryl ring is much more efficient than that on the electron-depleted arene). The
+same is expected for mechanism c. Only the sigmatropic shift has no significant dependence on
+substituents in both arenes. Therefore, I. Grandberg proved that the Fischer indole synthesis
+proceeds via mechanism b.
+
+3.          Reactions are started by interaction of amine with the carbonyl group furnishing imine.
+To complete pyrrole moiety formation, monoimine of hexane-2,5-dione should isomerize into
+the enamine followed by an attack of the amine group on the second C=O group. Formally,
+imine of pentane-2,4-dione can form the pyrrole ring in two ways. First, it is the interaction of
+the nitrogen atom with the methyl group. However, the methyl group itself is unreactive towards
+nucleophiles. Keto-enol equilibrium with involvement of the methyl group in this compound is
+less probable than that with CH2-fragment. Even if the equilibrium was true, enol is a
+nucleophile and cannot react with nucleophilic nitrogen atom. Therefore, the second possibility
+should be considered, namely, the reaction of the second carbonyl with CH2 bound to N atom.
+This reaction is quite probable as CH2-group is also connected with the electron-withdrawing
+ester group and can be deprotonated by a base as shown below.
+                 O
+H3 C                                          OC2H5   H+
+                            + H N                              H3C                 CH3
+                     CH3       2                                          N
+       O                                  O
+                                                                              CO2C2H5
+                                                                          B
+                                                                                                                   CH3
+     H 3C            CH3                      OC2H5             H3C                 CH3          base
+                            + H N
+                               2                                                                         H3C   N    CO2C2H5
+            O   O                         O                           N         O                              H
+                                                                              CO2C2H5                          C

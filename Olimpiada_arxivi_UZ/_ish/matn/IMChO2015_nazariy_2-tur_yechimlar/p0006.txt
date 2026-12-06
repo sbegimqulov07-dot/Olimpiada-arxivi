@@ -1,0 +1,52 @@
+                            12CH3MgI + 4PtCl4 = [Pt(CH3)3I]4 + 8MgCl2 + 4MgI2                        (0.5 points)
+                         [Pt(CH3)3I]4 + 2Ag2O + 2H2O = [Pt(CH3)3ОН]4 + 4AgI                          (0.5 points)
+                       [Pt(CH3)3I]4 + 4Tl(C5H7O2) = 2[Pt(CH3)3(C5H7O2)]2 + 4TlI                      (0.5 points)
+                                 [Pt(CH3)3I]4 + 12LiCH3 = 4Li2Pt(CH3)6 + 4LiI                        (0.5 points)
+4.    (0.25 points for each structure, 1 point in total)
+                                                                                                Cl
+           HO                 Pt                                                           Cl          Cl
+                                                                                                Pt
+                                                         O                                 Cl          Cl
+      Pt              OH                            Pt                                          Cl
+                                                                  CH
+                                                     O
+                                                                 O
+                                                 HC
+                Pt            OH                                  Pt
+                                                             O                                  Pt
+     HO                Pt
+
+5.    ½Ag2O(s) + ½Н2О = Ag+(sol) + ОН–(sol)                      Ks = [Ag+][ОН–] = S2 = 2∙10–8; S = [Ag+] =
+= 1.41∙10–4 mol/L (0.5 points). To precipitate AgI it is necessary                                          s*
+
+           Ks        2.3∙10–16
+[I–] ≥ [Ag+] = 1.41∙10–4 = 1.63∙10–12 mol/L, that is certainly achieved
+
+(0.5 points, 1 point in total).
+                                                                                                            sH
+6.    Since the carbon atom in СН of the anion C5H7O–2                       is valence-
+saturated, the three-center bond Н–С–Pt is formed (1 point).
+                                                                                                            s
+
+
+
+
+Problem 2 (author D.G. Gulevich-Syrlybaeva)
+1.    The reaction of the dissolution of АСО3 in nitric acid: АСО3 + 2HNO3(conc.) =
+                                               pV     101325 ∙ 48.9∙10–6
+= A(NO3)2 + 2H2O + CO2↑ νCO2 = RT =                      8.314 ∙ 298     = 2∙10–3 mol of carbon dioxide.
+
+According to the stoichiometry of the reaction: νCO2 = νАCO3; М(АСО3) = 0.295 / 2∙10–3 =
+147.5 g/mol. Ar(A) = 147.5 – 60 = 87.5 g/mol, what corresponds to strontium.
+      The structural unit of the oxide В2О3 contains 1.562∙1023 / (1.73∙10–3 ∙ 6.02∙1023) = 150
+electrons. The serial number of metal В = (150 – 3 ∙ 8) / 2 = 63. It corresponds to europium.
+Then we can define the metal С:
+                                         m      n        Ar(C)          C
+                                         1      1        108.32         Ag
+                                         2      1         54.15          –
+                                         2      3        162.48         Dy
+                                         3      4        144.42          –
+Silver isn’t suitable for the number of neutrons, so СmOn is Dy2O3.
+A – Sr, B – Eu, C – Dy, В2О3 – Eu2O3. To determine x, y and z form the system of equations:
+
+                                                         -6-

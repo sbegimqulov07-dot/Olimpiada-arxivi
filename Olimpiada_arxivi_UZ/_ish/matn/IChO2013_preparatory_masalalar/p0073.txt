@@ -1,0 +1,46 @@
+IChO-2013                                                               Preparatory Problems
+
+
+5.     Draw the mechanism of product formation in the reaction of cysteine with acetone.
+Explain the role of hydrochloric acid.
+
+6.     Draw the mechanism and products of the reaction between cysteine and ninhydrine.
+Show the product which is responsible for the color of the reaction mixture.
+
+
+
+
+Problem 34. Determination of molecular mass parameters (characteristics) by
+viscometry
+
+
+Fluid resistance to flow is referred to as viscosity. It is quantitatively characterized by the
+viscosity coefficient (fluids with high viscosity coefficients reveal enhanced resistance to flow).
+Experimentally, the viscosity coefficient can be determined by following the rate at which a
+liquid flows out from a thin capillary.
+
+The viscosity of solutions of low-molecular weight compounds only slightly depends on their
+concentration. By contrast, solutions of polymers are characterized by a pronounced dependence
+of their viscosity on the polymer concentration, which allows determining the latter from
+viscometry data analysis.
+
+For dilute polymer solutions, it was found that the reduced viscosity ηred and polymer
+concentration c (in g/mL) are related as follows:
+
+                                                    t − t0
+                                           ηred =          .
+                                                      t0 c
+
+where t and t0 are flow times of the solution and pure solvent, respectively.
+
+The intrinsic viscosity [η] can be further determined from extrapolation of the reduced viscosity
+to zero polymer concentration:
+                                            η red (c) = [η ] + kc .
+The intrinsic viscosity is a function of the polymer and solvent nature. In general, it is related to
+the molar mass of the polymer according to the Mark-Kuhn-Houwink equation:
+                                            [η ] = KM a
+
+
+
+
+                                                 73

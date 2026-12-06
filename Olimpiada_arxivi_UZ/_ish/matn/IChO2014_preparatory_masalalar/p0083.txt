@@ -1,0 +1,34 @@
+          46th International Chemistry Olympiad              Preparatory Problems
+               Hanoi, Vietnam - 2014
+
+spectrophotometer should be zeroed with standard sample. Standard sample is a 5×10–
+3
+    M NaOH solution containing 20% ethanol).
+4. Prepare 50 mL of a 5×10-4 M solution of acetylsalicylic acid (2-
+CH3CO2C6H4CO2H) as described in parts 1 and 2 above.
+5. Place the reaction bottle in a thermostated bath at 37 oC. Start counting the reaction
+time as soon as the solution is placed in the bath.
+6. Five minutes after the start of the reaction, transfer a sufficient amount of the
+reaction solution into 1 cm UV-Vis absorption cuvette and measure the absorbance at
+295 nm. Continue recording the absorbance and write down the obtained
+experimental data in the table below:
+       Time/min      5      10      20      30        40     50     60       ∞
+      Absorbance
+           A
+
+5. Question and data analysis:
+1. Calculate the yield of the reaction.
+2. Aspirin can irritate the stomach. What is usually done in the formulation of the drug
+that reduces this side effect?
+3. Calculate the concentration of NaOH in 5 × 10–4 M solution of aspirin.
+
+4. Plot (A∞ - A) vs. t, ln(A∞ - A) vs. t, and                vs. t on three separate charts.
+From these plots determine the order with respect to acetylsalicylic acid.
+5. Determine the value of the pseudo-order rate constant, kobs. Calculate the half-life of
+the hydrolysis under the reaction condition used. For how many half-lives was the
+reaction allowed to run?
+6. In basic solution, acetylsalicylic acid exists as an anion.
+
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                               83

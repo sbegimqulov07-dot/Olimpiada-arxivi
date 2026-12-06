@@ -1,0 +1,52 @@
+33rd IChO  Problem 2                                         Student code:
+
+
+
+
+         fo 
+                H O 
+                  3
+                       3
+                            ,   f1 
+                                         
+                                       K1a H3O   
+                                                  2
+
+
+                  D                        D
+
+
+         f2 
+                       
+              K1aK 2a H3O       K K K
+                           , f3  1a 2a 3a
+                                                                   
+                    D                  D               2       3
+         where D  K1aK 2aK3a  K1aK 2a H3O  K1a H3O  H3O
+
+
+
+
+                                                                             5 marks
+
+2.4    Zinc is an essential micronutrient for plant growth. Plants can absorb zinc in
+       water soluble form only. In a given soil water with pH = 7.0, zinc phosphate
+       was found to be the only source of zinc and phosphate. Calculate the
+       concentration of [Zn2+] and [PO43-] ions in the solution. Ksp for zinc phosphate
+       is 9.1  1033.
+
+
+          Let S mol L–1 be the solubility of Zn3(PO4)2 in soil water.
+
+          [Zn++] = 3 S                                                          (1)
+
+          Total concentration of different phosphate species = 2 S mol L–1
+
+          [PO43–] = f3 x 2S                                                     (1)
+
+          f3 can be determined from the relation derived in 2.3
+Official version
+           For pH = 7, f3 = 1.83 x 10 –6                                    Page(1)
+                                                                                 10 of 58
+
+          Ksp = [Zn2+]3 [PO43–]2

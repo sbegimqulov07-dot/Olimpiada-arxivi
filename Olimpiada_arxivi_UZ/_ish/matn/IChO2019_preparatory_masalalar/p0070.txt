@@ -1,0 +1,37 @@
+Problem 26. Synthesis of oseltamivir
+     Oseltamivir is the active ingredient in an antiviral drug (Tamiflu®) used for the prevention and
+treatment of influenza A and B. There are several ways to synthesize oseltamivir. The route proposed
+below (Karpf-Trussardi synthesis) is based on (‒)-shikimic acid, a stereoisomer of 3,4,5-
+trihydroxycyclohex-1-ene-1-carboxylic acid, that is a precursor for many syntheses in plants. The first
+steps are studied in this problem. A series of reactions (not shown) follows the opening of the epoxide
+E, and finally lead to the formation of oseltamivir.
+
+
+
+
+1. Give the number of stereoisomers of (‒)-shikimic acid.
+2. Give the meaning of the symbol (‒) in (‒)-shikimic acid.
+              It is the sign of the specific rotatory power of shikimic acid.
+              Shikimic acid is levorotatory.
+              Shikimic acid is dextrorotatory.
+              Shikimic acid rotates the polarization plane to the right when the observer
+                  faces the source.
+              Shikimic acid rotates the polarization plane to the left when the observer
+                  faces the source.
+              It gives the absolute configuration of the carboxylic acid function of
+                  shikimic acid.
+3. Give the structure of A.
+4. Draw the structure of a chlorinated compound involved as a reaction intermediate in the
+   formation of A.
+
+The 1H NMR spectrum of compound A is partly described below (the OH signals have not been
+reported). The two hydrogen atoms linked to C6 are diastereotopic and appear as two different
+signals.
+A (δ, ppm in CDCl3, 400 MHz): 6.78 (1H, m), 4.37 (1H, m), 4.20 (2H, q, 7.3), 4.00 (1H, dt, 7.2
+and 5.2), 3.69 (1H, dd, 7.2 and 4.0), 2.70 (1H, dd, 18.4 and 5.2), 2.21 (1H, dd, 18.4 and 5.2),
+1.28 (3H, t, 7.3)
+5.   Assign all the 1H NMR signals to the corresponding hydrogen atom(s) of A.
+
+
+
+51st IChO – Preparatory problems                                                                    70

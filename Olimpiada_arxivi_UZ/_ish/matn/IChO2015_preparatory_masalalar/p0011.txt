@@ -1,0 +1,53 @@
+IChO-2015
+
+
+equilibrium is not attained. This is quasi-equilibrium approximation. The concept of quasi-
+equilibrium makes rate equations much simpler which is vitally important for complex reactions.
+
+
+I. Consider kinetics of a complex reaction
+                A  B 
+                       keff
+                            CD
+The following mechanism was proposed
+                      
+                       k1
+                A  B    AB 
+                          
+                                k2
+                                    AB* 
+                                          k3
+                                              CD
+                           k1
+
+
+The rates of the forward and reverse reaction of the first step are almost equal,
+                r1  r1
+i.e., quasi-equilibrium is reached.
+
+
+1. Calculate keff, if k1 / k–1 = 10 M–1, k2 = 20 s–1.
+
+
+Metallic platinum loses its mass interacting with the flow of atomic fluorine at T = 900 K. Partial
+pressure of F in the incident flow near the surface is 10–5 bar, see Fig.1.
+
+
+
+
+                                                                      PtF2,
+                                                                      PtF4, F
+                                  PF = 10-5 bar
+                    Incident                                              Desorbed
+                    flow, ρInc                                            flow, ρDes
+
+                                             Pt         T=900K
+
+
+
+Fig. 1. Gasification of Pt by a flow of atomic fluorine
+
+
+
+
+                                                        11

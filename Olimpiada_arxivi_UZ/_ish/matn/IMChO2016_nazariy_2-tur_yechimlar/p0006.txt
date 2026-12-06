@@ -1,0 +1,43 @@
+50th International Mendeleev Olympiad, 2016                                               Moscow
+2nd theoretical tour                                                                     Solutions
+b) Oxygen dissolved in the solution reduces at the dropping mercury electrode under
+potentials shown in the table (–0.1 and –0.9 V) resulting in two corresponding waves on the
+polarogram. This allows proposing that reduction of oxygen proceeds in two stages: the first
+is the reduction of oxygen to hydrogen peroxide that further reduces to water on the second
+stage. In the acidic solution (а):
+O2 + 2H+ + 2e → H2O2
+H2O2 + 2H+ + 2e → 2H2O (1.5 points)
+(1 point is given for the full half-reaction written in one stage: O2 + 4H+ + 4e → 2H2O)
+In the basic medium (b):
+O2 + 2H2O + 2e → H2O2 + 2OH–
+H2O2 + 2e → 2OH− (1.5 points)
+(1 point is given for the full half-reaction written in one stage: O2 + 2H2O + 4e → 4OH–).
+
+4. а)                   Pb2+ + 2H2NCH2COO– ⇆ Pb(NH2CH2COO)2 (0.5 points)
+
+or
+
+                       Pb2+ + 2H3N+CH2COO– ⇆ Pb(NH2CH2COO)2 + 2H+
+
+(reactions of the zwitterionic or anionic form of glycine are accepted).
+                                      [Pb(NH 2 CH 2 COO) 2 ]
+                             β2 =                                (0.5 points);
+                                    [Pb 2+ ][NH 2 CH 2 COO - )]2
+Competitive reactions: in a neutral medium glycine exists in its zwitterionic form
+H3N+CH2COO–. The protonation of this ion makes it less reactive with respect to the
+complexation with metal ions:
+                         H3N+CH2COO– + H2O ⇆ H3N+CH2COOH + OH–
+Moreover, the zwitterion dissociates as a weak acid:
+            H3N+CH2COO– ⇆ H2NCH2COO– + H+ (1 point for any of the equations)
+Lead(II) cation may be hydrolyzed:
+                          Pb(H2O)62+ ⇆ Pb(H2O)5OH+ + H+ и т.п. (1 point)
+
+б) Expressing [Pb2+] from the equation for the stability constant gives:
+
+                                                                     æ [Pb(gly)2 ] ö
+                E½(Pb2+) + 0.059/2·lg[Pb2+] = E½(Pb2+) + 0.059/2·lg çç              ÷.
+                                                                                  2 ÷
+                                                                     è β 2 ´ [gly] ø
+
+On the other hand, according to the equation given in the text of the task (p. 4) we have:
+                                                    -6-

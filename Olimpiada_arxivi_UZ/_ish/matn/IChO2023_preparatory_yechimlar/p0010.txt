@@ -1,0 +1,35 @@
+                        Solution - Pathways to H2 and catalysts
+
+Hydrides
+
+4.1.   It is both, an acid base reaction, a proton is transferred from water to the hydride
+       ion, and a redox reaction since it is a comproportionation: –I + +I → 0
+
+4.2.   The overall G° of this reaction is -432+360=-72kJ/mol. Thus, the disproportionation
+       may not be higher than +72kJ/mol. According to G°=-nˑFˑE°, this corresponds to a
+       disproportionation potential of -0.75V.
+
+4.3.   The most common oxidation states of Co are +I (d8), +II (d7) and +III (d6). Thus, Co-H is
+       in the oxidation state +I as a hydride and +III as an acid. Formal comproportionation
+       to +II.
+
+4.4.   If pKa1 goes up, pKa2 goes up: The ligand donates electrons to the metal center, making
+       it electron rich. The more electron density is localized on the metal center, the more
+       the pKa1 increases and the H becomes less acidic and more “hydridic”.
+
+
+4.5.
+
+
+
+
+           Since 2 disproportionates, its level must be above the line between 1 and 3. If the
+           standard potential is about 0V, the potential at pH=7 is about -0.41V.
+
+
+
+4.6.   With the given data, the TS°r can be calculated: TS°r = 298*(205+2ˑ41.6 -
+       2ˑ43.6)/2=29.9kJ/mol. With the Gibbs formula, G°r is thus -318kJ/mol.
+
+       For K=1, G°r is 0 or H°r=TS°r. or 348=Tˑ29.9 and T=3462K assuming that H°r is
+       temperature independent.

@@ -1,0 +1,48 @@
+ Problem 4. From one yellow powder to another: A simple inorganic riddle
+ (6 points)
+                                                   Question    1     2               3     4     Total
+                                                              Marks     8      8     3     5      24
+
+
+ The yellow binary compound X1 was completely dissolved in concentrated nitric acid by heating,
+ the gas evolved is 1.586 times denser than air. Upon adding an excess of barium chloride to the
+ solution formed a white solid X2 precipitates. It was filtered. The filtrate reacts with an excess of
+ silver sulfate solution forming a precipitate of two solids X2 and X3, also separated from solution by
+ filtration. To the new filtrate the solution of sodium hydroxide was being added drop-wise until the
+ solution became nearly neutral (about pH 7). At this time a yellow powder X4 (77.31 wt.% of Ag)
+ crystallized from the solution. The mass of X4 is nearly 2.4 times larger than that the mass of the
+ first portion of X2.
+
+
+ 1. Determine the chemical formulae of X1 – X4.
+
+
+Calculations:
+The precipitate X2 formed by addition of barium chloride in acidic medium is barium sulfate
+BaSO4.                                                                                1 pt
+The precipitate X3 formed by addition of silver sulfate is silver chloride AgCl       1 pt
+
+
+The yellow precipitate X4 formed by addition of alkali can be mercury oxide HgO or silver
+phosphate Ag3PO4. The ratio of molar masses X4 : X2 is 0.931 for HgO : BaSO4 which is not
+valid and 1.798 for Ag3PO4 : BaSO4 which gives 2.4 being multiplied by 4/3. So, the molar ratio
+is 4Ag3PO4 : 3BaSO4 which corresponds to P : S = 4:3, i.e. to formula of X1 P4S3.
+
+
+X1 = P4S3               X2 = BaSO4                    X3 = AgCl             X4 = Ag3PO4
+2 pts for Ag3PO4
+4 pts for P4S3 (0 pts without calculations)
+                                              Total – 8 pts
+
+
+ 2. Determine the chemical formula of the gas and provide equations for all reactions in ionic or non-
+ ionic form.
+
+
+Calculation
+The gas evolved has a molar mass 1.586 × 29 = 46 g/mol, that is NO2.                      1 pt
+Chemical formula of the gas ________
+
+Dissolution of X1
+       P4S3 + 38HNO3 = 4H3PO4 + 3H2SO4 + 38NO2+ 10H2O                                     2 pt
+                                                     21

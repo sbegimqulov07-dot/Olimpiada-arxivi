@@ -1,0 +1,59 @@
+16-1    Draw the structures of A, B, and C.
+
+Liquid crystals have become a part of our daily life, from wristwatches, pocket calculators, to full
+color flat-panel displays.   Liquid crystal molecules usually contain a rigid core with a flexible
+terminal alkyl chain as shown in the example below.
+
+                                                                          CN
+
+
+                                       Flexible         Rigid core
+                                       terminal
+                                       alkyl chain
+
+
+Biphenyl and terphenyl are common basic skeletons for the rigid core of liquid crystals. This
+kind of structure can be effectively synthesized through palladium catalyzed coupling of an aryl
+bromide or iodide with arylboronic acid, known as the Suzuki coupling reaction.
+
+
+
+
+                                                     Terphenyl
+
+
+A typical example of a Suzuki coupling reaction is shown below.                       Bromobenzene reacts with
+phenylboronic acid in the presence of a palladium catalyst to give biphenyl.
+
+                                                            Pd(0) catalyst
+                             Br    +           B(OH)2
+
+
+
+The following is a synthetic scheme for the preparation of two liquid crystal molecules,
+4-cyano-4’-pentylbiphenyl and G.
+
+                                                                 NC                         C5H11
+
+                                                                                   CuCN
+                                                                                   DMF
+                             Br2            C4H9COCl             NH2NH2
+                                       D                    E                  F
+                                               AlCl3             KOH, heat
+                                                                                            F       F
+
+                                                                                   C8H17O               B(OH)2
+
+
+                                                                                    Pd(PPh3)4
+                                                                                    Na2CO3
+                                                                                    MeOCH2CH2OMe, H2O
+
+                                                                               G
+
+16-2   What are the structures of D, E, F, and G?
+
+
+
+
+                                                       25

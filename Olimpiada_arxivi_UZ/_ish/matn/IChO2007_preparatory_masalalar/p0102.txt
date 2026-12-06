@@ -1,0 +1,49 @@
+The minimum size of the spherical sample that can still be considered as a bulk phase can
+be calculated from the inequality
+
+                                           æ 2sV ö
+                                       exp ç     ÷ £ 1.01 ,
+                                           è rRT ø
+
+                                   æ 2 × 0.072 × 18 × 10 -6 ö
+                               exp ç                        ÷ £ 1.01
+                                   è    r × 8.314 × 298     ø
+
+                                    r ³ 1.05×10–7 m = 105 nm.
+r = 105 nm may be considered as the minimum radius.
+
+
+The number of molecules N in the drop with r = 105 nm can be calculated from the formula
+
+                                            4pr 3
+                                         N=       NA ,
+                                             3V
+V = 18×10–6 m3 is the molar volume of water, NA = 6.02×1023 mol–1 is the Avogadro number.
+
+                          4p × (1.05 × 10 -7 )3
+                       N=                -6
+                                                × 6.02 × 10 23 = 1.62 × 108
+                             3 × 18 × 10
+
+2. The maximum radius of the droplet is equal to the internal radius of the nanotube. The
+saturated pressure goes up while the radius of the droplet goes down. Therefore, the
+maximum radius corresponds to the minimum vapor pressure of mercury inside the tube.
+One has to calculate the saturated vapor pressure above the droplet with r = 0.75 nm (d =
+1.5 nm). From eq.5 one gets:
+
+                                      æ               200.5          ö
+                                      ç 2 × 0.484 ×          × 10 -6 ÷
+               p * = 1.38 × 10 -3 exp ç                13.5
+                                                   -9                ÷ = 0.440 bar .
+                                      ç 0.75  × 10    × 8.314  × 400 ÷
+                                      è                              ø
+This pressure is approximately three hundred times higher than the one of the bulk liquid
+mercury.
+
+
+Comment. The droplets of mercury are so small, that the whole basis of calculation is sus-
+pect. There is an experimental evidence of a validity of the equation at least for r ³ 3 nm.
+For smaller values it is believed that the orders of the magnitude of the vapor pressures
+are approximately correct.
+
+                                               102

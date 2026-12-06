@@ -1,0 +1,53 @@
+17.
+
+
+
+
+      Glucose is not a toxic compound and can be injected together with FDG.
+
+18. 370·106 Bq are required for one injection, the transformation and process from E to J take
+    30 min.
+    So N(0) = N(t)·eλt with t = 30 min and λ = 0.0063 min‒1 (according to question 6),
+    thus N(0) = 447·106 Bq.
+    Chemical yield of 75%: n = N(0) / 0.75 = 447·106 / 0.75 = 596·106 Bq are initially required.
+    The determination of the amount of 18F– is obtained by considering the specific activity of
+                                          596 × 106
+      18
+           F, SA = 6.336·1019 Bq mol‒1: 6.336 × 1019 = 9.41·10‒12 mol (9.41 pmol)
+
+
+Problem 21. Catalysis and stereoselective synthesis of
+cobalt glycocomplexes
+1.
+                     O
+             N               O
+                     O           O
+
+                         O L' O
+                 N
+
+                         N
+
+
+2. Molecular formula of L: C27H31N3O6 and M = 493.548 g mol‒1
+   Molecular formula of P: CxHyNzOaCobPcFd
+   12x + y + 14z + 16a + 58.9b + 31c + 19d = M
+   Hypothesis:
+   - 1 ligand for 1 Co then x = 27, y = 31, z = 3, a = 6
+   - Co(II) or (III) then 2 PF6‒ or 3 PF6‒ then c = 2, d = 12 or c = 3, d = 18
+   Test with Co(II): 493.548 + 58.93 + 2×30.98 + 12×19.00 = M = 842.438 g mol‒1
+   %C: 27×12.01 / 842.438 = 38.49%
+   %H: 31×1.008 / 842.438 = 3.71%
+   %N: 3×14.01 / 842.438 = 4.99%
+   %Co: 1×58.93 / 842.438 = 7.00%
+   %P: 2×30.98 / 842.438 = 7.35%
+   %F: 12×19.00 / 842.438 = 27.06%
+   The result is consistent with the experimental data, so:
+   Co(II): Z = 27                     (1s)2(2s)2(2p)6(3s)2(3p)6(4s)0(3d)7
+
+3. λmax = 515 nm (ε = 50 L mol‒1 cm‒1) => d-d band
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                 37

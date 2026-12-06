@@ -1,0 +1,42 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 2. Thermochemistry of rocket fuels
+Notation of indexes: 0M – hydrazine, 1M – methylhydrazine, 2M – 1,1-dimethylhydrazine
+Standard conditions: T° = 298.15 K; p° = 101 325 Pa.
+All values given below are evaluated from non-rounded intermediate results.
+
+2.1   Calculation of the number of moles corresponding to 1 g of the samples:            ni = mi / Mi
+      M0M = 32.05 g mol−1; M1M = 46.07 g mol−1; M2M = 60.10 g mol−1.
+      n0M = 31.20 mmol; n1M = 21.71 mmol; n2M = 16.64 mmol.
+      Calculation of combustion heat:        qi = Ccal × ΔTi
+      q0M = 16.83 kJ; q1M = 25.60 kJ; q2M = 30.11 kJ.
+      Calculation of the molar internal energies of combustion:        ΔcUi = −qi / ni
+      ΔcombU0M = −539.40 kJ mol−1; ΔcombU1M = −1 179.48 kJ mol−1;
+      ΔcombU2M = −1 809.64 kJ mol−1.
+      Bomb calorimeter combustion reactions with the stoichiometric coefficients added:
+      Hydrazine               N2H4 (l) + O2 (g) → N2 (g) + 2 H2O (g)
+      Methylhydrazine         N2H3CH3 (l) + 2.5 O2 (g) → N2 (g) + CO2 (g) + 3 H2O (g)
+      1,1-Dimethylhydrazine N2H2(CH3)2 (l) + 4 O2 (g) → N2 (g) + 2 CO2 (g) + 4 H2O (g)
+      Calculation of the molar enthalpies of combustion:       ΔcHi = ΔcUi + Δcn(gas)RTstd
+      ΔcombH0M = −534.44 kJ mol−1; ΔcombH1M = −1 173.29 kJ mol−1;
+      ΔcombH2M = −1 802.20 kJ mol−1.
+2.2   Calculation of the molar enthalpies of formation:
+      ΔformH0M = 2 ΔformHH2O,g − ΔcombH0M = +50.78 kJ mol−1
+      ΔformH1M = 3 ΔformHH2O,g + ΔformHCO2 − ΔcombH1M = +54.28 kJ mol−1
+      ΔformH2M = 4 ΔformHH2O,g + 2 ΔformHCO2 − ΔcombH2M = +47.84 kJ mol−1
+      Rocket engines combustion reactions:
+      Hydrazine               N2H4 (l) + 1/2 N2O4 (l) → 2 H2O (g) + 3/2 N2 (g)
+      Methylhydrazine         N2H3CH3 (l) + 5/4 N2O4 (l) → CO2 (g) + 3 H2O (g) + 9/4 N2 (g)
+      1,1-Dimethylhydrazine N2H2(CH3)2 (l) + 2 N2O4 (l) → 3 N2 (g) + 4 H2O (g) + 2 CO2 (g)
+      Calculation of molar reaction enthalpies, related to one mole of hydrazine derivatives:
+      ΔreH0M = (2 ΔformHH2O,g − 1/2 ΔformHN2O4 − ΔformH0M) = −538.98 kJ mol−1
+      ΔreH1M = (ΔformHCO2 + 3 ΔformHH2O,g − 5/4 ΔformHN2O4 − ΔformH1M) = −1 184.64 kJ mol−1
+      ΔreH2M = (2 ΔformHCO2 + 4 ΔformHH2O,g − 2 ΔformHN2O4 − 1 ΔformH2M) = −1 820.36 kJ mol−1
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu               3

@@ -1,0 +1,56 @@
+         Solution III is the indicator solution at 10-5 M in a solution containing 1.0 M
+         CH3COOH
+         To obtain the absorbance of the solution , it is necessary to calculate the
+         concentration of the basic form of the indicator which is dependent on the [H+]
+         of the solution.
+                          [H+] of solution III =           K a .C
+                                                =        1.75x10 5 x1.0
+                                                =      4.18x10-3
+                                                KIn                             (1.0 mark)
+                                                          -      +
+                                     From HIn             In + H
+                                               [H  ][In  ]
+                                       KIn =                                    (0.5 mark)
+                                                 [HIn]
+                                       [In  ]      K
+                                                = In
+                                       [HIn]       [H  ]
+                                                         10 3.38
+                                                       = 2.38
+                                                         10
+                                                       = 0.100
+                                        [In  ]
+                                                =      0.100           (1.0 mark)
+                                         [HIn]
+         Whereas                [HIn] + [In-] = 10-5
+                                10[In-] + [In-] = 10-5
+                                        [In-] = 0.091 x 10-5           (1.5 mark)
+                                                            5
+                                                  0.091x10
+                Absorbance of solution III =                  x 0.300
+                                                   1.00x10 5
+                                                = 0.027                       (1.0 mark)
+                                                                     -0.5 mark for incorrect unit
+         The absorbance at 400 nm of Solution III =                       0.027
+                                                                             5 marks
+2-7.    Apart from H+, OH-, and H2O, what are all the chemical species present in the
+        solution resulting from mixing Solution II and Solution III at 1:1 volume ratio?
+
+                               CH3COOH , CH3COO- , Na+ , HIn , In-
+                                                                                         1.5 marks
+2-8.    What is the absorbance at 400 nm of the solution in (2-7) ?
+        Calculation:
+
+         When solutions II and III are mixed at 1:1 volume ratio, a buffer solution of
+         0.05 M CH3COO- / 0.45 M CH3COOH is obtained.
+                                                              [CH 3 COOH]
+                [H+] of mixture solution        =      Ka               
+                                                              [CH 3 COO ]
+
+                                                                     -5  0.45
+                                                =      1.75 x 10 x
+                                                                         0.05
+
+
+
+Version 22.30   Page 4 of 69

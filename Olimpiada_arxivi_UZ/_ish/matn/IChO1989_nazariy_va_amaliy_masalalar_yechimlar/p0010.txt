@@ -1,0 +1,40 @@
+                                  ST
+                         THE 21        INTERNATIONAL CHEMISTRY OLYMPIAD, 1989
+
+
+
+      a)    For a pressure increase in two steps under the conditions given, the work of
+            compression is:
+                             p1           p             p        p
+            W 2 = n1 RT ln      + n2 RT ln 2 = n1 RT (ln 1 + 2 ln 2 )
+                             p2           p1            p0       p1
+
+
+                                                         3.0 MPa        6.0 MPa 
+               = 100 mol × 8.314 J mol-1 K -1 × 500 K ×  ln      + 2 ln          = 1.99 MJ
+                                                         0.1MPa         3.0 MPa 
+      b)    For a pressure increase in one step the work of compression only depends on
+            n2, p2 and p0:
+                             p2                                             6.0 MPa
+            W 1 = n2 RT ln      = 100 mol × 8,314 J mol-1 K -1 × 500 K × ln         = 3.40 MJ
+                             p0                                             0.1 MPa
+            It means
+            ∆W = W1 – W2 = 1.41 MJ
+
+
+2.3 With K = 3.3, the following equilibrium is valid:
+           n CO2 × n H2 (18 + x) (40 + x)
+      K=               =
+           n CO × n H2O (40 − x) (200 − x)
+      x1/2 = 184 ± 151.6;      x1 = 33.2;       x2 = 336.4
+
+
+     The composition of the leaving gas is:
+     6.8 mol CO, 51.2 mol CO2, 2.0 mol CH4 and N2, 73.2 mol H2 and 166.8 mol H2O.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2              414
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

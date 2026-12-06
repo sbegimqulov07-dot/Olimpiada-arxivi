@@ -1,0 +1,49 @@
+21.1.     Suggest a formula for the unknown compound X. (Give your explanation!)
+Dr. Preping was very happy because he wanted to perform the following reactions and he
+had been looking for the necessary reagent in his lab for a long time. Now he understood
+that he hadn’t been able to find it because it was labelled ‘compound X’ the whole time.
+When carrying out the reactions, he was again absentminded a bit and could not
+remember which reactants he used for which flask. He knew only that he used all the
+amines and aldehydes once (see table). Prof. Speclock helped again. Based on the 1H NMR
+spectra of the amine products (A, B, C) it was obvious which flask contained which
+compound.
+
+
+
+          NH2
+                +
+                          CHO
+                                                   N
+                                                                R2   X                  H
+                                                                                        N
+                                                                                                   R2
+
+     R1              R2
+                                              R1                                   R1
+
+                                        R1                   R2
+
+                                      p-I                H
+
+                                      p-MeO              o-Br
+
+                                      p-Me               p-F
+
+
+A: 1H NMR δ 2.19 (3H, s), 3.7 (1H, br. s), 4.32 (2H, s), 6.86 (2H, d), 6.92 (1H, t), 7.05 (2H, d), 7.23
+(1H, d), 7.28 (1H, t), 7.45 (1H, d) ppm.
+B: 1H NMR δ 3.6 (1H, br. s), 3.71 (3H, s), 4.25 (2H, s), 6.59 (2H, d), 6.74 (2H, d), 7.32 (5H, m) ppm.
+C: 1H NMR δ 4.31 (2H, s), 4.8 (1H, br, s), 6.41 (2H, d), 7.02 (2H, t), 7.29 (2H, dd), 7.52 (2H, d) ppm.
+
+21.2.     Give the structures for A, B, C.
+The next week he attempted the same synthesis using a new combination of his amines
+and aldehydes listed above. He obtained a colored compound D with totally different
+characteristics. It gave the 1H NMR spectrum listed below.
+D: 1H NMR δ 2.35 (3H, s), 7.14 (2H, d), 7.23 (2H, d), 7.45 (3H, m), 7.88 (2H, d), 8.44 (1H, s) ppm.
+
+21.3.     Identify compound D and consider the possible reasons for its formation.
+
+
+
+
+56th IChO Preparatory Problems                                                                   102

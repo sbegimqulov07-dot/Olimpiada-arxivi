@@ -1,0 +1,29 @@
+33rd IChO  Problem 3                                     Student code:
+                                               1                    1   1
+       CO(g) :        ΔH οf = 110.53 kJ mol        ;   S=ο 197.66 JK mol
+
+       C (graphite) : = S5.74
+                          ο   JK1 mol1
+
+        Ho = 172.45 kJ mol1                                           (0.5)
+        So = 176 JK1 mol1                                            (0.5)
+
+        Go = Ho  TSo = 120 kJ mol1                                 (1)
+
+        Go > 0 implies K < 1                                           (0.5)
+
+
+                                                                        2.5 marks
+
+3.9    Estimate the temperature at which the reaction would have an equilibrium
+       constant equal to 1. Ignore slight variations in the thermodynamic data with
+       temperature.
+        Go = 0 when Ho = TSo                                 (0.5)
+
+        T = 980 K                                               (0.5)
+                                                                                1 mark
+
+
+
+
+Official version                                                              Page 15 of 58

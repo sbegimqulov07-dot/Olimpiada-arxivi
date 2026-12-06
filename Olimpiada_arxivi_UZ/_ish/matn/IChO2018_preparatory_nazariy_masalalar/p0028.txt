@@ -1,0 +1,71 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 12: Uranyl extraction
+Bis(2-ethylhexyl) hydrogen phosphate (di-(2-ethylhexyl)phosphoric acid, DEHPA) is used in
+the extraction of uranyl ions from an aqueous solution to an organic solvent. This water-to-
+kerosene extraction is known as the “Dapex process”.
+DEHPA (HA)
+      Is a weak acid that is partially dissociated in water, with a dissociation constant
+                                                              [A− ]aq × [H + ]aq
+        HA                                            𝐾a,HA =
+            −     +                                                [HA]aq
+        ⇌A +H
+      Can be extracted to kerosene with a distribution constant     = 3.16 × 10−4
+                [HA]org
+        𝐾D,HA =
+                 [HA]aq
+                     = 1.89 × 102dimer in non-polar organic solvents, with a dimerization
+       Forms a hydrogen-bonded
+       constant
+                                                            [(HA)2 ]org
+          2HA                                     𝐾p,HA =         2
+                                                                        = 2.14 × 104
+                                                              [HA]org
+          ⇌ (HA)2
+      When dissociated in an aqueous solution, it forms a neutral compound with the uranyl
+       ion in a ratio of 2:1 (Note: In real systems, the structure of the neutral compound can
+       vary).
+                                                                 [UO2 A2 ]aq
+            2A− + UO2+
+                     2                          2,UO2 A2 =     − 2       2+    = 4.31 × 1011
+                                                              [A ]aq × [UO2 ]aq
+            ⇌ UO2 A2
+       This neutral compound can be extracted to kerosene with a distribution constant
+                             [UO2 A2 ]org
+            𝐾D,UO2A2 =
+                             [UO2 A2 ]aq
+Assume that:                   = 1.69 × 102
+      The concentration of DEHPA before the extraction: cHA,org,0 = 0.500 mol dm−3 and
+       cHA,aq,0 = 0.000 mol dm−3.
+
+      𝑐UO2+
+          2
+             ≪ 𝑐HA , therefore it is possible to omit the concentration of UO2A2 in the mass
+       balance of HA in both the aqueous and organic phase.
+      The volume ratio is Vorg/Vaq = 1.00.
+Uranyl ions also form hydroxo complexes
+
+       UO2+     –
+         2 + 𝑖OH ⇌ [UO2 (OH)𝑖 ]
+                                2–𝑖
+                                    where 𝑖 = 1– 4
+
+               𝑖,[UO2(OH) ]                       Note: For clarity square brackets as a
+                             𝑖
+                                                   symbol for a complex were omitted in the
+                     [UO2 (OH)2−𝑖
+                              𝑖 ]aq                numerator.
+               =
+                   [UO2+ ]
+                      2 aq       × [OH − ]𝑖
+                                    aq
+with decimal logarithms    of the overall complexation constants log β1 = 10.5, log β2 = 21.2,
+log β3 = 28.1, log β4 = 31.5.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu           27

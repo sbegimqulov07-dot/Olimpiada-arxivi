@@ -1,0 +1,43 @@
+                                      TH
+                             THE 24           INTERNATIONAL CHEMISTRY OLYMPIAD, 1992
+
+
+
+SOLUTION
+                                                                         × 440×10 atm = 1.51×10 M
+                                                                    -1                  -6        -5
+6.1 [CO2 (aq)] = KH pCO2 = 0.0343 M atm
+6.2 CO2(aq) + H2O(l) → H (aq) + HCO3 (aq)                                   ∆G = 36.3 kJ mol
+                                          +                 -                  o             -1
+
+
+      K=e ∆              = 4.37×10
+              - G / RT                -7
+
+                         +            -
+      Since x = [H ] = [HCO3 ],
+         H+  HCO3 −         x2
+      K=                     =
+               [CO2 ]             [CO2 ]
+      Solving for x yields [H ] = 2.57×10 ;
+                                  +                    -6
+                                                                         pH = 5.59
+
+
+6.3 ∆H = ∆H f (HCO3 ) – ∆H f (CO2) – ∆H f (H2O) =
+         o        o          -                o                 o
+
+                                                                                   -1
+             = –691.2 – (–412.9) – (–285.8) = 7.5 kJ mol
+
+
+6.4 Since the reaction is endothermic, the equilibrium constant will increase with
+                                                  +
+      temperature. Therefore, [H ] will also increase and the pH will decrease.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                          508
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

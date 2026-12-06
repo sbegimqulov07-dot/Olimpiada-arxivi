@@ -1,0 +1,46 @@
+Name:                                                                      Code:
+
+Problem 7 8.5% of the total
+ A   S    B   C    D   E    F    G1 G2 H       I        J     K    L   M   1a 1b Problem 7   x%
+
+ 2   2    2   2    2   2    1    1   1    2    2        2     1    1   1   1   1     26      8.5
+
+
+
+
+                                                   ROC
+
+
+
+
+Synthesis of a carbasugar
+Carbohydratesare essential components of living cells and a source of energy for animals. They
+include simple sugars with small molecules as well as macromolecular substances.When the ring
+oxygen (endocyclic oxygen) in sugars is replaced by a methylene group, the compounds formed
+are called as pseudosugars orcarbasugars. Since carbasugars are hydrolytically stable towards
+acidsand enzymes, several carbasugars have found application in the field of glycosidase
+inhibition.
+The total syntheses of two isomeric carbasugarshaving skeleton 1 are described below.
+                                                   OH
+                                          HO             OH
+
+
+                                          HO
+                                                              OH
+                                                   OH
+
+
+
+                                                    1
+
+The total synthesis of 1 starts with a reduction of benzene by sodium in liquid ammonia to give A.
+The C-13 NMR spectrum of A consists of two signals at 124.0 and 26.0 ppm.
+Trichloroacetyl chloride in the presence of Zn gives a reactive species S.One equivalent of S
+undergoes[2+2] cycloaddition with A to form a racemic product B. The reaction of B with Zn in
+acetic acid gives C. Compound C contains only carbon, hydrogen and oxygen: The C-13 NMR
+spectrum of C exhibits three sp2 carbon signals at 210.0, 126.5 and 125.3 ppm.
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                           26

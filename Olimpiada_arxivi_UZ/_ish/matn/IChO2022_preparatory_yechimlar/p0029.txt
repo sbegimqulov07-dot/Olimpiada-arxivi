@@ -1,0 +1,64 @@
+       E      EBr  |Hg Br |Hg  EHg2+ |Hg  0.1406  0.799  0.6584 V
+                          2   2        2
+
+
+                     zE F
+     K ap  exp(           )  5.46  1023
+                       RT
+       Ksp  K ap  K ap (c )3  5.46 1023 mol dm 9  cHg2+ (2cBr  ) 2  4c 3
+                                                                     2
+
+                                           8            3
+     c  3 K sp / 4  2.39 10                 mol dm
+
+
+
+Problem 28. -conjugated systems
+28-1 a,max < b,max < c,max
+    (a) 1, 3-butadiene, (b) 1, 3, 5-hexatriene, and (c) 1, 3, 5, 7-octatetraene have 2k values of 4, 6,
+and 8, respectively.
+               h2             h2             h2
+       Ea         ; Eb         ; Ec 
+             40md 2         56md 2         72md 2
+                 hc 8mcd 2
+       max               2k  1
+                 E   h
+    The order of the absorption spectrum:a,max < b,max < c,max
+28-2
+        hc             h2                    1 
+             Eb          3.25 1019 1  
+       max          56md 2
+                                           2k 
+
+    d = 135 pm
+28-3       An anthracene molecule has 14 π electrons.
+
+                 h2  nx2 ny  h2  nx2 ny 
+                           2             2
+                                               h2
+                                                  2  x
+       Enx ,ny      2  2 
+                                  2  2 
+                                                    n2  9ny2 
+                                          
+                 8m  a b  8m  9b b  72mb
+                 nx               1             2    3           4       5        1        2      3    6
+                 ny               1             1    1           1       1        2        2      2    1
+             nx2  9 n y2         10        13       18         25   34           37      40      45   45
+                                                                                        HOMO LUMO LUMO
+                      2
+                 5h       hc
+       E                                          b = 245nm
+                72mb 2
+                         max
+
+28-4 1, 3, 5-hexatriene molecule has 6  electrons that occupy three molecular orbitals. Their energy
+levels are:
+    E1=+1.802
+    E2=+1.247
+    E3(HOMO)=+0.445
+    E4(LUMO)= 0.445
+                                                               hc
+28-5       E  ELUMO  EHOMO  0.828                                       6.72 1019 J
+                                                              max
+                                                                                                            28

@@ -1,0 +1,46 @@
+the total iron content are needed for quality control of pharmaceuticals. Here we will see
+how this problem can be solved.
+
+
+1. Prior to determination of the total iron content it is usually transformed quantitatively ei-
+ther to Fe(II) or to Fe(III). Using standard redox potentials given below establish which of
+the oxidizing agents listed can oxidize Fe(II) to Fe(III) under standard conditions. Write
+down the balanced net ionic equations of corresponding reactions.
+
+
+                          oxidized form   reduced form       E°, V
+                               3+              2+
+                          Fe              Fe                 +0.77
+                          HNO3            NO (+H2O)          +0.96
+                          H2O2 (+H+)      H2O                +1.77
+                          I2              I–                 +0.54
+                          Br2             Br–                +1.09
+
+
+2. After oxidation of all the iron to Fe(III) its total amount can be determined by precipita-
+tion of iron in the form of Fe(OH)3 followed by annealing of the precipitate to Fe2O3 and
+weighing.
+
+
+     a) Estimate the pH of 0.010 M FeCl3 in water. Assume that Fe(OH2)63+ cation is a
+     monoprotic acid with the dissociation constant Ka = 6.3.10–3.
+
+
+     b) Calculate the pH necessary to begin precipitation of Fe(OH)3 from the solution
+     above. Solubility product of Fe(OH)3 is Ksp = 6.3.10–38.
+
+
+     c) At what pH value precipitation of Fe(OH)3 from 100.0 mL of 0.010 M FeCl3 will be
+     complete? Consider the precipitation as complete if no more than 0.2 mg Fe remains
+     in solution.
+
+
+Note. All the pH values should be estimated with accuracy of 0.1 units pH. Neglect the ef-
+fect of ionic strength.
+
+
+3. Fe(II) can be determined in the presence of Fe(III) by titration with KMnO4 solution in
+acidic media. Since aqueous solutions of KMnO4 tends to decompose slowly over time,
+the exact concentration of KMnO4 has to be found immediately before determination of
+
+                                                24

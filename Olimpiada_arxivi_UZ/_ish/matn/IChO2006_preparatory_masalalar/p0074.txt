@@ -1,0 +1,33 @@
+                                 38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+        Let v be the initial rate for the evolution of oxygen: v = k3[ES]
+If the enzyme is present only as ES, v will approach a maximum value, Vmax = k3[E]tot
+From these relations, one gets the Michaelis-Menten equation.
+
+
+        v = Vmax[S]/(KM + [S])
+
+
+Obviously, KM is the value of [S] when v = Vmax/2. Taking the inverse of the Michaelis-
+Menten equation one gets the celebrated Lineweaver-Burk equation (see Figure),
+which is one of the most frequently used equations in chemistry.
+
+
+        1/v =(KM/Vmax)(1/[S]) + 1/Vmax
+
+
+
+
+Materials
+hydrogen peroxide (R 34, S 28-36/39-45), fresh potato, catalase
+
+
+Apparatus
+blender, ice bath, boiling water bath
+
+
+
+
+                                             74

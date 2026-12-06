@@ -1,0 +1,55 @@
+53rd International Mendeleev Olympiad, 2019                                                                         Saint Petersburg
+2nd theoretical tour                                                                                                       Solutions
+because of adenosine elimination from S3 and affording methionine upon methylation (consider the
+formulae of the second substrate and the second product of the S4→S1 step.
+                                   O                                N       N HO          OH
+                     S                                                                                         O
+                                       OH                   H2N
+                                                                                N              S  +
+                     S1        NH2                                      N            O                             OH
+                                                                 S2
+                                                                                                           NH2
+                     N        N HO          OH
+                                                            O                                         O
+               H2N
+                               N                  S                                 HS
+                          N            O                         OH                                       OH
+                    S3                                                                   S4       NH2
+                                                        NH2
+         Two compounds of the four above can be the precursor of A (C4H8NIOS). Since the X→A
+transformation (the acid-catalyzed cyclization) requires HI known to readily eliminate a methyl
+group from thiomethyl moiety, both R–SH and R–SCH3 can be equivalently involved into the
+transformation. Of two potentially available pairs (S1+S4 and S2+S3), the latter is rejected because
+of the gross formula of A. If elimination of adenosine moiety was possible under the conditions of
+the X → A transformation, all four substances would be suitable for that reaction rather than only
+two (0.5 point for the charge of S2 and each of S1 – S4 structures, 0.25 point for each choice of S1
+and S4, 3 points in total).
+5.       The first step towards M consists in the homocysteine (either starting X or formed from
+methionine under HI action) ring closing affording amino thiolactone (due account for the gross
+formula of A). Subsequent treatment with phosgene converts the amino group into the isocyanate
+one (B), which is further esterified with the alcohol:
+                                                        HO
+
+
+
+                                                                                O
+                                       O    I                                            O                                      O
+                O                                            O                      O
+                                                                            O                                               O
+     S                    HI    S                 COCl2 S               C            S
+                    OH                      NH3                                               NH
+                                                                    N
+                                                                                                      O                 M
+             NH2                       A                        B                             O
+The above conclusions are confirmed by the alternative synthetic route. First, the alcohol group of
+the acrylate derivative is converted into chloroformate upon the reaction with an excess of
+phosgene. Finally, chloroformate is transformed into the carbamate group of M due to reaction with
+the amine A (1 point for each structure, 3 points in total).
+6.       The chain growth during polymerization of M consists in the opening of the thiolactone cycle
+under the action of propylamine, giving a reactive thiol group. In contrast to the example reaction
+leading to the dicarboxylic acid, the interacting thiol and acrylate groups are parts of the same
+molecule in the case of monomer M, the interaction yielding a polymeric product:
+
+
+
+                                                            - 10 -

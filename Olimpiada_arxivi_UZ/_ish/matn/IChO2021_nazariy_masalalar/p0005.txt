@@ -1,0 +1,41 @@
+IChO
+
+
+                                                                              G0-5      English (Official)
+
+
+Heat change Δ𝑞              Δ𝑞 = 𝑛𝑐m Δ𝑇
+                            , where 𝑐m is the temperature-independent molar heat capacity.
+                                       𝑅𝑇     𝐶
+Nernst equation for re-     𝐸 = 𝐸∘ +       ln ox
+                                       𝑧𝐹    𝐶red
+dox reaction
+                            , where 𝐶ox is the concentration of oxidized substance, 𝐶red is the concen-
+                            tration of reduced substance.
+                                           𝐸
+Arrhenius equation          𝑘 = 𝐴 exp (− 𝑎 )
+                                          𝑅𝑇
+                            , where 𝑘 is the rate constant, 𝐴 is the pre-exponential factor, 𝐸𝑎 is the
+                            activation energy.
+                            exp(𝑥) = 𝑒𝑥
+Lambert–Beer equation       𝐴 = 𝜀𝑙𝑐
+                            , where 𝐴 is the absorbance, 𝜀 is the molar absorption coefficient, 𝑙 is the
+                            optical path length, 𝑐 is the concentration of the solution.
+Henderson–Hasselbalch       For an equilibrium
+equation                    HA ⇌ H+ + A−
+                            , where equilibrium constant is 𝐾a ,
+                                                [A− ]
+                            pH = p𝐾a + log (          )
+                                               [HA]
+                                        𝑐
+Energy of a photon          𝐸 = ℎ𝜈 = ℎ
+                                        𝜆
+                            , where 𝜈 is the frequency, 𝜆 is the wavelength of the light.
+The sum of a geometric      When 𝑥 ≠ 1,
+series                                               𝑛        1 − 𝑥𝑛+1
+                            1 + 𝑥 + 𝑥2 + ⋯ + 𝑥𝑛 = ∑𝑖=0 𝑥𝑖 =
+                                                                1−𝑥
+Approximation equation      When 𝑥 ≪ 1,
+that can be used to solve    1
+                                ≃1+𝑥
+problems                    1−𝑥

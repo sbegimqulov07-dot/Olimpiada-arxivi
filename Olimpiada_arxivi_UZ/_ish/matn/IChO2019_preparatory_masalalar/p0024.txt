@@ -1,0 +1,33 @@
+4. Determine the amount of each species in the solution (as a function of n1, n2 and n3) in the
+   flask F1 before titration.
+5. Which chemical species is/are present in gas 2?
+6. Using the curves A1F1 and A1F2, determine (i) n3 and (ii) a relation between n1 and n2.
+
+
+
+
+MDEA reacts with only one of the acid species, the other reaction being kinetically blocked.
+7. Determine the amount of the reacting species using curve A2F1.
+8. Using curve A2F2, determine if MDEA selectively reacts with CO2 or with H2S. Calculate
+   the two remaining n1 and n2.
+
+
+
+
+Data at 298 K:
+
+                    CO2(g)    H2O(g)    CH4(g)    C5H12(l)   CO(g)     CH3CH3(g)      H2(g)
+               ‒1
+ ΔfH° (kJ mol )     ‒393.5    ‒241.8    ‒74.6     ‒178.4     ‒110.5      ‒84.0         0.0
+ Sm°(J K‒1 mol‒1)    213.8     188.8    186.3      260.4      197.7      229.2        130.7
+
+pKa
+Amines: MEAH+/MEA; MDEAH+/MDEA                     pKa = 9.5
+CO2(aq)                                            pKa1 = 6.4; pKa2 = 10.3
+H2S                                                pKa1 = 7.0; pKa2 = 13.0
+CH3SH                                              pKa = 10.3
+
+
+
+
+51st IChO – Preparatory problems                                                              24

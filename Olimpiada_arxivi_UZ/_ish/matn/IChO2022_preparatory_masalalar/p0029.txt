@@ -1,0 +1,47 @@
+8-2 Within two Martian years, the Mars rover detected that the methane content changed from 0.3
+ppb to 0.7 ppb. How many grams of iron olivine does it take to make such a change of methane
+concentration? (Assuming that the Martian atmosphere is uniformly distributed, the average
+atmospheric pressure is 750 Pa, the temperature is 210 K, the thickness is about 200 km, and the
+diameter of Mars is 6796 km)
+
+8-3-1 In the surface soil of Mars, the iron content is about 18%. Therefore, iron production is an
+important step in the development of Mars. Besides magnetite, the common iron ores on Mars also
+possess a large amount of hematite. Chemical reactions can be designed to identify magnetite and
+hematite: Dissolve the mineral with H2SO4, take a small amount of the liquid to be tested, add a few
+drops of______ (write the compound formula) solution, the purple color of the solution fades,
+indicating that there is ________(choose Fe2+ or Fe3+) from the mineral of _________(choose
+magnetite or hematite). If the solution doesn't change color, the mineral contains _________(choose
+magnetite or hematite).
+
+8-3-2 One feasible pathway for iron production is the reduction of iron oxides using hydrogen as
+reducing agent. Besides hydrogen production from water electrolysis, H2 can also be produced from
+CH4:
+   CH4 (g) + H2O (g) →CO (g) +3H2 (g)         ΔH1 = + 206 kJ mol−1       Reaction 1
+  CO (g) + H2O (g) →CO2 (g) + H2 (g)            ΔH 2 = − 41 kJ mol−1      Reaction 2
+  CH4 (g) + CO2 (g) →_____________              ΔH 3 = __________         Reaction 3.
+
+Write the products and ΔH 3 for reaction 3.
+
+8-3-3 An important application of the above reactions is to produce syngas，which can provide energy
+for the Mars base. For example, both H2 and CO can be applied as the feedstock for molten carbonate
+fuel cells. Write the anode-reaction equations respectively.
+
+
+
+Problem 9. Greenhouse Gas and Carbon Neutrality
+      The United Nations Assessment Report (the fifth assessment report issued by the United Nations
+Intergovernmental Panel on Climate Change in 2014) points out that there is a positive correlation
+between the cumulative emission of greenhouse gases and the increase of global average temperature.
+To mitigate global warming and climate change that is a common threat to human beings, a direct
+and effective measure is to control and reduce the concentration of greenhouse gases in the
+atmosphere. In recent years, worldwide efforts have been put forward to cut carbon dioxide emission.
+At the 75th session of the United Nations General Assembly in 2020, China proposed striving to
+achieve peak carbon emission before 2030 and carbon neutrality before 2060. Technological
+strategies for carbon neutralization include planting trees, capturing and storing carbon dioxide,
+expanding the use of clean power such as in electric vehicles, boosting renewable energy, and so on.
+
+     Using CO2 as a chemical raw material can increase its value by ‘turning waste into treasure’. In
+the industrial production of soda, CO2, NH3 and NaCl are raw materials. Debang Hou, a famous
+Chinese scientist and chemical engineer, invented the Hou’s Process that improves the Solvay Process.
+Figure 9.1 shows a simplified flow diagram of Hou’s Process of Soda production.
+   54th IChO – Preparatory Problems                                                           28

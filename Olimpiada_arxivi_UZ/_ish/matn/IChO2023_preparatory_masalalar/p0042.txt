@@ -1,0 +1,43 @@
+                                                                             Q8-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                           English (Official)
+
+
+
+
+     Figure 1: Evolution of the number of electron spins 𝑁spins over time 𝑡 in a VUV-irradiated PDMS
+     sample. Composition of the gas stream was repeatedly switched between pure nitrogen and
+     nitrogen with addition of 2% oxygen. The red line is a fit of radical generation and decay
+     kinetics.
+
+By electron paramagnetic resonance (EPR) spectroscopy, it was found that VUV irradiation of a 2 mm
+thick PDMS sample in absence of oxygen generates radicals of the type ⋅CH2 Si≡ and ⋅Si≡ in a 8:1 ratio.
+Each radical carries one electron spin. Figure 1 shows the evolution of the number of spins in an EPR
+experiment performed under VUV irradiation. The gas stream was repeatedly switched between pure
+nitrogen and nitrogen containing 2% oxygen.
+
+    8.5     Assume that an equilibrium exists between the two radical types at 298 K. Compute the
+            Gibbs free energy difference △G = G(⋅Si≡) – G(⋅CH2 Si≡).
+
+EPR spectra are split into hyperfine multiplets by nuclear spins following the same rules as for NMR.
+
+    8.6     Give the number of lines of the hyperfine multiplet of the ⋅CH2 Si≡ radical.
+
+
+    8.7     Tick all boxes with reasonable explanations for the behavior seen in Figure 1.
+              □ Oxidation reduces the molar extinction coefficient. Thus, more light penetrates into
+            the sample in later pure nitrogen phases and more radicals are formed.
+              □ During the whole experiment, radicals are formed with the same rate, but in the
+            presence of oxygen their signal is invisible.
+              □ Oxidation creates sites in the modified polymer that are more susceptible to forming
+            radicals.
+              □ Some of the formed radical sites are stable in the presence of 2% oxygen.
+
+In this experiment, the mean penetration depth of the light was 0.26 μm and the irradiated area 1.5 cm2 .
+PDMS has a density of 0.95 g/cm3 . After the first irradiation period, total radical number was 2x1015 .
+
+    8.8     Neglecting end group effects, compute the percentage of PDMS repeat units that had
+            been transformed into ⋅CH2 Si≡ radicals.

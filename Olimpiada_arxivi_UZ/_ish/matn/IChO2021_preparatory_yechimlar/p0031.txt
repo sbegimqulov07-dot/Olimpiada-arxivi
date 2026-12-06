@@ -1,0 +1,53 @@
+Problem 13. How to produce sulfuric acid and dilute it without explosion
+
+1.   Reaction 1: 2 CuFeS2 + 2 SiO2 + 4 O2 → Cu2S + 2 FeSiO3 + 3 SO2
+     Reaction 2: Cu2S + O2 → 2 Cu + SO2
+
+2.   When the reaction proceeds completely, 1 mol of Cu and 2 mol of SO2 can be obtained with
+     respect to 1 mol of CuFeS2.
+     CuFeS2 = 183.527 g mol–1
+     When the reaction proceeds completely from 100 kg of CuFeS2,
+     Cu: 100×103 × (63.546 / 183.527) [g] = 3.46×104 [g] = 34.6 [kg]
+     SO2: 100×103 / 183.527 × 2 [mol] = 1.09×103 [mol]
+     will be obtained.
+     According to the equation PV = nRT, V = nRT/P = 1.09×103 [mol] × 8.3145 [J mol–1 K–1] × (273
+     + 25) [K] / 1.00×105 [Pa] = 27.0 [m3] = 2.70×104 [L]
+     Answer: 34.7 kg of Cu and 2.70×104 L of SO2 are obtained.
+
+3.   Based on the exothermic reaction 2 SO2 + O2 ⇄ 2 SO3 and according to Le Chatelier’s principle,
+     the reaction is shifted toward the product side at low temperature and high pressure.
+     Answer: (2)
+
+4.   2 SO2 + O2 ⇄ 2 SO3
+     Let the number of moles of sulfur trioxide after the reaction be n(SO3) = n. The number of moles
+     of SO2 and O2 can then be calculated as n(SO2) = 7 – n and n(O2) = 3 – n / 2. Thus, the total
+     number of moles of gas molecules in the reaction vessel is n + (7 – n) + (3 – n / 2) = 10 – n / 2
+     [mol].
+     According to the equation PV = nRT:
+     8.60×105 [Pa] × 50.0×10–3 [m3] = (10 – n / 2) [mol] × 8.3145 [J mol–1 K–1] × 623 [K]
+     n = 3.40 [mol]
+     Answer: 3.40 mol
+
+5.   20 kg of 32% fuming sulfuric acid consist of:
+     SO3: 20×103 × 0.32 = 6.4×103 [g] = 6.4×103 / 80.07 = 79.9 [mol]
+     H2SO4: 20×103 × 0.68 = 13.6×103 [g] = 1.36×104 / 98.08 = 138.7 [mol].
+     1 kg of 60% sulfuric acid consists of:
+     H2SO4 = 600 / 98.08 = 6.12 [mol] and H2O = 400 / 18.02 = 22.2 [mol].
+     Let x [kg] equal the mass of 60% sulfuric acid required for the dilution:
+     79.9 + 138.7 + (6.12 × x) = (20.0 + x) × 103 × 0.98 / 98.08
+     x = 4.84，Answer: 4.8 kg
+
+6.   Let x [kg] equal the mass of water required for the dilution:
+     8.0×103 × 0.98 = (8.0 + x)×103 × 0.60 → x = 5.07. Thus, 5.07 kg of water are needed for the
+     dilution.
+     Now, let m(98) equal the number of moles of water required for the dilution of 1 mol of H2SO4
+     to 98%:
+                                                 98
+                                                             = 0.98
+                                         18 × 𝑚(98) + 98
+     m(98) = 0.111 [mol]
+     In this dilution process, the heat of dilution Q1[J] is calculated as follows:
+                                        7.47 × 10& × 0.111
+                                 𝑄$ =                            = 4340 [J]
+                                            0.111 + 1.80
+                                                  29

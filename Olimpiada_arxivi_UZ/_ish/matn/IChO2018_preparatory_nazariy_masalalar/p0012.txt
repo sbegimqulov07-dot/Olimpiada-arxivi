@@ -1,0 +1,38 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+      qualitatively the extent of reactions occurring at 101 325 Pa and 298.15 K. Assume that
+      the reactions start from stoichiometric amounts of reactants, and water is produced in its
+      standard state – liquid. Use the given standard entropy values and the molar vaporization
+      enthalpy of water at 298.15 K, which amounts to 40.65 kJ mol−1.
+2.4   In which direction do the total pressure and temperature affect the given chemical
+      equilibria? In other words, does an increase in pressure or in temperature lead to an
+      increase or a decrease in the extent of the reaction?
+2.5   Within the adiabatic approximation, calculate the flame temperature for a 1:1:1 molar
+      mixture of the three fuels reacting with 3.75 moles of N2O4 for the case when the reactants
+      enter a combustion chamber at 298.15 K in the liquid state. The flame temperature can be
+      calculated, assuming that the combustion reaction formally occurs at 298.15 K and all of
+      the heat released by the reaction (enthalpy) is then consumed to warm up the gaseous
+      products (including water vapour) to the resulting temperature of the flame. Approximate
+      the isobaric heat capacities of the relevant compounds with the following constants.
+
+                                 Compound         Cp, J K−1 mol−1
+                                     N2 (g)            35.26
+                                    CO2 (g)            59.83
+                                    H2O (g)            52.29
+
+2.6   Compare the calculated flame temperature obtained above for the mixture of fuels, using
+      an analogous value corresponding to burning pure liquid 1,1-dimethylhydrazine in
+      an oxygen atmosphere.
+2.7   The critical temperature of oxygen is 154.6 K and the melting temperature of
+      1,1-dimethylhydrazine is 216.0 K. Is there a temperature range in which the same
+      liquid–fuel engine could be used for this alternative fuel setup?
+2.8   Explain the extraordinarily high thermodynamic efficiency of rocket engines when
+      compared to the other representatives of thermal engines (e.g. steam or Diesel engine)
+      and support your answer with a quantitative argument.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu       11

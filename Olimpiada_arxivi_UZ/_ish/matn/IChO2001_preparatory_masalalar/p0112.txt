@@ -1,0 +1,46 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+d.
+                  Peak positions in Hz                Peak positions in Hz
+              (for 400 MHz instrument)            (for 600 MHz instrument)
+                           2614                                 3921
+                           2602                                 3903
+                           2598                                 3897
+                           2586                                 3879
+
+
+e.      Compound A will react with malonic acid in the following manner
+
+
+                                                                        O
+
+        H3C                       COOH                H3C       O       C
+                                           Addition
+              C    O   +   H2C                              C               CH2
+        H3C                       COOH                H3C        OH     COOH
+          Compound A        Malonic Acid
+                                                                -H2O
+                                                                            O
+
+                                                        H3C         O       C
+                                                                C                CH2
+                                                        H3C         O       C
+
+                                                                            O
+                                                        Meldrum's acid ( C6H8O4 )
+
+
+        The structure of Meldrum’s acid is consistent with the 1H-NMR and IR data.
+        The peak in the IR spectrum at 1700 –1800 cm-1 is because of the C=O
+        stretching. The presence of peaks only between 0 – 7 δ in the 1H-NMR
+        spectrum indicates that the compound doesn’t have any acidic group like
+        COOH or OH.
+
+        If compound B reacts, the only possibility is that it will add across the double
+        bond giving a product with molecular formula equal to C6H10O5.                           This
+        molecular formula does not match with the one stated in the problem.
+
+
+
+
+92 92                                                                           Mumbai, India, July 2001

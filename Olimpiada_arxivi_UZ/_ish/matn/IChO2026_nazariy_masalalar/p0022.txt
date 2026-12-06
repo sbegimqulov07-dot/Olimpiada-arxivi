@@ -1,0 +1,33 @@
+                                                                                 Q4-2
+Theory
+
+
+
+                                                                                          English (Official)
+
+
+
+
+The graph above displays the percentage yield, P(A), of fission products by mass number, A, resulting
+from 235 U fission.
+
+     4.3     Write the main nuclear fission equation for splitting of 235 U upon neutron ab-      3.0 pt
+             sorption. The pair of elements formed in this reaction are in the same group of
+             Periodic Table.
+
+
+     4.4     Calculate the energy released in this reaction (ΔE, MeV), if the binding energy      2.0 pt
+             𝐵𝐸(235 U) = 7.59 MeV/nucleon and average binding energy for fission products
+             𝐵𝐸(fis.) = 8.45 MeV/nucleon. Neglect the binding energy of free neutrons.
+
+Fission neutrons are produced with an average energy of 2 MeV and slow down through many scatterings
+with nuclei. After several collisions, their speed decreases until their average kinetic energy matches that
+of the surrounding atoms or molecules.
+The logarithmic energy decrement, 𝜉 , shows the average decrease per collision in the logarithm of
+the neutron energy:
+
+                                                          𝐸𝑖𝑛𝑖𝑡𝑖𝑎𝑙
+                                               𝜉 = ln
+                                                        ( 𝐸𝑓 𝑖𝑛𝑎𝑙 )
+
+𝐸𝑖𝑛𝑖𝑡𝑖𝑎𝑙 and 𝐸𝑓 𝑖𝑛𝑎𝑙 are the initial and final neutron energies per collision.

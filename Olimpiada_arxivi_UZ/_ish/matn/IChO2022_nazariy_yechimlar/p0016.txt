@@ -1,0 +1,69 @@
+Theory-Marking Scheme
+
+
+                                                                                        M4-6        English (Official)
+
+
+
+ 4.10 (4.0 pt)
+
+
+                                                                                  2−
+                                                [Li2 S6 ] > [LiS−         •
+                                                                6 ] > [LiS3 ] > [S6 ]
+
+
+
+                          2−
+ LiS−
+    6 (DME) ⟶ Li (DME) + S6 (DME)
+                +
+
+
+                                                   100.55 kJ mol−1 × 1000
+   d2 = −𝑅𝑇 ln 𝐾d2 , 𝐾d2 = exp (−
+ Δ𝐺−
+   ⊖−           −
+                ⊖−    −
+                      ⊖−
+                                                                             ) = 2.418 × 10−18
+                                                8.314 J mol−1 K−1 × 298.15 K
+                •
+ Li2 S6 → 2LiS3
+                • 2                  • 2                       • 2
+           [LiS3 ]              [LiS3 ]                   [LiS3 ]         𝐾 −⊖− (I)
+   −⊖−
+ 𝐾dr =               =                              =                    = dr
+           [Li2 S6 ]   [Li2 S6 (I)] + Li2 S6 (II)]    1.492 [Li2 S6 (I)]   1.492
+                     •
+ Li2 S6 (I) → 2LiS3 , Δ𝐺− dr (I) = −𝑅𝑇 ln 𝐾dr (I)
+                           ⊖−                     −⊖
+                                                   −
+
+
+                                          −1
+                           45.13 kJ mol        × 1000
+  −
+  ⊖−
+ 𝐾dr (I) = exp (−                   −1   −1
+                                                            ) = 1.24 × 10−8
+                  8.314 J mol K                × 298.15 K
+                 −8
+  −
+  ⊖−   1.24 × 10
+ 𝐾dr =              = 8.31 × 10−9
+          1.492
+
+
+
+ 4 points in total
+                                                                      −         •
+ +1 point if [Li2 S6 ] is in the first blank, but (2),(3),(4) and [LiS6 ] , [LiS3 ] , [S2−
+                                                                                        6 ] are not in one-to-one cor-
+ respondence.
+                         −       •                                                                               •
+ (2), (3), (4) and [LiS6 ] , [LiS3 ] , [S2−
+                                         6 ] must be in one-to-one correspondence, e.g. −2 points if [LiS3 ] >
+      −
+ [LiS6 ] > [S2−
+              6 ].

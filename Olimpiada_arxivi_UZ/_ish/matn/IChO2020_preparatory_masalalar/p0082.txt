@@ -1,0 +1,51 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY        Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 20. Journey to Different Earth-Like Planets
+
+In the future, humankind will most likely consume all resources that are necessary for life on
+earth and will have to relocate to an earth-like planet. Assume that you have started to live on a
+new planet where standard pressure condition is 2 bar, standard concentration is 1 mol dm −3,
+and all types of gases behave as an ideal gas. On this planet, you are asked to determine
+equilibrium conditions for the reaction below:
+
+
+                                    𝑋𝑌4 (𝑔) ⇌ 𝑋(𝑠) + 2𝑌2 (𝑔)
+
+∆𝑟 𝑆° = 80 𝐽𝐾 −1 𝑚𝑜𝑙 −1 at 298 𝐾
+
+20.1. Calculate the change in standard enthalpy of the reaction at 298 K by using the
+following information:
+
+                      𝑋4 𝑌8 (𝑠) → 4𝑋(𝑠) + 4𝑌2 (𝑔)                  ∆𝑟 𝐻1° = 123.34 𝑘𝐽 𝑚𝑜𝑙 −1
+
+                      𝑌2 (𝑔) + 𝑋4 𝑌6 (𝑙) → 𝑋4 𝑌8 (𝑠)               ∆𝑟 𝐻2° = −48.48 𝑘𝐽 𝑚𝑜𝑙 −1
+
+                         𝑋4 𝑌6 (𝑙) → 2𝑋2 𝑌3 (𝑔)                    ∆𝑟 𝐻3° = 32.84 𝑘𝐽 𝑚𝑜𝑙 −1
+
+               𝑋2 𝑌3 (𝑔) + 1⁄2 𝑌2 (𝑔) → 𝑋(𝑠) + 𝑋𝑌4 (𝑔)             ∆𝑟 𝐻4° = −53.84 𝑘𝐽 𝑚𝑜𝑙 −1
+
+
+
+20.2. Calculate ΔrG° of the reaction at 298 K.
+20.3. Calculate K° of the reaction at 298 K.
+
+20.4. Assume that ΔrH° of the reaction does not depend on temperature. Find K of the
+reaction at 50 °C.
+
+20.5. Calculate the percent degree of dissociation for XY4 at 298 K where total pressure is 0.2
+bar.
+
+20.6. In order to increase the amounts of products, which one do you choose to increase (if
+you choose both, put a cross next to both of them):
+
+       ☐ pressure
+
+       ☐ temperature of the reaction vessel
+
+
+
+
+                                                                                               80

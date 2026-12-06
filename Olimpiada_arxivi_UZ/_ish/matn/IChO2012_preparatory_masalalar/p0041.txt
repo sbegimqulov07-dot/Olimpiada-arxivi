@@ -1,0 +1,37 @@
+                                     Preparatory Problems IChO 2012
+
+
+
+d) Danishefsky’s diene, named for Samuel Danishefsky of Columbia University, contains acid
+   labile functional groups, which can be selectively removed after the Diels–Alder reaction.
+   Draw the missing structures in the scheme of Danishefsky’s synthesis of disodium
+   prephenate:
+
+
+
+
+Problem 25. Pericyclic Reactions and the Woodward–Hoffmann Rules
+
+
+A pericyclic reaction is a concerted reaction where formation of new bonds and cleavage of
+reacting covalent bonds occur simultaneously, without formation of intermediates, via a cyclic
+transition state. You have already encountered one of the important groups of pericyclic
+reactions in the previous problem: the Diels–Alder reaction. Inspired by aspects of his work on
+the synthesis of vitamin B12 in collaboration with Albert Eschenmoser, R. B. Woodward (Nobel
+Laureate in Chemistry, 1965) began studies with Roald Hoffmann to understand the principals
+which restrict and determine the outcomes of pericyclic reactions.
+        Based on deductions from frontier molecular orbital theory, Woodward and Hoffmann
+devised a set of rules, for which Hoffmann won the Nobel Prize in Chemistry in 1981, along
+with Kenichi Fukui who independently reached similar rules via an alternative methods. These
+chemists realized that for thermally–driven chemical reactions, the highest occupied molecular
+orbital (HOMO) was the relevant orbital; in photochemically–driven reactions, in contrast, an
+electron is excited from the HOMO by light to the lowest unoccupied molecular orbital
+(LUMO), making this the relevant orbital.
+        Two types of reactions governed by the rules are the Diels–Alder reaction (an example of
+cycloaddition) and electrocyclic reactions. For electrocyclic reactions, the Woodward–Hoffmann
+rules are:
+
+
+
+
+                                               41

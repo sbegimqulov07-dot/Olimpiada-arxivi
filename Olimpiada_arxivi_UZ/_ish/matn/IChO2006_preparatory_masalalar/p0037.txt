@@ -1,0 +1,65 @@
+                                            38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 19: Stereochemistry (Organic synthesis – 1)
+
+The fermentation of starch with malt produces ethyl alcohol. During this process, the
+hydrolysis of starch is catalyzed by the enzyme diastase present in malt to produce
+maltose, a disaccharide.
+    Maltose (C12H22O11) reduces Tollens’ and Fehling’s reagents and it is oxidized by
+bromine in water to maltobionic acid ((C11H21O10)COOH), a mono carboxylic acid. In
+order to deduce its structure, maltose was subjected to series of reactions:
+
+
+                           H+                                      HNO3
+     maltose                                 2 B (C6H12O6)                             N
+   (C12H22O11)             H2O
+                                                                                   (C6H10O8)
+                                                                                optically active
+            Br2
+            H2O
+
+
+                            Me2SO4
+   maltobionic acid                            C ((C19H37O10)COOH)
+                             NaOH
+
+                                                           H+, H2O
+
+
+
+                                                D         +             E
+                                            (C10H20O6)             (C10H20O7)
+
+
+                   HNO3                                       F     +         F'           +       G       +      H
+      E                         [I]                                                            (C6H10O6)       (C3H6O3)
+                                                         (C4H6O5)         (C5H10O4)
+                              intermediate
+           CrO3                                                         optically active   optically active
+
+
+                  LiAlH4              J                   K
+                                               +
+       I                     (C10H22O6)             (C10H22O6)
+
+                                          Me2SO4              Me2SO4
+                                          NaOH                 NaOH
+
+
+                                      L                       M
+                             (C12H26O6)              (C12H26O6)
+
+                            optically active        optically inactive
+
+
+
+19-1. Draw structures B, D-N in a Fisher projection.
+
+
+19-2. Draw structures for maltose, maltobionic acid and C in a Haworth projection.
+
+
+
+                                                              37

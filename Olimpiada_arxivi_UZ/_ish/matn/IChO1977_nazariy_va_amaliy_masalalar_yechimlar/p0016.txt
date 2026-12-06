@@ -1,0 +1,57 @@
+                              THE NINTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Bratislava 1977, Czechoslovakia
+
+
+
+
+PROBLEM 6
+        Amino acids can be determined by measuring the volume of nitrogen released in
+their reaction with nitrous acid (Van Slyke's method), for example:
+        CH3CH(NH2)COOH + HNO2 → CH3CH(OH)COOH + N2 + H2O
+        Another method consists of the reaction of amino acids with a volumetric solution of
+perchloric acid, for example:
+
+        CH3CH(NH2)COOH + HClO4 → CH3CH(N H3)COOH + ClO −4
+                                                       +
+
+
+The excess of the perchloric acid is determined then by titration with a volumetric solution
+of sodium acetate (carried out in a non-aqueous solution).
+                 3
+        50.0 cm of a 0.100-normal solution of perchloric acid were added to a sample of
+glycine in glacial acetic acid. The excess of the perchloric acid was determined after the
+reaction by titration with 0.150-normal volumetric solution of sodium acetate. The
+                                  3
+consumption was 16.0 cm .
+
+Problem:
+1. What would be the volume of the nitrogen released at a pressure of 102 658 Pa and a
+    temperature of 20 °C when assumed that the same qua ntity of sample were analysed
+    by the Van Slyke's method?
+
+
+
+
+SOLUTION
+
+n(HClO4) = V c = 0.0500 dm × 0.100 mol dm
+                                      3               -3
+                                                           = 0.00500 mol
+n(NaAc) = 0.0160 dm × 0.150 mol dm
+                          3                  -3
+                                                  = 0.00240 mol
+Consumed in the reaction:
+n(HClO4) = (0.00500 − 0.00240) mol = 0.00260 mol
+                              3
+V(HClO4) = 0.0260 dm
+Since:
+n(HClO4) = n(glycine) = n(N2) = 0.0260 mol
+then:
+             n RT   0.0260 mol × 8.314 J mol −1 K −1 × 293.1 K
+V (N 2 ) =        =                                            = 0.617 dm 3
+               p                 102.658 kPa
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,               131
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,52 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+       ii.      The asymptotic value of initial rate is k2 [E]0
+
+                From the graph,
+
+                k2 [E]0 = 3.0 x 10-6 M s−1
+
+                With [E]0 = 1.5 x 10−9 M
+
+                we get k2 = 2.0 x 103 s−1
+
+       iii.     From eq. (7), for [S] = Km, the initial rate is half the asymptotic value.
+                From the graph, therefore,
+
+                Km =     5.0 x 10−5 M
+
+                For [S] = 1.0 x 10−4 M,        using eq. (7) again,
+
+                                   [2.0 x 103 s−1] x [1.5 x 10−9 M] x [1.0 x 10 −4 ]M
+                Initial rate     =
+                                           [5.0 x 10− 5 ] M + [1.0 x 10 − 4 ] M
+
+               = 2.0 x 10 −6 M s−1
+
+                                    k1| +k 2
+       iv.      We have        Km =             = 5.0 x 10−5 M
+                                       k1
+
+                The enzyme equilibrates with the substrate quickly, that is the first step
+                                                                                                    |
+                of equilibration between E, S and [ES] is very fast. This means that k1
+                is much greater than k2. Therefore, neglecting k2 above,
+
+                k1|
+                    = 5.0 x 10 − 5 M
+                k1
+                The equilibrium constant K for the formation of ES from E and S is,
+                 K   k
+                   = 1|         =    2.0 x 10− 5
+                1M   k1
+
+b.     From the graph at the new temperature, k2 [E]0 = 6.0 x 10−6 M s−1
+
+                        6.0 x 10−6 M s −1
+       i.e.,    k2 =                      = 4.0 x 103 s−1
+                         1.5 x 10− 9 M
+
+
+
+
+6060                                                                     Mumbai, India, July 2001

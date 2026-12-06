@@ -1,0 +1,35 @@
+Problem 2
+     Winkler titration is one of the methods of quantitative determination of oxygen in
+water. According to this method, manganese sulphate is added to an alkalized aliquot of
+water sample and allowed to react for a period of time. Then the sample is acidified with
+diluted sulphuric acid, followed by addition of potassium iodide. Next, iodine is titrated
+with standardized sodium thiosulphate solution.
+1.   Please write (and balance) all reactions this method relies on.
+2.   The method described above was applied to an aliquot of 0.500 L of water sample, and
+the volume of sodium thiosulphate (0.0423 M) spent was 8.43 mL. Please determine the
+concentration of oxygen in this sample in mg/L.
+     Winkler titration results may be affected by redox-active compounds. In particular,
+nitrite ions present in water samples may oxidize iodide ions, which may lead to a positive
+bias in the determination (overestimated results). This interference may be reduced by
+addition of sodium azide, urea or sulphamic acid NH+3SO3–.
+3.   Write down the reactions occurring between nitrite ions and these compounds in weak
+acid medium (assume that all these reactions do not yield any nitrogen oxides).
+4.   During a Winkler test, a sample was pre-treated with an excess of sodium azide, which
+lead to incorrect final results. Write the reaction which caused this error (take into
+consideration that one of its products is molecular nitrogen) and indicate whether the bias in
+determination was positive or negative.
+5.   Both Fe(II) and Fe(III) salts are also among the known interferences to the Winkler
+method.
+     a)    A sample containing 30 mg/L of Fe(III) was taken for analysis. The concentration
+of oxygen determined by Winkler titration in this sample was higher by 1.3 mg/L than the
+actual concentration of oxygen. This can be explained by a slow reaction which occurs
+between Fe(III) and iodide ions in acidic medium. Please write the equation of this reaction.
+     b)    Fe(II) also interferes with this method. Please write the reactions explaining the
+causes of this interference. Would the bias be positive or negative?
+     c)    A sample of water contains 15 mg/L of Fe(II) and 15 mg/L of Fe(III). What
+would be the result of determination of О2 by Winkler titration if the actual concentration of
+О2 is 9.0 mg/L? The analysis is carried under identical conditions in both parts 5a and 5c of
+this problem.
+
+
+                                            - 16 -

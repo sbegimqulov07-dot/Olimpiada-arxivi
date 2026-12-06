@@ -1,0 +1,30 @@
+         46th International Chemistry Olympiad              Preparatory Problem
+              Hanoi, Vietnam – 2014                         Solutions
+Problem 16. Safrole
+
+
+1.
+Reaction                                Balanced equation
+     1      K[PtCl3C2H4] + C10H10O2 → K[PtCl3(C10H10O2)] + C2H4
+     2      2 K[PtCl3(C10H10O2)] → [Pt2Cl2(C10H9O2)2] + 2 KCl + 2 HCl
+     3      [Pt2Cl2(C10H9O2)2] + 2 C5H5N → 2 [PtCl(C10H9O2)(C5H5N)]
+
+
+2.
+                  in A                   in B                   in C
+From the IR       C9 and C10 bond        C9 and C10 bond        C9 and C10 bond
+data              with Pt                with Pt                with Pt
+From the 1H       safrole coordinated    safrole lost H5,       safrole lost H5,
+NMR data          with Pt                C5 bonds with Pt       C5 bonds with Pt
+3.
+              A                                 B                         C
+
+
+
+
+4.
+Reaction Driving force
+     1      K[PtCl3C2H4] + C10H10O2 → K[PtCl3(C10H10O2)] + C2H4 ↑
+
+
+Chemistry: The flavor of life                                                      132

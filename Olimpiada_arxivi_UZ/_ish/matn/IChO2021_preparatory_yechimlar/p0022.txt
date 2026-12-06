@@ -1,0 +1,59 @@
+[Note] Proof of eq. 12 (for mentors only, students do not have to calculate by themselves):
+            𝑑[NHCO]
+                      = ([R$ – NH( ]! + [R$ – NH*A ]! )𝑘[R( – CO– NHS]𝑓G exp(−𝑘[R( – CO– NHS]𝑓G 𝑡)
+               𝑑𝑡
+            = [R$ – NH( ]! 𝑘[R( – CO– NHS] exp(−𝑘[R( – CO– NHS]𝑓G 𝑡)
+            = 𝑘[R$ – NH( ][R( – CO– NHS]
+Note that ([R$ – NH( ]! + [R$ – NH*A ]! )𝑓G = [R$ – NH( ]! .
+
+5-1.
+                                                   [C][HB]
+                                           𝐾fW =            = 10'$&.C!
+                                                    [CH A ]
+       Let [HB] = x,
+                                           𝑥(                𝑥(
+                                                      ≃         = 10'$&.C!
+                                 (6.00 × 10'* − 𝑥) 6.00 × 10'*
+       By solving the equation for x: x = 2.75 × 10−9 mol L−1.
+
+5-2. [R1–NH2]0 is calculated to be 10.00 × 10−3 mol L−1.
+                    :
+                        [R$ – NH( ][HB] (10.00 × 10'* − [R$ – NH*A ])[HB]
+                  𝐾f =                  =                                     = 10'$N.&!
+                          [R$ – NH*A ]                [R$ – NH*A ]
+     By solving the equation for [R1–NH3+] with [HB] = 5.39 × 10−17 mol L−1,
+     [R1–NH3+] = 5.75 × 10−3 mol L−1 is obtained.
+     [R1–NH2] = 10.00 × 10−3 mol L−1 − [R1–NH3+] = 4.25 × 10−3 mol L−1.
+                               [C][HB] (6.00 × 10'* − [CH A ])[HB]
+                        𝐾fW =           =                               = 10'$&.C!
+                                [CH A ]             [CH A ]
+     By solving the equation for [CH+], [CH+] = 2.46 × 10−4 mol L−1.
+     [C] = 6.00 × 10−3 mol L−1 − [CH+] = 5.75 × 10−3 mol L−1.
+     The result shows that [C] = [R1–NH3+], which means that all the protons dissociated from CH+ are
+     transferred to R1–NH2.
+
+5-3. Solve the following simultaneous equations. Note that 2.00 × 10−3 mol L−1 of R1–NH2 is consumed
+     by the reaction between R1–NH2 and R2–CO–NHS, which generates 2.00 × 10−3 mol L−1 of
+     protons. Therefore, the total proton concentration becomes 6.00 × 10−3 (concentration of CH+/B−
+     solution) + 2.00 × 10−3 = 8.00 × 10−3 mol L−1.
+                     :
+                          [R$ – NH( ][HB] (8.00 × 10'* − [R$ – NH*A ])[HB]
+                   𝐾f =                     =                                    = 10'$N.&!   (20)
+                             [R$ – NH*A ]                [R$ – NH*A ]
+                            W
+                                 [C][HB] (6.00 × 10'* − [CH A ])[HB]
+                          𝐾f =            =                                 = 10'$&.C!        (21)
+                                  [CH A ]              [CH A ]
+                     [R$ – NH*A ] + [CH A ] + [HB] ≃ [R$ – NH*A ] + [CH A ] = 8.00 × 10'*     (22)
+     By substituting eq. 22 into eq. 21, the following is obtained:
+                [R$ – NH*A ][HB] = 1.007 × 10'$B − 10'$&.C [R$ – NH*A ] + 2.00 × 10'* [HB] (23)
+     By substituting eq. 23 into eq. 20, the following is obtained:
+                              [HB] = 1.679 × 10'$+ − 2.032 × 10'$* [R$ – NH*A ]               (24)
+     By substituting eq. 24 into eq. 23, the following is obtained:
+           2.032 × 10'$* [R$ – NH*A ]( − 3.344 × 10'$+ [R$ – NH*A ] + 1.343 × 10'$B = 0       (25)
+                            1      +             −3       −1
+     By solving eq. 25, [R –NH3 ] = 6.96 × 10 mol L is obtained.
+     [R1–NH2] = 8.00 × 10−3 mol L−1 − [R1–NH3+] = 1.04 × 10−3 mol L−1.
+     By substituting these values into eq. 20, [HB] = 2.65 × 10−16 mol L−1 is obtained.
+
+                                                    20

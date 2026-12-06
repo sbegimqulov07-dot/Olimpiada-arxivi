@@ -1,0 +1,47 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY        Preparatory problems: THEORETICAL
+
+
+peak potential and peak current are calculated using x-axis and y-axis of a voltammogram at the
+peak maximum, respectively.
+
+The cyclic voltammetry (CV) behavior of rutin at 25 °C has been tested using a glassy carbon
+electrode, a saturated calomel electrode (SCE), and a Pt wire as working, reference, and counter
+electrodes, respectively. In this study, CV data for 1.0 × 10−4 mol/dm3 rutin solutions at different
+pH values have been obtained by scanning the potential between 0.00 and 0.80 V at a scan rate
+of 100 mV/s. Anodic peak potential (Epa), cathodic peak potential (Epc), anodic peak current
+(Ipa), and cathodic peak current (Ipc) values supplied from related CVs depending on the pH are
+presented in the following Table.
+
+Table. Some CV parameters depending on the pH of a solution containing 1.0×10−4 mol/ dm3
+rutin.
+
+           pH             Epa/mV              Epc/mV               Ipa/A              Ipc/A
+           1.5              643                614                  0.105              –0.104
+           2.0              609                578                  0.118              –0.119
+           3.0              544                514                  0.116              –0.117
+           4.0              499                470                  0.104              –0.104
+           5.0              441                410                  0.093              –0.092
+           6.0              372                344                  0.099              –0.100
+
+
+17.1. In a three-electrode system, electrochemical oxidation or reduction of an analyte in the
+electrochemical cell occurs on the ____________________ because its potential is adjusted
+against the _____________________.
+
+
+Which of the following words fit into the blanks in the above sentence?
+
+       a) working electrode / reference electrode
+       b) counter electrode / working electrode
+       c) reference electrode / working electrode
+       d) working electrode / counter electrode
+
+17.2. Both anodic and cathodic peak potentials shift to negative potential values by increasing
+the pH because the electrochemical reaction of rutin includes ______________.
+
+Which of the following words fits into the blank in the above sentence?
+
+       a) Na+
+       b) K+
+
+                                                                                                117

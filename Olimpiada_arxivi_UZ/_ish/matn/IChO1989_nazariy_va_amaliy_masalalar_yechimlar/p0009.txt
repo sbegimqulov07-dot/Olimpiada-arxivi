@@ -1,0 +1,52 @@
+                                  ST
+                         THE 21        INTERNATIONAL CHEMISTRY OLYMPIAD, 1989
+
+
+
+PROBLEM 2
+      A mixture of gases containing mainly carbon monoxide and hydrogen is produced by
+the reaction of alkanes with steam:
+      CH4 + ½ O 2 → CO + 2 H2                           ∆H = 36 kJ mol
+                                                                       -1
+                                                                                    (1)
+      CH4 + H2O → CO + 3 H2                             ∆H = 216 kJ mol
+                                                                         -1
+                                                                                    (2)
+2.1 Using equations (1) and (2) write down an overall reaction (3) so that the net
+      enthalpy change is zero.
+2.2 The synthesis of methanol from carbon monoxide and hydrogen is carried out either
+      a)    in two steps, where the starting mixture corresponding to equation (3) is
+                            6          6
+      compressed from 0.1×10 Pa to 3×10 Pa, and the mixture of products thereof
+      compressed again from 3×106 Pa to 6×106 Pa
+      or
+      b)    in one step, where the mixture of products corresponding to equation (3) is
+      compressed from 0.1×106 Pa to 6×106 Pa.
+      Calculate the work of compression, Wa, according to the two step reaction for
+               3
+      100 cm of starting mixture and calculate the difference in the work of compression
+      between the reactions 1 and 2.
+      Assume for calculations a complete reaction at constant pressure. Temperature
+      remains constant at 500 K, ideal gas behaviour is assumed.
+
+
+      To produce hydrogen for the synthesis of ammonia, a mixture of 40.0 mol CO and
+40.0 mol of hydrogen, 18.0 mol of carbon dioxide and 2.0 mol of nitrogen are in contact
+with 200.0 mol of steam in a reactor where the conversion equilibrium is established.
+      CO + H2O → CO2 + H2
+2.3 Calculate the number of moles of each gas leaving the reactor.
+_______________
+
+
+
+SOLUTION
+2.1   6 CH4 + 3 O2 → 6 CO + 12 H2                             ∆H = – 216 kJ mol-1
+      CH4 + H2O → CO + 3 H2                                   ∆H = 216 kJ mol-1
+
+      7 CH4 + 3 O2 + H2O → 7 CO + 15 H2                        ∆H = 0 kJ mol-1
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2             413
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

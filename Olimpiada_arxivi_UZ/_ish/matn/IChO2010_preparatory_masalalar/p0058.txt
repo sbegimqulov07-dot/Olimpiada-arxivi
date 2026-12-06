@@ -1,0 +1,52 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Questions
+I. TLC results
+1. From the spots recorded on the TLC plates, calculate the Rf value of each dye on each
+    plate.
+    Rf = a/b
+    a = distance from the starting point to the center of gravity of the sample spot.
+    b = distance from the starting point to the front of the developing solvent.
+2. Determine the color of dyes A, B, and C by considering the nature of the surface of the
+    TLC plate and the properties of the molecules (acidic or basic and hydrophilic or
+    hydrophobic) anticipated by the structural formulae.
+3. Explain concisely how you reached your conclusion.
+
+ II. Absorption spectra
+     The apparent color of a dye solution comes from the light absorption preferred by the
+dye molecule. We can obtain more in-depth information on dyes from their optical
+absorption spectra. The figure shows the absorption spectrum obtained by measuring the
+3.30 × 10-6 mol L-1 solution of one of dyes A–C using a cuvette with a 10-mm optical path
+length. Maximum absorbance (0.380) is observed at 545 nm, which corresponds to the
+wavelength of yellow-green light.
+
+
+
+                             0.40
+                             0.35
+                             0.30
+                Absorbance
+
+
+
+
+                             0.25
+                             0.20
+                             0.15
+                             0.10
+                             0.05
+                             0.00
+                                    400      450      500       550      600        650   700
+                                                         Wavelength / nm
+
+                                          Fig. 35.3 Absorption spectrum of a dye.
+
+The following are questions concerning the phenomena of light absorption and the
+Beer–Lambert law.
+1. Calculate the molar absorption coefficient of the dye at 545 nm.
+2. Calculate the % transmittance of the dye solution at 545 and 503 nm (the absorbance
+    is 0.100 at 503 nm). Then calculate the % transmittance that will be measured at
+
+
+Preparatory Problems                                                                            57

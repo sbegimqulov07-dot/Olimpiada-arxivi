@@ -1,0 +1,32 @@
+1 pt – for the highest ∆G°(H),
+1 pt – for the lowest ∆G°(HG2)
+1 pt – for ∆G°(HGa) > ∆G°(HGb)
+                                           Total 3 pts
+
+
+ 2.3. Some amount of G was added to 1 mole of H and the mixture was dissolved in water to obtain
+ 1 liter of the solution. The number of the totally bound molecules HG2 in the solution is equal to the
+ total number of single-bound molecules HG. Find the initial amount of G (in mol). The constants
+ Ka and Kb and the factor β are the same as in question 2.1.
+
+
+Calculations:
+
+1)     [HG2] = [HGa] + [HGb] = 3[HGa]
+          [ HG2 ]                  3
+                    = βKb = 12 ,       = 12 ,       [G] = 0.25 M
+        [ HGa ][G ]               [G ]
+2) Material balance with respect to H:      [H] + 3[HGa] + [HG2] = 1 M
+                                            [H] + 6[HGa] = 1 M
+                                            [H] + 12[H][G] = 1 M
+                                            [H] = 0.25 M.
+3)     [HGa] = Ka[H] [G] = 0.125 M.
+       [HG2] = 3[HGa] = 0.375 M.
+4) Material balance with respect to G:      [G]0 = [G] + 3[HGa] + 2[HG2] = 1.375 M
+
+
+       n0(G) = 1.375 mol
+Correct determination of [G], [H], [HGa], [HG2] – 1 pt for each concentration
+n0(G) – 2 pts
+                                           Total 6 pts
+                                                  19

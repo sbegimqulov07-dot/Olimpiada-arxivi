@@ -1,0 +1,49 @@
+Problem 34: Preparation of 2,5-Dimethyl-1-Phenylpyrrole
+A. INTRODUCTION
+There are many different cyclization reactions that produce nitrogen heterocycles, with the
+Paal-Knorr synthesis being one of the most general. In this reaction, a 1,4-dicarbonyl
+compound is heated with ammonia or a primary amine to produce a pyrrole.
+As an example, the condensation of aniline with 2,5-hexanedione leads to 2,5-dimethyl-1-
+phenylpyrrole (1) (a N-substituted pyrrole) that can be easily carried out in a 3h-
+undergraduate organic laboratory.
+
+B. REACTION AND MECHANISM
+The reaction, which takes place, is the following:
+                NH2
+                                 O
+                                                        +                N
+                                                       H
+                         +
+                                          O
+
+
+                                                                           1
+In the first step, the amino-group of aniline attacks one of the protonated carbonyl groups of
+the 2,5-hexanedione. Afterwards, a second intramolecular nucleophilic attack takes place,
+resulting in cyclization. Finally, the cyclic compound undergoes two successive dehydrations
+under acidic treatment to form the final product. The driving force for the two dehydration
+reactions is the formation of an aromatic system. The proposed mechanism is shown in
+Scheme 1.
+                                            H
+                                           O                 HO
+                 NH2                                                 NH O
+
+                                  O
+
+
+
+
+                                                              HO             OH
+                             N                 H+                    N
+                                              -2 H2O
+                               1
+Scheme 1: The proposed mechanism of the 2,5-dimethyl-1-phenyl pyrrole synthesis.
+C. LIST OF CHEMICALS:
+● Methanol
+● Aniline
+● 2,5-Hexanedione
+● Concentrated HCl
+● 0.5 M HCl
+
+
+                                              28

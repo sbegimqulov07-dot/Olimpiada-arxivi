@@ -1,0 +1,46 @@
+Problem P6: Equilibrium constant determination
+      pH-indicators are used often used in colorimetric titrations of acids and bases. The key point when
+choosing an indicator is to find one having a pKa close to the pH at the equivalence point. Therefore, it
+is very important to know accurately the pKa of such acid/base couples.
+     Fortunately, pH-indicators have very high absorption coefficients (usually ε > 104 cm‒1 L mol‒1).
+UV-visible spectroscopy can be used to determine such constants.
+
+
+
+
+                                     Various pH indicators
+   Picture from TheChimist, under CC BY-SA 3.0 license (Wikipedia page “Potentiel hydrogène”)
+
+    The goal of this task is to determine the pKa of bromophenol blue (BPB) using UV-vis spectroscopy.
+
+Chemicals
+ Bromophenol blue (BPB)
+ 0.2 M hydrochloric acid and 1 M                         H290
+ acetic acid mixed solution (called
+ HCl/CH3COOH mixture)
+ 1 M sodium acetate
+ 95% Ethanol                        flammable            H225-H319; P210-P233-P280-P303 +
+                                                         P361 + P353-P337 + P313-P370 + P378
+ Deionized water
+
+Glassware and equipment
+
+1 Weighing balance (0.1 mg)
+2 Volumetric flasks (with stopper), 250 mL
+1 Volumetric flask (with stopper), 100 mL
+1 Volumetric pipette, 5 mL
+1 Graduated pipette, 10 mL
+1 Weighing dish
+1 Spatula
+Beakers, 100 mL (for transfers)
+1 Spectrophotometer (calibrated at 590 nm)
+1 UV-vis plastic absorption cuvette (l = 1.0 cm)
+1 Test tube stand
+7 Test tubes, 15 mL
+7 Plastic Pasteur pipettes, 2-3 mL
+1 Pipetting bulb
+1 pH-meter with pH-probe (calibrated in the acidic domain)
+Beakers (for transfers)
+
+
+51st IChO – Preparatory problems                                                                      86

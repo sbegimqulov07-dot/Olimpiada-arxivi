@@ -1,0 +1,34 @@
+                                  TH
+                         THE 25        INTERNATIONAL CHEMISTRY OLYMPIAD, 1993
+
+
+                                                                   3
+2.2 The amount of acid in the extract solution (1 cm ) can be calculated from the
+      relationship:
+      µmolesacid    Areaacid
+                 =
+      µmolesi.s.   Areai.s. × F
+
+
+      where F is the response factor.
+      Therefore:
+                       Areaacid                   1000
+      µmolesacid =                 × µmolesi.s. ×
+                      Areai.s. × F                100
+
+
+                2200   1
+      n(CA) =        ×   × 2.7 × 10 = 51.6 µmol
+                2304 0.5
+
+
+                   3520   1
+      n(GCA) =          ×   × 2.7 × 10 = 206 µmol
+                   2304 0.2
+
+
+
+
+ THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2   530
+ Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

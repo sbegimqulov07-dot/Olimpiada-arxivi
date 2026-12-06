@@ -1,0 +1,54 @@
+                                                                                  XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+2.3   The equilibrium constant Kep for L-isoleucine epimerization has the value of 1.38 (at 374 K).
+      If we set molar Gibbs free energy of L-isoleucine G°m = 0 kJ mol−1, determine the Gibbs free
+      energies for all structures A–D from question 2.2 at 374 K.
+
+       A              kJ mol−1
+       B              kJ mol−1
+       C              kJ mol−1
+       D              kJ mol−1
+
+       A G°m = 0 kJ mol−1        (L-isoleucine)
+            °
+       B Gm = 0 kJ mol−1         (B is a mirror image of A with identical physical properties)
+
+       C G°m = − RT ln Kep = −1.00 × 103 J mol−1
+            °
+       D Gm = − 1.00 × 103 J mol−1 (D is a mirror image of C with identical physical properties)
+       4 points in total, 1 point for each numerical value A, B, C, D
+       No explanation is needed to score full marks as long as the results are correct.
+       0 points for incorrect sign.
+
+
+2.4   If we take into account stereoisomerism at all stereocentres, what is the maximum possible
+      number of the stereoisomers of the tripeptide Ile-Ile-Ile?
+
+       The number of stereoisomers is 2N, where N is the number of stereogenic centres.
+       For Ile-Ile-Ile, N = 6, so there are 26 = 64 stereoisomers.
+       2 points for the numerical result (either 26 or 64). No explanation is needed.
+       1 point if the student correctly declares 26 but the final result is numerically incorrect.
+       Example of an incorrect solution that do not score any marks:
+       The student incorrectly counts the number of stereocenters.
+
+
+At the start of the epimerization, we can neglect the reverse reaction. The epimerization then follows
+the first-order kinetics:
+
+
+The value of the rate constant at 374 K is k1(374 K) = 9.02 × 10−5 h−1 and at 421 K it is
+k1(421 K) = 1.18 × 10−2 h−1.
+In the following calculation, shorten the concentration of L-isoleucine to [L] and of D-allo-isoleucine
+to [D].
+We can define a quantity de (diastereomeric excess):
+                                                  [L] – [D]
+                                           de =             × 100(%).
+                                                  [L] + [D]
+2.5   Let us boil L-isoleucine for 1 943 hours at 374 K. What is the value of de (with three significant
+      figures) for L-isoleucine a) before boiling and b) after boiling?
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                       15

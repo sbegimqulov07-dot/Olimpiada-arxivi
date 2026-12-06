@@ -1,0 +1,55 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+ 5. 285800 = 75.4 × (373 − 298) + (44000 + (−38) × (373 − 298)) + 37.4 × (800 −
+     373) +
+                               𝒏(𝐍𝟐 )
+ +(29.1 × 𝒏(𝐍𝟐 ) + 29.4 × (            − 0.5)) × (800 − 298)
+                                  4
+                                            𝒏(𝐍𝟐 ) = 12.6 mol
+For simplicity, the reaction: H2(g) + 0.5O2(g) → H2O(g) (T = 298 K, P = 1 bar) can be used for the
+calculations. Considering the reaction with liquid water would introduce an additional term in the
+energy balance, but it does not affect the final result. ∆r 𝐻° = −241800 J/mol
+                                                   𝒏(𝐍𝟐 )
+     241800 = (37.4 × 1 + 𝒏(𝐍𝟐 ) × 29.1 + (                − 0.5) × 29.4) × (800 − 298)
+                                                      4
+                                            𝒏(𝐍𝟐 ) = 12.6 mol
+ 6.
+    a) 241800 = 37.4 × 1 × (𝑇f − 298)
+       𝑇f = 6763.24 K
+   b) ∆r 𝐻° and ∆r 𝑆° as functions of temperature:
+        ∆r 𝐻° = −241800 − 6.1(𝑇 − 298)
+                                            𝑇
+                ∆r 𝑆° = −44.6 − 6.1 ln (298)
+            𝐾𝑝 for the reaction:
+                                                                              𝑻
+                            [(−𝟐𝟒𝟏𝟖𝟎𝟎 − 𝟔. 𝟏(𝑻 − 𝟐𝟗𝟖)) + 𝑻 (𝟒𝟒. 𝟔 + 𝟔. 𝟏 𝐥𝐧 (𝟐𝟗𝟖)]
+            𝑲𝒑 = 𝐞𝐱𝐩 {−                                                                  }     (𝟏)
+                                                          𝑹𝑻
+
+
+                            H2(g)      +           0.5O2(g)       →       H2O(g)
+
+                            -                      -                      1
+Initially
+                            x                      0.5x                   −x
+Reacted
+                            x                      0.5                    1−x
+Equilibrium
+                                           ∑ 𝒏 = 𝟏 + 𝟎. 𝟓𝒙
+
+Since the equilibrium constant 𝐾𝑝 is “large”, for simplification, it is assumed that the reaction
+initially proceeds to completion and then slightly reverses to reach equilibrium.
+                         𝑃H2 O             1−𝑥       𝑃
+                                                   × 𝑃°
+                𝐾𝑝 =      𝑃°   =         1 +  0.5𝑥             ; 𝑃 = 𝑃° = 1 bar
+                     𝑃H2   𝑃O2      𝑥       𝑃        0.5𝑥    𝑃
+                         √               × ×√              ×
+                     𝑃° × 𝑃°     1 + 0.5𝑥 𝑃°       1 + 0.5𝑥 𝑃°
+                                           (𝟏 − 𝒙) × √𝟏 + 𝟎. 𝟓𝒙
+                                    𝑲𝒑 =                          (𝟐)
+                                                𝒙 × √𝟎. 𝟓𝒙
+
+
+
+                                                    19

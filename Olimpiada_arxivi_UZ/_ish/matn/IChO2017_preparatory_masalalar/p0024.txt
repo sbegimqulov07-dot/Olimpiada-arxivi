@@ -1,0 +1,36 @@
+Task 15. Basic Electrochemistry
+
+        Consider the following electrochemical cell:
+
+Pt(s)MnO4- (0.00100 mol dm-3), Mn2+(0.00200 mol dm-3), pH=3.00 ∥ Ce4+(0.0100 mol dm-3),
+
+Ce3+(0.0100 mol dm-3)Pt(s)
+        The relevant reduction half-reactions are:
+        Ce4+ + e- ⟶ Ce3+                                      Eo = 1.70 V
+        MnO4- + 8H+ + 5e- ⟶ Mn2+ + 4H2O                       Eo = 1.507 V
+
+
+        15.1) Write a balanced net reaction for this cell and determine the values of Eocell and K for
+the net reaction.
+
+
+        15.2) How many Coulombs of electron charge are transferred when 5.0 mg of Ce4+ are
+consumed in the reaction from question 15.1?
+
+
+        15.3) Determine the cell potential for the electrochemical cell shown in the cell diagram.
+
+
+Task 16. Calculation of Concentration
+        16.1) What is the concentration of Cu (in mol dm-3) prepared by mixing CuCl2 1.345 g
+with 50.00 cm3 of CuSO4 31.9 g dm-3 and adjusting the volume to 500 cm3 by 0.01 mol dm-3 HCl?
+
+
+        16.2) Calculate whether or not a precipitate will form if 25.00 cm3 aliquot of the resulting
+solution in 16.1 is adjusted to pH 8.0 with NaOH and the final volume is 100.0 cm3.
+Note: KSP(Cu(OH)2) = 4.8 x 10-20
+
+
+
+
+Preparatory problems: 49th IChO, Thailand, 2017                                                    24

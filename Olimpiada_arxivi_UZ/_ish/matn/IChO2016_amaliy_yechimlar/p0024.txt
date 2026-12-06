@@ -1,0 +1,48 @@
+                                                                              Code: XXX-01
+
+2.2.4.    The Mohr titration method requires a neutral medium. Write equations for the
+          interfering reactions that take place at lower and at higher pH.
+
+Low pH: 2 CrO42–+ 2 H+ ⟶ Cr2O72–+ H2O (dichromic or chromic acids also accepted),
+
+           or Ag2CrO4 + H+  2Ag+ + HCrO4–
+High pH: 2 Ag+ + 2 OH– ⟶ Ag2O + H2O
+
+           2p
+           2p
+
+2.3.1.    Report your volumes on the answer sheet.
+
+                      Titration no.              1       2
+           Initial burette reading, cm3
+
+           Final burette reading, cm3
+
+           Volume spent, cm3
+
+Your accepted volume, V2:                cm3         30p on a sliding scale
+
+2.3.2.    Write a balanced chemical equation for the back titration with NH4SCN and that
+          for the end-point indication reaction.
+
+Titration reaction:
+          Ag+ + SCN– ⟶ AgSCN↓
+          SCN– + Fe3+ ⟶ Fe(SCN)2+ or analogous reaction
+Indication reaction:
+          2p
+
+2.3.3.    Calculate the chloride concentration (in mg/dm3) in the water sample from your
+          measurements.
+
+Your work:
+        c(Cl–) = [20.00 cm3 c(Ag+) − V2 c(SCN–)] M(Cl)/ 10.00 cm3
+           4p, 3p if in different unit
+
+
+
+
+c(Cl–):               mg/dm3
+
+
+
+48th IChO Practical Tasks, Official English version                                      3

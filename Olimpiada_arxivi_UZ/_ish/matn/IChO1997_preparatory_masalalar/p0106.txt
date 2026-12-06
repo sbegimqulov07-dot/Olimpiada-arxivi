@@ -1,0 +1,56 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+          ∆Ssys = n Cp ln(T1/T2) - nRln(P2/P1) = n Cv ln(T2/T1) + nRln(V2/V1)
+                 = 28.2ln(90/120) - 8.314ln(1/4)
+                 = -8.11 + 11.53
+                 = 3.42 JK-1 (which is as it must be ≥ 0)
+
+                         q rev
+          ∆Ssurr = ∫ −         = 0 since the process is adiabatic
+                          T
+
+     b)   The overall process is:
+
+                        - ∆ H vap            cooled                 - ∆ Hfus             cooled
+               O 2(g)               O 2(l)                 O 2(l)               O2(s)             O 2(s)
+
+                 90K                90K                     55K                  55K              10K
+
+
+          The entire process of cooling is at constant pressure and thus ∆H = qp.
+
+                                                      55                         10
+
+                             ∆H sys = −∆H     o
+                                              vap   + ∫ nCp (l)dT - ∆H    o
+                                                                          fus   + ∫ nCp (s)dT
+                                                      90                         55
+
+
+
+          ∆Hsys = -6820 + 54(55-90) - 420 + 41(10-55) = -10975 J = -10.97 kJ
+
+                                        ∆Hovap       55
+                                                        nCp (l)dT ∆H ofus 10 nCp (s)dT
+                            ∆Ssys = −               +∫           -       +∫
+                                          T bp       90
+                                                           T       T mp   55
+                                                                                 T
+
+
+          ∆Ssys = -6820/90 + 54ln(55/90) - 420/55 + 41ln(10/55)
+                 = -75.8 - 26.6 - 7.6 - 69.9
+                 = -179.9 JK-1
+
+SOLUTION 33
+  a)   ∆H˚rxn = Σ∆H˚f(prod) - Σ∆H˚f(reactants)
+
+
+                 = ∆H˚f(NH3) + ∆H˚f(CO2) - ∆H˚f(urea) - ∆H˚f(H2O)
+                 = (2(-80.8) + (-412.9)) - ((-317.7 - 285.8))
+                 = 29.0 kJ
+
+
+
+
+84                                                                                      July 1997, Montréal Canada

@@ -1,0 +1,54 @@
+                                                                                          Candidate: AAA-1
+
+
+                                                     s =        1.0 10–5        mol L−1 will be accepted
+Total: 3 points
+
+3.   Quote C: In a highly concentrated solution of chloride ions, a well-defined complex of
+     stoichiometry 1:2 is formed. On the following qualitative axis (with pCl increasing from left to
+     right), place in each domain the silver-containing species that is predominant (or exists, for
+     solids). pCl values at frontiers are not expected.
+
+
+
+
+         1 point for each domain correctly attributed
+         0 point if the same domain is given more than once
+Total: 3 points
+
+Quote D: When ammonia is added to silver chloride, a well-defined complex of stoichiometry n is
+formed.
+
+4.   Write the balanced equation corresponding to the synthesis of the complex [Ag(NH3)n]+ from
+     silver chloride and calculate the corresponding equilibrium constant.
+
+Equation:
+AgCl(s) + n NH3(aq) = [Ag(NH3)n]+(aq) + Cl–(aq)                                               (1 point)
+Calculation:
+AgCl(s) = Ag+(aq) + Cl–(aq)              Ks1
+  +                            +
+Ag (aq)+ n NH3(aq) = [Ag(NH3)n] (aq)     n
+
+AgCl(s) + n NH3(aq) = [Ag(NH3)n]+(aq) + Cl–(aq)
+
+K = Ks1n                                                                                     (1 point)
+
+                                                                           K = 10−9.7 + 7.2 = 10−2.5 (1 point)
+                                                                           = 3.16·10-3
+Total: 3 points
+                              If you could not calculate K, the following value
+                              can be used in the rest of the problem: K = 10−3
+
+5.   Ammonia is added to 0.1 mol of silver chloride in 1 L of water until the last grain of solid
+     disappears. At this moment, [NH3] = 1.78 mol L−1. Determine the stoichiometry of the complex
+     neglecting dilution effects.
+
+Calculation:
+Last grain of solid: [Ag(NH3)n+] = [Cl–] = 0.1 mol L–1 ; [NH3] = 1.78 mol L–1 (1 point)
+       [Ag(NH3 )n + ][Cl− ]
+𝐾° =        [NH3 ]n
+                                                                                     (1 point)
+
+
+
+51st IChO – Theoretical Exam                                                                              19

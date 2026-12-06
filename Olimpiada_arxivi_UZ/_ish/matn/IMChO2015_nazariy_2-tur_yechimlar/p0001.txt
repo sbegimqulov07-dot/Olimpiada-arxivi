@@ -1,0 +1,35 @@
+                   SECTION I. ANALYTICAL CHEMISTRY
+Problem 1 (author L.I. Malinina)
+1.    Dissolution of iron pins:       Fe + 2H+ = Fe2+ + H2     (1 point).
+      Dissolution of rust:      Fe(OH)3 + 3H+ = Fe3+ + 3H2O (1 point).
+      Decomposition of iron(II) citrate: taking into account the appearing sparks, one may
+assume the formation of pyrophoric iron. As it follows from the text, the decomposition
+yields free carbon and СО. If all hydrogen transforms into water, the simplest version of the
+reaction equation looks as follows (2 points):
+                    Fe3[C3H5(O)(COO)3]2∙H2O = 3Fe + 9CO + 3C + 6H2O
+      Combustion of pyrophoric iron: Fe + O2 → Fe2O3 + Fe3O4, or any reaction yielding
+iron oxides (1 point).
+      After the decomposition of iron(II) citrate the tube contains iron and soot (carbon) in
+a weight ratio of 56 : 12. Consequently, 1 g of the substance in the tube contains
+56 / (56 + 12) = 0.82 g of iron. So the weight of the dissolved rust is 1.5 – 0.82 – 0.1 = 0.58 g
+(1 point, 6 points in total).
+2.    a)    After the dissolution of a 0.4 g portion of rust, the total concentration of iron(III)
+in a 100 mL portion of solution is 0.4 / 107 / 0.1 = 0.037 М. As there are no competing
+reactions (sulfate ion does not form stable complexes with iron), it is easy to find the
+minimal solution acidity after the dissolution using the solubility product Ks = [Fe3+][OH–]3:
+[H+] = Kw([Fe3+] / Ks)⅓ = 0.0097 M, that is 0.49 mmol of sulfuric acid in a 100 mL solution.
+In addition, 0.037 ∙ 3 ∙ 0.1 ∙ 1000 / 2 = 5.6 mmol of sulfuric acid has reacted with iron
+hydroxide, therefore, the total amount of sulfuric acid required for the dissolution is
+6.1 mmol (2 points).
+      b)    Citric acid concentration of 67 g/L (Мw = 192 g/mol) corresponds to its molar
+concentration of 0.349 M, and if all iron hydroxide is dissolved as H3Cit + Fe(OH)3 =
+= FeCit + 3H2O, then 0.349 – 0.037 = 0.312 M of citric acid is left in the juice after the
+dissolution. The pH of such lemon juice estimated using H3Cit dissociation by the first stage
+is about 1.8 ([H+] = (Kac)½) (1 point for the pH value).
+      Concentration of free iron(III) decreases in the presence of citric acid due to complex
+                                 [FeCit]
+formation. Equation β = [Fe3+][Cit3–] can be transformed using the molar fraction of citrate
+                                [FeCit]
+ion in solution: β = [Fe3+]c(H3Cit)α(Cit3–). According to the table provided in the problem, at
+
+                                                 -1-

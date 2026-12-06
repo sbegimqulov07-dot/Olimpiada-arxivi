@@ -1,0 +1,51 @@
+                                                                             Q7-5
+Theory
+
+
+
+                                                                                        English (Official)
+
+To determine the extent of grafting and crosslinking in the vitrimer, infrared (IR) spectroscopy was used
+at room temperature where the metathesis reaction is extremely slow. Assume a homogeneous vitrimer.
+
+
+   • All of the small molecules are removed from the polymer.
+   • The IR spectrum of a thin polymer film is measured.
+   • IR spectrum contains absorption peaks that correspond to specific functional groups.
+   • The Beer–Lambert law can be used to quantify the concentration of these functional groups.
+
+
+The provided data table gives the wavelengths, corresponding molar (related to the specified functional
+groups) absorption coefficients for relevant characteristic peaks together with the absorbances of the
+vitrimer sample.
+
+
+
+  Vibration wavenumber, with         Molar absorption coefficient, 𝜖     Sample absorbance at this
+                                              3
+  the functional group indicated                    −1
+                                          (dm mol μm )
+                                                         −1
+                                                                             wave number, 𝘈
+  Imide group band at
+          −1                                      2.67                             0.451
+  1710 cm
+  Monosubstituted benzene ring
+                 −1                               0.28                             0.022
+  band at 1600 cm
+  Disubstituted benzene ring
+                  −1                              0.68                             0.042
+  band at 1520 cm
+  CH2 groups of polyethylene,
+                  −1                             0.021                             0.904
+  band at 1470 cm
+
+
+
+    7.8     Calculate the grafting density (𝘟𝘨 ) of polyethylene based on the measure-          3 pt
+            ments. That is the ratio of the grafted groups over the ethylene units.
+
+
+
+    7.9     Calculate the percentage of the grafted groups that are not part of a crosslink     4 pt
+            (𝘱𝘯𝘤 ).

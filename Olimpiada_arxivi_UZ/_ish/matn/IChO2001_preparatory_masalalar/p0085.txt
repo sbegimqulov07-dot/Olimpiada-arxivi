@@ -1,0 +1,71 @@
+                                         33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+      v.
+
+               % 1N (x)     =       N sin
+                                              [
+                                              L
+                             ∞                2
+
+                                ∫%
+                                      N
+                 1    =               1
+                                        (x)       dx
+                            −∞
+                                 L
+                                              [ dx          N2 
+                                                                  L
+                                                                            2x
+                      = N2          ∫ sin                       ∫
+                                          2
+                                                         =         1 − cos     dx
+                                              L               2             L 
+                                 0                                0
+                                     L
+                      =     N2
+                                     2
+                                2
+             ∴ N =                                     ( N is chosen to be real )
+                                L
+
+             % 1N (x) =          2
+                                   sin
+                                       [
+                                 L     L
+
+b.    In the example
+
+      L = 5 × 1.4 × 10−10 m = 7.0 × 10−10 m
+
+      The first three energy levels are:
+
+            h2
+      E1 =                = 1.22 × 10 −19 J
+           8mL2
+
+      E2 =     4 E1    = 4.88 × 10 −19 J
+
+      E3   =   9 E1       = 10.98 × 10 −19 J
+
+      In the ground state, the four electrons will occupy the levels E1 and E2, each
+      with two electrons.
+                                                  E3                                           E3
+
+
+
+
+                                                  E2                                           E2
+
+
+
+                                                  E1                                           E1
+
+
+               Ground state                                            Lowest excited state
+
+
+
+
+ Mumbai, India, July 2001                                                                       65
+                                                                                                 65

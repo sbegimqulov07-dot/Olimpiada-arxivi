@@ -1,0 +1,61 @@
+31st International Chemistry Olympiad Preparatory Problems
+               I- + OCl-            OI- + Cl-
+
+with the experimental rate equation:
+
+                             −        −
+               Rate   = k [I ][OCl
+                                −
+                                   ]
+                              [OH ]
+       Three possible mechanisms are shown below
+
+Mechanism I
+
+                                  k
+               I- + OCl-          1→
+                                           OI- + Cl-              slow
+
+Mechanism II
+                                  k
+               OCl- + H2O         1→
+                                           HOCl + OH-             fast
+                                  k2
+               HOCl + I-         
+                                  →         HOI + Cl-              slow
+                                  k3
+               HOI + OH-                     H2O + OI-              fast
+                                   k-3
+Mechanism III                     k1
+            OCl- + H2O                       HOCl + OH-             fast
+                                   k-1
+                                  k
+               HOCl + I-         
+                                  2→        HOI + Cl-              slow
+                                  k3
+               HOI + OH-                     H2O + OI-               fast
+                                   k-3
+       (i)     Which of the above mechanisms is the most appropriate for the observed
+               kinetic behaviour by applying steady state approximation?
+       (ii)    What are the rate constant, frequency factor and activation energy of the
+               overall reaction consistent with the mechanism in (i)?
+       (iii)   What is the order of the reaction in a buffer solution?
+       (iv)    Show that the hydronium ions catalyze the reaction above.
+       (v)     Show that the catalytic rate constant in (iv) depends upon pH.
+
+Problem 6
+a)     Cystine (C6H12N2O4S2) is a diamino-dicarboxylic acid which is a dimer of L-
+cysteine.The dimer can be cleaved by treatment with a thiol such as mercaptoethanol
+(HOCH2CH2SH) to give L-cysteine (C3H7NO2S).
+
+       (i)     Write the structural formula of cystine with absolute configuration.
+       (ii)    What is the role of mercaptoethanol in this reaction?
+
+        Cysteine (1 mol) can also be cleaved by treatment with performic acid, HCOO2H, to
+cysteic acid, C3H7NO5S (2 mols) which is a strong acid.
+        (iii) Write the structure of cysteic acid at isoelectric point.
+        (iv)   When a peptide consisting two chains, A and B, linked by a single disulfide
+               bond between two cysteine residues in each chain is treated with performic
+
+
+4                                                              Bangkok, Thailand, July 1999

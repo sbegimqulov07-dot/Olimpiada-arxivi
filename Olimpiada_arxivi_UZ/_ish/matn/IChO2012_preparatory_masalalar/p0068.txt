@@ -1,0 +1,37 @@
+                                      Preparatory Problems IChO 2012
+
+
+Procedure
+1. Prepare stock solutions of ascorbic acid (~0.060 mol∙L–1) and of potassium ferricyanide
+   (~6.0  10–3 mol∙L–1) (10 or 25 mL each). The concentrations need not be exactly as stated,
+   but you should record the exact concentrations of the stock solutions.
+2. Using the Beral pipettes to dispense the solutions, mix 0.75 mL deionized H 2O, 1.50 mL
+   aqueous HCl, and 0.50 mL of the ascorbic acid stock solution and place the solution in a
+   cuvette. If you have a single-beam spectrophotometer, blank the spectrophotometer using
+   this solution. If you have a double-beam spectrophotometer, make up a second identical
+   solution and use this as the reference sample.
+3. Initiate the reaction by adding 0.25 mL of the ferricyanide stock solution to the above
+   mixture and mixing thoroughly. If your cuvette has a lid that seals tightly, you can mix the
+   solution in the cuvette itself. If the cuvette does not have a tight-fitting lid (or has a
+   volume less than 3 mL), you will need to mix the solution in a small vial, then transfer a
+   portion of the mixed solution into the cuvette. As quickly as possible, replace the cuvette
+   in the spectrophotometer and begin measuring the absorbance at 416 nm as a function of
+   time.
+4. Record absorption at 416 nm, A416, as a function of time over the course of 10 minutes. In
+   the early part of the reaction (when the absorbance is changing rapidly), you should record
+   the absorbance frequently (every 10 seconds or so), but as the reaction slows, you can
+   make less frequent readings if you wish (every 30 seconds or so).
+5. Repeat steps 2–4 as needed to explore the effect on the rate of varying the ascorbic acid
+   concentration in the range [HAsc] = 0.005–0.015 mol∙L–1 and of the acidity in the range
+   [H+] = 0.01–0.10 mol∙L–1. If the reaction is slower than the initial experiment, you may
+   need to extend the monitoring period to 15 or 20 minutes in order to allow the reaction to
+   go nearly to completion (the absorbance, A416, should fall below 0.02).
+
+
+Questions and Data Analysis
+a) Give a balanced chemical equation for the oxidation of ascorbic acid by
+   hexacyanoferrate(III) ion. Include a structural formula for the oxidation product of ascorbic
+   acid.
+b) Determine the reaction order in Fe(CN)63–, and justify your determination.
+
+                                                 68

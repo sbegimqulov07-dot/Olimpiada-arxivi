@@ -1,0 +1,60 @@
+                         d                           r                               S
+                       20 nm                       12 nm                            0.73
+                       40 nm                       22 nm                            0.33
+                      120 nm                       62 nm                            0.10
+
+33.3 The surface of a spherical particle is:
+     A(particle) = A(monomer droplet) = 4π(r - b)2
+     For 1 g of polystyrene, i.e. 1 cm3 of polymer, the particle number is
+            1 cm 3       3 ⋅ 1 cm 3
+     N=                =             and the total surface of 1 g of polystyrene particles is:
+         V ( particle)   4π(r − b)3
+                                                                 3 ⋅ 1 cm 3          2   3 cm 3
+      A(1 g polystyrene) = N·A(monomer droplet) =                           4π(r - b)  =
+                                                                 4π(r − b)3              (r − b )
+
+
+               d                  A(monomer droplet)                      A(1 g of polystyrene)
+                                                   2
+              20 nm                     1257 nm                           3.0·1020 nm2 = 300 m2
+              40 nm                     5026 nm2                          1.5·1020 nm2 = 150 m2
+             120 nm                    45239 nm2                           5.0·1019 nm2 = 50 m2
+
+33.4 c) is true, the others are false.
+     An amphiphilic enzyme should be included into the interface of the mircoemulsion
+     particle. With the active centre in the hydrophilic part, it will be located towards the
+     hydrophilic, aqueous phase and the enzyme may remain active.
+
+
+
+
+Solution problem 34: Silica Nanostructures
+
+34.1 A = Si(OCH3)4 , B = Si(OH)4
+
+34.2 a)         Bragg: n λ = 2d·sinθ, with n =1, results see table below
+
+                                  ρ(surfac.) ⋅ V (surfac.)
+      b)        w=
+                      ρ(SiO2 ) ⋅ V (SiO2 ) + ρ(surfac.) ⋅ V (surfac.)
+
+
+
+
+      V(surfact.) = V(pore) and V(SiO2) can be calculated for a structure of height l:
+      V(pore) = πr2l
+      V(SiO2) = 6·A(triangle)·l - πr2l
+                                                                      2         2
+                                1 1                          1    1      2                      1
+      with      A(triangle) = a· ⋅ d                and       a +  d  = a              ➜ a=         d
+                                2 2                          2    2                             3
+      V(SiO2) = 0.5· 3 d2l - πr2l
+                                                             1
+
+                          w ⋅ ρ(SiO2 ) 3d 2                2
+      r=                                                   
+          2 ⋅ (1 − w ) ⋅ ρ(surfac.) ⋅ π + 2w ⋅ ρ(SiO ) ⋅ π 
+                                                    2      
+
+
+100

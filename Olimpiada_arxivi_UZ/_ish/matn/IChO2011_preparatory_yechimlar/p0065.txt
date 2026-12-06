@@ -1,0 +1,57 @@
+                                                            Preparatory Problems, Theoretical
+
+
+Kf (P-MH+)=
+                  (            )
+
+
+
+
+[P-MH+]                                ,       [P]
+
+[MH+]                                          [M]
+
+[H3O+]                             ,           [OH ]
+
+
+
+d) 100 μL of 100 μM protein P, 50 μL of 200 μM of ligand L and 50 μL of 200 μM of ligand M
+      are mixed in a buffer solution of pH 9.50. What percentage of the protein P is bound to (i)
+      only L, (ii) only MH+ and (iii) both L and MH+? Calculate molar concentration for all the
+      species present in this solution.
+
+[ ]                                        , [ ]                        ,
+
+[ ]
+
+Note that these initial concentrations are same as the initial concentrations given in part (a) and
+part (c).
+
+Although it is possible to solve the problem using equilibrium expressions and balanced
+equations, it is easier to use answers already found in part (a) and part c).
+
+In part (a) it is found that 40% of the protein is bound to ligand L.
+
+In part (c) it is found that 80% of the protein is bound to ligand MH +.
+
+Since the binding of L and M to the protein P is independent from each other, statistically
+
+0.40 x 0.80 = 0.32 of the protein P is bound to both L and MH + ligands at the same time.
+
+[P-L-MH+]
+
+[P-L]                  (                   )
+
+[P-MH+]                    (                   )
+
+[P]
+
+[MH+]                              same as in part (c)
+
+[M]                                same as in part (c)
+
+[L]                                same as in part (a)
+
+
+
+                                                       65

@@ -1,0 +1,54 @@
+of the substrate, 𝐶@ , and the rate constants, 𝑘% and 𝑘? , according to:
+
+                                                𝑣% = 𝑘% 𝐶@                                          (3)
+
+                                                𝑣? = 𝑘? 𝐶@                                          (4)
+
+
+At the same time, diamond and graphite on the substrate are removed in the form of gaseous species
+(typically hydrocarbon radicals) due to reaction with hydrogen atoms near the surface. This process is
+called etching. The reaction rates for the etching of diamond and graphite from the substrate, 𝑣%6 and
+𝑣?6 , are expressed in terms of the concentration of hydrogen atoms near the surface of the substrate, 𝐶9 ,
+and the rate constants, 𝑘%6 and 𝑘?6 , according to:
+
+                                               𝑣%6 = 𝑘%6 𝐶9                                         (5)
+
+                                                𝑣?6 = 𝑘?6 𝐶9                                        (6)
+
+
+10. Write an expression for the concentration of hydrogen atoms near the surface of the substrate in
+    terms of 𝐶@ and the appropriate rate constants when the amount of graphite on the substrate
+    remains constant.
+
+11. Write an expression for the net growth rate of diamond on the substrate in terms of 𝑣% and the
+    appropriate rate constants under the condition where the amount of graphite on the substrate
+    remains constant. (Based on this result, the condition that the reaction constants must satisfy can
+    be obtained.)
+
+To determine the activation energy of this process experimentally, the growth rate of diamond on the
+substrate is used. The measured growth rates of the thicknesses of the diamond layer on the diamond
+substrate for different substrate temperatures and gas compositions are shown in Table 2. In the case
+where only hydrogen gas was used, the substrate became thinner due to etching (eq. 5).
+
+    Table 2. Growth rates of diamond prepared by the chemical vapor deposition method
+    Substrate temperature                   900 °C                        1100 °C
+                                                     −1
+    CH4 13% + H2 87%                     30.34 μm h                    63.43 μm h−1
+                                                     −1
+    H2 100%                              −1.58 μm h                    −5.52 μm h−1
+
+Although the elementary steps of the synthesis and etching of diamond are not known, it is reasonable
+to define the activation energy for the total reaction, because the reaction rates for the synthesis and
+etching on the substrate follow the Arrhenius equation.
+
+12. Calculate the activation energy of the synthesis of diamond when the composition of the source
+    gas is CH4 (13%) + H2 (87%). Assume that the effect of etching by hydrogen gas is negligible
+    compared to the synthesis of diamond.
+
+13. Calculate the pre-exponential factor of the Arrhenius equation and the activation energy for the
+    etching of diamond by hydrogen atoms.
+
+
+
+
+                                                    21

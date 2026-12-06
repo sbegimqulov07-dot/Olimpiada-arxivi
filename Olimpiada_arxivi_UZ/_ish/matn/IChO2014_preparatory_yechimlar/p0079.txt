@@ -1,0 +1,75 @@
+                                46th International Chemistry Olympiad                                                       Preparatory Problem
+                                     Hanoi, Vietnam – 2014                                                                  Solutions
+                           25                                                                                  3 .5
+
+                                                                                                               3 .0
+                           20
+
+
+
+
+                                                                                       ln[(A - A )/(A - A )]
+                                                                                                               2 .5
+
+
+
+
+                                                                                                        t2
+      [1/(A - A) - 1/A ]
+
+
+
+
+                   8
+
+                           15                                                                        8                    y = 0 .0 5 6 x
+                                                                                                               2 .0       R 2 = 0 .9 9 9
+
+
+
+
+                                                                                                        t1
+                   8                                                                                           1 .5
+                           10                                                                        8
+
+                                                                                                               1 .0
+                            5
+                                                                                                               0 .5
+
+                            0                                                                                  0 .0
+                                0    10   20       30         40     50   60   70                                     0    10              20             30                 40       50    60
+
+                                                   t /m in u t e s                                                                              (t 2 - t 1 ) /m in u t e s
+
+
+
+                                                  1       1                                                                                      A ∞ − A t1
+     Figure 3. Plot of                                −      vs. t              Figure 4. Plot of ln                                                                          vs. (t2-t1)
+                                                A
+                                                ∞  − A   A ∞                                                                                     A∞ − A t2
+
+
+
+5. Experimental results showed that the reaction obeyed the pseudo-first-order rate
+law (figure 2 and 4), but not the second-order (figure 3). Based on the equation
+     A ∞ − A t1
+ln                                  = kt and the results in figure 4, as well as in figure 2, we can easily
+     A∞ − A t2
+
+calculate kobs = 0.056 min.-1. Hence, the half-life is 17.85 minutes and the reaction
+time is 3.36 times greater than the half-life.
+
+
+6. From the obtained experimental results the reaction is first order with respect to
+both [asp] and [OH-], therefore the rate law may be given as
+                                                              Rate = k [asp]1[OH-]1.
+According to this mechanism, in step 1, the hydroxide nucleophile attacks at the
+electrophilic C of the ester C=O, breaking the σ bond and creating the tetrahedral
+intermediate. In step 2, the intermediate collapses, reforming the C=O and, the
+last step (step 3) is an acid-base reaction which takes place very fast, a very rapid
+equilibrium. Hence, it is not the rate-determining step of the reaction.
+Let denote the tetrahedral intermediate as I and (2-HOC6H4COO-), a product in
+step (2) as P. The rate of formation of product may be given as
+
+
+Chemistry: The flavor of life                                                                                                                                                              170

@@ -1,0 +1,54 @@
+Problem 1 (author D.V. Kandaskalov)
+1.   Linear Y-X-Y bonds are located only in the middle layer (m) on the pentagon faces.
+Totally, there are 9 bonds. These bonds are horizontal respecting side view picture. Also
+there are 2 vertical linear Y-X-Y bonds formed by atoms in the center of pentagons of each
+layer. Thus we have 11 bonds (1 point).
+2.   Elementary cell must contain the integer number of structural Х13Y4 units to respect the
+stoichiometry. This means that the number of atoms in a given unit cell is multiple of 17.
+The molecular formula of А cluster is Х31Y12 (43 atoms). Thus, two clusters contain 86 atoms.
+The total number of atoms in the unit cell could be from 87 to 116 atoms taking into account
+the fact that unit cell could contain up to 30 “glue” atoms. Only one number from this range,
+multiple of 17, is 102. Thus, the number of atoms in one unit cell is 102 (2 points).
+3.   By this means unit cell is (Х13Y4)6 = 2 clusters (Х31Y12)2 + 16 “glue” atoms X. We
+have all necessary data to calculate the molecular mass of the unit cell:
+                        r = Vm = abc
+                                  m
+                                               üï
+                                          MN ý
+                                                  r = NMA abc
+                                                          N
+                                                              Þ M = r NNA abc
+                        n = M = N A Þ m = N A ïþ
+                            m   N
+
+
+                 ρNAabc 4018∙103 ∙ 6.02∙1023 ∙ (8.16 ∙ 12.34 ∙ 14.45)∙10–30
+           M=      N   =                         1                          = 3519.5 g/mol
+     The elementary cell contains 78 Х atoms and 24 Y atoms. Also, we know that the
+mass of “glue” atoms (16 X atoms) is 12.27% of the total mass. Let the atomic mass of
+metals be x and y for metals X and Y. We have:
+                         ì 78 x + 24 y = 3519.5       ì x = 26.99
+                         í                       Þ í
+                         î16 x 3519.5 = 0.1227        î y = 58.93
+So, Х – Al, Y – Co and Х13Y4 – Al13Co4 (1 point for the number of “glue” atoms, 1.5 points
+for molecular mass of elementary cell, 1 point for each Х and Y, 3.5 points in total).
+4.                            (
+                  k1 = A exp - ERT
+                                A (1)
+                                       )
+                                      üï                 - E2
+                                         Þ ln kk12 = - E1RT     Þ E1 - E2 = - RT ln kk12
+                               EA (2) ý
+                              (
+                  k2 = A exp - RT ïþ    )
+The difference of activation energies is
+                       E1 – E2 = –8.314 ∙ 300 ∙ ln(5∙107) = –44216 J/mol
+     Also we know that E1 = 0.55E2, thus Е2 = 98.257 kJ/mol, Е1 = 54.041 kJ/mol (1.5 points
+for ∆Е, 0.75 points for each E1 and Е2, 3 points in total).
+                         54041
+5.   k1 = 105 ∙ exp(– 8.314 ∙ 350) = 8.60∙10–4 mol/L∙s (0.5 points).
+
+
+
+
+                                                -1-

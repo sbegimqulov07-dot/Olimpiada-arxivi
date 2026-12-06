@@ -1,0 +1,54 @@
+Problem 2. Determination of carbonate and hydrogen phosphate in an
+abrasive sample.
+2.1a, 2.2, 2.3 The values of the final volumes V1,f, V2,f, and V3,f, (as reported in the Answer
+Sheet) are graded according to the following scheme:
+         V = |Vreported – Vtrue|,
+Vreported is either V1,f, V2,f, and V3,f, Vtrue is the corresponding master value (will be given with the
+copies of students’ works).
+
+                  Value of V                                               Marks
+                 VVexpected                                               25
+                 VVacceptable                                              0
+            VexpectedVVacceptable                                Vacceptable  V 
+                                                                25                            
+                                                                      V          V          
+                                                                      acceptable     exp ected 
+
+
+
+The values of Vexpected and Vacceptable (in mL) are listed in the table below.
+                         V, mL
+          expected            acceptable
+V1,f            0.10                 0.25
+V2,f            0.15                 0.40
+V3,f            0.15                 0.40
+
+25 marks maximum for each titration
+
+2.1b Calculation of NaOH concentration
+Your work
+            c( HCl )  V ( HCl )  V (aliquot ) 1.214 (mol / L)  10.00(mL)  10.00(mL)
+c(NaOH) =                                      =                                        =
+                V ( flask )  V ( NaOH )                100.0(mL)  V1, f (mL)
+=
+
+                                                                       с(NaOH) = __________ mol/L
+
+
+2.4 Calculation of the mass of CO32-
+Your work
+m(CO32-) (g) =
+                c( NaOH )  (V1, f  V3, f )  V ( flask )
+M(CO32-)1/2                                              =
+                            V (aliquot )
+                      c( NaOH ) (mol / L)  (V1, f  V3, f ) (mL)  100.0 (mL)
+=60.01 (g/mol)1/2                                                             0.001 ( L / mL) =
+                                               10.00 (mL)
+=
+
+                                                                             m(CO32-) = __________ g
+
+
+
+
+                                                                                Official English version

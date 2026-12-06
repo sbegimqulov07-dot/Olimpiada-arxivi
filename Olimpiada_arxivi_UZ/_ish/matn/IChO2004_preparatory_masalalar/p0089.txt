@@ -1,0 +1,56 @@
+Solution problem 22: Non-Benzoid Aromatic Sytems
+
+22.1 & 22.2 Each double bond and each heteroatom (O, N) with lone pairs donates 2 π-
+     electrons as well as a negative charge. Boron or a positive charge does not donate any
+     electrons to the π-system but provide an empty p-Orbital for delocalization.
+
+                     H                    O                               N           O
+                     N         B
+
+
+
+
+                 6             6           8                   6          6           6         4
+                 a             a          na                   a          a          na        na
+                     a = aromatic ; na = non-aromatic according to Hückel’s rule
+
+22.3
+
+
+
+        a)
+
+                                                  6π               4π            8π       2π
+
+
+
+        b)
+                                                6π             6π                8π       4π
+
+
+
+
+       Charge separation is more favourable in compound b), because there is one
+       mesomeric resonance structure in which both rings are formally aromatic according to
+       Hückel’s rule. In all other resonance structures at least one of the rings is formally anti-
+       aromatic (4n π-electrons). Hence, compound b) resembles electronically a
+       cycloheptatrienyl cation fused to a cyclopentadiene anion and therefore possesses a
+       large dipole moment.
+
+22.4
+                                         + H+
+
+                                   N                   N
+                                   H               H       H            pKb = 13.5
+
+       The lone pair of nitrogen in pyrrole is involved in the aromatic π-system. Protonation
+       destroys the aromatic sextet (only 4 π-electrons left, π-system not fully conjugated any
+       more, because the protonated nitrogen is sp3-hybridized). Pyrrole is hence only a very
+       weak base.
+
+                                           + H+
+
+                                   N                       N
+                                                           H             pKb = 8.8
+
+86

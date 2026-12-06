@@ -1,0 +1,55 @@
+     CH3SH (4 mmol) – H2S (12 mmol)            Gas 2        CH3SH (4 mmol) – CO2 (12 mmol)
+     HO‒ (22 mmol) – CH3S‒ (4 mmol)                         HO‒ (22 mmol) – CH3S‒ (4 mmol)
+                                                 F2
+                S2‒ (12 mmol)                                        CO32‒ (12 mmol)
+         pKa = 14.0; 13.0; 10.3; 7.0                            pKa = 14.0; 10.3; 10.3; 6.4
+                                                 Veq
+      so Veq should be 34 – 38 – 50 mL                       so Veq should be 22 – 38 – 50 mL
+                                             validity
+         22 mL is lacking → false             of the             22 mL is present → true
+                                            hypothesis
+
+
+
+Problem 7. Lavoisier’s experiment
+1.    Correct statement: 100 J K−1 mol‒1
+      Since Hg2O is a solid, its Sm° should be smaller than that of gases like O2 (200 J K-1 mol-1).
+      In addition, the standard molar entropy of a compound can be 0 J K−1 mol−1 only in a perfect
+      crystalline state at 0 K, which is not the case here (298 K).
+
+2. HgO formation: Hg(l) + 1/2 O2(g) = HgO(s)
+   Hg2O formation: 2 Hg(l) + 1/2 O2(g) = Hg2O(s)
+
+3. a) HgO (red)
+   Calculation:
+   ΔrH° = ΔfH°(HgO(s)) = ‒90 kJ mol‒1 (because ΔfH°(Hg(l)) = 0 kJ mol‒1)
+   ΔrS° = S°m(HgO(s)) – S°m(Hg(l)) – 1/2 S°m(O2(g)) = ‒105 J K‒1 mol‒1
+   ΔrG° = ΔrH° ‒ 298 × ΔrS° = ‒58.7·10³ J mol‒1
+   K° = exp(‒ΔrG°/RT) = 1.95·1010
+
+      b) HgO (yellow)
+      Calculation:
+      ΔrH° = ΔfH°(HgO(s)) = ‒87 kJ mol‒1
+      ΔrS° = S°m(HgO(s)) – S°m(Hg(l)) – 1/2 S°m(O2(g)) = ‒105 J K‒1 mol‒1
+      ΔrG° = ΔrH° ‒ 298 × ΔrS° = ‒55.7·10³ J mol‒1
+      K° = 5.83·109
+
+      c) Hg2O
+      Calculation:
+      ΔrH° = ΔfH°(Hg2O(s)) = ‒90 kJ mol‒1
+      ΔrS° = S°m(Hg2O(s)) – 2 × S°m(Hg(l)) – 1/2 S°m(O2(g)) = ‒150 J K‒1 mol‒1
+      ΔrG° = ΔrH° ‒ 298 × ΔrS° = ‒45.3·10³ J mol‒1
+      K° = 8.72·107
+
+4. HgO (red):           Hg(NO3)2(s) = HgO(s) + 2 NO2(g) + O2(g)
+   HgO (yellow):        Hg2+(aq) + 2 HO‒(aq) = HgO(s) + H2O(l)
+
+5. n(Hg,i) = 122 / 200.6 = 6.08·10‒1 mol
+   At 25 °C, Vm = 24 L mol‒1 so 0.80 L of air corresponds to 0.0333 mol of gas molecules.
+   O2 constitutes 20% of air, so:
+   n(O2) = 0.0333 × 0.20 = 6.7·10‒3 mol
+   The reaction is quantitative and O2 is the limiting reagent therefore ξmax = 6.7·10‒3 mol.
+   n(Hg) = n(Hg,i) – 2 ξmax = 6.08·10‒1 – (2 × 6.7·10‒3) = 5.95·10‒1 mol
+
+
+51st IChO – Preparatory problems – Solutions                                                     14

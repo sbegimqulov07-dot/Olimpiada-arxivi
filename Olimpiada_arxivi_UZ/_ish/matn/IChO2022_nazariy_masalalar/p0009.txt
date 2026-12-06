@@ -1,0 +1,57 @@
+                                                                                Q1-2
+Theory
+
+
+                                           NLD-1 T-1 Q-2
+                                                                                          English (Official)
+
+
+
+    1.2     Indicate the change in the absorption spectrum of the gold nanoparticles once         1.0 pt
+            they are aggregated. Compared to the absorption wavelength of the dispersed
+            gold nanoparticles, the wavelength of the aggregated nanoparticles
+            (a) becomes longer
+            (b) becomes shorter
+            (c) does not change
+
+
+
+Gold nanoparticles are composed of gold atoms that are closely packed as solid gold (density
+𝜌 = 19.3 g cm−3 ).
+
+    1.3     Calculate how many gold atoms (𝑁 ) are there in a spherical gold nanoparticle         4.0 pt
+            with a diameter of 30.0 nm.
+
+
+
+The synthesis of gold nanoparticles depends on the redox reaction between hydrogen tetrachloroau-
+rate(III) (HAuCl4 · 3H2 O, MW = 394) and reducing substances (such as sodium citrate). 5.2 mg of HAuCl4 ·
+3H2 O was completely converted into uniform spherical gold nanoparticles with a diameter of 30.0 nm
+in a 100.0 mL reaction solution. The absorbance of the resulting red solution was 0.800 measured at
+530 nm by a UV-Vis spectrometer.
+
+    1.4     Calculate the molar extinction coefficient (molar absorptivity) of the resulting      4.0 pt
+            gold nanoparticles solution at 530 nm per mol of gold nanoparticles. The optical
+            path of the cuvette used is 1 cm. If you failed to get the number of gold atoms
+            (𝑁 ) in 1.3 , use 𝑁 = 1.00 × 105 .
+
+
+
+The standard addition method was used for colorimetric detection of the target nucleic acid. The original
+throat swab sample was collected and divided equally into two portions. After addition of the probe
+solutions and water (as indicated below), the absorbance of the two resulting solutions was measured
+at 600 nm separately.
+
+
+
+     No.    Volume of     Volume of solution of    Volume of standard         Volume of   Absorbance
+           throat swab      gold nanoparticles      solution containing        water
+           sample (mL)    modified with nucleic     2.0 μg mL   −1
+                                                                     target     (mL)
+                           acid fragments (mL)       nucleic acid (mL)
+      1        0.10                0.80                     0.00                0.10        0.400
+      2        0.10                0.80                     0.10                0.00        0.900
+
+
+    1.5     Calculate the concentration of the viral nucleic acids in the original throat swab    4.0 pt
+            sample.

@@ -1,0 +1,65 @@
+Errata
+The following list contains the changes that were made in the Preparatory
+Problems after the January printing. The latest online version was updated with
+the first five changes.
+
+Problem 12
+The table contained standard redox potentials of the I2/2 I– system, while the
+solution used the value as if it belonged to the slightly different I3/3 I– system.
+We thank Szilárd Varga of Hungary for pointing this out.
+
+Problem 13
+The numerical result in the solution of question h) was incorrect.
+We thank Yury Halauko of Belarus for pointing this out.
+The chloride concentration was also incorrect in the equations.
+We thank Robert Bai of Canada for pointing this out.
+
+Problem 16
+The correct number of isomers in question d) is 12.
+We thank Amin Ahmadzadeh of Iran for pointing out our mistake. He provided a
+list of the isomers:
+
+                                                                        Me       Me            Me
+                       Me                             Me
+
+                            Me                                                                                      Me
+                                                                N            N             N           N
+       N           N                  N           N                                            H
+                                                                    H
+           H                              H                             H                          H
+               H                              H                 N                          N           N
+                                                                             N
+       N           N                  N           N
+                                                           Me
+
+
+
+                                                                        Me                     Me
+                       Me                             Me
+
+
+                                                                N            N             N           N
+       N           N                  N           N                                            H
+                                          H                         H
+           H                                                            H                          H
+               H                              H                                            N           N
+                                                                N            N
+       N           N                  N           N
+                                                                                      Me
+                                                                                                               Me
+                       Me        Me
+
+
+                       Me                             Me            Me                                 Me
+                                 Me
+
+
+       N           N                              N             N            N                     N           N
+                                      N
+           H                              H                         H                 Me               H
+               H                              H                         H                                  H
+       N           N                  N                         N           N                      N           N
+                                                  N
+ Me
+
+                                                                                                       Me

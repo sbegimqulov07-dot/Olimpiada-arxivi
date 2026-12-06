@@ -1,0 +1,61 @@
+ 28a. Olimpiada Internacional de Química - Problemas preparatorios                           www.haibinh.tk
+
+
+
+
+ 1.- Es bien sabido que el 232                   212
+                           90Th se transforma en 83Bi (tradicionalmente denotado como ThC en la literatura
+
+             radioquímica) como resultado de varias desintegraciones consecutivas. ¿Cuántas partículas α y cuántas β
+             son emitidas a lo largo de esta cadena de decaimiento?
+
+
+             El ThC (con vida media de 60.5 min) puede decaer posteriormente de acuerdo al siguiente esquema:
+               α(33.7%)
+          ThC ______________→ ThC″
+
+        ⏐                 ⏐
+        ⏐                 ⏐
+   β(66.3%) ⏐                  β⏐3.1 min
+        ⏐                 ⏐
+        ⏐                 ⏐
+        ↓     α            ↓
+
+          ThC′ ______________→ Pb
+               3⋅10-7 s
+
+
+ 2.- Escriba el esquema de decaimiento de arriba usando la notación moderna para partículas nucleares (llene el
+             siguiente esquema).
+
+
+
+
+ 3.- A lo largo de la serie completa del torio el núcleo intermediario mas persistente es el primer miembro de la
+             serie, 228
+                    88Ra (mesotorio-1 o MsTh1) con vida media de 5.76 años. Evalúe cuánto Ra-228 esta contenido en
+
+             una muestra de mineral de torita (ThSiO4), si éste contiene 1.000 g de torio.
+
+
+ 4.- Para poder estimar la edad de una veta de zircón en Virginia (USA) se determinó el Th-232 y el plomo. Se
+             encontró que la muestra de mineral contenía 56.5 mg de plomo por cada gramo de torio. Encuentre la
+             antigüedad de este mineral.
+
+
+
+
+             PROBLEMA 45.
+
+             Los peróxidos orgánicos se encuentran entre los iniciadores mas ampliamente usados en procesos de
+ reacción en cadena por radicales libres. Se ha trabajado mucho en el estudio de la cinética de su descomposición
+ térmica. La medición de la rapidez inicial de descomposición del peróxido de benzoilo reflujando a 80°C en
+ benceno dio ciertos valores, los cuales fueron tratados de acuerdo con la ley de velocidad de reacción de primer
+ orden para dar las correspondientes constantes de velocidad k. Sin embargo, se encontró que las constantes de
+ velocidad aparentes resultaron ser dependientes de la concentración inicial del peróxido de benzoilo [P] como
+ sigue:
+
+
+[P], mol/L                     0.0205          0.0830            0.156              0.225         0.283
+
+                                                     Page 31 of 37

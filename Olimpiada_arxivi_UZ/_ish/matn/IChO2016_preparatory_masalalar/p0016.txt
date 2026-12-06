@@ -1,0 +1,48 @@
+b)   Write the equation of the reactions of liquid HF with the following substances: H 2O,
+     SiO2, acetone.
+In water HF behaves as a medium-strength acid and dissociates only partially. The most
+important reactions determining the equilibrium properties of the solution are the following:
+     HF + H2O  H3O+ + F–                 (1)
+     HF + F–  HF2–                       (2)
+The equilibrium constants of the two equilibria are
+     K1 = 1.1·10–3
+     K2 = 2.6·10–1
+
+c)   Calculate the analytical concentration of HF in a solution having a pH = 2.00.
+In early studies of aqueous HF, equilibrium (2) was not considered. However, pH
+measurements, assuming only equilibrium (1) led to contradictions.
+
+d)   Show that, assuming only equilibrium (1), pH measurements can indeed lead to a
+     concentration-dependent equilibrium constant for (1).
+Two chemists wanted to determine the acidity constant of HF (K1) from one and the same
+solution with a known concentration. They measured the pH of the solution and then
+obtained a K1 value by calculation. However, the better chemist knew about equilibrium
+(2), while she knew that the other did not. So, she was surprised when they both obtained
+the same K1 value.
+
+e)   What was the concentration of the HF solution?
+
+f)   Calculate the equilibrium constant of the following equilibrium:
+     2 HF + H2O  H3O+ + HF2–
+The dissociation equilibrium of a solute in a solvent can be significantly shifted by the
+addition of a suitable substance into the solution.
+
+g)   Propose three different inorganic compounds for increasing the dissociation of HF in
+     water.
+Suitable compounds can also shift the autodissociation equilibrium of HF in its liquid state
+by orders of magnitudes. A well-known such substance is SbF5.
+
+h)   Show how SbF5 shifts the autodissociation equilibrium of liquid HF.
+The shift in the autodissociation also implies an important change in the Brønsted acidity
+of the solvent. In fact, the degree of solvation of the proton produced from the
+autodissociation essentially affects the Brønsted acidity of the solvent.
+
+i)   How is the Brønsted acidity of a given solvent determined by the extent of proton
+     solvation?
+The mixture of HF-SbF5 belongs to the family of superacids, owing to their very high
+acidity. These acids are able to protonate very weak bases and thus have enabled the
+preparation of exotic protonated species. These, in turn, have opened new synthetic
+routes.
+
+
+16

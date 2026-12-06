@@ -1,0 +1,44 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+      The 4He partial pressure in Earth's atmosphere is thus more than two orders of
+      magnitude below that in the helium sample. The chemical interaction between
+      4He and C
+                60 is essentially nonexistent, and so cannot provide a driving force
+      towards helium capture by C60: it is difficult to understand how the mean 4He
+      pressure within C60 could exceed the 4He partial pressure in the ambient
+      atmosphere. Thus, the 4He content of the sample does not appear to support a
+      terrestrial-atmosphere origin. [The question leaves unmentioned the possibility
+      that Earth's atmospheric pressure was several hundred times higher at some earlier
+      time: with the same helium content, i.e. mole fraction, a terrestrial origin for the
+      caged helium would then be feasible. However, this is not a likely scenario!]
+d).   The fullerene sample's 3He/4He ratio is 5.50 × 10-4:1, i.e. more than two orders of
+      magnitude higher than the terrestrial atmospheric value. [Therefore, the 3He
+      partial pressure in the fullerene sample exceeds the current terrestrial atmospheric
+      value by a factor of 1.12 × 105!] The helium abundance ratio is definitely not in
+      agreement with a terrestrial atmosphere origin for the caged helium in the
+      fullerene. The implication is that the He@C60 was pre-existing within the
+      meteorite, and survived the impact.
+      [As an aside, it is currently thought that the He@C60 within the meteorite is not
+      only extraterrestrial in origin, but extrasolar as well: there are no environments in
+      the solar system with a high enough helium pressure that don't also have very high
+      pressures of H2 or other gases which inhibit fullerene formation. The best
+      candidates (refer Science 272 (1996) 249) for the source of the He@C60 are a
+      class of helium- and carbon-rich, hydrogen-poor red giant stars, whose outer
+      envelopes are known to contain soot particles and which are all at least hundreds
+      of light years distant ...]
+e).   i).To determine the fullerene's surface area, we need to define a two-dimensional
+      graphitic unit cell:
+                                      4.26 Å
+
+
+
+                                                        2.46 Å
+
+
+
+            The unit cell has sides of length (r(C–C) × [2 + 2sin(30°)]) and (r(C–C) ×
+            2cos(30°)), respectively: thus the area of this unit cell is 1.048 × 10-19 m2.
+            The unit cell contains:     2 complete C atoms (shown in black)
+                                        2 half C atoms (grey)
+
+
+Melbourne, Australia, July 1998                                                         73

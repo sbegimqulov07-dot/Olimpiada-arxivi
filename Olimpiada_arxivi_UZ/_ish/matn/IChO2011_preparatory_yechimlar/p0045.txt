@@ -1,0 +1,54 @@
+                                                                                    Preparatory Problems, Theoretical
+
+c) Assuming ideal gas behavior for I2(g) and I(g), calculate the bond energy of I2 at 298 K.
+
+
+    For an ideal monatomic gas Cp,m = Cv,m + R = R + R = R
+
+    For an ideal diatomic gas Cp,m= Cv,m + R = = R + R = R
+
+    H°298 = Bond energy I-I
+     s the h n e in te                        e tu e is si ni i nt ∆T= - 802 K
+    H°298 = H°1100 + ∆Cp .∆T
+             =155052 +(298 – 1100)  (2  2.5 – 3.5)  R =155052 – 10001
+    H°298 =145.050 kJ = 145 kJ
+
+
+
+d) Calculate the wavelength of radiation that must be used to dissociate I 2(g) at 298 K.
+
+
+ H°298 = E =                                                        λ=
+
+ λ = (6.022                6.63x                             3.00      )/145050
+         λ =8         .8 n        =8              n
+
+
+e) In an experiment, when a sample of I2(g) is irradiated by a laser beam of λ =8                            .8 n , at
+   a rate of 20.0 J·s-1 for 10.0 s, 1.0×10-3 mol of I(g) is produced. Calculate the quantum
+   yield for the dissociation process (i.e., the number of moles of I2 dissociated per mole of
+   photons absorbed by the system).
+
+         Pt
+    N=
+
+              (                                    )
+    E=        =                                           = 2.409         J
+         λ                    
+
+                  
+    N=                    = 8.30
+                  
+
+                          N           8       
+    n (photon) = N =                                      =     8        mol photon = n(I2)
+                                              
+
+    n(I2) = n(I) = 0.5                                      =5         mol
+                                          
+    Quantum yield =                                       = 0.36
+                                      8
+
+
+
+                                                                               45

@@ -1,0 +1,48 @@
+                                  Breaking Alkanes Apart
+
+20.1.      As the three possible fragments are H • , CH3• , and C2 H5•, four new molecules can be
+    produced by recombination in the ethane radiolysis. Ethane can also be reformed.
+
+    Fragments:
+
+
+
+
+    Products:
+
+
+
+
+20.2.        As ethane contains 6 C–H bonds and 1 C–C bond, the probability of forming H • + C2 H5• is
+    6/7 and the probability of forming 2 CH3• is 1/7. For a large number 𝑛 of molecules, the number of
+    radicals and their probability can be calculated:
+
+     Species                          Number                           Probability
+     H•                               6𝑛/7                             (6𝑛/7)/2𝑛 = 3/7
+     CH3•                             2𝑛/7                             (2𝑛/7)/2𝑛 = 1/7
+     C2 H5•                           6𝑛/7                             (6𝑛/7)/2𝑛 = 3/7
+     Total                            14𝑛/7 = 2𝑛                       1
+
+
+20.3.       Using the provided formulae, the product distribution can be calculated by accounting for
+    all recombination possibilities:
+
+     Product     Recombination of       Probability                     Using hint
+     H2          H• + H•                (3/7) ∗ (3/7) = 9/49            (1/4) ∗ (1/4) = 1/16
+     CH4         H • + CH3•             2 ∗ (3/7) ∗ (1/7) = 6/49        2 ∗ (1/4) ∗ (2/4) = 4/16
+     C2 H6       H • + C2 H5•           2 ∗ (3/7) ∗ (3/7) = 18/49       2 ∗ (1/4) ∗ (1/4) = 2/16
+     C2 H6       CH3• + CH3•            (1/7) ∗ (1/7) = 1/49            (2/4) ∗ (2/4) = 4/16
+     C3 H8       CH3• + C2 H5•          2 ∗ (1/7) ∗ (3/7) = 6/49        2 ∗ (2/4) ∗ (1/4) = 4/16
+     C4 H10      C2 H5• + C2 H5•        (3/7) ∗ (3/7) = 9/49            (1/4) ∗ (1/4) = 1/16
+     Total                              1                               1
+
+
+    Thus, the ratio of all formed products is obtained by adding the recombination pathways for
+    individual products and dividing by the lowest probability:
+
+     Product                          Ratio                            Using hint
+     H2                               9                                1
+     CH4                              6                                4
+     C2 H6                            19                               6
+     C3 H8                            6                                4
+     C4 H10                           9                                1

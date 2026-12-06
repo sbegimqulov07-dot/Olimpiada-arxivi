@@ -1,0 +1,46 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 7: Atomic and molecular orbitals
+a) It is known that molecular orbitals of H2+ are represented by the linear   combination of
+   atomic orbitals (LCAO). The molecular orbitals are
+         φ a ∝ 1s A − 1s B
+         φ b ∝ 1s A + 1s B
+where 1sA is a ground-state hydrogen orbital centered on nucleus A, and 1sB is centered on
+nucleus B. The energies for the molecular orbitals are shown in Figure 1 as a function of
+the internuclear distance of H2+. (Note that the potential energy between an electron and a
+proton is set zero, when an electron and proton is fully separated.) Write which energy
+curve is for φ a .
+
+
+               Energy / eV
+
+
+                                    (2)
+
+
+                                                Internuclear distance / nm
+                     0
+                             0.1      0.2
+                     E1
+
+
+                                          (1)
+
+
+
+
+                                      Fig. 1
+
+
+b) Write the internuclear distance of stable H2+.
+
+
+c) The two energy curves in Fig. 1 converge at E1 as the internuclear distance becomes
+   infinity. Write which physical parameter of the hydrogen atom the energy |E1| equals to.
+
+
+
+
+Preparatory Problems                                                                     13

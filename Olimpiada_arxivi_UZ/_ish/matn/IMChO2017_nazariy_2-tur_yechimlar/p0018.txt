@@ -1,0 +1,47 @@
+     th
+51 International Mendeleev Olympiad, 2017                                                                Astana
+2nd theoretical tour                                                                                   Solutions
+2.        The co-polymer containing A1, A2, and A3 units in molar ratio of 68:13:5 is formed in both
+cases. The difference originates from the monomer loading. In the first case, the monomers are
+added sequentially leading to a block co-polymer. In the second case, all the monomers are loaded
+in a single batch resulting in a statistical co-polymer. The polymerization degree is calculated from
+the monomer-initiator ratio (0.93 g, 0.005 mol) taking into account that each initiator molecule
+gives rise to one macromolecule. In the case of Q each macromolecule additionally bears two
+terminal A1 units in the head incorporated at the primary initiation step. Finally (3+2 points for
+complexly correct P and Q structures, 5 points in total; penalty: 0.25 point for each of an incorrect
+terminal group structure, wrong ratio, number or distribution of units (separate penalties for the
+mistakes in P blocks and statistical fragment):
+          P = Me–[A134–(A213–A35)stat–A134]block–pip
+          Q = Me–A12–(A166–A213–A35)stat–OH
+3.        The polymerization mechanism with the intermediate (2 points):
+
+
+                                   N          + TsOMe     N+
+                                                                                   O     N
+                                                                                                 OTs
+                                   O                      O          -
+                                                                 TsO
+                                                                              Reactive intermediate
+
+                                                                                   N
+
+                                                                                   O
+                                                                 N
+                                  O
+              etc                     N                          O                       N
+                             N+                                              N+
+                                                N
+                         O                                               O        TsO-       O
+                                   TsO    -         O
+4.        The molar mass of the drug is 854 g/mol. The molar mass of P is 68×85.05 + 13×127.1 +
+5×161.08 + 99.10 ≈ 8340 g/mol. LC = mdrug/(mdrug + mpolymer)×100% = 0.45 ↔ mdrug/mpolymer
+= 0.818 ↔ npolymer/npolymer = 8 (2 points)
+5.        0.37 nmol/L × 17.7·106 = 6.55 mmol/L = 5.6 g/L. (1 point)
+6.        5.6 g/L: 6.7 mg/L = 836 times. (1 point)
+7.        nP → Pn.; K = [Pn]/[P]n; ΔG = –(1/n)RTlnK = –(1/n)RT(ln[Pn] – nln[P]) = –RT{(1/n)ln[Pn] –
+ln[P]} ≈ RTln[P] = RTlnККМ = 8.314·298·ln(4.4×10–6 mol/L) = –30.6 kJ/mol (2 points)
+
+
+
+
+                                                        - 18 -

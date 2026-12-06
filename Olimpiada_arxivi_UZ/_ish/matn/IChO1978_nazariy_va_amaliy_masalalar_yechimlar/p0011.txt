@@ -1,0 +1,48 @@
+                          THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Torun 1978, Poland
+
+
+SOLUTION
+1.   The complete table contains the following data:
+
+                          Pressure p,                           Pressure p’,
+         T (K)
+                         measured (kPa)                       calculated (kPa)
+         300                   101.325                             101.325
+         500                   169.820                             168.706
+         800                   276.111                             269.930
+        1000                   500.748                             337.412
+
+
+2.   The p values at higher temperatures are greater than those calculated (p’). Hence, the
+     number of molecules (moles) in the system increases. Apparently, there occurs
+     a thermal decomposition of ethane.
+3.   Alkanes are thermally decomposed to produce alkenes and hydrogen:
+     C2H6          C2H4 + H2
+
+4.   Clapeyron’s equation for the substances undergoing thermal decomposition into two
+     other gaseous substances, has the form:
+     p V = n(1 + α) R T
+     where α is degree of decomposition.
+     From one mole of C2H6:
+     α moles of C2H4 and α moles of H2 are obtained, and (1 - α) moles of C2H6 remain
+     unreacted.
+     From n moles of C2H6:
+     nα moles of C2H4 and nα moles of H2 are obtained, and n(1 - α) moles of C2H6 remain
+     unreacted.
+     Hence, the total amounts of substances of compounds in the gaseous mixture will
+     be:
+     Σ n = 2nα + n(1 - α) = n(1 + α)
+     In comparing the theoretical and experimental values of pressure we obtain:
+                                 n
+     p’ V = n R T      ⇒ p' =      RT
+                                 V
+                                      n(1 + α )
+     p V = n(1 + α) R T ⇒ p =                   RT
+                                         V
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,            154
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

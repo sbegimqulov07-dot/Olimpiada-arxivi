@@ -1,0 +1,47 @@
+4. In fact, the phenoxyacetyl group is formed from phenoxyacetic acid synthesized in in-
+dustry from the products of petroleum and coal processing. It does not contain radiocar-
+bon. Only 8 carbon atoms of 16 are natural (formed from living matter), so the 14C content
+is twice that in a natural part, and w = 1.2×10–12, that is the powder is present-day.
+
+
+
+
+Problem 12. IRON DETERMINATION
+
+
+1. An oxidizing agent can convert Fe(II) to Fe(III) only if the corresponding redox potential
+is higher than that of the Fe(III)/Fe(II) couple. Therefore, all the oxidizing agents listed in
+Table with the exception of I2 could be used:
+
+
+                         3Fe2+ + NO3– + 4H+ ® 3Fe3+ + NO + 2H2O
+                            2Fe2+ + H2O2 + 2H+ ® 2Fe3+ + 2H2O
+                                  2Fe2+ + Br2 ® 2Fe3+ + 2Br–
+
+
+                                                     [Fe(OH 2 )5 (OH) 2+ ][H + ]
+2. a) Fe(OH2)63+  Fe(OH2)5(OH)2+ + H+,         Ka =                3+
+                                                                                 = 6.3 × 10 -3
+                                                          [Fe(OH 2 )6 ]
+[Fe(OH2)63+] (further referred to as [Fe3+]) + [Fe(OH2)5(OH)2+] (further referred to as
+[Fe(OH)2+]) = c(Fe) = 0.010 M, [Fe(OH)2+] = [H+] = x.
+
+
+Therefore
+                                   x2
+                   6.3.10–3 =            Þ x = 5.4.10–3 M = [H+] Þ pH = 2.3
+                                0.01 - x
+
+
+Note. In this case a simplified approach to calculate [H+] as      K a c leading to the pH value
+
+of 2.1 is not acceptable since the dissociation constant of [Fe(OH2)63+] is large and x in the
+denominator of the expression above should not be neglected compared to c.
+
+
+b) Ksp = [Fe3+][OH–]3 = 6.3.10–38;
+[Fe3+] + [Fe(OH)2+] = c(Fe) = 0.010;
+
+
+
+                                              115

@@ -1,0 +1,35 @@
+                                                                                Q8-2
+Theory
+
+
+
+                                                                                           English (Official)
+
+When 1 is loaded on crystalline carbon nitride (C3 N4 ) support material, it can reduce CO2 via the following
+mechanism.
+
+
+
+
+    8.4      Draw the structures of 9-15. Use the cartoon structure for ligand 8 shown             29.0 pt
+             above. For 9-15, specify the oxidation state, 𝑂𝑆, coordination number, 𝐶𝑁,
+             and number of valence electrons, 𝑉 𝐸, of Fe, along with the total charge of cor-
+             responding complex structures, 𝑍. Note: Some information is provided on the
+             answer sheet.
+
+
+    8.5      Calculate the number of catalytic molecules per nm2 , 𝑁𝑐𝑎𝑡 , of C3 N4 loaded with     5.0 pt
+             1, when the mass fraction of catalyst, 𝜔𝑐𝑎𝑡 = 3.8%, if the specific surface area of
+             C3 N4 is 17.8 m2 g−1 . M𝑐𝑎𝑡 = 557.21 g mol−1 .
+
+
+The Turnover Frequency of a catalyst (TOF) is the number of product molecules formed per active catalyst
+molecule per hour. Under LED illumination (𝜆 = 390 nm) with power of 50 mW, there was a TOF of 8 h−1
+for 10 mg of C3 N4 , loaded with 1 with 𝜔𝑐𝑎𝑡 = 3.8%
+The formula for calculating the quantum yield is given below:
+
+                                         𝑛𝑢𝑚𝑏𝑒𝑟 𝑜𝑓 𝑟𝑒𝑎𝑐𝑡𝑒𝑑 𝑒𝑙𝑒𝑐𝑡𝑟𝑜𝑛𝑠
+                                    𝜑 = 𝑛𝑢𝑚𝑏𝑒𝑟 𝑜𝑓 𝑖𝑛𝑐𝑖𝑑𝑒𝑛𝑡 𝑝ℎ𝑜𝑡𝑜𝑛𝑠 ⋅ 100%
+
+
+    8.6      Calculate the quantum yield, 𝜑(%), for CO formation.                                  10.0 pt

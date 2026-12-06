@@ -1,0 +1,43 @@
+                                                                                                               18
+                                 nX rVR  f X cX , I  cX ,R  f X  fY 
+
+                                      nY rVR  fY cY , I  cY , R  f X  fY 
+
+                                           nP rVR  cP, R  f X  fY 
+
+
+   Exp. no.          nXrVR, mol/s                  nYrVR, mol/s              nPrVR, mol/s         nX:nY:nP
+      1                  10.02                          20.04                     10.02             1:2:1
+      2                  10.04                          20.07                     10.05             1:2:1
+      3                  15.73                          31.47                     15.72             1:2:1
+      4                  19.68                          39.34                     19.68             1:2:1
+
+
+Hence the balanced reaction equation is
+                                                  X + 2Y = P
+Now consider the rate dependence on concentrations
+   Exp. no.         cX,R, mol/m3                 cY,R, mol/m3                cP,R, mol/m3         rVR, mol/s
+      1                  299                            48.2                       501              10.02
+      2                  732                            30.9                       335              10.04
+      3                  8.87                            351                       524              15.73
+      4                  308                            66.6                       492              19.68
+
+
+The rate law is
+                                               r  kcXx , R cYy, R cPp, R
+
+or, after multiplying by reactor volume,
+                                           rVR  kVR cXx , R cYy, R cPp, R
+
+Take the logarithm of both parts of the equation
+                               ln  rVR   ln  kVR   x ln cX , R  y ln cY , R  p ln cP, R                (7)
+
+The coefficients in this equation are given in the table below:
+   Exp. no.             lncX,R                       lncY,R                      lncP,R            ln(rVR)
+      1                  5.70                         3.88                       6.22               2.30
+      2                  6.60                         3.43                       5.81               2.31
+      3                  2.18                         5.86                       6.26               2.76
+      4                  5.73                         4.20                       6.20               2.98
+
+
+Solving the system of equations (7) we get:

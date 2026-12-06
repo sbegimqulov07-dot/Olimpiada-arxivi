@@ -1,0 +1,78 @@
+                                         TH
+                                THE 24        INTERNATIONAL CHEMISTRY OLYMPIAD, 1992
+
+
+
+                                                 O                           O                 O
+                      O                                               ( -)         (+)   (+)
+               ( -)           (+)   (+)           ( -)
+                              N                                                     N     N
+                                     N
+                                                                                                   ( -)
+                                                 O                                             O
+                      O                                                      O
+
+      (At very low temperatures there is another structure of N2O4 possible: O=N—ONO2 ,
+      nitrosyl nitrate)
+5.3 N2(g) + 2 O2(g) → N2O4(g)                        ∆G = 98.28 kJ
+                                                         o
+
+
+      N2(g) + 2 O2(g) → 2 NO2(g)                     ∆G = 2 × (51.84) = 103.68 kJ
+                                                         o
+
+
+      __________________________________________________
+      N2O4 (g) → 2 NO2 (g)                           ∆G = 5.4 kJ
+                                                         o
+
+
+
+
+      If x denotes the fraction of decomposed N2O4 and PT the partial pressure and X the
+      mole fraction of the corresponding species, we obtain:
+                                                                  −3 kJ mol−1 K −1 )
+      ∆G = – RT ln K;               K = e(– 5.4 kJ/ 8.314×10
+           0
+
+
+                                                              2
+                                                 2x 
+                   (P NO2 ) (P T X NO2 )  1 + x 
+                            2               2
+                                                             4 x2
+      Kp = 0.113 =            =               =            =
+                    P N2O 4     P T X N2O 4       1 − x  1− x 2
+                                                 1+ x 
+                                                        
+      wherefrom x = 0.166
+
+
+5.4 If 2 × 0.166 = 0.332 mol N2O4 decomposes, 0.664 mol NO2 are formed, thus
+                          2
+            0.664 
+                  
+      Kp =  1.332 
+                     = 0.496
+           1 − 0.332
+             1.332
+         K       ∆H  1 1 
+      ln  2  = −     − 
+          K1      R  T2 T1 
+
+          0.496       58.03 Jmol-1  1   1 
+      ln         = −           -1 -1 
+                                         −     
+          0.113      8.314 Jmol K  T2 298 K 
+
+      T2 = 318 K
+
+
+           [N2O4 ]t
+5.5   ln            = − kt
+           [N2O4 ]0
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                             505
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

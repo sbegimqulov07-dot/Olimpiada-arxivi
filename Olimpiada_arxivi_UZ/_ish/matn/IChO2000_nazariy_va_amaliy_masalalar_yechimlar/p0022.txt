@@ -1,0 +1,28 @@
+Name                                  Student Code
+
+
+32nd IChO • Problem 5                                                             10 points
+
+Protein and DNA
+
+
+
+
+DNA is composed of 2’-deoxy-nucleotides carrying the bases adenine (A), guanine (G),
+cytosine (C) and thymine (T). The molar mass of the 2’-deoxy-nucleotide-5’-
+triphosphates is given in table 2:
+
+                  Table 2
+                  dNTP                        Molar mass /g mol–1
+                  dATP                        487
+                  dGTP                        503
+                  dCTP                        464
+                  dTTP                        478
+
+2-9   Calculate the molar mass of a double stranded DNA fragment consisting of 1000 base pairs
+      with a uniform distribution of the four bases.
+
+
+
+
+Final version 17/09/09-13:21                                                         22 of 56

@@ -1,0 +1,57 @@
+                                  ST
+                         THE 21        INTERNATIONAL CHEMISTRY OLYMPIAD, 1989
+
+
+
+
+THE TWENTY-FIRST
+INTERNATIONAL CHEMISTRY OLYMPIAD
+2–10 JULY 1989, HALLE, GERMAN DEMOCRATIC REPUBLIC
+_________________________________________________________________________
+
+
+
+                          THEORETICAL PROBLEMS
+
+
+PROBLEM 1
+      To determine the solubility product of copper(II) iodate, Cu(IO3)2, by iodometric
+titration in an acidic solution (25 °C) 30.00 cm 3 of a 0.100 molar sodium thiosulphate
+solution are needed to titrate 20.00 cm3 of a saturated aqueous solution Cu(IO3)2.
+1.1 Write the sequence of balanced equations for the above described reactions.
+1.2 Calculate the initial concentration of Cu2+ and the solubility product of copper(II)
+      iodate. Activity coefficients can be neglected.
+________________
+
+
+
+SOLUTION
+1.1 2 Cu2+ + 4 IO3- + 24 I- + 24 H+ → 2 CuI + 13 I2 + 12 H2O                    (1)
+
+      I2 + 2 S2O32- → 2 I + S4O2-
+                           -
+                               6                                                (2)
+
+
+1.2 From (2):
+      n( S2O32- ) = c V = 0,100 mol dm-3 × 0,03000 dm3 = 3.00×10-3 mol
+
+      From (2) and (1):
+      n(I2) = 1.50×10-3 mol
+               1.50 ×10-3 mol
+           2+
+      n(Cu ) =                × 2 = 2.31×10-4 mol
+                     13
+               2.31×10-4 mol
+           2+
+      c(Cu ) =            3
+                             = 1.15 ×10-2 mol
+               0.02000 dm
+
+      [Cu2+] = 1.15 ×10-2
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2         411
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

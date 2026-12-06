@@ -1,0 +1,23 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+     n(dol) = V6 × c(EDTA) × (V0 / V3) × (V4 / V5) − V8 × c(EDTA) × (V0 / V3) × (V4 / V7)
+     m(dol) = n(dol) × M(dol); M(dol) = 184.41 g mol−1
+     w(dol) = m(dol) / m0
+     Content of calcite in % (w/w), from step 6
+     Calcium is present in all three compounds. All the compounds contain one calcium atom
+     per molecule.
+     The total amount of calcium is determined in step 6:
+     n(Ca) = n(dol) + n(ank) + n(cal) = V8 × c(EDTA) × (V0 / V3) × (V4 / V7)
+     n(cal) = V8 × c(EDTA) × (V0 / V3) × (V4 / V7) − n(dol) − n(ank)
+     m(cal) = n(cal) × M(cal); M(cal) = 100.09 g mol−1
+     w(cal) = m(cal) / m0
+     Content of inert impurities in % (w/w)
+     w(total) = w(ank) + w(dol) + w(cal)
+     w(admix) = 1 − w(total)
+
+
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                     www.50icho.eu          5

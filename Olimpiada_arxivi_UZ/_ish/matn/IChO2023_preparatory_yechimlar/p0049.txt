@@ -1,0 +1,58 @@
+17.4
+Gravimetric specific capacity (in mAh g-1) of Mo6S8
+Considering that 1 mol of Mo6S8 can accept 4 mol of electrons, the electric charge, which can
+be accepted by 1 mol of Mo6S8 equals 4 × 𝐹 = 4 𝑚𝑜𝑙 × 96485 𝐶 𝑚𝑜𝑙 −1 = 385940 𝐶
+                                                     1 𝐴ℎ×385940 𝐶
+1 𝐴ℎ = 3600 𝐶, thus the electric charge in Ah equals               = 107.2 𝐴ℎ
+                                                         3600 𝐶
+                                 −1
+Since M(Mo6S8) = 832.12 𝑔 𝑚𝑜𝑙 , gravimetric specific capacity (in mAh g-1) of Mo6S8 can be
+                          107.2 𝐴ℎ 𝑚𝑜𝑙−1
+calculated as follows: 832.12 𝑔 𝑚𝑜𝑙−1 = 0.129 𝐴ℎ 𝑔−1 = 129 𝑚𝐴ℎ 𝑔−1
+Gravimetric specific capacity (in mAh g-1) of Mg
+Considering that 1 mol of Mg can release 2 mol of electrons, the electric charge, which can be
+released by 1 mol of Mg equals 2 × 𝐹 = 2 𝑚𝑜𝑙 × 96485 𝐶 𝑚𝑜𝑙 −1 = 192970 𝐶
+                                                       1 𝐴ℎ×385940 𝐶
+1 𝐴ℎ = 3600 𝐶, thus, the electric charge in Ah equals                = 53.6 𝐴ℎ
+                                                           3600 𝐶
+Since M(Mg) = 24.3 𝑔 𝑚𝑜𝑙 −1 , gravimetric specific capacity (in mAh g-1) of Mg can be calculated
+            53.6 𝐴ℎ 𝑚𝑜𝑙 −1
+as follows: 24.3 𝑔 𝑚𝑜𝑙−1 = 2.206 𝐴ℎ 𝑔−1 = 2206 𝑚𝐴ℎ 𝑔−1
+
+17.5
+Solution 1:
+Mg-ion battery has a total capacity of 500 mAh. This means that during discharge of this
+battery, 500 mAh of charge of electrons moves from Magnesium anode to Mo 6S8 cathode.
+Considering that 1 𝐴ℎ = 3600 𝐶, one can calculate moles of electrons, which moves from
+anode to cathode:
+                 3600 𝐶 × 0.5 𝐴ℎ         3600 𝐶 × 0.5 𝐴ℎ
+                                   =                           = 0.0187 𝑚𝑜𝑙
+                     1 𝐴ℎ × 𝐹        1 𝐴ℎ × 96485 𝐶 𝑚𝑜𝑙 −1
+Taking into account that 1 mol of Mg releases 2 moles of electrons and 1 mol of Mo6S8 accepts
+4 moles of electrons, masses of Mg and Mo6S8 can be calculated as follows:
+         0.0187 𝑚𝑜𝑙                       0.0187 𝑚𝑜𝑙
+m(Mg) =             × M(Mg) 𝑔 𝑚𝑜𝑙 −1 =               × 24.3 𝑔 𝑚𝑜𝑙 −1 = 0.227 𝑔
+              2                                2
+            0.0187 𝑚𝑜𝑙                            0.0187 𝑚𝑜𝑙
+m(Mo6S8) =            × M(Mo6S8) 𝑔 𝑚𝑜𝑙 −1 =               × 832.12 𝑔 𝑚𝑜𝑙 −1 = 3.9 𝑔
+                 4                                    4
+Since the battery was assembled with 10 wt% of excess of Mg, thus, the mass of Mg used in
+the battery is 0.227+0.227*0.1=0.25 g
+Total mass of the Mo6S8 and Mg is 3.9 g + 0.25 g = 4.15 g
+Total mass of the battery = 4.15/0.5 = 8.3 g
+
+Solution 2 (using previously calculated specific capacities of Mg and Mo6S8):
+                 𝐶𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑏𝑎𝑡𝑡𝑒𝑟𝑦 𝑚𝐴ℎ           500 𝑚𝐴ℎ
+m(Mo6S8) = 𝑠𝑝𝑒𝑐𝑖𝑓𝑖𝑐 𝑐𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑀𝑜6𝑆8 𝑚𝐴ℎ 𝑔−1 = 129 𝑚𝐴ℎ 𝑔−1 = 3.9 𝑔
+To   charge-balance      the cathode half-reaction,            one   should   take   m(Mg)    =
+𝐶𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑏𝑎𝑡𝑡𝑒𝑟𝑦 𝑚𝐴ℎ     500 𝑚𝐴ℎ
+                        = 2206 𝑚𝐴ℎ 𝑔−1 = 0.227 𝑔
+𝑠𝑝𝑒𝑐𝑖𝑓𝑖𝑐 𝑐𝑎𝑝𝑎𝑐𝑖𝑡𝑦 𝑜𝑓 𝑀𝑔
+Since the battery was assembled with 10 wt% of excess of Mg, thus, the mass of Mg used in
+the battery is 0.227+0.227*0.1=0.25 g
+Total mass of the Mo6S8 and Mg is 3.9 g + 0.25 g = 4.15 g
+Total mass of the battery = 4.15/0.5 = 8.3 g
+
+17.6
+The analyzed Mg-ion battery has a total capacity of 500 mAh. This means that during discharge
+of this battery, 500 mAh of charge of electrons moves from Mg3Bi2 anode to Mo6S8 cathode.

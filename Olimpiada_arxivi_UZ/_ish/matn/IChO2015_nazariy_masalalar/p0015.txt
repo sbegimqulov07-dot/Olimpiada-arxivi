@@ -1,0 +1,51 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.           ABC-1
+
+is positive, ∆G°(5) = 66 kJ⋅mol–1 at Т = 600 К.
+
+                                                                         r5
+2.1. What is the ratio of the rates of forward and reverse reactions,       , at this temperature, standard
+                                                                        r−5
+pressures of H2 and HBr and equal pressures of H and Br?
+
+
+Calculations
+
+
+
+
+         r5
+            =
+        r−5
+
+
+If you could not answer this question, for further calculations use the reference value r5/r–5 =
+3.14⋅10–7.
+
+
+Reaction (5) proceeds in the forward direction due to the reaction (6) which simultaneously occurs
+in the system:
+
+                  k5
+                 
+        Br + H 2 ←   → HBr + H
+                                                            (5)
+                  k −5
+                 k6
+        H + Br2 → HBr + Br                                 (6)
+
+
+k5, k–5, k6 are rate constants of forward and reverse reaction (5) and forward reaction (6),
+respectively.
+
+
+This is the kinetic coupling of two reactions.
+
+
+Let pressures of neutral molecules keep standard values p(H2) = p(Br2) = p(HBr) = 1 bar, and
+pressures of radicals p(H), p(Br) reach steady-state values. Rate constant k6 is 10 times larger than
+k–5.
+
+
+
+
+                                                   15

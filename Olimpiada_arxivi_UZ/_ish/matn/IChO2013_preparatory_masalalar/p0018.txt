@@ -1,0 +1,51 @@
+IChO-2013                                                                        Preparatory Problems
+
+
+       b) Russian scientist professor Nikolay I. Kobozev has shown that the dependence of NВ
+on NCat can be much more complicated. The corresponding curve in Fig. 2b has maximum!
+According to the Kobozev’s theory (a simplified version) a structure consisted of n deposited
+atoms rather than a single atom form a catalytic site. Maximum rate of catalytic reaction was
+observed when
+
+                         (number of deposited atoms per surface unit)
+                                                                      =n
+                          (number of catalyticsites per surface unit)
+
+From the data shown in Fig. 2b calculate n, the number of atoms forming a catalytic site. TOF
+for the point of maximum rate in Fig. 2b is given in SI units.
+
+
+                         NB ,mole/s/сm2 • 1011
+                                                    TOF = 35
+                    18
+
+
+
+
+                                                                         N.I. Kobozev
+
+
+
+
+                                             7                 NCat ,molecules/сm2 • 10-12
+
+
+                                   Figure 2b. The dependence of Nb on NCat
+
+
+4.     Atoms of Au deposited on the Mo-TiOX support exhibit exceptional catalytic activity for
+the CO oxidation
+
+                                      СО + 0.5О2 →
+                                                  Au
+                                                     CO2
+(M. S. Chen and D. W. Goodman, Science, v.306, p.254, 2004).
+       The maximum rate of reaction r1 {mol/cm2/s} was observed for the bilayer atomic
+structure presented in Fig. 3a. Red and yellow spheres are atoms of Au. For the monolayer
+structure (Fig. 3b), the reaction was four times slower, r2 = ¼ r1. Calculate the ratio of TOF for
+the atoms of Au in the upper layer in Fig. 3а (all red spherical particles), to TOF for the
+monolayer in Fig. 3b (all yellow spherical particles). In the former case, every single Au atom is
+a catalytic site. The rate of the catalytic reaction on each yellow site in Fig.3a and Fig.3b is the
+same if the site is accessible to reactants and is equal to zero if the access is blocked.
+
+                                                    18

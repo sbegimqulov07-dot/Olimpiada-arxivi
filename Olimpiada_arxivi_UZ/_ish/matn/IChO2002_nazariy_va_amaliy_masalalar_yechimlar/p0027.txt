@@ -1,0 +1,46 @@
+Name:                                                         Student Code:
+
+IV-1-4 Calculate the enthalpy of sublimation of CsCeBr4 (in integers). Use the Born–Landé formula
+       for all steps in the process and report the separate energies also (be aware of the signs!). The
+       Madelung constant for NaCl is 1.75. The Cs–Ce distance in the lattice is 0.617 nm. The
+              –
+       CeBr4 anion is a tetrahedron in which the ratio between the edge and the distance between a
+       corner of the tetrahedron and the centre of gravity (body-radius) amounts to (2√6)/3 = 1.633.
+       The Born exponent of CsBr is 11. The radius of Cs+ is 0.181 nm.
+
+        Answer Step 1: H1 =
+
+        Calculation:
+
+
+
+
+        Answer Step 2: H2 =
+
+        Calculation:
+
+
+
+
+        Answer Step 3: H3 =
+
+        Calculation:
+
+
+
+
+        Answer Step 4: H4 =
+
+        Calculation:
+
+
+
+
+        Answer total sum: Htotal =
+
+        Calculation:
+
+
+
+
+Official Version                                                                                   25

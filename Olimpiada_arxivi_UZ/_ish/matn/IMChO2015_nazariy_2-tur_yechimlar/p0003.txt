@@ -1,0 +1,42 @@
+     Therefore the concentration of sulfide ion in the sample is 0.051 mol ∙ 32 g/mol ∙
+1000 mL/L / 20 mL = 81.6 mg/L (1 point, 6 points in total).
+5.   The titration in acidified medium generates iodine:
+                                 IO3– + 5I– + 6H+ = 3I2 + 3H2O,
+which in turn reacts immediately with sulfite ions:
+                                                       –     +
+                              SO2–               2–
+                                3 + I2 + H2O = SO4 + 2I + 2H
+                                                                   –
+Therefore the summary reaction is (1 point): 3SO2–    –      2–
+                                                3 + IO3 = 3SO4 + I
+
+     The amount of iodate is 2.05 mL ∙ 0.1250 М = 0.2563 mmol; therefore the amount of
+sulfite ions in the sample was 0.2563 mmol ∙ 3 = 0.7689 mmol, and its concentration is
+0.7689 mmol ∙ 80 g/mol / 20 mL = 3.08 g/L (1.5 points, 2.5 points in total).
+6.   Sulfite ions react with formaldehyde as per the following equation:
+                                                     –
+                  СН2О + SO2–                 –
+                           3 + H2O → HO–CH2–SO3 + OH                 (1 point).
+     This allows iodometric determination of thiosulfate in the presence of sulfite ions. The
+amount of thiosulfate in 20 mL of sample therefore is equal to 0.0104 М ∙ 2.54 mL ∙ 2 =
+= 0.0528 mmol equiv. The amount of iodate consumed in the previous titration was
+0.2563 mmol ∙ 6 = 1.5378 mmol equiv. Therefore, the true amount of sulfite is equal to
+1.5378 – 0.0528 = 1.4850 mmol equiv, or 0.7425 mmol / 20 mL = 0.0371 М. This is equivalent
+to 2.97 g/L (1.5 points, 2.5 points in total).
+
+
+Problem 3 (author M.K. Beklemishev)
+1.   2AuCl4– + 3H2O2 ® 2Au¯ + 8Cl– + 3O2 + 6H+ (2 points)
+2.   A decrease in light scattering may imply a decrease in the average size of the particles,
+for instance, their partial dissolution as a result of comproportionation (2 points):
+                                 2Au + AuCl–4 + 2Cl– ® 3AuCl2–
+3.   A portion of gold corresponding to 10% of the concentration of EG will be reduced, i.e.,
+1∙10–8 М. Thus, the concentration of AuNPs will be 3.5∙10–8 М (in gold), having increased by a
+factor of 3.5∙10–8 / 2.5∙10–8 = 1.4. The intensity of Rayleigh scattering is proportional to
+square volume, therefore, it will increase 1.42 = 1.96 times (2 points).
+4.   An increase in Rayleigh scattering by a factor of 1.05 corresponds to an increase in the
+volume of AuNPs by a factor of 1.05 = 1.025, i.e. the amount of the additionally reduced
+gold will be 0.025 ∙ 0.74 ∙ 2.5∙10–8 М = 4.6∙10–10 М Au(III), or (after division by 0.1)
+4.6∙10–9 М EG (2 points).
+
+                                                 -3-

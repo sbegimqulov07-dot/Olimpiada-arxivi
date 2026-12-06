@@ -1,0 +1,34 @@
+Problem 1 (author M.K. Beklemishev)
+1.   Reaction of titration: 3C6H8O6 + KIO3 = KI + 3C6H6O6 + 3H2O (1 point). Starch coloring
+appears with an excess of iodate as a result of liberation of iodine: KIO3 + 5KI + 6HCl =
+= 3I2 + 6KCl + 3H2O (0.5 points). If 9.5 mL of iodate has been spent, the amount of
+ascorbic acid in the sample equals 9.5 ∙ 0.100 ∙ 3 = 2.85 mmol (1 point, 2.5 points in total).
+2.   Transformations of dehydroascorbic acid (DHA) (1 point each, 2 points in total):
+       C6H6O6 (DHA) + H2O = C5H8O5 (xylosone) + CO2 (slowly), and then rapidly:
+         C5H8O5 (xylosone) + C6H8O6 (AA) = C5H10O5 (xylose) + C6H6O6 (DHA).
+The scheme explains the autocatalytic decomposition of ascorbic acid.
+3.   As the titration had been already started, a certain amount of DHA was formed in
+solution. When the solution was being stored, DHA was gradually transforming into xylosone
+that rapidly reacted with xylose (that in turn partially passed into furfural but the degree of
+this transition it is not important for the solution of the problem, as the authors helpfully
+provided us with the total concentration of the two products). We may note that the reaction of
+xylose formation requires an equivalent amount of the initial AA; for this reason, the amount
+of AA decomposed equals the amount of xylose and furfural formed, i.e. 0.55 mmol. (The
+initial amount of DHA is insignificant, as it regenerates itself. After the whole amount of
+AA had been spent, the transformation of DHA stopped at the stage of xylosone.) Thus, the
+analyst undertitrated 0.55 mmol of AA, i.e. titrated 1 – 0.55 = 0.45 mmol AA (1 point),
+which needed 0.45 mmol / (0.100 М ∙ 3) = 1.5 mL of 0.100 М iodate solution (1 point).
+4.   Beside xylose and furfural (0.55 mmol) in solution, there was 0.45 mmol of DHA that
+was constantly regenerating while xylose was being formed. When all the AA was used up,
+the DHA had to slowly pass into xylosone, the final product-to-be in the absence of AA.
+Thus, under the conditions of equilibrium in solution, there were 0.55 mmol of (xylose +
+furfural) and 0.45 mmol of xylosone (1 point).
+5.   For example, the oxidation with atmospheric oxygen (to yield DHA or other products)
+(0.5 points).
+6.   As 3 mmol of AA reacts with 7 mmol of iodate, and iodate accepts 6 electrons in the
+reduction to iodide, then an AA molecule loses 14 electrons (0.5 points):
+           3 | C6H8O6 – 14e– → ...
+           7 | IO3– + 6H+ + 6e– → I– + 3H2O
+The formal oxidation state of carbon in C6H8O6 equals (6 ∙ 2 – 8) / 6 = +2/3. If a molecule
+loses 14 electrons, i.e. 14/6 = 7/3 electrons per carbon atom, then the average oxidation state
+                                              -1-

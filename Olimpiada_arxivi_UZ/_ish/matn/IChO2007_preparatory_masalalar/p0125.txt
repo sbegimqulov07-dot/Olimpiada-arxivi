@@ -1,0 +1,54 @@
+                                                     æ Z peach r 3 (max) ö
+                                    4pR Z watermelon ç1 +
+                                             3
+                                                                              ÷
+                                                     ç      Z watermelon R 3 ÷ø
+                                 j=                  è
+                                                     3 × VP
+
+
+        Type of packing                    s.c.                   b.c.c.           f.c.c.
+
+                                                                         4 3       Cube,
+                 P                   Cube, a = 2R          Cube, a =         R
+                                                                          3       a= 2 2R
+
+                                                                64 3 3
+                VP                        8R3                       R             16 2 R3
+                                                                  9
+         Zpeach/Zwatermelon                 1                       3                1
+
+            Z peach r 3 (max)
+       1+                               1.3924                   1.0111            1.0711
+             Z watermelon R 3
+                 φ                       0.721                   0.6878            0.7931
+
+
+4. a) In the case of b.c.c. ventilation of voids can be achieved by filling ¼ of voids: the net-
+work composed of octahedra linked by common apexes with ¼ watermelons which have
+no neighboring peaches. Similar calculation for f.c.c. gives ¼ (the same algorithm for void
+filling, for details see Appendix ).
+
+
+b) For f.c.c. Zapple = 8 accounting for 4 watermelons (forming f.c.c. unit cell),
+                                             Zapple / Zwatermelon = 2.
+
+
+5. a) The rigorous condition for a diffraction maximum is: the product of inverse coordi-
+                                    h k l
+nates of diffracted planes (              ) and coordinates of each microsphere in a cubic unit cell
+                                    a a a
+with side a has to be integer. In the case of f.c.c. there are three independent translations
+    a a       a a          a a
+(       0 ), ( 0 ) and ( 0     ), then the condition of diffraction maximum is: h + k = 2n,
+    2 2       2 2          2 2
+k + l = 2m, h + l = 2q, where m, n, q – integers. Hence, the reflection with h k l =(1 1 1) sat-
+isfies the condition above.
+
+
+                                  2 2r                 2
+b) a = 2 2r , d min =                             =2     × 450 » 734.85 nm.
+                                h2 + k 2 + l 2         3
+
+
+                                                       125

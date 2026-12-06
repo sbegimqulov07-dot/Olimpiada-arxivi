@@ -1,0 +1,55 @@
+                                         33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+                      ∆H2                − 9505
+      ∆S 2 =                       =                    =     − 34.79 J K −1
+                       T                 273.15
+
+                       28.5 g                             261.15
+      ∆S3 =                     −1
+                                   37.15 J K −1 mol −1 ln
+                   18.015 g mol                           273.15
+
+
+                = − 2.64 J K−1
+
+       ∆S system =            ∆S1 + ∆S 2 + ∆S 3               = − 32.02 J K −1
+
+                          qsur            8765
+       ∆S sur     =               =                 =       33.56 J K −1
+                          Tsur           261.15
+
+       ∆Suniv         =       ∆Ssystem    + ∆Ssur       = 1.54 J K −1
+
+
+      The entropy of the universe increases in the irreversible process, as expected
+      by the Second Law of Thermodynamics.
+
+2.    van der Waals gases
+
+a.    For a van der Waals gas
+
+                 PV       bP    na   n2 a b
+      ý =            = 1+    −     + 2
+                nR T      RT   VRT  V RT
+
+      The ratio of the magnitudes of the second and third terms on the right side is :
+
+       b                         b
+         PV               ≈        RT,       taking PV = nRT up to zeroth order.
+      na                         a
+      The ratio of the magnitudes of the fourth and third terms on the right side is :
+           nb             bP
+                  ≈
+           V              RT
+      i.         From the ratios above, it follows that at sufficiently high temperature for
+                 any given pressure, the second term dominates the third and fourth
+                 terms. Therefore,
+                                   bP
+                 ý ≅ 1+                   > 1
+                                   RT
+
+                 For small P, Z nearly equals unity.
+
+
+ Mumbai, India, July 2001                                                                       55
+                                                                                                 55

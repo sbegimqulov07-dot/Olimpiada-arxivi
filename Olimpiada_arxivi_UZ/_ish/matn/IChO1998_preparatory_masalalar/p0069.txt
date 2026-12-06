@@ -1,0 +1,47 @@
+                            30th International Chemistry Olympiad Preparatory Problems
+
+            A = 2 ∆H°f(Li(g)) = 318.8 kJ mol-1
+            B = IE(Li(g)) = 520.3 kJ mol-1
+            C = –D°(Li2+(g)) = -129.8 kJ mol-1
+            D = –IE(Li2 (g)) = -493.3 kJ mol-1
+                                                    C         Li2+ (g)
+                      Li + (g) + Li (g)
+
+
+                                                                   D
+                          B
+
+                                                        F
+                       Li (g) + Li (g)                         Li 2 (g)
+
+
+                          A
+                                                    E
+
+                           2Li (s)
+
+and the unknowns are
+          E = A + B + C + D = ∆H°f(Li2 (g))
+      and F = A – E = D°(Li2(g)).
+      Thus, we obtain ∆H°f(Li2 (g)) = 216.0 kJ mol-1 and D°(Li2(g)) = 102.8 kJ mol-1.
+
+b).   The number of moles of Li in the sample is (122.045 g / 6.9410 g mol-1)
+      = 17.583 moles.
+      We can calculate the expected pressure if only Li(g) is present, from PV = nRT:
+
+      P = nRT / V
+      i.e. P = 17.583 mol × 8.31441 J K-1 mol-1 × 610.25 K / (5.9474 × 105 m3),
+      yielding Pexpected = 0.15000 Pa (i.e. 1.1251 × 10-3 Torr).
+
+      Now, from the equilibrium reaction
+      Li(g) + Li(g)                       Li2(g),
+      we can see that 2 moles of Li(g) produce 1 mole of Li2(g), and so the dilithium
+      partial pressure must equal the difference between the 'expected' pressure for
+      atomic lithium vapour and the observed total pressure:
+      P(Li2(g)) = 1.1251 × 10-3 Torr – 9.462 × 10-4 Torr = 1.789 × 10-4 Torr.
+      Similarly, P(Li(g)) = Ptotal – P(Li2(g)) = 9.462 × 10-4 – 1.789 × 10-4 Torr
+      i.e. P(Li(g)) = 7.673 × 10-4 Torr.
+
+
+
+Melbourne, Australia, July 1998                                                         55

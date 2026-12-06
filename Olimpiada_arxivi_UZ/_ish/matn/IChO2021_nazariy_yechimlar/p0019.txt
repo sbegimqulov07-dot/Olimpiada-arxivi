@@ -1,0 +1,66 @@
+                                                                                     Q2-5
+IChO
+
+
+
+                                                                                        English (Official)
+
+
+
+ Let the sum of the concentrations of H2 , HD, and D2 be 𝐶.
+
+ Solution 1:
+ 𝑇 → +∞ (𝐾 = 1/4) ∶
+ [H2 ]0 = (1 − 1.5576 × 10−4 )2 𝐶 = 9.9969 × 10−1 𝐶
+ [D2 ]0 = (1.5576 × 10−4 )2 𝐶 = 2.4261 × 10−8 𝐶
+
+ 𝐾 = 0.300 ∶
+ Let the amount of change in the molar ratio be 𝑥.
+ [H2 ][D2 ]   ( [H𝐶2 ]0 + 𝑥) ( [D𝐶2 ]0 + 𝑥)
+        2
+            =                         2
+                                            =𝐾
+  [HD]                ( [HD] 0
+                               − 2𝑥)
+                          𝐶
+ Solve the equation for 𝑥 when 𝐾 = 0.300:
+                      [H ]       [D ]        [HD]0        [H ] [D ]     [HD]20
+ (1 − 4𝐾)𝑥2 + ( 2 0 + 2 0 + 4𝐾                      )𝑥 + ( 2 02 2 0 − 𝐾        ) = 0,
+                        𝐶          𝐶            𝐶            𝐶           𝐶2
+ 𝑥 = 4.8504 × 10−9 .
+ From this value, we obtain [H2 ] = 9.9969 × 10−1 𝐶 and [D2 ] = 2.9112 × 10−8 𝐶.
+          𝑅D2             2.9112×10−8
+                                     −1
+ ΔD2 = ∗ − 1 = 9.9969×10  2.4261×10  −8 − 1 = 0.200
+          𝑅D2             9.9969×10−1
+ Solution 2:
+ By using an appropriate approximation, we can obtain the answer without calculating the concen-
+ tration of each species.
+ Let the increase of [D2 ] be 𝛿.
+       [H ][D ]   ([H2 ]0 + 𝛿)([D2 ]0 + 𝛿)   [H2 ]0 ([D2 ]0 + 𝛿)   [H2 ]0 [D2 ]
+ 𝐾 = 2 22 =                          2
+                                           ≃              2
+                                                                 =         2
+        [HD]          ([HD]  0
+                               − 2𝛿)                [HD]             [HD]
+                                                                0        0
+                                                 [H2 ]0 [D2 ]
+                      [D2 ]
+         𝑅D2          [H2 ]          [D2 ]             2
+                                                   [HD]0         0.300
+ ΔD2 =         −1=            −1≃          − 1 = [H ] [D ] − 1 ≃       − 1 = 0.200
+         𝑅D∗ 2       [D2 ]0         [D2 ]0         2 0
+                                                        2
+                                                         2 0     0.250
+                     [H2 ]0                        [HD]0
+ 10 points in total:
+ 1 point for the correct [H2 ]0 ,
+ 1 point for the correct [D2 ]0 ,
+ 2 points for the correct formulation for either [H2 ] or [D2 ],
+ 2 points for the correct [H2 ],
+ 2 points for the correct [D2 ],
+ and 2 points for the correct ΔD2 .
+ Full marks when the correct ΔD2 is shown using an appropriate approximation (without calculating
+ each concentration).
+ Partial points: 5 points for showing that [H2 ]0 ≃ [H2 ].
+ No deficiency point when the sum of the concentration, 𝐶, is assumed to be 1.

@@ -1,0 +1,35 @@
+50th International Mendeleev Olympiad, 2016                                                    Moscow
+1st theoretical tour                                                                          Problems
+Problem 7
+         The bombardier beetles are known for the unique
+defense mechanism. In case of danger they excrete a hot
+stream of the repellent solution frightening away the
+aggressor (see the figure). The stream is formed via the
+chemical reaction involving a pair of compounds fed into
+the reaction chamber from the reservoirs in the beetle body.
+One of the reactants is a representative of the hydroquinones
+class (BH2).
+1.       Mass fraction of oxygen in BH2 is of 25.78%. Determine the compound structure.
+         Hydrogen peroxide is the second component of the reaction mixture. The following set of the
+reaction occurs in the reaction chamber in the presence of catalase and peroxidase enzymes:
+     BH2(l) → B(l) + H2(g) (1); H2O2(l) → H2O(l) + ½O2(g) (2); H2(g) + ½O2(g) → H2O(l) (3).
+2.       Write down the resultant thermochemical equation of the reaction between BH2 and H2O2.
+         Standard enthalpies of formation of H2O(l) and H2O2(l) are of, –285.83 kJ/mol and
+–187.78 kJ/mol, respectively.
+3.       Determine standard enthalpy of reactions (2) and (3).
+         Standard potential of the (BH2/B) electrode relative to the standard hydrogen electrode is of
+0.7175 V at 0°C and of 0.6805 V at 50°C.
+4.       Determine standard enthalpy of reaction (1) and of the resultant reaction that you have
+reported in question 2.
+         The composition of the mixture in the reaction chamber of the beetle is as follows: 10 wt.%
+BH2, 25 wt.% H2O2, and water.
+5.       Assuming that the thermophysical properties of the mentioned reaction components are
+approximately the same as for water (specific heat capacity 4.2 J/deg∙g in the liquid phase and of
+2 J/deg∙g in vapor phase, specific heat of evaporation 2256 J/g), determine the final temperature of
+the excreted stream. Choose the proper type of the excreted mixture from the list in the Answers
+sheet.
+
+
+
+
+                                                   -7-

@@ -1,0 +1,47 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                                  Problems & Solutions
+
+
+
+9.4. Calculate the standard electrode potential value of half-cell of 𝐴𝑔𝐶𝑙(𝑠) + 𝑒 − → 𝐴𝑔(𝑠) +
+𝐶𝑙 − (𝑎𝑞). Note: You must show all works.
+
+ Calculation:
+ 𝐸𝑐𝑒𝑙𝑙 = 𝐸𝑟𝑖𝑔ℎ𝑡 − 𝐸𝑙𝑒𝑓𝑡 (3 point)
+
+ 𝐻𝑎𝑙𝑓 − 𝑟𝑒𝑎𝑐𝑡𝑖𝑜𝑛𝑠;
+ 𝐴𝑔𝐶𝑙(𝑠) + 𝑒 − → 𝐴𝑔(𝑠) + 𝐶𝑙 − (aq)
+ 2𝐻 + (𝑎𝑞) + 2𝑒 − → 𝐻2 (𝑔)
+                                                           0.0592         𝑃𝐻
+           𝑜
+ 𝐸𝑐𝑒𝑙𝑙 = (𝐸𝐴𝑔𝐶𝑙/𝐴𝑔 − 0.0592 log[𝐶𝑙 − ]) − (𝐸𝐻𝑜 +/𝐻2 −               𝑙𝑜𝑔 [𝐻 +2]2 ) (7 points)
+                                                             2
+
+
+           𝑜                                                     0.0592            0.92
+ 0.437 = (𝐸𝐴𝑔𝐶𝑙/𝐴𝑔 − 0.0592 log 1.5 × 10−2 ) − (0.00 −                    𝑙𝑜𝑔 (1.5×10−2 )2 ) (4 points)
+                                                                     2
+
+
+  𝑜
+ 𝐸𝐴𝑔𝐶𝑙/𝐴𝑔 =0.22 V (2 point)
+
+ –2 points for each calculation error.
+ –2 points for each wrong unit.
+
+
+
+9.5. Which of the statements is the main purpose of step 5 in this analysis? Tick the correct box
+on the answer sheet.
+
+ ☐ Modification of Pt wire with Ni–Cu alloy film
+ ☐ Modification of Pt wire with Ni film
+ ☐ Electrochemical stripping of both Cu and Ni from Cu–Ni-modified Pt wire to the solution
+
+ ☐ Electrochemical stripping of Cu from Cu–Ni-modified Pt wire to the solution
+ ☒ Electrochemical stripping of Ni from Cu–Ni-modified Pt wire to the solution
+ 5 points for correct answer.
+
+
+
+
+                                                                                                             88

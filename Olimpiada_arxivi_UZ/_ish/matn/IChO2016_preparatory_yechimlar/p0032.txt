@@ -1,0 +1,51 @@
+       ii. n-Octane (C8H18) as a model of gasoline. Its density is 0.70 g/cm3.
+      iii. Methanol, the use of which instead of hydrogen was proposed by the 1994
+           Nobel laureate György Oláh. Its density is 0.79 g/cm3.
+      iv. A Ni-MH rechargeable AA battery with a capacity of 1900 mAh and voltage of
+           1.3 V, which is shaped like a cylinder (diameter: 14.1 mm, height: 47.3 mm,
+           weight: 26.58 g).
+       v. Water as a source of hydrogen in an imaginary fusion reactor simply converting
+           1
+             H into 4He. The relative atomic masses are: Ar(1H) = 1.00782, Ar(4He) =
+           4.00260
+
+Hydrogen could also be stored as a cryogenic liquid at very low temperatures. The density
+of liquid hydrogen at its boiling point (−253 °C) is 0.071 g/cm3.
+
+g)   Estimate the volumetric and gravimetric energy density of liquid hydrogen.
+
+h)   What is the advantage of using liquid methanol instead of hydrogen in a hypothetical
+     future economy?
+Methanol can also be used in methanol fuel cells. The net reaction of the fuel cell is:
+     CH3OH (l) + 1.5 O2 (g)→ CO2 (g)+ 2 H2O (l)
+
+i)   Write down the cathode and the anode reactions.
+
+j)   Calculate the maximum voltage of the methanol fuel cell at 25 °C.
+
+k)   The methanol fuel cell operates best at 120 °C. At this temperature, the cell reaction
+     potential is 1.214 V. Compare this number with your calculated data.
+
+Thermodynamic parameters at 298 K:
+
+     H2O(l)   ∆fHº = −286 kJ/mol        O2(g)       Sº = 205 J mol–1 K–1
+     H2O(g)   ∆fHº = −242 kJ/mol        CO2(g)      ∆fGº = −394.4 kJ/mol
+     H2O(l)   Sº = 70 J mol–1 K–1       C8H18(l)    ∆fGº = 6.4 kJ/mol
+     H2O(g)   Sº = 189 J mol–1 K–1      CH3OH(l)    ∆fGº = −166.3 kJ/mol
+     H2(g)    Sº = 131 J mol–1 K–1
+
+
+Problem 23
+Most elements react with oxygen to form oxides in which the oxidation number of O is –2.
+At first sight it seems a striking contradiction that some alkali metals, the strongest
+reducing agents themselves, burn in air to give peroxides or superoxides with fairly strong
+oxidizing properties. Why is the oxygen only partially reduced in these reactions? To find
+out, we must start from some basic properties of the elements.
+
+        Alkali metals          Li           Na            K
+            ∆vapH          148 kJ/mol   99 kJ/mol     79 kJ/mol
+      Ionization energy    520 kJ/mol 496 kJ/mol 419 kJ/mol
+     Ionic radius for M+     76 pm       102 pm        138 pm
+
+
+32

@@ -1,0 +1,44 @@
+IChO-2013                                                             Preparatory Problems
+
+
+
+Physical Constants, Formulas and Equations
+
+Avogadro's constant: NA = 6.0221 × 1023mol–1
+Universal gas constant: R = 8.3145 J∙K–1∙mol–1
+Speed of light: c = 2.9979 × 108m∙s–1
+Planck's constant: h = 6.6261 × 10–34 J∙s
+Faraday’s constant: F = 96485 C∙mol–1
+Standard pressure, p° = 1 bar = 105 Pa
+Zero of the Celsius scale, 273.15 K
+1 nanometer (nm) = 10–9 m
+1 electronvolt (eV) = 1.6022⋅10–19 J = 96485 J∙mol–1
+
+
+Energy of light quantum with wavelength λ: E = hc / λ
+Energy of one mole of photons: E = hcNA / λ
+Gibbs energy: G = H – TS
+Relation between equilibrium constant, standard electromotive force and standard Gibbs energy:
+
+         ∆G         nFE  
+K = exp  −    = exp        
+         RT          RT 
+                           
+                                            dp    ∆H
+Clapeyron equation for phase transitions:      =
+                                            dT   T ∆V
+                                                                     d ln p   ∆H
+Clausius-Clapeyron equation for phase transitions involving vapor:          =
+                                                                      dT      RT 2
+                                                                           cprod
+Dependence of Gibbs energy of reaction on concentrations: ∆G = ∆G + RT ln
+                                                                           creag
+
+                                                               RT cox
+Dependence of electrode potential on concentrations: E = E  +   ln
+                                                               nF cred
+
+
+
+
+                                                 5

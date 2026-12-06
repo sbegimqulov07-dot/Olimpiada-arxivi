@@ -1,0 +1,45 @@
+                                                                         S10-5
+Theory - SOLUTIONS
+
+
+                                                                                        English (Official)
+
+
+
+
+    10.4    Choose the most suitable side-chain protecting groups PG-1 and PG-2 for SPPS        6pt
+            of 2 according to Scheme 1 in the question sheet that can be orthogonally
+            cleaved in the presence of all other functional groups present in Pasireotide.
+            Only one answer is correct for each of the protecting groups.
+            PG-1
+                 □g
+                 □h
+                 ⊠i
+                 □j
+                 □k
+                 □l
+            PG-2
+                 □g
+                 □h
+                 □i
+                 □j
+                 □k
+                 ⊠l
+            3pt for ticking the correct answer for each PG-1 and PG-2
+            0pt if more than one or the wrong box is ticked.
+              For PG-1:
+            • PG-g and PG-h lead to 2° amines in the peptide –not compatible with Fmoc
+            and the coupling conditions
+            • PG-i is stable in 1% TFA in CH2 Cl2 and the correct answer
+            • Deprotection conditions of PG-j are not orthogonal with Tyr(Bn) which is in the
+            structure of peptide 1
+            • PG-k not stable to SPPS deprotection conditions
+            • PG-l is not stable in 1% TFA in CH2 Cl2
+            For PG-2:
+            • Only PG-l is cleavable in 1% TFA in CH2 Cl2 and therefore the only correct an-
+            swer
+
+
+
+Next, linear peptide 2 undergoes an intramolecular coupling reaction to form cyclic peptide 8 according
+to the following scheme:

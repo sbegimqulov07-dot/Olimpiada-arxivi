@@ -1,0 +1,64 @@
+                                                                                  Q2-3
+Theory
+
+
+
+                                                                                          English (Official)
+
+
+    2.2     Using the steady-state approximation, calculate the stationary molar concen-          11.0 pt
+            trations of HBrO2 in Processes A and B, [HBrO2 ]A and [HBrO2 ]B .
+            SOLUTION:
+            𝑑[BrO⋅2 ]
+               𝑑𝑡
+                      = 2𝑘1 [HBrO2 ][BrO−
+                                        3
+                                          ][H+ ] − 𝑘2 [BrO⋅2 ][Ce3+ ][H+ ] = 0 (eq.2.1)
+            𝑑[HBrO2 ]
+               𝑑𝑡
+                      = −𝑘1 [HBrO2 ][BrO−
+                                        3
+                                          ][H+ ]+𝑘2 [BrO⋅2 ][Ce3+ ][H+ ]−2𝑘3 [HBrO2 ]2 = 0 (eq.2.2)
+
+            When adding equations 2.1 and 2.2 we get the following:
+
+            𝑘1 [HBrO2 ][BrO−
+                           3
+                             ][H+ ] − 2𝑘3 [HBrO2 ]2 = 0 (eq.2.3)
+                          𝑘
+            [HBrO2 ]𝐴 = 2𝑘1 [BrO−
+                                3
+                                  ][H+ ] (eq.2.4)
+                              3
+                              4
+            [HBrO2 ]𝐴 = 1.0×10 7 × 0.06 × 0.8 = 6.0 × 10−6 M
+                       2×4.0×10
+            The steady-state approximation for Process B:
+            𝑑[HBrO2 ]
+               𝑑𝑡
+                      = −𝑘4 [HBrO2 ][Br− ][H+ ] + 𝑘5 [BrO−
+                                                         3
+                                                           ][Br− ][H+ ]2 = 0 (eq.2.5)
+                         𝑘
+            [HBrO2 ]𝐵 = 𝑘5 [BrO−
+                               3
+                                 ][H+ ] (eq.2.6)
+                           4
+                             2.1
+            [HBrO2 ]𝐵 =           × 0.06 × 0.8 = 5.04 × 10−11 M
+                          2.0×109
+            [HBrO2 ]𝐴 = 6.0 × 10−6 M       [HBrO2 ]𝐵 = 5.04 × 10−11 M
+
+            For fully correct equations 2.1, 2.2 and 2.5: 2 points each.
+
+            If only one incorrect coefficient in front of the rate constant in equations 2.1,
+            2.2 and 2.5: 1 point each.
+
+            For corresponding equations 2.3, 2.4 and 2.6: 1 point each.
+
+            For calculated [HBrO2 ]A and [HBrO2 ]B values: 1 point each.
+
+            For correct calculation without formula derivation: full marks.
+
+If you could not calculate [HBrO2 ]A and [HBrO2 ]B , you can use the values [HBrO2 ]A = 1 × 10−5 M and
+[HBrO2 ]B = 1 × 10−10 M for the following calculations.

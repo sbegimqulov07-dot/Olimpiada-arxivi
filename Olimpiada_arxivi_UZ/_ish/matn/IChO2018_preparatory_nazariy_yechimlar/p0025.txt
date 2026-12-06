@@ -1,0 +1,31 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 13. Determination of active chlorine in commercial
+products
+13.1 (i) Cl2 + H2O → HClO (A) + HCl (B)
+       (ii) NaClO + H2O → HClO (A) + NaOH (C)
+       In alkaline aqueous solution, hypochlorite ion (ClO−) will dominate.
+13.2
+                            𝜌(Cl)
+       𝑐(NaClO) = 𝑐(Cl) =
+                            𝐴(Cl)
+                     22.4
+       𝑐(NaClO) =          = 0.6318 mol dm–3
+                    35.453
+13.3 ClO− + 2 I− + 2 H+ → I2 + H2O + Cl−
+       I2 + 2 S2O32− → 2 I− + S4O62−
+                                               1                   𝑉flask
+       𝑤(NaClO) = 𝑐(S2 O3 2− ) × 𝑉(S2 O3 2− ) × × 𝑀(NaClO) ×
+                                               2             ρSAVO × 𝑉SAVO × 𝑉a
+
+                                    1                  0.250
+       𝑤(NaClO) = 0.0503 × 0.01015 × × 74.44 ×                       × 100% = 4.44%
+                                    2          1.070 × 0.010 × 0.010
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu   24

@@ -1,0 +1,46 @@
+                                                                                            a
+                                                                              A                         B
+                                                                                       x         x
+                                                                                            O
+                                                                                            x
+                                                                                                  3
+                                                                                                    a
+                                                                                                 2
+                                                                                            C
+
+
+
+
+                         2
+           2          a 2
+             a  x      x 2
+            2         2
+               3 2
+          x       a  267 pm
+                8
+          rmax(Ag+) = 267  218 = 49 pm
+
+
+Problem 11. Determination of Calcium Ions by Titration with Ethylene
+Bis(oxyethylenenitrilo) Tetraacetic Acid (EGTA)
+11-1. EGTA is a hexabasic acid, insoluble in water. If using distilled water to dissolve the EGTA,
+  0.020 mol L1 solution can not be obtained. EGTA can be dissolved in the dilute basic solution as
+  a weak acid.
+
+
+
+
+11-2. At pH=10，
+
+  αE(H) = 1 + [H+] / Ka6 + [H+]2 / Ka6∙Ka5 + [H+]3 / Ka6∙Ka5∙Ka4 + [H+]4 / Ka6∙Ka5∙Ka4∙Ka3
+  = 1 + 1010 / 109.53 + 1010×2 / 10(9.53+8.93) + 1010×3 / 10(9.53+8.93+2.73) + 1010×4 / 10 (9.53+8.93+2.73+2.08)
+  = 100.14
+11-3. In the presence of Mg2+ ions,
+  αE(Mg) = 1 + KMgE∙cMgsp = 1 + 105.21 × 0.010 / 2 = 102.91
+  αE = 100.14 + 102.91  1 = 102.91
+  lgKCaE = 10.97  2.91 = 8.06
+  pCasp = (8.06  lg 0.010 / 2) / 2 = 5.18, pCat = 3.8
+  ΔpCa = 3.8  5.18 = 1.38
+
+
+                                                                                                                           10

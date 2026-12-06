@@ -1,0 +1,45 @@
+According to the scheme, the R:S ratio is
+[( R)  product ] k[( R)  catalyst ]  k '[( S )  catalyst ]
+                  
+[( S )  product ] k[( S )  catalyst ]  k '[( R)  catalyst ]
+After inserting this expression into ee definition one gets:
+                                                     [( R)  product ]
+                                                                        1
+             [( R)  product ]  [( S )  product ] [( S )  product ]
+ee product                                                               
+             [( R)  product ]  [( S )  product ] [( R)  product ]  1
+                                                     [( S )  product ]
+
+
+     k[( R)  catalyst ]  k '[(S )  catalyst ]   k[(S )  catalyst ]  k '[( R)  catalyst ] 
+     k[( R)  catalyst ]  k '[( S )  catalyst ]   k[(S )  catalyst ]  k '[( R)  catalyst ]
+    [( R)  catalyst ]  [( S )  catalyst ] k  k '              k k'
+                                                    eecatalyst
+    [( R)  catalyst ]  [( S )  catalyst ] k  k '              k k'
+That is, the ee of the product is proportional to the ee of the catalyst:
+                          k k'
+ee product  eecatalyst
+                          k k'                                                                               4p
+Applying numbers one gets:
+eeproduct  0.50  0.81  0.41
+
+
+Solution 2
+
+         50% rac.
+50% ee  
+         50% R
+R cat.  90.5% R  9.5% S
+rac. cat.  50% R  50% S
+% of R prod .  0.5  0.905  0.5  0.5  0.7025
+% of S prod .  0.5  0.095  0.5  0.5  0.2975
+ee prod .  0.7025  0.2975  0.405
+
+Answer: 41%
+
+                                                                                                        Total: 8p
+
+
+
+
+                                                           17

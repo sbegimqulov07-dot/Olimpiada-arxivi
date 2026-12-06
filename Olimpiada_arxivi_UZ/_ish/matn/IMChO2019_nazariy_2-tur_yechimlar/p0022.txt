@@ -1,0 +1,45 @@
+53rd International Mendeleev Olympiad, 2019                                                           Saint Petersburg
+2nd theoretical tour                                                                                         Solutions
+2.       The mentioned reagents illustrate the various possible reactivity of Grandisol which contains
+an alcohol group that can oxidize as well as an unsaturated bond and allyl fragment (0.5 points for
+each right structure, 2 points in total).
+              NaO                     HO             O      HO                             HO
+
+                                                                                            O
+                                                                              Br
+3.       Having the stereochemical indices, it is possible to determine the structures of natural
+products, as well as to determine the correct diastereomer X, in which the methyl group with a
+proton are in the cis-position of the cyclobutane cycle (0.25 points for Grandisol, 0.25 points for X
+and 0.5 points for Grandisal, 1 point at all).
+                     HO                          O                            HO
+
+
+                                     Grandisol                    Grandisal                     X
+4.       We start the resolution of the synthesis from ketone С7Н10О. The compound D has the
+formula C10H16O, which is is larger than the original substance by C3H6 fragment. Based on the IR
+spectrum of substance D, it can be concluded that it is an alcohol. Then substance C must be a
+ketone which, interacting with MeLi reactif, gives the corresponding derivative. Based on this, the
+formula of substance C – C9H12O and it differs from the initial substance by the C2H2 fragment,
+which can be interpreted as the addition of C2H4 with subsequent formal oxidation, i.e. an increase
+in the degree of unsaturation by 1. In the first reaction, since the keto group is remaining, the
+reaction center is alkene. This is the reaction of [2+2] -addition with the formation of a 4-membered
+cycle, the formation of which can be assumed by looking at the Grandisol formula, and also from
+the given condition that the key synthesis intermediates are condensed cyclobutanes. The next 2
+stages of the synthesis are the selenization by the α-CH2 group (the anion of the α-CH group is less
+stable due to the lack of complete coplanarity of the α-C p orbitals with π-orbitals of the C = O
+group, and is also more sterically difficult). Stage B → C is the protection of the carbonyl group,
+followed by oxidation of the selenium atom and selenoxide elimination and removal of the
+protective group from the ketone:
+     O                        O                                      1. (CH2OH)2
+                                       PhSeCl,             O         2. H2O2           O        1. MeLi
+           CH2=CH2                      EtOAc PhSe                                                               OH
+                                                                     3. H3O+                    2. H2O
+               hv
+                                                                                                          D
+     C7H10O               A       C9H14O             B    C15H18OSe                C       C9H12O             C10H16O
+The NMR data of the D compound confirm its structure: two 3H singlets, 2 alkene signals, one OH
+group signal, which is exchanged with D2O.
+         Next stage D → E is an oxidative opening of a six-membered cycle passing through the
+transformation of an alkene group into a diol and subsequent oxidation with a periodate of sodium.
+
+                                                         - 22 -

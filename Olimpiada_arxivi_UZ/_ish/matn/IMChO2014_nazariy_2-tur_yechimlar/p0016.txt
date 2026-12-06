@@ -1,0 +1,41 @@
+                            SECTION IV. ORGANIC CHEMISTRY
+Problem 1 (author I.V. Trushkov)
+1.       The first step is reduction of aminoacid into aminoalcohol А which then reacts with
+succinic anhydride affording imide В. Reduction of imide produces tricyclic compound С
+which has 1 oxygen atom less than B but the same quantity of other atoms. It is possible to
+suppose that С is formed via reduction of one of carbonyl groups furnishing semiaminal. In
+the presence of acid this semiaminal eliminates hydroxide producing aminoalkyl cation
+which then attacks the proximal phenyl group. Structure of can be also determined by
+analysis of its transformation into crispine A having also three rings. Transformation of С
+into D under treatment with IIII derivative is accompanied by loss of two hydrogen atoms. It
+is logical to conclude that it is oxidation of primary alcohol into aldehyde. Transformation
+of Е into crispine А is the reduction of amide into amine. Therefore, formation of Е from D
+is decarbonylation reaction. The second approach consists of reaction between
+2-(3,4-dimethoxyphenyl)ethylamine and g-butyrolactone producing F. Its molecular formula
+(С14H21NO4) corresponds to product of formal addition. It is possible for nucleophilic
+substitution at carbonyl group leading to amide of 4-hydroxybutyric acid. When this amide
+is treated with POCl3, compound G is formed. Reduction of G in the presence of chiral
+ruthenium complexes yields crispine А. G has one chlorine atom more and one hydrogen
+atom less than crispine А. Accounting for transformations in scheme, we can conclude that
+G is iminium salt corresponding to crispine А. Reduction of G wuth NaBH4 in the absence
+of chiral catalyst furnishes racemic crispine А. The last route includes Lewis acid catalyzed
+attack of Grignard reagent onto iminium carbon atom of dihydroisoquinoline followed by
+AgOAc-initiated oxidative cyclization. Transformation of I into (±)-crispine А is
+hydrogenation. Therefore, I has tricyclic framework of crispine А but has 4 hydrogen atom
+less. It means that I contains aromatic pyrrole ring. So,
+         OH                 OH               OH O                        O HO            O    O O    O
+     O                               O                          HO                   I
+             NH2               NH2             N                         N                          N
+                                     O
+               1) LiAlH4
+                                                O 1) NaBH4/EtOH              H                          H D
+                  2) H3O+            O                                           C                      C15H17NO4
+                                         t           2) HCl/EtOH
+                                                                         C15H19NO4
+         O    O             O A O            O B O                   O   O                     O     O
+                                                                                             Rh(PPh3)2(CO)Cl R3P
+
+
+
+
+                                                       - 18 -

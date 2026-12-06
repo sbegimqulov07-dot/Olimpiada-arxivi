@@ -1,0 +1,49 @@
+52nd International Mendeleev Olympiad, 2018                                                     Minsk
+2nd theoretical tour                                                                         Problems
+
+
+                       SECTION II. ORGANIC CHEMISTRY
+Problem 1
+      Organometallic reagents. Organometallic compounds I–V based on the element X are
+important reagents in organic chemistry. Most of them are derivatives of X, containing
+cyclopentadienyl (Cp or C5H5) ligand, which can be obtained from binary compound A. Thus, by
+treating the liquid chloride А, which intensively emits fumes when exposed to air, with sodium
+cyclopentadienide in tetrahydrofuran (THF), the bright red crystals of compound I (w(Х) = 19.23%)
+are formed. I is the starting compound for other cyclopentadienyl complexes of X synthesis. When
+I is reduced with magnesium in the atmosphere of CO, the maroon complex II (w(X) = 20.45%) is
+formed. But if I is reduced with zinc in tetrahydrofuran, the green crystals of compound III
+(w(X) = 22.42%) can be extracted, which exists in free form as a dimer. The treatment of I with the
+excess of MeLi leads to the formation of IV (w(X) = 23.00%), and if I is reacted with 2 equivalents
+of Me3Al in toluene, the binuclear complex V (w(X) = 16.82%) is formed, which has 2 tetrahedral
+metallic centers connected to each other with two bridging ligands. In this reaction the compound Y
+(w(Al) = 29.17%) is also formed and methane releases. The compounds IV and V are precursors of
+highly reactive molecule Z, what is more, it can be generated from IV by heating or from V by
+pyridine treatment.
+1.    Determine the element X and compound А. Draw structural formulae of complex compounds
+I–V, molecule Z and compound Y. In complexes I–V and compounds А and Z indicate the formal
+oxidation state of element Х.
+      The diversity of mentioned reagents possibilities can be illustrated with the following
+schemes:
+                                                                    IV
+                                B      II
+                                                                  THF, 60°C
+                             C14H12 THF, rt
+                                                              O
+                                                                                D C H
+                                        III                                         8 8
+                                 C                                 V
+                                           THF, rt
+                             C14H14O2                         THF, Py, -78°C
+                                                3eq V
+                         O                    THF, Py, rt
+                                  1eq V               220°C            1eq V
+                             O                   E                F
+                                 THF, Py, rt                          THF, Py, rt
+2.    Draw the structural formulae of compounds B – F, if it is known, that compound В is
+thermodynamically more stable isomer, and С is chiral. Correlate the reagents II – V with their role
+in organic transformations (olefinating reagent, deoxygenative reagent, one-electron reductant).
+
+
+
+
+                                                        -6-

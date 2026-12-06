@@ -1,0 +1,44 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 29
+   a)  The valence electron counts of the relevant atoms are : H(1), C(4), N(5), O(6).
+
+          O2-: (2 x 6) electrons from O + one for the charge                                 = 13 *
+          NO: 5 electrons from N + 6 electrons from O                                        = 11*
+          [ONO2]-: 5 electrons from N + (3 x 6) electrons from O + one for the charge        = 24
+          CO2: 4 electrons from C + (2 x 6) electrons from O                                 = 16
+          [HCO3]-: 1 electron from H + 4 electrons from C + (3 x 6) electrons from O
+          + one for the charge                                                               = 24
+          [ONO2CO2]-: 4 electrons from C + 5 electrons from N + (5 x 6) electrons
+          from O + one for the charge                                                        = 40
+
+
+          The unpaired electron on the superoxide will pair with the unpaired electron on the N to
+          form a covalent bond. This is a radical combination reaction. Because the N in the
+          product has a lone pair, the molecule will be bent, thus:
+
+
+                                            O N
+                                                   O O
+
+                                               [ONO 2] -
+          CO2 is a weak Lewis acid and the peroxonitrite is a weak Lewis base. We will get an
+          acid/base reaction. It is hard to predict whether the peroxonitrite will bond through the
+          lone pair on the N or through the O. Two structures are possible:
+
+
+                             O                 O           O              O O
+                                 C O O N           or          C      N
+                            O                              O              O
+
+                                             [ONO 2CO 2] -
+
+     b)   Radical combination and acid/base reactions. See discussion in part (a).
+
+     c)   Cu+ + NO2- + 2 H+ → Cu2+ + NO + H2O
+
+     d)   Compression of NO to 100 atm at 50 ˚C leads to a disproportionation according to the
+          equation:
+                                      3 NO → N2O + NO2
+
+78                                                                        July 1997, Montréal Canada

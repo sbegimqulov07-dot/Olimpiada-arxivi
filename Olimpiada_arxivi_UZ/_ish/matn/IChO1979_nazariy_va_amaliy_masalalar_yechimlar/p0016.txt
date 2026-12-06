@@ -1,0 +1,55 @@
+                         THE ELEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Leningrad 1979, Soviet Union
+
+
+
+
+PROBLEM 6
+     130 g of an unknown metal M were treated with excess of a dilute nitric acid. Excess
+                                                                              3
+hot alkaline solution was added to the resulting solution and 1.12 dm of a gas evolved
+(normal conditions).
+     What metal M was dissolved in the nitric solution?
+
+
+
+
+SOLUTION
+     The gas that evolved during the reaction with the alkaline solution was ammonia.
+Therefore, one of the products resulting from dissolution of the metal M in the acid is
+ammonium nitrate. Thus, the reaction equations will have the form:
+
+     8 M + 10 n HNO3 → 8 M(NO3)n + n NH4NO3 + 3 n H2O
+
+     n NH4NO3 + n NaOH → n NH3 + n H2O + NaNO3
+
+Hence, the scheme:
+                                           3
+            x                    1.12 dm
+           8M                    n NH3
+                                               3
+           8 Ar(M)               n 22,4 dm
+                                                                      n+
+where n is the valency of the metal (oxidation number of M ) and Ar(M) is the relative
+atomic mass of the metal.
+     8 Ar(M)      ⇒     22.4 × n
+                             3
+      13 g ⇒       1.12 dm
+
+                 13 g × 22.4 dm3 × n
+      Ar (M) =                       = 32.5 n
+                   8 g × 1,12 dm3
+     If    n=1          then         Ar(M) = 32.5          no metal
+           n=2                       Ar(M) = 65            zinc
+           n=3                       Ar(M) = 97,5          none
+           n=4                       Ar(M) = 130           none
+
+
+Answer: The unknown metal is zinc.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,          187
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,47 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY          Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 22. Parallel Reaction Kinetics
+
+The reaction in which a reactant undergoes two or more independent reactions concurrently is
+called a parallel or competing reaction. Dehydration of ethanol, nitration of phenol, and nitration
+of benzene are examples of parallel reactions. The reaction given below is an example of a
+parallel first-order reaction.
+                                               k1
+                                         A            2B
+                                                 k2
+                                                      C
+
+22.1. For the parallel first-order reactions of A given above, find the concentrations of B and C
+as an equation depending on initial A concentration at time t after the start of the reaction. Find
+the ratio of B concentration to C concentration.
+
+                                                          1 𝑎𝑥
+                                   𝐻𝑖𝑛𝑡: ∫ 𝑒 𝑎𝑥 𝑑𝑥 =        𝑒 +𝑐
+                                                          𝑎
+
+22.2. The effective rate constant (keff) for the decomposition of A can be defined as (k1+k2).
+Assume that the effective rate constant satisfies the Arrhenius equation. Write the expression
+for the effective activation energy (EA,eff) in terms of k1, k2, Ea,1, and Ea,2 and estimate the EA,eff
+for the given values (k1=6.2 min–1, k2=3.2 min–1, Ea,1=35 kJ mol–1, and Ea,2=60 kJ mol–1).
+
+                                              𝑑 𝑎𝑥
+                                      𝐻𝑖𝑛𝑡:      𝑒 = 𝑎. 𝑒 𝑎𝑥
+                                              𝑑𝑥
+
+Calculate the half-life for the effective rate constant (𝑡1⁄ (𝑒𝑓𝑓)).
+                                                             2
+
+
+22.3. If k1 and k2 values of the given parallel first-order reactions of A are 6.2 and 3.2 min–1,
+respectively, at 278 K, find the temperature for the production of equimolar concentrations of
+B and C. (Ea energies for the formation of B and C are 35 and 60 kJ mol–1, respectively).
+
+22.4. Draw symbolic concentration change curves for [A], [B], and [C] if k1>k2.
+
+
+
+
+                                                                                                    85

@@ -1,0 +1,44 @@
+4.     Replacing the inequality in (1) by equality, we get (0.75 points):
+     qmax = 0.35 ∙ 64π2ε0σr3 = 8π(0.35 ∙ 8.854∙10–12 J–1C2m–1 ∙ 7.28∙10–2 J∙m–2 ∙ (10–7 m)3)½
+                                     qmax = 3.775∙10–16 C = 2356e
+5.     a) The peak with the lowest mass 720 Da corresponds to the ion CN+ , totally stripped of
+functional groups, then N = 720 / 12 = 60, that is fullerene – C60 (0.25 points).
+b) All the intervals between peaks equal 69 Da, and correspond to sequential detachment of
+CX3-groups from carbon cage. Molecular mass of X equals (69 - 12) / 3 = 19, thereby
+element X – fluorine (0.25 points). c) The mass spectrum contains 13 peaks with 12
+intervals hence the number of functional groups equals 12. Thus one deals with
+trifluoromethylated fullerene C60(CF3)12 (0.25 points, 0.75 points in total).
+
+
+Problem 6 (author S.G. Bakhtin)
+1.     2-Isopropyl-5-methylheptanedicarboxylic acid (1 point)
+
+                                         O                       O
+
+                                             OH              OH
+2.     2-Isopropyl-5-methylcyclohexanone. A molecule of I has two asymmetric C carbons.
+Therefore, it has 22 = 4 stereoisomers (IUPAC name – 1 point, 4 structural formulae,
+0.5 points for each; 3 points in total)
+                      O                     O                        O                   O
+
+
+
+
+3.     Let us denote molar fraction of (–)-I as χ. Then, –30χ + 92(1 – χ) = –3. χ = 0.78. So,
+equilibrium content of χ((–)-I) is 78%, content of χ((+)-isoI) is 22%. K = 22/78 = 0.28.
+       Epimers differ by configuration of a single asymmetric center. In the acidic conditions,
+two diastereomers of chiral ketone can interconvert through enol Х (broad band in IR
+spectrum demonstrates clearly the presence of OH group) (enol structure – 1 point, if
+stereocenter in enol is wrong or absent – 0.5 points; calculation of contents of isomers 2 points,
+calculation of equilibrium constant 1 point; 4 points in total):
+                                                    OH
+
+                                                             X
+4.     The possible chair conformations for (2R,5R)- and (2S,5R)-menthones are:
+                     CH3         C3H7                                CH3             H
+     C3 H7             H                     CH3         H               H                       CH3
+                             H                                               C3 H7
+                 O               O                           O                       O
+             H                          H            C3H7                                    H
+
+                                                   -7-

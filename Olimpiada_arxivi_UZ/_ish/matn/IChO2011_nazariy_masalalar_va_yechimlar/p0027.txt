@@ -1,0 +1,51 @@
+Name:                                                                      Code:
+d.    Draw the coordination geometries of the metal in [Au(NH3)2]+ and [Au(S2O3)2]3- complex ions,
+      indicating the coordinating atoms.
+
+                                        [Au(NH3)2]+                      [Au(S2O3)2]3-
+
+Coordination geometry                   [H3N-Au-NH3]+                    [O3S-S-Au-S-SO3]3-
+
+                                                                (2 pt)
+
+
+
+
+e.    The formation constants, Kf, of [Au(NH3)2]+ and [Au(S2O3)2]3- complexes are 1.00×1026 and
+      1.00×1028, respectively. Consider a leaching solution, in which the equilibrium concentrations
+      of the species are as follows:
+      [S2O32-] = 0.100 M; [NH3] = 0.100 M; total concentration of gold(I) species = 5.50×10-5 M.
+      Calculate the percentage of gold(I) ion, which exists in the form of thiosulfate complex.
+
+(-1)×/ Au+(aq) + 2 NH3(aq) → [Au(NH3)2]+(aq) Kf (1) = 1.00×1026
+
+1×/        Au+(aq) + 2 S2O32-(aq) → [Au(S2O3)2]3- (aq)          Kf (2) = 1.00×1028
+
+__________________            _______________________________________
+
+[Au(NH3)2]+(aq) + 2 S2O32-(aq) → [Au(S2O3)2]3-(aq) + 2 NH3(aq)
+
+Keq= Kf(2)/Kf(1) = 1.00×102
+
+[Au(NH3)2+] + [Au(S2O3)23-] = 5.50×10-5 M
+
+      =      ×
+                             = 1 00 × 10 ,    = 5 445 × 10      M
+
+
+
+
+       ×
+                 × 100 = 99 0 % of Au(I) in the form of [Au(S2O3)2]3-                         (5 pt)
+      ×
+
+f.    When the concentration of O2 is not high enough and pH>10, S2O32- reduces [Cu(NH3)4]2+ to
+      [Cu(S2O3)3]5- with the formation of tetrathionate ion, S4O62-:
+
+      2 [Cu(NH3)4]2+(aq) + 8 S2O32-(aq) → 2 [Cu(S2O3)3]5-(aq) + S4O62-(aq) + 8 NH3(aq)
+
+      In basic solution tetrathionate disproportionates to trithionate, S3O62-, and thiosulfate. Write a
+      balanced equation for this disproportionation reaction.
+
+
+43rd IChO Theoretical Problems, Official English Version                                               24

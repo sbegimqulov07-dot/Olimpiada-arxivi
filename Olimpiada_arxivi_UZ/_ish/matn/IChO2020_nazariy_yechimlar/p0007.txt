@@ -1,0 +1,54 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY
+
+
+
+Physical Constants and Equations
+
+Avogadro's number, 𝑁𝐴 = 6.0221 × 1023 𝑚𝑜𝑙 −1
+Boltzmann constant, 𝑘𝐵 = 1.3807 × 10−23 𝐽𝐾 −1
+Universal gas constant, 𝑅 = 8.3145 𝐽𝐾 −1 𝑚𝑜𝑙 −1 = 0.08205 𝑎𝑡𝑚 𝐿 𝐾 −1 𝑚𝑜𝑙 −1
+Speed of light, 𝑐 = 2.9979 × 108 𝑚𝑠 −1
+Planck's constant, ℎ = 6.6261 × 10−34 𝐽 𝑠
+Faraday’s constant, 𝐹 = 9.6485 × 104 𝐶 𝑚𝑜𝑙 −1
+Mass of electron, 𝑚𝑒 = 9.1093 × 10−31 𝑘𝑔
+Standard pressure, 𝑃 = 1 𝑏𝑎𝑟 = 105 𝑃𝑎
+Atmospheric pressure, 𝑃𝑎𝑡𝑚 = 1.01325 × 105 𝑃𝑎 = 760 𝑚𝑚𝐻𝑔 = 760 𝑡𝑜𝑟𝑟
+Zero of the Celsius scale, 273.15 𝐾
+1 picometer (pm) = 10−12 𝑚; 1Å = 10−10 𝑚; 1 nanometer (nm) = 10−9 𝑚
+1 𝑒𝑉 = 1.6 × 10−19 𝐽
+1 𝑐𝑎𝑙 = 4.184 𝐽
+1 𝑎𝑚𝑢 = 1.6605 × 10−27 𝑘𝑔
+Charge of an electron: 1.6 × 10−19 𝐶
+Ideal gas equation: 𝑃𝑉 = 𝑛𝑅𝑇
+Enthalpy:             𝐻 = 𝑈 + 𝑃𝑉
+Gibbs free energy: 𝐺 = 𝐻 − 𝑇𝑆
+                       𝛥𝐺 = ∆𝐺 0 + 𝑅𝑇𝑙𝑛𝑄
+                                                    0
+                       ∆𝒓 𝑮𝟎 = −𝑅𝑇𝑙𝑛𝐾 = −𝑛𝐹𝐸𝑐𝑒𝑙𝑙
+Entropy change:
+                             𝑞
+                       ∆𝑆 = 𝑟𝑒𝑣  , where qrev is heat for the reversible process
+                               𝑇
+
+                                            𝑉
+                          ∆𝑆 = 𝑛𝑅𝑙𝑛 𝑉2 (for isothermal expansion of an ideal gas)
+                                                1
+                                   0       𝑅𝑇       𝐶
+Nernst equation:          𝐸 = 𝐸 + 𝑛𝐹 𝑙𝑛 𝐶𝑜𝑥𝑖𝑑𝑎𝑡𝑖𝑜𝑛
+                                                    𝑟𝑒𝑑𝑢𝑐𝑡𝑖𝑜𝑛
+                                 ℎ𝑐
+Energy of a photon: 𝐸 = 𝜆
+Integrated rate law
+Zeroth-order:             [𝐴] = [𝐴]0 − 𝑘𝑡
+First-order:              𝑙𝑛[𝐴] = 𝑙𝑛[𝐴]0 − 𝑘𝑡
+                          1        1
+Second order:                   = [𝐴] + 𝑘𝑡
+                          [𝐴]          0
+                                       −𝐸𝑎 /𝑅𝑇
+Arrhenius equation: 𝑘 = 𝐴𝑒
+Equation of linear calibration curve: 𝑦 = 𝑚𝑥 + 𝑛
+Lambert–Beer equation: 𝐴 = 𝜀𝑙𝑐
+
+
+
+                                                                                    5

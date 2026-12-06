@@ -1,0 +1,49 @@
+Solution Problem 19: Lipids
+
+19.1 Glycerol, phosphate, choline, 2 fatty acids (in this case stearic and linoleic acid)
+
+
+
+      polar heads                                                       CH3             CH2OH
+                                                     O        H2                                             OH
+                                                                            +              O       O
+                            O                                 C         N        CH3                     H
+                                C   O       CH   O   P    O        C                     OH        H2C   C   CH2
+                                                                   H2           CH3    OH
+                                            O        O-                                       OH
+                                                                                                         N O
+                                        O   C
+
+
+
+      hydrophobic tails
+
+
+
+
+19.2 Micelles and vesicles (lipid monolayers, lipid bilayers).
+     Micelles: spheroidal with (hydrophilic) head groups facing outwards; diameter depends
+     on tail lengths, no water inside.
+     Vesicles: spheroidal lipid bilayers with head groups facing inwards and outwards, filled
+     with water.
+     Micelles will form if the polar head group of the lipid has a much larger cross section
+     than the hydrophobic part. Naturally occurring phospholipids carry two bulky fatty acids
+     which do not fit into a micelle, therefore a vesicle (a lipid bilayer) forms.
+
+19.3 The polar head groups from the outer layer of the membrane would have to cross the
+     hydrophobic part of the membrane bilayer surrounding the cell to reach the more stable
+     symmetric arrangement. This so-called “flip flop” mechanism has a high activation
+     energy preventing the rearrangement of the cerebroside molecules into a symmetric
+     distribution.
+
+19.4 The peak at about 273 K indicates the phase transition from ice to water. The peak at
+     about 335 K results from a phase transition of the phosphatidyl choline in the vesicles:
+     At low temperatures, in the so-called liquid-crystalline phase, the C-C bonds of the
+     hydrocarbon chains of the saturated fatty acids are in the single-trans conformation
+     leading to a rigid, highly ordered array of many straight chains. Above the transition
+     temperature, this order is disturbed by kinks in the hydrocarbon chains due to different
+     conformations in some of the C-C bonds leading to a more disordered, fluid phase of
+     the vesicles.
+
+
+82

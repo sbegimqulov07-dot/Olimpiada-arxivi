@@ -1,0 +1,54 @@
+                             THE EIGHTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                   Halle 1976, German Democratic Republic
+
+
+
+
+PROBLEM 6
+      Temperature in a larger room should be measured by means of a gaseous
+                                                                     3
+thermometer. A glass tube with the internal volume of 80 cm was for this purpose filled
+with nitrogen at a temperature of 20 °C and a press ure of 101.325 kPa. The tube was then
+slowly and steadily moved throughout the room. Due to the thermal expansion the gas at
+the higher temperature escapes from the tube and is captured above the liquid whose
+vapour pressure is negligible. The total volume of the gas escaped from the tube was
+       3
+35 cm at a temperature of 20 °C and a pressure of 101.32 5 kPa.
+Problems:
+1. How many moles of nitrogen were used to fill the glass tube?
+2. How many moles of nitrogen escaped from the tube at the higher temperature?
+3. Calculate the average temperature in the room under investigation if the thermal
+     expansion of the glass tube is assumed to be negligible.
+4. Does anything change if instead of pure nitrogen, a mixture containing 50 volume % of
+     nitrogen and 50 volume % of hydrogen is used?
+
+
+
+
+SOLUTION
+1.    Filling of the tube:
+
+                    p V1     101.325 kPa × 0.080 dm 3
+      n1 (N 2 ) =        =                                  = 3.33 × 10 −3 mol
+                    RT     8.314 J mol −1 K −1 × 293.15 K
+
+
+2.    Escaped from the tube:
+
+                    p V2     101.325 kPa × 0.035 dm 3
+      n 2 (N2 ) =        =                                   = 1.46 × 10 −3 mol
+                    RT     8.314 J mol −1 K −1 × 293.15 K
+
+
+      Remained in the tube:
+
+      n3(N2) = n1 – n2 = 1.87 × 10
+                                        -3
+                                             mol
+
+3.    Temperature at which the amount of substance of nitrogen (n3) takes a volume of V1
+      (the mean temperature in the room under investigation):
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,          110
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

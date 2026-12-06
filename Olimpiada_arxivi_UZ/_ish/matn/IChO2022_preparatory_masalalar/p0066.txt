@@ -1,0 +1,56 @@
+Problem 24. The thermodynamics of decomposition reactions
+    The thermodynamic data of the species involved in the reactions are listed in the table below:
+                                                         Ag2CO3(s)   Ag2O(s)     CO2(g)
+                                                    −1
+                    f H (298K) (kJ mol )
+                          d
+                          m                               −501.66    −30.58      −393.51
+                        d               −1 −1
+                    S   m (298K) (J mol   K )              167.4      121.8       213.8
+                         C   d
+                             p ,m   (J mol−1 K−1)          109.6      65.7         37.6
+
+24-1 The decomposition of Ag2CO3 proceeds with the chemical equation: Ag2CO3(s) →Ag2O(s) +
+  CO2(g). Calculate the standard equilibrium constant, K po (298 K) , of the reaction at 298 K.
+
+24-2 The enthalpy and entropy changes with temperature are given by the equations：
+     Δ r H md (T2 )=Δ r H md (T1 )+Δ r C pd (T2 − T1 )
+                                             T
+     Δ r Smd (T2 )=Δ r S md (T1 )+Δ r C pd ln 2
+                                             T1
+In order to dry Ag2CO3(s) with a hot air flow under a constant pressure of 105 Pa and a constant
+temperature of 383 K, calculate the minimum partial pressure of CO2(g) needed in the air flow to
+avoid the decomposition of Ag2CO3(s).
+
+24-3 The decomposition of 1 mol of PCl5(g) in a sealed, expandable container proceeds with the
+chemical equation: PCl5 (g) ⎯⎯
+                             → PCl3 (g)+Cl2 (g) . The density of the gas mixture is measured to be
+4.80 kg m−3 at 105 Pa and 440 K after the system reaches equilibrium. Assume that all the species are
+ideal gases, calculate the  r Gm of this reaction at 440 K.
+                                           d
+
+
+
+24-4 If the PCl5(g) decomposition system is maintained at pressure of 105 Pa, and contains inert Ar
+with a partial pressure of 0.5105 Pa, calculate the percentage of decomposition.
+
+
+
+Problem 25. The condensation of 1-butanol vapor
+      In order to condense the vapor of 1-butanol at 273 K, the supersaturation ratio (the ratio between
+the actual vapor pressure needed for the condensation and the saturated vapor pressure on top of a
+flat liquid surface) has to be 4. At 273 K, the surface tension of 1-butanol, σ, is 2.6110−2 N m−1,
+density, ρ, is 0.81103 kg m−3, and molar mass, M, is 7410−3 kg mol−1. The relationship between the
+saturated vapor pressure on top of a curved surface, p, and the saturated vapor pressure on top of a
+                                                        p 2 M
+flat surface, p0 , is given by the Kelvin equation： ln    =         , where R is the ideal gas constant,
+                                                        p0  RTr
+T is the temperature, and r is the radius of liquid droplet.
+
+25-1 Calculate the radius of the droplet when the supersaturation ratio is 4.
+
+25-2 Calculate the number of molecules in the 1-butanol droplet.
+
+
+
+   54th IChO – Preparatory Problems                                                               65

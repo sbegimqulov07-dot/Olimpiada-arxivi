@@ -1,0 +1,60 @@
+Solutions problem 24: Carbonyl Chemistry
+24.1
+       O                                            O                                                      O
+            CH3          NaOEt/EtOH                         CH3                      Et-Br                       CH3
+                                                                       A                                         C2H5
+                     room temperature
+                                                                                                                          B
+       reversible deprotonation, thermodynamic control, more substituted enolate forms
+       O                                            O                                                           O
+           CH3              LDA                             CH3                      Et-Br         C2H5                  CH3
+                                                                       A'
+                           - 78 °C                                                                                       B'
+
+       irreversible deprotonation, kinetic control, the more acidic proton is removed, less
+       substituted enolate forms
+
+24.2 BuLi can also act as a nucleophile and attacks the carbonyl C-atom. Therefore a non-
+     nucleophilic base such as LDA has to be used.
+
+24.3 – 24.5       Formation of the enamine.
+
+                                                        H
+                    O                               O                                H
+                                                                   N            HO       N
+                           CH3       H                      CH3    H                         CH3
+
+
+
+
+                          H2O     N                                N                               N
+                                         CH3                                CH3 - H                        CH3
+                                               - H2 O
+
+
+
+       Enamines are nucleophilic, becauses the nitrogen lone pair transfers electron density
+       to the β-carbon (see resonance structure on the right side).
+
+              O
+                                         N                    N                                        N
+                    CH3                  H
+                                                                       CH3                                     CH3
+                                 p-TsOH (cat.)
+                                                                            C
+
+
+                     N               steric hindrance
+                            CH3      = no planar arrangement possible
+
+
+
+
+              N
+ O                                                            N+                                       O             O
+                    CH3                         O
+                                                                                hydrolysis                                    CH3
+                                                                       CH3
+
+                          Michael-addition                                                                                     D
+90

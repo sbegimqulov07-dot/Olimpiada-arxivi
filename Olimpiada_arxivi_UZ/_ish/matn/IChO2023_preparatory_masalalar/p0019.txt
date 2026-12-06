@@ -1,0 +1,57 @@
+                                                                              Q1-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+The Sun-to-Fuel Project
+There are many approaches being investigated for the conversion of CO2 to syngas or higher fuels, as
+these conversions would close the anthropogenic carbon cycle. A promising “sun-to-fuel” approach,
+being developed by Prof. A. Steinfeld from ETHZ, uses cerium dioxide and solar irradiation to generate
+syngas (a mixture of H2 , CO and CO2 ) at an industrial scale. CO2 thereby can be obtained through direct
+air capture (DAC). The whole approach then comprises three essential units: the DAC, the solar redox
+unit using non-stoichiometric CeO2 , and the gas-to-liquid (GTL) unit that produces methanol or kerosene
+depending on the syngas composition.
+The solar redox unit relies on a two-step catalytic cycle: in the first step CeO2 is non-stoichiometrically
+reduced by losing oxygen, using sunlight energy. In the second step it is re-oxidized by CO2 to produce
+CO, or by H2 O to produce H2 , at far lower temperatures than the reduction step. The non-stoichiometry
+after reduction is denoted by 𝛿 and it contributes to the oxygen exchange capacity of CeO2 .
+The process starts with the non-stoichiometric reduction of CeO2 as well as the re-oxidation by CO2 or
+by H2 O can be expressed by the equation:
+                                     CeO2 → CeO2−𝛿 + 2𝛿 O2        (1)
+This is followed by re-oxidation by CO2 and/or H2 O:
+                                     CeO2−𝛿 + 𝛿 CO2 → CeO2 + 𝛿 CO
+                                     CeO2−𝛿 + 𝛿 H2 O → CeO2 + 𝛿 H2
+In an initial experiment, the O2 evolution and the syngas formation were measured after the injection of
+CO2 and H2 O. The following data were obtained (with a margin of error of about 15%).
+
+
+                                Total O2 release            1.52 mL g−1
+                                                                     CeO2
+                                Total syngas production     3.15 mL g−1
+                                                                     CeO2
+                                Total H2 production         2.21 mL g−1
+                                                                     CeO2
+                                Total CO production         0.94 mL g−1
+                                                                     CeO2
+
+
+
+    1.1     Calculate the 𝛿 of equation (1) per mole ceria. (Note that throughout the task, you can
+            assume that gases have a molar volume of 22.4 L).
+
+Later on, it became clear that complete re-oxidation is not achieved in the cyclic process. Thus, the
+reduction equation has to be re-written as:
+                                      CeO2−𝛿𝑜𝑥 → CeO2−𝛿𝑟𝑒𝑑 + 𝛼 O2
+where 𝛿𝑟𝑒𝑑 is the non-stoichiometry after the reduction reaction and 𝛿𝑜𝑥 is the non-stoichiometry after
+re-oxidation.
+𝛼 signifies the oxygen exchange capacity of CeO2 and therefore also the fuel yield per cycle.
+
+    1.2     Provide the balanced equations for i) the reduction of CeO2−𝛿𝑜𝑥 to CeO2−𝛿𝑟𝑒𝑑 so that ex-
+            actly 1 mol of O-atoms is produced and for the re-oxidation by ii) CO2 and iii) H2 O to
+            CeO2−𝛿𝑜𝑥 , respectively.
+
+
+𝛼 depends on the temperature and the partial pressure of O2 . Δ𝑅 𝐻 for the reduction process is 950 kJ
+per mole of released O2 .

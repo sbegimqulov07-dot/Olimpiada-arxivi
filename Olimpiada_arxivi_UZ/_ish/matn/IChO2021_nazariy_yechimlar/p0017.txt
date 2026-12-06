@@ -1,0 +1,47 @@
+                                                                             Q2-3
+IChO
+
+
+
+                                                                                         English (Official)
+
+
+
+
+   A.2     The vibration of H2 is at 4161.0 cm−1 when reported as a wavenumber.                    8pt
+           Calculate the Δ𝐻 of the following equation at 𝑇 = 0 K in units of J mol−1 .
+
+
+
+
+           Assume that:
+              • only the vibrational energy contributes to the Δ𝐻.
+              • the 𝑘 values for H2 , HD, and D2 are identical.
+              • the mass of H to be 1 Da and the mass of D to be 2 Da.
+
+
+ 𝜇H2 = 1/2 Da, 𝜇HD = 2/3 Da, 𝜇D2 = 1 Da.
+             1   𝑘 𝜈         𝜇H       𝜈D  𝜇H
+ Using 𝜈 =     √ , HD = √ 2 and 2 = √ 2 are obtained.
+            2𝜋 𝜇 𝜈H2        𝜇HD       𝜈H2 𝜇D2
+ The frequency of the H2 vibration is 4161.0 cm−1 in units of wavenumbers.
+ Therefore, the frequencies of the molecular vibration for HD and D2 are calculated to be 3603.5 cm−1
+ and 2942.3 cm−1 , respectively.
+ The difference of the zero-point energies of eq. 4 is calculated to be
+ (4161.0 + 2942.3)/2 − 3603.5 = −51.9 cm–1 .
+ 𝐸 = 𝑁A ℎ𝜈 = 𝑁A ℎ𝑐𝜈 ̃ (𝜈:̃ frequency in wavenumbers), and therefore 𝐸 = Δ𝐻 ∘ = −621 J mol−1 .
+ 8 points in total:
+ 2 points for the correct vibrational frequency of HD
+ (1 point for the correct 𝜇 value of HD,
+                                          𝜈      𝜇H
+ 1 point for the correct formulation ( HD = √ 2 ) to calculate the vibrational frequency of HD),
+                                          𝜈H 2  𝜇HD
+ 2 points for the correct vibrational frequency of D2
+ (1 point for the correct 𝜇 value of D2 ,
+                                          𝜈D    𝜇H
+ 1 point for the correct formulation ( 2 = √ 2 ) to calculate the vibrational frequency of D2 ),
+                                          𝜈H2   𝜇D2
+ 2 points for the correct conversion from cm−1 to J mol−1
+ (partial points: 1 point for the correct conversion from cm−1 to J (𝑁A is missing)),
+ 2 points for the correct energy difference
+ (partial points: -1 point when the value is not divided by 2, -1 point when the sign is wrong).

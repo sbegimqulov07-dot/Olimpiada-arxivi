@@ -1,0 +1,55 @@
+                               38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 5: Atmosphere of the planets
+
+The solar system was born about 4.6 billion years ago out of an interstellar gas cloud,
+which is mostly hydrogen and helium with small amounts of other gases and dust.
+
+
+5-1. The age of the solar system can be estimated by determining the mass ratio
+    between Pb-206 and U-238 in lunar rocks. Write the overall nuclear reaction for
+    the decay of U-238 into Pb-206.
+
+
+5-2. The half-life for the overall reaction is governed by the first alpha-decay of U-238
+                       4
+    ( 238
+       92 U →
+              234
+               90 Th + 2 He), which is the slowest of all reactions involved. The half-life
+
+
+    for this reaction is 4.51 x 109 yr. Estimate the mass ratio of Pb-206 and U-238 in
+    lunar rocks that led to the estimation of the age of the solar system.
+
+
+Elemental hydrogen and helium are rare on Earth, because they escaped from the
+early Earth. Escape velocity is the minimum velocity of a particle or object (e.g., a gas
+molecule or a rocket) needed to become free from the gravitational attraction of a
+planet. Escape velocity of an object with mass m from the Earth can be determined by
+equating minus the gravitational potential energy, -GMm/R, to the kinetic energy,
+(1/2)mv2, of the object. Note that the m’s on both sides cancel and, therefore, the
+escape velocity is independent of the mass of the object. However, it still depends on
+the mass of the planet.
+
+
+        G: the universal constant of gravitation = 6.67 x 10-11 N m2 kg-2
+        M: Earth’s mass = 5.98 x 1024 kg
+        R: Earth's radius = 6.37 x 106 m
+
+
+5-3. Calculate the escape velocity for the Earth.
+
+
+5-4. Calculate the average speed, (8RT/πM)1/2, of a hydrogen atom and a nitrogen
+    molecule at ambient temperature. Compare these with the escape velocity for the
+    Earth. Note that the temperature of the upper atmosphere where gases can
+    escape into space will be somewhat different. Also note that photolysis of water
+    vapor by ultraviolet radiation can yield hydrogen atoms. Explain why hydrogen
+
+
+
+
+                                            8

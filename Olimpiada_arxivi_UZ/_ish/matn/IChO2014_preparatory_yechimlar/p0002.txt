@@ -1,0 +1,47 @@
+         46th International Chemistry Olympiad                            Preparatory Problem
+              Hanoi, Vietnam – 2014                                       Solutions
+
+PART I. THEORETICAL PROBLEMS
+
+Problem 1. Polar and non-polar molecules
+1. The net dipole moment µ is calculated as follows:
+                                       B
+
+                              µ1
+
+                                α                         µ
+                      A
+
+
+                                           µ2
+
+                                                              C
+
+                           µ 2 = µ12 + µ 22 + 2 µ1µ 2 cos α       (1)
+
+
+2.
+
+                                                   O                           C                 O
+2.1 The geometry of CO2 :
+      Because two bond moments of µCO have opposite directions and cancel each
+      other   out,   the    net     dipole      moment        for       CO2        is   zero.   Therefore:
+       µCO = 0
+          2
+
+
+
+                                                  H                                       H
+                                                                  αα==104
+                                                                          o0
+2.2 The geometry of H2S:                                               92 5
+
+
+                                                                     SO
+
+     From the general equation (1),
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                                     93

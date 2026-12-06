@@ -1,0 +1,64 @@
+                                                                                    S7-7
+Theory - SOLUTIONS
+
+
+                                                                                           English (Official)
+
+
+
+ 7.5 (cont.)
+                                   𝑘𝑎3       𝑘        𝑘
+                             1⋅        ∶ 1 ⋅ 𝑏3 ∶ 3 ⋅ 𝑐3 = 3 ∶ 2 ∶ 5 (1pt)
+                                  𝐾𝑀,𝐴      𝐾𝑀,𝐵     𝐾𝑀,𝐶
+
+ As 𝐾𝑀,𝐴 = 𝐾𝑀,𝐵 , also the following ratio of constants can be derived: 𝑘𝑘𝑎3 = 32 ⟹ 𝑘𝑎3 = 1.5𝑘𝑏3 .
+                                                                          𝑏3
+ In combination with the equation from the analysis of 3., we obtain the following expression:
+
+               1 ⋅ 𝑘𝑎3 + 1 ⋅ 𝑘𝑏3 + 3 ⋅ 170 = 2023 ⟹ 2.5𝑘𝑏3 = 1513 ⟹ 𝑘𝑏3 = 605 s−1 (1pt)
+
+
+ Therefore, 𝑘𝑎3 = 1.5 ⋅ 𝑘𝑏3 = 1.5 ⋅ 605 s−1 = 908 s−1 (1pt).
+ Now we can also find the ratio between 𝐾𝑀,𝐴 = 𝐾𝑀,𝐵 and 𝐾𝑀,𝐶 , which will be needed later:
+
+                      𝑘𝑏3   3𝑘𝑐3        𝐾𝑀,𝐵    5 ⋅ 𝑘𝑏3      5 ⋅ 605
+                          ∶      =2∶5 ⟹      =             =         = 2.97
+                     𝐾𝑀,𝐵 𝐾𝑀,𝐶          𝐾𝑀,𝐶   2 ⋅ 3 ⋅ 𝑘𝑐3   6 ⋅ 170
+
+
+ From the information given in 5., using the Arrhenius equation, the ratio between 𝑘𝑐3 and 𝑘𝑐2 can be
+ found:
+                   𝑘𝑐3    𝐴 ⋅ 𝑒−𝐸𝑐3 /𝑅𝑇      𝐸𝑐2 −𝐸𝑐3    1266 J mol−1
+                       = 𝑐3 −𝐸 /𝑅𝑇 = 𝑒 𝑅𝑇 = 𝑒 8.314 J mol−1 K−1 298 K = 1.667 (1pt)
+                   𝑘𝑐2    𝐴𝑐2 ⋅ 𝑒 𝑐2
+
+ As 𝑘𝑐3 is known, the value of 𝑘𝑐2 can be found: 𝑘𝑐2 = 170 s−1 /1.667 = 102 s−1 (1pt).
+ Since it is stated that two enzyme–substrate complexes dissociate back with the same rate constant,
+ two 𝑘𝑖2 are equal: 𝑘𝑎2 = 𝑘𝑏2 , 𝑘𝑎2 = 𝑘𝑐2 , or 𝑘𝑏2 = 𝑘𝑐2 . As 𝐾𝑀,𝐴 = 𝐾𝑀,𝐵 and 𝑘𝑎1 = 𝑘𝑏1 (from the
+ information given in 6.), using the definition of a Michaelis constant 𝐾𝑀,𝑖 = 𝑘𝑖2𝑘+𝑘𝑖3 , we get that
+                                                                                        𝑖1
+ 𝑘𝑎2 + 𝑘𝑎3 = 𝑘𝑏2 + 𝑘𝑏3 , i.e., 𝑘𝑎2 + 908 s−1 = 𝑘𝑏2 + 605 s−1 . This means that 𝑘𝑎2 can’t be equal to 𝑘𝑏2 .
+ Moreover, 𝑘𝑏2 can’t be equal to 𝑘𝑐2 = 102 s−1 , as in this case, 𝑘𝑎2 will become negative. Therefore,
+ the only option for equal 𝑘𝑖2 is that 𝑘𝑎2 = 𝑘𝑐2 = 102 s−1 (1pt). Thus, 𝑘𝑏2 is:
+
+               𝑘𝑏2 = 𝑘𝑎2 + 908 s−1 − 605 s−1 = 102 s−1 + 908 s−1 − 605 s−1 = 405 s−1 (1pt)
+
+
+ All the rate constants for SC are now known, thus, 𝐾𝑀,𝐶 can be calculated:
+
+                                𝑘𝑐2 + 𝑘𝑐3   102 s−1 + 170 s−1            −5
+                      𝐾𝑀,𝐶 =              =          7  −1 −1
+                                                              = 1.73 ⋅ 10 M (1pt)
+                                   𝑘𝑐1      1.57 ⋅ 10 M s
+
+ The ratio between 𝐾𝑀,𝐴 = 𝐾𝑀,𝐵 and 𝐾𝑀,𝐶 was calculated during the analysis of 4. Therefore:
+                                                               −5               −5
+                𝐾𝑀,𝐴 = 𝐾𝑀,𝐵 = 2.97 ⋅ 𝐾𝑀,𝐶 = 2.97 ⋅ 1.73 ⋅ 10        M = 5.14 ⋅ 10    M (1pt)
+
+
+ The only remaining constant is 𝑘𝑎1 = 𝑘𝑏1 :
+
+                                𝑘𝑏2 + 𝑘𝑏3   405 s−1 + 605 s−1            7 −1
+                  𝑘𝑎1 = 𝑘𝑏1 =             =            −5
+                                                              = 1.96 ⋅ 10 M s−1 (1pt)
+                                 𝐾𝑀,𝐵         5.14 ⋅ 10 M

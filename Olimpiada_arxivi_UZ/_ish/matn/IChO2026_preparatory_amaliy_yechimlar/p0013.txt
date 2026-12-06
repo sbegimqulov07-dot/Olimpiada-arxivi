@@ -1,0 +1,36 @@
+            The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+If s moles of AgHal are dissolved, molar concentration of other substances as follows at the
+equilibrium: NH3 – (5.64 – 2s) M, Ag(NH3 )+           −
+                                          2 – s M, Hal – s M. We can calculate s by using
+equilibrium constant as follows:
+                                                        𝑠2
+                                     𝐾 = 𝛽 ∙ 𝐾𝑠𝑝 =              .
+                                                   (5.64 − 2𝑠)2
+Solving quadratic equation for each Hal gives us the following results:
+
+                                    Cl                         Br                          I
+
+       𝜷 ∙ 𝑲𝒔𝒑                  4.43·10-3                   1.34·10-5                  2.13·10-9
+
+         s, M                     0.331                      0.0205                    2.60·10-4
+
+Q4. Results of qualitative reactions are as follows:
+
+
+
+
+ #                 Mixture content                                      Observations
+
+ 1    70 μL of solution A + 70 μL of BaCl2              no changes
+
+ 2    70 μL of solution A + 70 μL of AgNO3              white precipitate is formed, which is
+                                                        soluble in NH3 solution (#2 + NH3)
+
+ 3    70 μL of solution A + 70 μL of NaNO2 +            coloring the solution yellowish (due to
+      70 μL of HCl                                      nitrosylation of amino acid)
+
+ 3* 70 μL of solution KI + 70 μL of NaNO2 +             coloring the solution brown (it is provided
+    70 μL of HCl                                        for distinguish from #3)
+
+                                                   13

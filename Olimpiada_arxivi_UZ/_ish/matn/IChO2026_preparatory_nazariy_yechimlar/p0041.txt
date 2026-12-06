@@ -1,0 +1,66 @@
+            The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 11. Fluorescence, phosphorescence and quenching
+1. The absorbed photon excites the electron from the ground state (S0) to an excited state (S1).
+During this process, the molecule absorbs high-energy (short-wavelength) light. Before
+fluorescence occurs, the excited molecule loses some energy non-radiatively (as heat or
+vibration). The correct answer is lower than that of fluorescence.
+
+
+2. ISC efficiency increases when the energy gap between S1 and T1 is small, because the smaller
+the gap, the easier the spin-orbit coupling is, hence the more probable transition between the two
+states. The correct answer is lower.
+
+
+                                             𝑑[S∗ ]
+3. The rate of decay: − 𝑑𝑡 = 𝑘F × [S ∗ ] + 𝑘IC × [S ∗ ] + 𝑘ISC × [S ∗ ]
+
+=(𝑘F + 𝑘IC + 𝑘ISC ) × [S ∗ ]
+So, n([S ∗ ]) = 1 and 𝑘obs = (𝑘F + 𝑘IC + 𝑘ISC )
+According to the first order kinetic equation:
+[S∗ ]                                                                                1              1
+        = [S ∗ ] × 𝑒 −𝑘obs 𝑡 = [S ∗ ] × 𝑒 −𝑡/𝜏0 → 𝜏0 = 𝑘                                   = 𝑘 +𝑘 +𝑘
+ 𝑒                                                                                   obs       F    IC    ISC
+
+
+
+                     𝑟                          𝑘 ×[S∗ ]                        𝑘
+4. φ0 = 𝑟 +𝑟 F+𝑟                     = (𝑘 +𝑘 𝐹+𝑘                ∗
+                                                                        = 𝑘 +𝑘 F+𝑘
+             F       IC        ISC        F      IC     ISC )×[S ]         F    IC       ISC
+
+
+
+                      𝑟                                     𝑘 ×[S∗ ]                                𝑘
+5. φ = 𝑟 +𝑟 +𝑟F                         = (𝑘 +𝑘 +𝑘F +𝑘 [Q])×[S∗] = 𝑘 +𝑘 +𝑘 F +𝑘 [Q].
+            F    IC        ISC +𝑟Q             F       IC    ISC   Q                       F   IC   ISC    Q
+
+
+
+
+     𝜑      𝑘F +𝑘IC +𝑘ISC +𝑘Q [Q]                                  𝑘
+6. 𝜑0 =                                         = 1 + 𝑘 +𝑘 Q+𝑘                 [Q]
+                     𝑘F +𝑘IC +𝑘ISC                            F    IC    ISC
+
+
+
+
+7. The emission lifetime (τ) depends on the concentration of Q as follows:
+
+                                          1                      1             1
+                                 𝜏=                =                          → = (𝑘F + 𝑘IC + 𝑘ISC )+𝑘Q [Q]
+                                        𝑘obs           𝑘F + 𝑘IC + 𝑘ISC +𝑘Q [Q] 𝜏
+
+Using the obtained linear dependence:
+𝑘F + 𝑘IC + 𝑘ISC = 3.85 × 108 s −1 , 𝑘Q = 1.26 × 1010 M −1 s−1
+
+                               𝑘 [Q]                           1.26 × 1010 × [𝑄]
+8. 0.5 = 𝑘 +𝑘 +𝑘Q                             = 3.85 × 108 + 1.26 × 1010 × [𝑄] → [Q] = 0.0306 M
+                 F        IC     ISC   +𝑘 [Q]
+                                         Q
+
+
+
+
+                                                                                    41

@@ -1,0 +1,51 @@
+                                   RD
+                          THE 23        INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+
+PROBLEM 5
+Halogen derivatives of hydrocarbons
+         After passing 0.25 mol of hydrocarbon A over heated pumice (950 K) in an iron pipe,
+                                                               3
+compound B in yield of 80 % (i. e. 15.4 g) and 2.4 dm of hydrogen, (295 K, 102 kPa) were
+obtained.
+         B and hydrogen are the only products. A mixture of halogen derivatives C, D, E, F
+and G is produced from B by reaction with a halogen in presence of a Lewis acid.
+Compounds C to G contain each one halogen atom more then the preceding compound.
+For the compounds C to F only one of the possible isomers is formed. In compound G
+there is no such preference and its three isomers G1, G2 and G3 are found in the mixture.
+Compounds C to F racemize easily so that no optical isomerism occurs. However
+racemization is difficult for G1, G2, and especially for G3. In the mass spectrum of E only
+three isotopic peaks were observed. Their relative intensities are 1: 1: 0.3.
+
+
+Information:
+-   kortho > kpara in compound B.
+-   The effect of the first halogen in the ring: kpara > kortho.
+-   Compounds D and F in one of their conformations have a center of symmetry.
+-   The contribution of carbon and hydrogen isotopes in the mass spectrum of E are
+    negligible.
+-   Natural abundance of halogen isotopes:
+    19
+         F = 100 %;
+    35                   37
+         Cl = 75.53 %;    Cl = 24.47 %;
+    79                   81
+     Br = 50.54 %;        Br = 49.46 %;
+    127
+         I = 100 %.
+
+
+5.1 Give the structures of A, B, C, D, E, F, G1, G2 and G3.
+5.2 Explain your choice for the halogen.
+5.3 Draw and label stereo-formulas of the rotational isomers of D for Φ = 0, π/2, π, and
+         3 π/2, where Φ denotes the dihedral or torsional angle in radians and ϑ = 0 describes
+         the configuration with maximal energy.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2             482
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

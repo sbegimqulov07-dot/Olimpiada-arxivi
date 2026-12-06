@@ -1,0 +1,49 @@
+                                                                                      Candidate: AAA-1
+
+
+2.   Place the π electrons for model 1 in the previous diagrams and express the total energy of the π
+     system in model 1, as a function of h, me and d.
+
+
+
+
+E(1) =
+
+
+3.   Place the π electrons for model 2 in the previous diagrams and express the total energy of the π
+     system in model 2, as a function of h, me and d.
+
+
+
+
+𝐸(2) =
+
+
+
+The conjugation energy is the total energy of the actual π system, minus the sum of the energies of
+ethylene molecules involving the same number of electrons.
+
+4.   Express the conjugation energy ΔEc of butadiene, as a function of h, me and d.
+
+∆𝐸c =
+
+
+
+
+Models 1 and 2 are too simplistic. A new model will be detailed in the following.
+
+5.   Draw three other resonance structures of butadiene using Lewis notation.
+
+
+
+
+To take into account the size of carbon atoms, model 2 is now modified into model 3, as follows:
+- the new length of the well is L and is located between the abscissa 0 and L;
+- the carbon atoms are located at the abscissas L/8; 3L/8; 5L/8 and 7L/8.
+For each level n, the π wavefunction is:
+                                                 2     𝑛𝜋𝑥
+                                       𝜓n (𝑥) = √ sin (    )
+                                                 𝐿      𝐿
+
+
+51st IChO – Theoretical Exam                                                                        9

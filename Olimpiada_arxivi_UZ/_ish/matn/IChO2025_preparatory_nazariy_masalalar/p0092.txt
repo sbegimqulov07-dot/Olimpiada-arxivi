@@ -1,0 +1,73 @@
+                                                 21. Cloud seeding
+
+
+
+                     "Cloud seeding is a chemistry experiment in the sky." - Robert Brown
+
+
+
+
+       Rainfall plays a crucial role in the environment, especially for arid regions such as the
+
+       UAE which are characterised by their desert climate and scarce natural water resources.
+
+       In   this   context,      enhancing    precipitation     through      scienti   c   and   technological
+
+       interventions   is   of   immense     interest.   Recently,   the   UAE   has   undertaken    ambitious
+
+       initiatives, such as cloud seeding, to induce and increase rainfall.
+
+
+
+       One of the forms of seeding technology is ice nucleating particles (INP), which induce ice
+
+       formation in clouds, leading to rain through formation of small crystals of ice.
+
+
+
+       Let's consider that the average surface temperature in the UAE during July is                45 ° C. The
+       temperature of the atmosphere decreases linearly by                 6. 5 ° C for each 1000 metres of
+       altitude, and atmospheric pressure changes with height as:
+
+
+                                                    P
+                                                 ln P0 = 0. 139 ⋅     h
+       where P0 is the pressure at h = 0 and h is in km. The melting temperature of ice, Tm,
+
+
+       changes with pressure as:
+
+
+                                         P                  4      −1
+                                       T − 273 = −1. 34 ⋅ 10 kPa K
+                                        m
+
+
+
+       which comes from the Clausius equation and is the borderline between ice and liquid
+
+       water on the phase diagram.
+
+
+
+       (a) At what height will ice clouds form, considering the average temperature in the
+
+       UAE?
+
+
+
+       Even if the (p,T) condition for ice formation is met on the phase diagram, water can
+
+       remain in the liquid state. This is known as supercooled liquid, and occurs since the
+
+       nucleation (crystallisation) to form ice cannot begin due to a lack of impurities providing
+
+       nucleation sites to initiate crystallisation.
+
+
+
+
+     57th IChO 2025, UAE
+fi
+                                                                                                  Page 92 of 119
+     Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

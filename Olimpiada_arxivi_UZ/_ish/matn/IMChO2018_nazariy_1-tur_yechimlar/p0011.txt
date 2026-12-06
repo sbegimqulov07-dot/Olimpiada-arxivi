@@ -1,0 +1,40 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+1st theoretical tour                                                                          Solutions
+3.    Data analysis reveals that absorbance is not directly proportional to the concentration despite
+BLB law implies it. Perhaps there is a systematic error (bias). It is the case! This is linear
+dependence but shifted to 0.04. Thus, εW = (1.08-0.56)/(0.002-0.001)/1 = 520 M-1cm-1. Positive
+bias in UV-vis spectroscopy could be due to additional absorbance or scattering of light. For
+instance, between calibration to pure water and direct measurement of solution absorbance surface
+of a cuvette is fingered (1 point).
+4.    Above all, we calculate concentration of W at the end point. Using data from the table
+c(W, t = ∞) = 0.681/0.5/520 = 0.00262 M which is two times bigger than the initial concentration of
+X. This means that 2 two equivalent molecules are obtained at the first or the second step (only this
+assumption is in agreement with the statement of the problem). Both variants X → Y → 2W and
+X → 2Y → 2W are acceptable (2 points).
+5.    One can notice that the maximum of absorbance comes very rapidly in comparison with total
+time. So, as a good approximation we could assume that at the point of maximum only substance Y
+is in solution. Then εY = 2.883/0.00131/0.5 = 4400 M-1cm-1 if the scheme with production of
+1 molecule of Y is taken and εY = 2200 M-1cm-1 otherwise (1.5 points).
+6.    There is only 1 intermediate substance, so 2 rate constants (k1 and k2) are to be estimated.
+When final product is not produced in significant amount, absorbance is as follows:
+A = c0(X)exp(-k1t)εXl + c0(X)[1 - exp(-k1t)]εYl. In case the scheme X → 2Y is taken, the second
+sum and gains multiplier 2. For the moment t = 2 min and εY = 4400 M-1cm-1 k1 = 0.43 min-1. This
+value doesn’t depend on the scheme considered (1 point).
+      Estimation of the second constant cannot be performed in the same way. Correct way is to
+calculate the composition of the solution at large times (assuming X is run out) followed by usage
+of expression c(Y, t1)/c(Y, t2) = exp[k2(t2 - t1)]. Calculation using last two suggested moments
+(50 min and 100 min) gives rise to k2 = 0.0062 min-1 that also doesn’t depend on the kinetic scheme
+(1.5 points, 2.5 points in total).
+      Calculation in approach that at t = 10 min only substance Y is in the solution followed by its 1
+order decay is also acceptable. This approximation leads to k2 = 0.0064 min-1 (by t = 100 min).
+7.    As the intermediate substance does not absorb light at wavelength λ2, the plot has 2 branches.
+Fast decrease (almost to zero) of absorbance due to fast decay of X and slow increase as W is being
+produced. It is obligatory to demonstrate on the plot that absorbance at the end is two times bigger
+than one at the beginning, because isosbestic wavelength is considered (0.5 points for 2 branches
+with correct monotony, 1 point for indicating two times increase of absorbance, 1.5 points in total):
+                                          A(t = ¥) e W lc( W )
+                                                  =            =2
+                                          A(t = 0) e X lc( X)
+
+
+                                                   - 11 -

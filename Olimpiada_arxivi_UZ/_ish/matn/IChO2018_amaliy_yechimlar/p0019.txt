@@ -1,0 +1,61 @@
+                                                                            XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+P2.2 In the following table, record your experimental results, the corrected temperature and
+     calculate the reaction times normalized to 25 °C for concentration set #2.
+Note: Just as the tolerance for correct values in titration is ±0.1 cm3, the tolerance for the correct
+      values of the normalized times in the concentration set #2 is ±3.0 s.
+           (Use as many replicates as you consider necessary; you do not need to fill in all the rows.
+           Points will be awarded for the accepted value only.)
+
+                                               Displayed       Corrected          Reaction time
+                         Reaction time
+                                              temperature     temperature       normalized to 25 °C
+              Repli-          [s]
+                                                  [°C]           [°C]
+               cate         1 decimal                                                    [s]
+                                                1 decimal      1 decimal
+                              place                                             3 significant figures
+                                                  place          place
+
+                 1             71.9                27.9              27.8               86.6
+
+                 2             70.6                27.9              27.8               85.1
+  Conc.
+  set #2         3             72.5                27.8              27.7               86.8
+
+                          Accepted value of the normalized reaction time
+                                                                                        86.2
+                                                 for concentration set #2
+
+
+P2.3   Based on the procedure and on the concentrations of the stock solutions (specified in the list
+       of chemicals and in Part I. of the Procedure), calculate the initial concentrations of cysteine,
+       copper and H2O2 in both concentration sets.
+       Express the accepted reaction times (t1 and t2) from P2.1 and P2.2 in minutes and calculate
+       the corresponding reaction rates (v1 and v2), expressed as the rates of the consumption of
+       the cysteine concentration, in mmol dm−3 min−1. You can assume that the rate of cysteine
+       consumption during the reaction is constant.
+       If you cannot find the reaction rates, use the value 11.50 for conc. set #1 and 5.500 for conc.
+       set #2 in further calculations.
+
+                               Initial concentrations
+                                                                 Accepted
+                                     [mmol dm−3]
+                                                               reaction time        Reaction rate
+                                  3 significant figures            [min]          [mmol dm−3 min−1]
+                                                                4 significant     4 significant figures
+                                       Copper
+                         Cysteine                     H2O2         figures
+                                        [Cu]
+
+        Conc. set #1                                  14.0            1.137              2.902
+                           3.30         0.100
+        Conc. set #2                                  8.00            1.437              2.296
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                         18

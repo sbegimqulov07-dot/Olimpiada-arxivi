@@ -1,0 +1,45 @@
+if the pH values of the solutions were adjusted to alkaline range prior to the experiment.
+Or,
+        10Ca(NO3)2 + 2NaF + 6 Na2HPO4 → Ca10(PO 4)6F2 ↓+ 14 NaNO3 + 6 HNO3,
+without the pH adjustment. The equation gives a clear evidence of acidification. Note that
+this is not favorable for fluorapatite formation, since it is rather soluble in acidic solutions.
+
+
+c) Dissociation of Ca(NO3)2 and Na2HPO4 gives 3 ions for calcium- and phosphorous-
+containing salts, and two ions in the case of NaF. Then, the overall concentration of ions at
+the right and the left sides of the membrane is:
+       c = 5·10–3·3 + 2·10–3 + 3·10–3·3 = (15 + 2 + 9)·10–3 = 2.6·10–2 M = 26 mol/m3.
+                         p = cRT = 26 mol/m3·8.31·298 = 6.44·104 Pa.
+
+
+
+
+Problem 16. FRUITS, VEGETABLES, ATOMS
+
+1. a) Since tomatoes touch each other in layers A and B, regular n-polygons (where n is
+the number of the nearest neighbors) with touch points located in the middle of their sides
+define the square relevant to one tomato. Among n-polygons only squares and hexagons
+fill space without voids. Therefore, φ = Stomat/Spolygon. R is the radius of vegetable or fruit
+(hereunder).
+                         Ssquare = 4R2, Shexagon = 2 3 R2. Stomat = π R2.
+
+                                  p                   p
+                           jA =     » 0.7854 ; j B =     » 0.9069
+                                  4                  2 3
+
+
+b) Type B.
+
+
+2. a) The density of a packing can be estimated as the ratio of the volume of all tomatoes
+(Z) with the radius R filling the space inside of an arbitrarily chosen bulk polyhedron (P) of
+a certain volume VP.
+
+                                              4pZR3
+                                           j=
+                                               3 × VP
+
+
+
+
+                                               123

@@ -1,0 +1,36 @@
+                                      Preparatory Problems IChO 2012
+c) Use the highest occupied and lowest unoccupied energy levels to predict the wavelength of
+   light that can be used to excite a -electron from the highest energy occupied state to the
+   lowest energy unoccupied state for each species.
+d) The molecule in carrots that makes them appear orange is -carotene. Use the particle in a
+   box model to predict the energy gap between the highest occupied state and the lowest
+   unoccupied state. Use this energy to determine the maximum wavelength for absorption of
+   light by -carotene. Use a length for -carotene of L = 1850 pm.
+
+
+
+
+                                         trans--carotene
+       Some molecules have cyclic conjugated -systems. Benzene and coronene are examples
+of such molecules.
+
+
+
+
+       For molecules with “circular” -electron distributions, the quantized energy levels are
+given by Eq. 2.
+                                                n2h2
+                                       En                                         (Eq. 2)
+                                              8 2 me R 2
+       In this case, the quantum number n has integer values between 0 and  and R is the
+radius of the ring in meters. Unlike the linear particle in a box problem, the circular problem
+allows for both positive and negative integer values for n for clockwise and counterclockwise
+motion. Also, for the circular problem, n = 0 is an eligible quantum state. For this problem,
+assume that the ring radii are 139 pm for benzene and 368 pm for coronene.
+e) Describe the benzene’s -electron system using the particle-in-the-ring equation for energy
+   levels. Draw a diagram depicting all occupied energy levels as well as the lowest-unoccupied
+   energy level. When building the energy levels, keep in mind the Pauli principle for electron
+   pairing and that there may be several states with the same energy referred to as degenerate
+
+
+                                                   28

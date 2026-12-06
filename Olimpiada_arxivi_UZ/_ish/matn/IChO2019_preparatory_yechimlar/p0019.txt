@@ -1,0 +1,59 @@
+               𝐸°(Fe3+ /Fe2+ ) + 𝐸°(Ce4+ /Ce3+ ) 1 𝑅𝑇      [Fe2+ ][Ce3+ ]
+     𝐸e.p. =                                    −      ln ( 3+            )
+                               2                  2 𝐹      [Fe ][Ce4+ ]
+                        𝐸°(Fe3+ /Fe2+ ) + 𝐸°(Ce4+ /Ce3+ )
+                     =
+                                        2
+     then:
+                                       0.53 + 1.09
+                                𝐸e.p. =              = 0.81 𝑉 /𝑆𝐶𝐸
+                                            2
+     Note: such a formula WILL NOT be expected to be known by heart for the competition
+     exam but the simple use of Nernst equation as it is demonstrated here could be required.
+
+7. According to the value of the potential at the equivalence point (0.81 V /SCE), we can use
+   the following indicators that exhibit the standard potential the closest to this value: 5,6-
+   dimethy-l,10-phenanthroline and 4-ethoxychrysoidine hydrochloride.
+
+8.
+
+
+
+
+9. According to the values of the diameters given in the text of the problem, the product F
+   seems to be smaller than G: F is then the main one that can be synthesized in laumontite.
+
+
+
+Problem 11. The mineral of winners
+1. To determine the formula of pyromorphite, its molar mass needs first to be calculated:
+         𝑚         𝑚             𝑚    𝑍          𝑀𝑍
+     𝜌 = 𝑉 = 𝑎𝑏𝑐×𝑠𝑖𝑛𝛽 and 𝑛 = 𝑀 = 𝑁 i.e. 𝑚 = 𝑁 then:
+                                          A       A
+
+
+           𝜌 × 𝑁A × 𝑎𝑏𝑐 × 𝑠𝑖𝑛𝛽
+     𝑀=                           = 1356 g mol−1
+                     𝑍
+     The cation A can be identified from the reaction with potassium iodide. Using the problem
+     data and the molar mass of the mineral, the number of moles of the mineral in solution can
+     be calculated: in 1.000 g of solid, there is 1 / 1356 = 7.375·10‒4 mol of pyromorphite.
+     1.224 g of KI, that is 1.224 /1 66 = 7.37·10‒3 mol. Hence, the ratio between both reagents
+     is 7.37·10‒4 × 5 / 7.375·10‒3 = 0.500 and the reaction between both reads:
+                                           A2+ + 2 I‒ = AI2
+     The molar mass of the precipitate is then 1.700 / 3.688·10‒3 mol = 461 g mol‒1 and we can
+     finally calculate the molar mass of A: M(A) = 461 ‒ (2 × M(I)) = 207 g mol‒1. We can
+     deduce: A = Pb.
+     To determine B: M(B) = 1356 ‒ 5 × 207 ‒ 3 × 95 = 36 g mol‒1. Therefore, B = Cl and the
+     formula of pyromorphite is Pb5(PO4)3Cl.
+
+2. PbI2(s) + 2I‒(aq) = PbI42‒(aq)
+
+3. M(C) = 207 / 3.98 = 52 g mol‒1. Therefore, C = Cr.
+
+     Pb2+(aq) + SO42‒(aq) = PbSO4 (s)
+     Cr3+(aq) + 3 NH3(aq) + 3 H2O(l) = Cr(OH)3(s) + 3 NH4+(aq)
+
+
+
+51st IChO – Preparatory problems – Solutions                                                19

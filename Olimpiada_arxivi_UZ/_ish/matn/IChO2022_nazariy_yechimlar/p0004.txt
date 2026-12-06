@@ -1,0 +1,67 @@
+Theory-Marking Scheme
+
+
+                                                                        M2-1         English (Official)
+
+[Marking Scheme] Chromium in Ancient and Modern Times
+ 2.1 (2.0 pt)
+
+   A: 8 B: 16
+
+   2 points in total, each correct assignment 1 point
+
+
+
+ 2.2 (1.0 pt)
+
+   Fe (or iron)
+
+
+
+ 2.3 (6.0 pt)
+ Fe3+ ∶ 7, Cr3+ ∶ 9
+ Solution 1:
+                                             2+         3+          3+
+ Assume there are 𝑥 Fe ions (including Fe and Fe ) and 𝑦 Cr ions in a cubic cell, then
+                                      𝑥    63.6 × (52.00 × 2 + 16.00 × 3)
+                                        =
+                                      𝑦    36.4 × (55.85 × 2 + 16.00 × 3)
+                            𝑥
+ which gives the result:      = 1.66
+                            𝑦
+ Considering that the total amount of the cations in each crystal cell is 24, it can be obtained
+                                               (1 + 1.66)𝑦 = 24
+ which gives the result: 𝑦 ≈ 9
+                           3+
+ Thus, the amount of Fe occupying the octahedral vacancies is
+                                                  16 − 9 = 7
+ Solution 2:
+                                            2+         3+                                         3+
+ Assume there are 𝑥 Fe ions (including Fe and Fe ) in the final compound, then, the number of Cr
+ should be 3−𝑥 because the summary of A+B should be 3 in AB2 O4 , and the formula of the compound
+ should be Fe𝑥 Cr3−𝑥 O4 , then
+                                    𝑥     63.6 × (52.00 × 2 + 16.00 × 3)    5
+                                        =                                 =
+                                 3−𝑥      36.4 × (55.85 × 2 + 16.00 × 3)    3
+ which gives the result: 𝑥 = 1.875
+                  2+                                                          3+
+ Accordingly, Fe in the tetrahedral vacancies is 1, and the number of Fe in the octahedral vacancies
+ is
+                                          𝑥 − 1 = 1.875 − 1 = 0.875
+                         3+
+ and the number of Cr occupying the octahedral is
+                                          3 − 𝑥 = 3 − 1.875 = 1.125
+                                  2+                           3+        3+
+ In one unit cell, there are 8 Fe , thus the numbers of Fe and Cr are
+                                8                           8
+                                   × 0.875 = 7     and        × 1.125 = 9
+                                1                           1
+ respectively.
+ 6 points in total
+ 2 points for the correct molar ratio of Fe/Cr
+                                                      3+
+ 1 point for the correct result of the amount of Cr
+ 1 point for the correct result of the total amount of Fe
+                                                       3+
+ 1 point for the correct result of the amount of Fe
+ 1 point for the correct result of the number of Fe3+ and Cr3+ in the B sites of one unit cell

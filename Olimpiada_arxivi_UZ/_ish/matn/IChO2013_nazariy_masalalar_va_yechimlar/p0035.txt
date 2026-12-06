@@ -1,0 +1,42 @@
+ 6. Determine the positions of substituents H, Me, and R.
+Your work:
+H atom bound to the 4th or 5th C atom would mean the loss of chirality, thus it is
+unambiguously attributed to the 3rd C atom.                                                           1p
+It is needed to decide about the amino group forerunning the heterocyclic
+nitrogen to attribute the positions of the other two substituents.
+Nitrogen is included in the cycle due to the reaction of an amino and formyl
+groups, the latter appearing as a result of the oxidative deamination.                                1p
+The size of the cycle suggests it was the α–amino group, thus:
+the 3rd position – Н; the 4th position – Me; the 5th position – R.                                  1+1 p
+
+
+                                      R       N
+                                                                                           Total:     4p
+
+7. Draw structural formulae of C and X with stereochemical details. Mark every
+stereocenter of X with either R or S.
+Moving backwards (X→D) one gets that C is (3R)-3-methyl-D-ornithine:     2.5 p
+                                          O
+                            R                                       HOOC
+                                              H                                      NH2
+      R    N                    NH2                                        NH2   C
+Stereochemistry of C is derived from that of the above cyclic fragment with an
+account that no isomerization occurs on the way from C to X.
+Both amino groups of lysine can form the peptide bond with the carboxylic
+group of C. Still, involvement of only the ε-amino group will provide X as α-
+amino acid. X is pyrrolysine, the 22nd amino acid of the genetic code:                              2.5 p
+
+                                                           (R)
+
+                                                  H
+                         HOOC (S)                 N               (Z)
+                                                          (S) N
+
+                                 NH2                  O
+                                                                          Total:                       5p
+           Penalty for each wrong or no decision about the stereocenter (R or S)                    -0.5 p
+
+
+
+
+                                                  35

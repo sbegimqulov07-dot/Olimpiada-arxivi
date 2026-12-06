@@ -1,0 +1,44 @@
+50th International Mendeleev Olympiad, 2016                                                                       Moscow
+2nd theoretical tour                                                                                             Solutions
+Problem 2 (authors Yu.S. Golovko, B.N. Garifullin)
+1.    Water is always present in fresh meat (e.g. the intercellular liquid in myocites). The peptide
+bonds are hydrolyzed when collagen is being heated in the presence of water, which results in
+shorter fragments forming gelatin (1 point):
+                     H        O       R2                                H        O                O
+                     N                         R4 + H O                 N                 + R              NH2
+                R3                N                  2             R3                OH       4
+                         R1       H        O                                R1                        R2
+2.    Fresh-killed meat being practically free of MMb+, its two colors (reach-read outside and
+deep-rep inside) are due to the other myoglobin forms: Mb и MbO2. The external part of a meat
+slab being in contact with oxygen, MbO2 is found there, whereas Mb is the dominating form in the
+inner parts lacking oxygen and containing intercellular water. The grey color of MMb+ can be
+determined based on the Well done steak appearance or on general considerations (browning of
+apple slices, the coloration of a number of iron(III) compounds).
+      Then the Extra-rare or Blue steak mostly contains MbO2, and the Well done is rich in MMb+,
+though having also a significant fraction of denatured myoglobin. Nothing definite can be decided
+in the case of the Medium steak. Overcooking leads to complete myoglobin denaturation
+(T>100°С!) accompanied by partial coaling of organic compounds (0.75 point for each variant, 3
+points in total).
+           The degree of steak doneness                  Myoglobin form(s)
+             Extra-rare or Blue (bleu)                         MbO2
+             Medium (demi-anglais)                      Mb, MbO2 or MMb+
+               Well done (bien cuit)                           MMb+
+                                            Pending. Indication of any form is considered
+             Overcooked (trop cuit)
+                                                         as a wrong answer
+3.    Fats have relatively high melting points and start melting when heated above 45ºC. This
+process mostly determine the steak succulence. Complete non-enzymatic hydrolysis of
+disaccharides affording monosaccharides is impossible under sous-vide conditions; starch is a
+vegetational polysaccharide; testosterone can be obtained non-enzymatically only by means of fine
+organic synthesis. Moderate heating of a meat slab does not allow occurring this reaction (1 point).
+4.    Values of p, q, and r can be found exactly, which is better than enumeration of possibilities.
+Number 48 can be represented as a product of prime numbers: 13·24·3. Since the sum of p, q, and r
+is even, variants with two odd numbers (1 and 1, 1 and 3) in the triple can be neglected. Thus, 2, 4,
+and 6 are unambiguously found for p, q, and r.
+      Range limits of hydrogen mass content in all possible compounds need to be found in order to
+attribute the above values to p, q and r. C4H6O2 is characterized by the highest hydrogen mass
+content (7.03%). The nearest wm(H) value of 6.43% is found for C2H6O4. Thus, the molecular
+formula of X is C4H6O2 (2 points).
+
+
+                                                          - 20 -

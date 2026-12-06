@@ -1,0 +1,51 @@
+                            THE FOURTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Moscow 1972, Soviet Union
+
+
+
+
+PROBLEM 6
+      Organic compound A is 41.38 % carbon, 3.45 % hydrogen and the rest is oxygen.
+Compound A when heated with ethanol in the presence of an acid yields a new substance B
+which contains 55.81 % carbon, 6.97 % hydrogen, and oxygen.
+      The initial compound A when allowed to react with hydrobromide yields product C
+which on boiling in water gives substance D containing 35.82 % carbon, 4.48 % hydrogen,
+                                                                                    3
+and oxygen. An amount of 2.68 g of substance D required reacting with 20 cm of a 2 N
+solution of potassium hydroxide.
+
+
+Problems:
+1. Determine structural formulas of all the above mentioned substances A, B, C and D.
+     Use the finding that compound A splits off water when heated.
+2. Write chemical equations for the above reactions.
+
+
+Relative atomic masses: Ar(H) = 1;      Ar(C) = 12;    Ar(O) = 16;    Ar(K) = 39.
+
+
+
+
+SOLUTION
+1.    Stoichiometric formulas of compounds:
+      A : CxHyCz
+                   41.38 3.45 55.17
+      x:y:z =           :    :      = 1:1:1
+                    12     1   16
+      B : CmHnOp
+                    55.81 6.97 37.22
+      m:n:p =            :    :      = 2 : 3 :1
+                     12     1   16
+      D : CaHbOc
+                   35.82 4,48 59.70
+      a:b:c =           :    :      = 4 : 6 : 5
+                    12     1   16
+
+              3
+      20 cm of 2 N KOH correspond 0.04 / v mol of substance D and it corresponds to
+      2.68 g of substance D
+      v = 1, 2, 3, ...
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             45
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

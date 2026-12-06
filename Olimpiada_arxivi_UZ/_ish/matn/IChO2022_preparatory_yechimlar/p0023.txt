@@ -1,0 +1,38 @@
+21-3-2
+
+
+
+
+21-3-3    (b) SN1 reaction
+21-3-4
+
+
+
+
+Problem 22. Recyclable Plastic—Turning Waste into Treasure
+22-1
+
+
+
+
+              1                                      2
+22-2     69
+     Since it is ‘at most’, considering that m1 > m2 >> n1 > n2 and the values are quite different, if
+there are 3 different kinds of dehydrogenation product A, the alkene metathesis may produce at most
+6 different kinds of fragments:
+
+
+
+
+    Similarly B may produce at most 8 different kinds of fragments, and the cross alkene metathesis
+product contains at most 6×8 = 48 possibilities. However, dehydrogenation product A can also form
+self-recombinant products, at most C62 + 6 = 21 possibilities. Therefore the polymer alkene mixture
+C contains at most 48 + 21 = 69 possibilities.
+     *Notice that mixture C is alkene, which allows C=C double bond position isomerism.
+22-3 24
+     When the light alkane added is n-hexane, it can only break into 5 different types of fragments
+(C1 ~ C5 residues), and since hydrogenation erases all the C=C double bond isomers, there are 11
+different kinds of cross product (the length of alkane product varies from C78 ~ C88), then about self-
+recombinant of A, another 13 possibilities should be considered (the length of alkane product varies
+
+                                                                                                     22

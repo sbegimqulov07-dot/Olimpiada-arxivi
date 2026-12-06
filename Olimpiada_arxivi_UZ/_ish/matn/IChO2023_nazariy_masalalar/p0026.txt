@@ -1,0 +1,56 @@
+                                                                                Q5-1
+Theory
+
+
+                                                                                          English (Official)
+
+Hydrodesulfurization
+
+
+                                               7% of total
+                   Question      5.1     5.2    5.3      5.4     5.5     5.6     Total
+                   Points        2.5     3      3.5      5       8       12.5    34.5
+                   Score
+
+
+
+The production of sulfur-free fuels is the general trend towards lowering the emission of sulfur-
+containing compounds that are toxic to the environment. To remove sulfur, the hydrogen-assisted
+hydrodesulfurization process is used at the refineries.
+
+    5.1     Draw the structure of products A to E of thiophene hydrodesulfurization, know-        2.5pt
+            ing that A and B are cyclic regioisomers and C is cyclic.
+
+
+
+
+                            Figure 1. Thiophene hydrodesulfurization process.
+
+
+
+
+Sulfur has two most common natural stable isotopes, 32 S and 34 S, with a relative molar abundance of
+𝜒(32 S) = 94.8% and 𝜒(34 S) = 4.37%, respectively. For hydrogen, the stable natural isotopes are 1 H and
+2
+  H(D), with a relative molar abundance of 𝜒(1 H) = 99.986% and 𝜒(2 H) = 0.014%, respectively.
+
+    5.2     Considering only the isotopes listed above, list all isotopologues of H2 S.           3pt
+
+
+    5.3     Considering only the isotopes listed above, list all isotopologue of H2 S contain-    3.5pt
+            ing simultaneously D and 34 S nuclei and for each calculate the respective rela-
+            tive molar abundance in %.
+
+
+
+The desulfurization is a catalytic process typically carried out over MoS2 supported on SiO2 (MoS2 /SiO2 )
+catalyst. To study the surface of the catalyst, isotope exchange methods can be employed. The isotope
+exchange reaction takes place at the gas-solid interface, resulting in the exchange of the surface atoms
+exclusively. In a first approximation, the bulk atoms do not participate in the exchange (Figure 2).
+
+
+In the experiment, the isotope exchange between the MoS2 /SiO2 catalyst (Mo mass fraction
+𝑤Mo = 4.280 wt.%, initially containing only 32 S) and gaseous isotopically-labeled H2 34 S was stud-
+ied in a flow reactor (Figure 2). The MoS2 /SiO2 catalyst (𝑚cat = 1.2350 g) was kept in a flow
+(p = 1.00 bar, 𝑣 = 20.0 mL min−1 , T = 23.0 ∘ C) of gas mixture containing H2 34 S balanced with Ar
+(volume fraction 𝜙𝐻234 𝑆 = 1.00 vol.% H2 34 S, 34 S isotopic purity 𝛼 = 99.95 𝑚𝑜𝑙.%).

@@ -1,0 +1,67 @@
+Since always F''([H+]w) > 0, then when F'([H+]w) = 0, F([H+]w) is minimum under
+these conditions. Consequently, the distribution ratio is maximum when
+  1     K
+    − +2 2 = 0 or [H+]w = K 1 K 2 = (1 × 10 −5 )(2 × 10 −10 ) = 4.5×10−8 M
+ K 1 [H ]
+or pH = 7.35
+Problem 25: Mass spectroscopy
+1 The ionic fragment SiCl2+ will be represented by the following peaks:
+                       28 35
+        M = 98           Si Cl2+
+                       29 35
+        M+1 = 99         Si Cl2+
+        M+2 = 100 28Si 35Cl 37Cl+ + 30Si 35Cl2+
+        M+3 = 101 29Si 35Cl 37Cl+
+        M+4 = 102 30Si 35Cl2+ + 28Si 35Cl 37Cl+
+        M+5 = 103 29Si 37Cl2+
+        M+6 = 104 30Si 37Cl2+
+Therefore, the correct answer is 7.
+2 The expected peaks and the corresponding probabilities are:
+                       10 35
+        m/z = 45         B Cl :       0.199×0.7577 = 0.151
+                       11 35
+        m/z = 46         B Cl :       0.801×0.7577 = 0.607
+                       10 37
+        m/z = 47         B Cl :       0.199×0.2423 = 0.048
+                       11 37
+        m/z = 48         B Cl :       0.801×0.2423 = 0.194
+Hence, the base peak has nominal mass M = 46 and the relative intensities are:
+        M−1 = 45       (0.151/0.607)×100     = 24.9%
+        M = 46                               = 100%
+        M+1 = 47       (0.048/0.607)×100     = 7.9%
+        M+2 = 48       (0.194/0.607)×100     = 32.0%
+Therefore, the correct answer is C.
+3 For the ion N2+ we have:
+               14 14
+        M:        N N = (0.99634)2 = 0.9927
+        M+1: 14N 15N + 15N 14N = 2×(0.99634×0.00366) = 0.007293
+hence, (M+1)/M = 0.007293/0.9927 = 0.00735 or 0.735%
+For the ion CO+ we have:
+               12 16
+        M:       C O = 0.989×0.99762 = 0.9866
+        M+1: C O + 13C 16O = (0.989×0.00038) + (0.011×0.99762) = 0.01135
+               12 17
+
+hence, (M+1)/M = 0.01135/0.9866 = 0.0115 or 1.15%
+For the ion CH2N+ we have:
+        M:       C H2 14N = 0.989×(0.99985)2×0.99634 = 0.9851
+               12 1
+
+        M+1: C H2 14N + 12C 1H 2H 14N + 12C 2H 1H 14N + 12C 1H2 15N =
+               13 1
+
+        0.011×(0.99985)2×0.99634+2×0.989×0.99985×0.00015×0.99634+
+        +0.989×(0.99985)2×0.00366 = 0.01487
+hence, (M+1)/M = 0.01487/0.9851 = 0.0151 or 1.51%
+For the ion C2H4+ we have:
+        M:     12
+                 C2 1H4 = (0.989)2×(0.99985)4 = 0.9775
+        M+1: 13C 12C 1H4 + 12C 13C 1H4 + 12C2 2H 1H3 + 12C2 1H 2H 1H2 +
+               + 12C2 1H2 2H 1H +12C2 1H3 2H = 2×0.011×0.989×(0.99985)4 +
+               + 4×0.989×0.00015×(0.99985)3 = 0.02234
+hence, (M+1)/M = 0.02234/0.9775 = 0.0229 or 2,29%
+Therefore the correct answer is (b) CO+
+
+
+
+                                        59

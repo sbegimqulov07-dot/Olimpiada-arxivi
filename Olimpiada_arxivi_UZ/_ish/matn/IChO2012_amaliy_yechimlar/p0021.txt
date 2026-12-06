@@ -1,0 +1,41 @@
+   5) Indicate the volume (selected or averaged) of KI3 solution consumed in mL that you will use
+       for calculations of molar mass of (salen*)MnClx :
+
+
+              Volume of KI3 solution used in calculations:          _____________ mL
+
+
+
+
+                                         Vcorrect = 14.76 mL
+                                  score, pts
+                         15
+
+
+
+
+                         10
+
+
+
+
+                         5
+
+
+
+                                                            |V-Vcorrect|, mL
+                         0
+                              0          0.25        0.50
+
+
+
+       if |V-Vcorrect| < 0.25 mL                    15 pts
+       if 0.25 mL < |V-Vcorrect| < 0.50 mL          30 pts - |V-Vcorrect| × 15/0.25
+       if 0.50 mL < |V-Vcorrect|                    0 pts
+
+15 points
+
+
+
+
+                                                                                              20

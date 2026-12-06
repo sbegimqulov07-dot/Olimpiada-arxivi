@@ -1,0 +1,40 @@
+       46th International Chemistry Olympiad                  Preparatory Problem
+            Hanoi, Vietnam – 2014                             Solutions
+
+3.
+The half reactions       Cr2O72- + 14H+ + 6e- → 2Cr3+ + 7H2O              E° = 1.33 V
+                              I2 + 2e → 2 I-                 EI0 /2 I − = +0.54 V;
+                                                               2
+
+
+
+                              S4O6 2- + 2e → 2S2O32-       ES0 O2− / S O 2− = +0.08 V
+                                                              4 6   2 3
+
+
+
+As K2Cr2O7 is a strong oxidant, it can oxidize S2O32- to form S4O62- and SO42-. The
+reactions are not stoichiometry.
+4.
+4.1
+Pb(OAc)2(aq) + K2CrO4(aq) → PbCrO4(s) + 2KOAc(aq)
+Then PbCrO4(s) ⇔ Pb2+ + CrO42–
+[Pb2+] = 0.1×10-5/0.12= 8.3×10-6 mol/L
+[CrO42-] = 0.02×1.0×10-3/0.12= 1.7×10-4 mol/L
+Therefore Q = 8.3x10-6 × 1.7×10-4= 1.4×10-9 > Ksp . So a precipitate will occur.
+
+4.2
+Since [Pb2+] = 8.3 × 10-6 and [CrO42-] = 1.7 × 10-4 and there is a 1:1 stoichiometry,
+Pb2+ is completely reacted.
+            PbCrO4(s) ⇔         Pb2+       +        CrO42–
+       I. (after ppt.)        8.3 × 10-6       1.7 × 10-4 -8.3 × 10-6      = 1.7 × 10-4
+       C.                       x                   x
+       E.                        x                1.7 × 10-4 +x
+       Ksp = [x][1.7 × 10–4 + x]= 1.8×10-14
+ Solving for x gives x= 1.1×10-10, so the concentration of Pb2+ remaining in
+ solution is very small.
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                        167

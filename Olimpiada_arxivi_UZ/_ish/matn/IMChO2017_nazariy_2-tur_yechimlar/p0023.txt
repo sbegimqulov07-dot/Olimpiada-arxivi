@@ -1,0 +1,28 @@
+51th International Mendeleev Olympiad, 2017                                                  Astana
+2nd theoretical tour                                                                       Solutions
+      Thereby, this formula shows us that the concentration of NADH is equal to 0.8·с0(NADH) =
+0.8 ∙ 25 = 20 mМ. Then the concentration of NAD+ is 5 mМ. The extinction coefficients can be
+easily found (do not forget the 200-fold dilution).
+7.    Let us calculate NADH concentration in solution 1 at a given wavelength, for example,
+260 nm:
+                                 A260 (3)     1.047
+                     c( NADH ) =           =            = 1.333 ×10-4 M = 0.1333 mМ
+                                  e 260 × l 15700 × 0.5
+      Then, the coefficient of dilution will be:
+                                       c0 ( NADH )   4
+                                  k=               =     = 30 (1 point).
+                                        c( NADH ) 0.1333
+                                                                                           A
+8.    To obtain the minimal value of concentration in Beer-Lambert equation c =                , the
+                                                                                          e ×l
+numerator have to be minimal and the denominator maximal:
+                         Amin      2 - log Tmax 2 - log 99
+                  cmin =         =             =             = 5.6 ×10-7 M (1 point)
+                       e max × l     e max × l   15700 × 0.5
+      The detection limit for both compounds is the same, since εmax at 260 nm is the same for both
+compounds (0.5 points: 1.5 points in all).
+
+
+
+
+                                                   - 23 -

@@ -1,0 +1,47 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY         Preparatory problems: PRACTICAL
+
+
+
+ Solution:
+
+Filled in the blanks in the following table with the measured data in the experiment.
+
+P8.1.
+
+Final concentrations:
+
+For H2SO4:
+
+𝐼𝑛𝑖𝑡𝑖𝑎𝑙 𝑐𝑜𝑛𝑐𝑒𝑛𝑡𝑟𝑎𝑡𝑖𝑜𝑛 × 𝐼𝑛𝑖𝑡𝑖𝑎𝑙 𝑣𝑜𝑙𝑢𝑚𝑒 = 𝐹𝑖𝑛𝑎𝑙 𝑐𝑜𝑛𝑐𝑒𝑛𝑡𝑟𝑎𝑡𝑖𝑜𝑛 × 𝐹𝑖𝑛𝑎𝑙 𝑣𝑜𝑙𝑢𝑚𝑒
+0.5 𝑀 × 2.5 𝑚𝐿 = 𝐹𝑖𝑛𝑎𝑙 𝑐𝑜𝑛𝑐𝑒𝑛𝑡𝑟𝑎𝑡𝑖𝑜𝑛 × 12.5 𝑚𝐿
+
+[H2SO4] = 0.1 M
+
+For KBr:
+                                      50 𝑚𝑔
+        𝐴𝑚𝑜𝑢𝑛𝑡 𝑜𝑓 𝐾𝐵𝑟 𝑖𝑛 𝑚𝑜𝑙𝑒𝑠   119 𝑚𝑔 𝑚𝑚𝑜𝑙 −1
+[𝐾𝐵𝑟] =                        =                = 𝟎. 𝟎𝟎𝟑𝟑 𝑴
+            𝐹𝑖𝑛𝑎𝑙 𝑣𝑜𝑙𝑢𝑚𝑒             12.5 𝑚𝐿
+
+For KBrO3:
+                                                         14 𝑚𝑔
+                         𝐴𝑚𝑜𝑢𝑛𝑡 𝑜𝑓 𝐾𝐵𝑟𝑂3 𝑖𝑛 𝑚𝑜𝑙𝑒𝑠   167 𝑚𝑔 𝑚𝑚𝑜𝑙 −1
+𝐶𝑜𝑛𝑐𝑒𝑛𝑡𝑟𝑎𝑡𝑖𝑜𝑛 𝑜𝑓 𝐾𝐵𝑟𝑂3 =                          =
+                              𝐹𝑖𝑛𝑎𝑙 𝑣𝑜𝑙𝑢𝑚𝑒              12.5 𝑚𝐿
+                        −𝟑
+            = 𝟔. 𝟕𝟎 × 𝟏𝟎 𝑴
+
+P8.2. Filled table with the data measured during the experiment.
+
+        T (°C)          25            35              45             55             65
+        t (seconds)     237           110             53             30             15
+
+P8.3. Calculated lnt and 1/T for each step.
+
+        ln t            5.47          4.46            3.97           3.40           2.70
+        1/T (K–1)       0.00336       0.00325         0.00314        0.00305        0.00296
+
+
+
+
+                                                                                              216

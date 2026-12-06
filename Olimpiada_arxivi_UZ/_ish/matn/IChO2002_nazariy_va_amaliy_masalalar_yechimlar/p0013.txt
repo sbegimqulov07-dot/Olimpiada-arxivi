@@ -1,0 +1,47 @@
+Name:                                                           Student Code:
+
+II-2-4 At point  all species are gases. Calculate the partial pressures in MPa for CO, H2 and CH3OH
+       at position  using the equation:
+                         n
+                pi = p i
+                        ntot
+        wherein ni is the flow and pi the partial pressure of the compound i, ntot is the total flow at the
+        position considered, and p the total pressure in the system. (p = 10 MPa)
+
+        Answer p[CO, ]:
+
+        Answer p[H2, ]:
+
+        Calculations:
+
+
+
+
+        When the methanol reactor is large enough the reaction goes to equilibrium. The partial
+        pressures at point  obey the equation:
+                         pCH OH p02
+                               3
+                Kp =      p p2CO   H2
+
+
+        wherein p0 is a constant (0.1 MPa) and Kp is a function of temperature as is shown in Figure 2
+        (the vertical scale is logarithmic).
+
+                    100
+                     Kp
+
+                    10-1
+
+
+                    10-2
+
+
+                    10-3
+
+
+                    10-4
+                      400                 500                 600 T, K 700
+                   Figure 2
+
+
+Official Version                                                                                      11

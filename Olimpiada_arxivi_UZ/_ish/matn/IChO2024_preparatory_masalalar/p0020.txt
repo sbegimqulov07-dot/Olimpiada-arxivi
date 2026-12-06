@@ -1,0 +1,43 @@
+5. Carbon capture
+Carbon capture, storage and utilization is an important area of technological research. A
+few years ago, a water-fed electrolyzer was reported to achieve a current density of
+420 mA/cm2 for CO generation without difficulty. The cell design is as follows:
+The key is the central ion exchange
+membrane, in which certain ions are
+mobile. On either side of this membrane
+is a GDL - a gas diffusion layer. This is a
+partially wettable porous material on
+whose surface a catalyst is deposited. Optimally, both the gas and the electrolyte enter
+and leave the pores and electricity is conducted through the layer.
+5.1.    What could be this cheap, modifiable, inert, porous, and conductive layer on the
+        cathode side?
+This carrier is activated on the cathode side by a silver nanoparticle catalyst. On the anode
+side, the gas diffusion layer is a porous Ti-film with an IrOx nanoparticle catalyst on its
+surface.
+Humidified carbon dioxide is passed through the cathode space wetted with a neutral
+solution, while a more concentrated (1 M) KOH solution is usually passed through the
+anode space.
+5.2.    Give the expected cathode and anode electrode reactions (in a form appropriate
+        for the pH of solutions). Give is the net reaction of electrolysis?
+The material of the ion exchange membrane is indeed
+crucial. Commonly used porous polymers in
+electrochemistry, such as Nafion or SPEEK (structures
+are on the figure on the right) present practical
+challenges in this system.
+If these membrane materials were employed, two ions
+could permeate them, leading to undesirable
+outcomes. One ion can alter the pH at the cathode,
+influencing product composition through an
+alternative electrode reaction. On the other hand, if
+the other ion flows through the membrane, the
+cathode space would maintain a near-neutral pH, but the solid filling the pores would
+hinder extended electrolysis.
+5.3.    Identify these two ions and the direction in which they could flow across the
+        membranes.
+        Write down the side reaction mentioned for one of them and the formula of the
+        solid that would form in the pores due to the flow of the other ion.
+
+
+
+
+56th IChO Preparatory Problems                                                           32

@@ -1,0 +1,52 @@
+Name:                                   Student code: 
+
+Laboratory Task I
+B. A kinetic study of the acid catalysed reaction between acetone and iodine in aqueous
+solution
+
+   B-1. Calculation for initial concentrations (M) in the solution mixtures
+
+                                                     Concentration
+  Flask No.                   I                      II                    III
+                                                                                              IV
+ [I2], M                0.00498                 0.00998               0.00498               0.00498
+ [acetone], M                1.69                 1.69                  3.39                   1.69
+ [HCl], M                0.0250                  0.0250                0.0250                 0.0500
+
+                                    0.25 mark for each correct concentration of I2 and HCl.
+                                    0.5 mark for each correct concentration of acetone.
+
+  B-2. Calculation for the concentration (M) of iodine remaining in Flasks I to IV at 7
+minutes.
+
+                                                                      Volume
+            Flask No.                            I               II                III             IV
+ initial burette reading (mL)                  0.00            0.00                0.00           0.00
+ final burette reading (mL)                    8.35            18.55               6.75           6.85
+ standard Na2S2O3 (mL)                         8.35            18.55               6.75           6.85
+
+
+
+ [I2] remaining at 7 minutes (M)             0.00412         0.00914             0.00332       0.00338
+                                    0.5 mark for each correct calculation of remaining iodine.
+
+    B-3. Calculation for initial rate of disappearance of I2 at 7 minutes for Flasks I to IV (in M
+s-1)
+
+                                                                                 d [I ]
+                Initial rate of disappearance of iodine (M s-1) = -                  2
+                                                                                   dt
+
+  Flask No.              I                           II                      III                      IV
+
+ Calculation 0.00498-0.00412 0.00997-0.00914                      0.00498-0.00333 0.00498-0.00338
+  for rate        7 x 60          7 x 60                               7 x 60          7 x 60
+
+ Initial rate       2.05 x 106                 1.98 x 106              3.95 x 106                3.811 x 106
+
+                                        4 marks for correct calculation.
+
+
+
+
+Task I                                                                                     Page 20 of 69

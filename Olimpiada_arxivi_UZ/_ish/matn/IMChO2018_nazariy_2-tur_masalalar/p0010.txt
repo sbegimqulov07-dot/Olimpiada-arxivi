@@ -1,0 +1,42 @@
+52nd International Mendeleev Olympiad, 2018                                                        Minsk
+2nd theoretical tour                                                                            Problems
+
+
+                   SECTION III. ANALYTICAL CHEMISTRY
+Problem 1
+      Salts of ethylenediaminetetraacetic acid (EDTA, H4Y) form very stable MetY(4–x)– complexes
+with many Metx+ metal ions. EDTA is used in textile, paper, paint, and other industries to soften
+industrial water, as well as in analytical chemistry. EDTA is a weak acid, its dissociation constants
+are as follows: K1 = 1.0·10–2; K2 = 2.1·10–3; K3 = 6.9·10–7; K4 = 5.5·10–11.
+1.    There is water of medium hardness without precipitate (calcium concentration: 2.9 mM,
+magnesium: 2.0 mM, total concentration of all forms of carbonic acid: 1.8 mM).
+      a.     Calculate the volume of a 1 M solution of EDTA disodium salt Na2H2Y, which should
+be added to 1 m3 of such water to reduce its hardness (Ca + Mg) to 1.5 mM.
+      b.     What are the concentrations of forms of carbonic acid in such water, if its pH equals
+6.3? Dissociation constants of carbonic acid: K1 = 4.5·10–7, K2 = 4.8·10–11.
+      c.     The maximum possible pH of the water described in the problem situation is determined
+by the precipitation of insoluble carbonates. Calculate this value, assuming the system is in
+equilibrium. Solubility products: KS(CaCO3) = 3.8·10–9, KS(MgCO3) = 2.1·10–5.
+2.    To 1 m3 of the same water as in item 1, 30.0 L of a 1.00 M solution of EDTA disodium salt
+were added.
+      a.     In which reactions will ions Ca2+ and Mg2+ and the salts of carbonic acid enter upon the
+addition of the softening agent? Write down the reaction equations.
+      b.     Let the initial pH of the water be equal to 6.3. Estimate the pH value of this water after
+the addition of EDTA, considering complexation complete.
+      c.     Complete complexation of magnesium and calcium with EDTA occurs at pH ≥ 8.0.
+What amount of 1M alkali solution should be added to 1 m3 of the softened water, so that its pH
+reaches this value? Consider that CO2 does not evaporate from the solution.
+
+
+
+Problem 2
+      At the beginning of the 20th century, the ability of glass membranes to selectively react to
+hydrogen ions was discovered, which triggered the development of ion-selective electrodes. A
+combined glass ion-selective electrode measures the potential difference between the inner solution
+with a known pH value and the test solution. This difference in potentials is given by formula (1),
+where S is the angle of inclination of the electrode function, theoretically equal to 2.3RT/F (in
+practice this value may be different):
+                                                             [H+]test
+                                              ΔE = S∙log[H+]inner                         (1)
+
+                                                    - 10 -

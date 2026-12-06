@@ -1,0 +1,48 @@
+IChO-2013                                                               Preparatory Problems
+
+
+Problem 26. Analysis of complex formation
+
+
+Antibodies Ab are proteins capable of selective binding with specific antigen Ag species (usually
+protein or polysaccharide), thus forming the so-called immune complex Ab*Ag. The binding
+constant of the process Kb is very high (around 109), however, binding is reversible.
+
+                                       𝐀𝐛 + 𝐀𝐠 ⇄ 𝐀𝐛 ∗ 𝐀𝐠
+
+Despite of seeming complexity of biological objects, their functional features can often be
+analyzed by simply treating Ag and Ab as a ligand and complexing agent, respectively, in a
+common reaction of the Ab*Ag complex formation. Moreover, specific binding of proteins with
+other ligands (enzyme inhibitors, lipids, methal ions, etc.) can be analyzed by using the same
+approach.
+
+1.      Express Kb as a function of equilibrium concentrations [Ab], [Ag], [Ab*Ag] (consider
+that 1:1 Ab*Ag complex is formed).
+
+          � is an average number of Ag molecules bound to one Ab molecule. In the case of
+Parameter 𝐧
+                                 � ≤ 𝟏.
+only one binding site in Ab, 𝟎 ≤ 𝐧
+
+2.              � as a function of Kb and equilibrium concentration of the unbound ligand [Ag]
+        Express 𝐧
+for this simplest case of a single binding site in Ab molecule. Assume that Kb remains unchanged
+                                                         � vs [Ag] plot (“titration” curve of Ab
+in course of the binding process. Draw schematically the 𝐧
+with Ag).
+
+For easier and reliable analysis, the titration curve may be linearized in special coordinates.
+
+3.      a) Plot the Experimental data A (see the table below) as [Ab*Ag]/[Ag] vs [Ab*Ag].
+        b) Express [Ab*Ag]/[ Ag] as a function of [Ab*Ag].
+        c) One of the data points in the Experimental data A set has been determined incorrectly.
+Encircle this outlier in the plot.
+        d) Suggest a way for Kb determination from the plot analysis.
+        e) In the same plot, draw schematically a curve for ADP binding with another ligand, if
+the latter is characterized by a 10 times higher Kb value (as compared to that for ADP*Mg2+
+complex formation).
+
+
+
+
+                                                 46

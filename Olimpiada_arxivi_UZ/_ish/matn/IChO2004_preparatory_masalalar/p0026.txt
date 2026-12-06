@@ -1,0 +1,52 @@
+16.1 Determine the molecular weight of the substance from the MS spectrum.
+16.2 Determine the molecular formula of the substance from the elementary analysis.
+16.3 Suggest one fragment B (molecular formula and structure(s)) for the signals at
+     m/z=39 in the MS spectrum. Suggest a probable fragment C (molecular formula
+     and structure(s)) for m/z=65 that contains B.
+16.4 The two groups of signals around 3200 cm-1 and 1700 cm-1 in the IR spectrum are
+     typical of a total of four structural features. Give information about the structures
+     of these four functional groups. What additional information can be given, if the
+     substance contains an –OH group?
+
+      Table of IR absorptions:
+
+ 3800         3400            3000           2600          2200         1800                     group
+     v                                                                                        O−H (free)
+                   v                                                                     O−H (hydrogen bond)
+                                       v                                                 O−H (intramolecular h.
+                                                                                                 bond)
+                       s                                                                   C−H in C≡C−H
+                             m                                                             C−H in C=C−H
+                             w                                                             C−H in C÷C−H
+                                       s                                                    C−H (alkanes)
+                                                             w                                    C≡C
+                                                                      m                         C=C=C
+                                                                                w                 C=C
+                                                                                s               C÷C÷C
+                                                                                s                 C=O
+The interatomic bond that absorbs the light is bold. The intensities correspond to strong (s),
+medium (m), weak (w) and varying intensity (v). An aromatic bond is marked by “÷”.
+
+16.5 Assign the total of six signals at 4.0 ppm, 6.5 – 8.0 ppm, and 10.8 ppm in the 1H-
+     NMR spectrum to moieties that you expect in the unknown substance (consider
+     16.3 and 16.4).
+Simplified table of 13C-NMR chemical shifts:
+       C=O                                 C÷C, C=C                    C≡C                    O−C        CH, CH2, CH3
+200   ppm    180       170   160   150     140   130   120   110      100   90      80   70   60    50   40       30   20       10
+An aromatic bond is marked a “÷”.
+
+16.6 Assign the signals at 52 ppm, 170 ppm, and 110 – 165 ppm in the 13C-NMR
+     spectrum to moieties that you expect in the unknown substance (consider 16.3
+     and 16.4).
+Simplified table of 1H-NMR chemical shifts:
+  OH, COOH, CHO                                     C÷CH                C=CH         OCHx          CH     CH2          CH3
+ 12         ppm         10         9         8         7          6         5            4         3          2             1
+An aromatic bond is marked by “÷”.
+
+A very simple rule helps to understand NMR spectra: The chemical shift increases with
+decreasing electron density at the nuclei. This is the reason why you may estimate relative
+chemical shift values from I- and M- effects.
+You will have to combine the chemical shift information with your knowledge about I- and M-
+effects to make distinctions between potential isomers. You may also consider the fine
+
+24

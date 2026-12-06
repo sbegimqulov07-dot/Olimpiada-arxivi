@@ -1,0 +1,47 @@
+15. Compare E2 and E1.
+16. From the previous results, choose one expression for the relation between the standard
+    hydrogenation enthalpy of cyclohexene (ΔrHc°) and that of benzene (ΔrHb°).
+                   ΔrHb° < 3 ΔrHc°
+                   ΔrHb° > 3 ΔrHc°
+                   ΔrHb° = 3 ΔrHc°
+
+
+
+Problem 3. Study of liquid benzene hydrogenation
+Determination of the standard enthalpy of formation of liquid benzene
+1. Write down the balanced chemical equation for the formation of liquid benzene from its
+   constituent elements in their standard states.
+2. Calculate the standard enthalpy of formation of liquid benzene ∆fH°(C6H6(l)) using
+   standard bond enthalpies, standard enthalpies of dissociation, and the standard enthalpies
+   of vaporization of benzene and sublimation of graphite.
+3. Calculate the standard enthalpy of formation of liquid benzene ∆fH°(C6H6(l)) using Hess
+   law and the standard combustion enthalpies.
+4. Calculate the difference between the ∆fH°(C6H6(l)) values obtained in the two previous
+   questions. Choose the correct explanation for this difference.
+               The difference is due to experimental errors on the values of standard
+                   enthalpies of combustion reactions.
+               The method used at question 2 does not take into account the nature of
+                   bonds in benzene.
+               The Hess law is only rigorously applicable with standard enthalpies of
+                   formation.
+               The method used in question 3 does not take into account the electronic
+                   delocalization.
+
+Successive hydrogenation reactions of liquid benzene study
+5. Calculate the enthalpy of reaction for the full hydrogenation of liquid benzene into liquid
+   cyclohexane.
+
+The different steps of benzene hydrogenation into cyclohexane are given in the scheme 1.
+
+
+                    H2                         H2                  H2
+
+                                          -112.1 kJ mol-1     -119.7 kJ mol-1
+
+
+                               Scheme 1: benzene hydrogenation
+
+
+
+
+51st IChO – Preparatory problems                                                           15

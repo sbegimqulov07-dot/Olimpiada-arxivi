@@ -1,0 +1,65 @@
+31st International Chemistry
+                    6.8      Olympiad Preparatory Problems
+                      6.6
+
+
+
+
+                   ln K
+                      6.4
+
+                      6.2
+
+                          6
+                                       3.1       3.2     3.3          3.4     3.5
+
+                                                        1000/T
+
+                                                          ∆H ο
+                                               Slope = -         = 2.06 x 10 3
+                                                         8.314
+                                                  ο
+                                               ∆H    = - 1.71 x 10 4 J = - 17.1 kJ
+Problem 2
+
+a)    (i)      By calculation from the Raout' s law : Pi = X i Piο , hence
+                        XC             : 0.20 0.40 0.60 0.80
+                           o
+                PC = XCP c (torr)      : 59       117 176 234
+                PC (measured)(torr) : 35          82      142 219
+                   o
+                (P c = 293 torr)
+
+                        XA            : 0.80 0.60 0.40 0.20
+                PA = XAP oA (torr)    : 277 208 139 69
+                PA (measured)(torr) : 270 185 102 37
+                (P oA = 347 torr)
+                It can be seen that the calculated vapor pressures of both acetone and
+                chloroform are higher than the measured values at all proportions. Thus, the
+                solutions deviated from ideal solution.
+                It can be shown, however, by plotting the pressure-composition diagram as
+                follows:
+
+                                     400
+
+                                     300
+                          P (torr)
+
+
+
+
+                                     200
+
+                                     100
+
+                                      0
+                                           0      0.2      0.4          0.6     0.8         1
+
+                                                                 Xc
+
+       (ii)     The solutions exhibit negative deviation from ideal behavior.
+
+       (iii)    From the data given, we can then calculated the activity of chloroform and
+                acetone:
+
+28                                                                                    Bangkok, Thailand, July 1999

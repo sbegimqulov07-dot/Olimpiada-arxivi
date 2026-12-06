@@ -1,0 +1,51 @@
+                                                                                   S2-4
+Theory - SOLUTIONS
+
+
+                                                                                           English (Official)
+
+
+
+    2.4                                                                                            3pt
+
+
+
+
+                 Figure 2. Cu foams obtained by galvanostatic Cu electrodeposition at
+                 a current density of 𝑗 = −3 A cm−2 The deposition was, in each case,
+                 interrupted at distinct elapsed duration: 5 s, 20 s and 80 s. The scale bar
+                 is the same in all panels.
+
+            Considering this mechanism, assign the correct deposition time to the Cu
+            foams shown in Figure 2 on the answer sheet (white boxes upper left cor-
+            ner).
+            all correct: 3pt one incorrect: 2pt, two incorrect: 0pt
+
+
+
+Bimetallic CuAg systems are excellent catalysts for the electrosynthesis of alcohols from CO2 . 5.4 mg of
+                                                                     −1                               −1
+a bimetallic Cu-Ag foam catalyst (90 wt.% Cu, 𝑀𝐶𝑢 = 63.546 g 𝑚𝑜𝑙 ; 10 wt.% Ag, 𝑀𝐴𝑔 =107.868 g 𝑚𝑜𝑙 )
+was galvanostatically deposited onto a Cu foil (1 cm2 ) at a current density of 𝑗 = −3 A cm−2 applied for
+20 s (the minus sign accounts for a reductive/cathodic process).
+
+    2.5     Calculate the Faradaic efficiency (FE in %) of this metal deposition process. FE       5pt
+                           𝑄
+            is defined as 𝑄𝑝𝑟𝑜𝑑𝑢𝑐𝑡 × 100. 𝑄 denotes the charge.
+                             𝑡𝑜𝑡𝑎𝑙
+            m(Cu-Ag) = 0.0054 g ⟶ m(Cu) = 0.00486 g; m(Ag) = 0.00054 g 1pt
+            n = m/M ⟶ n(Cu) = 7.65·10-5 mol; n(Ag) = 5.004·10-6 mol 1pt
+            Q(Cu) = 2·96485 C mol-1 ·7.65·10-5 mol = 14.7 C; 1pt
+            Q(Ag) = 96485 C mol-1 ·5.004·10-6 mol = 0.48 C 1pt
+            QCu-Ag = 14.7 C + 0.48 C = 15.18 C;
+                • Qtot = 20s · 3A = 60 A⋅s = 60 C
+                • FECu-Ag = (QCu-Ag / Qtot )·100% = (15.18 C /60 C)·100% = 25.3% 1pt
+
+
+
+We consider a CO2 electrolysis experiment carried out in 35 mL CO2 -saturated 0.5 M KHCO3 electrolyte
+solution over the bimetallic Cu-Ag foam catalyst (90 wt.% Cu; 10 wt.% Ag). The CO2 electrolysis was car-
+                                                                    −2
+ried out at a constant (total) current density of 𝑗(𝑡𝑜𝑡) = −30 mA cm for 3600 s (note the current density is
+normalized to the geometric surface area of 1 cm ; the minus sign accounts for a reductive/cathodic pro-
+                                                     2

@@ -1,0 +1,56 @@
+IChO-2015                                                        Solutions to Preparatory Problems
+
+
+Problem 30. Synthesis of 3-(4-Methylbenzoyl)propionic acid
+
+
+1.     No, because the first acyl group introduced into the ring exhibits the –M effect, thus
+deactivating the ring with respect to subsequent electrophilic substitution reactions. To advance on
+the way to diacylated product, one should temporarily change the first introduced acyl group so that
+its deactivation effect on the ring is minimized. Reduction of the monoacylated derivative with
+sodium borohydride followed by introduction of the trimethylsilyl or THP protection can be
+considered as examples. The synthetic sequence is continued by the second acylation, removal of
+the protection from the hydroxyl group, and finally by the oxidation of the hydroxyl group with any
+suitable reagent (PCC, PDC, manganese dioxide, etc.)
+                               O                                 OH                                  OTHP
+         CH 3COCl                                                                                              CH 3COCl
+                                           NaBH 4                              O                         CH3
+            AlCl 3                 CH3                                 CH3                                       AlCl 3
+                                                                                   +
+                                           CH 3OH                             H
+
+
+                        OTHP                                      OH                                              O
+
+                                                                       CH3 CrO 3, H 2SO 4
+                                     +
+                            CH3     H                                                                                 CH3
+                                                                           Aceton-w ater
+      H3C                         CH 3OH      H3C                                              H3C
+
+            O                                       O                                                O
+
+
+
+2.     A reagent activity in O-acylation reaction depends on the electron density at the oxygen
+atom (nucleophilicity). As the electron pair of the phenolic oxygen is conjugated with the aromatic
+π-system, the electron density at this atom depends on the donor-acceptor properties of the ring
+substituents. Being an acceptor of electron density, the nitro group reveals the –M effect and
+depletes the ring and the phenolic oxygen. The methoxy group produces the +M effect, thus
+increasing the electron density in the ring and at the phenolic oxygen. Thus, the activity increases in
+the following order: p-nitrophenol < phenol < p-methoxyphenol.
+                                         OH                                            O
+                                               CH3CH2COCl                                            CH3
+
+                                                    - HCl                                  O
+                     H3CO                                        H3CO
+
+
+
+3.     The Friedel-Crafts alkylation leads to a mixture of polyalkylation products. Besides, the
+reaction proceeds via carbocationic intermediates, which are subject to various rearrangements. As
+a result, the hydrocarbon skeleton of the starting alkylating agent undergoes isomerization. Thus,
+
+
+
+                                                            56

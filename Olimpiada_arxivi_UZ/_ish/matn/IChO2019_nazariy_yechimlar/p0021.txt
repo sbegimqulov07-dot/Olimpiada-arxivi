@@ -1,0 +1,60 @@
+                                                                                      Candidate: AAA-1
+
+
+Part B: The Mohr method
+
+The Mohr method is based on the colorimetric titration of Cl− by Ag+ in the presence of potassium
+chromate (2K+, CrO42−). Three drops (~ 0.5 mL) of a K2CrO4 solution at about 7.76∙10−3 mol L−1 are
+added to V0 = 20.00 mL of a sodium chloride solution of unknown concentration CCl. This solution is
+then titrated by silver nitrate (Ag+, NO3−) at CAg = 0.050 mol L−1, which immediately leads to the
+formation of solid A. A red precipitate (solid B) appears at VAg = 4.30 mL.
+
+8.   Write the balanced equations of the two reactions occurring during the experiment. Calculate the
+     corresponding equilibrium constants.
+
+Ag+(aq) + Cl–(aq) = AgCl(s)                                                             (0.5 point)
+       1
+K°1 = 𝐾 = 109.7                                                                         (0.5 point)
+         S1
+2 Ag+(aq) + CrO42–(aq) = Ag2CrO4(s)                                                     (0.5 point)
+       1
+K°2 = 𝐾 = 1012                                                                          (0.5 point)
+         S2
+
+
+Total: 2 points
+9.   Identify the solids.
+
+
+     Solid A: AgCl(s)                                                                   (1 point)
+     Solid B: Ag2CrO4(s)                                                                (1 point)
+
+Total: 2 points
+10. Calculate the unknown concentration CCl of chloride ions in the sodium chloride solution.
+Calculations:
+At VAg = 4.3 mL, nAg+,added = nCl –, introduced                                         (1 point)
+so CCl × 20 = 0.05 × VAg                                                                (1 point)
+
+                                            CCl = 0.011 mol L–1                         (1 point)
+Total: 3 points
+                      If you could not calculate CCl, the value CCl = 0.010 mol L−1
+                                 can be used in the rest of the problem.
+
+11. Calculate the minimal volume VAg(min) for which AgCl(s) precipitates.
+
+Calculation:
+AgCl(s) precipitates as soon as: Ks1 = Qr,éq = [Ag+][Cl–]                               (1 point)
+                             20
+And [Cl–] = 𝐶Cl × 20.5+𝑉                ≈ 𝐶Cl                                           (1 point)
+                             Ag (min)
+
+
+          𝐾       0.05×𝑉Ag (min)        0,05×𝑉Ag (min)                   20.5×𝐾
+[Ag+] = [Cls1−] = 20.5+𝑉           ≈                     so VAg(min) = 0.05×[Cls1−]     (1 point)
+                        Ag   (min)           20.5
+
+
+                       VAg(min) = 8.2·10−6 mL with 𝐶Cl = 0.010 mol L−1
+                     (VAg(min) = 8.4·10−6 mL if no approximation [Cl− ] ≈ 𝐶Cl )
+
+51st IChO – Theoretical Exam                                                                          21

@@ -1,0 +1,54 @@
+      Type               s.c.              b.c.c.                          h.p.                     h.c.p.
+   of packing
+                                          Cube,                                                Rhombic prism
+                        Cube,                                      Rhombic prism,
+         P                                    4 3                                                  4 6
+                       a = 2R           a=        R                h = 2R, L = 2R             h=       R, L = 2R
+                                               3                                                    3
+
+                                         64 3 3
+        VP               8R3                 R                            4 3 R3                    8 2 R3
+                                           9
+                       8·(1/8) =
+         Z                             1+ 8·(1/8) = 2           4·(1/12)+4·(1/6) = 1 1+4·(1/12)+4·(1/6) = 2
+                          1
+        Φ              0.5236             0.6802                         0.6046                     0.7405
+
+
+b) The case (4) (h.c.p.) corresponds to the most efficient way to fill space.
+
+
+c) Calculation for f.c.c.: P is a cube a = 2 2 R, Z = 6·(1/2) + 8·(1/8) = 4, VP = 16 2 R3.
+                                                             16p
+                                         j f .c . p . =           » 0.7405 .
+                                                          3 ×16 2
+
+
+d) For c.p.s. φ does not depend on the type of the layer sequence.
+
+
+3. a) In order to avoid peaches smashing the radius of a void should be less than the ra-
+dius of a peach (r – radius of a peach, R – radius of a watermelon).
+
+
+    Type of packing                        s.c.                             b.c.c.                   f.c.c.
+  The criterion of suc-
+                                   2r < (as.c. 3 –2R)                  2r < (ab.c.c.–2R)       2r < (af.c.c.–2R)
+ cessful transportation
+
+                                                                       2 3
+         r(max)/R                  ( 3 –1) ≈ 0.7321                (       –1) ≈ 0.1547       ( 2 –1) ≈ 0.4142
+                                                                        3
+
+
+b) The number of peaches cannot exceed that of corresponding voids:
+
+
+ Type of packing                s.c.                      b.c.c.                     h.c.p.          f.c.c.
+       Zpeach                    1             6·1/2 +12·1/4 = 6                       2       1 + 12·1/4 = 4
+  Zpeach/Zwatermelon             1                          3                          2               1
+
+
+c) Let us calculate the maximal density according to the formula:
+
+                                                             124

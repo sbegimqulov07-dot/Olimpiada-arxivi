@@ -1,0 +1,55 @@
+                  The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+
+                                                                                1
+   Lifetime of a reagent in a 1st order reaction                          𝜏=
+                                                                                𝑘
+                                                                 1
+   Integrated rate law for nth order reaction (n ≠ 1)    𝑘𝑡 = 𝑛−1 (𝑐 1−𝑛 − 𝑐01−𝑛 ) for n ≠ 1
+
+   Concentration of an intermediate in a consecutive                 𝑘1 [A]0 −𝑘 𝑡
+               𝑘1    𝑘2                                   [B] =              (𝑒 1 − 𝑒 −𝑘2 𝑡 )
+   reaction: A → B → D                                               𝑘2 − 𝑘1
+
+   The ratio of products in the competitive reactions:                   [B] 𝑘1
+       𝑘1    𝑘2                                                             =
+   A → B, A → C                                                          [C] 𝑘2
+
+                                                                                 [S]0
+   Michaelis–Menten equation                                     𝑟0 = 𝑟max
+                                                                               𝐾M + [S]0
+
+                                                                             [L] − [D]
+   Enantiomeric excess (L – D)                                        𝑒𝑒 =
+                                                                             [L] + [D]
+
+                                                                                𝑆
+   Specific surface area                                                  𝑠=
+                                                                                𝑚
+
+
+
+Math
+
+
+            Progressions:
+                  arithmetic                               𝑎𝑛 = 𝑎1 + 𝑑(𝑛 − 1)
+                  geometric                                     𝑎𝑛 = 𝑎1 𝑞 𝑛−1
+                                                          𝑛
+                                                                             𝑞 𝑛+1 − 1
+            Sum of geometric progression                 ∑ 𝑎1 𝑞 𝑘 = 𝑎1
+                                                                               𝑞−1
+                                                         𝑘=0
+
+            The degree sum for a graph                         ∑ deg 𝑣 = 2|𝐸|
+            (𝑣 – vertices, E – edges)                          𝑣∈𝑉
+
+
+            Volume of cube with edge length 𝑎                         𝑉 = 𝑎3
+
+            Surface area of a cube with edge length 𝑎                𝑆 = 6𝑎2
+
+
+
+                                              9

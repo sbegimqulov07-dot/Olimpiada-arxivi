@@ -1,0 +1,39 @@
+Task 5. Water-gas-shift Reaction
+                                                                      nH 2                   0.475
+5.1) The mole fraction of H2 in the reactor, X H 2 =                                              = 0.475.
+                                                           n H 2  nCO2  n H 2O  nCO        1 .0
+Thus, PH 2  X H 2 Ptotal = (0.475)(1.00 atm) = 0.475 atm.
+And likewise, PCO2 = 0.475 atm and PH 2O = PCO = 0.025 atm
+      PH 2 PCO2       (0.475 )(0.475 )
+K                                    = 3.6 × 102
+      PH 2O PCO       (0.025 )(0.025 )
+Therefore, Go = -RT ln K = -(8.314 J K-1 mol-1)(273 K) ln(3.6 × 102) = -13.4 kJ mol-1.
+
+
+
+5.2) The kinetics data given reflects the forward rate of the WGS reaction. The only rate law that
+is consistent with the given data is r f  k f PCO PH 2O , and kf = 4.4 × 10-3 atm-1 s-1.
+
+Thus, X = (4.4 × 10-3 atm-1 s-1)(0.28 atm)(0.72 atm) = 8.9 × 10-4 atm s-1.
+
+
+5.3) kb = kf /K = (4.4 × 10-3 atm-1 s-1)/(3.6 × 102) = 1.2 × 10-5 atm-1 s-1.
+So during the normal course of the reaction,
+r  r f  rb  k f PCO PH 2O  k b PCO2 PH 2 = (4.4 × 10-3 atm-1 s-1)(0.14 atm)(0.14 atm)–(1.2 × 10-5 atm-1 s-1)
+(0.36 atm)(0.36 atm) = 8.44 × 10-5 atm s-1.
+
+                                                                            (0.36 )(0.36 ) 
+5.4) G = Go + RT ln Q = (-13.4 kJ mol-1) + (8.314 J mol-1 K-1)(273 K) ln                  = -9.1
+                                                                             (0.14 )(0.14 ) 
+kJ mol-1
+
+
+5.5) The reaction CO2H(ads) → CO2(ads) + H(ads) is first-order, whose rate can be expressed as
+rate = k[CO2H] = k  S0 = k′  , where S0 denotes the maximum number of adsorbed intermediates
+for this surface.
+Thus, θ= rate/k′ = (1.0 × 1011 molecules s-1 cm-2)/(2.0 × 1012 molecules s-1 cm-2) = 0.050.
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                               7

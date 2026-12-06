@@ -1,0 +1,29 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                               Problems & Solutions
+
+
+
+5.4. Sketch the energy level diagram up to n = 4 showing the relative spacing.
+
+
+
+
+ 8 points. The lowest 4 energy levels, the energy scale and the relative spacing between the
+ energy levels must be shown.
+
+
+5.5. Calculate the total π-energy (in J) of the molecule?
+
+ Calculation:
+                 𝒐𝒄𝒄𝒖𝒑𝒊𝒆𝒅 𝒍𝒆𝒗𝒆𝒍𝒔
+
+ 𝑬𝝅(𝒕𝒐𝒕𝒂𝒍) = 𝟐         ∑           𝑬𝒊
+                       𝒊=𝟏
+ Eπ (total) = 2 × (E1+E2+E3+E4+E5+E6+E7+E8+E9+E10+E11) = 6.427 × 10–18 J
+
+ 12 points for the correct answer. 4 points if the multiplication by 2 is forgotten.
+ No partial credit will be given.
+
+
+
+
+                                                                                                          48

@@ -1,0 +1,34 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+   3. In the final step, hydrochloric acid protonates the external amino group to form an
+      ammonium salt. The amino groups inside are too densely packed to be protonated . The
+      number of cationic groups we can find: 5×210+1=5121.
+   4. As can be seen from the structures of G1 and G2, they are likely to have cone shapes and
+      assemble into spherical micelles.
+   5. The correct answer is: [c] to create a water-soluble, positively charged form that will
+      show biological activity.
+HCl protonates the amine groups, creating cationic dendrons (e.g., P1G1∙HCl). This is essential
+for water solubility (enabling micelle formation) and provides the positive surface charge needed
+for cellular uptake and anticancer activity.
+   6. The form of micelle is dependent on the generation of the head groups. Since Gen3 has
+      the largest hydrophilic surface area and smallest Ns, it forms a spherical micelle, whereas
+      Gen2 and Gen1 with a moderate and smaller hydrophilic surface accumulate in
+      cylindrical and bilayer structures respectively.
+   7. The initial concentration of monomers can be described as:
+                                     𝐶𝑖 = [M] + 𝑛 × [M𝑛 ]
+So, the fraction of monomers present in micelles:
+                           𝑛 × [M𝑛 ]      𝐾𝑛 [M]𝑛 × 𝑛      𝐾𝑛 [M]𝑛−1 × 𝑛
+               𝜑𝑛×[M𝑛] =             =                  =
+                              𝐶𝑖       [M] + 𝐾𝑛 [M]𝑛 × 𝑛 1 + 𝐾𝑛 [M]𝑛−1 × 𝑛
+   8. According to the equation derived in question 7, the maximum number monomers will be
+      present inside the micelles when the concentration of monomers is high and the
+      aggregation number is low, as the concentration of the monomers is lower than 1
+      mol/dm3. So the correct answer is [c].
+   9. The function in the solution of question 7 has an inflection point, 𝑐0 , at the CMC, which
+      steepens with increasing aggregation number:
+
+
+
+
+                                               51

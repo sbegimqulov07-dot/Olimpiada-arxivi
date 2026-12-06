@@ -1,0 +1,41 @@
+                                38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 26: Mass spectrometry of hemoglobin
+
+26-1. If you lived in the 19th century, what method would you use to determine the
+    molecular weight of hemoglobin? Explain.
+
+
+Breakthroughs in molecular weight determinations of biopolymers such as proteins
+were recognized with the 2002 Nobel Prize in chemistry awarded to Fenn for
+developing electrospray ionization mass spectrometry (ESI MS) and to Tanaka for
+pioneering work leading to matrix-assisted laser desorption/ionization time-of-flight
+mass spectrometry (MALDI-TOF MS). In MALDI-TOF MS, proteins are embedded in a
+crystal of UV-absorbing matrix molecules and desorbed/ionized upon irradiation with a
+UV laser pulse. Singly charged protonated protein ion, [M+H]+, is produced as a major
+species from a protein with mass M.
+
+
+26-2. Consider hemoglobin with a 67,434 Da molecular weight. After desorption/
+    ionization, the [M+H]+ ion is accelerated by 20.000 kV. Calculate the energy of the
+    protein ion in joule. (coulomb x volt = joule)(e = 1.60218 x 10-19 coulomb)
+
+
+26-3. The accelerated protein ion is then allowed to travel 1.0000 m in an evacuated
+    flight tube to a detector. All electrical energy is converted to kinetic energy (mv2/2).
+    If the flight time of the protein ion was determined to be 1.3219 x 10-4 s, what is the
+    molecular weight of hemoglobin calculated from the flight time measurement?
+    What is the mass accuracy in ppm?
+
+
+26-4. The flight tube is maintained under a high vacuum at 25oC. What is the residual
+    pressure in the flight tube at which the mean free path of air molecules is the same
+    as the length of the flight tube? See Problem 2 for definition of mean free path.
+    Assume that all air molecules are spheres with a diameter of 2 angstroms.
+
+
+
+
+                                            47

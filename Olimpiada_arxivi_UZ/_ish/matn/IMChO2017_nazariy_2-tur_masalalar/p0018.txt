@@ -1,0 +1,41 @@
+51th International Mendeleev Olympiad, 2017                                                      Astana
+2nd theoretical tour                                                                           Problems
+8.    Derive the expression for isomerization kobs ([H+] >> Ka) by the stationary approximation
+method.
+
+
+
+
+Problem 2
+      Redox flow battery is a promising type of chemical accumulators of electric energy. They are
+special in that the reactants yielding electricity in the redox reaction are stored in separate tanks in
+solutions and are pumped through an electrochemical cell where the redox reaction occurs. This
+provides virtually unlimited battery capacity as well as safety (since at any moment the reaction
+volume contains a small volume of solutions of the reacting species).
+1.    Draw the equations of half reactions occurring during charging of the flow battery containing
+solutions of iron(II) and iron(III) sulfates (electrolyte A) and chromium(II) and chromium(III)
+sulfates (electrolyte B) in aqueous sulfuric acid (pH = 0). Note: hereafter consider the standard
+conditions if not stated otherwise.
+2.    Calculate the voltage that can be achieved using the described battery.
+3.    State the side reaction that will compete with one of the reactions written in i. 1.
+      To avoid cross contamination of the anolyte and catholyte, it is preferable to use redox pairs
+containing the same metal in redox flow batteries. For example, compound A used in redox flow
+batteries contains 21.67 wt% M, 13.64 wt% S, and 61.26 wt% O.
+4.    Determine formula of A and metal M.
+5.    List the possible pairs of electrolytes (anolyte + catholyte) based on compounds of M suitable
+for redox flow batteries application. Confirm the answer by the necessary calculation, or draw the
+corresponding Frost diagram. (the solutions are considered different if different redox reactions
+occur during the battery operation when using the corresponding pairs)
+6.    Select the anolyte + catholyte pair providing the highest battery voltage.
+      Solutions of anolyte and catholyte are separated by semi-permeable membrane that is
+permeable to the ions providing for the solutions electroneutrality but prevents direct contact of the
+ions involved in the redox reaction (i. e. prevents anolyte and catholyte mixing).
+7.    Draw half reactions of oxidation and reduction of compounds corresponding to the
+compositions of anolyte and catholyte selected in i. 6. State the ions that should permeate through
+the membrane and these that should not pass through.
+8.    Calculate the volumes of the selected anolyte and catholyte required for substitution of the
+industrial UPS with net power 10 kW operating during 2 h from the internal battery. Assume that
+solubility of the anolyte and catholyte components equals 2 mol/L, 7% of the redox flow battery
+power is consumed to pump the solutions through the electrochemical cell, and redox reactions
+
+                                                 - 18 -

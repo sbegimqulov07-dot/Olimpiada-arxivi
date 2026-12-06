@@ -1,0 +1,41 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY     Preparatory problems: THEORETICAL
+
+
+Spectroscopic data for intermediates B and C: B: 1H NMR  = 7.86–7.52 (4H), 4.13 (bs, 1H,
+exchangeable with D2O), 1.97 (s, 3H). C: 1H NMR  = 7.92–7.58 (4H), 5.24 (m, 2H); 13C NMR
+ = 166.8, 151.8, 139.0, 134.4, 130.4, 125.3, 125.1, 120.6, 91.3; MS m/z = 146.0
+
+Draw the structure of intermediates A–F in the synthesis of 1.
+
+
+6.2. The synthesis of aldehyde 2 starts from cyclohexene by key steps including Friedel–Crafts
+acylations, haloform, reduction, and oxidation. Friedel–Crafts acylation of cyclohexene with
+acetyl chloride yields chlorocyclohexyl methyl ketone J. Reaction of cyclohexene with acetyl
+chloride produces an initial carbocation G that undergoes two successive Wagner–Meerwein
+hydride migrations to form isomeric carbocations H and I, respectively. Trapping of carbocation
+I with chloride ion produces J, the Friedel–Crafts reaction of which with chlorobenzene
+provides K. Haloform reaction of methyl ketone K using sodium hypochlorite (NaOCl) gives
+the corresponding acid L. Acid L is converted into the aldehyde 2 in a several-step reaction
+sequence.
+
+Draw structure of isomeric carbocations GI formed in this reaction.
+
+
+
+
+6.3. Are these carbocations chiral?
+
+              ☐      Yes
+          G
+              ☐      No
+              ☐      Yes
+          H
+              ☐      No
+              ☐      Yes
+          I
+              ☐      No
+
+6.4. Draw the structure of JL.
+
+
+                                                                                            45

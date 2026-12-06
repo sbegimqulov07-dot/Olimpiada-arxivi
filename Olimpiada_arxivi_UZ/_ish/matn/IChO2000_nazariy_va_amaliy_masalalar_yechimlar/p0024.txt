@@ -1,0 +1,20 @@
+32nd IChO • Problem 5                                             Student Code
+
+2-11 Calculate the concentration of the DNA solution.
+
+
+
+
+In an experiment in which PNK is incubated with [-32P]ATP and single stranded DNA, the
+reaction can be monitored by isolating labeled DNA and measuring the -particle emission.
+
+Using this kind of measurements in a 1 mL experimental mixture, a labeling of
+9 nmol DNA/min was calculated. PNK has a catalytic rate constant (turnover number) of 0.05 s–1
+and molar mass of 34620 g mol–1.
+
+2-12 Calculate the concentration (in mg/mL) of PNK in the experimental mixture.
+
+
+
+
+Final version 17/09/09-13:21                                                          24 of 56

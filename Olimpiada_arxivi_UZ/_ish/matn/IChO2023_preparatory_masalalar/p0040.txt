@@ -1,0 +1,40 @@
+                                                                               Q7-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                            English (Official)
+
+
+to 5 mg/kg. Assume an average body weight of 75 kg and blood volume of 5 L.
+
+    7.7     Assuming that the equilibrium concentration of DMSA is 99.5% of the administered dose,
+            determine the free Pb concentration after equilibrium has been reached (t = 0).
+
+The clearance of the Pb(DMSA) complex was then monitored by the concentration change in free Pb over
+a period of 6 hours. The results are shown in the table below:
+
+
+                  t / min            0            60    120    180     240    300    360
+                  c / 𝜇mol/L   c from task 7     1.66   1.34   1.08    0.87   0.70   0.56
+                                         (The values are simplified)
+
+
+    7.8     Calculate the apparent t1/2 and 𝑘 for the clearance of free Pb from the patients blood.
+
+
+    7.9     Calculate how long it will take until the limiting value of 90 µg/L free Pb is reached.
+
+To test the interaction of the DMSA complex with Cd2+ , another toxic metal ion that binds to this ligand,
+the following experiment was carried out:
+To 0.1 mmol DMSA-Pb in 1 L of neutral water, 0.05 mmol of a Cd(II) salt was added. Assume that the
+volume did not change and no acid/base reaction occurred.
+
+    7.10    Write the reaction equation and the expression for the resulting equilibrium.
+
+
+    7.11    Calculate the equilibrium constant. The stability constant for DMSA-Pb is 𝐾1 = 1017.6 M–1
+            and for DMSA-Cd 𝐾2 = 1016.5 M–1 .
+
+
+    7.12    Calculate the equilibrium concentrations of all four species.

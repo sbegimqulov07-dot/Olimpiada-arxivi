@@ -1,0 +1,35 @@
+          Figure 3. Mixing of different kinds of gas molecules accompanied by expansion.
+
+6.   Express the entropy change ΔS = S2−S1 from State 1 to State 2 in terms of R, na , and nβ.
+
+7.   Instead of being filled with molecules of gas β as in Q6, assume that chamber B is filled with
+     molecules of gas a (nβ moles) (State 1), before the boundary wall is removed (State 2). Calculate
+     the entropy difference from State 1 to State 2.
+
+In Questions 8 and 9, we will explore the entropy associated with the orientation of molecules in a
+crystal.
+
+According to the third law of thermodynamics, the entropy of a pure and perfect crystal approaches
+zero as the absolute temperature approaches 0 K. However, in a real molecular crystal, the molecules
+in the crystal may not be completely aligned at low temperatures. Thus, even when the absolute
+temperature approaches 0 K, the crystal can retain a finite nonzero entropy value. This is called residual
+entropy. For example, because carbon monoxide (CO) is a heterogeneous diatomic molecule, CO
+molecules have a definite orientation in the CO crystal. Figure 4A shows that the orientation of some
+molecules is disordered. Because a CO molecule can exhibit two different orientations in the crystal,
+the residual entropy per mole if the molecular orientations are completely random in the crystal would
+be:
+     S = kB ln 2C! = R ln 2 = 5.7 J K-1 mol-1
+
+
+
+
+             Figure 4. Schematic representation of disorder in the molecular orientation
+             in a CO crystal. A: Some CO molecules are oriented in the opposite direction.
+             B: An ideal crystal without any disorder in the molecular orientation.
+
+8.   Every methane (CH4) molecule in a crystal is surrounded by four methane molecules in a
+     tetragonal fashion. Calculate the molar residual entropy of isotopically labeled methane, H3CD,
+     when the molecules are completely randomly oriented.
+
+
+                                                   25

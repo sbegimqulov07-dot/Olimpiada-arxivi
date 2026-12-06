@@ -1,0 +1,52 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                        Δ𝑟 𝐻 1 1
+      ln𝐾2 − ln𝐾1 = −       ( − )
+                         R 𝑇2 𝑇1
+                                      Δ𝑟 𝐻   1    1
+      ln𝐾310.15 K − ln𝐾298.15 K = −        (   −       )
+                                       R 310.15 298.15
+                                            Δ𝑟 𝐻
+      −14.05 + 14.62 = 1.30 × 10−4 ×
+                                           8.314
+      Δ𝑟 𝐻 = 36.88 kJ mol−1
+      Then, that same equation is used to calculate the pKa at 20 °C:
+                        Δ𝑟 𝐻 1 1
+      ln𝐾2 − ln𝐾1 = −       ( − )
+                         R 𝑇2 𝑇1
+                              36 520   1      1
+      ln𝐾293.15 + 14.62 = −          (     −       )
+                               8.314 293.15 298.15
+      ln𝐾293.15 = −14.87
+      𝐾293.15 = 3.48 × 10−7
+      p𝐾a (293.15 K) = 6.46
+      Henry’s solubility of CO2 is recalculated in an analogous way:
+                      −Δ𝐻vap 1  1
+       cp     cp            ( − )
+      𝐻T2 = 𝐻T1 × 𝑒     R    T2 T1
+
+                                              1      1
+       cp                          2 400 × (      −      )
+      𝐻293.15 K = 2.3 × 10−4 × 𝑒            293.15 310.15
+
+       cp
+      𝐻293.15 K = 3.6 × 10−4 mol m−3 Pa−1
+      Finally, the pH of blood at 20 °C is obtained using these recalculated values:
+                          [HCO−
+                              3]
+      pH = p𝐾a + log    cp
+                       H × 𝑝(CO2 )
+                               0.024
+      pH = 6.46 + log
+                        3.6 × 10−7 × 5 300
+      pH = 7.57
+9.4   In a working muscle, high oxygen supply is ensured by lowering the affinity towards oxygen
+      in an acidic environment. In lungs, by contrast, CO2 is liberated from haemoglobin in red
+      blood cells, which, in turn, binds oxygen with a greater affinity.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu      19

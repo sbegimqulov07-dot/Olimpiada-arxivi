@@ -1,0 +1,49 @@
+           46th International Chemistry Olympiad               Preparatory Problem
+                Hanoi, Vietnam – 2014                          Solutions
+
+Problem 11. Phosphoric acid
+
+
+1. H+ is used instead of H3O+ for clarity. The activities of the ions are ignored. [H+]
+is abbreviated as h in all calculations and acid constants for H3PO4 are written as
+K1, K2 and K3.
+As K1 >> K2 >> K3, only first dissociation step is considered.
+                               H3PO4          H+     + H2PO4-
+As
+
+                       [ H + ][ H 2 PO4− ]    h2         −2.14    (10−1.14 ) 2
+                  K1 =                     =        = 10       =
+                          [ H 3 PO4 ]        Co − h              Co − 10−1.46
+Solving for Co gives Co = 0.200 M
+The concentrations of the forms:
+                     h3Co
+[H3PO4 ] = 3 2                       (hK1K2 + K1K2 K3 is ignored)
+          h + h K1 + hK1K2 + K1K2 K3
+   h3Co    hCo    10−1.46 × 0.2
+= 3 2 =         =                 = 0.1653 M
+ h + h K1 h + K1 10−1.46 +10−2.14
+Similarly, we have:
+                  h 2 K1Co    K1Co   10−2.14 × 0.2
+[H 2 PO 4− ] =              =      =                  = 0.0346 M
+                 h3 + h 2 K1 h + K1 10−1.46 + 10−2.14
+
+        hK1 K 2Co K1 K 2Co
+          2−                 10−2.14 ×10−7.20 × 0.2
+[HPO ] = 3       = 2       = −1.46 2    −1.46      −2.14
+                                                         = 6.29 × 10−8 M
+        h + h K1 h + hK1 (10 ) + 10           × 10
+          4   2
+
+
+
+     3−K1 K 2 K 3Co 10−2.14 ×10−7.20 ×10−12.38 × 0.2
+[PO ] = 3          =   −1.46 3       −1.46 2    −2.14
+                                                      = 7.56 × 10−19 M
+        h + h K1 (10 ) + (10 ) × 10
+     4         2
+
+
+2. We have:
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                 121

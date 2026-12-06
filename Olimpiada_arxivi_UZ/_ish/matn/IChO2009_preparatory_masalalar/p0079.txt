@@ -1,0 +1,52 @@
+                                                                  Preparatory Problems
+
+Problem 29               Creatine kinase
+a)         Let n0 be the initial number of moles of ATP and x the number of moles that
+          of ATP that have formed ATP at equilibrium
+
+                   ATP              ADP       Pi          Total
+
+         Initial           n0             0         0             n0
+
+         Equilibrium       n0 – x         x         x             n0 + x
+
+         Therefore:
+
+                        ⎛ x2          ⎞
+                        ⎜             ⎟
+                        ⎜ (n + x ) 2 ⎟
+                        ⎝ 0           ⎠
+                   K' =
+                          ⎛ n0 − x ⎞
+                          ⎜⎜       ⎟⎟
+                           ⎝ 0
+                             n + x  ⎠
+
+         Which rearranges to give:
+
+                         Kn 02
+                   x=
+                         K +1
+
+         Hence [ADP] = [Pi] = 9.99996377 x10-3 mol dm-3
+
+         [ATP] = 3.62 x 10–8 mol dm-3
+
+b)       –30.503 kJ mol-1.
+
+c & d)
+
+          In order to calculate the [ADP], the [creatine] is first calculated from the
+          [phosphocreatine] measured in the 31P NMR spectrum and the total
+          concentration of creatine and phosphocreatine in the cell.
+
+          The equilbrium constant for the creatine kinase reaction is then used in
+          conjunction with [creatine], [ATP] and [phosphocreatine] to determine [ADP].
+
+          Finally these concentrations and the value for ΔrGo’(ATP) calculated in part b)
+          are used to determine ΔrG’(ATP):
+
+
+
+
+                                               34

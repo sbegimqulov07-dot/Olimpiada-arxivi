@@ -1,0 +1,55 @@
+                           THE SEVENTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Bratislava 1985, Czechoslovakia
+
+
+
+
+3) Calculate the rate constant for this reaction at the four temperatures given in the table.
+4) Calculate the average value of the activation energy for this reaction. You should take
+     the average of the values at a minimum of three temperatures or use a graphical
+     method.
+
+
+      HINT:
+      If the loss of concentration of a substance obeys the rate equation:
+           dc
+      −       = k ( 2 c − constant)
+           dt
+
+      Then the dependence of concentration on time is given by:
+           2 c0 − constant
+      ln                   =2kt
+           2 c − constant
+
+
+      where c0 is the initial concentration at time t = 0.
+
+
+
+
+SOLUTION
+
+      The racemisation equilibrium constant equals unity at all temperatures and ∆rG = 0.
+                                                                                         o
+1)
+2)    If the concentration of one enantiomer is c and that of the other is c', then it holds for
+     the rate of the loss of c that
+          dc
+      −      = k1c - k-1c' = k(c - c') for k1 = k-1 = k
+          dt
+      If the initial concentrations are c0 and c0', then
+     c' = c0 – c + c0'
+      can be substituted for c' in the rate equation, obtaining
+          dc
+      −      = k (2c - c0 - c0')
+          dt
+      It then holds for concentrations c1 and c2 measured at times t1 and t2, respectively,
+     that
+           2 c1 − c0 − c0 '
+      ln                    = 2 k (t2 − t1)
+           2 c2 − c0 − c0 '
+      and since c0 + c0' = c1 + c1' = c2 + c2'
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                  326
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

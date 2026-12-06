@@ -1,0 +1,49 @@
+                                                                                                 2
+Problem 2. Efficiency of photosynthesis
+
+
+1.     H2O + CO2  CH2O + O2.
+The process is reverse to combustion of 1/6(glucose), hence:
+                 =  1  H  (C H O ) = 467.5 kJmol–1.
+           r H 298      с 298  6 12 6
+                      6
+Standard entropy change in the reaction:
+                = 1 S  (C H O )  S  (O )  S  (H O)  S  (CO ) =  43.7 JK–1mol–1.
+           r S298    298  6 12 6    298  2     298  2      298   2
+                   6
+Standard Gibbs energy change:
+               =  H   298 S  = 467.5  298  (43.7  103 ) = 480.5 kJmol–1.
+           rG298  r 298      r 298
+
+
+Energy of 1 mol of photons with wavelength of 680 nm:
+                 hcN A   6.63  1034  3.00  108  6.02  1023
+          Em =         =                                          103 = 176 kJmol–1.
+                                      680  109
+The minimum number of photons necessary to supply more energy than E = 480.5 kJmol–1 is 3.
+                     , one can use E =  H  =  U  – the result is the same: 3 photons.)
+(Instead of E =  rG298                  r  298  r 298
+
+
+
+
+2.                        RT ln pO2 = 480.5  8.314  298  103  ln 0.21 = 496.7 kJmol–1.
+           rG298 =  rG298
+                                  pCO2                                 3  104
+
+The correction from non-standard pressures is not large – about 1/30 of the standard Gibbs
+energy.
+
+3.     Energy of 10 mol of photons absorbed by green plants is 17610 = 1760 kJ. Of this
+amount 480.5 kJ is converted to Gibbs energy. The efficiency of the solar energy conversion by
+green plants can be estimated as 480.5 / 1760  100% = 27%.
+
+4.     Total solar energy absorbed:
+a) Moscow area:          E = 1070106 m2  150 Js–1m–2  (1086400) s = 1.41017 J.
+b) MSU campus:           E = 1.7106 m2  150 Js–1m–2  (53600) s = 4.61012 J.
+       Number of photons N = (E / Em) NA:
+a) Moscow area:          N = 4.81035.
+b) MSU campus:           N = 1.61031.
+       Solar energy utilized by green plants and converted to chemical energy:
+a) Moscow area:          Eutil = 1.41017  (18%/100%)  (10%/100%)  (27%/100%) = 6.81014 J
+b) MSU campus:           Eutil = 4.61012  (54%/100%)  (10%/100%)  (27%/100%) = 6.71010 J

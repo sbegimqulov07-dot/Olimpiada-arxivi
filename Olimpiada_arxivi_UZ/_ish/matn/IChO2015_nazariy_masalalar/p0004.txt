@@ -1,0 +1,49 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.                 ABC-1
+
+Problem 1. New and well-forgotten old refrigerants
+(8 points)
+
+                                     1                     2                               4
+                Question                                               3                                   Total
+                              1.1   1.2   1.3     2.1     2.2    2.3        4.1    4.2         4.3   4.4
+                 Marks         4     2        2   1        1      1    3    10         2       6     1      33
+
+The problem of choosing a refrigerant for refrigeration and air conditioning systems attracted the
+attention of scientists and technologists throughout the last century. It has been suggested that
+during this time refrigerants progressed through four generations. Ammonia, which was ascribed to
+the first generation, had been used in most of the
+oldest refrigeration units. It was later replaced by
+chlorofluorocarbons (CFCs) – derivatives of
+methane and ethane with the hydrogen atoms
+replaced by fluorine and chlorine.
+In Baku, at "Bakkonditsioner" factory, production
+of the first Soviet serial household air conditioners
+BK-1500 had been launched. A second-generation
+refrigerant chlorodifluoromethane CHF2Cl was
+used in them. In this problem, we compare various
+refrigerants in terms of thermodynamics.
+                                                          First air conditioner of Baku factory in a
+                                                          souvenir shop in the Old City (“Icheri Sheher”)
+
+                           Thermodynamic properties of various refrigerants
+
+                                                            ∆Hvap /
+                                                                             CV(gas) /
+                   Refrigerant      “Generation”           kJ·mol–1
+                                                                           J·K–1·mol–1
+                                                          (at 280 K)
+                       NH3                1                    21.3           26.7
+
+                     CHF2Cl               2                    20.0           48.8
+
+                    CF3CH2F               3                    22.1               79
+
+                  CF3CF=CH2               4                    19.1              120
+
+
+Consider a model refrigeration cycle consisting of 4 steps schematically shown below in the
+pressure (p) – internal energy (U) coordinates.
+
+
+
+                                                      4

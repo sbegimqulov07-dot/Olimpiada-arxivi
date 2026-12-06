@@ -1,0 +1,49 @@
+Problem 1. Revision of SI unit
+
+The definitions of the SI base units were fully revised on May 20, 2019. Let us examine some of the
+definitions related to chemistry.
+
+Part 1.
+Before the new definition, the Avogadro number, NA, was defined as ‘the number of atoms contained
+in 0.012 kg of the carbon isotope 12C’. In other words, a collection of NA atoms of 12C has a mass of
+0.012 kg.
+To determine NA experimentally, 0.012 kg of 12C must be accurately measured, which requires a
+weight ‘standard’. Traditionally, the kilogram prototype has served this purpose.
+In practice, an international research consortium consisting of eight institutes including a Japanese one
+made a single crystal of silicon (Si) composed solely of 28Si, from which a true sphere was cut for the
+determination of NA. The single crystal of Si has a diamond-type crystal system with the cubic unit
+cell as shown in Figure 1.
+
+
+
+
+                                     Figure 1. Single crystal of Si.
+
+1-1. Determine the number of atoms of Si, n, involved in the unit cell.
+
+Let us consider the density of the true sphere of the single crystal of Si. The length of each side of the
+unit cell is a [m]. The atomic mass of 28Si is m = 28.09 u, where u is defined in the former fashion as:
+          1 ´ 10 -3 [kg]
+     u=
+             NA
+which has the same meaning as the atomic mass unit Dalton (Da).
+
+1-2. Write an equation for the density, d [kg m-3], using n, m, and a.
+
+The radius, r, of the true sphere of Si was measured to be r = 4.69 cm. Using the kilogram prototype,
+the mass of the sphere was determined to be w = 1.00 kg. The lattice length of the unit cell was
+determined to be a = 5.43 Å by an X-ray diffraction analysis.
+
+1-3.Calculate the Avogadro number, NA, using the measured parameters with three significant figures.
+
+Part 2.
+In the new definition, NA is defined with a finite number of digits (Table 1). In this situation, a
+collection of NA atoms of 12C does not exactly have a mass of 0.012 kg.
+The new definition enables calculating mass using the equation found in Q1-3. In fact, mass can now
+be determined without using the kilogram prototype if the volume is accurately measured. The
+kilogram prototype itself is not easy to access, and replicas are also not easily available worldwide. In
+addition, the aging of the prototype cannot be ignored. Determining mass without using the prototype
+has therefore a significant merit. As a result, seven fundamentally important constants have been
+determined using the newest measurement data based on the consensus of multiple research institutes.
+
+                                                   11

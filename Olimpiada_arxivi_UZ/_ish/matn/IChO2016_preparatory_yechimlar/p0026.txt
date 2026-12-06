@@ -1,0 +1,44 @@
+Numerous iron-porphin derivatives (P) can be synthesized. Such salts all feature the
+heterocyclic macrocycle of porphin, but they contain additional substituents on the organic
+macrocycle as well. They are able to bind two additional ligands, coordinating them axially
+to the two sides of the iron atom. This complexation is a two-step process: the originally
+four-coordinated iron binds a ligand (L) and becomes five-coordinated (PL), and then binds
+a second ligand to become six-coordinated (PL2). It was found in various cases that the
+reaction rapidly yields the PL2 complex, whereas the PL complex was very difficult to
+obtain. For the complexation of a given iron-porphin derivative with pyridine in inert organic
+solvent, scientists were able to show employing spectroscopic methods that the two steps
+can be characterized via the following equilibria:
+     P + L = PL            K1=1500
+     PL + L = PL2          K2=19000
+
+f)   We see an atypical K1 < K2 relation. Why does such a relation between two
+     consecutive dissociation constants of a polyprotic acid never occur?
+Assume that we perform this complexation reaction and reach an equilibrium
+concentration of 0.1 mol/dm3 for ligand L.
+
+g)   Show that the five-coordinated intermediate is indeed present in negligible quantity.
+Suppose we are able to generate PL in-situ in a solvent and due to its kinetic stability we
+reach a concentration of 0.1 mol/dm3 PL. After a given time however the system reaches
+equilibrium.
+
+h)   How does temperature affect the kinetic stability?
+
+i)   What will the concentrations of P, PL, PL2 and L be at equilibrium?
+
+
+Problem 17
+a)   How many stereoisomers do the following compounds have?
+
+                               OH
+                                                          P
+                                               N                          +
+                                                                          N       -
+                                                                              O
+
+
+        A            B         C           D              E           F
+
+
+
+
+26

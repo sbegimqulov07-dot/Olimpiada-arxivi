@@ -1,0 +1,68 @@
+Theory
+
+
+                                                                                   G0-2         English (Official)
+
+                                                     −𝟣                                                    −𝟣
+Avogadro constant:            𝘕𝘈 = 𝟨.𝟢𝟤𝟤 ⋅ 𝟣𝟢𝟤𝟥 mol       Gas constant:                𝘙 = 𝟪.𝟥𝟣𝟦 J mol          K−𝟣
+
+Ionic product of water                                    Zero of the Celsius
+                                      𝘒𝘸 = 𝟣𝟢−𝟣𝟦                                             𝟢∘ C = 𝟤𝟩𝟥.𝟣𝟧 K
+at 298.15 K:                                              scale:
+                                                    −𝟣
+Faraday constant:              𝘍 = 𝟫𝟨𝟦𝟪𝟧 C mol            Planck constant:              𝘩 = 𝟨.𝟨𝟤𝟨 ⋅ 𝟣𝟢−𝟥𝟦 J s
+
+Speed of light:               𝘤 = 𝟤.𝟫𝟫𝟪 ⋅ 𝟣𝟢𝟪 m s−𝟣       Standard pressure:           𝘱 ∘ = 𝟣 ⋅ 𝟣𝟢𝟧 Pa = 𝟣 bar
+
+Ideal gas law:                        𝘱𝘝 = 𝘯𝘙𝘛            Beer-Lambert law:             𝘈 = log( 𝘐𝘐𝟢 ) = 𝜀 ⋅ 𝘭 ⋅ 𝘤
+
+Enthalpy:                             𝘏 = 𝘜 + 𝘱𝘝          Gibbs energy:                       𝘎 = 𝘏 − 𝘛𝘚
+
+                                                          Henderson-                                            −
+             ∆𝘳 𝘎 𝘰 = −𝘙𝘛 𝘭𝘯𝘒 = −𝘯𝘍 𝘌𝘤𝘦𝘭𝘭
+                                     𝘰
+                                                                                       pH = pKa + log( [𝘏𝘈]
+                                                                                                       [𝘈 ]
+                                                                                                            )
+                                                          Hasselbalch equation:
+
+                                                          Zeroth order
+Arrhenius equation:             𝘬 = 𝘈 exp ( −𝘌
+                                            𝘙𝘛 )
+                                               𝘈
+                                                                                             [𝘈] = [𝘈]𝟢 − 𝘬𝘵
+                                                          integrated rate law:
+
+                                                          First order integrated
+Surface of a sphere:                   𝘈 = 𝟦𝜋𝘙 𝟤                                         ln[𝘈] = ln[𝘈]𝟢 − 𝘬𝘵
+                                                          rate law:
+                                                                         ∞
+Volume of a sphere:                    𝘝 = 𝟦𝜋
+                                            𝟥 𝘙
+                                                𝟥                                 𝘢
+                                                                     ∑𝘬=𝟢 𝘢𝘳 𝘬 = 𝟣−𝘳    for |𝘳 | < 𝟣
+
+
+
+                                  1
+                                      H NMR chemical shifts (in ppm/TMS)
+
+
+
+ Ar-OH
+
+                                      R-OH
+
+                    alkenes
+
+                       Ar-H                                          ≡CH
+
+                              R-COOH                         CH3—NR2                              CH3—
+                                                                                                   SiR3
+
+                    R-CHO                                 CH3—OR                             ketones
+
+                                                                                   CH3—CR3
+
+ 11.0       10.0    9.0       8.0         7.0       6.0    5.0     4.0       3.0       2.0        1.0        0.0
+                                          Translation for region names

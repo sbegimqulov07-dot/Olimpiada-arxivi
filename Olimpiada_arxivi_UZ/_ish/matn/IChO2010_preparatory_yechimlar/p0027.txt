@@ -1,0 +1,44 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Problem 34
+ 2. CO(NH2)2 + H2O2 → CO(NH2)2•H2O2
+
+
+ 3. (weight of urea [g]/60.06 [g mol-1]) X 94.07 [g mol-1]
+
+
+Problem 35
+I. TLC results
+ 2. Dye A (rhodamine B) is red, dye B (brilliant blue) is blue and dye C (berberine
+   chloride) is yellow.
+
+
+ 3. Judging from their structural formulae, dyes A and B have relatively larger numbers of
+   dissociable sites than dye C. Obviously, dye A comprises cationic molecules and dye
+   B anionic molecules, on the whole. Dye C also comprises cationic molecules but it
+   should have weaker hydrophilicity than the others.
+      The TLC results indicate that (1) the red dye is strongly retained on the
+   cation-exchange plate, (2) the blue dye is strongly retained on the anion-exchange
+   plate, and (3) the yellow dye is strongly retained on both the cation-exchange and
+   ODS-modified plates.
+      The conclusion entered in answer 2 was reached based on these observations.
+
+
+II. Absorption spectra
+ 1. According to the Beer–Lambert law, the absorbance, A, is given by following formula:
+                   A = ε [dm3 cm-1 mol-1] c [mol dm-3] l [cm]
+     The molar absorption coefficient of the dye at 545 nm is:
+                   ε= 0.380 / (3.30 × 10-6 [mol dm-3] ×1.0 [cm])
+                            = 1.15 × 105 [dm3 cm-1 mol-1]
+                            = 1.15 × 104 [m2 mol-1]
+
+
+ 2. According to Beer–Lambert law, the relationship between % transmittance and
+   absorbance is given as follows:
+                                       %T = 10-A × 100
+     Hence, the %T for the original dye solution, is 41.7 % and 79.4% at 545 and 503 nm,
+   respectively.
+
+Preparatory Problems                                                                    26
+Solutions

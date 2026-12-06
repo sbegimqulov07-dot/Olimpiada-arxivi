@@ -1,0 +1,55 @@
+          46th International Chemistry Olympiad                                        Preparatory Problem
+               Hanoi, Vietnam – 2014                                                   Solutions
+
+2.2 Substitute the values in:
+∆GoT (3) = (- 393740.1 – 0.77T + 0.77TlnT) – (- 112298.8 – 48.06T – 6.21TlnT)
+∆GoT (3) = - 281441.3 + 47.29T – 6.98TlnT
+At 1673 K: ∆GoT (3) = -115650 J/mol
+
+2.3 Since ∆Go = -RTlnKp, the equilibrium constant Kp for reaction (3) can be
+calculated as follows:
+                      ∆G1673
+                        0
+                             (3)     115650
+ln K p,1673 (3) = −              =             = 8.313457
+                        RT         8.314 ×1673
+→ Kp,1673 (3) = 4083
+
+3.
+3.1
+                  CO(g) + ½ O2(g) → CO2(g)                                       (3)
+                  NiO(s) + CO(g) → Ni(s) + CO2(g)                                (4)
+(4) – (3)         NiO(s) → Ni(s) + ½ O2(g)                                       (5)
+
+3.2
+At 1673 K, we have:
+                                     p CO2       99
+For reaction (4): K p (4) =                  =
+                                      p CO       1
+
+                                      pCO2                                     pCO2        K p (4)        99
+For reaction (3): K p (3) =              1/ 2
+                                                 = 4083 or p1/O22 =                    =             =
+                                     p p
+                                      CO O2                               p CO 4083        4083          4083
+
+                                                 p CO2          K p (4)
+For reaction (5): K p (5) = p1/O2 =                         =             or
+                                        2
+                                             p CO K p (3)       K p (3)
+
+                  K p (4)        99
+K p (5) = p1/2
+           O2 =             =        = 0.024247 = 2.4247 × 10−2
+                  K p (3)       4083
+
+Hence, pO =  K p (5)  = ( 2.4247 ×10−2 )
+                                                                                             −4
+                                                            and pO2 = 5.88 ×10                    bar = 58.8 Pa
+                                2                     2
+              2
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                                                111

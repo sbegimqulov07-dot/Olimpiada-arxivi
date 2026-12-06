@@ -1,0 +1,42 @@
+Problem 3                                                                  20 points
+The three-dimensional structures of polycyclic molecules can often be explained in
+terms of the minimisation of angle strain. Consider the following molecules:
+
+
+
+
+     Dodecahedrane, C20H20
+
+
+
+
+     and Ovalene, C32H14.
+
+
+
+
+Each C5 ring of dodecahedrane is a regular pentagon, while each C6 ring of ovalene can
+be regarded as a regular hexagon.
+
+
+
+3-1. What are the (CCC) angles for each of these rings?
+
+3-2. Which configuration (trigonal planar, 120°; tetrahedral, 109.5°; or octahedral,
+     90°) do the above (CCC) angles most closely match?
+
+3-3. What is the hybridization (sp, sp2, or sp3) which most closely conforms to the
+     geometric structure of dodecahedrane, and of ovalene?
+
+A “juncture” is defined here to mean any 3-ring system, sharing a common central
+carbon atom, within a molecule. Compare the junctures (shown in bold) of three
+pentagons within dodecahedrane:
+
+
+
+
+and of three hexagons within ovalene:
+
+
+
+Official Version                                                               8 of 19

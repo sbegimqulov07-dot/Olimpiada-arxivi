@@ -1,0 +1,44 @@
+                       SECTION III. PHYSICAL CHEMISTRY
+Problem 1 (author D.G. Gulevich-Syrlybaeva)
+1.       KIE is the ratio of the rate constants of reactions with substances containing different
+isotopes of hydrogen, so we have (0.5 points):
+                                     EA(D) – EA(H)         35.8 – 31.0
+                        kH / kD = exp      RT       = exp 8.314 ∙ 0.298 = 6.94 ≈ 7
+                                                                 ν3 1.2∙10–4           k∙0.3n∙0.05m∙0.1l
+2.       a)    The ratio of the rates in different experiments: ν2 = 5.7∙10–5 = 2.1 = k∙0.3n∙0.05m∙0.05l =
+
+     l   ln 2.1 0.742                                                          + ν2    5.7∙10–5
+= 2 ⇒ l = ln 2 = 0.693 = 1.07 ≈ 1, therefore, the reaction has first order by Н . ν1 = 5.7∙10–5 =
+
+          k∙0.3n∙0.1m∙0.05
+= 1 = k∙0.3n∙0.05m∙0.05 = 2m, m = 0 - zero order by bromine, the reaction rate doesn't depend
+                                    ν4   3.1∙10–4            k∙0.4n∙0.2                 ln 1.29   0.255
+on the concentration of Br2. ν3 = 1.2∙10–4 = 2.583 = k∙0.3n∙0.1 = 1.33n∙2, n = ln 1.33 = 0.285 =
+
+= 0.89 ≈ 1, reaction order by CD3COCD3 equals to 1 (1.25 points for each reagent’s order).
+         b)    The overall reaction order is the sum of the reaction orders by reagents: 1 + 0 + 1 = 2
+(0.5 points, 4.25 points in total).
+3.       Substitution of an element with another isotope changes the reaction rate, only if the
+atom is involved into the rate-limiting step. In the case of nitration reaction kH / kD = 1, then
+reaction (1) is the limiting one. For acylation reactions KIE is different from 1, then the
+breaking of С–Н or С–D bonds occurs at the rate-limiting stage. This is reaction (3) (0.25 points
+for each reaction, 0.5 points in total).
+                                                                                  3
+4.       a) d9 (0.25 points); b) t62ge3g (1 point); c) Еstab = (0.4x – 0.6y)∆0 = 5∆0, where х, у – the
+                                                                                                   3
+number of electrons on the upper and lower electronic d-levels, respectively. Еstab = 5∆0 =
+
+= 8641.8 cm–1 (1.5 points); d) ∆ = hc / λ. The wavelength of the absorbed light [Cu(D2O)6]2+
+   hc 6.626∙10–34 ∙ 3∙108
+λ= ∆ =    2.86∙10–19      = 695 nm, which corresponds to green color of the solution (0.75 points
+
+for wavelength, 0.25 points for color); e) If the particle has no unpaired electrons, their
+magnetic moments cancel each other and the total magnetic moment of the particle is zero –
+this particle is diamagnetic. At presence of the unpaired electrons paramagnetic properties
+are revealed. The electronic configuration of Cu2+ is 3d9, [Cu(D2O)6]2+ is paramagnetic
+(0.25 points, 4 points in total).
+5.       Denoting by x, y, z the mole fractions of H2O, D2O, HDO, we get the system
+                                          2y + z D          15            z2
+                         x+y+z=1          2x + z = H = β = 99985          xy = Kx = 4
+
+                                                    - 10 -

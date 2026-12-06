@@ -1,0 +1,52 @@
+                               THE EIGHTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                     Halle 1976, German Democratic Republic
+
+     Analogously:
+                             26.8 Ah corresponds to 18 g H2O
+                             120 Ah corresponds to 80.6 g H2O
+     Discharged lead accumulator:
+     mass of H2SO4 solution                         −    m
+     mass of H2SO4                                  −    m1
+     mass fraction of H2SO4                         −    w1 = 0.1435
+     density of H2SO4 solution                      −    ρ1 = 1.10 g cm-3
+
+
+     Charged lead accumulator:
+     mass of H2SO4 formed                           −    m2 = 438.8 g
+     mass of H2O consumed                           −    m3 = 80.6 g
+     mass fraction of H2SO4                         −    w2 = 0.3687
+     density of the H2SO4 solution                  −    ρ2 = 1.28 g cm-3
+     Because:
+                              m1
+                      w1 =                                    (a)
+                              m
+                               m1 + m2
+                      w2 =                                    (b)
+                              m + m2 − m3
+     We get a system of equations (a) and (b) which are solved for m1 and m:
+                      m1 = 195.45 g
+                      m = 1362 g
+
+
+4.   Volume of the electrolyte V1 in a discharged lead accumulator:
+             m          1362 g
+      V1 =        =                = 1238.2 cm3
+             ρ1       1.10 g cm -3
+
+
+     Volume of the electrolyte V2 in a charged lead accumulator:
+             m + m2 − m3                1720.2 g
+      V2 =                         =                = 1343.9 cm3
+                      ρ2               1.28 g cm -3
+
+
+     Difference in the volumes:
+     ∆V = V2 − V1 = 1343.9 − 1238.2 = 105.7 cm
+                                                                   3
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,    113
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

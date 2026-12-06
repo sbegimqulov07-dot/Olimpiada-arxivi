@@ -1,0 +1,49 @@
+Name:                                                            Code:
+    i. Derive the rate law for the formation of N2O from the proposed mechanism using the
+       steady-state approximation for the intermediate.
+
+
+
+            = k2                H
+    t
+
+ steady state approximation for N2O2
+
+
+                = 0 = k1(PNO)2 - k-1    - k2   H =0
+        t
+
+
+            =
+                            H
+
+
+
+
+            =       H
+     t                              H
+
+
+
+
+ Rate =                 = k1.k2                                              (6 pt)
+
+
+
+
+   ii. Under what condition does this rate law reduce to the experimentally determined rate law
+       found in Part a?
+
+
+  If k-1 << k2
+
+  If k-1 >> k2 H
+
+  If k-1 > k2
+
+  If k1 > k-1                                                        (1.5 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                     3

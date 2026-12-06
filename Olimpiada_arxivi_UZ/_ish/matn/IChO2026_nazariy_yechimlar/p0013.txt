@@ -1,0 +1,28 @@
+                                                                              Q2-5
+Theory
+
+
+
+                                                                                         English (Official)
+
+
+    2.4     In which direction in the phase portrait of [HBrO2 ] vs [Br− ] will the concentra-   2.0 pt
+            tions of [HBrO2 ] and [Br− ] change over time? Tick the correct box.
+            SOLUTION:
+            As the process should be cyclic and not converge in equilibrium points, options
+            c and d do not fit this criterion.
+            If 𝑟1 > 𝑟4 (relatively low concentration of bromide) Process B switches to Pro-
+            cess A, otherwise if 𝑟1 < 𝑟4 (relatively high concentration of bromide) Process
+            A switches to Process B. During process A concentration of bromide increases
+            (due to conjugate process C), while during process B it decreases. So the right
+            option should account for the change in concentrations in such a way that fits
+            this scenario. Therefore, the correct answer is a clockwise phase portrait.
+
+
+
+
+            Only for correct answer: 2 points.
+
+The system does not traverse the phase portrait of [HBrO2 ] vs [Br− ] at a constant velocity, that is the
+concentration of [Br− ] slowly decreases from [Br− ]max = 7.0 × 10−4 M to [Br− ]critical , and then almost
+immediately reaches [Br− ]max again.

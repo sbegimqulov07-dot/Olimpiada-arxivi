@@ -1,0 +1,52 @@
+               T · K-1                        xN2                       xH2        xNH3
+              298.15                      0.01570                   0.04710      0.03720
+              800                         0.24966                   0.74898      0.00136
+             1300                         0.24998                   0.74994      0.00008
+
+
+2.6   The catalyst reduces the activation energy of the process and increases the reaction
+      rate. The thermodynamic equilibrium is unchanged.
+
+2.7   Higher pressures will result in a higher mol fraction of NH3, since Kx = Kp · p2 increases.
+      An increase in pressure shifts the equilibrium toward the products but does not change
+      the reaction rate.
+
+2.8   The best conditions are: high pressure, temperature as low as possible and the
+      presence of a catalyst. The temperature has to be optimized such that the turnover is
+      fast and the yield still acceptable.
+
+
+
+
+Solution Problem 3: Thermodynamics in Biochemistry
+
+3.1   ∆G0 = - RT lnK
+                               c(lactate) ⋅ c(NAD + )
+             = - RT ln
+                          c( pyruvate) ⋅ c(NADH ) ⋅ c(H + )
+                          c(lactate) ⋅ c(NAD + )            1
+             = - RT ln                           - RT ln
+                         c( pyruvate) ⋅ c(NADH )         c (H + )
+                          c(lactate) ⋅ c(NAD + )
+      ∆G0’ = - RT ln
+                         c( pyruvate) ⋅ c(NADH )
+      ∆G0 = ∆G0’ - RT·ln(c(H+)-1)
+          = - 25100 J mol-1 - 8.314 J mol-1 K-1 · 298.15 K · ln 107
+          = - 25.1 kJ mol-1 - 40.0 kJ mol-1
+          = - 65.1 kJ mol-1
+
+3.2   ∆G0’ = - RT lnK’                              K’ = e -∆G°’/(RT)
+      K’   = e 25100 / (8.314 · 298.15)             K’ = 2.5 · 104
+
+                                  c( prod.)
+3.3   ∆G’ = ∆G0’ + RT ln
+                                  c(react.)
+                                   c(lactate) ⋅ c(NAD + )
+             = ∆G0’ + RT ln
+                                  c( pyruvate) ⋅ c(NADH )
+             = - 25100 J mol-1 + 8.314 J mol-1 K-1 · 298.15 K · ln(3700·540/(380·50))
+             = - 25.1 kJ mol-1 + 11.5 kJ mol-1
+             = - 13.6 kJ mol-1
+
+
+64

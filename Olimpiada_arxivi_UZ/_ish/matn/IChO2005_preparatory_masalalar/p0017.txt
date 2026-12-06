@@ -1,0 +1,52 @@
+                                               +       -
+The anionic ion exchanger R OH can be obtained from the chemical reaction of the ion
+                 +       -
+exchanger R Cl with 3.0 M of NaOH by the equation:
+             +       -                 +           -
+           R Cl + NaOH = R OH + NaCl                                                                (5)
+
+3-2-1    Tell how the removal of H+ from a solution of HCl can be achieved with an anionic ion
+         exchanger and give the chemical equation for the process.
+
+                                                           2-
+3-2-2    Tell how the amount of SO4 in tap water can be estimated by using an anionic ion
+                     +  -
+         exchanger R OH . Give all of the chemical equations involved in the process.
+
+                                                                        -       +
+The capacity (S) of the cationic ion exchanger R H for an adsorbed ion can be expressed in
+moles of the adsorbed ion per gram of the ion exchanger in 1.0 mL of aqueous solution and can
+be calculated by using the following equation:
+                                               -3
+           S = ([RM] + [RH]) × 10                                                                   (6)
+                                                                    -       +               +
+The capacity (S) of the cationic ion exchanger R H for M ions in an aqueous solution can be
+estimated from the equilibrium constant Kc, the distribution coefficient Kd and the concentrations
+    +       +
+of M and H ions in the aqueous solution.
+
+                                                                                    +           +
+3-3     Show that the relationship between Kd, S, Kc, [M ] and [H ] as shown by the equation:
+                              +            3               +    3
+           1 / Kd = [M ] / (S(10 )) + [H ] / (S Kc(10 ))                                            (7)
+
+3-4     Ion exchangers can be employed as stationary phase materials in liquid chromatography to
+                                                                                     +   -
+        adsorb and separate various ions. For example, the anionic ion exchanger R OH can be
+                           -     -
+        used to separate X and Y ions with the eluent NaOH. The chromatogram for separation
+            -     -
+        of X and Y ions using a 30 cm of anionic ion exchange column is shown in Figure 1.
+
+                                                                            -           -
+Where t1, t2 and to are the retention times (tR) for X , Y and the pure eluent (NaOH) to traverse
+                                                                      -       -
+the column, respectively. ω1 and ω2 are the peak-widths for X and Y . The number of
+theoretical plates N and the plate height H (height equivalent of the theoretical plates) of the
+column can be estimated as shown below:
+
+                             N = 16 (tR / ω) 2                                                      (8)
+
+           and               H=L/N                                                                  (9)
+
+                                                                5

@@ -1,0 +1,55 @@
+                                                   J 2 = k2 [ ES2 ]
+                                                   J 3 = k3[ ES3 ]
+
+At steady state, individual absolute flows Ji are equal to the general absolute flow J:
+                                                                            J
+ J 0 = J1 = J 2 = J 3 = J . Each intermediate can be expressed as [ ESi ] =    ( i = 1 − 3 ). For the
+                                                                            ki
+considered reaction S → P under the given conditions, the general flow has the same value as
+the reaction rate v, which is defined as the rate of formation of product P, thus,
+        v       J              [S ]
+ j=         =        = kcat            .
+      [ E ]0 [ E ]0         K M + [S ]
+
+The concentration of an enzyme can be expressed as follows:
+                                                                                         J
+                             J = J 0 = ka [ E ][ S ] − kd [ ES1 ] = ka [ E ][ S ] − kd
+                                                                                         k1
+                                                         J
+                                             J + kd
+                                                        k1     J  k1 + kd 
+                                     [E] =                 =              
+                                                 ka [ S ]    ka [ S ]  k1 
+
+From mass balance, it follows that:
+                                     [ E ]0 = [ E ] + [ ES1 ] + [ ES2 ] + [ ES3 ]
+
+                          J  k1 + kd  J J J      1  k1 + kd  1 1 1 
+             [ E ]0 =                 + + + = J               + + + 
+                        ka [ S ]  k1  k1 k2 k3    a 
+                                                     k [ S ]   k1  k1 k2 k3 
+
+                                                                  1
+                                                                       [S ]
+                                                             1 1 1
+                                                               + +
+                        J                    1              k1 k2 k3
+                   j=        =                         =
+                      [ E ]0     1  k1 + kd  1 1 1          k1 + kd
+                                            + + +                       + [S ]
+                               ka [ S ]  k1  k1 k2 k3 k k  1 + 1 + 1 
+                                                         a 1           
+                                                             k1 k2 k3 
+
+
+Considering the general form of the MM rate equation as:
+                                                   J              [S ]
+                                            j=          = kcat
+                                                 [ E ]0        K M + [S ]
+
+It follows that:
+                                                           1
+                                               kcat =
+                                                        1 1 1
+                                                          + +
+                                                        k1 k2 k3

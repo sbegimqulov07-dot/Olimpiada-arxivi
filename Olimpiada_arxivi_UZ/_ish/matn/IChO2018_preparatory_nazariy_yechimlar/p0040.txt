@@ -1,0 +1,45 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 19. Structures in the solid state
+19.1 It is obvious from the picture that:
+      a(NaCl) = 2 × r(Na+) + 2 × r(Cl−), and therefore:
+      r(Cl–) = ½ × (5.64 − 2 × 1.16) Å = 1.66 Å.
+19.2 The density of KCl is:
+      (KCl) = m / V = [4 × M(KCl)] / [NA × a(KCl)3], and therefore:
+      a(KCl) = {[4 × M(KCl)] / [NA × (KCl)]}⅓ = [(4 × 74.55) / (6.022 × 1023 × 1.98)]⅓ cm =
+      = 6.30 × 10−8 cm = 6.30 Å
+      r(K+) = ½ × [a(KCl) − 2 × r(Cl−)] Å = ½ × (6.30 − 2 × 1.66) Å = 1.49 Å.
+19.3 The ratio of ionic radii of Li+ to Cl− is:
+     r(Li+) / r(Cl−) = 0.90 / 1.66 = 0.54. It is higher than the relative size of the octahedral cavity
+     (0.41), which is a critical value for an ion to occupy this cavity. Thus, occupying this cavity
+     by Li+ ion will result in a stable arrangement and LiCl should crystallize in the NaCl type of
+     structure.
+      (Taking into account the smaller size of Li+ compared to Na+, it is not necessary to consider
+      the upper limit of an ion size for a stable arrangement. However, for completeness, one can
+      assume that the relative size of a cation with respect to an anion higher than 0.73 should
+      lead to the change of the coordination sphere and enforce a cubic coordination environment
+      and the structure type of CsCl. In fact, the ratio for KCl is somewhat above this limiting
+      value, but KCl still adopts the structural type of NaCl as stated above.)
+19.4  (PbS) = m / V = [4 × M(PbS)] / [NA × a(PbS)3] = (4 × 239.3) / (6.022 × 1023 × 5.943) g Å−3 =
+     = 7.58 g cm−3
+19.5 Due to total electro-neutrality, one can derive:
+      2(1 − x) + 1x = 2y, and thus:
+      y = 1 − ½x
+      A general formula of silver-containing galena is thus Pb1–xAgxS1–½x.
+19.6 (Pb1−xAgxS1−½x) = m / V = [4 × M(Pb1−xAgxS1−½x)] / [NA × a(Pb1−xAgxS1−½x)3], and therefore:
+      M(Pb1−xAgxS1−½x) = (Pb1−xAgxS1−½x) × NA × a(Pb1−xAgxS1−½x)3 / 4 =
+      = [7.21 × 6.022 × 1023 × (5.88 × 10−8)3] / 4 g mol−1 = 220.7 g mol−1, and thus:
+      207.2(1 − x) + 107.9x + 32.1(1 − ½x) = 220.7, and x = 0.16
+19.7 Four.
+19.8 According to the crystal structure type, the bond distance of Ge–Ge corresponds to one
+     fourth of the body diagonal of the unit cell and, thus, atomic radius is equal to one eighth of
+     the body diagonal. Thus, the lattice parameter a(Ge) is:
+      a(Ge) = 8 × r(Ge) / √3 = 8 × 1.23 / √3 Å = 5.68 Å,
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu             39

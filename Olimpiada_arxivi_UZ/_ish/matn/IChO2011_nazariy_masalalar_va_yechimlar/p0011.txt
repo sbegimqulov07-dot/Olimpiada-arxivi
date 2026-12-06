@@ -1,0 +1,54 @@
+Name:                                                                            Code:
+
+Problem 3                                                               8.0 % of the total
+                                                                        c
+                                                    a        b                   d      Problem 3   x%
+                                                                    I       ii
+                                                 7           4      2       5    5             23   8.0
+
+
+
+
+At 0 K, the total energy of a gaseous diatomic molecule AB is approximately given by:
+
+E = Eo + Evib
+
+where Eo is the electronic energy of the ground state, and Evib is the vibrational energy.
+
+Allowed values of the vibrational energies are given by the expression:
+
+
+
+
+Evib = (v +     )          v = 0, 1, 2,…                   =     √             (AB) =
+
+
+
+where h is the Planck’s constant, v is the vibrational quantum number, k is the force constant, and
+     is the reduced mass of the molecule. At 0 K, it may be safely assumed that v is zero, and Eo and
+k are independent of isotopic substitution in the molecule.
+
+a.     Calculate the enthalpy change, H, in kJ·mol-1 for the following reaction at 0 K.
+
+       H2(g) + D2(g)  2 HD(g)
+
+       Deuterium, D, is an isotope of hydrogen atom with mass number 2. For the H2 molecule, k is
+       575.11 N·m-1, and the isotopic molar masses of H and D are 1.0078 and 2.0141 g·mol-1,
+
+       respectively. Given:        = 1.1546           and       = 0.8167         at 0 K.
+
+
+     H2(g) + D2(g)  2 HD(g)              H= ?
+     H = E + ∆ngRT                      ∆ng = 0 Thus H = E
+     E = 2E(HD) – E(H2) – E(D2)
+
+     Evib =      as v = 0 at 0 K
+                                                      
+     E = 2(Eo +          - (Eo +       ) - (Eo +            )=        -       +
+
+     E =      1       1 1546      0 8167 )) = 0.01435
+
+      (HD) =
+
+
+43rd IChO Theoretical Problems, Official English Version                                                  8

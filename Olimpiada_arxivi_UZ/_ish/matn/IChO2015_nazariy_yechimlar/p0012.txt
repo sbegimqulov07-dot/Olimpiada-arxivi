@@ -1,0 +1,56 @@
+                           k (3a )
+        (a )   αA + βIn        →R
+                   k (3b)
+        (b)    R      → P2                  (3)
+                       k (3c)
+        (c )   R + Ас     → P1
+
+
+α and β are stoichiometric coefficients. Other stoichiometric coefficients and reaction order with
+respect to all reactants in all three reactions are unity.
+
+                                                                                       ∆nАс
+In the Shilov’s experiments the ratio of the consumed amounts of Аc and In, I =             increased up
+                                                                                       ∆nIn
+to the constant value with the increasing initial concentration [Ac]0 at [In]0 = const.
+
+
+1.1. What was this limiting constant value of I at [Ac]0 → ∞, [In]0 = const?
+
+
+Brief explanation
+
+
+The value of I should increase with the increase of [Ac]0 at [In]0 = const, because the larger fraction
+of the intermediate product R will enter the reaction (3c). The maximum value of I will be achieved
+if all R reacts in (3c), therefore I∞ = 1/β.
+
+
+        I∞ = 1/β                  4 points     (2 points if only I∞ = 1/β is given!)
+
+
+
+1.2. Derive an expression for I using the steady-state approximation if necessary. Plot the graph of I
+vs [In]0 at [Ac]0 = const. Assume that In was completely consumed and Аc was in excess..
+
+
+Calculations
+    Shilov’s mechanism includes the initial reaction
+
+
+        αA + βIn → R                    (3a)
+
+
+    and two competitive reactions
+
+
+        R + Ac → P1                     (3c)
+        R → P2                          (3b)
+
+
+    The rates of conversion of In and Ас are determined by the rates of the reactions (3а) and (3c),
+    respectively:
+
+
+
+                                                      12

@@ -1,0 +1,24 @@
+33rd IChO  Problem 3                                     Student code:
+3.10   The reaction above (in 3.8) is carried out between CO2 and excess hot
+       graphite in a reactor maintained at about 800oC and a total pressure of 5.0
+       bar. The equilibrium constant Kp under these conditions is 10.0. Calculate the
+       partial pressure of CO at equilibrium.
+                         CO2 (g)        +     C(s)   
+                                                         2CO (g)
+                   1                               2              (0.5)
+
+
+                                   x5                           x5
+         Partial         1                              2                 (1)
+         pressure        1+                              1+
+
+
+                         Kp = p2 (CO) / p (CO2)                              (0.5)
+
+                         p (CO)         = 3.7 bar
+                         (1)                                                  3 marks
+
+
+
+
+Official version                                                       Page 16 of 58

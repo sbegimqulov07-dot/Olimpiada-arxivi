@@ -1,0 +1,40 @@
+                                                                         Q19-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                            English (Official)
+
+
+At a given heating rate, if the retention time of n-hexane is 𝑡 = 160 s, it will be 180 s for n-heptane, 200 s
+for n-octane, 220 s for n-nonane, and 240 s for n-decane.
+
+     19.4    Calculate the expected retention time for n-alcohol X at this heating rate. Assume 𝑅X =
+             720 if you could not solve task 3.
+
+Based on his experiments, Prof. E. Kovats could postulate the following rules:
+  1. Normal alcohols with n C atoms have a retention index 280 greater than the corresponding n-
+     alkane. For example, ethanol has a 𝑅’ value equal to 480.
+  2. Ethyl n-carboxylates have retention indices 179 greater that the corresponding n-alkane (counting
+     all C atoms in the esters). For example, ethyl stearate (C17 H35 CO2 C2 H5 ) has a retention index equal
+     to 2179.
+  3. Introduction of a double bond between two consecutive C atoms reduces the retention indices by
+     about 30.
+A vegetable oil is analyzed to determine its fatty acid content. As the naturally occurring triglycerides of
+fatty acids (triester of glycerol, C3 H8 O3 , with fatty acids) are not suitable for gas chromatography, they
+first have to be transformed into their volatile esters. The oil is transesterified by heating with a minimal
+amount of NaOH in ethanol.
+
+
+
+     19.5    Write a balanced equation of the transesterification of a fat, containing only palmitate
+             esters (C15 H31 CO2 R), with ethanol (C2 H5 OH).
+
+
+After adding 5 alkanes with n = 18 to 22 C atoms to the obtained mixture, it is analyzed by gas chromatog-
+raphy with temperature programming using a new constant heating rate. The result of the analysis gives
+peaks at the following retention times, in minutes:
+16.43, 17.38, 18.13, 18.33, 19.28, 19.75, 19.99, 20.23
+
+     19.6    Determine all substances in the mixture and assign them to the detected peaks. Note
+             that glycerol is not detected.

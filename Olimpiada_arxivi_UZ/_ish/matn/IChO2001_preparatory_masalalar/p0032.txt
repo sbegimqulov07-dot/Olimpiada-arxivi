@@ -1,0 +1,61 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+       It is fun using this formula for a neutral helium atom, but we must exercise
+       some care. In a helium atom, each electron ‘sees’ the nucleus screened by
+       the other electron. That is, the effective charge of the nucleus ‘seen’ by each
+       electron decreases from its bare value Z=2 to some other value, say, Zeff . The
+       ionization energy for a helium atom in its ground state is known
+       experimentally to be 24.46 eV. Estimate Zeff .
+
+B.     Molecular orbitals
+
+Molecular orbitals of a hydrogen molecule ion (H2+) can be approximately written as
+linear combinations of atomic orbitals centered around the two nuclei of the
+molecule. Consider the (unnormalized) molecular orbitals constructed in this manner
+from the 1s and 2s orbitals of two hydrogen atoms, say, A and B:
+
+ %1 = %1sA + %1s
+              B
+
+
+ ~ = % A − %B
+ % 1    1s      1s
+
+ % 2 = % 2s + % 2s
+         A     B
+
+ ~ = % A − %B
+ % 2   2s   2s
+
+
+
+Taking the z-axis along the line joining the two nuclei, the orbital contours of %1 and
+~ are shown schematically below :
+%1
+
+
+
+               Z
+
+
+
+                                                                          +
+                     Y
+
+                                                                          −
+
+
+
+
+Similar orbital contours (curves on which the value of ψ is constant) can be drawn for
+% and %~ .
+ 2         2
+
+
+
+The energies of these wave functions as a function of internuclear distance are
+shown below schematically:
+
+
+
+  12                                                             Mumbai, India, July 2001
+12

@@ -1,0 +1,59 @@
+                                          SOLUTION8 (continued)
+iii)
+
+
+Determination of the charge of formation of 1 monolayer (ML) of the Cu deposit and the number of
+        Cu monolayers on the Pt (100) substrate
+
+
+Calculate the number of surface Pt atoms in the (100) face
+
+
+Surface area of the fundamental unit:
+
+
+        Au  a 2Pt  1. 5395  1015 cm 2
+
+
+Number of atoms per fundamental (100) unit: nu  2
+
+
+Surface atom concentration:
+                       nu           2                     15    2
+        s Pt (100)                  15 2  1.2991  10    cm
+                       A u 1.5395  10 cm
+
+
+The number of Cu atoms per 1 cm 2 equals the number of Pt atoms - epitaxial growth
+
+
+        Cu (100 )   Pt( 100)  1. 2991  1015 cm2
+
+
+The charge of formation of one monolayer (ML) of Cu equals:
+
+
+        qML  2  e  1.2991  1015
+
+
+        qML  4.1628  104 C
+
+
+Determination of the number of Cu monolayers on the Pt (100) substrate
+
+                     0.2780 C
+        n ML                4
+                  4.1628  10 C
+
+
+        nML  668 ML
+
+
+One can also calculate the number of Cu atoms (8.6802 x 1017) formed from the number of moles
+produced and divide this by the number of atoms (1.2991 x 1015) on the exposed Pt surface to also
+arrive at 668 monolayers.
+
+
+
+
+                                                        - 23 -

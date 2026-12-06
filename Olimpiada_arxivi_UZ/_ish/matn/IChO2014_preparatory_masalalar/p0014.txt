@@ -1,0 +1,40 @@
+          46th International Chemistry Olympiad              Preparatory Problems
+              Hanoi, Vietnam - 2014
+4.1 Determine the box length L (Å) of the linear conjugated chain for each of the
+   three investigated dyes.
+4.2 Tabulate the values of the box length L for the dyes calculated above by the
+   three different methods, denoted as 1, 2, and 3. Choose the method which is the
+   most fit to the experimental data.
+
+
+
+
+Problem 4. Particles in 2, 3 - Dimensional Box
+
+
+1. In Problem 3, the energy E of particle in one- dimensional box is calculated as:
+                                                       h2
+                                            E =n 2
+                                                     8 mL2
+where h is Planck’s constant; m is the mass of the particle; L is the box length;
+n is the quantum number, n = 1, 2, 3…
+An electron in a 10 nm one-dimensional box is excited from the ground state to a
+higher energy level by absorbing a photon of the electromagnetic radiation with a
+wavelength of 1.374×10-5 m.
+1.1 What is the energy gap (∆E) of the two mentioned states?
+1.2 Determine the final energy state for this transition.
+
+
+2. The treatment of a particle in a one- dimensional box can be extended to a two-
+dimensional box of dimensions Lx and Ly yielding the following expression for
+energy:
+                                       h 2  n 2x n y 
+                                                    2
+
+                                 E=             +    
+                                      8 m  L2x L2y 
+
+
+
+
+ Chemistry: The flavor of life                                                   14

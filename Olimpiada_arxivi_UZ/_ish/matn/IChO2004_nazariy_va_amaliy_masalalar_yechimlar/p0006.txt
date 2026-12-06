@@ -1,0 +1,45 @@
+Problem 2: Kinetics at catalyst surfaces                                             (23 points)
+
+Apart from other compounds the exhaust gases of an Otto engine are the main pollutants
+carbon monoxide, nitrogen monoxide and uncombusted hydrocarbons, as, for example,
+octane. To minimize them they are converted to carbon dioxide, nitrogen and water in a
+regulated three-way catalytic converter.
+2.1     Complete the chemical reaction equations for the reactions of the main
+        pollutants in the catalyst.
+
+
+
+To remove the main pollutants from the exhaust gas of an Otto engine optimally, the λ-value
+is determined by an electro-chemical element, the so called lambda probe. It is located in the
+exhaust gas stream between engine and the three-way catalytic converter.
+                                                amount of air at the inlet
+The lambda value is defined as λ =                                                   .
+                                     amount of air necessary for complete combustion
+
+
+
+
+                                                      w: λ-window
+                                                      y: conversion efficiency (%)
+                                                      z: Hydrocarbons
+
+
+
+
+2.2     Decide the questions on the answer sheet concerning the λ probe.
+
+The adsorption of gas molecules on a solid surface can be described in a simple model by
+using the Langmuir isotherm:
+                                                K⋅p
+                                          θ=
+                                               1+ K ⋅ p
+where θ is the fraction of surface sites that are occupied by the gas molecules, p is the gas
+pressure and K is a constant.
+The adsorption of a gas at 25 °C may be described by using the Langmuir isotherm with
+K = 0.85 kPa-1.
+2.3 a) Determine the surface coverage θ at a pressure of 0.65 kPa.
+2.3 b) Determine the pressure p at which 15 % of the surface is covered.
+
+
+
+Final                                                                                              6

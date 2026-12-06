@@ -1,0 +1,41 @@
+                                 ND
+                        THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+SOLUTION
+7.1 In the continuous stirred reactor, concentrations are time independent and identical
+      at every point. This means that the differential yield y for a given p is identical to the
+      mean yield Y. A maximum mean yield is therefore obtained for ymax. From the Fig. 1
+      it's seen that ymax = 0.99 with p = 0.95.
+
+
+7.2 In a continuous plug flow reactor concentrations are time-independent but dependent
+      upon the location in the reactor. We shall consider a thin slice dx of the reactor at the
+      entrance and at the end of the reactor. At the entrance [C6H6] = 1 and [C6H12] = 0,
+      thus p = 0 and y = 0.97. At the outlet of the reactor we have: [C6H6] = 0 and [C6H12] =
+      1. So, p = 1 and y = 0.985. The mean yield is now the average of y over all p, which
+      is 0.98, as one can easily see from the Fig. 1.
+
+
+7.3 In the plug flow reactor, the quantity of benzene lost (not hydrogenated) is 1 – p.
+      Fig. 1 shows the area that represents the amount of benzene that is not
+      hydrogenated and therefore lost. For the installation MP we first have the amount of
+      benzene lost in the continuous stirred reactor which is always 1 – 0.99 = 0.01
+      independent from p up to a point p = 0.95. At p > 0.95 to the continuous plug reactor
+      has the same loss of benzene as already indicated in the Fig 1 below.
+
+
+7.4 In the plug reactor the percentage of benzene lost is 2 % (the best mean yield is
+      0.98), therefore the amount of benzene annually lost is 2000 tons.
+      In a MP installation, the yield of hydrogenation is 0.99 (except for 0.95 < p < 1 where
+      it slightly decreases to 0.985, but this can be neglected) and therefore, the overall
+      mean yield of hydrogenation is also 0.99.
+      The amount of benzene annually lost is therefore 1000 tons.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2               458
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

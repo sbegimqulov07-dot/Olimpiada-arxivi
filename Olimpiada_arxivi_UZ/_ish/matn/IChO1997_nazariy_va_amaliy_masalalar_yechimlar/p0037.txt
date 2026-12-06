@@ -1,0 +1,41 @@
+                                            SOLUTION 4
+i)     The observed colour will be the complementary colour to that of the absorption maximum.
+
+
+       a) Acidic conditions (pH 1):
+       The sample absorbs at 490 ± 25 (blue-green) and thus will transmit the complementary colour
+       and will appear to be yellow-orange (625 ± 25 nm).
+
+
+       b) Basic conditions (pH 13):
+       The sample absorbs at 625 ± 25 (yellow-orange) and thus will transmit the complementary
+       colour and will appear to be blue-green (490 ± 25 nm).
+
+
+ii)    The filter should transmit the colour that the sample will absorb most efficiently. The acidic
+       sample absorbs most strongly in the blue range (490 ± 25 nm) and thus a similar colour filter
+       would be most suitable for the photometric analysis of the sample.
+
+
+iii)   The wavelength range to be used for maximum sensitivity should correspond to that at which
+       the sample absorbs most strongly. The maximum absorbance for the basic form of the
+       indicator in solution occurs at 625 ± 25 nm and this is the most suitable wavelength for the
+       analysis.
+
+
+iv)    From a graph of A versus wavelength, the absorbance of a 5.00 x 10-4 M basic solution at 545
+       nm is 0.256. From the plot, it is clear that this region of the graph is linear and thus the above
+       value can also be interpolated from the data table.
+       A=   l c (Beer’s Law)
+       where, l = length of cell
+       c = concentration of analyte
+       = molar absorptivity
+       therefore, = A =          0.256 = 5.12 x 102 M-1 cm-1
+                        lc   1.0 x 5.00 x 10-4
+       Absorbance of a 1.00 x 10-4 M basic solution of the indicator using a 2.50 cm cell is:
+       A = 5.12 x 102 x 2.50 x 1.0 x 10-4 = 0.128
+
+
+
+
+                                                 -8-

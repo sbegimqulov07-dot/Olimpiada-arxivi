@@ -1,0 +1,48 @@
+               The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+   6. Once precipitation begins, place your flask in an ice-water bath, and leave it there for
+       10 min.
+   7. Filter off the solid using vacuum filtration, wash twice with 10 mL ice-cold water.
+   8. Dry the solid in air with the operating vacuum pump for 30 min.
+   9. Weigh the vial and record the balance reading.
+   10. Transfer the solid to the pre-weighed vial.
+   11. Record the mass of the product.
+Q3. Indicate the stoichiometric ratio of Cu:SBH you expect in the complex based on the
+experimental procedure.
+
+This kind of Metal-SBH complex can be studied by spectrophotometry to determine the
+Metal:SBH ratio. A synthesis similar to that in Part B can be used to obtain a Fe-SBH
+complex with the formula [Fex(SBH)y]n+.
+1 mM solution of Fe(III) and SBH in methanol were prepared for spectrophotometric
+experiments. The table below shows the prepared solutions and obtained absorbance (A)
+values.
+
+   V(Fe(III)) / mL          V(SBH) / mL            V(methanol) / mL              A
+        0.00                    1.20                     1.80                  0.031
+        0.15                    1.05                     1.80                  0.091
+        0.30                    0.90                     1.80                  0.152
+        0.45                    0.75                     1.80                  0.183
+        0.60                    0.60                     1.80                  0.150
+        0.70                    0.50                     1.80                  0.128
+        0.80                    0.40                     1.80                  0.105
+        0.90                    0.30                     1.80                  0.084
+        1.00                    0.20                     1.80                  0.061
+        1.10                    0.10                     1.80                  0.039
+        1.20                    0.00                     1.80                  0.017
+
+Job’s plot can be used to analyse spectrophotometric data. It is based on the dependence of
+absorbance on the mole fraction of one component of the complex (metal or ligand). The
+absorbance reaches its maximum at the mole fraction corresponding to the stoichiometric
+composition of the complex.
+
+Q4. Calculate the Fe:SBH ratio in the complex using the Job’s plot.
+Q5. Draw the structural formula of the complex.
+Q6. Draw the structural formula of Cu-SBH complex if it is known that the coordination
+number of copper in the complex is 4 and it is a neutral complex.
+Q7. Calculate the yield of the reaction in Part B.
+
+
+
+
+                                             127

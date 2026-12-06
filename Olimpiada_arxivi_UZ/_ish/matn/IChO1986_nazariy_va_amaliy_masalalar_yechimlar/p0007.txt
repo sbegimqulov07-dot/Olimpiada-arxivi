@@ -1,0 +1,43 @@
+                         THE EIGHTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Leiden 1986, Netherlands
+
+
+
+
+PROBLEM 3
+     In order to explain why dyes are coloured, they can be considered as rod-like,
+one-dimensional molecules over which the electrons are distributed. The wave lengths of
+the electrons should fit to the available space which is the length l. When absorbing light,
+an electron makes a transition from a lower to a higher energy state. The energy
+difference is given by:
+                                            h
+      ∆E = h × coverlambda where λ =
+                                            p
+a) Give a general expression for possible wavelengths of the electron as a function of the
+    length l.
+
+
+     In the 'particle in the box' model, only the variations in the kinetic energy of the
+electrons are considered.
+b) Give an expression for the possible energies that electrons in the molecule can have
+    (as a function of l).
+c) Show that for a chain of length l with k electrons, the longest wavelength absorption
+    occurs at:
+                 2
+       8
+    λ = mc l         for even values of k
+        h(k +1)
+
+d) Derive an expression for the wavelength of the first electronic transition as a function
+    of the number of C-atoms for even values of n.
+e) Calculate the minimum number of C-atoms (conjugated systems) to obtain a visible
+    colour. C-C bond length is 142 pm.
+
+     The retina in the human eye contains rhodopsin, a light absorbent.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIAD Part I,              345
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

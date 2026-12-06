@@ -1,0 +1,47 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 8:                       Electronic structure of polyene
+The straight-chain polyene (····─CH═CH─CH═CH─CH═CH─····) is a chemical moiety
+present in the molecules that absorb visible light. Let us consider the behavior of π
+electrons in the straight-chain polyene.
+
+
+First, for the sake of simplicity, we use the Hückel
+approximation to assess the π electrons of 1,3-butadiene,
+which contains four carbon atoms. We define the normal to
+the carbon-backbone plane as the z-axis and the atomic
+orbital (2pz orbital) of each carbon atom as φi (i = 1, 2, 3, 4).     Fig. 1 ： Illustration of the
+The molecular orbital ψ k is expressed as the linear                  chemical      structure   of
+                                                                      1,3-butadiene. Each carbon
+combination of these atomic orbitals according to the                 atom is numbered.
+following equation:
+                                  ψ k = ∑ ciφi                                   (1)
+                                         i
+
+
+
+The coulomb integral is defined as α and the resonance integral between adjacent atoms is
+defined as β, where α is the energy of the 2pz orbital of an isolated carbon atom, and β can
+be determined from the overlap between adjacent 2pz orbitals. The eigenenergy ε k and
+the corresponding molecular orbital are obtained by the variation method, as shown in the
+following sets:
+
+
+              ε 1 = α − 1.62β     ψ 1 = 0.37φ1 − 0.60φ 2 + 0.60φ3 − 0.37φ 4      (2)
+              ε 2 = α − 0.62 β    ψ 2 = 0.60φ1 − 0.37φ 2 − 0.37φ3 + 0.60φ 4      (3)
+              ε 3 = α + 0.62 β    ψ 3 = 0.60φ1 + 0.37φ 2 − 0.37φ3 − 0.60φ 4      (4)
+              ε 4 = α + 1.62β     ψ 4 = 0.37φ1 + 0.60φ 2 + 0.60φ3 + 0.37φ 4      (5)
+
+
+a) Draw the energy levels of the molecular orbitals, and indicate
+   the π electrons in the ground state using arrows while
+   considering the spin direction.
+b) Using α and β, calculate the photon energy necessary for                   Fig. 2: Illustration of
+                                                                              π molecular orbitals
+  excitation from the ground state to the first excited state of              of ethylene. Solid
+  1,3-butadiene.                                                              circle represents a
+                                                                              node.
+
+Preparatory Problems                                                                               14

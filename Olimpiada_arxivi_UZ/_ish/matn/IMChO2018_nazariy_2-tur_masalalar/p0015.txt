@@ -1,0 +1,42 @@
+52nd International Mendeleev Olympiad, 2018                                                                         Minsk
+2nd theoretical tour                                                                                             Problems
+5.      Calculate the minimum concentration of the radicals described in ii. 3–4 that can be detected
+by means of a) UV spectroscopy (the lowest reliably measurable absorbance A = 0.01) and b) ESR
+spectroscopy (detector sensitivity1011 spins in a sample). If you have failed to solve i. 4, take ε =
+1500 L/mol∙cm.
+      The radicals formation is important in view of radiation-chemical transformations of
+polymers. For polymers prone to crosslinking under irradiation, the gel dose term is used; this is a
+minimum dose of the radiation sufficient for the transformation of the sample in a single cross-
+linked macromolecule.
+6.      Calculate the gel dose for polyethylene (M = 100000 g/mol). Radiation-chemical yield of
+radicals G = 3 radicals/100 eV. Account for the processes of the radicals formation under irradiation
+and their recombination.
+      Absorbed dose (unit J/kg) is the energy of radiation absorbed per a mass unit. Dose rate is the
+dose absorbed by the substance per a time unit. Radiation-chemical yield is the number of species
+appeared or decayed in the sample upon absorption of 100 eV of radiation. 1 eV = 1.6·10-19 J.
+A = ε·d·c (d is the optical path length, с is the concentration of the absorbing species).
+
+
+Problem 3
+                                                                      «I will never be as cold now as I will in the future.
+                                                   The future of cold is infinite. The future of heat is the future of cold».
+                                                                  From the movie «Proof». Dedicated to the dear city N.
+
+                                                       At extremely low temperatures (4-100 K), the
+                                               reaction rate constants can’t be no more described by
+                                               the Arrhenius law, and the quantum tunnel effect –
+                                               transition under the potential barrier - becomes the
+                                               dominant mechanism of the reactions. For the manifes-
+                                               tation of the wave properties of particles with mass and
+velocity v, it is necessary for the de Broglie wavelength l = h/mv to exceed the width d of the
+potential barrier. In addition, classical transitions through the barrier are slow when the barrier
+height E is greater than kBT. According to Gol'danskii, tunnel effect dominates under the condition
+l/d > kBТ/E
+      The temperature TK, below which the quantum description of chemical processes becomes
+necessary, is called the low temperature limit of the reactions.
+1.    Arrange the particles e-, C, D, H, Cl in the order of increasing the probability of tunneling.
+Assume that all particles have the same kinetic energy.
+
+
+
+                                                  - 15 -

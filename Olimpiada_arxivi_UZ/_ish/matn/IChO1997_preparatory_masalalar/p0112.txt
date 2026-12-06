@@ -1,0 +1,48 @@
+                    29th International Chemistry Olympiad Preparatory Problems
+
+                                                   4h2     h2      3h2     12 h2
+     e)   Benzene:         ∆E abs = E 2 − E 1 =          −       =       =
+                                                  2mr b 2 2mr b 2 2mr b 2 8mr b 2
+
+                                                  25h 2    16 h2   9h2    9h 2
+          Chlorophyll: ∆ E abs = E 5 − E 4 =             −       =      =
+                                                  2mr c 2 2mr c2 2mr c 2 8mr b 2
+
+
+          Thus ∆Eabs (chlorophyll) is predicted to be less than ∆Eabs (benzene) by a factor of 12:9
+          whereas the observed ratio is 2:1 (or 12:6).
+
+
+          In chlorophyll, the C-C-C path is actually longer than the direct C-C distance determined
+          above. The effective distance is actually about 2 x rc. Thus reworking the above
+          relationship gives:
+
+                                      25h2        16h 2       9h2         9h2        9h 2
+            ∆ E abs = E 5 − E 4 =              −           =            =         =
+                                    2m( 2r c )2 2m( 2r c )2 2m( 2r c ) 2 4m(r c )2 16mr b 2
+
+
+          Thus ∆Eabs(chlorophyll) is again predicted to be less than ∆Eabs(benzene) but now by a
+          factor of about 12:4.5 which agrees much better with the experimental value of 12:6.
+          (Closer agreement is obtained with a more detailed analysis of the two systems — the
+          assumptions made in this question are very crude.)
+
+     f)   From Hund’s rule the electrons will go into the orbitals in an unpaired manner until
+          required to form pairs. The l±4 orbital is degenerate but will be completely filled with
+          the last of the 18 electrons. The resulting species will have S = 0 and will be
+          diamagnetic.
+
+
+
+SOLUTION 38
+  a)   2 Mn2+(aq) + O2(aq) + 4OH-(aq) → 2 MnO2(s) + 2H2O
+
+
+          MnO2(s) + 4H+(aq) + 2I-(aq) → Mn2+(aq) + I2(aq) + 2H2O
+
+          I2(aq) + 2S2O32-(aq) → S4O62-(aq) + 2I-(aq)
+
+
+
+
+90                                                                        July 1997, Montréal Canada

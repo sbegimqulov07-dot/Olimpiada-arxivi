@@ -1,0 +1,52 @@
+                                  TH
+                         THE 28        INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+
+5.5
+
+                        a)                                          b)                          c)
+           A                                      T, %                            ε, L/mol·cm
+
+
+                                                        100
+
+
+
+
+             0                           c         0                          c    0                 c
+
+
+
+
+5.6 a)     Using Bouger-Lambert-Beer law
+            A = ε l c = ε l c [Fe(CN)3-
+                                     6 ] = 0.971;
+                                                           −3
+                     6 ] = 0.971/ (1100 × 0.502) = 1.76 ×10 M = c [Fe ]
+            c [Fe(CN)3-                                              3+
+
+
+
+
+      b)   using Nernst’s equation
+                       3+     2+                               3+        2+
+           E = E°(Fe / Fe ) + 0.0590 log[Fe ]I / [Fe ]I =
+                                                  3+           2+
+               = 0.771 + 0.0590 log [Fe ]I / [Fe ]I = 0.652 V.
+           hence,
+           [Fe ]I / [Fe ]I = 9.62×10 ;
+                 3+     2+                   –3
+
+
+           [Fe ]I = 1.76×10 / 9.62×10
+                 2+            –3                      –3
+                                                            = 0.183 M.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,                       612
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

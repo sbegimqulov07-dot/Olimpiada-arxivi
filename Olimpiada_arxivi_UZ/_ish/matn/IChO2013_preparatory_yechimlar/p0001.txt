@@ -1,0 +1,38 @@
+                                                                                                1
+
+                        Solutions to Preparatory problems
+
+
+Problem 1. Graphite oxide
+
+
+1)     In GO the interplane spacing is larger. This facilitates exfoliation of GO. Graphite is
+hydrophobic, whereas GO is hydrophilic due to the formation of the functional groups. This
+makes GO soluble in water, which is very important for chemical exfoliation. The grave
+disadvantage of GO as a precursor of graphene is the necessity of reduction of single sheets after
+exfoliation. Graphene produced from GO is always defective.
+
+2)     25% of carbon atoms retain the sp2 hybridization, which means that they are not bonded
+to oxygen atoms. 75% of carbon atoms form chemical bonds with oxygen. Each oxygen atom is
+bonded to the pair of carbon atoms. The net formula is СО 0.375. Maximum Х in the Hoffman
+model is 0.5. The net formula is СО0.5.
+
+3)     The four groups are the phenol (OH sp2), hydroxyl (OH sp3), and epoxide groups in the
+basal plane, and the carboxylic acid groups at the edges.
+
+4)     Each hydrogen atom corresponds to one oxidized carbon atom. 22% of carbon atoms are
+bonded to the hydroxyl or phenol group, or are in the carboxylic acid group. Let all the hydrogen
+atoms be in the carboxylic acid groups. Then 44% of oxygen atoms are in the carboxylic acid
+groups and 2% are in the epoxy groups. In this case 22% + 22% = 26% of all the carbon atoms
+are oxidized. 74% of the total amount of carbon atoms do not form chemical bonds with oxygen.
+This is the upper limit. Let all the hydrogen atoms be in the hydroxyl or phenol groups. This
+means that there are no carboxylic acid groups in the particular GO sample! Then 24% of
+oxygen atoms are in the epoxy groups. In this case 22% + 224% =70% of all the carbon atoms
+are bonded to oxygen. 30% of carbon atoms are not oxidized. This is the lower limit.
+
+5)     Acid groups do not participate in the hydrogen bonding network (Fig. 3). It means that
+maximum degree of water absorption will be reached in case of the absence of such groups in
+GO. Then each pair of hydrogen atoms holds one molecule of Н 2О (0.11), and each pair of
+epoxy groups also holds one molecule of Н2О (0.46–0.22) / 2 = 0.12. Altogether there are 0.23
+molecules of water per one carbon atom. The chemical formula of GO hydrate is
+СН0.22О0.460.23Н2О.

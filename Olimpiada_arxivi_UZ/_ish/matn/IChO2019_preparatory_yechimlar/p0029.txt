@@ -1,0 +1,51 @@
+4. Peaks from benzyl (j) and methyl (a) groups were chosen because these peaks are isolated
+   and well defined. The first one corresponds to 5 protons, the second one to 3. If the
+   polymerization degree was equal to 1 then the ratio (Ij/5)/(Ia/3) should be also equal to 1,
+   with Ij and Ia the integration value of j and a peaks.
+   Therefore : Xn,NMR = (Ij/5)/(Ia/3) = 29
+
+5. Mn,NMR = Xn,NMR × M0 + Mend chain = 29 × 278 + 88 = 8150 g mol‒1
+
+6. Determining Mn thanks to NMR spectroscopy requires to measure accurately integration
+   value of peaks related to the end group and to the monomer. When the size of the polymer
+   increases, the relative intensity of the peak from the end group decreases. In addition, peaks
+   are broadened due to relaxation issues. Therefore, the correct statements are:
+    The peaks at the ends of the chains are not sufficiently resolved compared to the peaks of
+    the main chain.
+    The integration of the different peaks observed may be distorted due to the observed peak
+    broadening for high mass polymers.
+
+7. Here Mn,SEC (8950 g mol‒1) is larger than Mn,NMR (8150 g mol‒1) so the value of Mn is
+   overestimated by SEC therefore the polystyrene used for calibration has not the same
+   hydrodynamic radius than polyBED. More precisely, it means that a polystyrene of
+   8950 g mol‒1 has the same hydrodynamic radius as a polyBED of 8150 g mol‒1. Therefore,
+   the correct statement is:
+    Polystyrene has a smaller hydrodynamic volume than that of polyBED.
+
+8. Mass average molecular weight Mw or dispersity which is the ratio Mw / Mn.
+
+
+
+Problem 17. Vitrimers
+1. Q is an acid:
+
+
+
+
+    (Other acceptable answers possible, e.g. Q can be an ester)
+
+2. Each epoxy group in A reacts with two reactive groups from B, thus forming two esters.
+   Since there are 2 epoxy groups, there can be at most 4 esters formed by a molecule of A. If
+   the conversion is ζ, it follows that nEA = 4ζ.
+
+3. Each reactive group in B can form one ester. Since there are three reactive groups per B
+   molecule, a B molecule can form three ester bonds at most. Therefore, nEB = 3ζ.
+
+4. Every A molecule forms on average nEA ester bonds, every B molecule forms on average
+   nEB ester bonds. Since these bonds are shared, we find for the total number of formed esters:
+                                          1            1
+                                   𝑁E = 𝑁A 𝑛EA + 𝑁B 𝑛EB
+                                          2            2
+
+
+51st IChO – Preparatory problems – Solutions                                                  29

@@ -1,0 +1,58 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+5.     Schrödinger equation
+
+a.
+       i.     One-dimensional Schrödinger equation for a free particle of mass m:
+
+                   !2    d2%
+                                 = E%
+                                                    h
+               −                              !=
+                   2m    dx 2                      2
+
+              where E stands for the energy of the particle and ψ its wave function.
+
+       ii.    The boundary conditions are :
+
+              ψ (0) = ψ(L) = 0
+
+              Only       %n (x) = sin n  x satisfies the required boundary conditions.
+                                         L
+
+              Other functions are not possible wave functions of the electron in a
+              one-dimensional rigid box.
+
+       iii.
+                  ! 2 d2      nx            ! 2 2 2    n x
+              −           sin     =                n sin
+                  2m dx 2      L             2mL2         L
+
+
+                                  ! 2 2 2         h2n2
+              ∴         En   =          n     =
+                                  2mL2             8mL2
+
+       iv.    Ground state (n = 1)
+                                                                ψ 1(x)
+              %1 (x) = sin  x                                      0                       L
+                             L                                                  x
+              First excited state (n = 2)                       ψ 2(x)
+
+              %2 (x) = sin 2  x
+                                                                    0                       L
+                                                                          x
+                                                                               L/2
+                             L                                  ψ 3(x)           x
+              Second excited state (n = 3)                         0                        L
+                                                                         L/3         2L/3
+
+              %3 (x) = sin 3  x
+                          L
+              Number of nodes in        %n = n −1, apart from the nodes at the end
+              points.
+
+
+
+
+6464                                                                     Mumbai, India, July 2001

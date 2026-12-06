@@ -1,0 +1,27 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: THEORETICAL
+
+
+𝑅 = 1.1308 Å
+
+19.9. For the frequency of adjacent transitions, we can write:
+
+                       ℎ2
+∆ 𝐸 = 𝐸𝑙+1 − 𝐸𝑙 = 4𝜋2 𝐼 (𝑙 + 1) = ℎ 𝜈
+
+       ℎ
+𝜈=           (𝑙 + 1)
+      4𝜋 2 𝐼
+
+𝜈1 = 230.54 𝐺𝐻𝑧
+
+and
+
+𝜈2 = 345.81 𝐺𝐻𝑧
+
+                                                             ℎ
+19.10. For isotopes, bond lengths are the same; hence 𝜈 = 4𝜋2 𝐼 = 112.36 𝐺𝐻𝑧
+
+
+
+
+                                                                                          133

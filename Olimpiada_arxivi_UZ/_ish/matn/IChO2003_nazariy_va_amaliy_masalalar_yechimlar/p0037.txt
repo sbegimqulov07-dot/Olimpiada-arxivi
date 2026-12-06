@@ -1,0 +1,64 @@
+             Synthesis of the dipeptide N-acetyl-L-prolinyl-L-phenylalanine methyl ester
+                                       (Ac-L-Pro-L-Phe-OCH3)
+
+Introduction
+
+Peptide synthesis is now a well-refined art and many of their synthetic procedures can be readily
+adapted to the elementary laboratory. Interest in peptides, always high, has heightened even more
+with the recent discovery of the importance of the so-called “opiate” peptides as well as of other
+biological active peptides.
+In this experiment the one-pot procedure for synthesizing the title dipeptide from its components,
+suitably protected amino acids, is described.
+
+Reactions
+
+STEP 1
+
+               O             CH 3                                                                    O
+              C                                           N-methylmorpholine(NMM)1
+        N                                        O                                                 C
+                OH           +      CH CH 2   O                                               N
+                                                C             DCM2, -15 0C to -20 0C                 O
+     O C CH                      CH 3
+                                                                                            O C CH C O
+              3                                  Cl                                                3          CH 3
+         A                                                                                            OCH 2CH
+                                                                                                              CH 3
+                                  isobutylchloroformate                                       mixed anhydride
+N-Acetyl-L-Proline
+                                                                                            activated intermediate
+
+
+
+
+STEP 2
+
+                                                                                   O        O
+              O
+                                                                                                        +   NMM.HCl
+            C                                                                      C N          OCH 3
+      N                                                                        N
+              O                                    N-methylmorpholine
+                     Cl H3+NCHCOOCH 3
+                         -                                                            H
+    O C CH C O                                                               O C CH                     +    CO 2
+            3                                         -15 0C to -20 0C              3
+              O      +
+     (CH 3)2CHCH 2                                                               C                        CH 3
+                                      B                                                                 +
+                                                                         Ac-L-Pro-L-Phe-OCH3                   CHCH 2OH
+       activated         L-Phenylalanine methyl ester                                                    CH 3
+     intermediate        hydrochloride
+                                                                               Mr= 318.37
+                                                          CH 3
+                                                          N
+1
+    N-methylmorpholine (NMM) =
+                                                          O
+2
+    DCM = Dichloromethane
+
+
+
+
+                                                                         7

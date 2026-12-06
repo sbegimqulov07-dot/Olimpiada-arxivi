@@ -1,0 +1,55 @@
+Theory-Marking Scheme
+
+
+                                                                               M4-7         English (Official)
+
+
+
+ 4.11 (6.0 pt)
+
+
+
+
+  Δ𝐺−
+    ⊖−    −
+          ⊖−    −
+                ⊖−
+    1 = Δ𝐺g + Δ𝐺s1                  (1)                                                           (1 point)
+
+  Δ𝐺−
+    ⊖−    −
+          ⊖−    −
+                ⊖−
+    2 = Δ𝐺g + Δ𝐺s2                  (2)                                                           (1 point)
+
+  (2) − (1): Δ𝐺−
+               ⊖−    −
+                     ⊖−    −
+                           ⊖−     −
+                                  ⊖−
+               2 − Δ𝐺1 = Δ𝐺s2 − Δ𝐺s1                                                              (1 point)
+
+                                1 = 𝑛𝐹 𝐸 (Li (H2 O)/Li)
+  Li(metal) ⟶ Li+ (H2 O)+e− , Δ𝐺−
+                                ⊖−      −
+                                        ⊖−  +
+                                                                                                  (1 point)
+
+  Li(metal) ⟶ Li+ (DME)+e− , Δ𝐺−
+                               ⊖−      −
+                                       ⊖−  +
+                               2 = 𝑛𝐹 𝐸 (Li (DME)/Li)                                             (1 point)
+
+  𝑛𝐹 𝐸 −⊖− (Li+ (DME)/Li) = 𝑛𝐹 𝐸 −⊖− (Li+ (H2 O)/Li) − Δ𝐺−
+                                                         ⊖−     −
+                                                                ⊖−
+                                                         s1 + Δ𝐺s2
+
+                                    [(−116.9 kJ mol−1 ) − (−114.6 kJ mol−1 )] × 1000
+  𝐸 −⊖− (Li+ (DME)/Li) = −3.040 −                                                    = −3.016 V   (1 point)
+                                                    96485 C mol−1
+
+ 6 points in total
+ For each calculation, consider whether the logic for solving this question is correctly established.
+ If not, no points will be given.
+ −1 point if the answer is not correct due to miscalculation.

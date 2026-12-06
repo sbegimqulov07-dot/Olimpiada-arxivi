@@ -1,0 +1,33 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 5: Raman spectroscopy
+The vibration in a diatomic molecule can be considered analogous to the stretching and
+compression of a spring, as shown in Figure I. The strength of this hypothetical spring is
+expressed by the force constant, k, which is large for strong bonds and small for weak
+bonds. Quantum mechanical analysis of the vibrational motion of diatomic molecules
+shows that the vibrational energy can be expressed in discrete values. The vibrational
+energy Ev is expressed by the following equation:
+
+
+                h     k⎛   1⎞
+        Ev =           ⎜v + ⎟   h: Planck’s constant
+               2π     μ⎝   2⎠
+
+
+Here, v is the vibrational quantum number, which can be any integral value 0, 1, 2,…, and μ
+                                                  1   1   1
+represents the reduced mass of the molecule (       =   +   : m1 and m2 are the atomic
+                                                  μ m1 m2
+masses).
+When the molecule is irradiated with intense radiation such as laser light, light with energy
+different from that of the incident radiation is scattered; this optical phenomenon is called
+Raman scattering. In this optical process, the difference between the energy of the Raman
+scattering light and the incident laser light is the vibrational energy of the molecule, as
+shown in Figure II.
+
+
+
+
+Preparatory Problems                                                                         10

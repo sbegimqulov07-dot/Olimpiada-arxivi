@@ -1,0 +1,41 @@
+Table 4. Molar absorption coefficients of each indicator (unit: mol–1 L cm–1)
+ Wavelength [nm] 400             450          500          550          600            650
+ TB, H2A            5500         2500         6000         18000        1500           0
+ TB, HA–            6000         7000         3000         500          0              0
+ TB, A2–            3500         1500         3500         10000        17500          2500
+           –
+ MR, HA             1000         10000        35000        35000        1500           0
+ MR, A2–            15500        16000        4000         500          0              0
+             –
+ BTB, HA            7500         9000         3500         500          0              0
+ BTB, A2–           5000         1000         3500         10000        20000          10000
+         –
+ PP, HA             0            0            0            0            0              0
+ PP, A2–            1000         1000         6000         21000        1000           0
+
+Table 5. Acid dissociation constants of each indicator
+(In this problem, ignore all acid dissociation constants except for these.)
+ Indicator     TB                       MR                  BTB                  PP
+ pKa           pKa1 = 1.7, pKa2 = 8.9 5.1                   7.1                  9.7
+
+2.   The Yamada universal indicator (1.0 mL) was added to aqueous solutions (29.0 mL) with various
+     pH values, and the absorbance of these solutions was measured. The measured absorbance values
+     and the colors of the solutions are shown in Table 6. Calculate the pH of solutions (1), (2), and
+     (3) after the addition of the Yamada universal indicator up to one decimal place.
+     Note that under each pH condition, only one of the four indicators exhibits a drastic change in the
+     ratio of its protonated/deprotonated forms by the slight change of its pH value.
+
+Table 6. Measured absorbance values and colors of the solutions
+                                               Wavelength [nm]
+             Color
+                      400         450         500          550                600      650
+ pH = 1.0    Red      0.236       0.407       0.655        0.609              0.028    0.000
+ (1)         Yellow 0.323         0.455       0.460        0.352              0.018    0.002
+ (2)         Green    0.435       0.440       0.176        0.121              0.179    0.089
+ (3)         Blue     0.466       0.360       0.645        1.979              0.673    0.275
+ pH = 12.0 Purple 0.490           0.384       0.793        2.498              0.701    0.276
+
+
+
+
+                                                   43

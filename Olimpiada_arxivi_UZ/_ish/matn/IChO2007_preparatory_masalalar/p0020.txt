@@ -1,0 +1,55 @@
+Thermal decomposition of 1,3-diphenylpropane gives toluene and styrene as the major
+products and ethylbenzene and other hydrocarbons as byproducts. The following mecha-
+nism of decomposition has been proposed (the first step is the slowest):
+
+
+                                    k1
+                 PhCH 2CH 2CH 2 Ph ® PhCH 2 g + PhCH 2CH 2 g                      (1)
+                           S                       1                  2
+
+                                              k2                          ·
+     PhCH 2CH 2 g + PhCH 2CH 2CH 2 Ph ® PhCH 2CH 3 + Ph CHCH 2CH 2Ph                          (2)
+                                                                              3
+
+                                         k3                           ·
+        PhCH 2 g + PhCH 2CH 2CH 2Ph ® PhCH 3 + Ph CHCH 2CH 2Ph                          (3)
+                                                            P1
+
+                     ·              k4
+                 Ph CH CH 2 CH 2 Ph ® PhCH=CH 2 + PhCH 2 g                        (4)
+                                                       P2
+
+
+
+
+1. Applying the steady-state approximation for the radical 2, derive the rate equation for
+the side reaction of ethylbenzene formation.
+
+
+2. What is the ratio between the steady-state concentrations of the radicals 1 and 3?
+
+
+Additionally, two free radicals can recombine. The rate constant of recombination kR is
+supposed to be the same for all radicals.
+                                                                 kR
+                                  R 1 g + R 2 g ® R 1R 2
+
+
+3. Why could we neglect these reactions in the steady-state equations in questions 1 and
+2?
+
+
+4. One of the radicals is present in the reaction mixture at much higher concentration than
+others. This radical is:
+             ·
+     a) Ph CH CH 2CH 2 Ph , because it is the most stable one;
+
+     b) PhCH 2 g , because the rate constant of β-scission reaction (4) is higher than the
+
+     rate constant of chain propagation reaction (3);
+     c) PhCH 2CH 2 g , because it accumulates in the system.
+
+
+
+
+                                                       20

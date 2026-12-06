@@ -1,0 +1,53 @@
+      The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 8. Step-by-step
+  1. The overall kinetic equation is:
+                                           𝑟 = 𝑘[OH]𝑥 [COOH]𝑦
+     We will use the values from the table to evaluate the values for k, x, and y.
+        𝑘[0.2]𝑦       6                 0.3 𝑥  6
+                    =   , so, we have (    ) = 4 , so x = 1.
+     𝑘[0.2]𝑥 [0.2]𝑦   4                 0.2
+
+     We do the same for y,
+     𝑘[0.2][0.2]𝑦            [0.2]𝑦
+                  = 4, or 2 ⋅ [0.1]𝑦 = 4, so y = 1.
+     𝑘[0.1][0.1]𝑦
+
+     Now we need to find the value of k by simply substituting the values of x and y.
+                                        2.7 ∙ 10−4 = 𝑘[0.1]1 [0.1]1
+                                            𝒌 = 𝟎. 𝟎𝟐𝟕 𝐌−𝟏 𝐬−𝟏
+  2. z = x+y = 2.
+     For a second order reaction with the equal initial concentrations:
+                                                1 1
+                                                 − = 𝑘𝑡
+                                                𝐶 𝐶0
+
+
+  3. The degree of conversion is as follows:
+                                                           𝐶
+                                                 𝑝 = 1−
+                                                           𝐶0
+               1
+     𝐷𝑃 = 1−𝑝 (Carothers equation).
+
+  4. Degree of polymerisation is as follows:
+                                                         𝐶0
+                                                  𝐷𝑃 =
+                                                         𝐶
+     𝐶0
+          − 1 = 𝐶0 𝑘𝑡, so 𝐷𝑃(𝑡) = 𝐶0 𝑘𝑡 + 1, thus a linear equation.
+      𝐶
+                    1                                                  1
+  5. Therefore, 1−𝑝(𝑡) = 𝐶0 𝑘𝑡 + 1 – a linear relationship between 1−𝑝 and t.
+
+  6. Equilibrium constants for these reactions are expressed as the ratio between forward and
+     reverse rate constants:
+                                               [ArF ⋅⋅⋅ 2B]   𝑘1,F
+                                        𝐾F =                =
+                                                [ArF][B]2     𝑘−1,F
+
+
+
+
+                                                  28

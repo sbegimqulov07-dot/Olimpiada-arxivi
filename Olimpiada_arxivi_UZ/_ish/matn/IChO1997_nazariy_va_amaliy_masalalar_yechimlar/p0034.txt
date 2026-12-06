@@ -1,0 +1,55 @@
+                                          SOLUTION 2
+
+                       d[H 2SO 4 ]
+i)    Proposal A:                   k[H 2 O] [SO3 ]
+                          dt
+      Summing the exponents gives a second order process
+
+
+
+                       d[H 2SO 4 ]
+      Proposal B:                   k[SO 3 ][H 2 O]2
+                          dt
+      Summing the exponents gives a third order process
+
+
+
+
+ii)   The steady state approximation gives:
+
+
+      The rate law here will be similar to that found for an enzymatic process which proceeds
+      through a rapid reversible binding step followed by a slower reaction process.
+
+      d[SO3 • 2H2 O]
+                      k1 [SO3 ][H2 O]2 - k-1 [SO3 • 2H2 O] - k 2 [SO3 • 2H2 O] = 0
+           dt
+
+                                                                        2
+      Thus:    k-1[SO3 • 2H2O] + k 2[SO3 • 2H2O]  k1[SO3] [H2O]
+
+                                     k 1[SO3 ][H2 O]2
+      and therefore: [SO3 • 2H 2O] =
+                                          k -1 + k 2
+
+              d[H 2SO 4 ]
+      Also:                k 2 [SO3 • 2H 2O] and substituting from above yields
+                 dt
+
+      d[H 2SO4 ]                      k k [SO3 ] [H2 O] 2
+                  k 2 [SO3 • 2H 2O] = 1 2
+         dt                                k -1 + k 2
+
+
+      However, since k2 << k-1 the above reduces to:
+
+
+      d[H 2SO 4 ] k1k 2 [SO 3 ][H 2 O]2
+                                        K eq k 2 [SO 3 ][H 2 O]2  k[SO 3 ][H 2 O]2
+         dt               k -1
+      which is also third order
+
+
+
+
+                                               -5-

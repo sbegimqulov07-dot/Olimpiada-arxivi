@@ -1,0 +1,52 @@
+       42nd International Chemistry Olympiad
+                                               NAME:
+              Tokyo, July 19-28, 2010
+                                               STUDENT CODE:
+
+d) Report your results for measurement D using the table provided on the answer sheet.
+
+
+                              h' (height of       standard h (estimated height of test
+                              solution 1) / mm             solution) / mm
+
+                                                                           sample 1: 0.763 h'
+
+        Measurement D            Experimental value of h'                  sample 2: 0.725 h'
+
+                                                                           sample 3: 0.749 h'
+
+
+For 2c and 2d, a full score of 15 points will be awarded for values within a ±5% error range.
+A score of zero will be given if the absolute error is 15% or more. A linear point scale will be
+applied for scores from zero to 15; points will be
+calculated by the following equation:                           15
+
+
+
+       ⎡   MV − h − MV ⋅ 0.05 ⎤
+      ⎢
+P = 15 1−                           ⎥                           10
+      ⎢⎣ (MV ⋅ 0.15) − (MV ⋅ 0.05) ⎥⎦
+                                                       Points
+
+
+
+
+     h'⋅2.0 (mg L−1 )                                            5
+MV =
+             c
+P : Points (no negative value; zero if P < 0)
+                                                                 0
+MV : Master value of h (mm)                                          -20 -15 -10   -5     0       5   10   15    20
+                                                                                        % error
+h : Experimental height of liquid column of the
+test solution (mm)
+h’ : Experimental height of liquid column of reference solution (mm)
+c : Concentration of Fe in correctly prepared test solutions (mg L-1)
+   for 2c, c = 1.63,1.72 and 1.82 for Sample 1, 2 and 3, respectively.
+   for 2d, c = 2.62, 2.76, and 2.67 for Sample 1, 2 and 3, respectively.
+
+
+
+
+Practical Problems Answer Booklet                                                                               5 / 12

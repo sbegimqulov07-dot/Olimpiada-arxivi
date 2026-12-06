@@ -1,0 +1,50 @@
+IChO-2015
+
+
+                                 O
+                   F                    COOH
+                                            + 2 MnO4- + 2 OH-      = A     + 2 MnO42- + H2O
+                   N             N                               Product of
+          HN             NF                                      oxidation
+
+According to the mass action law, the reaction rate can be expressed as:
+
+                                     r = k[NF]1 [MnO4 ]2 [OH  ]3
+
+where [NF], [MnO4–], [OH–] are the concentrations of Norfloxacin, permanganate and alkali,
+respectively, and 1, 2, 3 are reaction orders with respect to the corresponding reagents.
+
+
+In this task you will determine the reaction orders with respect to the involved reagents following
+the reaction progress photometrically at 525 nm, the wavelength of maximum absorbance of
+permanganate.
+
+
+Chemicals and reagents:
+    Potassium permanganate
+    Sodium hydroxide
+    Sodium perchlorate
+    Norfloxacin
+
+                                                                                 GHS Hazard
+ Substance                    Name                             State
+                                                                                  Statement
+                                                                               H272, H302, H400,
+    KMnO4          Potassium permanganate               aqueous solution
+                                                                                     H410
+   NaOH                Sodium hydroxide                 aqueous solution             H314
+  NaClO4               Sodium perchlorate               aqueous solution             H271
+C16H18FN3O3               Norfloxacin                   aqueous solution         Not classified
+
+Equipment and glassware:
+    Analytical balance (± 0.0001 g)
+    Visible spectrophotometer (or photometer with fixed wavelength of 525 nm) equipped with
+     thermostated cell holder
+    Spectrophotometer cells with 3.5 cm optical path length (you will need to recalculate
+     concentrations of the reagents if you use cells with different optical path length)
+    Tissue to clear cell surfaces
+    Thermostat
+    PC (or other computing techniques) with Microsoft Excel software (English version)
+    Volumetric flasks, 100 mL (4 ea.)
+
+                                                   66

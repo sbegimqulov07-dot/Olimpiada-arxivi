@@ -1,0 +1,43 @@
+IChO-2015                                                    Solutions to Preparatory Problems
+
+
+                                 PRACTICAL PROBLEMS
+
+Problem 27. Determination of nickel in nickel and copper-nickel alloys by
+complexometric titration
+
+
+1.     3Ni + 8HNO3(diluted)  3Ni(NO3)2 + 2NO + 4H2O
+       EDTA4– + Mg2+  MgEDTA2–
+
+
+2.     The alloy can contain iron; Fe3+ cation forms complexes with citrate and tartrate anions that
+can be used as masking agents. These complexes are water soluble, and their formation allows
+avoiding the precipitation of interfering iron(III) hydroxide that takes place in the basic medium
+required for the precipitation of nickel dimethylglyoximate:
+       Fe3+ + 3OH–  Fe(OH)3↓ (pH > 5)
+
+
+3.     Similar to nickel(II), Cu2+ and Mg2+ cations form stable complexes with EDTA. When the
+excess of EDTA is added directly to the dissolved alloy sample, the amount of EDTA spent for the
+titration is equal to the total amount of all the cations.
+                                     EDTA4– + Mg2+  MgEDTA2–
+                                     EDTA4– + Cu2+  CuEDTA2–
+For this reason, isolation of Ni2+ by precipitation is necessary.
+
+
+4.     The complex of EDTA with nickel(II) is more stable and is formed first during titration, the
+complex of Mg2+ being formed afterwards. Hence the EDTA volume depends on the complexation
+of Mg2+ with the excess of EDTA. Since the formation constant of Mg complex with EDTA is
+rather low, a higher pH value should be attained to provide for the complete complexation.
+Quantitatively, the complex formation is governed by the conditional, or effective, formation
+constant:
+       K'f = Kf αY4–αM,
+It depends on:
+      αY4–, the molar fraction of fully deprotonated form of EDTA (Y4–, increases at higher pH
+values), and
+
+
+
+
+                                                    52

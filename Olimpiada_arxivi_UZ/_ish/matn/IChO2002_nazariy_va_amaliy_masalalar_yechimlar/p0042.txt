@@ -1,0 +1,52 @@
+Name:                                                                  Student Code:
+
+The absorption is measured with a single beam spectrophotometer. However 5% of the light, the so-
+called stray light Is, strikes the detector directly (see Figure 2).
+
+
+
+
+                        I0                                                     I
+
+
+
+
+                                                  l
+
+
+                                                  Is
+                Figure 2
+
+
+I-2-3    Calculate the value of the absorbance A shown by the spectrophotometer if  = 6000 M-1 cm-1,
+         l = 1 cm and c = 1 × 10-4 M
+
+        Answer: A = 0.50
+
+        Calculation: Is = 0.05 I0                                                          5
+                    I0
+        A = log
+                  I + Is
+                                                                                           5
+
+        I = 0.95 I0 × 10-(6000 × 0.0001 × 1) = 0.95 I0 × 10-0.6                            5
+
+                                    I0                                I0
+        A = log                                           = log               = 0.50
+                      0.95 I0 × 10-0.6 + 0.05 I0                   0.29 I0
+                                                                                           5
+
+
+
+
+For a nitrite determination in water the following data have been measured.
+
+concentration of nitrite nitrogen (ppm)                     absorbance at 543 nm (1.000 cm cuvet)
+     blank                                                        0.003 (due to impurities in the solvent)
+     0.915                                                        0.167
+     1.830                                                        0.328
+
+
+
+
+Unofficial Version - Answers and grading                                                                     5

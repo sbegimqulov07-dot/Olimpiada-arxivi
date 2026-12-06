@@ -1,0 +1,59 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY         Preparatory problems: THEORETICAL
+
+
+             342 𝑔
+          74.5 𝑔/𝑚𝑜𝑙
+[𝐶𝑙 − ] =              = 4.59 𝑀
+          1 𝐿 𝑠𝑜𝑙𝑢𝑡𝑖𝑜𝑛
+
+Because potential of the SCE depends on the chloride concentration, its potential increases by
+decreasing Cl– concentration. Therefore, its potential shifts to lower values (decreases), if the
+KCl concentration is changed from 4.59 M to 1.0 M KCl.
+
+17.8.
+
+            70
+
+            60
+
+            50                 y = 1,169x + 0,6722
+                                   R² = 0,9993
+            40
+   Ipa/A
+
+
+
+
+            30
+
+            20
+
+            10
+
+            0
+                 0        10   20         30         40    50         60
+                                         Crutin/mM
+
+17.9. 𝐼𝑝𝑎 (𝜇𝐴) = 1.169𝐶𝑟𝑢𝑡𝑖𝑛 (𝑚𝑀) + 0.6722
+
+17.10. Ipa of 10 mL sample is 2.26 𝜇A.
+
+2.26 𝜇𝐴 = 1.169𝐶𝑟𝑢𝑡𝑖𝑛 (𝑚𝑀) + 0.6722
+𝐶𝑟𝑢𝑡𝑖𝑛 = 1.36 𝑚𝑀
+1.36 𝑚𝑚𝑜𝑙 𝑟𝑢𝑡𝑖𝑛                       0.500 𝐿 𝑠𝑜𝑙𝑢𝑡𝑖𝑜𝑛 610 𝑚𝑔 𝑟𝑢𝑡𝑖𝑛
+                 × 0.010 𝐿 𝑠𝑜𝑙𝑢𝑡𝑖𝑜𝑛 ×                 ×
+  1 𝐿 𝑠𝑜𝑙𝑢𝑡𝑖𝑜𝑛                        0.010 𝐿 𝑠𝑜𝑙𝑢𝑡𝑖𝑜𝑛 1 𝑚𝑚𝑜𝑙 𝑟𝑢𝑡𝑖𝑛
+                       100
+              ×                    = 82.96%
+                500 𝑚𝑔 𝑣𝑖𝑡𝑎𝑚𝑖𝑛 𝑃
+
+17.11. The calibration sensitivity is the slope of this calibration graph (m): 1.169 A/mM
+
+                 𝑘 × 𝑠𝑏𝑙𝑎𝑛𝑘
+𝐿𝑂𝐷 =
+                     𝑚
+
+where k is 3 for S/N of 3 and sblank is the standard deviation of the signal of blank solution. There
+are three signals of blank solution: 0.16, 0.11, and 0.18 A.
+
+                                                                                                122

@@ -1,0 +1,41 @@
+        46th International Chemistry Olympiad                      Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+Problem 27. Lotus
+
+
+   Lotus is known as the scientific name of Nelumbo nucifera. Recently,
+Vietnamese researchers collaborating with Canadian scientists discovered the
+ability to promote the production of
+insuline in β cells of nuciferine, which
+may     be     used       to         treat   the
+Hypoglycemia.       (K.    Hoa          Nguyen,
+H.Dien Pham, B.L. Gregoire Nyomba
+et al. J. of Ethnopharmacology, 2012,
+142, 488-495). There are some ways to
+synthesize nuciferine from different
+reactants, but the synthetic procedures are almost very complicated and the
+reaction yield is very low. Chia-Fu Chang et al. at Changhua National University
+(Taiwan) reported a procedure to synthesize the nuciferine through 3 steps using a
+benzaldehyde derivative in Nef reaction, Pictet-Spengler reaction and radical
+cyclization (Synth. Commun., 2010, 40, 3452-3466,).
+                                                                   1.NaOH
+                                                         R2CHNO2   2.H2SO4    R2CO + 1/2N2O
+- Nef ‘s reaction (John Ulric Nef, 1894):
+The mechanism of Nef’s reaction:
+        -                                -
+        O          R1                      O        R1                   R1
+                                 -                        + H+
+          N+              + OH              N+                     O          + 1/2N2O
+                          - H2O          -
+                                                          - H2O
+        O         R2                      O        R2                    R2
+
+
+                                        1.NaOH
+                       CH3CH2NO2                   CH3CHO + 1/2 N2O
+                                        2.H2SO4
+Example:
+
+
+ Chemistry: The flavor of life                                                                56

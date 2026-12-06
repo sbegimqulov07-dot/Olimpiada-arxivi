@@ -1,0 +1,47 @@
+                                 ND
+                        THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+I and II are enantiomeres, II and III are a meso isomer, thus there are in total three
+isomers (two enantiomers and one meso form). Each threo and the meso form are
+diastereomers.
+
+
+6.2 Considering the Newman projections of the three isomers it is clear that syn
+      elimination of I and II leads either to fumarate containing no D or to dideuterated
+      fumarate (percentage of dideuterated fumarate is thus 50 %) whereas anti
+      elimination leads to monodeuterated fumarate. Concerning the experiment 4 % of
+      dideuterated fumarate indicates that anti elimination occurs. Syn - elimination of the
+      meso-form only leads to monodeuterated fumarate, whereas anti-elimination gives
+      50 % normal and 50% dideuterated fumarate. This is in accordance with the
+      experiment where 48.5% of dideuterated fumarate are obtained after enzymatic
+      dehydrogenation of the meso isomer formed from maleic acid.
+
+
+6.3 The enzymatic dehydrogenation is a anti elimination as shown above.
+
+                                                                              COO-
+           T    O                                       malate
+                                                        synthetase
+                                                                      HO      C      H   + CoA   SH
+     D    C     C    SCoA    + OHC           COO-
+          H
+          A                                                            X      C      H
+
+
+                                                           fumarase           COO-
+
+                                        H           COO-                   (S)-malate
+
+
+
+
+                                      -OOC          D
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                    452
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,30 @@
+                                       NAME:
+
+                                       STUDENT CODE:
+
+
+
+Desorption of H atoms is first order with respect to the number of adsorbed atoms.
+The rate constant for the desorption step is kd = 1.9×10–3 s–1.
+
+b)    Assuming that only adsorption and desorption take place, calculate the
+      steady-state number, N, of H atoms on the surface of a dust particle.
+
+
+
+
+The H atoms are mobile on the surface. When they meet they react to form H2,
+which then desorbs. The two kinetic models under consideration differ in the way
+the reaction is modelled, but share the same rate constants ka, kd, and kr, for
+adsorption, desorption, and bimolecular reaction, as given below.
+
+             ka = 1.4×10–5 cm3 s–1
+
+             kd = 1.9×10–3 s–1
+
+             kr = 5.1×104 s–1
+
+
+
+
+                                     Page 13 / 15

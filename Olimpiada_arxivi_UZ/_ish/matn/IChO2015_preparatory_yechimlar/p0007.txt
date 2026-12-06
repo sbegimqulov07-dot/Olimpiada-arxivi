@@ -1,0 +1,62 @@
+IChO-2015                                                              Solutions to Preparatory Problems
+
+
+Problem 4. Quasi-equilibrium model
+
+
+1. In this case, the quasi-equilibrium step precedes the rate-limiting one,
+          r1  r–1,
+          k1[A][B]  k1[AB]
+
+                      k1
+and       [AB]            [A][B] .
+                      k 1
+
+                                               d [AB* ]
+Using the stationary state condition                     0 one gets
+                                                  dt
+                                               k1k2
+r  keff [A][B]  k3[AB* ]  k2 [AB]               [A][B]
+                                               k1
+         k1k2
+keff          200 M 1 s 1
+         k1
+
+
+2.1. Maximum partial pressure of F2 will be attained if the equilibrium is reached in the reaction
+                                                       
+                                                        F2
+                                                    2F 
+                                                                          (2a).
+
+                                                                   pF2
+                                        K p  1.7  103 bar 1        2
+                                                                           ; pF  10 5 bar
+                                                                   p   F
+
+                                        pF2  1.7  107 bar
+
+Partial pressure of molecular fluorine near the surface is negligible.
+
+
+2.2. It is safe to assume that quasi-equilibrium is achieved in the reaction
+
+
+                                       Pt(s) + PtF4(g) = 2PtF2(g)                      (2b)
+                             2
+                            pPtF
+The measured ratio              2
+                                    is equal to the equilibrium constant of this reaction.
+                            pPtF4
+
+
+2.3. One may assume that quasi-equilibrium is also achieved in the reaction
+
+
+                                           Pt(s) +2F(g) = PtF2(g)                  (2c)
+within the desorbed flow. Then
+
+
+
+
+                                                               7

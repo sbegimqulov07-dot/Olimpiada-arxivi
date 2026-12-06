@@ -1,0 +1,58 @@
+limited to the values
+
+
+
+
+                      -34
+where h=6.63 x 10           Js   is the Planck constant; nx and ny are the principal quantum numbers;
+             -31
+me=9.11 x10        kg is the electron mass; L is the length of the box.
+
+25-1    Construct an energy level diagram showing the relative ordering of the lowest 17 orbitals.
+
+25-2    Given the molecule contains 26 electrons, determine the electron population of the highest
+        occupied orbitals in the ground state.
+
+25-3    Assuming Hund's rule can be applied to this system, predict whether or not this system is
+        paramagnetic.
+
+25-4    Light is absorbed only when the condition hν = ∆ E is satisfied.                           If the length L for this 2D
+        box is 1 nm, what is the longest wavelength of light that can lead to excitation?                            Express
+                                                                           8
+        your result in nm. [The speed of light, c = 3.00 x10 m/s]
+
+
+
+
+Problem 26: Spectral Analyzer
+
+The configuration of the distributed feedback dye laser (DFDL) system is shown in Fig. 1, and
+consists of an oscillator and a preamplifier.
+
+                                                           Beam splitter
+
+                                                                                          Laser
+                                       <                                                (355 nm)
+
+                                                     Cylindrical
+                                                     lens                      Slit
+
+
+
+                                  Dye cell-2      Dye cell-1
+
+                            DFDL <
+                                                                                      Wavemeter
+                                 preamplifier
+
+                                                Mirror
+                                                                      Mirror
+
+
+
+                                                          Grating
+                                                         oscillator
+
+                        Fig. 1. Block diagram of the distributed-feedback dye laser.
+
+                                                            37

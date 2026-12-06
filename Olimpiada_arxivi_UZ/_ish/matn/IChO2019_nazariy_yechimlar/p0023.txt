@@ -1,0 +1,57 @@
+                                                                                      Candidate: AAA-1
+
+
+        Problem     Question     1      2        3      4     5      6      7        8    Total
+          T4         Points      6      9        8      5     6      2      2        12    50
+          7%          Score
+
+
+Problem T4: From gunpowder to the discovery of iodine
+In the 19th century, the French entrepreneur B. Courtois specialized in the production of nitrate A
+(MA(NO3)m), used for gunpowder. Initially imported from Asia, A was later produced from nitrate B
+(MB(NO3)n) using exchange reaction with compound C, obtained from algae.
+
+1. Find the formulas of nitrates A and B knowing that they are anhydrous salts of alkaline or
+   alkaline-earth metal (MA and MB). One of the nitrates contains no more than 1 w% of non-metallic
+   impurities while the other contains 9 ± 3 w% of impurities. The content of metals MA and MB in
+   the samples is 38.4 w% and 22.4 w% respectively. Support your answer with calculations.
+
+We do not know which nitrate A or B correspond to each amount of impurities, thus we have
+to check both options. Let’s try to apply the condition that there is less than 1% of impurity
+for both nitrates and check if we find a correct metal in one of both cases. 1% is such a low
+quantity that it can be neglected.
+                                                                                      
+              M (M X )                           M (M X )           M ( NO3 )
+w(M X )                  100%  M (M X NO3 )            100%                 100%
+            M (M X NO3 )                         w(M X )           100  w(M X )
+
+                                                                                            (2 points)
+Thus, the mass fraction of MA in A is 38.4% and MB in B is 22.4%:
+In A:
+                                                   62m
+ M (M A )  M (M A (NO3 ) m )  m  M ( NO3 )              62m  38.65m g mol -1
+                                                 1  0.384
+In B:
+                                                  62n
+ M (M B )  M (M B (NO3 ) n )  n  M ( NO3 )             62n  17.9n g mol -1
+                                                1  0.224
+                                                                                            (2 points)
+
+For the second nitrate we cannot find the correct metal while for the A, the metal (MA) is
+potassium (n = 1).
+
+Thus, for nitrate B we have 6 to 12% of impurities, which means that we have 88 to 94% of
+nitrate. We need to recheck the range of atomic mass of MB as we have two possible
+candidates Na and Ca.
+The mass fraction of MB in B is between 0.224/0.94 = 0.238 and 0.224/0.88 = 0.255.
+Thus the molar mass of MB in B is between
+
+                                                   62n
+M (M B )  M (M B (NO3 ) n )  n  M ( NO3 )               62n  19.36n g mol -1
+                                                 1  0.238
+
+And
+
+
+
+51st IChO – Theoretical Exam                                                                       23

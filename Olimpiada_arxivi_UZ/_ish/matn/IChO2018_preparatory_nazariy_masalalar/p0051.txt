@@ -1,0 +1,44 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 24. Cinnamon all around
+Cinnamon is an important part of many dishes and desserts, including Czech apple strudel,
+Swedish cinnamon rolls kanelbullar, Indian spicy rice biryani and the popular winter drink mulled
+wine. There are several compounds in cinnamon which are responsible for its taste and smell,
+mainly cinnamaldehyde and cinnamic acid and its derivatives. It is noteworthy that
+(E)-cinnamaldehyde and cinnamic acid are much more abundant in nature than their respective
+(Z)-isomers. While the former have a honey, cinnamon-like odour, the latter are completely
+odourless. Let us first explore the syntheses of both stereoisomers of cinnamic acid.
+
+
+
+
+24.1 Draw the formulae of isomeric products A and B.
+24.2 Propose reasonable reaction conditions (X) for the interconversion of cinnamic acid
+     isomers
+     (A → B).
+24.3 Starting from 2-bromoacetic acid, how would you prepare the phosphonate used in the
+     above-mentioned synthesis?
+
+
+
+
+Both stereoisomers of cinnamic acid and their derivatives are often used as starting material
+in numerous syntheses. Let us have a look at some examples.
+Docetaxel (J), sold under the brand name Taxotere, is a semisynthetic chemotherapy drug used
+to treat numerous cancer types. While the core structure, 10-deacetylbaccatin III (G), is
+extracted from yew leaves, the side chain is prepared synthetically from ethyl cinnamate.
+A key intermediate, epoxyacid F, can be prepared from both (E)- and (Z)-ethyl cinnamate.
+(E)-Ethyl cinnamate is first reacted with osmium tetroxide in the presence of a chiral ligand. Only
+one enantiomer of C is formed. The reaction of C with one equivalent of tosyl chloride leads to
+compound D in which the hydroxyl group at position 2 is tosylated. In a basic environment,
+tosylate D is converted to compound E. Alternatively, compound E can be prepared in one step
+from (Z)-ethyl cinnamate by hypochlorite-mediated oxidation. A chiral catalyst ensures the
+formation of a single enantiomer. Hydrolysis of E then provides acid F.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu         50

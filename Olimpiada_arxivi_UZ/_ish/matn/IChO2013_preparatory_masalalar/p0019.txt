@@ -1,0 +1,38 @@
+IChO-2013                                                                        Preparatory Problems
+
+
+
+
+                                 a)
+
+
+
+
+                                       b)
+                   Figure 3. Structure of the gold catalyst deposited on the Mo-TiO2 support.
+                                  a) Bilayer structure; b) monolayer structure
+
+
+
+
+Problem 10. Kinetic puzzles
+
+
+Propose the mechanisms for the reactions given below. Prove that your mechanisms are
+consistent with the experimentally observed rate laws. Use proper approximations if necessary.
+
+1.     Oxidation of bromide ion by permanganate in acidic solution
+                          2MnO4– + 10Br– + 16H+ = 2Mn2+ + 5Br2 + 8H2O
+a) at low concentrations of Br– and H+
+                                       r = kс(MnO4–)с2(Br–)с3(H+)
+b) at high concentrations of Br– and H+
+                                        r = kс(MnO4–)с(Br–)с(H+)
+where с are the total concentrations of reactants. In both cases с(MnO4–) <<с(Br–), с(H+).
+
+2.     Oxidation of benzamide by peroxydisulfate in the presence of Ag+ ions in water-acetic
+acid solution
+                2C6H5CONH2 + 2H2O + 3S2O82– = 2C6H5COOH + 6SO42– + N2 + 6H+
+                                            r = k[Ag+][S2O82–]
+
+
+                                                      19

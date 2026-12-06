@@ -1,0 +1,51 @@
+                                                                                                          48
+Choosing a mutation, one should keep in mind that the wild type and mutant codons must encode
+the same amino acid. Also, nucleotides of this codon should not be involved in maintaining the
+secondary structure of SECIS element (no hydrogen bonding to opposite nucleotides). Thus, one
+can suggest U-23→С-23 mutation for the fowlpox virus (both are tyrosine codons), and A-
+28→G-28 mutation for the canarypox virus (both are lysine codons).
+
+
+
+
+Problem 24. Unusual amino acids: search for new properties
+
+
+1.    Calculation of molar ratios of carbon, hydrogen and oxygen in A-C allows determining their
+minimal molecular weights corresponding to the net formulae (note that isotopic ratios of C, H,
+N and O are native):
+                                                                            Calculation of minimal
+Compound                       Calculation of ratios
+                                                                           molecular weights, g/mole
+                                        31.09 5.74 16.57                            60.05 ∙ 100
+       A        𝑛 C ∶ 𝑛 H ∶ 𝑛(O) =           :     :      = 5 ∶ 11 ∶ 2       𝑀=                 = 193.1
+                                        12.01 1.008 16.00                             31.09
+
+                                        26.67 5.04 17.77                            48.04 ∙ 100
+       B           𝑛 C ∶ 𝑛 H ∶ 𝑛(O) =        :     :      =4∶9∶2             𝑀=                 = 180.1
+                                        12.01 1.008 16.00                             26.67
+
+                                   9.24 3.10                                        12.01 ∙ 100
+       C             𝑛 C ∶𝑛 H =        :      = 1 ∶ 2.25 = 1 ∶ 4             𝑀=                 = 130.0
+                                  12.01 1.008                                          9.24
+
+With provision of the upper bound (M<250 g/mole), true and minimal molecular weights
+coincide. The residual molecular weights available for the other two elements (besides C, H, and
+O) in A and B are of 90.0 and 91.0 g/mole, respectively. There are two possible reasons behind
+the difference in the residual molecular weights for A and B (91.0-90.0=1 g/mole). These are
+dissimilarity of atomic weights of the fifth elements in A and B and/or different number of
+nitrogen atoms in these compounds. All possible variants of the number of nitrogen atoms
+(cannot exceed 6) in A are considered in the hereunder table:
+     Number of N       Residual molecular weight left         Variants of the 5th
+                                                                                       Biochemical sense
+      atoms in A          for the 5th element in A                 element
+          1                           76                               -                          -
+          2                           62                              2P               To be considered
+                                                                     1 Ti?                Impossible
+                                                                    2 Mg?                 Impossible
+           3                            48
+                                                                     3 O?                 Impossible
+                                                                     4 C?                 Impossible
+           4                            34                             -                          -
+           5                            20                          1 Ne?                 Impossible
+           6                             6                           6 H?                 Impossible

@@ -1,0 +1,47 @@
+                            THE NINETEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                     Veszprém - Budapest 1987, Hungary
+
+
+
+
+PROBLEM 3
+                3
+      25.00 cm of a neutral solution containing potassium chloride and potassium cyanide
+are potentiometrically titrated with a standard 0.1000 molar silver nitrate solution at 25 °C
+using a silver electrode and a normal calomel half-cell with KNO3 - salt bridge. The
+protonation of cyanide ions is negligible. The potentiometric curve obtained (emf (V)) vs.
+                             3
+burette readings (in cm ) is shown in Fig. 1.
+      Fig. 1
+
+
+
+
+a) The end points of the reactions taking place during the titration, are marked with A, B
+     and C. Write the balanced ionic equation for each reaction.
+b) What volume of the titrant is required to reach point B?
+                                                                  -3
+c) Calculate the concentrations of KCl and KCN (in mol dm ) in the sample solution.
+d) Calculate the emf readings at the points A and C in volts.
+                                    -   -
+e) What is the molar ratio Cl /CN in the solution and in the precipitate at point C?
+
+
+Data:
+ o      +
+E (Ag /Ag) = 0.800 V
+ o
+E (Calomel) = 0.285 V
+                    -15.8
+Ksp(AgCN) = 10
+                 -9.75
+Ksp(AgCl) = 10
+        [Ag(CN)2− ]
+β2=       +
+                    = 10 21.1
+      [ Ag ][CN− ]2
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS PART I,              369
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

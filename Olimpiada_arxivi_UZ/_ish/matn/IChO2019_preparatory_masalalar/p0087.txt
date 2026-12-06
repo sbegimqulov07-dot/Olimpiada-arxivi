@@ -1,0 +1,45 @@
+Procedure
+1. Weigh ca. 0.100 g of Bromophenol Blue. Transfer it to a 100 mL volumetric flask using
+   95% ethanol. Dissolve the Bromophenol Blue with 95% ethanol. Homogenize the solution,
+   which is called S0,BPB.
+2. Using a volumetric pipette, transfer 5.00 mL of S0,BPB into a 250 mL volumetric flask. Fill
+   the flask with the mixture of hydrochloric acid and acetic acid provided. Homogenize the
+   solution, which is called SA,BPB.
+3. Using a volumetric pipette, transfer 5.00 mL of S0,BPB into a 250 mL volumetric flask. Fill
+   the flask with the 1 M sodium acetate solution. Homogenize the solution, which is called
+   SB,BPB.
+4. For each column in the following table, prepare the solution in a test tube using the
+   volumes reported in the table. The stock solutions are to be transferred with graduated
+   pipettes.
+            Tube #            1        2         3        4         5        6         7
+             SA,BPB        0.0 mL   5.0 mL    6.0 mL   7.0 mL    8.0 mL   8.5 mL    10.0 mL
+             SB,BPB       10.0 mL   5.0 mL    4.0 mL   3.0 mL    2.0 mL   1.5 mL    0.0 mL
+               pH
+         Absorbance A
+          (at 590 nm)
+
+5. Using the pH-meter, record the pH of each tube.
+6. Record the absorbance value A for each solution (1 to 7) at 590 nm.
+
+Analysis
+7. Explain why the analytical concentration of BPB is identical in all tubes. This
+   concentration will be referred to as 𝑐BPB .
+8. Draw the plot of the absorbance A with respect to the pH.
+9. Using the plot and assuming hypothesis to be verified, determine the molar absorption
+   coefficients 𝜀HInd and 𝜀Ind− of the acidic form HInd and the basic form Ind– of BPB as a
+   function of 𝑐BPB .
+10. Derive the equation giving the absorbance A of the solution as a function of the 𝜀HInd,
+    𝜀Ind− , 𝑐BPB and the molar concentrations [HInd] and [Ind–].
+11. Using the Henderson-Hasselbalch equation, derive the equation of the absorbance A for
+    pH = pKa.
+12. Using the plot of A = f(pH), determine the value of the pKa of BPB.
+
+Note
+
+The following skill will not be asked during the competition:
+   - use of a pH-meter.
+
+
+
+
+51st IChO – Preparatory problems                                                           87

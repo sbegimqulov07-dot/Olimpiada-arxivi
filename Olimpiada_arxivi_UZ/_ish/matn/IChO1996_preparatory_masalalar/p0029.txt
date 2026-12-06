@@ -1,0 +1,56 @@
+28a. Olimpiada Internacional de Química - Problemas preparatorios                            www.haibinh.tk
+
+
+2.- La máxima longitud de onda λmax en el espectro (la diferencia de energía mínima) correspondiente a la
+         transición electrónica del orbital ocupado más alto ocupado al orbital más bajo desocupado. Usando las
+         fórmulas (1) y (3), encuentre la expresión general para λmax para la x dada.
+
+
+3.- Dada la longitud de onda máxima para los dos primeros tintes de esta serie (λmax = 592.2nm y
+         706.0 nm,respectivamente), calcule la longitud media de enlace l en el sistema conjugado y el parámetro
+         empírico γ.
+
+
+4.- Determine la formula química de un tinte que tiene una banda de absorción con la longitud de onda
+         λ = 440.9 nm en el espectro visible.
+
+
+5.- ¿A qué valor mínimo de x el espectro visible (390 nm < λ < 780 nm) contiene exactamente k bandas de
+         absorción?
+
+
+
+
+         PROBLEMA 43.
+
+         La teoría del átomo de hidrógeno de Bohr es usada ampliamente para analizar el espectro de átomos como
+tipo hidrógeno, que contienen un electrón, y para estimar las propiedades de electrones interiores de átomos
+pesados. En esta teoría se asume que el electrón se mueve a velocidad v a lo largo de un circulo de radio r. El
+núcleo con carga Z se coloca en el centro el círculo. La velocidad del electrón y el radio de la órbita están
+determinados por las leyes de Newton y la condición de cuantización de Bohr. De acuerdo con las leyes de Newton
+la fuerza de atracción del electrón al núcleo es igual a la fuerza centrípeta:
+                                                            2       2
+                                                        mv  Ze
+                                                           = 2                                                      (1)
+                                                         r   r
+
+
+         (m es la masa del electrón, y e es su carga). La condición de Bohr dice que el momento angular del
+electrón puede tomar únicamente valores discretos:
+
+                                                         mvr = nh                                                   (2)
+
+
+(h es la constante de Planck, n es el número cuántico principal). La energía total del electrón esta compuesta por la
+energía cinética y la energía potencial de la atracción del electrón al núcleo:
+
+                                                           1 2 Ze2
+                                                     E=      mv -                                                   (3)
+                                                           2      r
+
+
+1.- Calcule la energía total, el radio de la órbita y la velocidad del electrón 2s en un átomo de He+, dados los
+         correspondientes valores para el electrón 1s de un átomo de hidrógeno: -13.6 eV, 0.0529 nm, y 2190 km/s,
+         respectivamente.
+
+                                                    Page 29 of 37

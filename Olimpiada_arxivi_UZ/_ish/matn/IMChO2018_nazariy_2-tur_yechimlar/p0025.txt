@@ -1,0 +1,51 @@
+52nd International Mendeleev Olympiad, 2018                                                                   Minsk
+2nd theoretical tour                                                                                       Solutions
+7.     The energy of stabilization by the crystal field is not taken into account. In the case of
+configurations d0, d10, d5 (weak field), the energy of stabilization by the crystal field is E = 0, and
+for Fe2+ it is equal to Е = 5(241 – 229) = 60 кДж/моль (1.5 points)
+
+
+Problem 2 (authors Lukianova M.A., Karpushkin E.A.)
+1.     OH, H, TiCl3, VOSO4 (0.5 points for each correct choice, –0.5 for each incorrect choice,
+maximum 2 points)
+2.     Kinetic scheme:
+                                    M → R·                  v1 = GIρ
+                                   2R·→ R-R               v2 = 2k[R·]2
+       Since the radicals are in the steady state, the rates of their generation and disappearance are
+equal: GIρ = 2k[R·]2
+
+                                  / 1.6 ×10 -19 eV
+                                                 J / 100 / 6.02 ×10 23 radicals ×10 J ×1kg
+             Glr       2 radicals
+                         100eV                                           mol       kg ×s L
+     [R ×] =     =                                     10
+                                                                                             = 1.02 ×10 -8 mol/L
+             2k                                   2 ×10      L
+                                                            mol×s
+
+                           n(R·) = 10·10-6L·1.02·10-8 mol/L = 1.02·10-13 mol
+                          N(R·) = 1.02·10-13 mol ∙ 6.02·1023mol-1 = 6.13·1010
+The determined number of radicals falls outside the sensitivity 2 range of the ESR spectrometer
+(2 points for calculation, 0.5 points for comparison, 5 points in total)
+3.     Radiation-chemical yield is G = Nрад/E. During the irradiation, the sample absorbs (taking into
+                                                                d2
+account the sample geometry) E = Itm = ItρV = Itρπ 4 l = 10 J/kg∙s ∙ 20 ∙ 60 s ∙ 0.98 kg/L ∙ 3.14 ∙
+(0.04 dm)2
+     4     ∙ 0.15 dm = 2.2 J of energy. The reference sample contains 0.150 g / 171 g/mol ∙
+                                                                                                 Isample
+6.02∙1023 spins/mol = 5.3∙1020 spins. The number of radicals in the sample: Nrad = Iref Nref = 0.0366
+
+/ 52.4 ∙ 5.3∙1020 = 3.7∙1017.
+                                         3.7∙1017
+Hence the radiation-chemical yield is G = 2.2 J = 2.7 radicals/100 eV (2.5 points)
+
+4.     We will use the Beer’s law, A = εcd. Then ε = A/cd. To determine ε, the radicals concentration
+in the sample is required. The sample volume is V = πd2/4l = 3.14·(0.04 dm)2/4·0.15 dm =
+1.9·10-4 L. The number of radicals (i. 3) is Nrad = 3.7·1017. The concentration of radicals is hence
+с = Nrad/NA/V = 3.7·1017/6.02·1023 mol-1/1.9·10-4 L =3.2·10-3 mol/L. Then ε = 1.33/3.2·10-3
+mol/L/0.4 cm = 1028 L/mol/cm. (2.5 points)
+а) cmin = Amin/ε/d = 0.01/1028 L/mol/cm/0.4 cm = 2.4·10-5 mol/L (1.5 points); б) cmin =
+1011/6.02·1023 mol-1/1.9·10-4 L = 8.7·10-10 mol/L (1.5 points)
+5.     Let us consider m = 1 kg of the polymer. It contains n = 1000 g/100000 g/mol = 0.01 mol of
+macromolecules. After absorption of the gel dose, each macromolecule should be linked with two
+                                                       - 25 -

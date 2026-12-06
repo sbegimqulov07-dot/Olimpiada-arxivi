@@ -1,0 +1,56 @@
+Problem 5. Count the number of states
+
+1.
+                                                                 100!
+                                     𝑊(40,60) = $!! 𝐶&! =
+                                                                40! 60!
+     Using the approximate formula:
+                                      100! ≃ 9.4 × 10$+B
+                                       40! ≃ 8.2 × 10&B
+                                       60! ≃ 8.4 × 10/$
+     we obtain 𝑊(40,60) = 1.4 × 10(/ . Similarly:
+                                         100!       9.4 × 10$+B
+                 𝑊(50,50) = $!! 𝐶+! =            =                = 9.9 × 10(/
+                                        50! 50!    (3.1 × 10N& )(
+
+2.   As the number of states is maximized when an equal number of molecules is present in each of
+     the two chambers A and B, n* = 5 and 50, i.e., the arrangements (5,5) and (50,50) are most
+     probable for N = 10 and N = 100, respectively.
+     Given that each molecule has two possible locations, i.e., in either of the two chambers, the total
+     number of possible arrangements of N molecules is 2N. Thus, the probability of the occurrence
+     of the arrangement (n, m) is given by P(n,m) = W(n,m)/2N. Consequently:
+                              𝑃(5,5) = 𝑊(5,5)/2$! = 252/1024 = 0.246
+                𝑃(50,50) = 𝑊(50,50)/2$!! = 1.012 × 10(C /1.267 × 10*! = 0.0799
+     In the case of N = 10, only the arrangement (5,5) falls within the specified range. In the case of
+     N = 100, the following 5 arrangements are within this range: (48,52), (49,51), (50,50), (51,49),
+     (52,48).
+     The numbers of states for each arrangement are:
+                               𝑊(48,52) = 𝑊(52,48) = 9.34404 × 10(/
+                               𝑊(49,51) = 𝑊(51,59) = 9.91608 × 10(/
+                                      𝑊(50,50) = 1.01144 × 10(C
+     Thus, we obtain:
+                                    𝑃(48,52) = 𝑃(52,48) = 0.0737
+                                    𝑃(49,51) = 𝑃(51,59) = 0.0782
+                                           𝑃(50,50) = 0.0798
+     Therefore:
+                          𝑃K]KG, = (0.0737 + 0.0782) × 2 + 0.0798 = 0.384
+     This indicates that the probability of finding a state in the given n* range is larger for N = 100 than
+     for N = 10.
+
+3.   Using the analogy of one molecule in the container:
+                                          𝑊:E      𝑉( 4^$
+                                               =• €
+                                           𝑊:      𝑉$
+     when n moles of molecules are present in the container, where NA is the Avogadro constant.
+     Thus:
+                                                                 𝑊:E           𝑉(
+                    Δ𝑆 = 𝑆( − 𝑆$ = 𝑘E ln𝑊:E − 𝑘E ln𝑊: = 𝑘E ln          = 𝑛𝑅ln
+                                                                  𝑊:           𝑉$
+
+4.
+                                                         0.40
+                                Δ𝑆 = 0.30 × 8.3 × ln          = 3.5 [J K '$ ]
+                                                         0.10
+
+
+                                                    12

@@ -1,0 +1,52 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+13. Continuing our considerations of the correct arrangement of lipids in the archaeal membrane,
+we can see that the 1,3-arrangement of diphytanyl diol residues would be unfavourable in terms
+of the dense packing of isoprenyl units into the hydrophobic layer (carefully examine the width
+of       the      structures   obtained       in      q9).     Therefore,        the    structure
+(A-(1,2)C)2 remains under consideration, which corresponds to two isomers due to the variability
+of the structure of A:
+
+  OH
+                                                                                             OH
+       O
+                                                                                        O
+
+       O
+                                                                                        O
+
+                                                                                             OH
+  OH
+                                                                                        O
+       O
+
+                                                                                        O
+       O
+
+
+14. Note that any position of the residue A in molecule B occurs four times due to the symmetry
+and duplication of A. Thus, two enzymes specific to two different positions should form, in the
+limit, eight rings (in the limit, since D1 withstands high temperatures best of all in the family).
+Therefore, the molecular formula of D1 is calculated as C86H172O6 - 8H2 = C86H156O6.
+
+For future reference, we note that theoretically even more rings can be accommodated in
+molecule B (based on the premise of the third and fourth enzymes).
+
+15. B contains 18 stereocentres. Thus, with the formation of eight rings in the D1 molecule,
+additional eight stereocentres are formed. In other words, the formation of each ring adds one
+stereocentre; other variants (e.g., 0+2+0+2+0+2+0+2) can be excluded based on the similarity of
+the enzymes and the loci they act on. This consideration greatly limits the possibilities for
+hydrocarbon ring formation from parent isoprenyl units.
+
+Let's consider variants with cyclopentane and cyclohexane fragments separately.
+
+In the case of the formation of cyclopentane residues, 4 possible arrangements of the five carbon
+atoms relative to the isoprenyl chain are possible. Two of these result in two stereocentres per
+ring, one variant results in no increase in the number of stereocentres, and only one satisfies the
+condition:
+
+
+
+
+                                               103

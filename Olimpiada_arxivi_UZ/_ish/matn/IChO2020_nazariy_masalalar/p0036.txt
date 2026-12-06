@@ -1,0 +1,33 @@
+Theory IChO 2020
+
+
+
+                                                                               Q9-1       English (Oﬃcial)
+
+Quantiﬁcation of Heavy Metal Ions
+
+For the quantitative analysis of heavy metal ions in a factory’s wastewater pool, the following steps have
+been applied by an analyzer at 298 K:
+Step 1) 10-mL samples of each were obtained from ﬁve different regions in a wastewater pool, mixed in
+a 100-mL beaker, and then stirred for 5 minutes using a magnetic stirrer.
+Step 2) 10-mL of sample solution was taken from the 100-mL beaker and 142 mg of Na2 SO4 was added
+while stirring, followed by transfer to a three-electrode cell as seen in Figure 1a. In this electrochemical
+cell, Pt wire, Ag/AgCl (3 M KCl), and Pt foil served as the working, reference, and counter electrodes,
+respectively.
+Step 3) These electrodes were connected to a potentiostat and a constant potential of –0.50 V vs. Ag/AgCl
+for 14 minutes was applied as seen in Figure 1b (horizontal line). It is assumed that 14 min. is suﬃcient
+to complete the expected electrochemical reactions.
+
+
+
+
+     Figure 1. a) Electrochemical cell design; 1) Working electrode (Pt wire), 2) reference electrode
+     (Ag/AgCl, 3M KCl), 3) counter electrode (Pt foil), 4) cell tap, 5) electrochemical cell, 6) 10-mL
+     of sample solution. b) Potential change of working electrode as a function of time. y-axis:
+     potential/V vs Ag/AgCl, x-axis: time/min.
+
+
+Step 4) The electrodes were rinsed with distilled water, placed into another electrochemical cell including
+10-mL of 0.1 M H2 SO4 solution, and potential was scanned between –0.50 and +0.50 V as seen in Figure
+1b (downward sloping line in 2 min.). Current vs. potential data for this step are presented in Figure 2a,
+which is like an excellent view of Mount Ararat (Ağrı Dağı), the highest mountain in Turkey (Figure 2b).

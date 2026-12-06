@@ -1,0 +1,61 @@
+                             Solution: The Sun-to-Fuel Project
+
+1.1.
+       𝑀𝐶𝑒𝑂2 = 172.12 𝑔/𝑚𝑜𝑙
+
+       Thus:
+                                  −1
+       𝑂2 𝑟𝑒𝑙𝑒𝑎𝑠𝑒 = 0.0117 𝑚𝑜𝑙 𝑚𝑜𝑙𝐶𝑒𝑂2
+                                       −1
+       𝐻2 𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑖𝑜𝑛 = 0.0158 𝑚𝑜𝑙 𝑚𝑜𝑙𝐶𝑒𝑂  2
+                                       −1
+       𝐶𝑂 𝑝𝑟𝑜𝑑𝑢𝑐𝑡𝑖𝑜𝑛 = 0.0067 𝑚𝑜𝑙 𝑚𝑜𝑙𝐶𝑒𝑂   2
+
+
+       The amount of syngas produced equals the amount of “O” released within the
+       margin of error and δ is calculated to be:
+       𝛿 = 2 ∗ (𝑂2 𝑟𝑒𝑙𝑒𝑎𝑠𝑒) = 0.0234
+
+1.2.
+       Based on the oxygen balance, α can be determined:
+
+       2 − 𝛿𝑜𝑥 = 2 − 𝛿𝑟𝑒𝑑 + 2 ∗ 𝛼
+           𝛿𝑟𝑒𝑑 − 𝛿𝑜𝑥
+       𝛼=
+                2
+
+       Thus:
+                    2                      2
+       i)                  CeO2−𝛿𝑜𝑥 →               CeO2−𝛿𝑟𝑒𝑑 + O2
+               𝛿𝑟𝑒𝑑 −𝛿𝑜𝑥                𝛿𝑟𝑒𝑑 −𝛿𝑜𝑥
+                   1                                  1
+       ii)                 CeO2−𝛿𝑟𝑒𝑑 + CO2 → 𝛿                 CeO2−𝛿𝑜𝑥 + CO
+               𝛿𝑟𝑒𝑑 −𝛿𝑜𝑥                            𝑟𝑒𝑑 −𝛿𝑜𝑥
+                   1                                   1
+       iii)                CeO2−𝛿𝑟𝑒𝑑 + 𝐻2 O → 𝛿                CeO2−𝛿𝑜𝑥 + 𝐻2
+               𝛿𝑟𝑒𝑑 −𝛿𝑜𝑥                            𝑟𝑒𝑑 −𝛿𝑜𝑥
+
+
+       To help understand this equation, assume 𝛿𝑜𝑥 = 0.05 and 𝛿𝑟𝑒𝑑 = 0.10. Then:
+
+       Reduction:       40 CeO1.95 → 40 CeO1.90 + O2
+
+       Oxidation:       20 CeO1.90 + CO2 → 20 CeO1.95 + CO
+
+1.3.
+       α increases with increasing temperature and with decreasing O2 partial pressure
+       during the reduction process. High temperature and low O2 partial pressure are the
+       most suitable conditions.
+
+1.4.
+                                           0.1∗10−3 𝑏𝑎𝑟
+       2 𝛼1773 = 𝑒𝑥𝑝 (−0.2231 𝑙𝑜𝑔 ( 1 𝑏𝑎𝑟 ) − 2.3040) = 0.0388
+                 𝛿𝑟𝑒𝑑 − 𝛿𝑜𝑥 𝛿𝑟𝑒𝑑,1773 𝐾
+       𝛼1773 𝐾 =           ≅            = 0.0194
+                      2          2
+                                               𝛿
+       For the system in question 1, 𝛼 = 2 = 0.0117 < 𝛼1773 𝐾 . This means that for the
+                                                                          1
+       release of one O-atom, the system in question 1 requires 0.0117 = 42.7 CeO2 units
+                                             1
+       while the system here requires 0.0388 = 25.8 CeO2 units only.

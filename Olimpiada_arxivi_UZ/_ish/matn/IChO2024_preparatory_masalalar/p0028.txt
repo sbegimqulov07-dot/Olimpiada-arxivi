@@ -1,0 +1,26 @@
+K I is the equilibrium constant for the dissociation of the enzyme-inhibitor complex. Δ r H is
+the binding enthalpy for the inhibitor and in can be assumed to be temperature
+independent.
+Efficacy and selectivity of the drug substance depends on the strength of binding to the
+target enzyme. Thus, a binding study is usually carried out for larger active substance
+families. In a series of experiments the initial activity of the enzyme is measured by
+spectrophotometry at different substrate concentrations, and the results are evaluated
+using the formula of initial rate according to Michaelis-Menten kinetics (v I is the initial
+rate of the reaction, K M and v max are coefficients depending on the reaction between the
+enzyme and substrate, c and [I] 0 are the initial concentrations of substrate and inhibitor,
+respectively):
+                               𝑐𝑐                               [𝐼𝐼]
+        𝑣𝑣𝐼𝐼 = 𝑣𝑣𝑚𝑚𝑚𝑚𝑚𝑚 ∙               where 𝐾𝐾′ = 𝐾𝐾𝑀𝑀 �1 +        �
+                            𝐾𝐾 ′ + 𝑐𝑐                           𝐾𝐾𝐼𝐼
+
+In the present study the binding of the drug molecule was characterized by the ratio v I /v 0 ,
+where v 0 is the initial rate in the absence of inhibitor at the given substrate (HMG-CoA)
+concentration. Under the experimental conditions of the study K M = 70 μM and all
+experiments were carried out at 37 °C.
+Results of the study were present on the diagrams A, B and C (v I /v 0 vs. [I]/μM) but
+unfortunately the names of the active substances disappeared from the graphs.
+
+
+
+
+56th IChO Preparatory Problems                                                             50

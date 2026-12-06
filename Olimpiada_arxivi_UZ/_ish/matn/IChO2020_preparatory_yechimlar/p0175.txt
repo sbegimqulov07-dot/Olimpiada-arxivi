@@ -1,0 +1,48 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: PRACTICAL
+
+
+  Table 2. Data for the release of paracetamol from the hydrogel system depending on time.
+
+                              Time (min)          Absorbance (A)
+                                     0
+                                    10
+                                    20
+                                    30
+                                    40
+                                    50
+
+Calculations & Analysis
+
+In this section, the release behavior of paracetamol from the hydrogel system will be examined.
+Use the absorbance values in Table 2 and the calibration equation.
+
+P1.1. Calculate the cumulative drug release using the following equation:
+
+                                    𝑣 𝑋 𝑐𝑖 +𝑣2 ∑ (𝑐𝑖−1 )
+Cumulative drug release ratio = 1                        × 100%
+                                            𝑚
+
+
+In this equation:
+v1: total volume of PBS solution (100 mL),
+ci: concentration in the release medium,
+v2: volume of the measured sample (2 mL),
+m: mass of paracetamol in the hydrogel.
+
+                                   Table 3. Experimental data.
+
+     Time (min)            Paracetamol concentration              Cumulative drug release (%)
+         0
+        10
+        20
+        30
+        40
+        50
+
+P1.2. Using another sheet of millimetric paper, record the release times (t=0, 10, 20, 30, 40, 50
+min) on the x-axis and the cumulative drug release values on the y-axis. Pass a straight line
+through the points.
+
+P1.3. Calculate the time (in minutes) required to take 20% of paracetamol from this hydrogel
+system for an individual person suffering from pain using the graphic of Table 3.
+                                                                                                173

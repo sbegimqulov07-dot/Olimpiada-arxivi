@@ -1,0 +1,43 @@
+         232
+         90 Th   82208
+                        Pb + 6 42 He + 4-
+         Energy released is Q value
+         Q = [m(232Th)-m(208Pb)-6m(4He)]c2
+         (the mass of 4e- are included in daughters)                                       (2)
+         = [232.03805 u - 207.97664 u - 6 x 4.00260 u] x 931.5 MeVu-1
+         = (0.04581u)(931.5 MeVu-1) = 42.67 MeV                                            (2)
+                                                                                           4 marks
+
+         Energy released =                               42.67                 MeV
+
+3-3.    Calculate the rate of production of energy (power) in watts (1W = J s-1) produced by
+        1.00 kilogram of 232Th (t1/2 = 1.40 x 1010 years).
+        Calculation:
+                                1000 g x 6.022 x 10 23 atoms mol- 1
+         1.00 kg contains =
+                                            232 g mol-1
+                             = 2.60 x 1024 atoms                                         (1)
+                                    232
+                 Decay constant for     Th
+                                                       0.693
+                                   =                                                    (1)
+                                        (1.40 x 1010 y)(3.154 x 10 7 s y 1)
+                                = 1.57 x 10-18 s-1
+                        A = N = (2.60 x 1024)(1.57 x 10-18) where A is activity
+                                 = 4.08 x 106 dps (disintegrations s-1)
+                        Each decay liberates 42.67 MeV                                   (1)
+                 Rate of production of energy (power)
+                 4.08 x 106 dis s-1 x 42.67 MeV dis-1 x 1.602 x 10-13 J Mev-1
+                                = 2.79 x 10-5 J s-1 = 2.79 x 10-5 W                      (2)
+                                                                                            5 marks
+
+         Rate of production of energy =                        2.79 x 10-5           W
+
+3-4.    What volume in cm3 of helium at 0 C and 1 atm collected when 1.00 gram of 228Th
+        (t1/2 = 1.91 years) is stored in a container for 20.0 years.
+        Calculation:
+
+
+
+
+Version 22.30    Page 6 of 69

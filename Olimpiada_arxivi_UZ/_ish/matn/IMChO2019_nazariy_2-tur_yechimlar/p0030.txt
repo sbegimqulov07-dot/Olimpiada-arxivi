@@ -1,0 +1,66 @@
+53rd International Mendeleev Olympiad, 2019                                                                                       Saint Petersburg
+2nd theoretical tour                                                                                                                     Solutions
+                                                                        [ H + ]K a,1
+                                           α ( HA− ) =                                           , α '( HA− ) = 0 ⇒
+                                                         [ H + ]2 + [ H + ]K a,1 + K a,1 K a,2
+                K a,1 ([ H + ]2max + [ H + ]max K a,1 + K a,1 K a,2 ) − [ H + ]max K a,1 (2[ H + ]max + K a,1 ) = 0
+                                                                    K a,1 K a,2 = [ H + ]2max
+                                                                                                pK a,1 + pK a,2
+                                                [ H + ]max = K a,1 K a,2 ⇒ pH max =
+                                                                2
+3.    The distribution diagram for a weak acid is a plot of the mole fractions of all the forms, in
+which it is presented in the solution, versus pH. The corresponding expressions are obtained from
+the material balance equation and acidity constants.
+
+                                                         −         2−               [ H + ][ HA− ]           [ H + ][ A2− ]
+                     с0 = [ H 2 A] + [ HA ] + [ A ],                        K a,1 =                , K a,2 =
+                                                                                       [ H 2 A]                 [ HA− ]
+                                                               [ H 2 A]                 [ H + ]2
+                                               α ( H 2 A) =             =
+                                                                  с0      [ H + ]2 + [ H + ]K a,1 + K a,1 K a,2
+
+                                                         −[ HA− ]               [ H + ]K a,1
+                                               α ( HA ) =         =
+                                                             с0     [ H + ]2 + [ H + ]K a,1 + K a,1 K a,2
+                                                               [ A2 − ]             K a,1 K a,2
+                                                α ( A2 − ) =            =
+                                                                 с0       [ H ] + [ H + ]K a,1 + K a,1 K a,2
+                                                                             + 2
+
+
+      It therefore follows that when [ H 2 A] = [ HA− ] we obtain [ H + ] = K a,1 and when [ HA− ] = [ A2 − ]
+
+we have [ H + ] = K a,2 , i.e. the pH is equal to pKa,1 and pKa,2 at the intersections of curves α(H2A) –
+
+α(HA–) and α(HA–) – α(A2–), respectively. The calculated in question 2 pHmax corresponds to the
+maximum of the curve α(HA–), which lies in the middle of pKa,1 and pKa,2 (0.5 point each for a
+general shape of the curves α(H2A), α(HA–) and α(A2–), 0.5 point each for the alignment of pKa,1
+and pKa,2 with the points of intersection of two curves, 0.5 point for the alignment of pHmax with the
+maximum of the curve α(HA–), total 3 points).
+
+                                                      Distribution diagram for tartaric acid
+
+                                  1
+                                                                                 HA–
+                                               H2A                                                                A2–
+                                 0.8
+                                                                           (pKa,1+pKa,2)/2
+                 Mole fraction
+
+
+
+
+                                 0.6
+                                                                   pKa,1                    pKa,2
+                                 0.4
+
+                                 0.2
+
+                                  0
+                                       0          1            2           3            4        5         6       7          8
+                                                                                       pH
+
+
+
+
+                                                                               - 30 -

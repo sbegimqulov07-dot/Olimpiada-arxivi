@@ -1,0 +1,61 @@
+31st International Chemistry Olympiad Preparatory Problems
+                                     2
+                        M 1 RTfo
+               Kf =                                                            (6)
+                        ∆H f . 1000
+               Therefore,
+                          (147.01 g mol −1 )(8.314 J K −1 mol −1 )(326.28 K) 2
+               Kf     =
+                                   (17880 J mol − 1 )(1000 g kg −1 )
+                      = 7.26 K kg mol-1
+
+       (ii)    ∆Tf = 326.28-323.78 = 2.50 K
+               With the definition of Kf, Eq. (6) may be expressed as
+                       ∆Tf = Kf.m2                                                          (7)
+                            n                w 2 .1000
+               Since m2 = 2 .1000 =                                                         (8)
+                             w1              w 1 .M 2
+               where M2 is the molar mass of solute.
+               After rearrangement, we have
+                                 K f .w 2 .1000
+                      M2 =                                                                  (9)
+                                    ∆Tf .w 1
+                                 (7.28 K kg mol −1 )(1.50 g)(1000 g kg −1 )
+                               =
+                                            (2.50 K)(30.0 g)
+                               = 145.6 g mol-1
+
+       (iii)   Using Eq. (2) we obtain
+               ln X = 17880 ( 1 − 1 )                        = -0.622
+                       8.314       326.28    298.15
+               X = 0.537
+               The mole-fraction solubility of p-dichlorobenzene at 298.15 K in an ideal
+               solution is, therefore, equal to 0.537.
+
+Problem 3
+a)     (i)     Reaction and total kinetic energy
+                                             4
+               1st step 238
+                         92 U →
+                                   234
+                                    90 Th + 2 He
+
+               Q      = Kd + Kα = [m( 238 U ) - m ( 234 Th ) - m(4He)]c2
+                      = [238.05079 u - 234.04360 u - 4.00260 u]931.5 MeV u-1
+                      = (4.59 x 10-3 u)(931.5 MeV u-1) = 4.28 MeV
+               Kd and Kα are KE of daughter and α-particle.
+
+               2nd step 234
+                         90 Th →
+                                            234       o         -
+                                             91 Pa + −1 e (or β )
+                                                 234           234
+               Q      = Kd + Kβ- = [m( Th ) - m( Pa )]c2
+                      = [234.04360 u - 234.04332 u] 931.5 MeV u-1
+                      = (2.8 x 10-4 u)(931.5 MeV u-1) = 0.26 MeV
+
+       (ii)    At equilibrium (secular) N1λ1 = N2λ2                  =   A   (where A is activity)
+
+
+
+30                                                                       Bangkok, Thailand, July 1999

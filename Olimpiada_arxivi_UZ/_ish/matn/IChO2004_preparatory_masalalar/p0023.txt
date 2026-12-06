@@ -1,0 +1,48 @@
+The surface densities of the molecules have to be sufficiently low, if you want to observe
+them as individual fluorescent spots under a microscope. No more than 10 molecules per
+µm2 on the sample surface is a good value.
+10 µL of a solution of diIC12 in methanol are deposited on a very clean glass cover slide. The
+drop covers a circular area having a diameter of 4 mm.
+14.2 Calculate the molar concentration of the solution necessary to obtain the value
+     of 10 molecules per µm2. (For this calculation we assume that the transfer of the
+     dye molecules from solution to the sample surface by evaporation of the solvent
+     is homogeneous on the whole wetted area.)
+
+The sample is illuminated with the 543.5 nm-line of a green He-Ne laser. The excitation
+power is adjusted so that the illuminated area (100 nm in diameter) is hit by 3 · 1010 photons
+per second.
+14.3 What is the excitation power that has been used?
+
+The absorption cross section is an important parameter for the calculation of the expected
+fluorescence signal from a single molecule. It may be regarded as the effective area of the
+molecule that captures all incoming photons. At room temperature, this value corresponds
+approximately to the size of the dye molecule.
+14.4 An illuminated diIC12 molecule absorbs 2.3 · 105 photons per second under the
+     described conditions. Calculate the absorption cross section of the diIC12
+     molecule in Å2 (It can be assumed that the 100 nm diameter area is uniformly
+     illuminated).
+
+The fluorescence quantum yield, i.e. the average number of fluorescence photons created
+for each absorbed photon, is 0.7 for diIC12 (7 fluorescence photons are created for every 10
+absorbed photons). The collection efficiency of the generated fluorescence photons by the
+experimental setup (including filters to suppress remaining excitation light) is 20%, and the
+photon detection efficiency of the highly sensitive photodetector is 55% over the range of the
+molecular fluorescence.
+14.5 How many fluorescence photons will actually be detected on average by the
+     photodetector during a 10 ms acquisition window if one diIC12 molecule is
+     located in the illuminated area?
+
+The fluorescence image is constructed by raster scanning the illuminated area across the
+sample surface.
+14.6 What diameter do you expect for the fluorescence spot corresponding to one
+     single dye molecule? Mark the correct answer.
+       (1) One pixel
+       (2) 543.5 nm
+       (3) 100 nm
+       (4) 200 nm
+       (5) Approximately 1 µm
+
+
+
+
+                                                                                              21

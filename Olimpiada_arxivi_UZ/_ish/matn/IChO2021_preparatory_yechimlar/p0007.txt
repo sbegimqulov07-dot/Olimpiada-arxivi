@@ -1,0 +1,27 @@
+                                                               7.88
+            (partial pressure of water vapor) = 0.62 ×              = 0.31 bar (g).
+                                                               15.8
+Here, as a realistic non-equilibrium state, it is assumed that the speed with which the piston is
+pulled back is sufficiently fast with respect to the speed with which water vaporizes.
+Since the total pressure (0.5 bar) is smaller than the saturated vapor pressure of water 𝑝) (87 ℃) =
+0.62 bar, the water begins to boil. The boiling stops when the total pressure (partial pressure of
+Ar + partial pressure of water vapor) becomes equal to the saturated vapor pressure of water
+at 87 ℃:
+                  0.62 bar = 0.19 bar + (partial pressure of water vapor)
+                        (partial pressure of water vapor) = 0.43 bar
+Let 𝑛 be the number of moles of water vapor:
+                      43000 Pa × 15.8 L = 𝑛 × 8.31 × 10* × 360.15 K
+                                          𝑛 = 0.23 mol
+Therefore, the number of moles of liquid water is:
+                               𝑛$ = 1.00 − 0.23 = 0.77 mol (h)
+After this point, evaporation proceeds until equilibrium is reached, i.e., when the partial pressure
+of water vapor reaches the saturation value of 𝑝) (87 ℃) = 0.62 bar. Therefore:
+                      62000 Pa × 15.8 L = 𝑛 × 8.31 × 10* × 360.15 K
+                                          𝑛 = 0.33 mol
+Therefore, the number of moles of liquid water is:
+                               𝑛( = 1.00 − 0.33 = 0.67 mol (i).
+
+
+
+
+                                               5

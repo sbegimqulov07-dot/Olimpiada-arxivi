@@ -1,0 +1,50 @@
+52nd International Mendeleev Olympiad, 2018                                                               Minsk
+1st theoretical tour                                                                                   Solutions
+
+                          0   RT [Fe3+ ]         0.059      0 .3
+                  Ecat = E3 +   ln  2+
+                                         = E30 +       × lg                 = E30 + 0.046 V,
+                                 F     [Fe ]                 1      0.05
+                                 RT                   0.059
+                   Ean = E20 +      ln[Fe3+ ] = E20 +       × lg 0.01 = E20 - 0.039 V,
+                                 3F                     3
+                                 EC = Ecat - Ean = E30 - E20 + 0.085 V.
+As (C) = 3∙(3) – (2), using general formula DrG = -nFE, where n – the number of electrons in the
+reaction, we can write
+                                                                       0
+                                                                DG              - 232308
+             - 3FE30 + 3FE20 = D r GC 0       ®    E30 - E20 = - r C       =-             = 0.803 V.
+                                                      3F                        3 × 96485
+Then, we obtain ЭДС = EC = 0.803 + 0.085 = 0.888 V (1 point)
+      To find the cathode and anode potentials separately, one must know their standard electrode
+potentials. For this purpose, in addition to the previously calculated difference E30 - E20 = 0.803 V
+let’s use next equation DrG30= DrG20 - DrG10 or -FE30 = -3FE20 + 2FE10. Then we obtain a system
+of equations:
+                                       ìï E30 - 3E20 = -2 E10 ,
+                                        í 0
+                                        ïî E3 - E20 = 0.803.
+Using given value E10 = -0.447 V we finally find (1 point):
+
+                                  E20 = -0.046 V,       E30 = 0.758 V.
+Now, we can calculate the initial electrode potentials (0.5 points, 2.5 points in total):
+
+                            Ecat = E30 + 0.046 = 0.758 + 0.046 = 0.804 V,
+                            Ean = E20 - 0.039 = -0.046 - 0.039 = - 0.085 V.
+7.    The cell stops working when all Fe3+ (0.30 mol) in the cathode space is reduced to Fe2+. To
+reduce N = 0.30 mole of Fe3+, 0.30 moles of electrons are necessary. The amount of electricity
+flowing in the circuit q = NF = 0.30∙96465 = 28940 C, then the average current in the cell is (1 point)
+                                                  q 28940
+                                          I=       =         = 2.41 A
+                                                  t 200 × 60
+Задача 2 (author Khvalyuk V.N.)
+1.    Since compound D decomposes without a solid residue, we can assume that A is a nonmetal.
+Let us test the hypothesis that the sequence A®B®C®D®nothing represents the formation of an
+oxoacid B, followed by a two-step dehydration and complete decomposition of the oxide of A
+(compound D). There are nine nonmetals that are solid at STP: B, C, Si, P, S, As, Se, Te and I.
+Water-soluble acids that exist as solids at STP are known for P(+1), P(+5), S(+6), Se(+4), Se(+6),
+Te(+6), I(+5) and I(+7). The acids of P(+5), S(+6), Se(+6) cannot be isolated as solids by
+evaporation from an aqueous solution. The acids of Se(+4), Te(+6) and I(+7) are weak, whereas
+acid B is moderately strong (pKa = 0.77). The acid of P(+1), H3PO2, is also unlikely, partly because
+
+
+                                                       -2-

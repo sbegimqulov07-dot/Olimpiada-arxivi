@@ -1,0 +1,82 @@
+                      (d) Calculate the thickness of oxide (l      ox) in this wafer assuming that there is a      solid
+
+
+                      represent two pure phases SiO       2 and Si (as on the   gure).
+
+
+
+                      (e) Recalculate     the thickness   of   oxide (lox) if the concentration of oxygen decreases
+                      linearly.
+
+
+
+                      The kinetics describing the formation of an oxide layer of a particular thickness (l         ox) is
+                      known as the Deal-Grove equation for thermal oxidation.
+
+
+
+
+                      In this equation, A and B are empirical constants related to the oxygen di           usion and   τ is
+                      the time corresponding to ‘creating the initial oxide from bare silicon’ and t is the growth
+
+                      time.
+
+
+
+                      An experiment was performed to determine the values of A and B at 1200 °C. Substrates
+
+                      with di     erent but known initial oxide thicknesses were exposed to thermal oxidation for
+
+                      exactly 1 h at 1200 °C. After the oxidation, the new oxide thickness was measured as
+
+                      shown in table:
+
+
+
+
+                                        Initial oxide thickness (nm)      Oxide thickness after 1 h (nm)
+
+
+
+
+                                                    300                                  383
+
+
+
+
+                                                    400                                  470
+
+
+
+
+                                                    500                                  561
+
+
+
+
+                                                    600                                  655
+
+
+
+
+                                                    700                                  750
+
+
+
+
+                      (f ) Calculate the values of A and B for this experiment and give their units.
+
+
+
+                      (g) Use a linear plot to   nd graphically the values of A and B.
+
+
+
+                      (h) Calculate l  ox for lo = 2025 nm.
+          fi
+                    57th IChO 2025, UAE
+               ff
+                                                                                                            Page 97 of 119
+ff
+                    Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+     fi

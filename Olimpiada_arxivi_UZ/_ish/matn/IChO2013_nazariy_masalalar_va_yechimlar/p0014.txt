@@ -1,0 +1,50 @@
+Add some ethanal to the reaction mixture
+
+Correct answer                                                                      1.5p
+Penalty for every wrongly ticked box                                                -1.5p
+
+                                                                           Total: 3p
+
+2. Often the rate-limiting step in the MSPV reaction is the hydride transfer or the
+alcoholysis of the alkoxide after hydride transfer. For these two cases, using the above
+mechanism (2), derive an expression for the rate of reaction as a function of current
+concentrations of a carbonyl compound, isopropanol and a catalyst. In both cases
+determine the rate orders in the reactants and the catalyst. Assume that all reaction steps
+before the limiting step are fast and reversible. Use equilibrium approximation, if
+necessary. For brevity use the following notation: A for carbonyl compound, B for
+isopropanol, C for catalyst. Denote intermediates as you wish.
+
+Rate-limiting step is the hydride transfer
+Kinetic scheme:
+A+С   A·C             fast, K
+A·C → A’·C’               rate-determining, k
+Expression for equilibrium constant:
+
+K
+      A  C                                                                        0.5p
+      A C
+The rate of the RDS is:                                                              0.5p
+r  k  A  C
+Final expression:
+r  k  A  C  kK  AC                                                          1.5p
+
+
+Answer:
+Order in carbonyl compound: 1                                                        0.5p
+Order in isopropanol: 0                                                              0.5p
+Order in the catalyst: 1                                                             0.5p
+
+
+                                                                               Total: 4p
+
+Rate-limiting step is the transalkoxylation of the alcoholate by isopropanol
+Kinetic scheme:
+    
+     A·C
+A+С 
+                             fast, K1
+A·C 
+      A’·C’              fast, K2
+A’·C’ + B → P       rate-determining, k
+Expression for equilibrium constants:
+                                             14

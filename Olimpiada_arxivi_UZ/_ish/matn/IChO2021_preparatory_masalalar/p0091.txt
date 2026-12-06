@@ -1,0 +1,59 @@
+Problem 27. Cyclobutadiene
+
+In contrast to benzene, cyclobutadiene adopts a rectangular conformation in order to avoid 4π
+antiaromaticity by bond alternation. Even though it is difficult to isolate pristine cyclobutadiene under
+ambient conditions, its tricarbonyliron complex is isolable and relatively stable toward acids and bases.
+Moreover, this complex readily engages in electrophilic substitutions, i.e., it exhibits reactivity that is
+similar to that of benzene.
+
+
+
+
+                                                              6π aromatic
+
+
+
+
+                                                             4π antiaromatic
+                                                              (unfavorable)
+
+                                                     CO
+                                                OC      CO                          (CO)3 Fe
+                              Fe2(CO)9               Fe
+
+                                  Δ
+                                                                                        stable
+
+1.   Draw the structures of A and B, which are obtained from cyclobutadiene under the conditions
+     shown below. The description of the iron complex is allowed to be the same as that of substrate.
+
+                                                                     Me
+                                                                       +
+                                                                     N     Cl
+                                                                Me
+                                                                                –
+                              CH3COCl                                  H Cl
+                               AlCl3        (CO)3 Fe         (Vilsmeier reagent)
+          A                                                                                      B
+                                                                 then H2O
+
+
+
+2.   The iron moiety can be removed by treatment with cerium ammonium nitrate, Ce(NH4)2(NO3)6.
+     Although [2+2]-cycloaddition reactions are generally not allowed, the thus generated
+     cyclobutadiene is so reactive that it can undergo [2+2]-cycloaddition-like reactions with alkenes
+     and alkynes. Draw the structure of C shown below. Its stereochemistry is not required.
+
+                                                       not allowed
+                                      +
+
+
+
+
+        (CO)3 Fe                                   Ce(NH4)2(NO3)6
+                       +              CO2Me                                                C
+
+
+
+
+                                                    88

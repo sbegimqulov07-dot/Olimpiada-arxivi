@@ -1,0 +1,100 @@
+                                                                                                S5-6
+Theory - SOLUTIONS
+
+
+                                                                                                          English (Official)
+
+
+
+ The number of spherical particles N with R = 35 nm can be calculated from the total volume of the
+ MoS2 phase divided by the volume of one sphere:
+                    1.74⋅10−8 𝑚3
+ 𝑁 = 𝑉 (𝑀𝑜𝑆
+       4
+         𝜋𝑅3
+            2)
+               = 4 𝜋⋅(3.50⋅10 −8 𝑚)3 = 9.69 ⋅ 10
+                                                 13
+           3             3
+ 1.5 pt for the formula, 1 pt for the calculation
+
+ The total surface area A(MoS2 ) for all spheres with a radius R = 35.0 nm:
+ 𝐴(𝑀 𝑜𝑆2 ) = 𝑁 4 𝜋 𝑅2 = 9.69 ⋅ 1013 ⋅ 4 𝜋 (3.50 ⋅ 10−8 𝑚)2 = 1.49 𝑚2
+ 1.5 pt for formula, 1 pt for the calculation
+
+ The number of sulfur atoms on the surface 𝑛(S)surface(𝑅=35 nm) of all spheres can be calculated as:
+                                                                                2
+ 𝑛(S)surface(𝑅=35 nm) = (2⋅𝐴𝐴(𝑀𝑜𝑆 2)
+                                         ⋅ 2 = (2⋅3.00 + 5.00)⋅102⋅1.49 𝑚
+                                                                 −19 𝑚2 ⋅ 6.022 ⋅ 1023 𝑚𝑜𝑙−1 = 4.59 ⋅ 10
+                                                                                                         −6
+                                                                                                            𝑚𝑜𝑙
+                            𝑆 + 𝐴𝑀𝑜 )⋅𝑁𝐴
+ 1.5 pt for the formula, 1 pt for the calculation
+
+ The number of total sulfur n(S)total atoms can be calculated as:
+ 𝑛(𝑆)𝑡𝑜𝑡𝑎𝑙 = 2𝑛(𝑀 𝑜) = 2 ⋅ 𝑚 𝑐𝑎𝑡 ⋅𝑤𝑀𝑜
+                           𝑀𝑊 (𝑀𝑜) = 2 ⋅
+                                          1.235 𝑔 ⋅ 0.0428
+                                              95.95 𝑔      = 1.10 ⋅ 10−3 𝑚𝑜𝑙
+                                                                  𝑚𝑜𝑙
+
+
+ The number of sulfur atoms in the bulk 𝑛(𝑆)𝑡𝑜𝑡𝑎𝑙
+                                            𝑏𝑢𝑙𝑘 can be calculated as the difference between the total
+ number of atoms n(S)total and the number of sulfur atoms on the surface 𝑛(S)surface(𝑅=35 nm) :
+ 𝑛(𝑆)𝑡𝑜𝑡𝑎𝑙
+     𝑏𝑢𝑙𝑘 = 𝑛(𝑆)𝑡𝑜𝑡𝑎𝑙 − 𝑛(S)surface(𝑅=35 nm)
+
+
+ The number of sulfur atoms from the bulk that participated in the exchanged 𝑛(𝑆)𝑒𝑥     𝑏𝑢𝑙𝑘 can be calcu-
+ lated as the difference between the total number of exchanged atoms 𝑛(𝑆)𝑒𝑥     𝑡𝑜𝑡𝑎𝑙 and  the number of
+ sulfur atoms of the surface 𝑛(S)surface(𝑅=35 nm) (all surface atoms got exchanged):
+ 𝑛(𝑆)𝑒𝑥           𝑒𝑥
+      𝑏𝑢𝑙𝑘 = 𝑛(𝑆)𝑡𝑜𝑡𝑎𝑙 − 𝑛(S)surface(𝑅=35 nm)
+
+
+  The fraction F of the exchanged bulk atoms (𝑛(𝑆)𝑒𝑥                    𝑏𝑢𝑙𝑘 ) and the total bulk atoms of sulfur (𝑛(𝑆)𝑏𝑢𝑙𝑘 )
+                                                                                                                       𝑡𝑜𝑡𝑎𝑙
+
+ can be calculated      as:
+      𝑛(S)ex     𝑛(S)ex −𝑛(S)                              −5
+                                                              −4.5⋅10−6
+          bulk
+ 𝐹 = 𝑛(S)total = 𝑛(S)total −𝑛(S)surface(𝑅=35 nm) = 1.03⋅10
+                                                   1.10⋅10−3 −4.5⋅10−6 = 5.26 ⋅ 10
+                                                                                    −3
+           bulk        total         surface(𝑅=35 nm)
+
+ 0.5 pt for each formula for 𝑛(𝑆)𝑡𝑜𝑡𝑎𝑙
+                                 𝑏𝑢𝑙𝑘 , 𝑛(𝑆)𝑏𝑢𝑙𝑘 and F, 1 pt for the calculations
+                                            𝑒𝑥
+
+
+ F<<1 indicates that the given approximation is valid:
+              𝐷⋅𝑡
+ 𝐹 = 1 − 𝑒− 𝑅2 ≈ 1 − (1 − 𝐷⋅𝑡       𝐷⋅𝑡
+                             𝑅2 ) = 𝑅2
+ 1 pt for the formula
+                                  m)
+                                     = 1.07 ⋅ 10−20 ms
+                2              −3          −8    2                    2
+   𝐷 = 𝐹 ⋅𝑅
+          𝑡   = 5.26⋅10 ⋅(3.50⋅10
+                         600 s
+ 0.5 pt for the formula, 1 pt for the calculations
+
+ Calculations using 1.53 ⋅ 10–5 𝑚𝑜𝑙 for 𝑛(𝑆)𝑒𝑥
+                                            𝑡𝑜𝑡𝑎𝑙 :
+       𝑛(S)ex       𝑛(S)ex −𝑛(S)                             −5           −6
+         bulk
+ 𝐹 = 𝑛(S)total = 𝑛(S)total −𝑛(S)surface(𝑅=35 nm) = 1.53⋅10   −4.5⋅10
+                                                   1.10⋅10−3 −4.5⋅10−6 = 9.85 ⋅ 10
+                                                                                   −3
+           bulk        total         surface(𝑅=35 nm)
+                                           m)
+                                                 = 2.01 ⋅ 10−20 ms
+           2            −3               −8    2                  2
+ 𝐷 = 𝐹 ⋅𝑅
+        𝑡 = 9.85⋅10            ⋅(3.50⋅10
+                                600 s

@@ -1,0 +1,45 @@
+Problem P5: Protecting the vineyard
+    In order to protect grapes against the mildew, French wine-growers in the area of Bordeaux (south-
+west of France) developed the so-called “Bordeaux mixture”, which they spread around the vines. The
+Bordeaux mixture is composed of copper (II) sulfate CuSO4 and slacked lime Ca(OH)2. The goal of this
+problem is to determine the copper content of the Bordeaux mixture provided.
+
+
+
+
+                          Vineyard treated with the “Bordeaux mixture”
+      Picture from Pg1945, under CC BY-SA 3.0 license (Wikipedia page “Bordeaux mixture”)
+
+Chemicals
+ Bordeaux mixture                                    H302-H315-H319-H410;
+                                                     P264-P273-P280-P337 + P313-P391-P501
+ Standardized         0.001600 M
+ potassium iodate (KIO3) solution
+ 0.0200 M sodium thiosulfate
+ (Na2S2O3) solution
+ Potassium iodide (KI)                               H372; P260-P264-P270-P314-P501
+ 1 M sulfuric acid (H2SO4)                           H290-H315-H319; P302 + P352-P305 +
+                                                     P351 + P338
+ 1 M ammonia (NH3) solution            Corrosive     H315-H318-H412; P280-P305 + P351 +
+                                                     P338 + P310
+ Standardized       0.02000 M                        H411; P273
+ copper (II) sulfate (CuSO4)
+ solution
+ Deionized water
+
+Glassware and equipment
+
+1 Laboratory stand with burette clamp
+1 Erlenmeyer flask, 250 mL
+1 Filter paper
+1 Transfer funnel
+3 Titration flasks, 250 mL
+1 Weighing balance (0.1 mg)
+1 Burette, 25 mL
+1 Volumetric flask (with stopper), 250 mL
+1 Volumetric pipette, 20 mL
+3 Graduated pipettes, 5 mL
+1 Graduated cylinder, 50 mL
+
+
+51st IChO – Preparatory problems                                                                   83

@@ -1,0 +1,37 @@
+        46th International Chemistry Olympiad             Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+
+
+1. The observed effective magnetic moment of two octahedral complexes,
+K4[Mn(CN)6].3H2O and K4[Mn(SCN)6] are 2.18 BM and 6.06 BM, respectively.
+1.1 Calculate number of unpaired electrons in each complex. Which complex is
+   low spin? Which complex is high spin?
+1.2 Rationalize your answers by applying crystal field theory.
+
+2. Calculate the µ (spin only) of complex [Ni(H2O)6]Cl2.
+
+3. In practice, the experimentally observed µeff value of [Ni(H2O)6]Cl2 is 3.25 BM.
+This is not surprising due to the fact that magnetic moment of octahedral
+complexes of Ni2+ (d8) usually does not obey the spin only formula. In these cases,
+the contribution of orbital angular momentum should be taken into account. The
+simplification of spin-orbit coupling model can be applied to calculate their
+magnetic moment:
+
+
+
+where λ is spin-orbit coupling constant of Ni2+ and has the value of -315 cm−1
+   ∆oct is the crystal-field splitting parameter
+Calculate the effective magnetic moment of [Ni(H2O)6]Cl2 taking into account
+spin–orbit coupling. ∆oct of [Ni(H2O)6]2+ is 8500 cm-1.
+
+4. Dibenzoylmethane (DBM) is a well known chelating κ-O,O-ligand which can
+form stable complexes with many transition metal ions.
+
+
+
+
+                                         DBM
+
+
+ Chemistry: The flavor of life                                                   32

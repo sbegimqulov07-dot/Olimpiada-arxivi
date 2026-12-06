@@ -1,0 +1,55 @@
+          The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Thus, the total number of isomers satisfying the condition for each type of A is 10, and the total
+number of isomers is 20.
+
+The structural formulae of B1 based on A3 and B3 based on A2 are given below as examples:
+
+                                                                                       O
+           O
+    HO
+                                                                                           OH
+                                                                                       O   B1
+           O
+
+
+     OH
+                                                                                           OH
+           O
+                                                                                      O
+
+           O                                                                               B3
+                                                                                      O
+
+
+10. The properties of B described in the condition correspond to ethers, the hydrolysis of which
+requires fairly harsh conditions or long time if the conditions are close to standard ones.
+Enzymes that hydrolyse ester bonds (esterases) are widespread in nature, whereas enzymes that
+accelerate the hydrolysis of ethers are absent, which is an evolutionary advantage for archaea in
+competition with bacteria. Furthermore, archaea often live at temperatures that are extremely
+high for life, which also explains why ethers have an evolutionary advantage over complex
+membranes that are in direct contact with the aggressive (temperature, pH) aqueous environment
+of a hydrothermal vent.
+
+11. We will continue to consider derivatives of isomers B1, B2, and B3, as the other ten will
+behave like classic phospholipids with a hydrophilic head and a lipophilic tail. The presence of
+two hydrophilic ends, which can be exposed on opposite sides of the membrane (O-
+conformation) or on the same side (U-conformation) is a distinctive feature of phospholipids
+based on dialkylglycerol tetraethers. The monolipid layer that forms the membrane of some
+archaea has lower fluidity than its bilayer counterpart, which is another factor in archaea's
+resistance to high ambient temperatures.
+
+12. Polyhydric alcohols with a molecular weight lower than glycerol are either the simplest diol,
+ethylene glycol, or isomeric propanediols. When creating a phospholipid based on these
+compounds, one hydroxyl group will participate in the formation of an ester bond with a fatty
+acid (the lipophilic tail), while the second hydroxyl will be converted to a hydrophilic head after
+esterification. However, the presence of only one fatty acid residue (the tail) per lipid molecule
+geometrically leads to the formation of micelles rather than the required liposome bilayer (the
+first reason). Glycerol derivatives (in particular, glycerol-3-phosphate) are integrated into key
+metabolic pathways (for example, glycolysis), while ethylene glycol and propanediol derivatives
+are not actually used for living purposes (the second reason). Of course, since we are not privy
+to the evolution's plans, other answers to this question are possible.
+
+
+                                               102

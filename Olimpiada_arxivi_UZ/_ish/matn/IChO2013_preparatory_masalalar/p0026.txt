@@ -1,0 +1,45 @@
+IChO-2013                                                              Preparatory Problems
+
+
+                                  ADP + Pi + H+→ ATP + H2O
+
+4.     Write the overall reaction of light stages of photosynthesis in green plants.
+
+During light stages, light energy is converted into chemical energy stored in ATP and NADH⋅H
+and wasted further in dark reactions, which are highly endoergic.
+
+5.     Calculate the Gibbs energy of the overall reaction describing light stages of
+photosynthesis given that the standard biochemical Gibbs energy for ATP formation is +30.5
+kJ/mol.
+
+Redox properties of molecules can change significantly after electronic excitation. The excited
+state can be both a stronger oxidant and a stronger reductant than the ground state.
+
+6.     Explain this effect qualitatively, considering excitation process as an electronic transition
+between HOMO and LUMO.
+
+In all known photosynthetic organisms the excited states are strong reductants.
+
+7.     Derive the equation relating the redox potential of the excited state, redox potential of the
+ground state, and the excitation energy Eex = hν. Using this equation, calculate the standard
+redox potential for the processes: P680+ + e → P680* (λex = 680 nm) and Chlorophyll+ + e →
+Chlorophyll* (λex = 680 nm), where asterisk denotes excited state.
+
+
+
+
+Problem 15. Complexation reactions in the determination of inorganic ions
+
+
+Reactions of complex formation are frequently used in titrimetric methods of determination of
+various inorganic ions. For example, fluoride forms a stable complex with aluminum(III):
+
+                                       6F– + Al3+ = AlF63–
+
+In water the complex gives a neutral solution. This process can be used for the direct titration of
+fluoride and indirect determinations of other species.
+
+
+
+
+                                                26

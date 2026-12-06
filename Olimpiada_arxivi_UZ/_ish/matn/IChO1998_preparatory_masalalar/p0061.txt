@@ -1,0 +1,62 @@
+                               30th International Chemistry Olympiad Preparatory Problems
+      A similar reason explains the energy of h vs f and j. The overlap in h is again
+      better than in f or j. Thus the amount of anti-bonding character in h is larger and
+      hence the energy of the orbital is higher.
+f).   Orbitals e and i both arise from the side-on overlap of p atomic orbitals. The p
+      orbitals in the x direction are, of course, identical to those in the z direction (x and
+      z are completely arbitrary designations on our part) and so the resulting molecular
+      orbitals are identical.
+g).    As we stretch the O2 molecule the overlap between the atomic orbitals on one
+      oxygen and those on the other atom decreases. Thus the anti-bonding character in
+      molecular orbital j decreases and hence its energy is lowered.
+      Because the end-on overlap in orbital h is greater to begin with than the side-on
+      overlap in j, the overlap will decrease faster in h as the O2 molecule is stretched.
+      Thus the anti-bonding character decreases more rapidly, and hence the energy of h
+      is lowered much f.
+
+PROBLEM 3.
+a).    We can construct MO diagrams as follows:
+                                                 σ∗
+
+                                                      π∗
+
+                                                           π
+                       2px , 2py , 2pz                         2px , 2py , 2pz
+                                                 σ
+                                                 σ∗
+
+                              2s                  σ                  2s
+
+
+
+                                                  σ∗
+
+                              1s                 σ                  1s
+
+
+                              C                                     N
+
+
+
+                                                 σ∗
+                                                      π∗
+
+                                                           π
+                       2px , 2py , 2pz                         2px , 2py , 2pz
+                                                 σ
+                                                 σ∗
+
+                              2s                  σ                  2s
+
+
+
+                                                  σ∗
+
+                              1s                 σ                  1s
+
+
+                              N                                     N
+
+
+
+Melbourne, Australia, July 1998                                                            47

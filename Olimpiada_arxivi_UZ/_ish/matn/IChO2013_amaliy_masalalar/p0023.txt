@@ -1,0 +1,41 @@
+         Name______________             Quest. 1 2 3           4         5   6        7      8     9   Total
+ Problem
+    3    Student code________           Marks    3    2 0     27.5       5   0       19.5    4     1    64
+
+
+ Sample: ___
+ Concentration ,
+ g/mL:
+ Stock    solution,
+ mL
+
+ Water, mL
+ Flow time, s:
+
+
+
+
+ Accepted       flow
+ time, s
+ Reduced
+ viscosity, mL/g
+ Intrinsic viscosity [], mL/g
+
+Summary of experimental results (only fill in the measured values)
+
+                   Sample→                     P__                 P__                       X
+
+      Concentration (c), g/mL:                0.01                 0.01                     0.01
+      Reduced viscosity (ηred), mL/g
+      c (1st dilution), g/mL:
+      ηred, mL/g
+      c (2nd dilution), g/mL:
+      ηred, mL/g
+      c (3rd dilution), g/mL:
+      ηred, mL/g
+      c (4th dilution), g/mL:
+      ηred, mL/g
+      c (5th dilution), g/mL:
+      ηred, mL/g
+8. Write down the form of equation you would use to determine K and              .
+                                                 23

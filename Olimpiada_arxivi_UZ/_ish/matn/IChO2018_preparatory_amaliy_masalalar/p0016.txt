@@ -1,0 +1,54 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P4. A chemical oscillator and its activation energies
+In 2018, we celebrate the 50th anniversary of the International Chemistry Olympiad, which was
+first organized in 1968 in Czechoslovakia. By coincidence, it is also the 50th anniversary of an
+important breakthrough that began a new era in chemical kinetics.
+In July 1968, Prague hosted an international conference called "Biological and Biochemical
+Oscillators", one of a few rare occasions that brought together Western scientists with the
+scientists from the Eastern Bloc. At this conference, a young Russian chemist Anatol
+Zhabotinsky introduced to the crowd a new, remarkable system, an oscillator based on nothing
+else but chemical reactions.
+The oscillations were originally discovered in the early 1950s by Boris Belousov, who was
+looking for an inorganic analogue of the Krebs cycle. Unfortunately, at that time, his colleagues
+did not accept that a homogeneous chemical oscillator could exist. For many years, Belousov’s
+recipe survived only as a bizarre chemical curiosity, passed on among a few Chemistry
+departments in Moscow.
+It was the 1968 conference in Prague that marked the real turning point. Zhabotinsky’s careful
+verifications and extensions of Belousov’s work finally attracted the attention they deserved, and
+research groups studying oscillatory kinetics formed all throughout the Eastern Bloc, including
+Czechoslovakia, as well as in the West. The field of nonlinear chemical kinetics was born.
+This famous oscillator became known as the Belousov-Zhabotinsky or, for short, the BZ
+reaction. In this task, your own observations of the oscillations will enable you to elucidate their
+core mechanism. Furthermore, you will explore a remarkable island of simplicity in the rather
+complex phenomenon. You will verify that the periods of the BZ oscillations still obey the
+Arrhenius law.
+
+       Chemicals and Reagents
+            1.50 M sulfuric acid solution, 150 cm 3
+            Malonic acid, 5.203 g
+            Cerium(III) sulfate tetrahydrate, 0.801 g
+            7.5 mM ferroin sulfate solution, 20 cm3
+            Sodium bromate(V), 7.545 g
+            0.05 M potassium bromide solution, 50 cm 3
+
+            Substance                   Name                         State        GHS Hazard Statements
+       H2SO4                  Sulfuric acid                 Aqueous solution     H290, H314
+       C3H4O4                 Malonic acid                  Solida               H319
+                              Cerium(III) sulfate
+       Ce2(SO4)3 . 4 H2O                                    Solida               H315, H319, H335
+                              tetrahydrateb
+       [Fe(C12H8N2)3]SO4      Ferroin sulfatec              Aqueous solution     Not hazardous
+       NaBrO3                 Sodium bromate(V)             Solida               H272, H315, H319, H335
+       KBr                    Potassium bromide             Aqueous solution     Not hazardous
+   a       It is recommended to start from solids if reproducible results are to be obtained. Stock solutions of
+           these substances age quickly and results will drift as the solutions are stored, especially in the
+           case of Ce2(SO4)3.
+   b       Other hydrates of Ce2(SO4)3 may be used. Anhydrous Ce2(SO4)3 can be very difficult to dissolve.
+   c       The stock solution may also be prepared from FeSO 4 and o-phenanthroline, but the results may
+           vary. Commercial ferroin sulfate indicator solution is preferred as starting material.
+
+PREPARATORY PROBLEMS: PRACTICAL                                              www.50icho.eu               15

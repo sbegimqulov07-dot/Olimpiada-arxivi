@@ -1,0 +1,45 @@
+                                                                                          S7-5
+Theory - SOLUTIONS
+
+
+                                                                                                English (Official)
+
+
+Enzymatic System II
+
+Enzyme E has five active sites, each of which is specific to one of the substrates SA , SB , or SC that are
+selectively transformed to products PA , PB , or PC , respectively. There is at least one active site for each
+substrate. Each active site is independent of the others.
+
+
+
+
+                                                                            𝑘𝑎1     𝑘𝑎3
+                                                                     E + SA ⇄ ESA → E + PA
+                                                                            𝑘𝑎2
+
+
+
+
+                                                                            𝑘𝑏1     𝑘𝑏3
+                                                                     E + SB ⇄ ESB → E + PB
+                                                                            𝑘𝑏2
+
+
+
+
+                                                                            𝑘𝑐1     𝑘𝑐3
+                                                                     E + SC ⇄ ESC → E + PC
+                                                                            𝑘𝑐2
+
+
+
+
+For E, it is known that:
+
+
+1. The affinity for SC is higher than for SB .
+
+
+2. The plot of 𝑣0𝑖 vs 𝑣0𝑖 /[Si ]0 , known as Eadie–Hofstee plot, for SA , SB , SC , with rate given per active site
+(𝑣0𝑖 ), is shown below, but the scale and the legend are omitted.

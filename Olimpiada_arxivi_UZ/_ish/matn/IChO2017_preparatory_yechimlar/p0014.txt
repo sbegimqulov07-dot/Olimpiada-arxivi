@@ -1,0 +1,35 @@
+Task 12. Conductometric Titration
+12.1) The conductivity value before turning point comes from the mobility of H + and Cl- from
+HCl. After NaOH was added to the titration vessel, the H+ reacted with OH- and the solution
+conductivity due to H+ decreases. After the turning point, NaOH becomes excess in solution. The
+conductivity value increases with amount of added NaOH. The ion mobility of H+ is higher than
+that of OH-, hence the slope of titration curve before and after turning point is different.
+12.2) From titration curve, the turning point is the end point, and is at 108 seconds.
+        Flow rate of NaOH = 3 drops / sec.
+        Therefore, the volume of NaOH is 108 x 3 = 324 drops =          324 x 0.029 cm3 = 9.39 cm3
+        The concentration of HCl = 9.39 x 0.100/ 25 = 0.037 mol dm-3.
+
+
+
+Task 13. Titration of Cu and Zn in Metal Alloy
+13.1) Cu(s) + 4HNO3(aq)          Cu2+ + 2NO3-(aq) + 2NO2(g) + 2H2O(l)
+        Zn + 2HCl         Zn2+ + H2(g) + 2Cl-
+
+
+13.2) Total metal by EDTA titration = mol EDTA used = 33.4 x 0.1/1000 = 3.34x10-3 mol
+        Mol Cu by redox titration
+        2Cu2+ + 4I-       CuI(s) + I2
+        I2 + 2S2O32-       2I- + S4O62-
+        mol Cu = mol thiosulfate used = 29.35x0.1/1000 = 2.935x10-3 mol
+        grams Cu = 2.935x10-3 mol x 63.5 = 0.1864 grams in 25.00 mL aliquot
+        Therefore, a 250 cm3 sample solution will contain = 0.1864 x250/25 = 1.864 gram
+        Thus %w/w Cu = 1.864/2.300 x 100 = 81.0 %
+        mol Zn = total metal – Cu = 3.34x10-3 – 2.935x10-3 = 4.05x10-4 mol
+        grams Zn = 4.05x10-4 mol x 65.4 = 2.649x10-2 grams in 25.00 aliquot
+        Therefore, 250 cm3 sample solution will contain = 2.649x10-2 x250/25 = 0.2649 gram
+        Thus %w/w Zn = 0.2649/2.300 x 100 = 11.5 %
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                  14

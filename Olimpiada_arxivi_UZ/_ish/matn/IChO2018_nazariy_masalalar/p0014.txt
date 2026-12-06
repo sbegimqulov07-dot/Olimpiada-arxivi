@@ -1,0 +1,34 @@
+                                                                          XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+       t=            years
+
+
+
+In fact, the reverse reaction cannot be neglected. The correct kinetic scheme is expressed as
+
+
+
+Let us define the deviation of concentration from its equilibrium value [L]eq
+
+                                             x = [L] – [L]eq
+It is possible to derive that x evolves with time according to the following equation:
+                                           x = x(0) × e – (k1 + k2 )t ,
+where x(0) is the deviation from equilibrium at t = 0 h.
+2.7   Let us boil 1.00 mol dm−3 L-isoleucine solution for 1 943 hours at 374 K. The rate constant for
+      the forward reaction is k1(374 K) = 9.02 × 10−5 h−1, Kep for L-isoleucine epimerization has the
+      value of 1.38 (at 374 K). In the following calculation, shorten the concentration of L-isoleucine
+      to [L] and of D-allo-isoleucine to [D]. Evaluate (with three significant figures) a) [L]eq, b)
+      diastereomeric excess (de) after boiling.
+
+
+
+       a) Calculation:
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                              13

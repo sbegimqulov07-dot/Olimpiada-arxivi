@@ -1,0 +1,55 @@
+53rd International Mendeleev Olympiad, 2019                                                        Saint Petersburg
+2nd theoretical tour                                                                                      Solutions
+                            №     pH      cHCOONa, M     cHCOOH, М       I, M      γ A−
+                            1    3.15       0.002          0.008        0.0027     0.93
+                            2    3.93       0.006          0.004        0.0061     0.90
+                            3    4.35       0.008          0.002        0.0080     0.89
+
+      The concentrations of sodium formate and formic acid can be estimated from the approximate
+                                                                                  c( HCOONa )
+equation for pH calculation of a buffer solution: pH = pK a + lg                              or from the
+                                                                                  c( HCOOH )
+
+                      [ H + ][ HCOO − ]          c ( HCOONa )
+expression     Ka =                     ≈ [H + ]              . According to the problem situation,
+                         [ HCOOH ]               c ( HCOOH )
+с( HCOONa) + c( HCOOH ) = 0.010M , therefore this part of a question comes down to solving of a
+system of two equations, resulting, for example, in the following expressions
+                                                    0.01 ⋅ K a
+                                 с( HCOONa) =
+                                                  [ H + ] + Ka
+                                 c( HCOOH ) = 0.01 − c( HCOONa )
+                                 
+In the expression for ionic strength all the ions presented in the solution are taken into account: H+,
+Na+, HCOO– (we can ignore OH– ions since their very little concentrations in acidic solutions). The
+concentrations of H+ and Na+ can be found from pH (approximation pH = − lg aH + ≈ − lg[ H + ] ) and
+
+HCOONa concentration. The concentration of HCOO– can be calculated as a total amount of initial
+sodium formate and dissociated acid, which to a first approximation equals the concentration of the
+formed H+ ions, i.e. [ HCOO − ] = c( HCOONa ) + [ H + ] . Then the ionic strength can be calculated
+using the equation:
+     I = 0.5∑ zi 2 [ X i ] = 0.5 ⋅ ((+1) 2 ⋅10− pH + (+1)2 ⋅ c( HCOONa ) + (−1) 2 ⋅ (c( HCOONa ) + 10− pH )) =
+                                     = 10− pH + c( HCOONa ).
+      The found values of I now can be plugged into the Debye–Hückel equation for the calculation
+of activity coefficients:
+                                                                           A I
+                                                                  −
+                                             A I
+                                 − lg γ =              ⇒ γ A− = 10 1+ a0 B I .
+                                          1 + a0 B I
+(0.4 point for each filled cell of a table, total 4.8 points)
+
+                                                                    t −t  t − 100.0
+4.    The retention factors are calculated using the expression k = r m = r         :
+                                                                      tm    100.0
+                                    №                   tr, с               k
+                                    1                  233.3              1.333
+                                    2                  229.7              1.297
+                                    3                  223.3              1.233
+
+(0.4 point for each calculated value of k, total 1.2 points).
+
+
+
+
+                                                       - 28 -

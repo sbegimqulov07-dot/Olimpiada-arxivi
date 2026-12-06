@@ -1,0 +1,63 @@
+                                   ¾¾
+                                    k1
+                             S + T ¬¾¾ ® XL                                (1)
+                                      k- 1
+
+                                   ¾¾
+                                    k1
+                             S + T ¬¾¾ ® XD                                (2)
+                                      k- 1
+
+                                         ¾¾
+                                          k2
+                             S + T + X L ¬¾¾ ® 2X L                        (3)
+                                              k -2
+
+                                         ¾¾
+                             S + T + X D ¬¾¾
+                                           2
+                                             ® 2X D
+                                               k
+                                                                           (4)
+                                               k -2
+
+                             X L + X D ¾¾
+                                        k3
+                                           ®P                              (5)
+
+
+Enantiomers react with each other giving the product P. The reactions take place in an
+open system, where constant concentrations of reagents S and T are maintained.
+
+
+The system of rate equations can be solved numerically using any of the mathematical
+packages, for example Mathematica, MathCad, etc. Alternatively, you may use the pro-
+gram KINET posted on the official website www.icho39.chem.msu.ru. Let us assume the
+following values of rate constants (in arbitrary units): k1 = 0.5, k–1 = 0.1, k2 = 0.5, k–2 = 0.2,
+k3 = 0.5.
+
+
+Procedure
+
+
+For numerical solution of the systems of differential equations mathematical packages use
+different commands. In Mathematica it is done by the function NDSolve. The arguments
+are the list of equations, initial conditions and a time interval. For example, the system of
+equations
+                                      a¢(t ) = -a (t ) p(t )
+                                      p¢(t ) = a (t ) p (t ) - 2 × p(t )
+with the initial conditions a(0) = 2, p(0) = 0.5 in a time interval from t = 0 to t = 10 is solved
+numerically by the command:
+
+
+sol=NDSolve [{a ' [t] ==-a [t] *p [t], p ' [t] == a [t] *p [t]-2*p [t], a [0] == 2, p [0] == 0.5},
+        {a, p}, {t, 0,10}]
+
+
+The obtained solution is presented on the graph by the command Plot:
+Plot [Evaluate [{a [t], p [t]}/.sol, {t, 0,10}], PlotRange-> All]
+
+
+
+
+                                                      69

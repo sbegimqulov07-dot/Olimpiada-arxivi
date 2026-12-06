@@ -1,0 +1,53 @@
+                           Name: ______________________
+        5     1
+                           Student code:                           ___________                          5   1
+
+
+
+5.1 Actual ∆G’ of reaction (1):                                                                         (2 points)
+
+                  o
+                                c(ADP3-)/(1 molL-1).c(HPO42-)/(1 molL-1)
+     ∆G’     = ∆G ’ + RT ln                                                                                 (0.5)
+                                         c(ATP4-)/(1 molL-1)
+
+             = -30500 J mol-1 + 8.314 J mol-1 K-1 · 298.15 K · ln (0.00025 · 0.00165 / 0.00225)                 (1)
+             = -30.5 kJ mol-1 – 21.3 kJ mol-1
+             = -51.8 kJ mol-1                                                                               (0.5)
+
+
+
+
+     ∆G’= -51.8 kJ mol-1
+
+5.2 Equilibrium constant K' of reaction (2), ratio c(glucose 6-phosphate) / c(glucose): (3 points)
+
+                           ∆Go'     = -RT·lnK’                                                              (0.5)
+
+                           K’       = e-∆G°’/RT                                                             (0.5)
+                                    = e-13800 J/mol / (8.314 J/(mol K) · 298.15 K)
+                                    = 0.0038                                                                (0.5)
+                                                                                            -1
+                                                c(glucose 6-phosphate)/(1 mol L )
+                           K'       =                                                                       (0.5)
+                                          c(glucose)/(1 mol L-1).c(HPO42-)/(1 mol L-1)
+
+
+                                  c(glucose 6-phosphate)
+                                                                       = K’ · c(HPO42-)·(1 mol L-1)-1       (0.5)
+                                        c(glucose)
+                                                                       = 0.0038 · 0.00165
+                                                                       = 6.3 · 10-6                         (0.5)
+
+
+
+
+K’         = 0.0038                          c(glucose 6-phosphate)
+                                                                                     = 6.3 · 10-6
+                                                        c(glucose)
+
+            (Σ 1.5)                                                                    (Σ 1.5)
+
+
+
+Final                                                                                                                 11

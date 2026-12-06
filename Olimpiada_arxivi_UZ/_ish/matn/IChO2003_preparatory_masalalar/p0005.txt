@@ -1,0 +1,60 @@
+1 By direct reaction of Pd(II)-polymer complex (1 mM in water solution) with gas H2,
+Pd(0) nanoclusters are prepared, as following:
+                        nPd(II) + nH2 → Pd(0)n + 2nH+
+A transmission electron micrograph of the isolated Pd(0)n nanoclusters shows
+spherical Pd(0) nanoclusters, protected by the polymer, with an average diameter of
+2.05 nm.
+Calculate the number (N) of Pd atoms per cluster. Are these nanoclusters full-shell
+nanoclusters? Calculate the number of shells (n) in the above Pd(0) nanoclusters.
+Density of Pd, ρ = 12.02 g/cm3.
+2 The catalytic activity of the polymer stabilized Pd(0)n nanoclusters is detected by a
+catalytic olefin hydrogenation reaction, such as the cyclohexene plus H2 reaction:
+                                                            Pd(0)n nanocluster catalysts
+                                       +          H2
+
+In a 400 cm-3 high pressure reactor, an amount of the above polymer-protected Pd(0)n
+nanoclusters containing a total of 50 µmol of Pd(0) was dissolved in 50 cm-3 of
+acetone, followed by the addition of 5 cm-3 of cyclohexene. The reactor was then
+sealed, purged several times with prepurified H2 (dry and O2 free) and the H2 pressure
+was set to the desired value, approximately 4 atm. The solution was stirred
+continuously during the reaction and the temperature was kept constant at 30oC. H2
+pressure vs. time until the end of the reaction is presented in Fig. 4.
+                                     4,6
+                                     4,4
+                                     4,2
+                                     4,0
+                                     3,8
+                 H2 pressure (atm)
+
+
+
+
+                                     3,6
+                                     3,4
+                                     3,2
+                                     3,0
+                                     2,8
+                                     2,6
+                                     2,4
+                                     2,2
+                                     2,0
+                                           0     25    50     75        100     125   150   175   200
+                                                                   time (min)
+          Figure 4. Hydrogen uptake curve. Temperature 30oC, 0.5 µmol of Pd(0), 5
+          cm-3 of cyclohexene.
+(i) Calculate the % conversion of the cyclohexene.
+(ii) Taking under consideration that only the surface Pd(0) atoms of the nanoclusters
+are catalytically active, calculate the turnover number, TON, where TON = moles H2
+consumed / moles of catalytically active Pd(0) and the turnover frequency, TOF,
+where TOF = moles H2 consumed / moles of catalytically active Pd(0)/ time (min) of
+the consumption. Density of cyclohexene, ρ = 0.81 g cm-3.
+3 The polymer-protected Pd(0)n nanocluster catalyst are also used for the catalytic
+hydrogenation of hex-1-ene by H2. The experiment was performed under the
+conditions cited above, exept that the solvent was chloroform. It was found that Pd(0)n
+nanoclusters are an efficient catalyst for the hydrogenation of hex-1-ene.
+                                                             Pd(0)n nanocluster catalysts
+  CH3(CH2)2CH2CH                               CH2 + H2                                           CH3(CH2)4CH3
+        hex-1-ene                                                                                    hexane
+
+
+                                                                   11

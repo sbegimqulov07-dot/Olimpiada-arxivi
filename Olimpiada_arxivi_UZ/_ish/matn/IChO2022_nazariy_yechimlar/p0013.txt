@@ -1,0 +1,47 @@
+Theory-Marking Scheme
+
+
+                                                                                         M4-3         English (Official)
+
+
+
+ 4.6 (5.0 pt)
+
+  The total energy of the LIB is 3.8 V × 3.110 A h × 3600 s/h = 4.25 × 104 J                                  (1 point)
+                                                                     4.25 × 10 J
+                                                                              4
+  Energy consumed by the mobile phone per hour is                                = 1.93 × 103 J h−1           (1 point)
+                                                                         22 h
+  The capacity of the ideal lithium-sulfur battery pack is
+                              −1                                −1
+  23 g × 16 × 96485 C mol              23 g × 2 × 96485 C mol
+                         −1
+                                   =                      −1
+                                                                     = 1.4 × 105 C                            (1 point)
+       8 × 32.06 g mol                      32.06 g mol
+  The total energy of the ideal lithium-sulfur battery pack is
+
+  4.2 V × 1.4 × 105 C = 5.9 × 105 J                                                                           (1 point)
+
+  After a full charge, the new battery pack can provide energy for the phone to play videos
+                         5.9 × 105 J
+  continuously for:                    = 306 h                                                                (1 point)
+                      1.93 × 103 J h−1
+
+ 5 points in total
+ For each calculation, consider whether the logic for solving this question is correctly established;
+ If not, no points will be given.
+ −1 point if the answer is not correct due to miscalculation.
+ −1 point if any other unit than asked unit is used in the answer.
+ No penalty will be given if the result is 301 h without rounded calculations.
+
+
+ 4.7 (2.0 pt)
+
+
+ (2n − 2) Li + Li2 Sn ⟶ nLi2 S
+
+
+
+ −1 point if the stoichiometry is incorrect.
+ No penalty will be given if n is written as 3-8 and the stoichiometry is correct.

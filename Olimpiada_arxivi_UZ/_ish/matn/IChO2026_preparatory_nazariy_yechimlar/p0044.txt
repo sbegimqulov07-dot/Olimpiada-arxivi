@@ -1,0 +1,27 @@
+   The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+
+
+   From the intercept we obtain the p𝐾𝑎 = 9.53 (9.50 in literature)
+4. ∆𝐺° = ∆𝐻 − 𝑇∆𝑆 = −𝑅𝑇 ln𝐾𝑎
+∆𝐺°∗ = ∆𝐻 ∗ − 𝑇∆𝑆 = −𝑅𝑇 ln𝐾𝑎∗
+   𝑁A ℎ𝜐1 + ∆𝐻 ∗ = 𝑁A ℎ𝜐2 + ∆𝐻
+   −𝑅𝑇 ln𝐾𝑎 − (−𝑅𝑇 ln𝐾𝑎∗ ) = ∆𝐻 − ∆𝐻 ∗
+   𝑅𝑇(−ln𝐾𝑎 + ln𝐾𝑎∗ ) = 𝑁A ℎ𝑣1 − 𝑁A ℎ𝑣2
+   ln𝑥 = 2.303log𝑥
+   2.303𝑅𝑇(p𝐾𝑎 − p𝐾𝑎∗ ) = 𝑁A ℎ(𝑣1 − 𝑣2 )
+                            𝑁 ℎ
+   p𝐾𝑎 − p𝐾𝑎∗ = ∆p𝐾𝑎 = 2.303𝑅𝑇
+                          A
+                               (𝑣1 − 𝑣2 )
+
+   And finally, converting frequencies to wavelengths:
+                                             𝑁𝐴 ℎ𝑐  1 1
+                                  ∆p𝐾𝑎 =           ( − )
+                                           2.303𝑅𝑇 𝜆1 𝜆2
+
+
+
+
+                                           44

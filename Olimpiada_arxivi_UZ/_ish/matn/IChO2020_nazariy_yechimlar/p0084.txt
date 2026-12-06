@@ -1,0 +1,41 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                              Problems & Solutions
+
+
+
+8.16. Sketch the shape of the described crystal unit cell of CuxPty alloy nanoparticles by
+showing the position of all atoms on the unit cell.
+
+
+
+
+                                                  (2 points)
+
+ –1 point if the number of atoms represented in the crystal unit is written incorrectly.
+ No point if the crystal unit cell structure is wrong
+
+8.17. Another alloy has a Cu2Pt1 composition. Assume that this alloy also has a fcc unit cell
+with an edge length of 380 pm, but the Cu and Pt atoms are randomly distributed in the atomic
+positions. Calculate the density of this alloy in g/cm3.
+
+ Actual unit cell composition: Cu2.66Pt1.33 (1 point)
+
+ 𝑉 = 𝐴3
+ 𝑎 = 380 𝑝𝑚 = 3.80 × 10−8 𝑐𝑚
+ 𝑉 = (3.80 × 10−8 )3 = 54.87 × 10−24 𝑐𝑚3 (1 point)
+
+       𝑚   [(2.66 × (𝐴𝑤 (𝐶𝑢)) + 1.33(𝐴𝑤 (𝑃𝑡)]/𝑁𝐴
+ 𝑑=      =
+       𝑉             54.87 × 10−24 𝑐𝑚3
+                 [(2.66 × (63.54) + (195.1)𝑥1.33]/6.02 × 1023
+               =                            −24
+                                                              = 12.97 𝑔/𝑐𝑚3
+                                 54.87 × 10
+ (2 points)
+ (4 points in total)
+ 1 point will be given if the density is calculated by not considering the actual alloy composition of
+ Cu2.66Pt1.33 in the given fcc unit cell.
+
+
+
+
+                                                                                                         82

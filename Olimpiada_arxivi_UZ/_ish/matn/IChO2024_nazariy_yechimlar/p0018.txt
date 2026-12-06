@@ -1,0 +1,24 @@
+                                                                                  Q2-3
+Theory
+
+
+
+                                                                                              English (Official)
+
+The dependence of the specific conductivity (𝜎) of X on temperature is described by the Arrhenius law:
+𝜎(𝘛 ) = 𝜎𝟢 𝘦𝘹 𝘱(−𝘌𝘢 /(𝘙𝘛 )), where 𝘌𝘢 is the activation energy of conductivity. Three types of conductivity
+can be distinguished in different temperature ranges:
+
+
+Ionization (I): 444–570 K, Impurity (II): 585–765 K, and Intrinsic (III): 800–905 K.
+
+
+The sketch below illustrates the conductivity-temperature relation for the three temperature ranges.
+
+
+
+
+     2.5     Based on the sketch above, order the activation energies associated with the             3 pt
+             different conductivity types, 𝘌𝘢 (𝘐), 𝘌𝘢 (𝘐𝘐), and 𝘌𝘢 (𝘐𝘐𝘐), from largest to smallest.
+             SOLUTION:
+             𝘌𝘢 (𝘐𝘐𝘐) > 𝘌𝘢 (𝘐) > 𝘌𝘢 (𝘐𝘐)

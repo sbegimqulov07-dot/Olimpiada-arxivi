@@ -1,0 +1,54 @@
+     1. Represent the one side reaction by reaction formula.
+
+     2. Calculate the yield.
+
+     3. Calculate the purity of the product.
+
+     4. Why can’t the product be titrated directly by NaOH standard solution?
+
+     5. Why is PP used as indicator instead of MO in procedure 11?
+
+
+
+P3. Enzymatic Protein Digestion
+     As the central molecule of life, protein participates in almost all biological processes. Trypsin is
+one of the major proteolytic enzymes that usually found in the digestive system of many vertebrates.
+Trypsin catalyzes the hydrolysis of proteins into short peptides and amino acids, providing raw
+materials for the human body to synthesize new protein.
+
+     In this task, trypsin (TYP) will be employed to catalyze the hydrolysis of casein (Mw = 24 kDa)
+to amino acids. The concentration of the amino acids will be determined in formaldehyde titration
+method. Then solve the maximum velocity of the reaction (Vmax) and the Michaelis constant (Km) of
+TYP under the given experimental condition using Lineweaver-Burk plot (or double reciprocal plot).
+
+     Michaelis–Menten equation
+
+              Vmax  S 
+         V=
+              Km +  S 
+
+     Taking the reciprocal gives us
+
+         1 Km +  S  Km 1        1
+          =          =          +
+         V Vmax  S  Vmax  S  Vmax
+
+     in which
+
+     V : velocity of the reaction
+
+     Km : Michaelis constant
+
+     Vmax : maximum velocity of the reaction
+
+     [S] : substrate concentration
+
+     Formaldehyde titration is a method to titration of amino acid with sodium hydroxide in the
+presentation of formaldehyde. The mechanism is shown as follow:
+
+
+
+
+     These chemical reactions ensure the release of H+ of amino acids, thereby allowing the accurate
+
+   54th IChO – Preparatory Problems                                                                76

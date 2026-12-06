@@ -1,0 +1,49 @@
+51th International Mendeleev Olympiad, 2017                                                                      Astana
+1st theoretical tour                                                                                           Solutions
+                                    a ×(1.00 - ω(SiO 2 ) - ω(Fe 2 O 3 ))        b×ω(Al 2 O 3 )
+                         0.0586 =                                          +
+                                       M(Al 2 O 3 ×2SiO 2 ×2H 2 O)              M(Al 2 O 3 )
+                                    b ×(1.00 - ω(SiO 2 ) - ω(Al 2 O 3 ))        a ×ω(Fe 2 O 3 )
+                         0.0165 =                                          +
+                                        M(Fe 2 O 3 )             M(Fe 2 O 3 )
+Solving this system of equations, one obtains а = 17.12 and b = 2.12, which means 17.12 g of clay
+(1 points) and 2.12 g of iron ore (1 point) are required.
+                                     94.56×ω(C3S)         94.56×ω(C 2S)
+The clinker should contain                            +                     = 0.3451 mol of SiO2, which is
+                                        M(C 3S)                M(C 2S)
+
+equivalent to 0.3451×M(SiO2) = 20,71 g. The periclase contains 1.55×0.085 = 0.132 g of SiO2, the
+limestone     contains     124.6×0.085 = 10.59 g          of    SiO2,     the      clay    contains       17.12×0.085 +
+              17.12×(1.00 - ω(SiO 2 ) - ω(Fe 2 O 3 ))
++ 2×M(SiO 2 )×                                        =8.375 g of SiO2, and the iron ore contains
+                  M(Al 2 O 3 × 2SiO 2 × 2H 2 O)
+
+2.12×0.085 = 0.180 g of SiO2. This means that an additional (20.71 – 0.132 – 10.59 – 8.375 – 0.180) =
+= 1.43 g of quartz sand are needed (1 point). Therefore to make 100 tons of Portland cement, one
+needs 6.45 tons of gypsum, 1.55 tons of periclase, 124.6 tons of limestone, 17.12 tons of clay,
+2.12 tons of iron ore, and 1.43 tons of quartz sand (4.5 points in total).
+3.    100 grams           of        Portland         cement             contain:          3.00 g          of      SO3,
+ 3.00                                     3.00
+         ×M(CaO) = 2.10 g CaO, and 0.5 ×          × M(H 2 O) = 0.3375 g  0.34 g H2O from the
+M(SO 3 )                                 M(SO 3 )
+
+gypsum plaster; the clinker contains 1.418 g  1.42 g of MgO, 63.82 g of CaO,
+0.0586∙M(Al2O3) = 5.98 g of Al2O3, 0.0165∙M(Fe2O3) = 2.64 g of Fe2O3 and 20.71 g of SiO2.
+Therefore, the mass fractions of all oxides in Portland cement are:
+               Oxide       SO3       H2O        CaO            SiO2      Al2O3        Fe2O3        MgO
+               ω,%         3.00      0.340      65.92          20.71     5.98          2.64        1.42
+(0.5 point for each oxide, total 3.5 points)
+4.    In order to calculate the LSF, one should use the mass fraction of the CaO that is a part of
+clinker, which is equal to 63.82%.
+                                      63.82
+               LSF =                                       = 0.956, or 95.6% (1 point)
+                         2.80×20.71+1.18×5.98 + 0.650×2.64
+      It is interesting to note that in reality, LSF usually lies between 92% and 98%.
+
+
+Problem 8 (author Gulevich D.G.)
+1.    The table shows two groups of metal ions, which reduction potential is either greater or less
+than 0 V. Addition of metal ions which electrode potential is higher than the standard hydrogen
+electrode leads to competition reaction of the metal phase formation. If the value of the electrode
+
+                                                      - 11 -

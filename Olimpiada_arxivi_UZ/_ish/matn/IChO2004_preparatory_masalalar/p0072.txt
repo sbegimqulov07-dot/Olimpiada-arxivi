@@ -1,0 +1,58 @@
+                                           1      1
+      Intercept at 1/c(S) = 0 yields         =           = 0.02·106 L min mol-1
+                                           r k 2 cT (E )
+      With cT(E) = 10-9 mol L-1 we obtain k2 = 50000 min-1
+
+                                        1       1
+      Intercept at 1/r = 0 yields           =−    = -0.09·106 L mol-1
+                                      c(S )    KM
+      KM = 1.1·10-5 mol L-1.
+                                            KM
+      Alternatively, the slope is                   = 0.22 min
+                                        k 2 cT (E )
+      KM = 1.1·10-5 mol L-1
+
+      The rate of the enzymatic reaction is given as
+      dc(P )                        c(S )
+             = k2c(ES) = k2cT(E)
+        dt                       K M + c(S )
+                           c(S )                                          0.01K M
+      c(ES) = cT(E)                                c(ES) = cT(E)
+                        K M + c(S )                                    K M + 0.01K M
+
+      c(ES) = 9.9·10-3 cT(E)                       c(ES) = 9.9·10-12 mol L-1
+
+             c(I )c(E ) c(I ) ⋅ 0.5cT (E )
+8.4   K=               =                   = c(I) = 9.5·10-4 mol L-1
+              c(EI )       0.5cT (E )
+
+
+      The total inhibitor concentration is
+      cT(I) = c(I) + c(EI) = K + 0.5·cT(E) = 1.35·10-3 mol L-1
+
+8.5   true (the inhibitor reduces the free enzyme concentration and thus the rate of ES
+            formation. A lower ES concentration results and leads to a smaller reaction rate)
+      false (the maximum rate is reached for c(S) = ∞ where the inhibitor concentration can
+            be ignored)
+      false (the inhibitor reduces the free enzyme concentration and thus promotes the
+            dissociation of the complex ES into E and S (Le Chatelier`s principle))
+      false (the activation energy depends on the rate constants that are independent of
+            concentrations)
+
+8.6   The enzyme is only a catalyst. The net reaction is                S ' P
+
+      true       (because K = ceq(P) / ceq(S))
+      false      (because K does not depend on the enzyme concentration)
+      true       (because K is the ratio of the rate constants for the forward and the reverse
+                 reaction)
+
+
+
+
+Solution problem 9: CaCN2 – An Old but still Important Fertilizer
+                                                       ∆T
+9.1    (1)       CaCO3                              
+                                                     →                CaO             +   CO2
+       (2)       CaO +            3C               →                CaC2            +   CO
+       (3)       CaC2 +           N2               →                CaCN2 +         C
+                                                                                                 69

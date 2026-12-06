@@ -1,0 +1,35 @@
+                                                                                          Candidate: AAA-1
+
+
+
+
+     Fig. 3 – Left axis: Spectral distribution of the solar photon flux . The photon flux is the number of
+       photons per unit area per unit time arriving on the semiconductor. Right axis and dashed line:
+              cumulative photon flux (i.e. fraction of the photon flux with smaller wavelength).
+
+6.     Estimate the fraction of the solar photon flux that can activate the following semiconductors:
+       TiO2, CdS, Si. State explicitly the equations and units used for the computation.
+
+Explanation / calculation:
+E(J) = hc / λ so E(eV) = hc / λe
+       λ = (hc/e)(1/E) = 1.240·10-6/E (m) λ = 1240/E (nm)
+
+TiO2 λ = 1240/3.0 = 413 nm                       (1 point)
+CdS λ = 1240/2.4 = 517 nm                        (1 point)
+Si    λ = 1240/1.1 = 1127 nm                     (1 point)
+Graphical determination of % according to the λ values.                      (1 point for each value)
+
+
+Total: 6 points
+                                                     Approximate
+                                                       fraction
+
+                                         TiO2             1%
+
+                                         CdS              15%
+
+                                          Si              65%
+
+
+
+51st IChO – Theoretical Exam                                                                              15

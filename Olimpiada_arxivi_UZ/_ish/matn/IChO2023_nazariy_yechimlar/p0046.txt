@@ -1,0 +1,38 @@
+                                                                                              S6-6
+Theory - SOLUTIONS
+
+
+                                                                                                       English (Official)
+
+
+
+    6.8     Considering Figure 1 and based on a calculation, decide if methane reacts                           3pt
+            faster or slower with S2 sites than with S1 sites.
+            From the Figure, we can compute the two rate constants at 528 K. For each
+            process, we have p(CH4 ) = p0 (CH4 ) exp(-ki t).
+            It follows that ln p(CH4 ,t 1 ) – ln p(CH4 ,t 2 ) = ki (t 2 – t 1 ), i.e., the rate constants are
+            the negative slopes in Figure 1. At short times, the fast process dominates, but
+            at long times, only the slow process contributes. For the fast process, we find
+            kfast = [-5.4-(-7)]/(400 s – 200s) = 8·10-3 s-1 . For the slow process, we have kslow =
+            = [-9.1-(-11.7)]/(2000 s – 1000 s) = 2.6·10-3 s-1 . The latter value is very close to the
+            value given in Table 1. Hence, the slower process can be assigned to S1 sites,
+            meaning that S2 sites react faster.
+
+            □ Methane reacts faster with S1.
+            □ Both reaction rates are the same.
+            ⊠ Methane reacts faster with S2.
+
+            for either fast rate between 7·10-3 s-1 and 9·10-3 s-1 or slow rate between 2·10-3
+            s-1 and 3·10-3 s-1 1pt
+            for correct answer 2pt
+
+            further clarification:
+            it is OK to simply measure the slope (giving the -ve of the rate) for the 1pt
+
+
+
+Methanol can be further converted into valuable olefins with different zeolite catalysts. In this pro-
+cess, one observes an intermediate product with molar mass 86.09 g mol−1 , elemental analysis (55.8
+wt.% C, 7.0 wt.% H) and an 1 H NMR spectrum consisting of signals at four different chemical shifts (a:
+12.2 ppm (1H, s), broad, disappears when D2 O is added; b: 6.3 ppm (1H, d); c: 5.7 ppm (1H, d); d: 2.0 ppm
+(3H, s)).

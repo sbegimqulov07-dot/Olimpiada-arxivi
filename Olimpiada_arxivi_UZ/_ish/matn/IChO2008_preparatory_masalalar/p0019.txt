@@ -1,0 +1,53 @@
+40th International Chemistry Olympiad                            Preparatory Problems
+
+     λ / nm 260    395    720    815
+     A      0.0597 0.6695 0.3000 0.1182
+
+He diluted 5.000 cm3 of his original greenish blue stock solution to 25.00 cm3 in a
+volumetric flask and measured the absorbances. He obtained readings of 1.061 at 815 nm
+and 0.1583 at 395 nm.
+
+h)   Why did he dilute the solution? What is the composition of the coin based on these
+     spectrophotometric data alone?
+Next, he measured the absorbance at 720 nm and obtained 0.7405.
+
+i)   Is this value in agreement with the previous conclusions?
+Finally, he tuned the instrument to 260 nm. He was surprised to see a reading of 6.000.
+
+j)   What was his expected reading?
+He decided to measure the absorbance at this wavelength in a smaller, 1.00-mm quartz
+cell as well. Again, he obtained a reading of 6.000.
+
+k)   Suggest a possible explanation for this finding and a method to confirm it using
+     chemicals and equipment that have already been used by our hero.
+
+
+Problem 11
+On January 30 in 2000, a dam failure in a gold mine spilled about 100 000 m3 of cyanide-
+containing waste water into the river Szamos. The pollution wave, which later reached the
+Central European rivers Tisza and Danube, killed massive amounts of fish. On February
+15, a popular Hungarian TV news show presented a simple experiment: first a NaCN
+solution was prepared, the concentration of which was similar to those measured in the
+pollution wave. Fish were killed in this solution but survived when ferrous sulfate was also
+added. The TV show suggested that ferrous sulfate should have been used to lower the
+environmental impact of the cyanide solution. However, when the same experiment was
+repeated with an actual sample from the pollution wave, fish were killed even after ferrous
+sulfate was added. Unfortunately, this second experiment was not covered in any evening
+news.
+To clarify the underlying chemistry, an expert designed a detailed series of experiments in
+which the use of a cyanide selective combination electrode was an important element. He
+first calibrated the electrode using 3 different concentrations at 3 different pH values. The
+temperature was 25 °C in all experiments. The instrumental readings were as follows:
+
+                             1.00 ppm NaCN 10.0 ppm NaCN 100 ppm NaCN
+      0.01 mol/dm3 NaOH         497.3 mV      438.2 mV     379.1 mV
+     0.001 mol/dm3 NaOH         497.7 mV      438.6 mV     379.5 mV
+           pH = 7.5 buffer      598.9 mV      539.8 mV     480.7 mV
+
+a)   Calculate the acid dissociation constant of HCN based on these measurements.
+To 100 cm3 of a test solution, which contained 49.0 mg/dm3 NaCN and was buffered to pH
+= 7.5, 40.0 mg of solid FeSO4·7H2O has been added. At this pH, the reaction between
+aqueous iron(II) and dissolved oxygen is quantitative under all conditions and gives an
+
+
+Budapest, Hungary, 12-21 July 2008                                                   19

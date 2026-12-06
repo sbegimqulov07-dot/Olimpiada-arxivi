@@ -1,0 +1,30 @@
+12. Crystal violet
+Crystal violet (or gentian violet
+or methyl violet 10B), is known
+for its antiseptic and fungicide
+effects and is commonly used
+for staining Gram positive
+bacteria. In aqueous solution
+crystal violet (CV) dissociates
+into the cation shown in the
+figure and chloride ions. The compound has a vivid violet color. In the presence of NaOH,
+crystal violet forms a colorless carbinol product.
+The reaction is represented by the following simple equation:
+        CV + + OH − = CVOH
+Due to the compound’s intense color, the kinetic study of this reaction can be carried out
+by spectrophotometry at 595 nm. The rate law can be written:
+        𝑣𝑣 = 𝑘𝑘[CV]𝑎𝑎 [OH − ]𝑏𝑏
+A set of experiments was carried out at 30.0 °C using the following mixtures:
+ Exp. no.   c(CV), mol/dm3        V(CV), cm3   c(NaOH), mol/dm3   V(NaOH), cm3
+ #1         1.82∙10−5             5            0.08               5
+ #2         1.82∙10−5             5            0.12               5
+ #3         1.82∙10−5             5            0.16               5
+ #4         1.82∙10−5             5            0.32               5
+
+Performing the measurements in a 1.000 cm pathlength cuvette, the following kinetic
+curves were recorded:
+
+
+
+
+56th IChO Preparatory Problems                                                        64

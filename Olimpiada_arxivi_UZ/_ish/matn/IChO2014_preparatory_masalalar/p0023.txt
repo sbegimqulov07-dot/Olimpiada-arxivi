@@ -1,0 +1,36 @@
+       46th International Chemistry Olympiad                   Preparatory Problems
+            Hanoi, Vietnam - 2014
+
+Experiment 2: Dissolve 1.400 gram of KCN into 20.00 mL of the analytical
+solution (assuming that the volume is unchanged upon dissolution) and then add
+25.00 mL of 0.040 M EDTA solution. Titrate the excess EDTA in the resulting
+mixture at the pH of 10.50; 20.00 mL of 0.025 M Mg2+ solution is consumed.
+3.1 Prove that: in the experiment 2, Hg2+ cannot be determined by titration with
+   EDTA in the presence of KCN in solution (or Hg2+ is masked in the complex
+   form of Hg(CN)42-).
+3.2 Write down chemical equations for the reactions in the two experiments and
+   calculate molar concentrations of Mn2+ and Hg2+ in the analytical solution.
+   Given that: log β HgY = 21.80; log β Hg (CN ) = 38.97; pK a ( HCN ) = 9.35
+                         2−                     2−
+                                                4
+
+
+
+(Other processes of Hg2+ are ignored; the pKa values of H4Y are provided in
+question 2 ).
+4. In the titration of polyprotic acids or bases, if the ratios of consecutive
+dissociation constants exceed 1.00×104, multiple titrations are possible with an
+error less than 1%. To ensure the allowed error, only acids or bases with
+equilibrium constants larger than 1.00×10-9 can be titrated. To find the end-point,
+pH range of the indicator must be close to that of the equivalence point (pHEP); the
+point at which the stoichiometric amounts of analyte and titrant has reacted. Titrate
+10.00 mL of 0.25 M Na2H2Y solution by 0.20 M NaOH solution in a typical
+experiment.
+4.1 Write down the chemical equation for the titration reaction.
+4.2 Determine the value of pHEP.
+4.3 Choose the most suitable indicator (check in the appropriate box) for the above
+   titration from the following: bromothymol blue (pH = 7.60); phenol red (pH =
+   8.20); phenolphtalein (pH = 9.00).
+
+
+46th IChO Preparatory Problems, Hanoi, Vietnam, July 2014,                        23

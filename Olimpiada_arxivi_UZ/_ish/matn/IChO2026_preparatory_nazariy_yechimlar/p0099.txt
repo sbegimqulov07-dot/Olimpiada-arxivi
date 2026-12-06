@@ -1,0 +1,61 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+5. Since two symmetrical half-molecules with 20 carbon atoms each can be found in A, each c
+fragment have at least 5 carbon atoms (three C-C bonds formed by four atoms plus a methyl
+group as a branch), and d is a hydroxy group (a complete fragment consisting of two linked
+nodes). Clearly, the length of A is not sufficient to obtain eight c fragments containing six or
+more carbon atoms. 4 possible half-chains of A with corresponding cuts are:
+
+                        HO                                               (1)
+
+
+
+                        HO                                               (2)
+
+
+
+
+                        HO                                               (3)
+
+
+
+                         HO                                              (4)
+
+
+All of these satisfy the condition. Therefore, 4 structures are possible for A (A1-A4) are:
+
+HO                                                                                             A1
+                                                                                          OH
+
+
+
+HO                                                                                             A2
+                                                                                          OH
+
+
+
+                                                                                          OH   A3
+HO
+
+
+
+HO                                                                                             A4
+                                                                                          OH
+
+6. Structures based on isoprenyl units (shown in colours) are extremely common in nature, so
+two intermediate variants remain for consideration. Note that structures A2 and A3 differ in the
+type of attachment of the two symmetrical fragments being head-to-head in the former case, and
+tail-to-tail in the latter case:
+
+HO                                                                                        OH
+                                                                                                A2
+
+
+
+HO                                                                                        OH    A3
+
+
+
+
+                                                99

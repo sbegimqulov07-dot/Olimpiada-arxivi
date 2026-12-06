@@ -1,0 +1,54 @@
+40th International Chemistry Olympiad                              Preparatory Problems
+
+
+     14 ClO2 + 5 I2 + 12 H2O → 14 Cl− + 10 IO4− + 24 H+
+
+e)   Qualitative analysis for chlorate, perchlorate, and periodate ions can be used to
+     differentiate between possible side reactions.
+
+f)   No. At 460 nm, chlorine dioxide does not absorb light; therefore a 460 nm light beam
+     cannot cause the photodecomposition. Lower wavelength light actually induces such
+     a photodecomposition.
+
+g)   The reaction also takes place in the absence of light, so there are simultaneous
+     photochemical and thermal pathways.
+
+h)   cFe(II) = 0.3823/(1.10·104 dm3 mol−1 cm−1·1.000 cm) = 3.48·10−5 mol/dm3
+
+i)   The amount of iron(II) in the 5.000 cm3 volumetric flask is 1.74·10−7 mol.
+     This amount of iron(II) was present in 1.000 cm3 of the illuminated solution whose
+     overall volume was 25.00 cm3. Therefore, the total amount of iron(II) formed is
+     4.35·10−6 mol.
+
+j)   The quantum yield of the process producing iron(II) is 1.12. Therefore, in the 30.00
+     minute illumination period
+     4.35·10−6 mol / 1.12 = 3.88·10−6 mol photon
+     photon caused photoreaction.
+     The absorbance of the solution in a 1.00 cm cell is 1.41. The photoreactor has an
+     optical path length of 5.00 cm, therefore the absorbance is expected to be 7.05. This
+     means the solution absorbs (1 − 10−7.05)·100 = 100.00 % of the light (practically all of
+     it). The light intensity from this and the illumination time is 3.88·10−6 mol / 1800 s =
+     2.16·10−9 mol/s.
+     The energy of a 460-nm photon is hν, where h is Planck’s constant and the
+     frequency of the photon can be calculated using the speed of light c as ν = c/λ:
+     I = 2.16·10−9 mol/s·NA·h·c / λ = 5.62·10−4 J/s = 0.562 mW.
+
+k)   The light intensity after the filter can be calculated as 10−A·I0
+     The absorbance of iodine in the photoreactor:
+     5.1·10−4 mol/dm3·740 dm3 mol−1 cm−1·5.00 cm = 1.887
+     therefore (1 − 10−1.887)·100 = 98.7 % of the light is absorbed by this solution at 460
+     nm.
+
+                              no filter    filter 1    filter 2    filter 3    steel
+                                                                               sheet
+     filter absorbance           0       0.125      0.316      0.582             ∞
+                                    −9         −9         −9
+     light intensity after   2.16·10   1.62·10    1.04·10    5.66·10−10          0
+     filter
+     absorbed by iodine      2.13·10−9 1.60·10−9 1.03·10−9 5.59·10−10             0
+     v0 (mol dm–3 s−1)       2.51·10−9 1.97·10−9 1.40·10−9 9.3·10−10          3.7·10−10
+
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                     93

@@ -1,0 +1,42 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY          Preparatory problems: THEORETICAL
+
+
+                               µ(spin only) = (n(n+2))1/2,
+
+where n is a number of unpaired electrons. However, some other electronic couplings affect the
+magnetic moment such that a correction term is needed. The correction term α is related to
+ground state (where α = 4 for a non-degenerate and 2 for a degenerate ground state, degeneracy
+of a ground state can be determined from the electron configurations, such as completely filled
+and half-filled set of orbitals creates a non-degenerate and a partially filled set of orbitals create
+degenerate states) and λ = 88 cm-1 for Mn2+ and -315 cm-1 for Ni2+), and splitting energy (Δ is
+5000 cm-1 for Mn2+ and 11500 cm-1 for Ni2+) and the magnetic moment is:
+
+                                                               𝑎λ
+                                 µ𝑒𝑓𝑓 = µ(𝑠𝑝𝑖𝑛 𝑜𝑛𝑙𝑦) (1 −         ).
+                                                               ∆
+
+The magnetic susceptibility can be experimentally determined and it is interrelated with the
+magnetic moment (if we ignore the diamagnetic contributions) with the following formula:
+
+                                     µ𝑒𝑓𝑓 = 2.828(𝑋𝑚 𝑇)1/2,
+
+where T is temperature in Kelvin and Xm is the molar magnetic susceptibility.
+
+
+13.8. What is the magnetic susceptibility of the products at 25 oC, if the samples C and D weigh
+25.433 and 25.471 g, respectively (each obtained from 24.724 g AB2O4)?
+
+
+13.9. Place all the metal ions (A, B, Mn2+, and Ni2+) into their appropriate locations in the lattice
+and fill up the following table. Use t2g for dxy, dxz, and dyz and eg for dx2-y2, dz2 orbitals in
+octahedral (Oh) and t2 and e orbitals in tetrahedral (Td) cases. If there is distortion, predict the
+type of distortion(s) and show the d-orbital splitting.
+
+
+     M                  Local              Electron            Degeneracy          Type of
+                        geometry           configuration                           distortion
+
+
+
+
+                                                                                                   60

@@ -1,0 +1,40 @@
+2. Give the equation to calculate the work done by the system w(air) during the
+reversible adiabatic expansion for 1 mol of air during stage 3 → 4. Assume that
+Cv,m(air) (the isochoric molar heat capacity of air) is constant, and the temperature
+changes from T3 to T4.
+
+∆U = q + w; work done by turbine w(air)=-w                             1 pt
+q = 0, thus w(air) = ∆U = Cv,m(air)[T3-T4]                             2 pts
+
+
+3. Estimate the ratio w(N2O4)/w(air), in which w(N2O4) is the work done by the gas during
+the reversible adiabatic expansion process 3 → 4 with the cycle working with 1 mol of
+N2O4, T3 and T4 are the same as in Part 2. Take the conditions at stage 3 to be T 3 = 440
+K and P3 = 12.156 bar and assume that:
+           (i) the gas is at its equilibrium composition at stage 3;
+       (ii) Cv,m for the gas is the same as for air;
+         (iii) the adiabatic expansion in the turbine takes place in a way that the
+composition of the gas mixture (N 2O4 + NO2) is unchanged until the expansion is
+completed.
+
+
+
+
+                                                                                     3 pts
+     440
+
+→K         = 255.2
+
+                 N2O4       ⇌     2 NO2            (1)
+Initial molar number                      1                     0
+At equilibrium                          1-x                  2x
+ntotal = 1 - x + 2x = 1 + x (mol);        Ptotal = 12.156 bar
+
+At equilibrium:                                ;
+
+
+
+
+                                                                                      12
+      th
+The 46 IChO – Theoretical Examination. Official English Version

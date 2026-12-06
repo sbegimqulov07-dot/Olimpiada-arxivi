@@ -1,0 +1,40 @@
+                                             SOLUTION 5
+
+i)      Expected steps of the calculation:
+
+1.      Define the length (a, b, c, d1, d2, and r) and volume (V1 and V2) parameters for both bcc and
+        fcc structures of iron (cf. Details below).
+2.      Calculate the volume (V1) of the unit cell of -iron from its density (bcc) at 293 K, the molar
+        weight (MFe) of iron, and Avogadro’s number (NA).
+3.      Calculate the length (d1) of the edge of the bcc unit cell from its volume (V1).
+4.      Calculate the atomic radius (r) of iron from the length “d1”.
+5.      Calculate the length (d2) of the edge of the fcc unit cell (at 1250 K) from the atomic radius (r)
+        of iron.
+6.      Calculate the volume (V2) of the fcc unit cell of -iron from the length (d2) of its edge.
+7.      Calculate the mass (m) of the number of iron atoms in a unit cell of -iron from the molar
+        weight (MFe) of iron and Avogadro’s number (NA).
+8.      Calculate the density (fcc) of -iron from the values of “m” and “V2”.
+
+An alternative route to fcc of -iron, involving the percent space filling ratios of both the bcc and fcc
+unit cells, can replace the aforementioned steps 5 through 8. In this route, these steps are labeled from
+5' through 8' as listed below:
+
+5'.     Calculate the percent space filling ratio of the bcc unit cell.
+6'.     Calculate the percent space filling ratio of the fcc unit cell.
+7'.     Calculate the fcc/bcc density ratio from the fcc/bcc space filling ratios.
+8'.     Calculate the density (fcc) of -iron from the value found in step 7'.
+
+
+
+
+                                   Body centered cubic structure (bcc)
+
+
+
+
+                                   Face-centered cubic structure (fcc)
+
+
+
+
+                                                  - 10 -

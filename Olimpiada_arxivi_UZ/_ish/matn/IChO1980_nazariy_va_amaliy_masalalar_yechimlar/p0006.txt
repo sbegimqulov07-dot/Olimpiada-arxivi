@@ -1,0 +1,50 @@
+                         THE TWELFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Linz 1980, Austria
+
+
+     (The plus sign leads to a solution that has no physical significance, x > 1.)
+     x = 0.104
+      xCO = 0.346;     xH2 = 0.454;        xH2O = 0.096;      xCO2 = 0.104;
+
+
+e)
+      ∆C 0p = Cp0 (CO) + Cp0 (H2O) - Cp0 (CO2 ) - Cp0 (H2 )
+
+            = - 11.28 + 1.52 × 10 T J K mol
+                                      -3        -1   -1
+
+                           1400                        1400
+      ∆H1400
+        0
+             = ∆H1000
+                 0
+                      +∫          Cp0 dT = ∆H1000
+                                             0
+                                                  +∫          (c1 + c2T ) dT
+                           1000                       1000
+
+             = ∆H1000
+                 0
+                      + c1 (1400 − 1000) + 0.5 c2 (1.96 × 106 − 1× 106 ) =
+
+             = ∆H1000
+                 0
+                      − 11.28 × 400 + (1.52 ×10 −3 × 4.8 ×105 ) =
+             = ∆H1000
+                 0
+                      − 4512 + 729.6 =
+             = 35040 − 4512 + 729.6 = 31258 J
+     On the basis of the van't Hoff reaction isobar
+                  ∂ ln K p ∆ H
+                          =
+                    ∂T      RT 2
+     lnKp increases with increasing temperature for positive (endothermic) heat of
+     reaction, i.e. the equilibrium shifts with increasing temperature in favour of the
+     reaction products, CO and H2O.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,          196
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

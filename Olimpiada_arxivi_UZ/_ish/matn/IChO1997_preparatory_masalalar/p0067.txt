@@ -1,0 +1,44 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+
+   j)                                k)
+              H                                    H                   H
+                    O                                    O                       O
+           HO       H                         HO         H            H          OH
+             H      OH                        HO         H           HO          H
+             H      OH                        HO         H       + HO            H
+                  CH2OH                        H         OH           H          OH
+                                               H         OH           H          OH
+                                                       CH2OH               CH2OH
+
+
+SOLUTION 7
+  The only D-aldotetrose which will give an inactive product when oxidized with nitric acid is:
+                               H
+                                       O                    CO2H
+                              H        OH      HNO 3 H         OH
+                                    H         OH                 H         OH
+                                          CH2OH                       CO2H
+                                          A
+
+        A gives B and C when treated with HCN followed by aqueous Ba(OH)2
+
+                        H                                    CO2H                    CO2H
+                                O                       H        OH        HO            H
+                     H          OH      1) HCN          H        OH    +     H           OH
+                     H          OH      2) Ba(OH) 2 H            OH          H           OH
+                            CH 2OH                           CH2OH                   CH2OH
+                            A                                B                       C
+
+
+        Their respective γ-aldonolactones D and E are:
+                          H                         H
+                              CH2OH                    CH2OH
+                                      O       HO             O
+                    HO                     +
+                         H         C             HO        C
+                                      O                      O
+                            HO                         H
+                                D                        E
+
+   Montréal Canada, July 1997                                                                     45

@@ -1,0 +1,53 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+                                         𝟒𝒙 + 𝒚 + 𝟐𝒛 = 𝟐𝟒𝟔
+                                    {
+                                        𝟏𝟐𝒙 + 𝒚 + 𝟏𝟔𝒛 = 𝟓𝟗𝟒
+
+Removing z, we obtain:
+                                              𝟏𝟑𝟕𝟒 − 𝟐𝟎𝒙
+                                         𝒚=
+                                                  𝟕
+Chemical considerations (remember the alkanes!) yield the inequality:
+
+                                            𝒚 ≤ 𝟐𝒙 + 𝟐
+
+Substituting one into the other, we obtain 𝒙 ≥ 𝟒𝟎.
+
+Now we express x in terms of z from the system of equations:
+
+                                               𝟑𝟒𝟖 − 𝟏𝟒𝒛
+                                          𝒙=
+                                                   𝟖
+Substituting this into the inequality we just obtained, we find that 𝒛 ≤ 𝟐. But, as we discovered
+earlier, z is an even natural number, so z = 2 is certain.
+
+Now it is easy to find the values of x (40) and y (82), as well as the molecular formula of A as
+C40H82O2.
+
+4. Note that each of the terminal d fragments must contain one hydroxyl group, since the number
+of d fragments coincides with that of oxygen atoms in A. Incidentally, the possibility that A is an
+ether is discriminated by the wording of the question and the small number of oxygen atoms in
+the molecule.
+
+Since molecule A contains 8 stereocentres, there are 4 branching points of the hydrocarbon chain
+on each side of the symmetry axis, one for each c fragment.
+
+The hydroxyl group can be secondary only if the d fragment is represented by a hydroxyl group,
+and the stereocentre of the adjacent c fragment is represented by a carbon atom directly bonded
+to the hydroxy group (the C–O bond is cut):
+
+   HO
+                                                                                           OH
+
+There are many more variants with a tertiary hydroxyl group, for example, one shown below
+(with two methyl groups bonded to the carbon atom to avoid the formation of an additional
+stereocentre):
+
+                                                                                     OH
+
+           OH
+
+
+
+                                                98

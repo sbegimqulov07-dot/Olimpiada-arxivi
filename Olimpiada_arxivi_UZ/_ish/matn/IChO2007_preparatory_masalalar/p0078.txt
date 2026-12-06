@@ -1,0 +1,42 @@
+4. Which pH region should be chosen for this azocoupling:
+o strongly basic, o weakly basic, o weakly acidic, o strongly acidic?
+
+
+
+
+Problem 34. DETERMINATION OF MOLECULAR WEIGHT OF A PROTEIN USING GEL
+FILTRATION
+
+
+Gel filtration is a simple and reliable chromatographic method for separating molecules ac-
+cording to their size. Within a fractionation range chosen, molecules are eluted in a de-
+creasing order of their size. Versatility of the method makes it applicable for purification
+and characterization of biological substances of all classes, including macromolecules not
+readily fractionated by other techniques.
+
+
+Some gel forming organic polymers with a 3D network structure (usually referred to as gel
+filtration media, GFM) possess properties of molecular sieves and can separate molecules
+according to their size and shape. A chromatography column should be filled with swollen
+gel and equilibrated with corresponding buffer solution. The separation mechanism is non-
+adsorptive and independent of the eluent system used, thus being fairly gentle. Liquid in-
+side porous gel beads of GFM is the stationary phase, whereas eluent solution outside the
+beads is the mobile one.
+
+
+In a column, all sample molecules can be present in the liquid between the beads. The to-
+tal volume of such “outside” liquid is referred to as the void volume in gel filtration and is
+equal to about 30% of the column volume. Sample molecules are partitioned between the
+eluent (the mobile phase) and the accessible part of bead pores (the stationary phase).
+This partitioning acts to establish a dynamic equilibrium of sample molecules between the
+mobile and stationary phases and is driven exclusively by diffusion. The mobile phase
+transports the sample molecules down the column. The molecules present in the pores are
+"stationary" and not subjected to transportation. Migration rate of a sample zone depends
+on the fraction of sample molecules present in the mobile phase. Separation of individual
+macromolecules can only be achieved in the case of their partial access to the pores of the
+GFM. Applicable sample volume is restricted to 0.5-5% of that of the column, since no
+concentration effect is active in gel filtration. Flow rate is kept low to avoid peak broaden-
+
+
+
+                                             78

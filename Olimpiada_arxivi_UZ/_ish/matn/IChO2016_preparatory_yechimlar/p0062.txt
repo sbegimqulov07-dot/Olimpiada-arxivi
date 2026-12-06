@@ -1,0 +1,51 @@
+d)   2 Cu2+ + 4 I− → 2 CuI + I2
+     I2 + I− U I3−
+
+     The redox reaction between Cu2+ and I− is not instantaneous. Under the described
+     conditions, 5 minutes is sufficient to ensure that the reaction is complete. Waiting
+     hours would be a mistake, because oxygen in the air also slowly oxidizes I−.
+
+e)   n(S2O32−) = c·V = 0.02302 mol/dm3·0.01611 dm3 = 3.7085·10−4 mol
+     n(Cu2+) (in 1.000 cm3 stock solution) = 2·n(I2) = n(S2O32−) = 3.709·10−4 mol
+     m(Cu) = 3.709·10−2 mol·63.55 g/mol = 2.357 g
+     The copper content of the 2-Ft coin is 2.357 g / 3.1422 g = 75.01 % by mass
+
+f)   The color of the ammine complexes of both Cu2+ and Ni2+ are violet. (In reality, the
+     color of the Cu2+ ammine complex is much more intense.)
+     Ammonia is needed to adjust the pH to a suitable value to ensure practically
+     complete complex formation with EDTA.
+
+                       3.6811 g     10.21 cm3
+g)   n(EDTA) =                   −1           3
+                                                = 1.010·10−4 mol
+                     372.25 g mol 1000.00 cm
+     n(Cu) + n(Ni) = 1.010·10−4 mol ·100.0 cm3 / 0.2000 cm3 = 0.05048 mol
+     From the mass of the coin:
+     M(Cu)·n(Cu) + M(Ni)·n(Ni) = 3.1422 g
+     Solving the simultaneous equations for n(Cu) and n(Ni):
+     n(Ni) = 0.0136 mol ⇒ m(Ni) = 0.796 g
+     n(Cu) = 0.0369 mol ⇒ m(Cu) = 2.35 g
+     This result agrees with the composition calculated earlier based on the iodometric
+     titration.
+
+h)   The undiluted stock solution would give absorbance values higher than 2.0, which
+     cannot be measured reliably.
+     The molar absorption coefficients for Cu2+:
+     ε(260 nm) = 0.6847 / (0.1024 mol·dm–3·1.000 cm) = 6.687 dm3mol−1cm−1
+     ε(395 nm) = 0.0110 / (0.1024 mol·dm–3·1.000 cm) = 0.107 dm3mol−1cm−1
+     ε(720 nm) = 0.9294 / (0.1024 mol·dm–3·1.000 cm) = 9.076 dm3mol−1cm−1
+     ε(815 nm) = 1.428 / (0.1024 mol·dm–3·1.000 cm) = 13.95 dm3mol−1cm−1
+      The molar absorption coefficients for Ni2+:
+     ε(260 nm) = 0.0597 / (0.1192 mol·dm–3·1.000 cm) = 0.501 dm3mol−1cm−1
+     ε(395 nm) = 0.6695 / (0.1192 mol·dm–3·1.000 cm) = 5.617 dm3mol−1cm−1
+     ε(720 nm) = 0.3000 / (0.1192 mol·dm–3·1.000 cm) = 2.517 dm3mol−1cm−1
+     ε(815 nm) = 0.1182 / (0.1192 mol·dm–3·1.000 cm) = 0.9916 dm3mol−1cm−1
+
+     The concentrations of the diluted stock solution can be obtained by solving the
+     following simultaneous equations:
+     A (815 nm) = (ε(815 nm,Cu)·c(Cu) + ε(815 nm,Ni)·c(Ni))·1.000 cm
+     A (395 nm) = (ε(395 nm,Cu)·c(Cu) + ε(395 nm,Ni)·c(Ni))·1.000 cm
+
+     c(Cu) = 0.07418 mol/dm3        c(Ni) = 0.02677 mol/dm3 for the diluted solution
+
+62

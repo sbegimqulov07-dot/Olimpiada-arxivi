@@ -1,0 +1,55 @@
+Problem 6: Diels-Alder Reactions                                                (20 points)
+
+The Diels-Alder reaction, a concerted [4+2]-cycloaddition between a diene and an olefin to
+yield a cyclohexene, was discovered in 1928 here in Kiel. Prof. Otto Diels and his coworker
+Kurt Alder mixed p-benzoquinone with an excess of cyclopentadiene and obtained the
+following result:
+          O                                                                O
+
+                                 20 °C
+                                 20°C
+                 +                           [A]
+
+                                           C11H10O2
+          O                                                                O
+                                                                                B
+6.1     Draw the structure of A (without stereochemical information).
+
+
+
+
+The Diels-Alder reaction is a concerted, one-step reaction that proceeds with high
+stereospecificity. For example, only a single stereoisomer C is formed in the following
+reaction
+
+                                                           H                        CN
+                  CN                                            CN                    H
+           +                                      =
+                                           CN                   CN                    H
+                  CN
+                                          CN                H                        CN
+                                     C
+                                                                           Not formed
+
+If you use the E-isomer of the alkene instead, you will obtain two other stereoisomers D1 and
+D2.
+6.2     Give the structures of D1 and D2.
+
+
+
+
+Accordingly, in the original reaction (formation of B from cyclopentadiene and benzoquinone)
+Diels and Alder found only one of the following six conceivable stereoisomers of B (see next
+page).
+
+
+
+
+        Hints:
+        - keep the stereospecific formation of C in mind
+        and                                                                CN
+        - the sterically less hindered isomer forms.                      CN
+                                                                     C
+
+
+final                                                                                     13

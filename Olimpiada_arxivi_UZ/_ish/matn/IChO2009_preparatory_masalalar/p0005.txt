@@ -1,0 +1,47 @@
+                                                             Preparatory Problems
+
+      calculate the weighted average mass of a molecule in the air.
+
+   b) Human lungs have a surface area of approximately 75 m2. An average human
+      breath takes around 5 seconds. Estimate the number of collisions with the
+      surface of the lungs during a single breath on a typical British summer day.
+      You should assume that the pressure in the lungs remains constant at
+      atmospheric pressure; this is a reasonable approximation, as the pressure in
+      the lungs changes by less than 1% during each respiratory cycle.
+
+The human lungs can operate against a pressure differential of up to one twentieth of
+atmospheric pressure. If a diver uses a snorkel for breathing, we can use this fact to
+determine how far below water the surface of the water she can swim.
+
+The pressure experienced by the diver a distance d below the surface of the water is
+determined by the force per unit area exerted by the mass of water above her. The
+force exerted by gravity on a mass m is F = mg, where g = 9.8 m s–2 is the
+acceleration due to gravity.
+
+   c) Write down an expression for the mass of a volume of water with cross
+      sectional area A and depth d.
+
+   d) Derive an expression for the force exerted on the diver by the volume of water
+      in (c), and hence an expression for the difference in pressure she experiences
+      at depth d relative to the pressure at the water’s surface.
+
+   e) Calculate the maximum depth the diver can swim below the water surface,
+      while still breathing successfully through a snorkel.
+
+
+
+
+Problem 3          Ideal and not-so-ideal gases
+The force a gas exerts on the walls of its container arises from collisions between the
+particles in the gas and the surface. In a single collision, the magnitude of the
+impulsive of the force exerted on the surface is equal to the change in the momentum
+normal to the surface, mΔv. The force on the surface is then the impulse, multiplied
+by the rate at which the particles collide with the surface.
+
+Since the motion of particles within a gas is random, the number of collisions
+occurring per unit time is a constant for a gas at constant temperature.
+
+
+
+
+                                          4

@@ -1,0 +1,45 @@
+                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+3.8   Write down the net reaction for the decomposition of hydrazine under basic conditions to (i)
+      ammonia and nitrogen and (ii) nitrogen and hydrogen and calculate the corresponding
+      equilibrium constants at T = 298.15 K.
+
+       Equations for hydrazine decomposition:
+
+
+
+
+       Calculations:
+       Hydrazine decomposition to NH3 and N2 in a basic environment:
+
+
+
+
+       K=
+
+       Hydrazine decomposition to H2 and N2 in a basic environment:
+
+
+
+
+       K=
+
+
+Rechargeable lithium-based batteries are an alternative to fuel cells. Lithium-ion batteries
+commonly use graphite for one of the electrodes, in which lithium clusters intercalate in between
+the graphite sheets. The other electrode is made of lithium cobalt oxide, which can reversibly
+absorb lithium ions moving from one electrode to the other during the charge and discharge
+processes. The half-reactions relevant for the system can be formally written as:
+
+                    (C)n + Li+ + e– → Li(C)n                         E° = – 3.05 V,
+                     CoO2 + Li+ + e– → LiCoO2                        E° = +0.19 V.
+3.9   Using the formalism given above, write down the overall chemical reaction occurring in the
+      battery during the discharge process. Give the oxidation states of the cobalt atom.
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                          21

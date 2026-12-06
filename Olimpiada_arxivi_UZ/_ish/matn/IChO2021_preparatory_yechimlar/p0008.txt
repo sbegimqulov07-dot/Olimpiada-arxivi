@@ -1,0 +1,54 @@
+Problem 3. Molecules meet water and metals
+
+1-1. The density of seawater is 1.02 [g cm-3] = 1.02 × 10-3 [kg cm-3] × 106 [cm3 m-3] = 1.02 ×103 [kg
+     m-3]. The mass of a seawater column with a height of 20 m and a horizontal area of 1 m2 is 1 ×
+     20 [m] × 1.02 × 103 [kg m-3] = 2.04 × 104 [kg m-2]. Thus, the pressure exerted by this seawater
+     column on the 1 m2 bottom surface is 2.04 × 104 × 9.81 N m-2 [= Pa] = 2.00 bar. Adding the
+     atmospheric pressure of 1.01 bar to this pressure, we obtain a total pressure of 3.01 bar.
+
+1-2. According to Henry's law, the mole fraction of nitrogen dissolved at 3.00 bar is 3.00/(8.57 × 104)
+     = 3.50 × 10-5. The amount of water molecules in 5 L of water is 5 [kg]/18 [g mol-1] = 0.278 × 103
+     mol. Thus, the amount of dissolved nitrogen is 0.278 × 103 × 3.50 × 10-5 = 9.73 × 10-3 mol.
+
+1-3. The amount of nitrogen dissolved in water at 𝑃 = 0.800 bar is 0.8/(8.57 × 10& ) × 0.278 × 10* =
+     2.60 × 10'* mol. Thus, the volume of nitrogen gas is 𝑉 = (9.73 × 10-3 − 2.60 × 10-3) × 8.31 ×
+     298.15 /(0.8 × 105) = 2.21 × 10-4 m3 = 0.221 [L].
+
+2-1. Let 𝑛, [mol] be the amount of CO2 molecules dissolved in the water, 𝑛- [mol] be amount of CO2
+                                                       $!!!
+     molecules in the gas phase, and 𝑛. (= 𝑉, [𝐿] × $/ ) [mol] be the amount of water molecules.
+     The mole fraction of CO2 can be estimated as 𝑥 = 𝑛, /𝑛. because 𝑛. ≫ 𝑛, .
+     We thus obtain the following equations:
+     According to Henry’s law, 𝑃 = 𝑘0 𝑥 = kH 𝑛, /𝑛. ; thus, 𝑛, = 𝑃 𝑛. /𝑘0 (1).
+     From the equation of the state of the gaseous part, 𝑃(𝑉 − 𝑉, ) = 𝑛- 𝑅𝑇:
+                                         𝑛- = 𝑃(𝑉 − 𝑉, )/𝑅𝑇 (2)
+     The equation of the state for the gas initially added to the container:
+                                       𝑛! = 𝑃! (𝑉 − 𝑉, )/𝑅𝑇 (3)
+     Conservation of the amount of CO2 at the initial and equilibrated conditions gives:
+                                         𝑛! = 𝑛- + 𝑛, (4)
+     Substituting equations (1)–(3) into equation (4) furnishes:
+                                     𝑃 = 𝑛! /(𝛼 + 𝛽), 𝑛 , = 𝛽𝑃 ,
+     where
+                           1'1                              4
+                       𝛼 = 23 ! (= 3.014 × 10'* ), 𝛽 = 5" (= 2.671 × 10'( ) .
+                                                             #
+    Thus, 𝑃 = 5.07 atm and 𝑛, = 0.135 mol.
+
+2-2. The volume of CO2 dissolved in 0.5 L of water at 0 °C under 1 atm is V = 0.135 × 0.08201 ×
+     273.15 / 1.0 = 3.03 L. Thus, 6.06 L of CO2 is dissolved in 1 L of water. Therefore, this solution is
+     6 GV carbonated water.
+
+2-3. Following the same procedure as in Q2-1, we obtain 𝑃 = 12.1 atm and 𝑛, = 0.119 mol at 50 ∘ C.
+
+3-1. Using similar equations to those for Q2-1 with respect to oxygen at its partial pressure of 0.21 bar,
+     the mole fraction of dissolved oxygen is calculated to be 4.8 × 10-6 and the mass is 8.4 mg.
+
+3-2. Let 𝑀(8) be the quantities (M) after replacing the atmosphere with pure argon j times.
+     The equation of the state for the gas phase part affords:
+                 (𝑃: + 𝑃; )(𝑉 − 𝑉, ) = (𝑛;:- + 𝑛::- )𝑅𝑇
+                                                4                   4
+     Henry's law for each gas: 𝑃: = 𝑘0:: 𝑥: = =$ , 𝑃; = 𝑘0:; 𝑥; = =% ,
+                                                 $                     %
+    where 𝑛>:- 𝑎𝑛𝑑 𝑛>:, (i = A or O) are the amount of chemical species i in the gas phase and in
+
+                                                     6

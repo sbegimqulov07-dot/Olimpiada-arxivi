@@ -1,0 +1,50 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+6. Pipette 25.00 cm3 (Vorig) of the sample stock solution into a 100 cm3 (Vdil) volumetric flask and
+   add deionised water to the mark. From this solution, pipette 5.00 cm3 (Vpip) into another
+   100 cm3 (Vx) volumetric flask. Add 10 cm3 of the ammonia solution and add water to the
+   mark.
+7. Measure the absorbance of the diluted standard solutions (Amin and Amax) and the sample
+   solution (Ax) at proper wavelength, following the instructions given by the spectrophotometer
+   manufacturer. Use deionized water as a blank solution.
+   Note: The Cu2+ cation forms a coordinate covalent complex with ammonia, [Cu(NH3)4]2+. This
+   complex species absorbs light strongly in the visible region 550–650 nm. The wavelength of
+   maximum absorption lies between 600–620 nm, nominally at 610 nm.
+
+II. Ion exchange separation and complexometric titration
+Copper and zinc ions can be trapped from the solution by the ion exchange resin as described
+above in Part I. When ammonium oxalate is passed through the resin, an oxalate copper
+complex is released. The zinc ions remain fixed to the resin under these conditions. When
+a strong acid solution is passed through the column, the zinc cations are released. Both cations
+can then be determined separately by titration using EDTA.
+1. Follow steps 1, 2, and 3 from Part I.
+2. Releasing the Cu2+ ions: wash the column with 60 cm3 of ammonium oxalate solution (eluate
+   No. 1).
+3. Releasing the Zn2+ ions: wash the column with 50 cm3 of hydrochloric acid solution (eluate
+   No. 2).
+4. Determination of copper by EDTA complexometric titration: add 6–7 drops of hydrogen
+   peroxide solution to eluate No. 1 and boil the solution for 10 minutes. After cooling, add
+   murexide indicator, neutralize with ammonia solution and titrate with standard EDTA from
+   yellow to purple. The indicator colour depends on the amount of murexide, copper ion
+   concentration and pH. The neutralization must proceed carefully to keep the solution yellow.
+   If the solution is greenish-yellow, dilute it and wait 1–2 minutes, until it turns yellow. If the
+   solution is not clear yellow (rusty or grey) before the endpoint has been reached, add a few
+   drops of ammonia solution and titrate from yellow to purple. The colour change at the
+   endpoint of the titration is sharp if the titration is performed correctly.
+5. Determination of zinc by EDTA complexometric titration: neutralize acidic eluate No. 2 with
+   ammonia solution. Titrate with standard EDTA solution using Eriochrome black T indicator
+   from wine red to blue. If the colour turns violet before the endpoint is reached, heat it to
+   40–50 °C. If the colour turns to blue, the titration is finished (i.e. the endpoint has been
+   reached), if not, continue to titrate until a blue colour is observed.
+
+    Data Analysis and Questions
+I. Determination of the metal ion concentration by alkalimetry and photometry
+P1.1 Write down the balanced chemical equations of the reactions which occur:
+     a) In the cation exchange between the sample solution and the resin in the H+ cycle
+        (indicated by the symbol {R-H}(s), where (s) denotes the solid phase of the resin),
+     b) At the endpoint of the titration (use HInd and Ind− notation).
+P1.2 Explain why the resin must be washed with deionised water before the ion exchange.
+
+PREPARATORY PROBLEMS: PRACTICAL                                      www.50icho.eu          6

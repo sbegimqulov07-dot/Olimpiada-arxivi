@@ -1,0 +1,51 @@
+                        THE FIFTEENTH INTERNATIONALCHEMISTRY OLYMPIAD
+                                     Timisoara 1983, Romania
+
+
+
+
+PROBLEM 5
+       On passing ethanol over a catalyst at 400 K, a dehydration reaction occurs resulting in
+the formation of ethylene:
+       C2H5OH(g) → C2H4(g) + H2O(g)
+       At the above temperature and p0 = 101.325 kPa, the conversion of ethyl alcohol is 90.6
+mol %.
+1. Calculate the equilibrium constant Kp of the reaction under given conditions.
+2. Calculate the values of the equilibrium constants Kx and Kc at the above temperature.
+3. Calculate the ethanol conversion at the following pressures:
+     5 p0, 10 p0, 50 p0, 100 p0, and 200 p0.
+4. Plot the graph for the variation of conversion vs. pressure.
+
+
+
+
+ SOLUTION
+
+The reaction:          C2H5OH → C2H4 + H2O
+Moles:
+initial:                   1           0        0
+at equilibrium:          1–x           x        x           total: 1 + x
+
+
+                                           Molar fraction                     Partial pressure
+                                               1- x                               1- x
+Ethanol                                                                                p
+                                               1+ x                               1+ x
+                                                x                                  x
+Ethylene                                                                               p
+                                               1+ x                               1+ x
+                                                x                                  x
+Water                                                                                  p
+                                               1+ x                               1+ x
+
+
+      p'
+p=                p' – total pressure, p0 = 101.325 kPa
+      p
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                      280
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

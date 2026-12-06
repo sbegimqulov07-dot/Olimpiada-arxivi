@@ -1,0 +1,52 @@
+                                    38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 12: Solubility equilibrium in a buffer solution
+
+Biochemical reactions take place in buffered aqueous environments. For example, the
+pH of the blood is maintained around 7.4 by the buffering action of carbonate,
+phosphate, and proteins. Many chemical reactions in the laboratory are also carried out
+in buffer solutions. In this problem, let’s consider the solubility equilibrium in a buffer
+solution.
+
+
+12-1. H2S gas occupying 440 mL at STP can be dissolved in 100 mL of water at 25oC.
+    Calculate the molar concentration of H2S in water saturated with H2S. Assume that
+    there is no volume change in water upon dissolution of H2S.
+
+
+12-2. Assume that equilibrium is established after a 0.010 M FeCl2 solution is saturated
+    with H2S by continuously bubbling H2S into the solution.
+
+
+            Ksp(FeS) = [Fe2+][S2-] = 8.0 x 10-19 at 25oC            (1)
+
+
+            For acid dissociation of H2S,
+            K1 = [H+][HS-]/[H2S] = 9.5 x 10-8                       (2)
+                   +   2-     -              -14
+            K2 = [H ][S ]/[HS ] = 1.3 x 10                          (3)
+
+
+            For self ionization of water,
+            Kw = [H+][OH-] = 1 x 10-14                              (4)
+
+
+            In the solution, the positive charge is balanced by the negative charge:
+            [H+] + 2[Fe2+] = [Cl-] + [OH-] + [HS-] + 2[S2-]         (5)
+
+
+            Cross out terms that are negligibly small in the charge balance equation, (5),
+    in order to determine [H+] and [Fe2+]. Would you increase or decrease the pH of the
+    solution to precipitate more FeS? How does the increase of 1 in pH affect the
+    concentration of Fe2+ ion?
+
+
+12-3. How would you adjust the final pH of the solution saturated with H2S to reduce
+    the concentration of Fe2+ from 0.010 M to 1.0 x 10-8 M?
+
+
+
+
+                                                   22

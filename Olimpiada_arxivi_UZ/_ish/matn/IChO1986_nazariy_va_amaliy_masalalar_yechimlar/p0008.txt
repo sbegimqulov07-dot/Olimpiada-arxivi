@@ -1,0 +1,59 @@
+                           THE EIGHTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Leiden 1986, Netherlands
+
+
+
+
+      The molecule in the part of C-atoms 7 through 12 is planar. The angle between the
+bonds C5-C6, C7-C8, C11-C12 and C13-C14 is about 39°. According to the 'particle in
+the box' theory fragment C7 through C12 should absorb at about 213 nm. In reality the
+absorption of retinal occurs at 308 nm.
+f)   Give a reason for the longer wavelength that is observed in practice using the above
+     mentioned theories.
+g) When retinal is bound to opsin to form rhodopsin, the absorption occurs around 600
+     nm. Which atoms must be forced into one plane by the protein? Show by calculation
+     that it's true.
+
+
+
+
+ SOLUTION
+
+a)    λ = cν = 2 l / n with n = 1, 2, 3, ....
+                             2
+           hc        mv2   p       h hn          2 2      2
+b)    E=         =       =     ; p= =   ⇒ ∆En = h n 2 = h 2 × ( n 2homo n 2lumo )
+            λ         2    2m      λ 2l        8ml     8 ml
+
+c)    For k electrons and k ≡ 0 mod 2, k/2 orbitals are possible, so nhomo= k/2 and
+      nlumo = k/2 + 1
+                   2                               2                             2
+      ∆En =       h [              2
+                                     1/2k 2
+                                            ] =   h × (k + 1) ⇒ λ = h c = 8 mc l
+                       (1/2 k + 1)
+                8 ml 2                          8 ml 2              ∆E h(k + 1)
+
+
+d)    If N is the number of C-atoms, N is equal to k+1 for even number of electrons k, so
+
+
+           8 mc l 2 8 mc l 2
+      λ=           =
+             Nh      h (k + 1)
+
+      for even N's, the length of the box would be a(N-1) with k = N electrons, so
+
+                8 m c (N1)2 a 2
+        λ =
+                  h (N +1)
+
+
+e)    For a conjugated system N has to be even. To obtain a visible colour, the wavelength
+      should be greater than 400 nm. Therefore:
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIAD Part I,              346
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

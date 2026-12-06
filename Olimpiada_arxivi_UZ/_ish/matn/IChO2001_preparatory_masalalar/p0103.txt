@@ -1,0 +1,52 @@
+                                 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+
+
+             Let 'a' be the length of the unit cell edge
+             Since it is an fcc lattice, face diagonal = √2a = 4r ………..(1)
+
+             Volume of the unit cell = a3
+
+                                 4 × 4 π r3
+              Packing fraction =            ...............................(2)
+                                    3× a3
+
+
+             Substituting for ‘a’ from (1) into (2), we get
+
+                                    4 × 4 × 22 × ( 2 )3 × r 3
+              Packing fraction =                              = 0.74
+                                          3 × 7 × ( 4r ) 3
+             Thus, packing fraction in a ccp arrangement = 0.74
+
+      iii.   The coordination number(12) and the packing fraction (0.74) remain
+             the same in a hcp as in a ccp arrangement.
+
+d.
+
+      i.     For an fcc, face diagonal = √2a = 4rNi
+
+             where a = lattice constant
+
+             rNi = radius of the nickel atom
+
+             rNi = √2 × a = √2 × 352.4 pm = 124.6pm
+                    4           4
+
+      ii.    Volume of unit cell = a3 = (3.524 Å)3 = 43.76Å3
+
+      iii.   Density of Nickel, ρNi =         Z×M/N
+                                                V
+             No. of Ni atoms, Z = 4 for an fcc lattice
+
+             Avogadro constant
+
+              N=     Z×M =                 4 × 58.69 g mol-1
+                     ρNi V            8.902 g cm-3 × 43.76 ×10 -24 cm3
+                         N =         6.02 × 10 23 mol-1
+
+
+
+
+ Mumbai, India, July 2001                                                               83
+                                                                                         83

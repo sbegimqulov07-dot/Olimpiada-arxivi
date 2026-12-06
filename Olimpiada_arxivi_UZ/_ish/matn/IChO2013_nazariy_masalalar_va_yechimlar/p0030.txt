@@ -1,0 +1,53 @@
+(after the endpoint):
+Ag+ + Ag(CN)2– = Ag[Ag(CN)2], or Ag+ + CN– = AgCN
+So, AgCN or Ag[Ag(CN)2] is the answer.                                               2p
+
+
+d) Derive the formula for calculating the amount of crotonic acid in the sample solution.
+Calculate the mass of crotonic acid (in mg) if 5.40 mL (VAg) of the silver salt solution
+was consumed for the titration to the endpoint.
+ Permanganate left after the reaction with crotonic acid: сMnVMn – 10nCAmmol.          1p
+ Cyanide consumed for the residual permanganate: ½(сMnVMn – 10nCA) mmol.               1p
+ Cyanide excess: cCNVCN – ½(сMnVMn – 10nCA)                                            1p
+
+ For the correct silver-cyanide stoichiometry (1:2):
+ 2cAgVAg = cCNVCN – ½(сMnVMn – 10nCA).                                                    1p
+ Thus, nCA = (2cAgVAg – cCNVCN + ½сMnVMn)/5                                               1p
+ nCA = (2×0.005×5.40 – 0.0100×8.00 + 0.5×0.0400×10.00)/5 = 0.0348 mmol, so
+ mCA = 0.0348×86.09 = 3.00 mg (МCA = 86.09 g/mol).                                        1p
+ For the wrong silver-cyanide stoichiometry (1:1):
+ cAgVAg = cCNVCN – ½(сMnVMn – 10nCA)                                                   (1p)
+ nCA = (cAgVAg – cCNVCN + ½сMnVMn)/5                                                   (1p)
+ nCA = (0.005×5.40– 0.0100×8.00 + 0.5×0.0400×10.00)/5 = 0.0290 mmol, so
+ mCA = 0.0290×86.09 = 2.49 mg                                                          (1p)
+                                                        Total for both cases           (6p)
+
+4. Another sample of crotonic acid and alkali (in an excess) were added to flask В, this
+mixture lacking barium salt. An excess of KI (instead of cyanide) was added as a
+reducing agent. The mixture was further acidified, and the iodine evolved was titrated
+with 0.1000 М (cS) thiosulfate solution. 4.90 mL (VS1) of the titrant was used to reach the
+endpoint.
+Derive the formula for calculating the amount of crotonic acid in this experiment.
+Calculate the mass of crotonic acid (in mg).
+ schematically
+ 10MnO4– + 1Crotonate  10MnO42– + products                                               0p
+ Permanganate left after the reaction with crotonic acid сMnVMn – 10nCAmmol               0p
+ Manganate formed: 10nCA mmol                                                             1p
+ Reactions occurred after iodide addition:
+ 2MnO4– + 10I– + 16H+  2Mn2+ + 5I2 +8H2O and                                             1p
+               –
+ MnO4 + 4I + 8H  Mn + 2I2+4H2O
+       2–            +       2+                                                           1p
+ Amount of the iodine evolved (mmol I2):
+ 2.5nKMnO4 left + 2nK2MnO4. = 2.5(сMnVMn – 10nCA) + 2·10nCA.                              1p
+ 2Na2S2O3 + I2 = Na2S4O6 + 2NaI
+ nNa2S2O3 = 2nI2 = 5(сMnVMn – 10nCA) + 40nCA                                              1p
+ Thus, 5(сMnVMn – 10nCA) + 40nCA = cSVS1,
+ And nCA = ½сMnVMn – 0.1cSVS1                                                             1p
+ nCA = 0.5×0.0400×10.00 – 0.1×0.1000×4.90 = 0.151 mmol,
+ mCA = nCAMCA = 13.00 mg.                                                                 1p
+                                                                                Total: 7 p
+
+
+
+                                           30

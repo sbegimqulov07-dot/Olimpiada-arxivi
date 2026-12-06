@@ -1,0 +1,55 @@
+                                               O                                             O
+         O       O                                  H                                                H                                          H
+                               H2 C2 O 4                        CH3I (2 eq.)                                    CH3PPh3 I
+             H                                                   C2H5ONa                                            BuLi
+                          J                                 K                                               L                                               Z
+
+
+
+
+Problem 3 (author E.N. Shved)
+1.        Treatment of ketones with bases produces enolate ions reaction of which with RCl
+leads to alkylation of α-carbon atom (use of excess of RCl yields polyalkylation products).
+In the presence of base only ketones undergo aldol condensation. Therefore, В and С are
+products of condensation. Accounting for problem condition, we can write structures
+(7 structural formulae, 0.5 point for each, 3.5 points in total):
+                                           O                                                                                     O
+                         1) O3                                                              1) O3
+                 C                                 O +                                A                      CH2O +                             O
+                     2) Zn/AcOH                             O                             2) Zn/AcOH                             E
+                                           F
+
+         O       OH             O              EtONa            O         1) EtONa               O                         O          OH        O
+                          +                                                                                          +                      +
+                                                                         2)            Cl
+                 B               C                                                               A                           B                  C
+                                                    1) NaH 2)
+                                                                                  Cl
+                                O                       O                                            O
+                                                   +                          +
+                                A                           D1                                   D2
+2.        Accounting for the determined structures of A, D1 and D2 as well as activation of one
+of α-carbon atoms by ethoxycarbonyl group, we can deduce that the primary product is
+enolate G, the secondary product is dianion J. In this dianion C4 atom is much more basic
+than C2 atom. Therefore, C4 atom is alkylated furnishing K. Monoanion is alkylated at C2
+atom (6 structural formulae, 0.5 point for each; 3 points in total):
+     O       O                 Na O        O                         O        O                       O             O                               O       O
+                         NaH                       n-BuLi Na                                    Cl Na                                  Cl
+                     O                         O                                  O                                      O                                       O
+                                     G                                   J                                      K
+                                                                Li
+                                     Cl                                                                                                                 L
+
+                                     O     O                                                                                          1) NaOH/H2O
+                                                                                  OO                                                  2) H3O+, -CO2
+         1) NaOH/H2O                           O        1) NaH                                           1) NaOH/H2O
+     A                                                                                      O                                    D1
+                 +
+         2) H3O , -CO2                     H                        Cl                           I       2) H3O+, -CO2                                      D2
+                                                   2)
+3.        The treatment of М with sodium ethoxide and CH3I produces 2-methylcyclohexanone.
+Therefore, М is cyclohexanone. Reaction of anion of methylcyclohexanone with ethyl
+formate is introduction of auxiliary group. Further scheme is similar to the previous one.
+The last step is the removal of auxiliary CHO group:
+
+                                                                              - 25 -

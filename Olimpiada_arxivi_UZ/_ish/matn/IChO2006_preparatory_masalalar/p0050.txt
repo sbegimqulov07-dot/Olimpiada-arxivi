@@ -1,0 +1,46 @@
+                                38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 28: Transition state in enzymatic reactions
+
+Enzymes are catalysts for living organisms. They have evolved to enable specific
+chemical reactions necessary for life to thrive more efficiently. In the active site of an
+enzyme, amino acid residues including side chains have evolved to provide space for
+the transition state (TS) of the chemical transformation to exist with conformational and
+electrostatic match. Thus, the binding affinity of this TS to the enzyme is expected to be
+very high (if one can calculate), stabilizing the energy of the transition state through an
+enzyme-TS complex. This lowers the activation energy of the reaction and creates rate
+acceleration. If one can calculate the binding constant owing to the complex formation,
+one could readily deduce how efficient the enzyme is by calculating kcat/kuncat.
+    Man-made enzymes are holy grails for some chemists, because they can give
+insight about the behavior of natural enzymes and can be used as useful synthetic and
+therapeutic tools. Catalytic antibodies can be one of these kinds of artificial enzymes.
+Antibodies have antigen-binding sites, in which the target antigen binds with high
+affinity (KD = 10-9-10-11 M) and with great specificity. These properties can be exploited
+as active sites in artificial enzymes. Antigen-binding sites may serve to specifically
+recognize substrates and perform certain chemical reactions.
+    Since these catalytic antibodies need to accommodate transition state (TS)
+structures in chemical transformations, an antigen that triggers the production of the
+catalytic antibody must be designed and synthesized just like the TS structure.
+However, chemists cannot prepare a transition state structure because it is transient.
+Instead, one can synthesize a stable compound that resembles the structure of the
+transition state. This newly designed compound is called a transition state analogue
+(TSA). Once a TSA is made, it can be injected into mice to generate antibodies. The
+half-life of the TSA should be longer than 2 weeks at physiological conditions to obtain
+an adequate immune response. After generating as many antibodies as possible, the
+most tightly binding and specific antibodies are selected as candidates for antibody
+catalysts.
+
+
+28-1. If one of the selected antibodies has KD = 10-13 M against the TSA, comparing
+    with normal antibody (KD = 10-6 M) how much stabilization energy can the TSA
+    gain from the binding to this specific antibody?
+
+
+28-2. Let us assume that the TSA can be considered as the real transition state (TS).
+    Then, how much rate enhancement will be obtained when we will use this catalytic
+
+
+
+                                            50

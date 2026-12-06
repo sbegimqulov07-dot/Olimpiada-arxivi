@@ -1,0 +1,54 @@
+7. Complete this scheme to the final product.
+
+
+With all these data at hand, we can try to crack the enigma of the real formose reaction.
+An essential clue is that the reaction of pure aqueous formaldehyde in the presence of
+lime is autocatalytic, which means that it is extremely slow at the beginning (there is an in-
+duction period), but once it starts it runs at an increasing rate until exhaustion of formalde-
+hyde. Traces of any carbohydrate dramatically accelerate the reaction and immediately
+launch it if introduced within the induction period. The process involves a catalytic cycle
+consisting of aldol condensations (AC), keto-enol tautomerizations (KET), proton transfers
+leading to enolates (E), enolate or enol isomerizations (EI).
+
+
+8. Fill in empty boxes on the simplified scheme of formose reaction below.
+
+
+9. Show the step(s) involved in the induction period.
+
+
+10. Show the catalytic cycle. What compound(s) serve(s) as catalyst(s)?
+
+
+
+                   H2O             OH–                           CH2O
+         CH2O
+
+
+
+                                                                        H2O
+
+                                                                              O
+
+                                                                AC      HO
+
+                                                                          Е   OH–
+
+
+                                         KET
+
+
+                                                                        AC    CH2O
+
+                             KET
+
+
+
+
+                                                                         E    OH–
+                                          CH2O
+                                     AC
+                                                                 EI
+
+
+                                                 39

@@ -1,0 +1,46 @@
+                                                                                Q5-2
+Theory
+
+
+                                                                                            English (Official)
+
+
+The experiment duration was t = 10.0 min and gas from the outlet was collected during the entire exper-
+iment. The measured fraction of 34 S isotope among the sulfur atoms (𝛾) in the collected gas phase was
+𝛾 = 87.3 mol.%. Assume ideal gas behavior, and that the elemental (not isotopic!) composition of MoS2
+on the surface and in the bulk are identical, and by the end of the experiment all sulfur atoms from the
+surface are exchanged with the gas phase.
+
+
+
+
+     Figure 2. Schematic representation of the experiment in the course (A) and at the final stage
+     (B). Sulfur atoms on the surface are shown in red, sulfur atoms in the bulk are shown in blue.
+     Molybdenum atoms are not shown.
+
+
+     5.4     Calculate the number of exchanged sulfur atoms 𝑛(𝑆)surface , give your answer          5pt
+             in mol.
+
+
+
+If you have been unable to calculate the number of total exchanged sulfur atoms, use the value 1.53 ⋅ 10−5 𝑚𝑜𝑙
+in all the following calculations.
+
+
+Assume that the MoS2 phase consists of uniform spherical particles, and at the end of the experiment
+all sulfur atoms located on the surface are exchanged, while the bulk atoms did not participate in the
+exchange reaction. The density 𝜌 of MoS2 is 𝜌 = 5.06 g cm−3 , the average area occupied by S and Mo
+atoms on the surface is equal to 𝐴S = 3.00 ⋅ 10−19 m2 and 𝐴Mo = 5.00 ⋅ 10−19 m2 , respectively. The area of a
+sphere with radius 𝑅 can be calculated as 𝑆 = 4𝜋𝑅2 , and its volume as 𝑉 = 34 𝜋𝑅3 . Assume that isotopic
+composition does not affect the density of MoS2 .
+
+     5.5     Calculate the particle radius R of the MoS2 particles, give your answer in nm.         8pt
+
+
+
+In reality, the isotopically-labeled atoms from the surface diffuse into the bulk and the non-labeled atoms
+from the bulk travel to the surface, undergoing a gradual exchange (Figure 3A). Therefore, for a given
+moment, the fraction of the labeled atoms inside the particle decreases from the surface of the particle
+to its center. Simultaneously, with an increase in time of exchange, the involvement of bulk atoms to the
+exchange reaction increases, as sketched in Figure 3B.

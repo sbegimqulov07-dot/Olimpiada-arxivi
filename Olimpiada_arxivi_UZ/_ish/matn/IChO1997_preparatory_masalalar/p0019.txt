@@ -1,0 +1,52 @@
+MASS SPECTRA
+255 recognition of molecular ion                                           3
+256 - fragments with a help of a table                                     3
+257 - typical isotope distribution                                         3
+INFRARED
+258 interpretation using a table of group frequencies                      3
+259 recognition of hydrogen bonds                                          3
+260 Raman spectroscopy                                                     3
+NMR
+261 interpret. of simple spectrum (like ethanol)                           3
+262 spin-spin coupling                                                     3
+263 coupling constants                                                     3
+264 identification of o- and p- substituted benzene                        3
+265 13C-NMR                                                                3
+X-RAYS
+266 Bragg law                                                              3
+267 electron density diagrams                                              3
+268 coordination number                                                    3
+269 unit cell                                                              3
+270 structures of NaCl                                                     3
+271 structures of CsCl                                                     3
+272 - close-packed (2 types)                                               3
+273 determining of the Avogadro constant from X-ray data                   3
+POLARIMETRY
+274 calculation of specific rotation angle                                 3
+
+PHYSICAL CHEMISTRY
+CHEMICAL EQUILIBRIA
+275 dynamical model of chemical equilibrium                                1
+      chemical equilibria expressed in terms of
+276 - relative concentration                                               1
+277 - relative partial pressures                                           2
+      the relationship between e.c. for ideal gases
+278 expressed in different ways (concentration, pressure, mole fraction)   2
+279 relation of equilibrium constant and standard Gibbs energy             3
+IONIC EQUILIBRIA
+280 Arrhenius theory of acids and bases                                    1
+281 Bronsted-Lowry theory, conjugated acids & bases                        1
+282 definition of pH                                                       1
+283 ionic product of water                                                 1
+284 relation between Ka and Kb for conjugated acids and bases              1
+285    hydrolysis of salts                                                 1
+286 solubility product - definition                                        1
+287 calculation of solubility (in water) from solubility product           1
+288 calculation of pH for weak acid from Ka                                1
+289 calculation of pH for 10-7 mol/dm3 HCl                                 2
+290 calculation of pH for multiprotic acids                                2
+291 definition of activity coefficient                                     2
+292 definition of ionic strength                                           3
+293 Debye-Hückel formula                                                   3
+
+                                           - xix -

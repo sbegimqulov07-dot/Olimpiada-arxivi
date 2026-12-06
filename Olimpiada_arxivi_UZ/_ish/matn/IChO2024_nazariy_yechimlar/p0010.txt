@@ -1,0 +1,52 @@
+                                                                                     Q1-6
+Theory
+
+
+
+                                                                                              English (Official)
+
+
+  1.6    Find the TOF (in h−1 ) for catalysts 𝘈 and 𝘉.                                                3 pt
+         If you cannot find results, use TOFCatalyst A = 𝟣𝟢𝟢 h−1 and TOFCatalyst B = 𝟣 h−1 in
+         subsequent calculations.
+         SOLUTION:
+         The rates found in part (1.5) are normalized by the total mass of Cu. In order to
+         normalize by only surface Cu, we need to find out how much of the Cu is on the
+         surface. Step 3 of N2 O titration: Cu2 O (surface) + H2 −−→ 2 Cu (surface) + H2 O ,
+         meaning 1 mol of H2 corresponds to 2 mol of surface Cu. Therefore, the fraction
+         of surface Cu is given by:
+
+                  (𝟤 × (H𝟤 consumption in step 3))/(H𝟤 consumption in step 1)
+         Finally, we need the ratio of molar masses to convert 𝑔MeOH /𝑔Cu to
+         molМеОН /molCu .
+         For catalyst A:
+
+                         (𝟤.𝟧 ggMeOHh )              𝟣 mol MeOH     𝟨𝟥.𝟧𝟦𝟨 g Cu          −𝟣
+                                Cu
+                                                (                )(             ) = 𝟦𝟣 h
+                            mol Cu(surface)
+                   ( 𝟤(𝟢.𝟥) 𝟧.𝟢             )       𝟥𝟤.𝟢𝟦 g MeOH     𝟣 mol Cu
+                                mol Cu
+
+         For catalyst B:
+
+                         (𝟥.𝟧 ggMeOHh )              𝟣 mol MeOH     𝟨𝟥.𝟧𝟦𝟨 g Cu          −𝟣
+                                Cu
+                                                (                )(             ) = 𝟤𝟢 h
+                            mol Cu(surface)
+                   ( 𝟤(𝟢.𝟩) 𝟦.𝟢             )       𝟥𝟤.𝟢𝟦 g MeOH     𝟣 mol Cu
+                                mol Cu
+
+         Alternative solution, the TOF can be calculated directly from the table as follows:
+
+                (catalyst performance)/(𝟤 × (H𝟤 consumption in step 3) × 𝘔𝘔𝘦𝘖𝘏 )
+
+
+
+
+  1.7    Indicate the correct statement on the answer sheet.                                          1 pt
+            a. Catalyst A has more efficient active sites.
+            b. Catalyst B has more efficient active sites.
+            c. The two catalysts have active sites with the same efficiency.
+         SOLUTION:
+         a.

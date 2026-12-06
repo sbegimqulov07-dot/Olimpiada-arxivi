@@ -1,0 +1,42 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+    line b pH at which concentrations of Ga3+ and [Ga(OH)]2+ are equal, i.e. pH = pKa of
+    [Ga(H2O)6]3+ leading to the formation of [Ga(H2O)5OH]2+:
+    (Ga3+/[Ga(OH)]2+): pH = pKw − logβ1 = 14.0 − 11.4 = 2.6;                               (6)
+    and, analogously:
+    line c ([Ga(OH)]2+ / [Ga(OH)2]+):
+    pH = pKw − logβ2 + logβ1 = 14.0 − 22.1 + 11.4 = 3.3                                    (7)
+                      +
+    line d ([Ga(OH)2] / [Ga(OH)3]):
+    pH = pKw − logβ3 + logβ2 = 14.0 − 31.7 + 22.1 = 4.4                                    (8)
+    line e ([Ga(OH)3] / [Ga(OH)4]−):
+    pH = pKw − logβ4 + logβ3 = 14.0 − 39.4 + 31.7 = 6.3                                    (9)
+(c) If both redox and protolytic equilibria are involved, the resulting line is sloping. One useful
+    example is the oxygen reduction (10) and hydrated proton reduction (11), which is shown in
+    Figure 1c. The analytical expressions of lines f (12) and g (13) have an identical slope
+    value, i.e. both lines are parallel and they define the area of water redox stability with
+    respect to the reduction affording H2(g) and oxidation to O2(g).
+    O2 + 4 H+ + 4 e− → 2 H2O, E° = 1.23 V                                                  (10)
+    2 H+ + 2 e− → H2, E° = 0 V (def.)                                                      (11)
+    line f (O2,H+/H2O):
+    E = E° − (0.059 / n) × log[a2(H2O,l) / (a(O2,g) × [H+]4)] = 1.23 − 0.059 × pH          (12)
+    line g (H+/H2):
+    E = E° − (0.059 / n) × log[a(H2,g) / [H+]2] = −0.059 × pH                              (13)
+
+
+
+
+    (a)                                (b)                             (c)
+    Figure 1. Pourbaix diagrams of (a) Tl+/Tl system, (b) Ga3+/[Ga(OH)n](3−n)+ system
+    and (c) H2/H2O/O2 system.
+
+
+Now, let us turn back to iron chemistry.
+16.3 The construction of the Pourbaix diagram for all iron species is rather tedious. Thus, a
+     rough form of the result valid for metallic iron and dissolved iron species between pH 0
+     and 14 is provided in Figure 2.
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu         34

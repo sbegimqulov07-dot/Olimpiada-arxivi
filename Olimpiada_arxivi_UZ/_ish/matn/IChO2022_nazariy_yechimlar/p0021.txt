@@ -1,0 +1,59 @@
+Theory-Marking Scheme
+
+
+                                                                                                       M5-3          English (Official)
+
+
+
+ 5.6 (6.0 pt)
+ Calculation:
+                                                                            2
+                                                                   [NO2 ]eq
+ When chemical equilibrium is reached, 𝐾𝑐 =                                          and 𝑟−eq = 𝑟+eq .
+                                                               [NO]2eq [O2 ]eq
+                                                               2
+                                                   [NO2 ]eq                          2
+ Thus, 𝑟−eq = 𝑟+eq = 𝑘+ [NO]2eq [O2 ]eq = 𝑘+                           = 𝑘− [NO2 ]eq
+                                                          𝐾𝑐
+                             2
+ Therefore, 𝑟− = 𝑘− [NO2 ]
+                                                 −∑ 𝜈
+                                               B B
+                                     𝑅𝑇                                                                    −1
+ Using the equation of 𝐾𝑐 = 𝐾𝑝−⊖− ( −⊖− )          and 𝐾𝑝−⊖− (600 K) value of 299.2, 𝐾𝑐 = 1.49 × 104 L mol
+                                     𝑝
+ is obtained.
+                                                                                   −1
+ According to 𝑘− = 𝑘+ /𝐾𝑐 , the value of 𝑘− is calculated to be 44.4 L mol−1 min If the 𝐾𝑝−⊖− (600 K) value
+ is used as 350.0, the result should be 38.0.
+
+
+ 8 points in total
+ 1 point for the consideration of 𝑟−eq = 𝑟+eq
+ 2 points for the correct expression of 𝑟−
+ 1 point for the correct relationship among 𝑘+ , 𝐾 and 𝑘−
+ 4 points for the correct value of 𝑘−
+ If 𝐾𝑝−⊖− instead of 𝐾𝑐 is used, 2 points will be deducted
+ If 𝑘− is incorrect due to miscalculation, 1 point will be deducted
+
+
+ 5.7 (4.0 pt)
+ Calculation:
+ According to the stoichiometry of the reaction and setting 𝑝NO2 = 0.8𝑝0 , 𝑝NO = 0.2𝑝0 and 𝑝O2 = 0.1𝑝0
+ are obtained.
+                                                      2
+                                                                                             2
+                                      (𝑝NO2 /𝑝−⊖− )                             (0.8𝑝0 /𝑝−⊖− )             160𝑝−⊖−
+                     𝐾𝑝−⊖− =                2
+                                                                   =                  2
+                                                                                                       =
+                                 (𝑝NO /𝑝−⊖− ) (𝑝O2 /𝑝−⊖− )             (0.2𝑝0 /𝑝−⊖− ) (0.1𝑝0 /𝑝−⊖− )         𝑝0
+
+ Therefore, 𝑝0 = 53.5 kPa. 𝑝total = 𝑝NO2 + 𝑝NO + 𝑝O2 = 1.1𝑝0 = 58.8 kPa
+ If the 𝐾𝑝−⊖− (600 K) value is used as 350.0, the result of 50.3 kPa is obtained.
+
+ 4 points in total
+ 1 point for the expression of 𝐾𝑝−⊖− . If 𝑝−⊖− is omitted, no penalty.
+ 1 point for the correct ratio among 𝑝NO2 , 𝑝NO and 𝑝O2
+ 2 points for the correct value of 𝑝total
+ If 𝑝total is incorrect due to miscalculation, 1 point will be deducted

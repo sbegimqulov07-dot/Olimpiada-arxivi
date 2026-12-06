@@ -1,0 +1,44 @@
+IChO-2015                                                Solutions to Preparatory Problems
+
+
+          compound         n(CaCO3), mol          n (AgBr), mol               n(C):n(Br)
+
+              Y               1.62·10-2                9.51·10-3                 17:10
+      It can be seen that there is no reasonable solution if a colored precipitate is an individual
+compound (within the constraints of the molar mass and number of atoms given). Consequently, the
+colored precipitate is a mixture of salts. Also one should bear silver chloride in mind, as it would be
+colored in the case of co-precipitation with bromide. Furthermore, it is impossible to exclude the
+presence of oxygen in Y.
+      So, Y can be composed of C, H, O, Cl and Br atoms.
+
+
+2.     The expression k=l+m can be written for any fragment Hk(Hal1)l(Hal2)m. Regardless of the
+even/odd nature of l and m, the equation does not allow us limiting the range of values k, l and m.
+      However, k≤3, and thus l + m≤3. Remembering the molar mass upper limiit, one gets three
+possible combinations with bromine: 1Br + 1Cl (1), 1Br + 2Cl (2), 2Br + 1Cl (3).
+
+
+3.     Thorough inspection of the above variants (you have enough time for this!) leads to the
+"right" ratio of the number of moles of halogen and carbon in the case (1) for Y.
+      For an equimolar mixture of AgBr and AgCl:
+                                    187.77·x + 143.32·x = 1.786
+where x is the amount of each halogen.
+Therefore x = 5.394·10-3 mol, and the molar ratio С:Br:Cl=3:1:1.
+      Thus, Y necessarily contains the C3H2BrCl fragment. Since the mass of the sample is known,
+one can calculate its molecular weight followed by the number of oxygen atoms in the molecule.
+
+
+
+
+      The molecular formula of Y is C3H2O2BrCl.
+
+
+4.     Let us consider the modified analysis of the compound. Silver bromide and iodide are not
+completely soluble even in concentrated ammonia, while silver chloride is not precipitated when an
+ammonia solution of silver oxide is used. A shift of the equilibrium towards formation of complex
+compounds in the solution undoubtedly changes the mass of the precipitate. Furthermore, due to the
+difference in the values of solubility products of AgBr and AgCl, the precipitate component ratio
+will change. This could be behind the color difference (even though not so sharp).
+
+
+                                                  48

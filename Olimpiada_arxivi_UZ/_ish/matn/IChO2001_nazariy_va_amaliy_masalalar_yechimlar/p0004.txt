@@ -1,0 +1,47 @@
+Name:                                                     Student code:
+
+33rd IChO  Problem 1                                                        7 Points
+Hydrogen Atom and Hydrogen Molecule
+
+
+
+
+                                              Niels Bohr (1885-1962)
+
+The observed wavelengths in the line spectrum of hydrogen atom were first
+expressed in terms of a series by Johann Jakob Balmer, a Swiss teacher. Balmer‟s
+                         1         1     1
+empirical formula is        RH (         ) ;        n    3,4,5, ....
+                         λ        2 2
+                                        n2
+
+                   me e 4
+Here, RH =                           =   09678 cm1
+               8   ε02   h   3
+                                 c
+
+is the Rydberg constant. me is the mass of an electron. Niels Bohr derived this
+expression theoretically in 1913. The formula is easily generalized to any one-
+electron atom/ion.
+
+1.1    Calculate the longest wavelength in Å (1Å = 10 10 m) in the „Balmer series‟ of
+       singly ionized helium (He+). Ignore nuclear motion in your calculation.
+
+Longest wavelength λL corresponds to n = 3
+       1           1     1
+       + = 4 RH (         )
+For He λ          2 2
+                        n2                                                       (0.5)
+
+
+L = 16411 Å                                                                        1)
+
+                                                                             1.5 marks
+1.2    A formula analogous to Balmer‟s formula applies to the series of spectral lines
+       which arise from transitions from higher energy levels to the lowest energy
+       level of hydrogen atom. Write this formula and use it to determine the ground
+       state energy of a hydrogen atom in eV.
+
+
+
+Official version                                                          Page 4 of 58

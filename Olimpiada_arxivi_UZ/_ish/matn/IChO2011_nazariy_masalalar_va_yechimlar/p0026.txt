@@ -1,0 +1,57 @@
+Name:                                                                             Code:
+[Cu(NH3)2]+(aq) + 3 S2O32-(aq) → [Cu(S2O3)3]5-(aq) + 2 NH3(aq)
+
+____________________               ___________________
+
+[Cu(NH3)4]2+(aq) + 3 S2O32-(aq) + e- → [Cu(S2O3)3]5-(aq) + 4 NH3(aq)
+
+
+
+Overall cell reaction:
+
+Au(s) + [Cu(NH3)4]2+(aq) + 5 S2O32-(aq) → [Au(S2O3)2]3-(aq) + [Cu(S2O3)3]5-(aq) + 4 NH3(aq)
+
+                                                                                                           (5 pt)
+
+
+
+
+b.    In the presence of ammonia, O2 oxidizes [Cu(S2O3)3]5- back to [Cu(NH3)4]2+. Write a balanced
+      equation for this oxidation-reduction reaction in basic solution.
+
+Oxidation half reaction:
+
+4×/     [Cu(S2O3)3]5-(aq) + 4 NH3(aq) → [Cu(NH3)4]2+(aq) + 3 S2O32-(aq) + e-
+
+Reduction half reaction:
+
+1×/     4 e- + O2(g) + 2 H2O(l) → 4OH-(aq)
+
+Oxidation-Reduction Reaction:
+
+4 [Cu(S2O3)3]5-(aq) + 16 NH3(aq) + O2(g) + 2 H2O(l) →
+
+                                              4 [Cu(NH3)4]2+(aq) + 12 S2O32-(aq) + 4 OH-(aq)       (3 pt)
+
+
+
+
+c.    In this leaching process, the [Cu(NH3)4]2+ complex ion functions as catalyst and speeds up the
+      dissolution of gold. Write the net overall oxidation-reduction reaction for dissolution of the gold
+      metal, which is catalyzed by [Cu(NH3)4]2+ complex ion.
+
+4×/ Au(s) + [Cu(NH3)4]2+(aq) + 5 S2O32-(aq) → [Au(S2O3)2]3-(aq) + [Cu(S2O3)3]5-(aq) + 4 NH3(aq)
+
+4 [Cu(S2O3)3]5-(aq) + 16 NH3(aq) + O2(g) + 2 H2O(l) →
+
+                                              4 [Cu(NH3)4]2+(aq) + 12 S2O32-(aq) + 4 OH-(aq)
+___________________________________________________   _________________________________________
+
+
+
+4 Au(s) + 8 S2O32-(aq) + O2(g) + 2 H2O(l)              → 4 [Au(S2O3)2]3-(aq) + 4 OH-(aq)          (4 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English Version                                                      23

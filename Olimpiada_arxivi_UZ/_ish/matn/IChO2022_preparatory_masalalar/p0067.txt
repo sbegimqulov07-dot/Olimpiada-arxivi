@@ -1,0 +1,41 @@
+Problem 26. Chemical kinetics
+    The decomposition reaction of a compound A2B proceeds with the chemical equation
+                        ，and the reaction rate equation follows r = kcA2 B . The kinetic data of the
+                                                                                2
+
+
+system is given in the table below:
+                   Temperature (K)            967          967         1030         1030
+               Initial concentration of
+                                              156           39              7         49
+                  A2B (mmol dm−3)
+              First half-life of A2B (s)      380         1520         1442          206
+
+26-1 Calculate the activation energy Ea, and the reaction rate constant k at both 967 K and 1030 K.
+
+26-2 If the initial concentration of A2B at 1030 K is 54 mmol dm−3, calculate the time taken for the
+conversion rate of A2B to reach 37%.
+
+26-3 The reaction, A→C, can occur by two different mechanisms (Fig. 26):
+
+(a) The reaction             occurs directly, and the half-life is not related to the initial concentration.
+At 294 K, the half-life is 1000 min, and at 340 K, the time needed for the concentration of A decreases
+to 1/1024 of the original concentration is 0.10 min.
+
+(b) The reaction proceeds in two steps:
+
+
+
+
+                                 (a)                                  (b)
+                   Figure 26 The potential energy profiles of the two mechanisms
+
+The activation energies for the involved steps are：Ea,1 = 125.5 kJ mol−1, Ea,−1 = 120.3 kJ mol−1, Ea,2
+= 167.4 kJ mol−1. Assume that the pre-exponential factors of these two mechanisms are the same, and
+both of the activation energies and the pre-exponential factors do not change with temperature.
+Calculate the ratio between the rates of the two mechanisms, rb/ra, at 500 K.
+
+
+
+
+   54th IChO – Preparatory Problems                                                                  66

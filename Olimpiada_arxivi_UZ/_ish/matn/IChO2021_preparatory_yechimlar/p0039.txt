@@ -1,0 +1,10 @@
+7-4. α: number of Pt metal particles; r: radius of a Pt metal particle [m]; ρ: density of Pt metal [g cm-3]
+     Surface area of 1.0 g of Pt metal (D):{4πr2 × α} / 0.01 = C
+     Volume of 1.0 g of Pt metal (E): {(4/3)πr3 × α} / 0.01 = 1 / (ρ × 106)
+     α can be eliminated by taking (E)/(D) to obtain the following equation: r / 3 = 1 / (C × ρ × 106)
+     Since d [nm] is 2 r × 109, d = 6000 / (C × ρ) = 2.39 nm = 2.4 nm
+
+
+
+
+                                                    37

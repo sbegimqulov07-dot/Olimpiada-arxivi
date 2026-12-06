@@ -1,0 +1,35 @@
+Theory IChO 2020
+
+
+
+                                                                                    Q4-1     English (Oﬃcial)
+
+Symmetry Does Matter!
+
+There are numerous reactions in organic chemistry that proceed through cyclic transition states and
+these are classiﬁed as pericyclic reactions. Woodward–Hoffmann rules, developed by Robert B. Wood-
+ward and Roald Hoffmann, are used to rationalize stereochemical aspects and the activation energy of
+pericyclic reactions.
+
+
+
+
+                                          Woodward–Hoffmann rules
+                                 Electrocyclic reactions                          Cycloadditions
+      Number of             Thermal (Δ)          Photochemical             Thermal (Δ)    Photochemical
+       electrons                                      (ℎ𝜈)                                (ℎ𝜈)
+          4n             Conrotatory (con)         Disrotatory             Disfavored     Favored
+      (n = 1, 2, ..)
+         4n+2             Disrotatory (dis)        Conrotatory              Favored       Disfavored
+      (n = 1, 2, ..)
+
+
+    4.1       Fill in the table for reactions (i)–(iii) or products 2–5:                            12.0pt
+
+There are three possible benzotropone isomers. Although two of the benzotropone isomers were iso-
+lated, 3,4-benzotropone (1) has not been isolated. Its instability is attributed to the o-quinoidal structure
+of 1 because it has no sextet electron system in the benzene ring.
+
+
+    4.2       Draw the structures of stable benzotropone isomers A (with 6 signals in its 13 C-     6.0pt
+              NMR) and B (with 11 signals in its 13 C-NMR).

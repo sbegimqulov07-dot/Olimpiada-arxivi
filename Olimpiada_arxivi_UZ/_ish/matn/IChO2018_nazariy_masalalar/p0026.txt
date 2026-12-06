@@ -1,0 +1,47 @@
+                                                                           XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+4.4   Using average mass distribution coefficients Dg (Dg(Cu species) = 17.4 cm3 g−1, Dg(Zn species)
+      = 78.5 cm3 g−1), calculate the retention volumes VR in cm3 of both copper species and zinc
+      species if the mass of dry resin in OH− form mresin,dry,OH form = 3.72 g and the void volume of a
+      column V0 = 4.93 cm3.
+       Calculation:
+
+
+
+
+       VR(Cu species) =               cm3 (answer with 1 digit after the decimal point)
+       VR(Zn species) =               cm3 (answer with 0 digit after the decimal point)
+
+
+If you cannot find the answer, use VR(Cu species) = 49.9 cm3 and VR(Zn species) = 324 cm3 for
+further calculations.
+
+Using the simple experimental formula, separation of two sets of species, A and B, can be
+considered complete if
+                                      V0.001(A) – V0.999(B) > 10Vc
+where V0.001 is the mobile phase volume at which 0.1% of A has been eluted from the column, and
+V0.999 is the mobile phase volume at which 99.9% of B has been eluted from the column.
+                                V0.001 (A) = VR (A) × (1 – 6.91√dp /Lc )
+
+
+                                V0.001 (B) = VR (B) × (1 – 6.91√dp /Lc )
+
+                                    V0.999 (B) = 2VR (B) – V0.001 (B)
+
+4.5   Based on a calculation, decide whether copper species were separated completely from zinc
+      species. The volume of the column filled with the swollen resin Vc = 10.21 cm3, the resin particle
+      diameter dp = 0.125 mm, and the height of the wet resin in a swollen state in the column
+      Lc = 13.0 cm.
+
+
+
+
+       V0.001(A) =            cm3
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                               25

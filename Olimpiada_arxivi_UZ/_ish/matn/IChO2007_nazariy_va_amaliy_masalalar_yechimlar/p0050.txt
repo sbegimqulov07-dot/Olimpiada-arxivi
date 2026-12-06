@@ -1,0 +1,44 @@
+              Problem 1. Ion-exchange chromatography of amino acids
+Ion-exchange chromatography is an important analytical and preparative method, which allows
+fractioning of charged substances. Interaction of ionic groups of the substances with counterions
+attached to the resin is behind the method. In this task you will have to carry out separation of a
+given mixture of three amino acids followed by quantitative assay of individual amino acids
+eluted from the column by using specific chromogenic reactions. Since queues of students are
+possible at spectrophotometers, we strongly suggest you starting the exam with Problem 1.
+
+                 O                                 O                  NH2                   O
+  N
+                     OH              HS                OH        HN       NH                    OH
+              NH2                             NH2                                        NH2
+  N
+  H
+
+        His                                 Cys                                Arg
+
+Three amino acids (see the structures above) are present in the mixture. These are histidine,
+cysteine, and arginine. Cross-linked sulfonated polystyrene is used as a cation-exchange resin
+(see the picture of the system below). At the beginning of the experiment the column is
+equilibrated with Eluent 1 (pH 4.9).
+
+                                           Procedure
+Chromatography. Step 1
+Apply the given solution of a mixture of amino acids to the column. First, open the stopcock to
+allow the solvent in the column draining into the Erlenmeyer flask labeled “Waste” so that the
+solvent is level with the top of packing material, still preventing the resin surface from drying
+off. Close the stopcock and carefully add the analyzed solution to the top of the column by using
+a syringe. Open the stopcock and let the sample soak inside the gel (drain the solvent into the
+“Waste” flask). Close the stopcock and add about 1 mL of Eluent 1 (corresponds to ~ 1 cm of
+liquid in the column) by carefully releasing the tubing clamp. Attach the top joint tightly, fixing
+the column with one hand and the adaptor with the other (be sure that the joint is fitted closely to
+the column). Replace the “Waste” flask at the stand with the test tubes in the rack. Release the
+tubing clamp and open the stopcock to let the eluent flow down through the column. Proceed
+with elution. (Always open the stopcock to start elution and close the stopcock to stop it).
+
+Collect the fractions in the test tubes up to the volume of 2.5 mL (as shown in the Picture). If
+needed, label them with marker. After collecting each 4 to 8 fractions stop elution and carry out
+qualitative analysis of the collected samples.
+
+
+
+
+                                                  50

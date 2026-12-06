@@ -1,0 +1,57 @@
+                                                                                Preparatory Problems
+
+
+
+Problem 12                 Chlorine electrochemistry
+b) The difference between the alkaline and acidic perchlorate half cells is
+
+                                                                      E° / V ΔG° / kJ mol–1
+
+                  ClO −4 + H 2 O + 2e−       →        ClO3− + 2OH −   0.37        –71.4
+
+                  ClO −4 + 2H + + 2e −       →        ClO3− + H 2 O   1.20        –231.6
+
+                  2H 2 O                     →        2H + + 2OH −                +80.1
+
+
+                  Hence Kw = 9.2×10–15.
+
+        ii)       Alkaline conditions
+
+                                                                       E° / V ΔG° / kJ mol–1
+              1
+              2
+                  Cl 2 + e−              →       Cl−                   1.36        –131.2
+              ClO − + H 2 O + e −        →
+                                                 1
+                                                 2
+                                                     Cl 2 + 2OH −      0.42        –40.5
+                                  −                    −      −
+              Cl2 + 2OH                  →       ClO + Cl +H 2 O                   –90.7
+
+        Hence Kc = 7.9×1015.
+             Acidic conditions
+
+                                                                      E° / V ΔG° / kJ mol–1
+                  1
+                  2
+                      Cl 2 + e−          →       Cl−                   1.36       –131.2
+                  HOCl + H + + e−        →
+                                                 1
+                                                 2
+                                                     Cl 2 + H 2 O      1.63       –157.3
+                  Cl2 + H 2 O            →       HOCl + Cl − +H +                 +26.1
+
+      Hence Kc = 2.7×10–5.
+
+      iii) The pKa value for HOCl.
+
+
+                                                                       ΔG° / kJ mol–1
+
+
+                         HOCl + H + + e → 12 Cl2 + H 2 O               –157.3
+
+
+
+                                                           13

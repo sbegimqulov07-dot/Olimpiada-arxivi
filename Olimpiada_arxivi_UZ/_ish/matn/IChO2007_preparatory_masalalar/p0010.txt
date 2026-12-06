@@ -1,0 +1,44 @@
+Of course, the probability to find the system in either of the states is unity:
+                                            p1 + p2 = 1.
+
+
+The superposition principle is applicable to quantum systems only and is not valid when
+applied to macrosystems. To illustrate this idea, E. Schrödinger proposed the following
+mental experiment. Consider the Geiger counter which detects the entering electrons. The
+counter is connected to a device which breaks the glass with the poison when the particle
+enters the counter. Near the glass is a live cat. If the particle enters the counter, the cat is
+poisoned. But if the counter did not perform the measurement and is in the mixed state be-
+tween the detected and undetected particle then the state of the cat is a superposition of
+life and death. Evidently, this is nonsense: the cat can be either alive or dead.
+
+
+In chemistry, the superposition principle is used in the theories of hybridization, resonance,
+and molecular orbitals.
+
+
+The superposition principle in theory of hybridization.
+1. An sp3-hybrid atomic orbital is a linear combination of one s and three p-orbitals:
+                             Y sp3 = c1Y s + c2 Y px + c3Y p y + c4 Y pz .
+
+         i) If we assume that all the orbitals make an equal contribution to a hybrid orbital,
+what are the absolute values of the coefficients c1 – c4?
+         ii) Similarly, find the absolute values of the coefficients c1 – c3 for an sp2 hybrid or-
+bital.
+
+
+The superposition principle in molecular orbital theory.
+2. The molecular orbital for the ground state of H2+ molecule ion has the form:
+                                            1 a     1 b
+                                     Y      = Y1s +    Y1 s ,
+                                             2       2
+where a and b denote hydrogen atoms. What is the probability to find an electron on the
+1s-orbital of the atom a?
+
+
+The superposition principle in theory of resonance.
+3. Covalent bonds have a partial ionic character. Thus the wavefunction of a hydrogen hal-
+ide bond can be presented as a linear combination of two wavefunctions characterizing its
+ionic (YH+Hal–) and covalent (YH:Hal) states:
+
+
+                                                  10

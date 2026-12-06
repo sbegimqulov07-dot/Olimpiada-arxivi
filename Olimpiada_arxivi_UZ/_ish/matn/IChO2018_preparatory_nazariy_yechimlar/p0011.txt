@@ -1,0 +1,58 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+5.4
+                                         𝑑[D2 O]
+                                                 = 𝑘1 [D+ ][OD− ] − 𝑘2 [D2 O]
+                                           𝑑𝑡
+5.5   We start from the rate equation derived in 5.4
+                                         𝑑[D2 O]
+                                                 = 𝑘1 [D+ ][OD− ] − 𝑘2 [D2 O]
+                                           𝑑𝑡
+      All concentrations can be expressed via the quantity x
+                            𝑑𝑥
+                        −      = 𝑘1 (([D+ ]eq + 𝑥) × ([OD− ]eq + 𝑥)) − 𝑘2 ([D2 O]eq − 𝑥)
+                            𝑑𝑡
+      Expanding the right hand side of the equation, we get
+                𝑑𝑥
+            −      = 𝑘1 [D+ ]eq [OD− ]eq + 𝑥 𝑘1 [OD− ]eq + 𝑥 𝑘1 [D+ ]eq + 𝑘1 𝑥 2 − 𝑘2 [D2 O]eq + 𝑥 𝑘2
+                𝑑𝑡
+      Using the equality of the backward and forward reaction rates at equilibrium
+                                            𝑘1 [D+ ]eq [OD− ]eq = 𝑘2 [D2 O]eq
+
+      and neglecting the (small) quadratic term x2, we can rewrite the equation as
+                                         𝑑𝑥
+                                     −      = 𝑥(𝑘1 [D+ ]eq + 𝑘1 [OD− ]eq + 𝑘2 )
+                                         𝑑𝑡
+5.6   The relaxation time is given as
+                                          1
+                                            = 𝑘1 ([D+ ]eq + [OD− ]eq ) + 𝑘2
+                                          𝜏
+      At equilibrium, the backward and forward reaction rates are the same. The concentration of
+      heavy water [D2 O]eq is given as
+                                            𝜌 × 𝑉 × 1 000 1 107
+                               [D2 O]eq =                =      = 55.3 mol dm−3
+                                            𝑉 × 𝑀𝑟 (D2 O) 20.03
+                         𝑘2 [D+ ]eq [OD− ]eq 𝐾w (D2 O) 1.35 × 10−15
+                    𝐾=      =               =          =            = 2.44 × 10−17
+                         𝑘1    [D2 O]eq       [D2 O]eq     55.3
+      The relaxation time is then given as
+                                      1
+                                        = 𝑘1 (𝐾 + [D+ ]eq + [OD− ]eq )
+                                      𝜏
+      Substituting the values of all quantities
+                             1
+                                    = 𝑘1 (2.44 × 10−17 + 3.67 × 10−8 + 3.67 × 10−8 )
+                       0.162 × 10−3
+      we get
+                                               1
+                                                      = 2𝑘1 × 3.67 × 10−8
+                                         0.162 × 10−3
+                                          𝑘1 = 8.41 × 1010 dm3 mol−1 s−1
+      We get k2 from the equilibrium constant K
+                                             𝑘2 = 𝑘1 𝐾 = 2.05 × 10−6 s−1
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                          www.50icho.eu           10

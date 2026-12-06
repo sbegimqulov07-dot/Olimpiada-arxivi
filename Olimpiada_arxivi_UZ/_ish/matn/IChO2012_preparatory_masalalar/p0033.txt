@@ -1,0 +1,37 @@
+                                       Preparatory Problems IChO 2012
+  1) The interaction between Asp-168 and His-195 might serve to hold the His-195 in the
+  correct position to interact with pyruvate.
+  2) The interaction between Asp-168 and His-195 might serve to polarize His-195, which
+  would make His-195 a stronger base.
+  To test these possibilities Asp-168 was changed to Ala (Mutant 2), and to Asn (Mutant 1), and
+the catalytic properties of the mutant enzymes were compared to those of the wild-type enzyme.
+  The results are summarized in the following table:
+
+
+  Constant       Wild-type     Mutant 1      Ratio:           Mutant 2         Ratio:
+                                          Wild-type /                         Wild-type /
+                 (Asp-168)     (Asn-168 )                     (Ala-168 )
+                                           Mutant 1                           Mutant 2
+                                   Forward reaction:
+Km (pyruvate),      0.06           10           0.006             3.3            0.018
+     mM
+   kcat, s–1        250            20            12.5             5.5              45
+   kcat/Km,        4.2·106       2·103          2080            1.7·103           2500
+   M–1∙s–1
+
+
+                                    Reverse reaction:
+ Km (lactate),       40           120            0.33             80               0.5
+     mM
+   kcat, s–1          9           0.12            75             0.09             100
+   kcat/Km,        2.2·102         1             225             1.13             200
+   M–1∙s–1
+
+
+e) Given the facts above, which of the proposed functions, (1) or (2), of Asp-168 is better
+supported by the data?
+
+
+
+
+                                                33

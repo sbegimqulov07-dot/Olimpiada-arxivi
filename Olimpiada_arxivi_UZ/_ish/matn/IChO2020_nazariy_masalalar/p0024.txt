@@ -1,0 +1,39 @@
+Theory IChO 2020
+
+
+
+                                                                              Q5-1       English (Oﬃcial)
+
+Konya, Carrot, Beta-Carotene, Vitamin-A, Immune System, Vi-
+sion
+
+
+
+
+Mevlana (Rumi) was a great mystic and Suﬁ poet who lived out his days in Konya in the 13𝑡ℎ century. The
+indirect relevance of Konya to chemistry is that the city provides 65% of the country’s carrot production,
+from which one of the essential vitamins (vitamin A) is obtained.
+
+
+Carrot is an important source of β-carotene, which gives the vegetable its orange color. This molecule is a
+red-orange pigment naturally found in plants and fruits and is a provitamin A carotenoid. It is converted
+to vitamin A, which is essential for normal growth and development, the immune system, and vision
+function.
+β-Carotene has an extended polyene chain of 22 carbon atoms. It is a conjugated π-system, having
+alternating single and double bonds. Its experimental maximum absorption wavelength (𝜆𝑚𝑎𝑥 ) is 455
+nm. We assume that all the bonds between C1 and C22 are conjugated bonds. There are 22 π-electrons
+in the molecule (Figure 1).
+
+
+
+
+     Figure 1. Ball and stick representation of the structure of β-carotene. The gray and white
+     spheres represent the carbon and hydrogen atoms, respectively. The numbered carbon atoms
+     belong to the linear conjugated π-segment of the molecule.
+
+
+To a crude approximation, the electrons in the C-2Pz orbitals, which are perpendicular to the molecular
+plane, are assumed to move along the entire molecule, without interacting with each other. They are
+like independent particles conﬁned in a molecule moving along the x-axis in one dimension. These char-
+acteristics of π-electrons make them eligible for being treated by the simplest model called the particle
+in one-dimensional box model.

@@ -1,0 +1,35 @@
+                                                                                 Candidate: AAA-1
+
+
+
+
+                      Fig. 3 – SEC chromatogram of the mixture of standards.
+
+7.   Based on the SEC curves in Fig. 2 and 3, determine Ve of the polymer that corresponds to curve
+     X and use it to estimate the degree of polymerization m of its second block. Detail your
+     calculation; you may use a calculator or plot a graph.
+
+Ve =       mL
+The elution volume Ve(X) has a peak at 6.18 mL        (1 point for correct reading +/‒ 0.01 mL)
+
+Determination of a function such as log M or ln M = a × Ve (mL) + b either graphically or
+numerically.
+
+
+
+
+log(M)= 9.05 – 1.26 × Ve (mL) or ln(M) = 9.05 – 1.26 × Ve (mL)
+
+In case of a mistake in the relation between the standard masses and the elution volumes, such
+a graph could also be obtained and the answers derived from it will also be taken into account.
+                                                                                        (4 points)
+                                           −1 point if wrong function but good choice of values
+                                       −1 point if a linear function of type log(M) = a·Ve is used
+                                            −1 is the sign of the slope is not consistent with Q6
+Calculation of the molar mass, Mn(X):
+The use of the calibration allows to determine the value of Mn(X):
+log Mn(X) = – 1.26 × 6.18 + 9.05 so Mn = 18.3 kg mol–1                              (1 point)
+
+Calculation of m from the molar mass:
+
+51st IChO – Theoretical Exam                                                                    42

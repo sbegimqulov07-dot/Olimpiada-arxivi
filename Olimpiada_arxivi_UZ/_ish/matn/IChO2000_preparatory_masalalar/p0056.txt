@@ -1,0 +1,59 @@
+32nd International Chemistry Olympiad  Preparatory Problems
+
+
+b.
+
+DG, =  RT ln Ka
+
+at 25 °C:       5687 J mol1 =  8.3145 J K1 mol1 ´ 298.15 K ln Ka
+
+                Ka = 0.1008
+
+                Ka = (p(NH3)/bar) (p(H2S)/bar)
+
+                Kp =     p(NH3) p(H2S) = 0.1008 bar2
+
+c.
+
+at 35 °C:       DG, = DH,  T DS, = (90600  308.15 ´ 284.8) J mol1
+
+                         = 2839 J mol1
+
+                Ka       = 0.3302
+
+                Kp       = p(NH3) p(H2S) = 0.3302 bar2
+
+d.
+
+p(total) = p(NH3) + p(H2S)
+
+p(NH3) = p(H2S) = 0.5 p(total) (equal amounts)
+
+Kp = p(NH3) p(H2S) = 0.5 p(total) ´ 0.5 p(total) = (0.5 p(total))2 = 0.1008 bar2
+
+p(total) = 0.635 bar
+
+n(gas) = p V / (R T) = 0.635 bar ´ 25.00 L /(0.083145 L bar mol1 K1 ´ 298.15 K)
+
+       = 0.64 mol
+
+n(NH4HS) = 1.00 mol  0.5 ´ 0.64 mol = 0.68 mol i.e. there is still solid present
+
+e.
+
+n(gas) = p V / (R T) = 0.635 bar ´ 100.00 L /(0.083145 L bar mol1 K1 ´ 298.15 K)
+
+       = 2.56 mol
+
+n(NH4HS) = 1.00 mol  0.5 ´ 2.56 mol =  0.28 mol ! i.e. there is no solid left
+
+1.00 mole of solid converted to 2.00 moles of gas
+
+p(total) = n(total) R T / V = 2.00 ´ 0.083145 L bar mol1 K1 ´ 298.15 K / 100.00 L
+
+            = 0.50 bar
+
+
+
+
+42                                                                    Copenhagen, Denmark, July 2000

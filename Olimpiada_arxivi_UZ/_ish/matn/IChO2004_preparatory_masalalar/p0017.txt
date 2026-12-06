@@ -1,0 +1,46 @@
+8.1   Determine the variables x, y and z in the following rate equations:
+      dc(S )                                    dc(ES )
+             = −k x c(S )c(E ) + k y c(ES )             = +k x c(S )c(E ) − (k −1 + k 2 )c z (ES )
+       dt                                         dt
+8.2   Complete the following rate equation:
+      dc(E)
+            =
+       dt
+
+Penicillin (substrate) is hydrolyzed by β-lactamase (enzyme). The following data have been
+recorded when the total enzyme concentration was 10-9 mol·L-1.
+
+
+
+
+                                                 x-axis: c-1(S) / (106 L·mol-1)
+                                                 y-axis: r-1 / (106 L·min·mol-1)
+
+
+
+
+8.3. Determine the constants k2 and KM.
+     If c(S) = 0.01·KM, what is the concentration of the complex ES?
+
+A competitive inhibitor I competes with the substrate and may block the active site of the
+enzyme:
+
+
+8.4   If the dissociation constant of EI is 9.5·10-4 mol·L-1 and the total enzyme
+      concentration is 8·10-4 mol L-1, what total concentration of inhibitor will be
+      needed to block 50 % of the enzyme molecules in the absence of substrate?
+8.5   Decide whether the following statements are true or false.
+                                                                             true             false
+      The rate of the enzymatic reaction, r, is reduced by
+      the competitive inhibitor.
+      The maximum value of the rate r is reduced by
+      the competitive inhibitor.
+      The concentration of the substrate S is unaffected
+      by the competitive inhibitor.
+      The activation energy of the enzymatic reaction is
+      increased by the inhibitor.
+
+A more detailed description of an enzymatic reaction includes the reverse reaction of the
+product back to the substrate. At the end of the enzymatic reaction, a chemical equilibrium is
+reached between the substrate and the product.
+                                                                                                     15

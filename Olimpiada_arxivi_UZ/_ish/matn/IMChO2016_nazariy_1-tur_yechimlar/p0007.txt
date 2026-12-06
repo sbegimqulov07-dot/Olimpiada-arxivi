@@ -1,0 +1,47 @@
+50th International Mendeleev Olympiad, 2016                                                  Moscow
+1st theoretical tour                                                                        Solutions
+Problem 5 (author V.N. Khvalyuk)
+1.    In the first stage, the reaction between oxalic acid H2C2O4 and potassium permanganate
+KMnO4 occurs; the former acts as a reductant [it can only be oxidized to carbon(IV)], while the
+latter is an oxidant. The oxidation state of manganese (from +2 to +6) in the reduction product of
+KMnO4 depends on the acidity of the reaction medium.
+                           31.5                                   6.32
+      In the first stage, 126 = 0.250 mol of H2C2O4∙2H2O and 158 = 0.0400 mol of KMnO4 were
+
+mixed. Reduction of manganese(VII) to Mn(II) requires the reagents to the in the molar ratio of 5:2
+(not taking into account acid-base interaction). Here, the ratio is much higher and is equal to
+0.250:0.0400 = 12.5:2. Therefore there is a large excess of H2C2O4 and the reaction medium will be
+acidic, which means the product of KMnO4 reduction should be Mn(II) (another indicator is the
+reaction temperature and the order in which reagents are mixed). Since the medium is acidic and the
+temperature is high (70–75°С), the final oxidation state of H2C2O4 will be CO2. The Problem states
+that at the end of the first stage “solution is cooled”, which means there is no MnC2O4 precipitate.
+This can only be if oxalate complex of manganese(II) is formed, as there are no other anions in the
+solution. The equation of the reaction is:
+             2KMnO4 + 9H2C2O4 = K2[Mn(C2O4)2] + H2[Mn(C2O4)2] + 10CO2- + 8H2O.
+Adding potassium carbonate leads to the reactions:
+H2C2O4 + K2CO3 = K2C2O4 + CO2- + H2O; H2[Mn(C2O4)2] + K2C2O4 = K2[Mn(C2O4)2] + H2C2O4
+                     (or H2[Mn(C2O4)2] + K2CO3 = K2[Mn(C2O4)2] + CO2- + H2O)
+Hence the equation of the first step of synthesis is (1 point):
+                 2KMnO4 + 9H2C2O4 + K2CO3 = 11CO2- + 2K2[Mn(C2O4)2] + 9H2O
+2.    In the second step, the compounds containing Mn(II) (reductant) and Mn(VII) (oxidant) react
+with each other. Obviously, the resulting product should have Mn in the oxidation state between +2
+and +7.
+                                                                                              1.58
+In the first stage, 0.0400 mol of the Mn(II)-containing compound was formed, and 158 =
+
+0.0100 mol of KMnO4, was added to it, i.e. the molar ratio of Mn(II) : Mn(VII) was 4:1.
+                 Electron-balanced equation              Molar ratio of Mn(II) : Mn(VII)
+              4 Mn(II) + 1 Mn(VII) = 5 Mn(III)                         4:1
+              3 Mn(II) + 2 Mn(VII) = 5 Mn(IV)                          3:2
+              2 Mn(II) + 3 Mn(VII) = 5 Mn(V)                           2:3
+              1 Mn(II) + 4 Mn(VII) = 5 Mn(VI)                          1:4
+      As shown above, in the second stage, the molar ratio of reagents is 4 : 1, which means the
+product of the second stage is substance containing Mn(III). Since the only anion in the reaction
+                                        +
+media is C2O2–
+            4 , and the only cation is K , the compound is K3[Mn(C2O4)3]. Crystallization yields
+
+
+
+
+                                                  -7-

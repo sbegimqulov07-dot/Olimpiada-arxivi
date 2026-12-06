@@ -1,0 +1,59 @@
+                                                                                                                 44
+
+
+
+             Prevailing form at pH                  Amino     Prevailing form at pH                   Number
+                                        Number
+  Amino               4.7                            acid              4.7                            of atoms
+                                           of
+   acid          (according to                                    (according to
+                                         atoms
+                  Wikipedia)                                       Wikipedia)
+
+                      H     COO-                                   -                COO-
+    Gly                                   10           Asp         OOC                                  15
+                          NH3+                                                    NH3+
+
+
+                            COO-                                                  COO-
+    Ala                                   13           Pro                   +
+                                                                            N H                         17
+                          NH3+
+                                                                             H
+
+
+                                 COO-                                              COO-
+    Cys         HS                        14           Thr             HO                               17
+                            NH3+                                                 NH3+
+
+                                                               +
+                                 COO-                              H3N                 COO-
+    Sec         HSe                       14           Asn                                              18
+                            NH3+                                            O     NH3+
+
+                                 COO-                          -
+                                                                   OOC                  COO-
+    Ser         HO                        14           Glu                                              18
+                            NH3+                                                   NH3+
+
+The listed amino acids provide for the following dipeptides (without regard to N- and C-termini):
+Ser-Cys, Ser-Sec, Cys-Sec, Gly-Asn, Gly-Glu и Asp-Ala. Taking into account the residue
+positioning (N- or C-terminal), one gets two different dipeptides for each of 4 former pairs, and 3
+dipeptides for each 2 latter pairs (note that β-carboxyl group of Asp and γ-carboxyl group of Glu
+can be also involved in peptide bond formation; see an example below).
+
+                O                                      COO-
+                                           O                                            NH3+ O
+     -
+     OOC           N        COO-                N      COO-                  -
+                                                                                 OOC              N    COO-
+                  +H                           +H                                                 H
+              NH3                        NH3
+                (1)                              (2)                                        (3)
+
+
+Thus, the total number of dipeptides equals to 14. However, serious caution is needed when
+using Wikipedia, since it is a collection of the user-generated content. Note that pKa values of
+some groups are absolutely incorrect (section “Side Chain Properties”). In particular, the side
+group of Asn is absolutely non-protonated at pH 4.7. Finally, the correct number of individual
+peptides is 12 (excluding Gly-Asn and Asn-Gly).

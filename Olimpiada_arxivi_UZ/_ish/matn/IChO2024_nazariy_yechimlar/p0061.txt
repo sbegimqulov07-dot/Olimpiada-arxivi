@@ -1,0 +1,47 @@
+                                                                                      Q7-7
+Theory
+
+
+
+                                                                                                English (Official)
+
+vitrimer sample.
+
+
+
+  Vibration wavenumber, with                     Molar absorption coefficient, 𝜖   Sample absorbance at this
+                                                          3
+  the functional group indicated                                −1
+                                                      (dm mol μm )
+                                                                     −1
+                                                                                       wave number, 𝘈
+  Imide group band at
+          −1                                                  2.67                          0.451
+  1710 cm
+  Monosubstituted benzene ring
+                 −1                                           0.28                          0.022
+  band at 1600 cm
+  Disubstituted benzene ring
+                  −1                                          0.68                          0.042
+  band at 1520 cm
+  CH2 groups of polyethylene,
+                  −1                                         0.021                          0.904
+  band at 1470 cm
+
+
+
+    7.8     Calculate the grafting density (𝘟𝘨 ) of polyethylene based on the measure-                  3 pt
+            ments. That is the ratio of the grafted groups over the ethylene units.
+            SOLUTION:
+            Given the absorption coefficient for the unique vibrating bonds, the Beer-
+            Lambert law can 𝘈
+                              be used to calculate the concentration as follow:
+                                    𝟣𝟩𝟣𝟢
+                   𝘯               𝜖𝟣𝟩𝟣𝟢
+            𝘟𝘨 = 𝘯 𝘨𝘳 𝘢𝘧 𝘵𝘦𝘥 =       𝘈        = 𝟢.𝟢𝟢𝟩𝟪
+                    𝘦𝘵𝘩𝘺 𝘭𝘦𝘯𝘦    𝟢.𝟧⋅ 𝜖𝟣𝟦𝟩𝟢
+                                       𝟣𝟦𝟩𝟢
+                  1 pt for correct application of the Beer-Lambert Law            1 pt for correct
+            ratio of imide over ethylene.           1 pt for number of -CH2 - halved The number
+            of grafted methylene groups and the methylenes in the grafted groups can be
+            neglected, but if it isn't, it will also be accepted, of course.

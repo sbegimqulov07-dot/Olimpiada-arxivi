@@ -1,0 +1,45 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.       ABC-1
+
+
+   8) Save the data by clicking the          button («Export all the data collected in an external file») in
+        the Menu bar of the absorbance plot pattern, choose the Desktop and type the file name “DCF2”
+        (change the name to “DCF4”, or “DCF6”, or “DCF8” in the subsequent experiments).
+
+
+Note!
+   -    Use only the names of the given format!
+   -    Always save the data on your Desktop before starting the next experiment, otherwise the
+
+        current data set will be lost after the next click on the     button.
+   -    Make sure absorbance plot pattern is active when exporting the data. Otherwise, you will
+        export invalid results. In case no pattern is chosen, you will get a warning.
+
+
+   9) Empty the cuvette into the Waste bottle, wash thoroughly the cuvette with distilled water. Use
+        black magnet from the outer side of the cuvette to avoid your stir-bar being dropped into the
+        Waste bottle while washing. Wipe carefully the external surfaces of the cuvette with the napkin.
+        Also, use the napkin to dab the thermostat lamp.
+
+
+   10) Repeat the steps 1), 2) 5)-9) with the other volumes of the DCF stock solution.
+
+
+Part C.
+   1. Studying of the DCF containing medicine (“Control”)
+   1) Wash the volumetric flask and prepare the mixture as described above using a 0.4 mL aliquot of
+        the medicine (“Control”) instead of the DCF stock solution.
+   2) Repeat the steps 1), 2), 5)-9) described in Part B. When saving the data, name the file
+        “DCFmed”.
+   3) Repeat the measurement of the “Control” as necessary.
+
+
+   2. Experimental data analysis
+   1) Open the Excel file on your memory stick in Excel. One by one open your saved data files in
+        Notepad by double clicking on them on Desktop. Choose Edit/Select All in the Menu bar, then
+        right click and copy the selected data into the Excel sheet with the corresponding name (the
+        volume of DCF added or “DCFmed”) and choose Edit/Paste in the Menu bar. You will see the
+        experimental data on the Excel sheet (time, s, in column A, and absorbance in column B).
+
+
+                                                     24
+                                                           Practical examination. Official English version.

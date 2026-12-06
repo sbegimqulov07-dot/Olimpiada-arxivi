@@ -1,0 +1,42 @@
+9. We consider a reaction medium with D4 and hydroxide ions. Give the structures of A and
+   B in the mechanism below, leading to the formation of PDMS.
+
+
+
+
+10. During this reaction the synthesis of macrocycles is observed. Draw a mechanism or a
+    pattern to explain the formation of such macrocycles.
+11. Transfer reactions are also observed. Draw a mechanism showing what a transfer reaction
+    in such a reaction medium could be.
+
+Size-exclusion chromatography and synthesis of a block copolymer
+
+The copolymer is studied by size-exclusion chromatography (SEC), also called gel permeation
+chromatography (GPC). The principles of the method are represented in the figure below: (1)
+the sample is introduced on a column filled with a microporous packing material (millions of
+highly porous and rigid particles tightly packed together in a column). This material (2) does
+not react with polymers. Molecules of various sizes elute from the column at different rates.
+The column retains the molecules with low hydrodynamic volume (i.e. the smaller molecules)
+for a longer time than the molecules with high hydrodynamic volume. A detector (3), such as a
+refractive index detector or an infrared absorption detector, detects molecules at the end of the
+column. For a single species, the intensity of the measured signal (4) is proportional to the
+concentration of the molecules detected. The experimental curve (4) can be translated into a
+curve giving the mass fraction of polymer chains in the sample as a function of their molar
+mass. This translation is done using monodisperse polymer standards.
+
+              (1)                                                                           (3)
+
+                                        (2)
+
+                                                                                            (4)
+                                                          signal intensity
+
+
+
+
+                                                                             elution time
+
+
+
+
+51st IChO – Preparatory problems                                                                  41

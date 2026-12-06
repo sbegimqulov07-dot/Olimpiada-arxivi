@@ -1,0 +1,44 @@
+The soutions of A and B, both with concentrations of of c = 8.000 gL-1 are analyzed. The
+heights of the solvent columns above the solvent in osmotic equilibrium with the polymer-
+containing solutions are 11.02 mm for polymer A and 2.48 mm for polymer B.
+(ρ(solvent) = 0.866 g·cm-3 and T = 298.15 K).
+32.2   What are the aggregation numbers N of the two samples?
+
+
+
+Colloidal metal particles are of high interest due to their special optical, electric and magnetic
+properties, applications as catalysts etc. Block copolymer micelles in organic solvent can be
+used as confined reaction compartments (”nanoreactors”) for the preparation of such small
+metallic particles.
+Two polymers C and D in toluene have the following properties
+(R is the micelle radius and N is the aggregation number):
+                              C:   PVP123-b-PS118 with R = 25 nm, N = 310
+                              D:   PVP63-b-PS122 with R = 21 nm, N = 123
+Tetrachlorogoldacid-tri-hydrate (HAuCl4·3H2O, ”gold acid”) is added to the polymer solution
+and the mixture is stirred for several hours. While the gold compound is normally insoluble in
+toluene, the yellow colour of the solution indicates that it has solubilized within the micelles.
+Two experiments are made with each polymer: a) the addition of 0.01 g and b) the addition of
+0.05 g of HAuCl4·3H2O to 10 mL of polymer solution (c(polymer) = 10 gL-1). In all cases, the
+total amount of added HAuCl4·3H2O is solubilized.
+In a second step, a reducing agent such as hydrazine or sodium borohydride (sodium
+boranate) is added. The solution turns red or blue indicating the formation of metallic gold
+nanoparticles.
+The micelle size does not change after the solubilization of HAuCl4·3H2O and reduction.
+32.3 Write down the reaction equations for the two reductions.
+
+
+
+It is observed that one gold particle is formed in each micelle. Gold particles are spherical
+and show a narrow size distribution. There is no redistribution of gold during the process of
+particle formation, but HAuCl4·3H2O that has solubilized inside one micelle (by uniform
+distribution among the micelles) forms one particle.
+ρ(Au) = 19.3 g cm-3
+32.4 Which gold particle diameters do you expect for the four experiments with the
+     two polymers and the two given amounts of added gold acid ?
+32.5 Why is one gold particle per micelle preferentially formed instead of multiple
+     smaller particles inside one micelle ?
+
+
+
+
+                                                                                               41

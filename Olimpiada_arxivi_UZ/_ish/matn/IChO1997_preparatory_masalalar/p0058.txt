@@ -1,0 +1,47 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 1
+  a)   Bragg law, n λ = 2 a sin θ , allows one to determine the lattice constant of Au according
+          to the following:
+
+                 nλ      1 × 154.05 × 10−12
+          a=           =
+               2 sin θ      2 sin(10.89o )
+
+
+          a = 4.077 × 10−10 m = 4.077 × 10−8 cm
+
+
+          The volume of the crystallographic unit (unit cell) of Au equals:
+
+          V u = a 3 = (4.077 × 10 −10 ) = 6.777 × 10−29 m 3 = 6.777 × 10 −23 cm 3
+                                     3
+
+
+
+
+          The number of crystallographic units of Au within 1. 000 cm3 equals:
+
+                   1.000
+           N=              −23 = 1.476 × 10
+                                           22
+
+                6.777 × 10
+
+          Each crystallographic cell has four atoms, nu = 4 . The corner atoms belong to eight unit
+          cells, thus 1 / 8 of each corner atom belongs to the cell; the face atoms belong to two unit
+          cells, thus 1 / 2 of each face atom belongs to the cell.
+
+                     1    1
+          nu = 8 ×     +6× =4
+                     8    2
+
+
+
+
+                                  Face-centered cubic crystal structure
+
+
+
+
+36                                                                       July 1997, Montréal Canada

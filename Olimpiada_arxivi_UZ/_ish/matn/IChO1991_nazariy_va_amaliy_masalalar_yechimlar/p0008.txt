@@ -1,0 +1,71 @@
+                                           RD
+                             THE 23             INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+
+PROBLEM 3
+      Type II electrodes that are made of a metal covered with a sparingly soluble salt of
+the metal are dipped into a soluble salt solution containing an anion of the sparingly
+                                                                                      -
+soluble salt. The silver/silver chloride (Ag, AgCl/Cl ) and the calomel electrode (Hg,
+             -
+Hg2Cl2/Cl ) are examples of such electrodes. The standard emf of a cell built of those
+                                      -                                0
+electrodes (–) Ag,AgCl/Cl  Hg2Cl2/Hg (+) is E = 0.0455 V at T = 298 K. The temperature
+
+coefficient for this cell is dE /dT = 3.38×10 V K .
+                                          0                  -4            -1
+
+
+3.1 Give the equations of the reactions taking place at both the cell electrodes and the
+      overall cell reaction.
+3.2 Calculate the Gibbs free energy change (∆G ) for the process taking place in the cell
+                                                                                0
+
+
+      at 298 K. What does its sign imply?
+3.3 Calculate the enthalpy change for the process taking place at 298 K.
+      ∆S = n F ∆E/∆T.
+                                                                      +                     0
+3.4 Knowing the standard potential of Ag/Ag electrode is E = 0.799 V and the solubility
+      product of AgCl Ksp = 1.73×10 , calculate the standard electrode potential value of
+                                                      -10
+
+
+      the silver/silver chloride electrode. Derive an expression showing the dependence
+                     0            +              0                -
+      between E (Ag/Ag ) and E (Ag, AgCl/Cl ).
+3.5 Calculate the solubility product of Hg2Cl2 knowing that the standard potential of the
+                                          0
+      calomel electrode is E = 0.798 V.
+                             -1                              -1       -1
+      F = 96487 C mol ,                   R = 8.314 J mol K , T = 298 K
+_______________
+
+
+
+SOLUTION
+3.1 Reduction (calomel electrode (+)):                                               1/2 Hg2Cl2 + e- → Hg + Cl-
+                                                                                           Ag + Cl → AgCl + e
+                                                                                                  -               -
+      Oxidation (silver/silver chloride electrode (-))
+      Summary reaction:                                                             Ag + 1/2 Hg2Cl2 → Hg + AgCl
+
+
+3.2 ∆G = –n F E = – 96497 C mol × 0.0455 V = – 4.39 kJ mol ;
+         o               0                              -1                                            -1
+
+
+      Since ∆G is negative, the reaction is spontaneous.
+                 o
+
+
+
+
+3.3 The change of enthalpy is related to the Gibbs-Helmholtz equation:
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                         478
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

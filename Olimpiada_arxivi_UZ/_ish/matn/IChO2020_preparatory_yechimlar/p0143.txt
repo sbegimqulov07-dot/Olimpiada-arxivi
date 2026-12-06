@@ -1,0 +1,53 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY    Preparatory problems: THEORETICAL
+
+
+
+ Solution:
+
+
+21.1. From the slope of 𝑙𝑛𝑘 − 1/𝑇 plot: 𝐸𝑎 = 96.83 kJ/mol.
+
+21.2. From the intercept of 𝑙𝑛𝑘 − 1/𝑇 plot: = 8.33 × 1013 .
+
+21.3. From the 𝑙𝑛𝑘 − 1/𝑇 plot we obtain
+
+            11646.4569
+ln 𝑘 = −               + 32.0531
+                𝑇
+
+From this equation,
+
+𝑘(348.15 𝐾) = 0.2468, hence 𝑡1/2 = 2.81s.
+
+21.4. From the TST rate constant expression:
+
+∆𝐺 ‡       𝑘𝐵 𝑇
+     = 𝑙𝑛 (     ) − 𝑙𝑛𝑘
+𝑅𝑇          ℎ
+
+Hence, ∆𝐺 ‡ (303.15 𝐾) = 90.33 kJ/mol.
+
+21.5.
+
+𝑘𝐵 𝑇        ∆𝐺 ‡             𝐸𝑎
+     exp [−      ] = 𝐴 exp [− ]
+ ℎ          𝑅𝑇               𝑅𝑇
+
+       𝑘𝐵           ∆𝐺 ‡         𝐸𝑎
+𝑙𝑛 (      ) + 𝑙𝑛𝑇 −      = 𝑙𝑛𝐴 −
+       ℎ            𝑅𝑇           𝑅𝑇
+
+       𝑘𝐵           ∆𝐻 ‡ ∆𝑆 ‡         𝐸𝑎
+𝑙𝑛 (      ) + 𝑙𝑛𝑇 −     +     = 𝑙𝑛𝐴 −
+       ℎ            𝑅𝑇    𝑅           𝑅𝑇
+
+Then, the temperature including and non-including terms should be equal to each other:
+
+         ∆𝐻 ‡    𝐸𝑎
+𝑙𝑛𝑇 −         =−
+         𝑅𝑇      𝑅𝑇
+
+and,
+
+
+                                                                                         141

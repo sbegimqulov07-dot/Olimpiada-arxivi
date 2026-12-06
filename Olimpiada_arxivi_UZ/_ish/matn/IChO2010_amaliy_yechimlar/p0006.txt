@@ -1,0 +1,51 @@
+       42nd International Chemistry Olympiad
+                                                     NAME:
+              Tokyo, July 19-28, 2010
+                                                     STUDENT CODE:
+
+e) Express the concentration of the test solution, c, using the concentration of the reference
+solution, c’, and the height of each liquid column, h and h’.
+
+
+                                                             c ' h'
+                                                       c=
+                                                              h
+
+
+                               3 points. Any equivalent formula is acceptable.
+
+
+f) Calculate the concentrations of Fe(II) and Fe(III) in the sample solution in mg L-1.
+          For Fe2+,
+                      2.0(mg L−1 ) × hC' × 50(mL )
+          [Fe2+ ] =
+                            hC × 10(mL)
+
+             [Fe2+]: concentration of Fe2+ in the sample solution (mg L-1)
+             hC: experimental height (mm) of the liquid column of the test solution in the
+               measurement C
+             h’C : experimental height (mm) of the liquid column of the standard solution in
+               the measurement C
+
+
+          If the concentrations are calculated correctly from the experimental data, full
+          marks will be awarded 3 points.
+
+
+          For Fe3+
+                      2.0(mg L−1 ) × hD' × 50(mL )
+          [Fe3+ ] =                                − [Fe2+ ]
+                            hD × 5(mL )
+
+             [Fe3+]: concentration of Fe3+ in the sample solution (mg L-1)
+
+             hD : experimental height (mm) of the liquid column of the test solution in the
+               measurement D
+             h’D : experimental height (mm) of the liquid column of the standard solution in
+               the measurement D
+
+
+          If the concentrations are calculated correctly from the experimental data, full
+          marks will be awarded 5 points.
+
+Practical Problems Answer Booklet                                                         6 / 12

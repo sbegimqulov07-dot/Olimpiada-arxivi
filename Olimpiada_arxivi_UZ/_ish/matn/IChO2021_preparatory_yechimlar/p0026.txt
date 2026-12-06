@@ -1,0 +1,84 @@
+Problem 11. Silver electroplating
+
+1.   Because [Ag A ] and [Ag (OH) (CN)' ] are significantly lower than the concentrations of the other
+     three species, these two will be considered later.
+     The three highest concentrations are:
+                                         = [Wj0 ].                                $
+     [Ag(CN)'
+            ( ] = 𝐶:g,hch = [Wj0 ]. A= [Wj0 ]/ A= [Wj0 ]1 = 𝐶:g,hch
+                                      .
+                                                                          5        5
+                              .           /            1                $A /[Wj0 ]A 1[Wj0 ].
+                                                                          5.       5.
+                                              $
+                          = 𝐶:g,hch                    = 0.07 mM
+                                      $A$!,.) A$!).1
+                                                                                5/
+                                      =/ [Wj0 ]/                                   [Wj0 ]
+                                                                                5.
+     [Ag(CN)('
+            *  ] = 𝐶:g,hch = [Wj0 ]. A= [Wj0 ]/ A= [Wj0 ]1 = 𝐶:g,hch       5          5
+                                  .           /            1             $A / [Wj0 ]A 1 [Wj0 ].
+                                                                           5.         5.
+                                          $!,.)
+                          = 𝐶:g,hch $A$!,.) A$!).1 = 0.74 mM
+                                                                               51
+                                          = [Wj0 ]1                               [Wj0 ].
+                                                                               5.
+     [Ag(CN)*'
+            & ] = 𝐶:g,hch = [Wj0 ]. A= [Wj0 ]/ A= [Wj0 ]1 = 𝐶:g,hch
+                                      1
+                                                                           5         5
+                                  .           /            1             $A / [Wj0 ]A 1 [Wj0 ].
+                                                                           5.        5.
+                                          $!).1
+                      = 𝐶:g,hch $A$!,.) A$!).1 = 0.19 mM
+     The relative concentrations of [Ag A ] and [Ag (OH) (CN)' ] can be addressed with the following
+     equation:
+                         [:g (;0) (Wj)0 ]    [:g (;0) (Wj)0 ]
+     𝐾;0Wj = 10$*.(! = [:g7 ][Wj0 ][;00] =        [:g7 ]
+                                                              (∵ [CN ' ] = [OH ' ] = 1.00 M)
+     Therefore, [Ag (OH) (CN)' ] ≫ [Ag A ].
+     Putting the above information together gives:
+     Ag(CN)('*    ＞ Ag(CN)*'  &    ＞ Ag(CN)'    (  ＞                Ag (OH) (CN)'       ＞      Ag A
+
+     The dissolved species with the highest concentration is [Ag(CN)('
+                                                                    * ] = 0.74 mM.
+
+
+2.   Ag(CN)('   '
+           * + e ⇌ Ag (s) + 3CN
+                                '
+
+
+                     23
+     𝐸° = 0.799 − 4l ln𝛽*
+        = −0.467 [V]
+
+3.   At the upper limit of [CN ' ], [Ag(CN)('            *'
+                                            * ] = [Ag(CN)& ]
+            '  *          ' &
+     𝛽* [CN ] = 𝛽& [CN ]
+                𝛽
+     [CN ' ] = * = 10!.N! = 4.0 M
+                𝛽&
+     At the lower limit, [Ag(CN)'               *'
+                                   ( ] = [Ag(CN)& ]
+      (note: [Ag(CN)'                 ('                            '
+                     ( ] = [Ag(CN)* ] is satisfied at even lower [CN ])
+            '  (          ' &
+     𝛽( [CN ] = 𝛽& [CN ]
+                𝛽
+     [CN ' ] = š ( = 10'!.(! = 0.63 M
+                𝛽&
+     The [CN ' ] range is thus 0.63– 4.0 M.
+
+4.   Ag A + e' ⇌ Ag(s)
+              𝑅𝑇      1
+     𝐸 = 𝐸° −    ln
+               𝐹    [Ag A ]
+              𝑅𝑇     𝛽* [CN ' ]*
+     𝐸 = 𝐸° −    ln
+               𝐹    [Ag(CN)('* ]
+
+                                                               24

@@ -1,0 +1,49 @@
+40th International Chemistry Olympiad                             Preparatory Problems
+
+     b)        They are constitutional isomers or tautomers.
+     The number of π electrons is not affected by the rearrangement.
+
+
+
+
+c)   We have two constitutional isomers. The migration of the proton (and the subsequent
+     rearrangement of the aromatic electrons) is so fast that the different tautomers
+     cannot be isolated.
+
+d)   We can isolate 12 constitutional isomers.
+
+e)   The number of π electrons is the same: 26.
+     With one methyl substituent one can form 2 constitutional isomers.
+
+f)   For electrostatic reasons
+
+g)   The equilibrium concentrations can be derived from:
+     [PL 2 ]                      [PL 2 ]
+             = K 2 [L] = 1900 and         = K1K 2 [L]2 = 285000
+      [PL]                         [P]
+     Thus [PL2] = 1900 [PL] and [PL2] = 285000 [P]. Clearly, both [PL] and [P] are
+     negligible compared to [PL2].
+
+h)   Kinetic stability decreases as the temperature increases. (In other words the
+     significance of the kinetic stability diminishes with increasing temperature.)
+
+i)   The following net reaction can be postulated:
+     PL + PL U P + PL 2
+     This follows from the fact that both ligand association equilibria are strongly shifted
+     toward the ligand-uptake direction. The above equilibrium can also be derived from
+     the original equilibria and subsequently the corresponding equilibrium constant can
+     be written as follows:
+     K 2 [P][PL 2 ]
+        =           = 12.67
+     K1    [PL]2
+     Assuming that x mol/dm3 from the original [PL] concentration is transformed into P
+     and PL2 the equilibrium [P] and [PL2] concentrations are x/2 mol/dm3. [PL] is 0.1 – x.
+     Solving this equation the equilibrium concentrations are:
+     [P] = [PL2] = 0.0438 mol/dm3                  [PL] = 0.0123 mol/dm3
+              [PL 2 ]
+     [L]=              =0.000187 mol/dm3
+            [PL] ⋅ K 2
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                    71

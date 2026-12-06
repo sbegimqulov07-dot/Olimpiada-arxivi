@@ -1,0 +1,63 @@
+              𝑚        𝑛H 𝑀H         2𝑛HCOOH 𝑀H       2𝑚HCOOH 𝑀H          2𝜌HCOOH 𝑀H
+12. 𝜌H = 𝑉H =                    =                =                   =
+                     𝑉           𝑉                     𝑀HCOOH 𝑉            𝑀HCOOH
+            2 × 1.22.103
+      𝜌H = (2 + 12 + 32) = 53.0 kg m‒3
+      The hydrogen density is higher in formic acid than for high pressure (500 bars) dihydrogen
+      (31 kg m‒3) but lower than for cryogenic liquid hydrogen (70.85 kg m‒3). If one can extract
+      efficiently H2 molecule from formic acid, it constitutes a good alternative to pure H2
+      storage.
+
+13.
+                                                                  𝑁
+
+                                                       ∆r 𝐻 = ∑ 𝜈i ∆f 𝐻i °
+                                                           °
+
+                                                               𝑖=1
+      ∆rH° = – (–425.09) + (–393.51) + 0 = 31.58 kJ mol‒1
+                                                                  𝑁
+
+                                                       ∆r 𝑆 ° = ∑ 𝜈i 𝑆i,m °
+                                                                  𝑖=1
+      ∆rS° = – (131.84) + 213.79 + 130.68 = 212.63 J mol‒1 K‒1
+
+14. ∆rG°(T) = ∆rH° – T·∆rS°
+    ∆rG°(T) = 31.58 – 0.213 × 293 = ‒30.8 kJ mol‒1
+                  Δr 𝐺°
+      𝐾° = e− 𝑅𝑇
+      So: K° = 3.1·105
+                            𝑃𝑉
+15. 𝑛N2 = 𝑛N2 ,0 = 𝑅𝑇
+               1.013.105 × 1.0.10−3
+      𝑛 N2 =                              = 0.04 mol
+                   8.314 × 298.15
+
+
+                                         HCOOH(l)                         CO2(g)            H2(g)
+             Initial                      𝑛HCOOH                          𝑛CO2,0            𝑛H2,0
+       Intermediate                      𝑛HCOOH − 𝜉                   𝑛CO2,0 + 𝜉          𝑛H2 ,0 + 𝜉
+              Final                          0                 𝑛CO2,0 + 𝑛HCOOH         𝑛H2 ,0 + 𝑛HCOOH
+                  𝑚HCOOH
+      𝑛HCOOH =
+                  𝑀HCOOH
+                         2.3
+      𝑛HCOOH,0 = 𝑛0 = 46.0 = 0.05 mol
+      Due to its high equilibrium constant, the reaction can be considered as total, and 𝑛CO2 ,0 =
+      𝑛H2 ,0 = 0 mol, so at equilibrium: 𝑛CO2 = 𝑛H2 = 𝑛HCOOH,0
+
+16. LaNi5H6: ρH = 118 kg m‒3
+    Mg2NiH4: ρH = 95 kg m‒3
+         𝑃         𝑄ads 1            1
+17. ln (𝑃 ) =              (𝑇 − 𝑇 )
+          0            𝑅             0
+      From the slope of the curves
+          𝑃        1
+      ln ( ) = 𝑓 ( )
+          𝑃0       𝑇
+      We find:
+      LaNi5H6: Qads = ‒31.9 kJ mol‒1
+      Mg2NiH4: Qads = ‒83.0 kJ mol‒1
+
+
+51st IChO – Preparatory problems – Solutions                                                             12

@@ -1,0 +1,43 @@
+                                                                             Q5-4
+Theory
+
+
+                                            NLD-1 T-5 Q-4
+                                                                                        English (Official)
+
+
+
+    5.9      Choose the correct expression for the rate of 2 NO (g) + O2 (g) −−→ 2 NO2 (g) at   4.0 pt
+             the beginning of the reaction. Assume that the concentration and adsorption
+             of NO2 are both negligible.
+                            𝑘S+3 (𝑘S+1 /𝑘S−1 )0.5 [NO][O2 ]0.5
+             (A) 𝑟S+ =
+                       1 + (𝑘S+1 [O2 ]/𝑘S−1 )0.5 + 𝑘S+2 [NO]/𝑘S−2
+                          0.5𝑘S+3 (𝑘S+1 /𝑘S−1 )0.5 [NO][O2 ]0.5
+             (B) 𝑟S+ =
+                       1 + (𝑘S+1 [O2 ]/𝑘S−1 )0.5 + 𝑘S+2 [NO]/𝑘S−2
+                           𝑘S+3 (𝑘S+1 /𝑘S−1 )[NO][O2 ]0.5
+             (C) 𝑟S+ =
+                       1 + 𝑘S+1 [O2 ]/𝑘S−1 + 𝑘S+2 [NO]/𝑘S−2
+                       𝑘 𝑘 (𝑘 /𝑘 )0.5 [NO][O2 ]0.5 /𝑘S−4
+             (D) 𝑟S+ = S+4 S+3 S+1 S−1 0.5
+                       1 + 𝑘S+1 ([O2 ]/𝑘S−1 ) + 𝑘S+2 [NO]/𝑘S−2
+
+
+
+For some catalysts, the surface reaction proceeds via an alternative way instead of reaction (S3):
+
+
+                                                     kS+5
+                                  NO-Site + O-Site −−→ Site + NO2 -Site                               (S5)
+
+
+
+                                             𝑟S+5 = 𝑘S+5 𝜃NO 𝜃O
+
+
+This step is also rate-determining for the overall reaction.
+
+
+A catalyst (CatY) is used to promote the reaction of 2NO + O2 ⟶ 2NO2 . When the temperature and NO
+concentration are constant, the initial reaction rate changes with the concentration of O2 as follows:

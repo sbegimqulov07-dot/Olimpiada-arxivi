@@ -1,0 +1,66 @@
+                                                                                  Q2-6
+Theory
+
+
+
+                                                                                       English (Official)
+
+
+  2.5    Calculate based on the data the period of oscillations, 𝜏, of the BZ reaction, in     9.0 pt
+         seconds.
+         SOLUTION:
+         From the conditions of the problem, it can be understood that the period of
+         oscillations, 𝜏 (s), is equal to the time it takes for the concentration of bromide
+         to decrease from the maximum to the critical value. The decrease in bromide
+         concentration occurs during Process B.
+
+         Let's write a kinetic equation for the change of [Br− ] considering
+              4+ ≈ 0 → 𝑘 Ce4+ BMA ≈ 0 (eq.5.1) during Process B:
+         [Ce    ]       7[   ][  ]
+                 −
+         − 𝑑[Br
+             𝑑𝑡
+                ]
+                  = 𝑘4 [HBrO2 ][Br− ][H+ ] + 𝑘5 [BrO−
+                                                    3
+                                                      ][Br− ][H+ ]2 (eq.5.2)
+                 −
+         − 𝑑[Br
+             𝑑𝑡
+                ]
+                  = (𝑘4 [HBrO2 ]𝐵 [H+ ] + 𝑘5 [BrO−
+                                                 3
+                                                   ][H+ ]2 ) [Br− ] = 𝑘∗ [Br− ]
+
+         where
+
+         𝑘∗ = 𝑘4 [HBrO2 ]𝐵 [H+ ] + 𝑘5 [BrO−
+                                          3
+                                            ][H+ ]2 (eq.5.3)
+
+         Thus, we obtain a first order kinetic equation. For this equation:
+
+         𝑘∗ = 2.0 × 109 × 5.04 × 10−11 × 0.8 + 2.1 × 0.06 × 0.82 = 0.16128 s−1
+                                             ∗
+         [Br− ]𝑐𝑟𝑖𝑡𝑖𝑐𝑎𝑙 = [Br− ]𝑚𝑎𝑥 ⋅ 𝑒−𝑘 𝜏
+
+               ln([Br− ]𝑚𝑎𝑥 /[Br− ]𝑐𝑟𝑖𝑡𝑖𝑐𝑎𝑙 )
+         𝜏=                𝑘∗
+                                              (eq.5.4)
+
+               ln(7.0×10−4 /(3.0×10−7 ))
+         𝜏=                                = 48 s
+                       0.16128 𝑠−1
+         For values [HBrO2 ]B = 1.0 × 10−10 M and [Br− ]critical = 1.0 × 10−7 M:
+
+         𝑘∗ = 2.0 × 109 × 1.0 × 10−10 × 0.8 + 2.1 × 0.06 × 0.82 = 0.24064 s−1
+                     [Br− ]
+            ln( [Br− ] 𝑚𝑎𝑥 )     ln(7.0×10−4 /(1.0×10−7 ))
+         𝜏=        𝑘∗
+                      𝑐𝑟𝑖𝑡𝑖𝑐𝑎𝑙 =                           = 37 s
+                                       0.24064 s−1
+         For correct equations 5.1, 5.2 and 5.3: 2 points each.
+         For correct equation 5.4: 1 point.
+         For calculated 𝑘∗ value: 1 point.
+         For calculated 𝜏 value: 1 point.
+         For correct calculation without formula derivation: full marks.

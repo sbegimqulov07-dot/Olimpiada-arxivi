@@ -1,0 +1,50 @@
+                                     32nd International Chemistry Olympiad  Preparatory Problems
+
+
+b.   From the above equation,
+
+     {nt(206Pb)/n(204Pb)} = {nt(238U)/n(204Pb)}(ekt  1) + {n0(206Pb)/n(204Pb)}
+
+     relating nt(206Pb)/n(204Pb) as a linear function of nt(238U)/n(204Pb). From the data, least-squares
+     fitting yields a slope of 0.769 = ekt  1, which with
+
+     k = ln 2/(4.468 Ga) = 1.551 Ga1 result in t = 3.7 Ga.
+
+c.   The y-axis intercept represents the n0(206Pb)/n(204Pb) ratio at the time of crystallization of the
+     analysed minerals.
+
+
+11 Lead Poisoning
+a.   83 mg / (207.2 g mol1 ´ 0.10 L) = 4.00 mM (M(Pb) = 207.2 g mol1).
+
+b.   It is relevant to consider the reaction
+
+                    [Ca(edta)]2(aq) + Pb2+(aq) = [Pb(edta)]2(aq) + Ca2+(aq)
+
+     with equilibrium constant K = K(Pb) / K(Ca) = 107.3. Due to the strong complexation and excess of
+     Ca2+ ion over total edta4 ligand, essentially all ligand will be tied as the lead or calcium
+     complexes. Since [[Pb(edta)]2]<<[[Ca(edta)]2], the real concentrations of Ca2+ and [Ca(edta)]2
+     ions would be very close to the formal concentrations, and the expression for K then gives
+
+     [Pb(edta)2]/[Pb2+] = K ´ [Ca(edta)2]/[Ca2+]
+
+     = 107.3 ´ (1.0 mM / 2.5 mM) = 8.0 ´ 106.
+
+c.   The [Pb(edta)]2 complex concentration is 40 % of the original after 2 h. Thus, 0.4 = ek ´ 2 h,
+     yielding k = 0.458 h1 and, consequently, t½ = ln 2 / 0.458 h1 = 1.5 h.
+
+
+12 Nickel Enzyme
+a.                         H2NCOO(aq) + H2O(l) ® NH3(aq) + HCO3(aq)
+
+b.
+
+
+
+
+c.
+
+
+
+
+Copenhagen, Denmark, July 2000                                                                             45

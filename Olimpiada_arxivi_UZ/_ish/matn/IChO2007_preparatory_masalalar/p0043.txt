@@ -1,0 +1,51 @@
+Problem 21. UNUSUAL PATHWAYS OF FATTY ACID OXIDATION: ALPHA-
+OXIDATION
+
+
+Oxidative destruction of fatty acids is a universal biochemical process inherent in all living
+systems. The so-called b–oxidation is the dominating pathway of fatty acid degradation in
+mitochondria. It can be described by the following scheme:
+
+   R             S         1.3.        4.2.           1.1.        2.3.       R       S                 S
+                     CoA          X              Y            Z                          CoA +             CoA
+            O                                                                    O                 O
+
+At all stages of b-oxidation, acyl residues are linked with coenzyme A by thioester bond.
+On the above scheme, classes and subclasses (numbers beyond the arrows) of enzymes
+catalyzing corresponding reactions are given in accordance with IUB classification. Note
+that substituent R remains unchanged within one cycle turnover.
+
+
+1. Draw structures (without stereochemical details) of metabolites X, Y and Z using symbol
+“R” for the unchanged part of acyl residue.
+
+
+Phytanic acid A is a saturated fatty acid which is found in nature as a mixture of two di-
+astereomers. It is not involved in b-oxidation due to peculiar features of its structure. Nev-
+ertheless, mammals metabolize it into pristanic acid B with retention of configuration of
+chiral atoms. The latter process (usually referred to as α-oxidation) occurs in special cellar
+organelles, peroxisomes. Reaction equations on the scheme below illustrate metabolism
+of A:
+                                                                         O
+
+    NTP          NMP+PPi              O2        CO2               H
+                                                                         S CoA       NAD+       NADH + H+
+            E1
+A                      A1 HOOC             E2
+                                                             A2 E3 A3
+                                                                                               E4
+                                                                                                           B
+        HS-CoA
+                                           O    HOOC                                     H2O
+                                                             COOH
+                                       COOH
+
+NMP and NTP are mono– and triphosphates of ribonucleoside N (A, C, G or U), respec-
+tively, PPi – pyrophosphate, CoA-SH – coenzyme A, NAD+ and NADH – oxidized and re-
+duced forms of nicotine amide adenine dinucleotide, respectively, E1-E4 – enzymes cata-
+lyzing corresponding reactions.
+
+
+
+
+                                                      43

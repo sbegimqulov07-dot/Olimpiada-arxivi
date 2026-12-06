@@ -1,0 +1,76 @@
+40th International Chemistry Olympiad                                          Preparatory Problems
+
+     d)
+
+                   5,08
+                              Fe excess                        S-excess
+                   5,06
+
+
+                   5,04
+
+
+                   5,02
+                                     perfect lattice
+          -3
+
+
+
+
+                                                                      1 %Fe deficiency
+          ρ/g cm
+
+
+
+
+                   5,00
+                                                                      1 %S excess
+                   4,98
+
+
+                   4,96
+
+                              S-deficiency                     Fe-deficiency
+                   4,94
+
+                              1,96   1,98       2,00       2,02    2,04
+
+                                                y
+
+
+e)   In the unit cell of the natural pyrite sample, there is 4·0.99 = 3.96 mol Fe and 8·1.01 =
+     8.08 mol S. This gives y = 8.08/3.96 = 2.04. This is within the region where the unit
+     cell parameter does not depend on the composition; therefore the density can be
+     calculated from the available data.
+              3.96 ⋅ M (Fe) + 8.08 ⋅ M (S)
+     ρ=                       3
+                                           = 5.014 g/cm3
+                         NA a0
+     The (2.04, 5.014) point is given in the previous figure.
+
+
+Problem 6
+a)   N3–, N2
+
+b)   The sodium salt of A contains one mol sodium per mole, hence its molar mass is
+     M(Na)/0.3536 = 65.02 g/mol. The molar mass of the anion is 42.03 g/mol, this implies
+     N3–. A is hydrogen azide. The Lewis structures are:
+              –                                            –
+          N        N+
+                          N                 N   N+     N
+
+     H                                H
+
+
+c)   If the formula of the halogenide is NaXb ( X denotes the unknown halogen), the
+     following equation can be written:
+         aM (N)
+                     = 0.4244
+     aM (N) + bM (X)
+     From this, bM(X) = 19a. Therefore X is fluorine, and b = a. Since NF does not exist,
+     and the maximum number of covalent bonds formed by nitrogen is 4, the halogenide
+     is N2F2. The molecular shape is:
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                              55

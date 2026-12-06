@@ -1,0 +1,34 @@
+IChO-2015                                               Solutions to Preparatory Problems
+
+3.    The   rest    of    B1   mass   is   attributed   to   hydrogen.   Then   C   :   H   :   O   =
+77.75 100  77.75  14.80 14.80
+      :                  :        7 : 8 : 1 . It is anisole (C7H8O) belonging to aromatics, still
+12.01        1.008         16.00
+denying the probe for phenols. Monooxygenase reaction should lead to a product C7H8O2, which, in
+turn, contains a phenolic hydroxyl. Among possible aromatic hydroxylation products, only 4-
+methoxyphenol (B2) contains the desired number of signals in the NMR spectrum. Intermediate B
+(C7H8O2) spontaneously decomposes into the products of the same qualitative composition, which
+allows us identifying phenol (positive FeCl3 test of B3) and formaldehyde (B4 is a gas at STP). The
+overall equations for the two directions of the oxidative metabolism (do not forget, that the cofactor
+is an acceptor of the second oxygen atom) are:
+                         C7H8O + O2 + NADPH + H+ = C7H8O2 + NADP+ + H2O;
+                   C7H8O + O2 + NADPH + H+ = C6H6O + CH2O + NADP+ + H2O.
+
+
+
+
+4.    Careful consideration of the transformations allows us concluding that B5 and B6 have the
+composition of C7H8O2 and C7H6O2, respectively. So, B5 can be either meta- or ortho-
+methoxyphenol. Opting for the latter is based on the high symmetry of the product B6, which can
+only be methylenedioxybenzene. Finally, ascorbic acid is the electron acceptor:
+
+
+
+
+5.    The reaction equation suggests that Y contains 12 carbon atoms with the molar mass of
+12.01  12
+            186 g/mol. With an account for the oxidative nature of the conversion, we get a unique
+ 0.774
+meaningful solution for the equation in integers: Y = C12H10O2. Checking the balance one finds that
+Х = H2O2. So, it is a peroxidase reaction involving a phenolic free radical generation with the
+                                                  46

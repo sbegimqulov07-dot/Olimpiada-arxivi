@@ -1,0 +1,47 @@
+                                                                                    S7-1
+Theory - SOLUTIONS
+
+
+                                                                                         English (Official)
+
+Enzyme Kinetics - Solutions
+
+
+                                                  7% of total
+                        Question     7.1      7.2         7.3      7.4   7.5   Total
+                        Points       3        4           2        8     17    34
+                        Score
+
+
+
+The Michaelis–Menten (MM) mechanism was introduced in 1913 to describe the kinetics of enzyme catal-
+ysis. In this mechanism, enzyme E catalyzes the conversion of substrate S to the product P:
+
+
+                                                     𝑘1       𝑘3
+                                            E + S ⇄ ES → E + P
+                                                     𝑘2
+
+
+
+
+The initial rate for an enzymatic reaction following the MM mechanism is usually given as:
+
+
+
+                                                       𝑣max [S]0
+                                              𝑣0 =                                                      (1)
+                                                      [S]0 + 𝐾𝑀
+
+
+when the initial concentration of E is much lower than the initial concentration of S ([E]0 ≪ [S]0 ). The
+Michaelis constant is defined as 𝐾𝑀 = 𝑘2𝑘+𝑘3 . The initial rate can also be expressed as the product of the
+                                          1
+relative flow 𝑗 and [E]0 :
+
+
+
+                                                    𝑣0 = 𝑗[E]0                                          (2)
+
+
+Note: Questions 7.1 and 7.2 can have one, multiple, or no correct answer(s).

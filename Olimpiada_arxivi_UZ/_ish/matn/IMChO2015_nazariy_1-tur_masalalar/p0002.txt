@@ -1,0 +1,41 @@
+Problem 2
+         Nero Wolfe, a fictional character created by the mystery writer Rex Stout, was not
+only excellent armchair detective but also well-known amateur orchid grower. Some stories,
+devoted to Wolfe, includes description of the greenhouse disinfection using fumigation with
+cyanogas G, Nico Fume and ciphogene. Ciphogene is a fictional fumigant but two others
+were really used for this goal. Cyanogas G (compound A) is a poisonous liquid with b.p.
+26.7°C. For safety, this was producing directly in a greenhouse from the “black cyanide”
+(compound B containing 30.4% of nitrogen). In the pure form, B is a white powder but
+commercial product contains some impurities providing black-gray coloration. In the
+presence of water (even in the wet air) B undergoes hydrolysis producing A and C.
+1.       Write formulae of compounds А – С.
+         At the present time other fumigants are usually applied. These are, in particular,
+phosphine (predominantly for treatment of grain elevators), chloropicrin, pyrethroids, which
+are toxic for insects but non-hazardous for human, as well as other agents. One of the
+methods for the phosphine preparation is the reaction of the aqueous solution or the
+suspension of C with white phosphorus (reaction 1). Chloropicrin (D, it contains 64.7% of
+chlorine by the weight) was for the first time synthesized by Stenhouse in 1848 by the
+reaction of picric acid with bleach powder. In this reaction (reaction 2) chloropicrin was a
+single organic product. Now D is synthesizing from one of two widely used solvents.
+Treatment of solvent E with acetyl nitrate (СН3СОONO2) (reaction 3) and chlorination of
+solvent F in the alkaline medium (reaction 4) produce chloropicrin D.
+2.       Determine compounds D – F. Write equations for reactions 1 – 4.
+         Nico Fume was used as pesticide until now. However, since 1.1.2014 this is putted
+under restraint in the most countries. The active ingredient of Nico Fume is alkaloid (S)-
+nicotine isolated from leaves of tobacco (Nicotiana tabacum). There are many methods for
+synthesis of this alkaloid. One of them is given in the Scheme below.
+                                      PivO OPiv   Piv = (H3C)3CCO
+               1) Mg
+         Br                                       O
+               2)
+                                      PivO         NH2                       N
+              O    O      (COCl)2             OPiv          HCl        CH2O
+                       G            H                   I         J
+     N        3) H3O+      Me2SO       NaBH3CN, AcOH                 HCOOH             N
+                   C9H11NO2 Et3N C9H9NO2            C35H54N2O9 C9H12N2      (S)-nicotine
+3.       Decipher this scheme. Write down structural formulae of compounds G – J,
+accounting for the absolute configuration for the chiral centers.
+
+
+
+                                              -2-

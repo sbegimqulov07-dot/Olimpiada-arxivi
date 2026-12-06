@@ -1,0 +1,34 @@
+Problem 10. Packing of binary crystals
+       The structures of binary crystals can be viewed as the packing of atoms of the first element, and
+the atoms of second element filling into the holes formed by the first one. In the unit cell of the -AgI
+crystal (a = 647.3 pm), I− anions are arranged in a face-centered cubic (fcc) manner, and Ag+ cations
+fill into half of the tetrahedral holes formed by the array of I − anions.
+
+10-1 Label the Ag atoms in the figure below, and calculate the Ag-I bond length and the density of
+     the crystal.
+
+
+
+
+                                            I−        tetrahedral hole
+
+     Upon changing temperature and pressure, the crystal of AgI can be transformed to the NaCl type
+or the CsCl type. when X-rays of wavelength () l54.2 pm were used, X-ray diffraction measured the
+glancing angles() of the (200) reflection (h = 2, k = 0, l = 0) of the two types of crystals to be 14.7°
+                                                 
+and 21.0°, respectively. Bragg’s law: sin  =           h2 + k 2 + l 2
+                                                 2a
+
+10-2 Calculate the unit cell dimensions a and the Ag-I bond lengths of these two types of crystals.
+
+     In the -AgI crystal (a = 504 pm), I− anions are arranged in a body-centered cubic (bcc) manner.
+The tetrahedral and octahedral holes formed by the I− anions are presented below. Under the influence
+of an external electric field, Ag+ cations can move freely across the trigonal holes such as ABC.
+Assuming that I− anions are in contact with each other and both I− and Ag+ are hard spheres.
+
+10-3 Calculate the radius of I−, r(I−), and the maximum radius of Ag+, rmax(Ag+).
+
+
+
+
+   54th IChO – Preparatory Problems                                                                31

@@ -1,0 +1,49 @@
+Problem 20: Work in Thermodynamics
+
+Given 10 liters of an ideal gas at 0° C and 10 atm, calculate the final volume and work done,
+under the following three sets of condition, to a final pressure of 1 atm
+
+20-1    Isothermal reversible expansion
+
+20-2    Adiabatic reversible expansion
+
+20-3    Irreversible adiabatic expansion carried out as follows: Assume the pressure is suddenly
+        released to 1 atm and the gas expands adiabatically at constant pressure.
+
+                                                                                        3
+[Note that the molar heat capacity at constant volume is given by the relation: C v =     R , where R
+                                                                                        2
+is the gas constant.]
+
+
+
+
+Problem 21: Kinetics — Atmospheric Chemistry
+
+The following second-order reaction is important in air pollution.
+
+            2 NO2 → 2 NO + O2
+
+21-1    Derive an integrated relationship between the total pressures in the reaction vessel,
+        originally containing pure NO2, at the time t.
+
+21-2    It was found that when a 2 liter vessel is filled with NO2 at a pressure of 600 mm of Hg and
+        a temperature of 600 °C, the reaction is 50% complete after 3 min.        Calculate the rate
+        constant.
+
+
+
+
+Problem 22: Kinetics and Thermodynamics
+
+The concept of kinetic versus thermodynamic control of reaction products has frequently been
+employed in organic synthesis to direct product formation, for example, in sulfonation, Diels-Alder,
+isomerization and addition reactions.    Here the interconversion of two different products can be
+achieved competitively by controlling the reaction conditions.       It is normally represented as a
+concurrent reaction scheme, as shown below for the case where the reaction of A proceeds
+competitively toward products B and C.
+
+
+
+
+                                                  33

@@ -1,0 +1,32 @@
+         Name______________            Quest. 1 2 3             4       5   6    7     8   9   Total
+ Problem
+    3    Student code________          Marks    3   2 0     27.5        5   0   19.5   4   1    64
+
+          Problem 3. Determination of molecular mass by viscometry (15 points)
+
+Viscosity coefficient is a measure of fluid resistance to flow. It can be determined by measuring
+the rate of liquid flow through a thin capillary. Polymer solution viscosity grows with increasing
+concentration. At constant concentration, stronger solvent-polymer interactions result in more
+expanded polymer coils, and therefore, in higher viscosity.
+Provided the density of the diluted solution of a polymer is equal to that of the solvent, the
+reduced viscosity ηred of the polymer solution with concentration c (g/mL) is defined as follows:
+
+                                                                    ,
+
+where t and t0 are the flow times of the solution and pure solvent, respectively.
+Reduced viscosity for dilute polymer solutions depends on concentration as follows:
+                                                            ,
+with k, a parameter (mL2/g2) and [η], intrinsic viscosity (mL/g). The intrinsic viscosity [η] is
+determined by extrapolation of the reduced viscosity to zero polymer concentration. In general,
+the intrinsic viscosity is related to the molecular mass M of the polymer according to the Mark-
+Kuhn-Houwink equation:
+                                                         ,
+where K and α are the constants for a particular solvent-polymer pair at a certain temperature.
+Thus, M can be derived from the Mark-Kuhn-Houwink equation using experimentally
+determined [η] and reference data for K and α.
+How to work with viscometer
+
+
+
+
+                                               17

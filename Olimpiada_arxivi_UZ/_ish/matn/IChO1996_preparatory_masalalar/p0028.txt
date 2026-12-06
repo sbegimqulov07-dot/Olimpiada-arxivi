@@ -1,0 +1,50 @@
+28a. Olimpiada Internacional de Química - Problemas preparatorios                                www.haibinh.tk
+
+
+
+            PROBLEMA 42.
+            Las moléculas de la serie de tintes de polimetino
+
+
+
+
+            (Donde x = 0, 1, 2,...) tienen un sistema electrónico conjugado π. El espectro de absorción de estos tintes
+surge como resultado de la transición electrónica entre los niveles de energía del sistema π. Los estados electróni-
+cos π son comúnmente descritos usando un modelo simple de una partícula en una caja, donde la molécula se
+representa como una caja unidimensional con paredes infinitamente altas, y los electrones π se mueven libremente
+dentro de esta caja. La energía electrónica en este modelo está dada por:
+                                                                  2   2
+                                                                h n
+                                                         En =                                                           (1)
+                                                                8 mL2
+
+
+            Donde h es la constante de Planck (h = 6.62X10-34 J⋅s), n es el número cuántico principal (el número del
+orbital, n = 1, 2, 3,...), m es la masa del electrón (m = 9.11⋅10-31 kg), L es la longitud de la caja la cual se considera
+igual a la distancia entre los átomos de nitrógeno:
+
+                                                        L = b • l +γ                                                    (2)
+
+
+            Aquí b es el número de enlaces en la cadena entre los átomos de nitrógeno, l es la longitud media de
+enlace en el sistema conjugado, y γ es el parámetro empírico con el cual se considera la extensión del sistema π
+más allá de cada átomo de nitrógeno terminal. Se asume que l y γ son los mismos para todos los tintes en esta serie.
+            La longitud de onda de la luz absorbida en la transición electrónica es:
+
+                                                                hc
+                                                          λ=                                                            (3)
+                                                                ∆E
+
+
+donde c es la velocidad de la luz (c = 3⋅108 m/s), ∆E es la diferencia de energía entre el estado electrónico inicial y
+el final.
+
+
+1.- Para la molécula con una x dada, determine el número total de electrones π en el sistema conjugado entre los
+            átomos de nitrógeno, el número total b de enlaces en el sistema π, y el número N de orbitales ocupados en
+            el estado electrónico basal.
+
+
+
+
+                                                     Page 28 of 37

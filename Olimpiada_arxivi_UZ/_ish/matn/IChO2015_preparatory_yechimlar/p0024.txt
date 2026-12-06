@@ -1,0 +1,44 @@
+IChO-2015                                                 Solutions to Preparatory Problems
+
+2.1. As a base, pyridine binds to acids that are formed during the process (HI and H 2SO4) and
+neutralize them.
+
+
+2.2. The substance must have basic properties – А), С), D).
+
+
+2.3. Reactions of ketones and aldehydes with methanol lead to ketals and acetals. The result is
+overstated, since water is released:
+       RCH=O + 2CH3OH  RCH(OCH3)2 + H2O.
+
+
+Reactions of aldehydes with sulfur dioxide and base give sulfite aldehyde derivative. The result is
+understated, because water is absorbed.
+       RCH=O + SO2 + H2O + Py  [RCH(OH)SO3–]PyH+.
+
+
+Iodine reacts with mercaptans. The result is overstated, since iodine is consumed:
+       2RSH + I2  RSSR + 2HI.
+
+
+Reaction of hydrogen iodide with peroxides:
+       ROOH + 2HI  I2 + ROH + H2O.
+Hydroperoxides produce equivalent amounts of iodine and water. The Karl Fischer titration is free
+from interference. If some other strong oxidizing agents (elemental bromine, chlorine) are present,
+excess SO2 is passed through the sample. This reduces these substances to chloride and bromide
+respectively, which no longer interfere. Other peroxides (percarbonate or diacylperoxide) react
+according to the following equation at different rates:
+       R–CO–O–O–CO–R + 2HI  2RCOOH + I2.
+In this case, determination of water is performed at low temperatures (up to –60°C), so that any
+possible side reactions can be «frozen».
+
+
+3.1. a) First, calculate the amounts of iodine and sulphur dioxide.
+       (I2) = 49 / (2127) = 0.193 mol, (SO2) = 38.5 / 64 = 0.6 mol.
+Iodine is completely consumed. One molecule of iodine reacts with one molecule of sulphur oxide,
+so the theoretical titre is (in mg/mL):
+       m(H2O) = 0.193 / 1000  18 = 3.5 mg / mL.
+
+
+
+                                                  24

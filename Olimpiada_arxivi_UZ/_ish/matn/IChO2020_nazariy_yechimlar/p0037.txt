@@ -1,0 +1,40 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                               Problems & Solutions
+
+
+
+   Problem 4            Question      4.1     4.2    4.3    4.4   4.5   4.6      4.7          Total
+   10% of the
+      total              Points        12     6       6     16      9    9       8              64
+
+
+ Problem 4. Symmetry Does Matter!
+
+There are numerous reactions in organic chemistry that proceed through cyclic transition states
+and these are classified as pericyclic reactions. Woodward–Hoffmann rules, developed by
+Robert B. Woodward and Roald Hoffmann, are used to rationalize stereochemical aspects and
+the activation energy of pericyclic reactions.
+
+
+
+
+                                      Woodward–Hoffmann rules
+                                Electrocyclic reactions                Cycloadditions
+        Number of                               Photochemical                 Photochemical
+                          Thermal ()                         Thermal ()
+         electrons                              (h)                          (h)
+            4n            Conrotatory (con)         Disrotatory     Disfavored          Favored
+       (n = 1, 2, ..)
+           4n+2                                     Conrotatory
+                          Disrotatory (dis)                         Favored             Disfavored
+       (n = 1, 2, ..)
+
+4.1. Fill in the table for reactions (i)–(iii) or products 2–5:
+
+ Reaction                    Product        [? + ?] cycloaddition         or h
+ i                           2
+ ii                          3
+                             4
+ iii
+                             5
+
+                                                                                                          35

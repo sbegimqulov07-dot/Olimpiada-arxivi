@@ -1,0 +1,50 @@
+9-4-3
+(1) From Langmuir isotherm equation
+        V    P
+        
+       Vm 1   P
+    With values of V1 = 0.0692 m3 kg1, P1 = 5.2 kPa, and V2 = 0.0826 m3 kg1, P2 = 13.5 kPa
+    we can solve  = 54.34, Vm = 0.0940 m3 kg1
+(2) Specific surface area
+       S = (0.0940 dm3 g) ÷ (22.4 dm3 mol) × (6.02 × 1023 mol1) × (0.32 × 1018 m2)
+        = 808 m2 g1
+
+
+
+Problem 10. Packing of binary crystals
+10-1
+
+
+
+
+                    3
+       d (Ag  I)    a  280.3 pm
+                   4
+          4M            4*(107.9  126.9)
+                                       8 3
+                                                5.75 g cm3
+          N A a 6.022 10 *(6.473 10 )
+               3            23
+
+
+
+10-2
+    NaCl type:
+        h2  k 2  l 2    154.2* 4                                        a
+    a                                 607.7 pm ;         d (Ag  I)       303.9 pm
+            2sin         2*sin(14.7)                                     2
+    CsCl type:
+             154.2* 4                                    3a
+       a                 430.3 pm ;     d (Ag  I)        372.7 pm
+            2*sin(21.0)                                 2
+10-3
+            Assuming I− anions are in contact with each other
+                          3
+            r (I  )       a  218 pm (bcc)
+                         4
+                                                                     3
+    I− anions form trigonal holes, and AB = a;       BC = AC =         a , Assume AO = BO =CO = x,
+                                                                    2
+
+
+                                                                                                     9

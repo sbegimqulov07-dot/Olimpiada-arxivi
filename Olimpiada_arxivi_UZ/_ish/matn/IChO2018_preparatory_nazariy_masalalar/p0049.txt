@@ -1,0 +1,35 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 23. Synthesis of eremophilone
+Eremophilone, (–)-1a, is a constituent of a commercially available oil with anti-inflammatory and
+relaxing properties, isolated from the Australian Eremophila mitchellii shrub (buddha wood).
+
+
+
+
+The synthesis of enantiomerically pure eremophilone is challenging due to the cis-configuration
+of the two methyl groups and the axial orientation of the isopropenyl group. The synthesis of the
+corresponding diastereomeric mixture 1 starts from ketone 2, which is reacted with
+ethane-1,2-diol under acidic conditions to provide compound A, followed by regioselective
+reduction with a borane–THF complex. Oxidative work-up of the borane intermediate yields
+substance B. Its mild oxidation gives product C, which is reacted stereoselectively in the next
+step with an appropriate λ5-alkylidenephosphane (ylide) D to furnish compound 3. Its reduction
+leads to substance E, which reacts with butyl vinyl ether in the presence of mercury acetate to
+afford compound 4. Heating of compound 4 results in its rearrangement to compound F, which,
+after deprotection, provides dioxo compound G. Final intramolecular aldolization using reagent
+H leads to bicyclic 5 as the key intermediate in the synthesis of eremophilone stereoisomeric
+mixture (1).
+
+
+
+
+23.1 Draw the structures of the products and reagents A–H.
+The key step in the synthesis is a thermal rearrangement of allylic vinyl ether 4, leading
+to compound F. For the reaction to proceed, compound 4 must adopt appropriate orientation I
+to allow for the subsequent sigmatropic transformation.
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu       48

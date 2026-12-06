@@ -1,0 +1,36 @@
+Task 9. Avogadro’s Number
+9.1)    Let v = α3, the volume of the unit cell
+        The number of unit cell in volume V of the silicon sphere = (V/v)
+        If n is the number of silicon atoms in the unit cell, the number of silicon atoms in silicon
+        sphere = n(V/v)
+        The number of moles of Si in the sphere = (W/A)
+        The number of silicon atoms in sphere = moles x NA.
+        i.e.             (W/A).NA = n(V/v)
+                         NA = n(V/v).(A/W)
+
+
+9.2) For a face-centered unit cell, the number of atoms at the 8 corners of cell = 8; the number
+at the 6 faces = 6. Each corner has (1/8) of atom in unit cell and each face has (1/2) of atom. Thus
+total number of Si atoms in unit cell = 8x(1/8) + 6x(1/2) + 4 = 1 + 3 + 4 = 8.
+        n = 8
+
+
+9.3)    The volume v of the unit cell must be in unit of cm3.
+        1 pm = 10-12 m = 10-10 cm
+        NA = 6.022 141 x 1023
+
+
+
+Task 10. Buffer from Biological Acid: Lysine
+Acid Dissociation Constants
+10.1)
+
+
+
+
+        No, the correct form is shown:
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                    10

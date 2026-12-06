@@ -1,0 +1,53 @@
+IChO-2015
+
+
+In this task you will precipitate nickel from its ammonia solution with dimethylglyoxime in the
+presence of citric or tartaric acid as a masking agent* and then determine the metal content by
+complexometric titration with Eriochrome black T as the indicator.**
+
+
+      Notes.
+*At this stage, gravimetric determination of nickel as dimethylglyoximate may be carried out.
+However, it requires drying to constant weight, which may be time consuming.
+**The method gives best results with the alloys containing less than 0.5 mass % of Cu.
+
+Chemicals and reagents:
+    Alloy sample, ~0.5 g, or test solution (a solution containing about 1 g L–1 of Ni2+, 0.5-0.7 g L–1
+     Fe3+, 5-6 g L–1 Cu2+)
+    Diluted nitric acid (1: 1, v/v)
+    Diluted hydrochloric acid (1: 1, v/v)
+    Diluted sulfuric acid (1: 1, v/v)
+    Citric acid or tartaric acid
+    Ammonia solution, concentrated
+    Dimethylglyoxime (10 g L–1 in ethanol)
+    Ammonium chloride, 10%
+    Sodium hydroxide (200 g L–1)
+    Hydrogen peroxide solution, 3%
+    Eriochrome black T (as a mixture with NaCl, 1:100 w/w)
+    Standard 0.05 M EDTA solution: dissolve 18.61 g of solid ethylenediamine tetraacetate
+     disodium dihydrate in 500 mL of distilled water, place the mixture into a measuring flask and
+     dilute to 1 L.
+    Ammonia – ammonium chloride buffer solution, pH 10: dissolve 70 g of solid NH4Cl in 600
+     mL of concentrated (~15 M) ammonia and dilute to 1 L with distilled water.
+    Magnesium sulfate solution (0.05 M): dissolve 12.33 g of solid magnesium sulfate
+     heptahydrate in 500 mL of distilled water and dilute to 1 L.
+
+                                                                                  GHS Hazard
+      Substance                   Name                         State
+                                                                                   Statement
+        HNO3                    Nitric acid              aqueous solution       H290, H314, H318
+                       Ethylenediamine tetraacetate
+    C10H14N2O8Na2                                                              H302, H315, H319,
+                           disodium dihydrate,                 solid
+        ×2H2O                                                                        H335
+                           Na2H2EDTA×2H2O
+        HCl                 Hydrochloric acid            aqueous solution          H314, H318
+       H2SO4                   Sulfuric acid             aqueous solution
+       C6H8O7                   Citric acid                    solid                  H319
+       C4H6O6                  Tartaric acid                   solid            H315, H319, H335
+        NH3                     Ammonia                  aqueous solution         H314, H400
+      C4H8N2O2             Dimethylglyoxime             solution in ethanol           H232
+       NH4Cl              Ammonium chloride              aqueous solution         H302, H319
+       NaOH                 Sodium hydroxide             aqueous solution             H314
+
+                                                  44

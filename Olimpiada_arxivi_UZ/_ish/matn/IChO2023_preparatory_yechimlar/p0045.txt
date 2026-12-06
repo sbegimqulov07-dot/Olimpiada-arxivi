@@ -1,0 +1,54 @@
+        𝑒𝑞   𝑒𝑞     𝑒𝑞   1
+For 𝑓36 = 𝑓34 = 𝑓32 = 3 the schematic graph will be the following:
+
+
+
+
+    15.6.
+For the isotopologues containing exclusively one type of isotope in composition (16O3 and 18O3) the
+only distribution of atoms in the structure exists, therefore the number of isotopomers is equal to one.
+For the isotopologues containing two isotopes of one sort and one isotope of another sort (18O16O2 and
+16 18
+  O O2) the “lonely” isotope can occupy position either in the center or on the edge. Therefore, for
+such isotopologues the number of possible isotopomers is equal to two.
+16
+  O3 -1, 18O16O2-2, 16O18O2-2, 18O3-1
+                                                    number of isotopomers
+              isotopologue
+                                         1                     2                   3
+                   16
+                     O3                  x
+                 18 16
+                   O O2                                        x
+                 16 18
+                   O O2                                        x
+                   18
+                     O3                  x
+
+    15.7.
+                                          3!
+for O3 𝑛 = 3; 𝑚 = 0; 𝑊( 16O3 ) = 𝐶03 = 0!(3−0)! = 1
+   16
+
+                                                      3!
+for 18O16O2 𝑛 = 3; 𝑚 = 1; 𝑊( 18O 16O2 ) = 𝐶13 = 1!(3−1)! = 3
+                                                      3!
+for 16O18O2 𝑛 = 3; 𝑚 = 2; 𝑊( 16O 18O2 ) = 𝐶23 = 2!(3−2)! = 3
+                                               3!
+for 18O3 𝑛 = 3; 𝑚 = 3; 𝑊( 18O3 ) = 𝐶33 =             =1
+                                            3!(3−3)!
+     15.8.
+𝛥𝑟 𝑆 0 = 𝑘𝑏 ∙ 𝑙𝑛3 + 𝑘𝑏 ∙ 𝑙𝑛3 − 𝑘𝑏 ∙ 𝑙𝑛1 − 𝑘𝑏 ∙ 𝑙𝑛1 = 2.97 ∙ 10−23 𝐽 ∙ 𝐾 −1 (17.9 𝐽 ∙ 𝑚𝑜𝑙 −1 ∙ 𝐾 −1 )
+     0          0               0
+𝛥𝑟 𝐺298  = 𝛥𝑟 𝐻298 − 298 ∗ 𝛥𝑟 𝑆298   = −298 𝐾 ∙ 17.9 𝐽 ∙ 𝑚𝑜𝑙 −1 ∙ 𝐾 −1 = −5.33 𝑘𝐽 ∙ 𝑚𝑜𝑙 −1
+          0        0       0
+     −𝛥𝑟 𝐺298 −𝛥𝑟 𝐻298 𝛥𝑟 𝑆298
+𝐾 = 𝑒 𝑅𝑇 = 𝑒 𝑅𝑇 · 𝑒 𝑅 = 𝑒 0 · 𝑒 2𝑙𝑛3 = 9
+
+For calculation where W=1 for 16O3 and 18O3 and W=4 for other isotopologues
+𝛥𝑟 𝑆 0 = 𝑘𝑏 ∙ 𝑙𝑛4 + 𝑘𝑏 ∙ 𝑙𝑛4 − 𝑘𝑏 ∙ 𝑙𝑛1 − 𝑘𝑏 ∙ 𝑙𝑛1 = 3.74 ∙ 10−23 𝐽 ∙ 𝐾 −1 (22.6 𝐽 ∙ 𝑚𝑜𝑙 −1 ∙ 𝐾 −1 )
+     0          0               0
+𝛥𝑟 𝐺298 = 𝛥𝑟 𝐻298  − 298 ∗ 𝛥𝑟 𝑆298   = −298 𝐾 ∙ 17.9 𝐽 ∙ 𝑚𝑜𝑙 −1 ∙ 𝐾 −1 = −6.86 𝑘𝐽 ∙ 𝑚𝑜𝑙 −1
+         0           0          0
+    −𝛥𝑟 𝐺298    −𝛥𝑟 𝐻298    𝛥𝑟 𝑆298
+𝐾=𝑒   𝑅𝑇     =𝑒   𝑅𝑇     ·𝑒    𝑅    = 𝑒 0 · 𝑒 2𝑙𝑛4 = 16

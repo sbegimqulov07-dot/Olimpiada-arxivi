@@ -1,0 +1,52 @@
+                                                                                XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+False morel (Gyromitra esculenta) is another interesting mushroom. Although it was considered
+edible in the past (esculentus means edible in Latin), there is clear evidence that this mushroom is
+poisonous due to the content of gyromitrin (M). This natural compound can be prepared from
+N-methylhydrazine (6):
+
+
+
+
+6.6   Draw the formulae of compounds K–M.
+                                          L                                    M
+       K
+
+
+
+
+                                          4 points for the correct structure   4 points for the correct structure
+       4 points                           −1 point if acetylated               (cis or trans isomer)
+       4 points for formic anhydride      −1 point for multiple acylation      −1 point for aminal (exception
+       2 points for formyl chloride       −2 points if acylated on the         down below)
+                                          other nitrogen atom                  −3 points if the reaction with
+                                                                               acetaldehyde was carried out
+                                                                               on the amidic nitrogen atom
+
+−1 point for each atom with abnormal valence or for each missing hydrogen atom.
+If L is acylated with wrong regioselectivity, then in M aminals, enamines, and iminium salts are accepted with
+no penalty.
+
+
+
+In human body, gyromitrin (M) hydrolyzes and provides N-methylhydrazine (6), which is strongly
+hepatotoxic. Gyromitrin (M) hydrolysis occurs as soon as it enters the acidic environment in human
+stomach where both its amide and imine groups are hydrolyzed.
+Let us focus on the hydrolysis of the amide moiety within the gyromitrin molecule. The vibrational
+wavenumber of the stretching mode of the relevant C−N bond amounts to 1 293.0 cm−1 and the
+potential energy surface does not significantly alter its shape with isotope substitution effect.
+
+
+6.7   Calculate the highest possible hypothetical kinetic isotope effect at the temperature of human
+      body, 37 °C, for the given hydrolysis reaction assuming that both relevant nitrogen and carbon
+      atoms were simultaneously substituted, 14N with the 15N isotope and 12C with the 13C isotope.
+      Consider that only the zero point vibrational energy affects the rate constants. Assume that the
+      molar masses of all isotopes are integers. In all steps consider five significant digits.
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                        44

@@ -1,0 +1,56 @@
+Name:                                                        Code:
+
+
+   Solutions containing MoO2S22–, MoOS32– and MoS42– display absorption peaks in the
+visible wavelength range at 395 and 468 nm. The other ions, as well as H2S, absorb
+negligibly in the visible wavelength range. The molar absorptivities (ε) at these two
+wavelengths are given in the following table:
+
+                             ε at 468 nm         ε at 395 nm
+                             L mol–1 cm–1        L mo–-1 cm–1
+
+             MoS42–               11870                120
+             MoOS32–                    0             9030
+             MoO2S22–                   0             3230
+
+
+
+b. A solution not at equilibrium contains a mixture of MoS42–, MoOS32– and MoO2S22–
+and no other Mo-containing species. The total concentration of all species containing Mo
+is 6.0×10–6 M. In a 10.0 cm absorption cell, the absorbance of the solution at 468 nm is
+0.365 and at 395 nm is 0.213. Calculate the concentrations of all three Mo-containing
+anions in this mixture.
+
+
+MoS42– concentration is determined by absorbance at 468 nm:
+      0.365 = (11870)(10.0)(MoS42–).      (MoS42–) = 3.08×10–6 M         4 points
+
+From conservation of Mo,
+(MoOS32–) + (MoO2S22–) = MoTotal – (MoS42–) = 6.0×10–6 – 3.08×10–6 = 2.9×10–6
+
+By rearrangement,
+         –         –           –
+(MoO2S22 ) = 2.9×10 6 ‒ (MoOS32 )
+
+From optical absorbance at 395 nm,
+
+0.213 =(120)(10.0)(3.08×10–6)+ (9030)(10.0)(MoOS32–) + (3230)(10.0)(MoO2S22–)
+0.213 = (120)(10.0)(3.08×10–6)+ (9030)(10.0)(MoOS32–) + (3230)(10.0)(2.9×10–6 ‒
+                                    (MoOS32–))
+(MoOS32–) = 2.0×10–6 M                                                  4 points
+
+(MoO2S22–) = 2.9×10–6 – (MoOS32–) = 0.9×10–6 M
+
+(MoO2S22–) = 0.9×10–6 M      4 points
+                                                             –
+                                                    MoO2S22 _____
+
+                                                   MoOS32– ______
+
+                                                   MoS42– _______
+
+
+
+                                                                                        18
+        th
+The 44 IChO – Theoretical Examination. The official English version

@@ -1,0 +1,54 @@
+                                                                                  XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+         Theoretical       Question        4.1   4.2     4.3   4.4   4.5      4.6       4.7    4.8       Total
+         Problem 4           Points          2    1      4     2     7        2          3         2      23
+        6% of the total      Score
+
+
+
+Problem 4. Column chromatography of radioactive copper
+64
+ Cu for positron emission tomography is prepared by the bombardment of a zinc target with
+deuterium nuclei (further referred to as the activated target).
+4.1   Write down the balanced equation for the 64Zn nucleus bombardment with deuterium nuclei,
+      giving 64Cu. Specify the corresponding atomic and mass numbers of all species. Disregard the
+      charges.
+
+
+       …              +…               → …                   + …
+
+
+
+
+The activated target is dissolved in concentrated hydrochloric acid (HCl (aq)) to give a mixture
+containing Cu2+ and Zn2+ ions and their respective chlorido complexes.
+
+
+4.2   Calculate the mole fraction of negatively charged copper species with respect to the amount
+      of copper prepared by zinc target activation. Assume [Cl−] = 4 mol dm−3. For the overall
+      complexation constants, β, see Table 1.
+      Before you start the calculation, write down the charges in the upper right boxes:
+
+
+              Cu            [CuCl]                    [CuCl2]                [CuCl3]                   [CuCl4]
+
+Table 1. Overall complexation constants β of Cu and Zn species (charges were omitted in the
+                 [MCl ]
+                      𝑖
+formulas). 𝛽𝑖 = [M]∙[Cl]𝑖 , M = Cu or Zn
+
+
+                              i in [CuCli]                                          i in [ZnCli]
+
+                     1        2         3         4                      1          2          3          4
+
+ βi                2.36     1.49      0.690      0.550               1.60         6.30        12.6       7.90
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                            23

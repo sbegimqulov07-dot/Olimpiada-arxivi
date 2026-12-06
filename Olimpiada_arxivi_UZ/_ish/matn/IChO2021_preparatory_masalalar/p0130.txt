@@ -1,0 +1,52 @@
+Task 7. Separation of blue and red components from a green mixture
+
+In 1903, Tswett reported the first example of chromatography: Leaves were ground and developed on
+filter paper to separate pigments such as chlorophyll, carotenes, and xanthophylls. The term
+chromatography is derived from the Greek chroma, which means ‘color’, and graphein, which means
+‘to write’. While chromatography was initially applied to colored compounds, nowadays, it is also
+applied to colorless compounds.
+Chromatography is a very powerful method to separate the individual constituents of compound
+mixtures. In this task, chromatography is compared to recrystallization, which is another popular
+separation/purification method.
+For that purpose, we will use a mixture of guaiazulene and 4-(phenylazo)phenol (henceforth denoted
+as the ‘mixture’) in this task. Guaiazulene is a natural pigment that is found in some essential oils.
+Given the special electronic structure of the azulene skeleton (vide infra), guaiazulene exhibits a deep
+blue color, which stands in stark contrast to other isomeric naphthalene derivatives. The second
+component of our mixture, 4-(phenylazo)phenol, is a product of one of the simplest diazo coupling
+reactions. Conjugated azo compounds represent an important class of chromophores, and various azo
+dyes have found applications in e.g. the textile and food industry.
+In this task, considering the historic origins of ‘chromatography’, we will separate the two individual
+colored compounds from the ‘mixture’.
+
+
+
+                                                                 N N              OH
+
+                                                            4-(phenylazo)phenol
+                      azulene
+                                        guaiazulene
+
+Chemicals
+ Substance            Name                      State  GHS Codes
+ C15H18               Guaiazulene               Solid  H302
+ C6H5N=NC6H4OH        4-(Phenylazo)phenol       Solid  H302, H315, H319
+ C2H5OH               Ethanol                   Liquid H225, H320
+ C6H14                Hexane                    Liquid H225, H315, H319, H361, H335
+                                                       H336, H304, H401, H372
+ CH3COOC2H5           Ethyl acetate             Liquid H225, H320, H332, H335, H336
+ SiO2                 Silica gel                Solid H351, H402
+                      Sea sand                  Solid
+
+Samples
+A ‘mixture’ for the recrystallization; ca. 1:5 (w/w) mixture of guaiazulene and 4-(phenylazo)phenol.
+A ‘mixture’ for the column chromatography; ca. 1:1 (w/w) mixture of guaiazulene and 4-(phenylazo)-
+phenol.
+
+Solutions
+A solution for the recrystallization; 1:1 (v/v) mixture of ethanol and hexane.
+A solution to charge the sample; 1:1 (v/v) mixture of hexane and ethyl acetate.
+Second eluent; 4:1 (v/v) mixture of hexane and ethyl acetate.
+
+
+
+                                                 127

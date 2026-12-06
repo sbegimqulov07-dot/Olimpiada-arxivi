@@ -1,0 +1,44 @@
+                                                                       Q24-7
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+
+
+    24.9    Draw the cyclic intermediate (J) of the dehydration reaction below.
+
+
+
+
+                                                LG = leaving group
+
+
+
+After concluding the synthesis of the resin-bound peptide to its full length, the peptide is cleaved from
+the resin with concurrent removal of all protecting groups using the following cleavage solution: 95%
+CF3 CO2 H, 2.5% H2 O and 2.5% triisopropylsilane (TIS). The small amount of water and TIS are used as
+additives in order to prevent undesired side reactions involving reactive byproducts generated under
+the strongly acidic cleavage conditions.
+
+
+
+
+The desired peptide provides a signal at 𝑚/𝑧 = 1881 (proton adduct M + H+ ) when analyzed by mass
+spectrometry (MS). If cleavage of the peptide from the resin is carried out with pure CF3 CO2 H (instead of
+the CF3 CO2 H/H2 O/TIS mixture), a side product is observed which shows a signal at 𝑚/𝑧 = 1937 in MS.
+
+    24.10   Explain the formation of the side product. Draw a possible structure of the side product
+            (provide at least two options).
+
+The success of SPPS depends on very high yields of each individual step of the long, iterative sequence of
+reactions. A yield that is considered good for a single synthetic step may become problematic for SPPS
+if repeated many times in the sequence.
+
+    24.11   Calculate the per-cent yield of peptide β-CN f193-209 you would obtain considering the
+            following yields of the individual steps:
+                • resin loading: 90%, Fmoc-deprotection: 90%, coupling: 90%, cleavage from resin:
+                  90%
+                • resin loading: 90%, Fmoc-deprotection: 99%, coupling: 97%, cleavage from resin:
+                  90%

@@ -1,0 +1,43 @@
+   Theoretical      Code:                         Question        1   2    3   4   5   Total
+   Problem 1        Examiner                      Mark            3    7   6   4   7    27
+   5.0 % of the
+       total                                      Grade
+
+
+
+Problem 1. Particles in a box: polyenes
+In quantum mechanics, the movement of π electrons along a neutral chain of
+conjugated carbon atoms may be modeled using the ‘particle in a box’ method. The
+energy of the π electrons is given by the following equation:
+
+
+
+where n is the quantum number (n = 1, 2, 3, …), h is Planck’s constant, m is the mass
+of electron, and L is the length of the box which may be approximated by L = (k +
+2)×1.40 Å (k being the number of conjugated double bonds along the carbon chain in
+the molecule). A photon with the appropriate wavelength  may promote a π electron
+from the highest occupied molecular orbital (HOMO) to the lowest unoccupied
+molecular orbital (LUMO). An approximate semi-empirical formula based on this
+model which relates the wavelength , to the number of double bonds k and constant B
+is as follows:
+
+                       λ (nm) = B                                 Equation 1
+
+1. Using this semi-empirical formula with B = 65.01 nm calculate the value of the
+wavelength  (nm) for octatetraene (CH2 = CH – CH = CH – CH = CH – CH = CH2).
+
+
+1. From the given semi-empirical formula, the wavelength  (nm) is
+calculated as follows:
+
+
+
+                                                                                       3 points
+For octatetraene molecule, with k = 4;            = 260.0 nm
+
+
+
+
+                                                                                               4
+      th
+The 46 IChO – Theoretical Examination. Official English Version

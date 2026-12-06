@@ -1,0 +1,49 @@
+Sources of error
+In some cases, the repolymerization does not readily take place. If there is no observable
+reaction, the mixture should be heated in a water bath for about 10 minutes.
+
+38.1 Determine the experimental yield of the isolated methyl methacrylate in g.
+38.2 Determine the theoretical yield of methyl methacrylate in g.
+38.3 Calculate the yield as a percentage of the theoretical yield.
+38.4 Determine the refractive index of the isolated pure methyl methacrylate.
+38.5 What is the boiling temperature of methyl methacrylate under standard
+     pressure?
+38.6 Write down the polymerization reaction using the decomposition of dibenzoyl-
+     peroxide as the initial step.
+
+
+
+
+Problem 39: Synthesis of para-chlorobenzyl alcohol – an example
+            of the Cannizzaro Reaction
+
+Introduction
+The Italian scientist Stanislao Cannizzaro (1826-1910) was a professor at the Technical
+Institute of Alessandria (1851) and subsequently held professorships at Genoa (1855),
+Palermo (1861), and Rome (1871). In Rome, he also became a member of the senate and
+of the council of public instruction. He is known for his discovery of cyanamide, for obtaining
+alcohols from aldehydes – an organic reaction named after him – and for distinguishing
+between molecular and atomic weights.
+The Cannizzaro reaction is a base-catalyzed disproportionation reaction of aromatic or
+aliphatic aldehydes with no α-hydrogens to the corresponding acid and alcohol. In this
+disproportionation reaction, one molecule of aldehyde oxidizes another to the acid and is
+itself reduced to the primary alcohol. Aldehydes with an α-hydrogen do not react in this
+manner, since for these aldehydes the aldol condensation is much faster.
+
+ Cl                                                    Cl
+                                  H       H  MeOH                                  H       OH
+                                            KOH / H2O
+                         H    +                                                +
+                                      O                                                O
+                    O                                                     OH
+In cases where two different aldehydes are used, the reaction is called a crossed Cannizarro
+reaction. In the present reaction of para-chlorobenzaldehyde with formaldehyde, the latter
+reduces the sooner to the corresponding alcohol, here p-chlorobenzylalcohol, and is itself
+oxidized to formic acid.
+
+List of Equipment
+three-necked flask (250 mL)                                 reflux condenser
+dropping funnel                                             internal thermometer
+magnetic stirrer with heating plate                         magnetic stirrer bar
+
+                                                                                                41

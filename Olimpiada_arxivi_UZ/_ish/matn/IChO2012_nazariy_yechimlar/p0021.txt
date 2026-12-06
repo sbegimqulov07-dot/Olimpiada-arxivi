@@ -1,0 +1,47 @@
+Name:                                                           Code:
+
+
+ii. Calculate the six concentrations making reasonable approximations, giving your
+answers to two significant figures.
+
+
+It is likely that multiple approaches will be found for solving these equations. Here is one
+approach:
+
+The maximum possible H2S concentration is 8.0x10–7 M, the amount formed if complete
+hydrolysis occurs. At this H2S concentration, MoO3S2– is only about 12% of (MoO42–)
+and the remaining thio anions are much less abundant. Therefore, because the problem
+justifies a solution that is precise only to two significant figures, the mass balance
+equations can be truncated:
+
+2.0×10–7 = (MoO3S2–) + (MoO42–)         (Mo mass balance)
+8.0×10–7 = (MoO3S2–) + (H2S)            (S mass balance)
+
+Subtracting the first from the second and rearranging gives:
+       (MoO42–) = (H2S) - 6.0×10–7
+
+Likewise, the S mass balance can be rearranged,
+      (MoO3S2–) = 8.0×10–7 – (H2S)
+
+Employing the equilibrium constant for the reaction involving MoO42– and MoO3S2–
+                                               [                     ]
+                                                  [                     ]
+
+Rearrangement and solution by the quadratic formula gives (H2S). Back substitution gives
+the remaining concentrations.
+
+
+
+
+H2S __7.8×10–7 M __ MoO42– ___1.8×10–7 M             ___       MoO3S2–___2.1×10–8 M___
+
+MoO2S22– ___1.0×10–9 M        MoOS32– ___8.1×10–11 M___ MoS42– ___4.9×10–12 M___
+
+2 points each answer; 12 points total
+
+
+
+
+                                                                                          20
+        th
+The 44 IChO – Theoretical Examination. The official English version

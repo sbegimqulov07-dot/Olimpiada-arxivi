@@ -1,0 +1,43 @@
+30th International Chemistry Olympiad Preparatory Problems
+      ii). The residual activity of the 1 mL dose after a further hour would be
+               It = 9.84 × 105 Bq × e–(1/78.25) = 9.72 × 105 Bq.
+
+            Comparison of this activity, with that observed for the 1 mL blood sample,
+            yields the dilution factor:
+            Dilution factor = 9.72 × 105 / 105.6 = 9201.
+            The patient's blood volume is thus 9.20 litres.
+
+PROBLEM 19.
+a).   Metallic uranium has an oxidation state of zero, by definition. Oxidation states
+      for the other species: U(III) [U3+]; U(IV) [U4+]; U(V) [UO2+]; U(VI) [UO22+].
+
+b).   The conditions described are standard conditions, so we can use standard
+      reduction potentials to determine in which directions the reactions are
+      spontaneous. We must also consider the reduction step:
+            2H+ + 2e                →     H2                       E°=0.000 V by definition.
+
+      Two half-reactions involve metallic U:
+            U3+ + 3e                →     U
+            UO22+ + 4H+ + 6e        →     U + 2H2O
+
+      these will form the starting points for oxidation of the uranium:
+            2U + 6H+                →     2U3+ + 3H2               E°cell=+1.798 V
+            U + 2H+ + 2H2O          →     UO22+ + 3H2              E°cell=+1.444 V
+
+      Regardless of which of these processes is favoured, neither of the 'primary
+      products', U3+ or UO22+, is the ultimate product.
+
+      U(III) is spontaneously oxidized to U(IV):
+            2U3+ + 2H+              →     2U4+ + H2                E°cell=+0.607 V
+
+      while U(VI) is spontaneously reduced to either U(IV) or U(V):
+            UO22+ + 2H+ + H2 →            U4+ + 2H2O               E°cell=+0.327 V
+            2UO22+ + H2             →     2UO2+ + 2H+              E°cell=+0.062 V
+
+      and U(V) is also spontaneously reduced to U(IV):
+            2UO2+ + 6H+ + H2 →            2U4+ + 4H2O              E°cell=+0.620 V
+      Since U4+ is the only species which cannot spontaneously react with H+ or H2,
+      this is the species which will ultimately predominate in aqueous solutions under
+      these conditions.
+
+76                                                         Melbourne, Australia, July 1998

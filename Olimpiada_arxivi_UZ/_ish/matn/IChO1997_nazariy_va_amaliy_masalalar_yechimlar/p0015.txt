@@ -1,0 +1,40 @@
+      Note: A5 represents the furanose (5-membered ring) form of carbohydrate A.
+              A6 represents the pyranose (6-membered ring) form of carbohydrate A.
+              B5 represents the furanose (5-membered ring) form of carbohydrate B.
+              B6 represents the pyranose (6-membered ring) form of carbohydrate B.
+              C5 represents the furanose (5-membered ring) form of carbohydrate C.
+              C6 represents the pyranose (6-membered ring) form of carbohydrate C.
+
+
+
+        A6-B6-C5                            B6-C6-A5                        C6-A6-B5
+
+        A6-B5-C6                            B6-C5-A6                        C6-A5-B6
+
+        A5-B6-C6                            B5-C6-A6                        C5-A6-B6
+
+
+                                                                 Name
+
+                                                    Identification Code
+
+                                                                 Team
+
+                                          SOLUTION 2
+
+
+i)    Reaction order for Proposal A:
+
+
+      Reaction order for Proposal B:
+
+
+
+ii)   Reaction order for the two-step mechanism:
+
+      Derivation of the appropriate rate law:
+
+
+
+
+                                                3

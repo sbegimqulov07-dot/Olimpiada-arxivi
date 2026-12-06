@@ -1,0 +1,51 @@
+                                              Problem 4
+                                               (15 points)
+                      Graph paper is provided for your optional use in this question.
+                        If you choose to use it, print your name and identification
+                            code in the upper right corner of the graph paper.
+
+                                     ****************************
+
+
+HIn is a weakly acidic indicator.
+
+
+                              HIn + Na+OH-                      Na+In- + H2O
+                                              also written as
+                                        HIn               In- + H+
+
+
+At normal temperatures, the acid dissociation constant for this indicator is Ka = 2.93 x 10-5.
+
+
+The absorbance data (1.00 cm cells) for 5.00 x 10-4 M (mol dm-3) solutions of this indicator in
+strongly acidic and strongly alkaline solutions are given in the following table.
+
+
+         Absorbance Data (A)
+
+
+, nm    pH = 1.00 pH = 13.00
+
+
+  400         0.401                 0.067
+  470         0.447                 0.050                                             Orange
+  485         0.453                 0.052                                                        Yellow
+  490         0.452                 0.054                              Red
+  505         0.443                 0.073
+  535         0.390                 0.170                                                                 Green
+  555         0.342                 0.342
+  570         0.303                 0.515                             Violet
+  585         0.263                 0.648
+                                                                                                  Blue
+  615         0.195                 0.816                                           Indigo
+  625         0.176                 0.823
+  635         0.170                 0.816
+  650         0.137                 0.763
+  680         0.097                 0.588
+                                                                                               continued…
+
+
+
+
+                                                 -6-                                                       6

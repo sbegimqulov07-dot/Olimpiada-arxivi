@@ -1,0 +1,43 @@
+19. Nitrogen fixation
+Dissociating the N 2 molecule requires 945 kJ/mol. The high bond energy results in
+nitrogen being inert and not very reactive. In the early 20th century, Haber and Bosch
+pioneered a method involving N 2 reacting with H 2 to produce NH 3 . However, their
+process requires high pressure and temperature to break the strong N≡N bond.
+Overcoming this challenge is crucial as it would mark a significant advancement in
+artificial nitrogen fixation.
+To understand this reaction, it's important to grasp the basics of nitrogen orbitals and
+bonding.
+19.1.   Draw the MO diagram of N 2 . Indicate the HOMO and LUMO of the molecule.
+One approach to break the N≡N bond is to connect nitrogen atoms with an organometallic
+species that's similar in terms of electronic structure. This concept predicting interactions
+between metals and main group elements is called the isolobal analogy.
+For instance, the CH 3 fragment and Mn(CO) 5 are isolobal because they both possess a
+single unpaired electron. They are also one electron away from a closed shell: 8 electrons
+for carbon and 18 electrons for manganese.
+
+
+
+
+The looped arrow is used to denote two species that are isolobal.
+In the nitrogen fixation context, we will employ a molybdenum complex D that is isolobal
+to the nitrogen atom in N 2 .
+To synthesize this complex, we start with MoCl 5 based on the scheme below:
+
+                     Sn                         Sn                          THF
+          MoCl5               MoCl4(OEt2)2               MoCl3(THF)3
+                    Et2O                       THF                           O
+
+
+
+
+19.2.   Give the oxidation state of Mo and the d-electron count in each of the three
+        compounds.
+
+
+The next schemes show the steps to synthesize the ligand for the complex and the
+combination of the ligand and the metal.
+
+
+
+
+56th IChO Preparatory Problems                                                           94

@@ -1,0 +1,27 @@
+                                                                              Code: XXX-01
+
+Grading scheme for the titration results
+
+                Master      Value (M.V.)
+
+
+
+
+                                                   Max grade
+          y        A               B           z
+If A< Value < B, then Grade = Max grade
+If Value < y, then Grade = 0, If Value > z, then Grade = 0
+If y < Value < A, then Grade = Max grade  (Value – y)/(A – y)
+If B < Value < z, then Grade = Max grade  (z – Value)/(z – B)
+
+
+                                                                                  Max
+ Question M.V., mL                 A, mL    В, mL              y, mL   z, mL
+                                                                                  grade
+ 2.2.1.       10.0                 9.9      10.15              9.8     10.4       30p
+ 2.3.1.       Theoretical values   0.1     +0.3               0.3    +0.8       30p
+
+
+
+
+48th IChO Practical Tasks, Official English version                                       6

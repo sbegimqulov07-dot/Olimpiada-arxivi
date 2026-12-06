@@ -1,0 +1,64 @@
+                                                3 H2
+
+
+
+     3 H2
+                                                    Eres = 152.5 kJ mol-1
+
+
+
+
+                                                                            3 × 119,7 kJ mol-1
+
+       206.6 kJ mol-1
+
+
+
+
+Problem 4. Use of dihydrogen: fuel cells
+1. At the anode:    H2(g) = 2 H+(aq) + 2 e−
+   At the cathode: 1/2 O2(g) + 2 H+(aq) + 2 e− = H2O(l)
+   Global reaction: H2(g) + 1/2 O2(g) = H2O(l)
+
+2. U = E°(O2(g)/H2O(l)) – E°(H+(aq)/H2(g)) = 1.23 V
+
+3. The temperature and the pressure of the system are fixed. Hence, the maximum energy that
+   can be recovered from a system is computed from Gibbs free energy.
+   ∆combG°298K(H2(g)) = –n F U = –2 × 96485 × 1.23 = ‒237 kJ mol–1
+
+4. E being the energy to be produced:
+                       𝐸
+   n(H2(g)) = ∆           (H (g))
+                                  = 3.0·102 mol
+                    𝐺°   comb    298K     2
+             𝑛H2(g) 𝑅𝑇       3.0·102 × 8.31 × 298
+     V=                  =                          = 7.5 m3
+                 𝑃                 1.0·105
+
+5.
+                                                           ΔcombH°298K(H2(g))
+            H2(g) (298 K) + 1/2 O2(g) (298 K)                                           H2O(l) (298 K)
+
+     ΔfH°298K(H2O(g))
+                                                                                                 C°p(H2O(l)) × (298 – 373)
+
+
+                H2O(g) (298 K)                      H2O(g) (373 K)                    H2O(l) (373 K)
+                             C°p(H2O(g)) × (373 – 298)                – ΔvapH°373K(H2O)
+
+
+     ∆combH°298K(H2(g)) = ∆fH°298K(H2O(g)) + C°PH2O(g) (373 ‒ 298) ‒ ∆vapH°373K(H2O) +
+     C°PH2O(l) (298 ‒ 373)
+     ∆combH°298K(H2(g)) = ‒241.8 + 33.6·10‒3 × (373 – 298) ‒ 40.66 + 75.3·10‒3 × (298 – 373)
+     ∆combH°298K(H2(g)) = ‒286 kJ mol‒1
+
+     Thus, the thermodynamic eﬃciency of the dihydrogen fuel cell is:
+                     ∆comb 𝐺°298K (H2 (g))      −237
+     𝛾thermo =                      (H ( ))
+                                            =           = 0.83
+                     ∆comb 𝐻°298K       2 g     −287
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                                             8

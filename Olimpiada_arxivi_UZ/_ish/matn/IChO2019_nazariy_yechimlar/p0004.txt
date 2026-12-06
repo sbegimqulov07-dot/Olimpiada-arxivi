@@ -1,0 +1,61 @@
+                                                                                 Candidate: AAA-1
+
+
+Physical constants and equations
+
+In these tasks, we assume the activities of all aqueous species to be well approximated by their
+respective concentration in mol L−1. To further simplify formulas and expressions, the standard
+concentration c° = 1 mol L−1 is omitted.
+
+Avogadro's constant:                                     NA = 6.022∙1023 mol−1
+Universal gas constant:                                  R = 8.314 J mol−1 K−1
+Standard pressure:                                         p° = 1 bar = 105 Pa
+Atmospheric pressure:                           Patm = 1 atm = 1.013 bar = 1.013∙105 Pa
+Zero of the Celsius scale:                                       273.15 K
+Faraday constant:                                       F = 9.6485∙104 C mol−1
+Watt:                                                          1 W = 1 J s−1
+Kilowatt hour:                                              1 kWh = 3.6∙106 J
+Planck constant:                                           h = 6.6261∙10−34 J s
+Speed of light in vacuum:                                  c = 2.998∙108 m s−1
+Elementary charge:                                         e = 1.6022∙10−19 C
+Electron-volt                                            1 eV = 1.6022∙10−19 J
+Electrical power:                                               P = ΔE × I
+Power efficiency:                                           η = Pobtained/Papplied
+Planck-Einstein relation:                                     E = hc/λ = hν
+Ideal gas equation:                                              pV = nRT
+Gibbs free energy:                                             G = H − TS
+                                                            ΔrG° = −RT lnK°
+                                                            ΔrG° = −n F Ecell°
+                                                         ΔrG = ΔrG° + RT lnQ
+Reaction quotient Q for a reaction                               [C]c [D]d
+a A(aq) + b B(aq) = c C(aq) + d D(aq):                       Q=
+                                                                 [A]a [B]b
+                                                                         [A− ]
+Henderson−Hasselbalch equation:                           pH = pKa + log
+                                                                         [AH]
+                                                                 o RT
+Nernst–Peterson equation:                                   E = E - zF ln𝑄
+     where Q is the reaction quotient                             RT
+                                                    at T = 298 K, F ln10 ≈ 0.059 V
+     of the reduction half-reaction
+Beer–Lambert law:                                                A = εlc
+
+Rate laws in integrated form:
+- Zero order:                                                [A] = [A]0 − kt
+- First order:                                             ln[A] = ln[A]0 − kt
+- Second order:                                            1/[A] = 1/[A]0 + kt
+                                                                  ln2
+Half-life for a first order process:
+                                                                   𝑘
+                                                                   ∑i 𝑁i 𝑀i
+Number average molar mass Mn:                               𝑀n =
+                                                                     ∑i 𝑁i
+                                                                   ∑i 𝑁i 𝑀i2
+Mass average molar mass Mw:                                 𝑀w =
+                                                                   ∑i 𝑁i 𝑀i
+                                                                     Mw
+Polydispersity index Ip:                                       Ip =
+                                                                     Mn
+
+
+51st IChO – Theoretical Exam                                                                   4

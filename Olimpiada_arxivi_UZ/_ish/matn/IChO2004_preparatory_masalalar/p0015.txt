@@ -1,0 +1,51 @@
+            No.                                                       No.
+                                  H               H
+                                                                                  H       H2C        CH2 H
+                   ...   O        ...     Zn      ...   O       ...                   +                         +
+                                                                            ...   O       ...   Zn    ...   O       ...
+                          H                             H                     H3C         CH3
+                              +                             +
+                   ...   O        ...     Zn      ...   O       ...
+                                                                            ...   O       ...   Zn    ...   O       ...
+                         H2C            CH2                                                     H           H
+
+                                                                                                 -              +
+                          H                             H                   ...   O       ...   Zn    ...   O       ...
+
+                              +                             +
+                   ...   O        ...    Zn  ...        O       ...
+                                         CH3
+
+                          H              CH2
+
+                              +               -
+                   ...   O        ...     Zn      ...   O       ...
+
+
+
+
+θ(H) describes the fraction of surface sites that are occupied by hydrogen atoms, θ(C2H4)
+describes the fraction of surface sites that are occupied by ethylene molecules and θ(C2H5)
+describes the fraction of surface sites that are occupied by the adsorbed intermediate.
+7.2   Which of the following rate equations is correct, if the hydrogenation of the
+      adsorbed intermediate is the slowest step of the reaction?
+      (1)         r = k· θ(H)
+      (2)         r = k· θ(C2H4)
+      (3)         r = k· θ(H)· θ(C2H4)
+      (4)         r = k· θ(H)· θ(C2H5)
+
+
+
+When zinc oxide is used as a catalyst, the hydrogenation of ethylene is blocked by water.
+7.3   Explain this blocking by drawing the interaction between water and the catalyst
+      analogous to that of task 1 of this problem.
+
+If a metal catalyzes the hydrogenation of alkenes, isomer alkenes are formed in a side
+reaction. When D2 reacts with 1-butene the side products 1 and 2 will form.
+7.4   Complete the reaction scheme on the next page and write down the structures of
+      the intermediates.
+
+
+
+
+                                                                                                                          13

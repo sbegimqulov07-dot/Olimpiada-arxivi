@@ -1,0 +1,40 @@
+53rd International Mendeleev Olympiad, 2019                                                Saint Petersburg
+1st theoretical tour                                                                              Solutions
+Problem 8 (author Beklemishev M.K.)
+1.    a)        CO2 + 2NH3 + H2O = (NH4)2CO3
+      b)        4NH3 + 6CH2O = (CH2)6N4 + 6H2O
+      с)        4NH4+ + 6CH2O + 4ОН– = (CH2)6N4 + 10H2O              (1 point for each, 3 points in total)
+2.    Plugging [H+] = 1∙10–8 into the expressions for the first and second ionization constants of
+carbonic acid, we can get: [HCO3–] / [H2CO3] = 43 and [CO32–] / [HCO3–] = 0.0047, which implies
+that at pH 8 hydrocarbonate ion dominates (1 point).
+3.    a) A part of alkali reacts with ammonium carbonate, the amount of which is equivalent to the
+amount of absorbed CO2 (ammonia is then bound by formaldehyde): OH– + NH4+ = NH3 + H2O
+(0.5 points).
+      Barium precipitates carbonate ion: Ba2+ + CO32– = BaCO3↓ (0.5 points; it can be shown that
+at pH 8 carbonate is quantitatively precipitated from ~ 0.1 M Ba2+ salt solution).
+      After precipitation of carbonate, HCl is consumed only for the titration of the excess of alkali
+(H+ + OH– = H2O, 1 point), but not for the titration of carbonate. Thus, the barium salt eliminates
+the side reaction of HCl with carbonate ion (0.5 points).
+      b) Hydrochloric acid would be spent, firstly, for the titration of excess alkali: H+ + OH– =
+H2O (0.5 points) and, secondly, for the reaction with carbonate (with the formation of
+hydrocarbonate, because, according to paragraph 2, this is the predominant form at the end point of
+the titration): H+ + CO32– = HCO3– (1 point; a total of 2.5 points for items 3a, b).
+4.    a) The difference between the volumes of the acid and the alkali is 0.20 mL. Since the
+concentrations of the acid and the alkali are equal, the difference corresponds to the volume of
+alkali spent for the deprotonation of ammonium ion. Thus, с(СО2) = 0.20 mL ·0.5000 М NaOH /
+5.00 mL of the sample ∙ 2 (from the stoichiometry of the ammonium carbonate formation reaction)
+= 0.010 М (1 point).
+      b) In the absence of a barium salt, as shown above, the following reaction would proceed:
+H+ + CO32– = HCO3–, i.e. an amount of acid equal to carbonate would be additionally spent (0.01 M);
+therefore, the volume of HCl would be: 0.01 M ∙ 5 mL (sample volume) / 0.50 M (HCl
+concentration) = 0.10 mL HCl, totally 9.80 + 0.10 = 9.90 mL of HCl (1 point).
+5.    a) Hydrolysis of hexamethylenetetramine occurs; it is a reaction reverse to its formation, in
+which the protons are spent:
+                          (CH2)6N4 + 4H+ + 6H2O = 4NH4+ + 6CH2O (1 point)
+      b) Answer 2 (it would grow, and grow stronger than for a mixture with pH 4.0), since, judging
+by the reaction equation, hydrolysis will proceed faster in a more acidic medium (0.5 points).
+
+
+
+
+                                                 - 17 -

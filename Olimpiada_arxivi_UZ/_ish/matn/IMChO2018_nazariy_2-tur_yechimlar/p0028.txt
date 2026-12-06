@@ -1,0 +1,40 @@
+52nd International Mendeleev Olympiad, 2018                                                Minsk
+2nd theoretical tour                                                                    Solutions
+
+
+                     SECTION V. INORGANIC CHEMISTRY
+Problem 1 (author Likhanov M.S.)
+1.    A metal is Re. This is not difficult to show from the calculation of the composition of I
+compound:
+m(K) = 0.1065·1101.33 = 117.29, n(K) = 3
+m(Cl) = 0.3863·1101.33 = 425.44, n(Cl) = 12
+m(A) = 0.5072·1101.33 = 558.59 и при n(A) = 3 M(A) = 186.2 therefore A metal is Re. And I
+compound is K3Re3Cl12.
+      Rhenium reacts with concentrated hydrogen peroxide forming perrhenic acid (the oxidation
+state of rhenium in it is maximal):
+                              2Re + 7H2O2 = 2HReO4 + 6H2O, B – HReO4.
+      In reaction with ammonia, ammonium perrhenate is formed, from which metallic rhenium is
+produced in industry:
+                                HReO4 + NH3 = NH4ReO4, C – NH4ReO4
+         2NH4ReO4 + 7H2 = 2Re + 2NH3 + 8H2O or 2NH4ReO4 + 4H2 = 2Re + 2N2 + 8H2O
+      In acidic medium, perrhenates oxidize under the action of strong reducing agents, for
+example, iodides:
+             2NH4ReO4 + 6NH4I + 16HCl = 2(NH4)2[ReCl6] + 3J2 + 4NH4Cl + 8H2O или
+ 2NH4ReO4 + 9NH4I + 16HCl = 2(NH4)2[ReCl6] + 3NH4J3 + 4NH4Cl + 8H2O, D – (NH4)2[ReCl6]
+The fusing of (NH4)2[ReCl6] with potassium hydroxide leads to the formation of potassium renite
+and ammonia:
+               (NH4)2[ReCl6] + 8KOH = K2ReO3 + 6KCl + 2NH3 + 5H2O, E – K2ReO3
+In reaction of liquid SOCl2 and renites, [ReCl6]2- complexes are obtained, which solutions are
+green:          K2ReO3 + 3SOCl2 = K2ReCl6 + 3SO2, F – K2ReCl6
+The oxidation of tetravalent rhenium complexes with hydrogen peroxide leads again to perrhenates
+formation:      2K2ReCl6 + 10NH3 + 3H2O2 +2H2O = 2NH4ReO4 + 4KCl + 8NH4Cl.
+      Rhenium forms many halides. Chlorination at a temperature of 400°C produces
+rhenium(V)chloride. The composition can also be easily determined from the given crystal
+structure: two octahedra [ReCl6] bound along the edge have the general formula Re2Cl10, from
+which the formula of rhenium (V) chloride follows:
+                                     2Re + 5Cl2 = 2ReCl5, G – ReCl5.
+      Melting of ReCl5 with potassium chloride leads to the K2ReCl6 formation, while the rhenium
+oxidation state decreases from an unstable +5 to a more stable +4, which also corresponds to the
+statement of the problem (in the G, F range the rhenium oxidation state decreases):
+
+                                                  - 28 -

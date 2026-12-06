@@ -1,0 +1,52 @@
+Name:                                                            Code:
+
+
+The true structure is actually orthorhombic (a ≠ b ≠ c), but it is approximately tetragonal,
+with a  b  (c/3).
+
+b. A sample of YBCO with  = 0.25 was subjected to X-ray diffraction using Cu K
+radiation ( = 154.2 pm). The lowest-angle diffraction peak was observed at 2 = 7.450º.
+Assuming that a = b = (c/3), calculate the values of a and c.
+
+
+                                        sin  = n/2d
+                               d = (1)(154.2 pm)/2sin(3.725º)
+                                        d = 1187 pm
+                             Lowest-angle => d = longest axis = c
+                                        c = 1187 pm
+                                      a = c/3 = 396 pm
+
+8 points for calculating d; 6/8 points if student uses  in radians and reports a positive
+value (0/8 points if negative distance); 6/8 points if uses 2 instead of .
+6 points for correctly assigning a and c.
+
+14 points total
+
+                                                               a = 396 pm
+
+                                                               c = 1187 pm
+
+
+c. Estimate the density of this sample of YBCO (with  = 0.25) in g cm-3. If you do not
+have the values for a and c from part (b), then use a = 500. pm, c = 1500. pm.
+
+
+
+                 Vunit cell = a  b  c = 3a3 = 3(396 pm)3 = 1.863  10-22 cm3
+                munit cell = (1/NA)(88.91 + 2×137.33 + 3×63.55 + 6.75×16.00)
+               munit cell = (662.22 g/mol)/(6.0221  1023 mol-1) = 1.100  10-21 g
+                Density = (1.100  10-21 g)/(1.863  10-22 cm3) = 5.90 g cm-3
+
+4 points for V
+4 points for munit cell
+2 points for 
+                                                                       Density = 5.90 g cm-3
+10 points total
+
+
+d. When YBCO is dissolved in 1.0 M aqueous HCl, bubbles of gas are observed
+(identified as O2 by gas chromatography). After boiling for 10 min to expel the dissolved
+
+                                                                                             22
+        th
+The 44 IChO – Theoretical Examination. The official English version

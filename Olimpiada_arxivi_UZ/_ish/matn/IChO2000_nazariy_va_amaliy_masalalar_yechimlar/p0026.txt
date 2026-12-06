@@ -1,0 +1,40 @@
+Name                                    Student Code
+
+
+32nd IChO • Problem 6                                                              12 points
+
+
+Hard Water
+
+
+
+
+In Denmark the subsoil consists mainly of limestone. In contact with ground water containing
+carbon dioxide some of the calcium carbonate dissolves as calcium hydrogen carbonate. As a
+result, such ground water is hard, and when used as tap water the high content of calcium
+hydrogen carbonate causes problems due to precipitation of calcium carbonate in, for example,
+kitchen and bathroom environments.
+
+Carbon dioxide, CO2, is a diprotic acid in aqueous solution. The pKa-values at 0 °C are:
+     CO2(aq) + H2O(l)        HCO3– (aq) + H+(aq)                        pKa1 = 6.630
+           –
+     HCO3 (aq)       CO3 (aq) + H+(aq)
+                          2–
+                                                                        pKa2 = 10.640
+
+The liquid volume change associated with dissolution of CO2 may be neglected for all of the
+following problems. The temperature is to be taken as being 0 °C.
+
+1-1   The total concentration of carbon dioxide in water which is saturated with carbon dioxide
+      at a carbon dioxide partial pressure of 1.00 bar is 0.0752 M.
+      Calculate the volume of carbon dioxide gas which can be dissolved in one litre of water
+      under these conditions.
+
+The gas constant        R = 8.314 J mol–1 K–1 = 0.08314 L bar mol–1 K–1
+
+       L
+
+
+
+
+17/09/09-13:21                                                                             26 of 56

@@ -1,0 +1,60 @@
+                                                                               Q1-6
+Practical
+
+
+
+                                                                                          English (Official)
+
+
+    1.2.    Based on your observations, identify the spots containing the neutral molecu-         5 pt
+            lar species. Select the indicator which has a neutral form, and tick the eluent(s)
+            where that indicator forms a neutral species.
+            SOLUTION:
+            We are searching for an acidic form, with high retention factor. The colorless
+            (acidic) form of thymolphtalein [TP, D, 2 p] runs very close to the solvent line on
+            every plate. That is the neutral molecule in all three eluents. (3 p).
+
+
+
+    1.3.    Based on your observations, identify the spot(s) containing dianions of their         4 pt
+            respective indicator molecule.
+            SOLUTION:
+            The dianions must be basic forms, with low Rf values. Most of the spots have Rf
+            values above 0.5, only the basic forms of BG (C) and PR (A) are below 0.5. These
+            are the dianions strongly interacting with the polar substrate (2×2 p). [TB (B)
+            in pure isopropyl alcohol also has a low retention factor, but the spot is yellow
+            indicating thet this is the acidic form.]
+
+
+
+Identification experiments
+
+
+Four centrifuge tubes, marked with capital letters A–D, contain methanolic solutions of the four indica-
+tors. Each one comes with a plastic pipette. The concentrations of the indicator solutions are such that
+one drop of the indicator solution is sufficient to stain several cm𝟥 of solution.
+
+                                                                                             𝟥
+There are eight large centrifuge tubes numbered 1–8. Each tube contains a 𝟢.𝟣 mol/dm aqueous so-
+lution of one of the following eight compounds. Perform experiments to identify the content of the
+unknown solutions.
+
+                                                                                   𝟥
+You can use the indicator solutions A–D, hydrochloric acid (also at 𝟢.𝟣 mol/dm ) and distilled water in
+addition to the unknown solutions.
+
+                H3 BO3               (COOH)2                  H3 PO4           CH3 CH2 COOH
+               NaH2 PO4                NaOH                CH3 CH2 COONa           Na3 PO4
+
+
+
+Hint: The test tube rack has labeled positions (A1-E12).
+
+
+Dissociation data
+
+
+H3 BO3 ∶ pK𝑎 = 9.15
+
+
+H3 PO4 ∶ pK𝑎1 = 2.15, pK𝑎2 = 7.20, pK𝑎3 = 12.35

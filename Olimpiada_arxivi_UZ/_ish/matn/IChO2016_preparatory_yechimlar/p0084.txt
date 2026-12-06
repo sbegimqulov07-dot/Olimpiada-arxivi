@@ -1,0 +1,48 @@
+f)   Of course not. Our calculations have identified the most stable compound when
+     oxygen is in excess. Should we compare the reactions of 1 mol O2 with various
+     amounts of metals, the oxide would always be at the top. Potassium peroxide and
+     superoxide are easily reduced by an excess of metallic potassium, e.g.:
+     KO2 + 3 K = 2 K2O
+
+g)   For the alkali metals to form a cation M2+ would require the removal of an electron
+     from an inner electron shell which needs disproportionately large amounts of energy
+     (on the order of 3000-5000 kJ/mol).
+
+h)   MO: –3567 kJ/mol, MO2: –3136 kJ/mol. The difference is greater than in the case of
+     Li. Clearly the oxide is the favoured product.
+
+i)   Barium, which has the largest cation. According to our model, the peroxide is stable if
+     the difference between the lattice energies of the oxide and the peroxide is smaller
+     than the difference between the enthalpies of formation of O2– and O22–, i.e.,
+     351 kJ/mol.
+                  8                 8
+     107000            − 107000          < 351
+              r+ + 140          r+ + 173
+     Hence we obtain r+ > 127.7 pm, which is in good agreement with the experimental
+     findings: the ionic radius of Sr2+ is 118 pm, that of Ba2+ is 135 pm.
+
+j)   The relatively small attraction force that the outer electrons experience from the core
+     in the atoms of alkali metals. This results, on the one hand, in low ionization energies
+     and, on the other hand, in cations of large size. As we have shown, peroxides and
+     superoxides are formed if the counterions are large enough.
+
+
+Problem 24
+a)   H2(g) + Cl2(g) = 2 HCl(aq)
+     Pb(s) + 2 HCl(aq) = H2(g) + PbCl2(s)
+     PbCl2(s) + K2SO4(aq) = PbSO4(s)+ 2 KCl(aq)
+
+b)   For the first cell:
+     ∆rHº = –334.4 kJ/mol, ∆rSº = –240.8 J mol–1K–1, ∆rGº = –262.6 kJ/mol
+     Eºcell = –∆rGº/(n·F) = 1.361 V
+     For the second cell:
+     ∆rHº = –25 kJ/mol, ∆rSº = 127.3 J mol–1K–1, ∆rGº = –62.9 kJ/mol
+     Eºcell = 0.326 V
+     For the third cell:
+     ∆rHº = 14.4 kJ/mol, ∆rSº = 105.4 J mol–1K–1, ∆rGº = –17.0 kJ/mol
+     Eºcell = 0.088 V
+
+
+
+
+84

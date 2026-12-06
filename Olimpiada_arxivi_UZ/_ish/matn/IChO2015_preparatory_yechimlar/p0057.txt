@@ -1,0 +1,53 @@
+IChO-2015                                                              Solutions to Preparatory Problems
+
+alkylation typically leads to a complex mixture of products, which both reduces the product yield
+and makes its isolation complicated.
+
+
+By contrast, the Friedel-Crafts acylation always affords a sole product of the known structure.
+
+
+4.     Acid halides are often used as acylating agent. Various Lewis acids (zinc chloride, ferric
+chloride, boron trifluoride, etc.) can be introduced in the reaction mixture instead of aluminum
+chloride.
+
+
+5.     Water is added to decompose the unreacted anhydride, the reaction being exothermic:
+                                                    O                          O
+
+                                                              H2 O                 OH
+                                                     O
+                                                                                   OH
+
+                                                    O                          O
+Hydrochloric acid is added to destroy the complex of aluminum chloride with the reaction product
+and to remove aluminates in the form of H[AlCl4(OH2)2].
+                   . . . AlCl 3                                            O
+               O
+                                      OH                                                        OH
+                                                   H2O, HCl                                               + H[AlCl 4(H2O) 2]
+                                  O . . . AlCl 3                                           O
+
+
+
+
+6.     Aluminum chloride forms complexes with carbonyl and carboxyl groups. The answer comes
+from the fact that the product contains both of these groups.
+                     O                                                                  . . . AlCl 3
+                                                     CH3                           O
+                                                                                                           OH
+                       O     +                                AlCl 3
+
+                                                                                                       O. . . AlCl 3
+                     O
+
+
+
+
+Problem 31. Synthesis of 4-(4-methylphenyl)-4-hydroxybutanoic acid
+
+
+1.     Transformation of the acid in readily soluble anionic form is the main reason behind
+carrying out the reaction in alkaline medium (the protonated acid is practically insoluble in water).
+
+                                                                  57

@@ -1,0 +1,45 @@
+       46th International Chemistry Olympiad                         Preparatory Problem
+            Hanoi, Vietnam – 2014                                    Solutions
+
+Problem 27. Lotus
+
+
+1. Structural formulae and the reaction conditions for (a3) and (b3):
+MeO                       NO2     MeO                  NH2                      NO2                    NO2
+
+
+MeO                               MeO                                    Br                     Br
+        A1                               A2                              B1                     B2
+
+
+MeO                                     MeO
+
+                      N                                  N
+MeO                       COOMe         MeO                      COOMe
+
+
+
+                                                                              (a3) MeOCOCl, THF
+                 Br
+        X1                                        X2                          (b3) 1. NaOH/EtOH 2. H2SO4
+
+
+
+2. Reaction mechanism:
+a. A1 from 3,4-dimethoxibenzaldehyde: aldol condensation, the water elimination,
+(crotonation).
+                 H                            H                                    OH
+ MeO                            MeO                     CH3NO2
+                                                                   MeO                   NO2
+                      O H+                        OH
+                                                             +                                 - H2O   A1
+                                                         -H
+ MeO                            MeO                                MeO
+
+b. Reaction mechanism for the formation of X1: Addition-cyclization as Pictet-
+Spengler reaction mechanism.
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                                     157

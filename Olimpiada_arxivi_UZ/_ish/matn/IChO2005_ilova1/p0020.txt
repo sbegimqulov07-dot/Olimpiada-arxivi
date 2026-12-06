@@ -1,0 +1,55 @@
+Country:                                        Language:
+
+6-2      Gaseous CO2 in the atmosphere can be regarded as a contributor to the alkalinity of
+         water in equilibrium with air.    Calculate the concentration of CO2 (aq) (mol/L) in pure
+         water that is in equilibrium with the unpolluted air at 1.01 x 105 Pa and 298 K
+         containing 0.0360% (molar ratio) CO2. (assuming standard pressure = 1.01 x 105 Pa)
+
+
+
+
+If you are unable to solve this problem, assume that concentration of CO2 (aq) = 1.11x10-5 M for
+further calculations.
+
+
+
+                                                                                          -        2-
+The solubility (S) of CO2 in water can be defined as S = [CO2(aq)] + [H2CO3] + [HCO3 ] + [CO3 ].
+The solubility of atmospheric CO2 in water that is in equilibrium with the unpolluted air at 298 K and
+1.01 x 105 Pa will vary with alkalinity.
+
+
+
+
+6-3    Find the solubility of atmospheric CO2 in pure water (mol/L).        Neglect dissociation of
+       water.
+
+
+
+                                                                                                    -3
+6-4      Find the solubility of atmospheric CO2 in water (mol/L) initially containing 1.00x10
+         mol/L NaOH.
+
+
+
+
+At 298 K, 1.01 x 105 Pa unpolluted air is in equilibrium with natural water saturated with CaCO3. The
+following main equilibrium may exist:
+                                             2+          -
+            CaCO3(s) + CO2 (aq) + H2O ⇄ Ca        + 2HCO3
+
+
+
+6-5      Calculate the equilibrium constant for the above equation.
+
+
+If you are unable to solve this problem, assume that equilibrium constant Keq = 5.00x10-5 for
+further calculations.
+
+
+
+                                           2+
+6-6 Calculate the concentration of Ca           (mg/L) in CaCO3-saturated natural water that is in
+      equilibrium with atmospheric CO2.
+
+                                                    20

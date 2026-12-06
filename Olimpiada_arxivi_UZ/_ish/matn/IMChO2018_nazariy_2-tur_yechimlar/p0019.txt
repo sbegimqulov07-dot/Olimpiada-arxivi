@@ -1,0 +1,46 @@
+52nd International Mendeleev Olympiad, 2018                                                                 Minsk
+2nd theoretical tour                                                                                     Solutions
+        Platinum group metals include 6 elements: Ru, Rh, Pd, Os, Ir and Pt. It is well known that
+quite stable chloride complexes of these elements tend to have acidic properties. A prominent
+representative of such complexes is hexachloroplatinic acid H2[PtCl6], the unknown reagent A,
+which can be proved by the given mass fraction of platinum:
+                                                           195.08
+                      w( Pt ) H 2 [ PtCl6 ] =                                = 0.4760 (47.60%) .
+                                                1.01× 2 + 195.08 + 35.45 × 6
+If there were some difficulties with determination of compound A composition, its formula can be
+presented as Hn[MeClm], where Me is a metal of the platinum group. Hence the m can be expressed as:
+                                            M                        1.101M - 1.01n
+                    w( Me) A =                        = 0.4760 Þ m =                ,
+                                   1.01n + M + 35.45m                     35.45
+where M is relative atomic mass of Me. It is clear that m and n are small integer numbers, and
+m > n . Then, inserting known M and n, for example, from 1 to 4, possible values of m are obtained:
+        Me       Ru                  Rh                    Pd              Os              Ir            Pt
+n            (M=101.07)          (M=102.91)            (M=106.42)      (M=190.23)      (M=192.22)    (M=195.08)
+    1           3.11                3.17                  3.28            5.88            5.94          6.03
+    2           3.08                3.14                  3.25            5.85            5.91          6.00
+    3           3.05                3.11                  3.22            5.82            5.88          5.97
+    4           3.03                3.08                  3.19            5.79            5.86          5.94
+The only acceptable answer is H2[PtCl6]. Then precipitate 1 is, probably, a mixture of insoluble
+hexachloroplatinates of metals X2 – X4, because only X1 is left in the solution 1.
+        Reagent B contains acetate ions, together with zinc and uranium. Moreover, for the last one
+such ions stable in aqueous solutions as uranyl ions UO22+ are known. Besides, the reagent for
+qualitative analysis such as uranyl zinc acetate can be remembered. In any case, admitting that B
+                                                                                238.03
+has 1 atom of U, the excess on other elements can be calculated:                       - 238.03 = 333.61 . Taking
+                                                                                0.4164
+the atomic mass of zinc (Zn2+) from this excess, we obtain: 333.61 - 65.39 = 268.22 , that
+corresponds to 4 acetate ions (CH3COO–). The excess now is 268.22 - 59.05 × 4 = 32.02 , i.e. exactly
+2 oxygen atoms, which together with uranium atom correspond to double charged ion UO22+,
+required in this case for charge balance. As a result, B is ZnUO2(CH3COO)4.
+        Next it could be called to memory that uranyl zinc acetate is often mentioned as reagent for
+sodium ions precipitation. This can be proved also by calculations. As uranium is a heavy element,
+it is most probably that the biggest mass fraction of metal in C (46.43%) accounts exactly for
+uranium. Then one of two remained values corresponds to zinc, i.e. the ratio of U to Zn in triple salt
+C can be estimated:
+                            46.43 1.49                         46.43 4.25
+                U : Zn =         :      = 8.56 :1 or U : Zn =       :      = 3.00 :1 .
+                           238.03 65.39                       238.03 65.39
+
+
+
+                                                             - 19 -

@@ -1,0 +1,55 @@
+Name:                                             Student code:
+
+33rd IChO           Problem 2                                              7 Points
+Phosphoric Acid
+
+Phosphoric acid is of great importance in fertiliser production. Besides, phosphoric
+acid and its various salts have a number of applications in metal treatment, food,
+detergent and toothpaste industries.
+
+2.1    The pK values of the three successive dissociations of phosphoric acid at
+       25C are:
+
+       pK1a = 2.12
+
+       pK2a = 7.21
+
+       pK3a = 12.32
+
+       Write down the conjugate base of dihydrogen phosphate ion and determine its
+       pKb value.
+
+
+
+        The conjugate base of dihydrogen phosphate(H2PO4) is monohydrogen
+        phosphate (HPO42) :                                               (0.5)
+
+
+                   H2PO4 + H2O      2
+                                 HPO4 + H3O
+                                             +
+                                                              K2a
+
+
+                                           
+                   HPO42 + H2O 
+                                 H2PO4 + OH                  K2b
+
+
+                                   
+                   2 H2O     +
+                          H3O + OH                           Kw
+
+
+                   pK2a + pK2b = pKw = 14                                  (0.5)
+
+                                                                          2 marks
+               pK2b = 6.79                                                  (1.0)
+Small quantities of phosphoric acid are extensively used to impart the sour or tart
+taste to many soft drinks such as colas and root beers. A cola having a density of
+1.00 g mL–1 contains 0.05 % by weight of phosphoric acid.
+
+
+
+
+Official version                                                         Page 8 of 58

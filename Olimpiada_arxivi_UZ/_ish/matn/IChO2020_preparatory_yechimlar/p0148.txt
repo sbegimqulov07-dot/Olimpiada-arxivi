@@ -1,0 +1,55 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY   Preparatory problems: THEORETICAL
+
+
+             𝑘1 𝐸𝑎,1 + 𝑘2 𝐸𝑎,2
+𝐸𝑎,𝑒𝑓𝑓 =
+                 𝑘1 + 𝑘2
+
+𝐸𝑎,𝑒𝑓𝑓 = 43.5 𝑘𝐽𝑚𝑜𝑙 −1
+
+𝑡1⁄          = 0.074 𝑚𝑖𝑛
+    2(𝑒𝑓𝑓)
+
+
+22.3.
+
+                     𝑘′          𝐸   1       1
+Equation (1): ln 𝑘1 = 𝑅𝑎,1 [𝑇 − 𝑇 ]
+                         1           1       2
+
+
+                     𝑘′          𝐸   1       1
+Equation (2): ln 𝑘2 = 𝑅𝑎,2 [𝑇 − 𝑇 ]
+                         2           1       2
+
+
+
+Equation (2) - Equation (1)
+
+    𝑘′       𝑘′      𝐸       𝐸       1       1
+ln 𝑘2 − ln 𝑘1 = [ 𝑎,2−𝑅 𝑎,1 ] (𝑇 − 𝑇 )
+        2        1                       1       2
+
+
+    𝑘        1       𝐸       𝐸       1       1
+ln 𝑘1 − ln 2 = [ 𝑎,2−𝑅 𝑎,1 ] (𝑇 − 𝑇 )
+        2                            1       2
+
+
+
+For equimolar production of B and C, 𝑘2′ = 2𝑘1′
+
+𝑇2 = 317.8 𝐾
+
+22.4.
+
+
+
+
+22.5.
+
+    𝑑[𝐴]
+−        = (𝑘1 + 𝑘3 )[𝐴] − 𝑘2 [𝐵]
+     𝑑𝑡
+
+                                                                                       146

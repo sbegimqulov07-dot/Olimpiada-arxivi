@@ -1,0 +1,48 @@
+Risk phrases (R)
+R 8          Contact with combustible material may cause fire.
+R 10         Flammable.
+R 11         Highly flammable.
+R 20         Harmful by inhalation.
+R 22         Harmful if swallowed.
+R 25         Toxic if swallowed.
+R 34         Causes burns.
+R 35         Causes severe burns.
+R 36         Irritating to eyes.
+R 37         Irritating to respiratory system.
+R 38         Irritating to skin.
+R 43         May cause sensitization by skin contact.
+R 50         Very toxic to aquatic organisms.
+
+Combination of risk phrases
+R 21/22      Harmful in contact with skin and if swallowed.
+R 36/37/38   Irritating to eyes, respiratory system and skin.
+
+Safety phrases (S)
+S7           Keep container tightly closed.
+S 16         Keep away from sources of ignition - No smoking.
+S 22         Do not breathe dust.
+S 23         Do not breathe gas/fumes/vapour/spray (appropriate wording to be specified
+             by the manufacturer).
+S 23.2       Do not breathe vapour.
+S 24         Avoid contact with skin.
+S 26         In case of contact with eyes, rinse immediately with plenty of water and seek
+             medical advice.
+S 30         Never add water to this product.
+S 36         Wear suitable protective clothing.
+S 37         Wear suitable gloves.
+S 41         In case of fire and/or explosion do not breathe fumes.
+S 45         In case of accident or if you feel unwell, seek medical advice immediately
+             (show the label where possible).
+S 60         This material and its container must be disposed of as hazardous waste.
+S 61         Avoid release to the environment. Refer to special instructions / Safety data
+             sheets.
+
+Combination of safety phrases (S)
+S 24/25      Avoid contact with skin and eyes.
+S 36/37/39   Wear suitable protective clothing, gloves and eye/face protection.
+S 37/39      Wear suitable gloves and eye/face protection.
+
+
+
+
+final                                                                                        5

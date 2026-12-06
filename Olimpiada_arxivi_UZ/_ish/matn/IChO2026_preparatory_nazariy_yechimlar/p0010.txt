@@ -1,0 +1,65 @@
+          The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+In case x = 2, A1 is BrO4− and A2 is BrO3− . This is correct.
+
+The spontaneous transformation of anion B into anion A1 without the absorption or release of
+any chemical substances indicates that one of the elements in its composition is undergoing
+radioactive decay (the possible radioactive process is also indicated by the irradiation of the
+enriched X isotope with thermal neutrons). If we assume that the element emits positively
+charged particles and the anion A1 has a charge of “−1” (BrO4− ), anion B must have “0” or “+”
+charge. It’s incorrect. So, the element in anion B emits negatively charged particles – electrons.
+Let’s summarize our findings:
+     1) neutrons
+       2) HNO3
+𝑚        3)O3    𝑚+1      𝑚+1
+    X→             XO2−
+                     4 →−    BrO4−
+                          β
+
+So, X is Se.
+
+0.9 ∙ 1.000      1.613
+            =                → 𝑚 = 82 (atomic mass of enriched isotope 𝐗).
+     𝑚        𝑚 + 1 + 16 ∙ 4
+The atomic mass of the enriched isotope X is close to the relative atomic mass of bromine
+(79.916), which once again confirms our conclusions that substances A1-A4 contain bromine.
+
+Anion B is 83SeO2−
+                4 .
+
+         A1            A2                A3               A4             X                   B
+
+                                                                        82             83
+      BrO−
+         4             BrO−
+                          3             Br −              Br2                Se             SeO2−
+                                                                                               4
+
+
+
+
+Reaction equations:
+82
+    Se + 1n → 83Se
+83
+    Se + 4HNO3 → H2 83SeO3 + 4NO2 + H2 O
+
+H2 83SeO3 + O3 + 2OH − → 83SeO2−
+                              4 + O2 + 2H2 O
+
+83         83
+    SeO2−
+       4 →   BrO4− + −10β
+
+BrO3− + H2 O − 2e− → BrO−     +
+                        4 + 2H (at the anode)
+
+BrO3− + 5Br − + 6H + → 3Br2 + 3H2 O
+
+BrO4− + 7Br − + 8H + → 4Br2 + 4H2 O
+
+Br2 + 2I − → 2Br − + I2
+
+
+                                                 10

@@ -1,0 +1,35 @@
+Name:                                                                       Code: XXX-
+c)     Could it be possible that the solution contained acetic acid?
+       Acetic acid:        pKa = 4.76
+           Yes       No
+If yes, calculate the pH (or at least try to estimate it) and show your work.
+
+      Yes, but only in quite dilute solutions can this happen. 1 pt for ticking yes
+            c = [HA] + [A–] = [H+]             (1 pt)
+               +       –         –
+            [H ] = [A ] + [OH ]                (1 pt)
+                                        –
+      This means that [HA] = [OH ]                                           a sum of 4 pts
+      Formula:
+          [H  ][A  ] [H  ]([H  ]  [OH  ]) [H  ]3
+      K                            
+                                                        [H  ]   (2 pt)
+            [HA]               [OH ]             Kw
+
+      The pH of the solution must be acidic, but close to 7.
+      6.5 is a good guess.             (1 pt for reasonable guess – between 6 and 7)
+
+      A good approximation is: [H  ]  3 ( KK w )
+      The full equation can be solved through iteration: [H ]  3 ( K  [H ]) K w
+      Starting with a neutral solution two cycles of iteration give identical results:
+      5.64·10–7 mol/dm3 as the required concentration. Exact pH is 6.25.             3 pts
+
+
+
+
+pH:
+
+
+
+
+40th IChO Theoretical Problems, Official English version                                      7

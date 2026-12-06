@@ -1,0 +1,61 @@
+Country:                                           Language:
+
+Problem 2: Organic Synthesis and Stereochemistry
+
+                                                        Total Scores: 48 points
+                                                                   2-1 2-2 2-3 2-4 2-5 2-6 2-7 2-8
+
+                                                         Points        4       8           6       6      6           8       6   4
+
+
+
+Natural carbohydrates are generally produced by photosynthesis in plants.                                However, unnatural
+carbohydrates can be prepared by organic synthesis.                The following outline is a synthetic scheme
+for the unnatural L-ribose (compound I).
+
+
+                        CO2Me                                              O
+                                  100 0C               OsO4       HO
+                                                                                        CO2Me
+                                                                                                       Me2C(OMe)2
+               O +                             A                 HO
+                                 sealed tube                                       CO2Me                H+, CH3COCH3
+                        CO2Me                                              B
+
+
+                                                        O
+               O                   pig liver       O                                           O
+          O                                                      CO2Me                 O
+                         CO2Me     esterase    O                                                        CO2H O3
+      O                                                                    +       O
+                                                                CO2H
+                        CO2Me                                                                          CO2Me MeOH
+                C
+                                                       D (minor)                   E (major)
+
+
+                O
+  MeO2C                      MeO2C  O O CO2Me                                                                                 CH2OH
+                   O CO2Me                                                                                HO          O
+               1       4 MCPBA     O 1    4    (1) MeOH/H+       H3O+                                         1               4
+                 2   3                2  3                     H                                                  2       3
+                O   O                 O O (2) LiAlH4, then H2O                                                HO          OH
+                                                                                                              I (L-ribose)
+                    F                              G
+
+
+For translation             sealed tube =                              pig liver esterase =
+
+                            (minor) =                                  (major) =
+
+
+2-1       Compound A has the molecular formula of C10H10O5.                            Draw the structural formula of
+          A.
+
+
+
+2-2       Given the chemistry described for reaction sequence A to C, indicate whether the
+          following statements are true or false (Use T to represent true and F to represent
+          false).
+
+                                                            7

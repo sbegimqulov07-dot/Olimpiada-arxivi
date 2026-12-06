@@ -1,0 +1,50 @@
+33rd IChO  Problem 1                                     Student code:
+
+       1        1   1
+         = RH ( 2  2 ) ;         n = 2,3,4,....                      (0.5)
+       λ       1   n
+
+      E =  h c RH                                                    (0.5)
+          =    13.6 eV                                               (0.5)
+                                                                         1.5 marks
+A „muonic hydrogen atom‟ is like a hydrogen atom in which the electron is replaced
+by a heavier particle, the muon. The mass of a muon is about 207 times the mass of
+an electron, while its charge is the same as that of an electron. A muon has a very
+short lifetime, but we ignore its unstable nature here.
+
+1.3    Determine the lowest energy and the radius of the first Bohr orbit of the
+       muonic hydrogen atom. Ignore the motion of the nucleus in your calculation.
+       The radius of the first Bohr orbit of a hydrogen atom
+                                           ε 0h 2
+       (called the Bohr radius,    a0            ) is 0.53 Å.
+                                         me e 2 π
+
+         Lowest energy = 207 x 13.6 = 2.82 keV                          (1)
+
+
+         Radius of the first Bohr orbit = 0.53 / 207 = 2.6 x 103 Å       (1)
+
+
+                                                                                 2 marks
+
+The classical picture of an „orbit‟ in Bohr‟s theory has now been replaced by the
+quantum mechanical notion of an „orbital‟. The orbital 1s (r) for the ground state of a
+hydrogen atom is given by
+
+                                              r a
+                                  1       e          o
+                     1s (r ) 
+                                  a 3o
+where r is the distance of the electron from the nucleus and a o is the Bohr radius.
+
+1.4    Consider a spherical shell of radius ao and thickness 0.001ao. Estimate the
+       probability of finding the electron in this shell. Volume of a spherical shell of
+       inner radius r and small thickness r equals 4r2 r.
+
+
+        Probability =   (ao)2 4ao2 x 0.001ao                        (1)
+
+               =       0.004 e2
+                                                                        (1)       =
+               5.41 x 104
+Official version                                                                Page 5 of 58

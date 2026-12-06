@@ -1,0 +1,49 @@
+c(Fe(II)) = 7.850.10–3 . 11.80/15.00 . 5 . 55.85 = 1.724 mg/mL = 1.724 g/L
+w(Fe(II)) = (1.724/2.505).100% = 68.8%
+
+
+4. a) From Nernst equation (at 25 °C)
+
+                                 o  0.059     [Fe(CN) 36- ]
+                             E =E +       log               ;
+                                      1       [Fe(CN)64- ]
+
+                                                [Fe(CN)36- ] E - E o
+E = 0.132 + 0.241 = 0.373 V; E° = 0.364 V Þ log              =       = 0.153 Þ
+                                                [Fe(CN)64- ]   0.059
+
+[Fe(CN)36- ]
+        4-
+             = 1.42; w(Fe(II)) = 1 / (1+1.42) . 100% = 41.3%
+[Fe(CN)6 ]
+
+
+b) Adding ammonia prevents formation of HCN in acidic medium:
+                                      CN– + H+ ® HCN
+
+
+Adding tartaric acid leads to formation of stable Fe(III) and Fe(II) tartrate complexes and
+prevents:
+      (i)    precipitation of Fe(OH)3 and, possibly, Fe(OH)2 with NH3:
+                                 Fe3+ + 3 H2O + 3 NH3 ® Fe(OH)3 + 3 NH4+
+                                 Fe2+ + 2 H2O + 2 NH3 ® Fe(OH)2 + 2 NH4+
+      (ii)   formation of insoluble mixed Fe(II)-Fe(III) cyanide (Berlin blue, Prussian blue,
+             Turnbull's blue):
+                                 Fe3+ + Fe2+ + K+ + 6 CN– ® KFeIIFeIII(CN)6
+
+
+
+
+Problem 13. SULFUR DETERMINATION
+
+
+1.    a)     ZnCO3(s) + S2– ® ZnS(s) + CO32–
+             SO32– + CH2O + H+ ® CH2(OH)SO3–
+             2 S2O32– + I2 ® S4O62– + 2I–
+
+
+      b)     S2O32–
+
+
+
+                                             117

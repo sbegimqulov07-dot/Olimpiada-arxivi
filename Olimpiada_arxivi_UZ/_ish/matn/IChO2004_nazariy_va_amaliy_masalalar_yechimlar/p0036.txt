@@ -1,0 +1,67 @@
+                                 Name: ______________________
+        8        2
+                                 Student code:                       ___________                               8   2
+
+
+
+8.3 Circle the block that attaches to the CaCO3 crystal:                                                          (1 point)
+
+
+                                   H
+                                          H
+                                                                                        COOH
+                                     C                    O
+                                                                                        C
+                           H                    C
+                                          H                     68           C         H
+                                                    H                                           8 H
+                                                                         H       H
+
+
+Notes: Both polymer blocks are hydrophilic. The acrylic acid block will preferably bind to the crystal
+since it is more polarized and additionally charged. The polymer binds to the surface at positions
+where there is an excess of calcium ions on the surface of the ionic crystal.
+
+8.4 How much of the initial amount of polymer (2 g) can still be found in the hybrid particles?
+                                                                                        (7 points)
+                                →
+               RCOOH + OH- ← RCOO- + H2O                      pKb = 9.12
+pH and pKa lead to the total concentration of COOH groups in the solution:                  (1)
+
+c(COO-) = x                      c(COOH) = c0(COOH) – x                              x = c0(OH-) – c(OH-)              (1)
+
+                 50 mL
+c 0 ( OH − ) =          0.19 mol L−1                                                 c0(OH-) = 0.038 mol L-1
+                 250 mL
+
+
+c(OH-) = 10-1.7 mol L-1 = 0.02 mol L-1                  (0.5)                        x = 0.018 mol L-1             (0.5)
+
+        ( c0 ( COOH ) − x ) /( 1 mol L−1 ) ⋅ c( OH − ) /( 1 mol L−1 )
+Kb =
+                              x /( 1 mol L−1 )
+
+
+                     K b x ⋅ ( 1 mol L−1 )                                      0.018 ⋅ 10 −9.12         
+c0 ( COOH ) =                              +x       (1)         c 0 ( COOH ) =                   + 0.018 mol ⋅ L−1
+                           c( OH − )                                                0.02                 
+                                                                                                         
+c0(COOH) = 0.018 mol·L-1
+(Or           as pH >> pKa :                        c0(COOH) = c(COOH)+ x ≈ x )
+                                                            (calculate polymer mass from c0(COOH): 0.5 point)
+                                                                 c ( COOH )
+Total concentration of polymer chains               c(polymer) = 0                                     (0.5)
+                                                                      8
+
+
+M(polymer) = M(C160O84H306) = 3574.66 g mol-1
+                 (0.5)          (0.5)
+m(polymer) = c(polymer)·V·M(polymer)                                                                               (0.5)
+
+                     c 0 ( COOH ) ⋅ V ⋅ M ( polymer ) 0.018 ⋅ 0.250 ⋅ 3574.66
+m(polymer) =                                         =                        g = 2.0 g                            (0.5)
+                                     8                           8
+
+
+
+Final                                                                                                                        19

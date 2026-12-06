@@ -1,0 +1,44 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+   b)     n(S2O32-) = (9.75 x 10-3 mol/L) (0.02753 L)
+                      = 2.68 x 10-4 mol
+          ratio of O2 = S2O32- is 1:4
+          moles of O2 = 2.68 x 10-4 mol = 6.71 x 10-5
+                           4
+
+          O2 g/mol = 2 x 15.999 = 31.998 g/mol
+          O2mol/L sample = 6.71 x 10-5 mol = 26.84 x 10-4 mol
+                                0.25L
+
+          O2 g/L = 2.684 x 10-5 mol/L x 31.998 g/mol
+                  = 0.008588 g/L
+                  = 8.59 mg/L
+                  = 8.59 ppm
+
+
+SOLUTION 39
+  a)   First, correcting for the dilution of the aliquot during the second measurement.
+          Corrected absorbance = 0.517 x 26.0 = 0.538
+                                         25.0
+          Absorbance due to 0.05 mg of phosphate = 0.538 - 0.428 = 0.110
+
+
+   b)     mg phosphate in the aliquot of specimen = 0.428 x 0.05 = 0.195 mg
+                                                        0.110
+
+   c)     Concentration of phosphate in the patient’s urine
+          = 100 x 0.195 x 1 = 0.156 mg/mL
+           25.0         5.00
+          = 0.156 mg/mL x 1000 mL/L
+          = 156 mg/L phosphate
+
+
+   d)     No matrix effect; greater accuracy and precision; rapid.
+
+
+SOLUTION 40
+  a)   Ligand to cation ratio
+          From the graph of absorbance versus R concentration obtain a mole ratio of 3.0 and
+          therefore the complex is CoR32+
+
+   Montréal Canada, July 1997                                                                  91

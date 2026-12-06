@@ -1,0 +1,41 @@
+                                      ND
+                             THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+5.5 d[N2O] can be expressed by the change of pressure dp(N2O)/RT (according to
+      pV = nRT). We obtain:
+           d [N2O] 1 dp(N2O) 1 dp      [NO2NH2 ]
+      v=          =         =       =k
+              dt    RT  dt    RT dt      [H3O+ ]
+
+      We also know that V [NO2NH2] = n(NO2NH2)init – n(N2O) = n(N2O)∞ – n(N2O) from
+      which
+      dp   k     RT
+         =   +
+               ×    × (n(N2O)∞ − n(N2O))
+      dt [H3O ] V
+      and thus
+      dp   k
+         =      × ( p ∞ − p ) = k ′( p ∞ − p )
+      dt [H3O+]
+                                                –k't
+      Integration gives p = p∞ (1 – e                  )
+                      –k't
+      wherefrom: e           = 1 – p/p∞
+5.6
+
+
+
+
+5.7 The graph of f(x) = ln (1 – p/p∞) = – k't is a straight line with the slope k' shown in Fig.
+      k' was determined to be 3.7×10
+                                                  –2          –1
+                                                           min .
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2               447
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

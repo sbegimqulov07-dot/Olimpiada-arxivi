@@ -1,0 +1,50 @@
+concentration. This approximation is known as the long-chain approximation (many chain
+propagation steps occur before the radical recombinates).
+
+
+4. The correct answer is (b).
+
+
+5. The rate of free radicals generation must be equal to their recombination rate. Since the
+concentration of PhCH 2 g is much higher than those of other radicals, only the rate of two
+
+benzyl radicals recombination should be taken into account:
+                                d [ R]
+                                       = 0 = 2k1[S] - 2k R [1]2
+                                 dt
+                                                  k1[S]
+                                        [1] =
+                                                   kR
+                                               k11 / 2 k3[S]3 / 2
+                                r = k3[1][S] =
+                                                     k R1 / 2
+
+
+The total order is 1.5.
+
+
+The effective rate constant:
+
+                                            k11 / 2 k3
+                                         k=
+                                             k R1 / 2
+The activation energy is:
+                                     E1       E   E
+                                E=      + E3 - R » 1 + E3 ,
+                                     2         2   2
+because activation energy of free radical recombination is close to zero.
+
+
+
+
+Problem 10. ASYMMETRIC AUTOCATALYSIS – AMPLIFICATION OF CHIRAL ASYM-
+METRY
+
+
+1. a) The closed system. The kinetic equation:
+                                      d [P]
+                                            = k[A][P]
+                                       dt
+Taking into account the mass balance [A] + [P] = [A]0 + [P]0, we get:
+
+                                                111

@@ -1,0 +1,35 @@
+Problem 28. Onion-like complexes
+
+1.   0.120 nm × 6 + 0.143 nm × 12 + 0.140 nm × 12 = 4.116 nm ~ 4.12 nm
+     4.12 nm / π = 1.31 nm (reported value: 1.32 nm)
+
+2.   0.120 nm × 9 + 0.143 nm × 18 + 0.140 nm × 18 = 6.174 nm ~ 6.17 nm
+     6.17 nm / π = 1.96 nm (reported value: 1.98 nm)
+
+3.   (1.96 nm – 1.31 nm) / 2 = 0.325 nm ~ 0.33 nm
+
+4.   The half width of benzene (0.37 nm) is longer than the width of the interspace of the two rings
+     (0.33 nm; cf. Q3). Therefore, the benzene ring cannot tilt, which means only configuration C is
+     viable. This conclusion is also applicable to the interspace between benzene and alkyne moieties.
+
+5.   1.31 nm – 0.65 nm = 0.66 nm (reported value: 0.71 nm)
+
+6.   ΔG = –RTlnK
+     K = 8.14 × 102
+     K = (1–a)/ca2
+     where a is the ratio of free [6]CPP (= free [11]CPP) and c the total concentration of [6]CPP.
+     In this case, c = 0.400 mmol L-1 as two solutions are mixed in the same volume ratio.
+     This affords a = 0.794 and consequently
+     [free [6]CPP] = ca = 3.18×10–4 mol L–1
+
+7.   (a) and (d) are correct.
+     b: The [n]CPPs (n = 9-12) do not quantitatively form complexes because their peaks remain
+     unchanged after the addition of the second equivalent of [13]CPP.
+     c: As the complex precipitates from the solution, its peak must vanish.
+     e: The peak attributed to [8]CPP disappears after the addition of the first equivalent of [13]CPP.
+     The new peak should thus be ascribed exclusively to [13]CPP.
+
+
+
+
+                                                  51

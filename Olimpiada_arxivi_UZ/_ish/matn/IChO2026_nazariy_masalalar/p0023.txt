@@ -1,0 +1,55 @@
+                                                                                  Q4-3
+Theory
+
+
+
+                                                                                               English (Official)
+
+𝜉 is a constant for each type of material and does not depend on the initial neutron energy.
+
+    4.5      Determine the average number of collisions required, n𝑐 , to slow a neutron               2.0 pt
+             from 2 MeV to 0.012 eV, using water as the moderator. 𝜉 (water)=0.948
+
+In 1963, the Urtabulak gas field suffered an uncontrolled natural gas well blowout, releasing enormous
+volumes of burning methane.
+
+    4.6                    ∘ (kJ mol−1 ) for one mole of methane combustion reaction at
+             Calculate Δ𝑟 𝐻298                                                                         2.0 pt
+             298 K. Assume all species are gaseous. Use the thermodynamic data below
+
+
+
+                                  ∘ (CH )
+                              Δ𝑓 𝐻298  4                         -74.8 kJ mol−1
+                               ∘ (H O, gas)
+                           Δ𝑓 𝐻298 2                            -241.8 kJ mol−1
+                                 ∘ (CO )
+                             Δ𝑓 𝐻298  2                         -393.5 kJ mol−1
+                                𝐶𝑃 (CH4 )                        35 J mol−1 K−1
+                             𝐶𝑃 (H2 O, gas)                      34 J mol−1 K−1
+                                 𝐶𝑃 (O2 )                        29 J mol−1 K−1
+                                𝐶𝑃 (CO2 )                        37 J mol−1 K−1
+
+
+                                              ∘ = −750 𝑘𝐽 𝑚𝑜𝑙−1 for further calculations.
+If you did not get an answer for 4.6, use Δ𝑟 𝐻298
+
+    4.7      Calculate Δ𝑟 𝐻2000 (kJ mol−1 ) per mole of methane combustion reaction at 2000            2.0 pt
+             K. Assume all species are gaseous.
+
+
+If you did not get an answer for 4.7, use Δ𝑟 𝐻2000 = −700 𝑘𝐽 𝑚𝑜𝑙−1 for further calculations.
+Assume that methane is flowing out the well at 101.325 kPa and 298 K with volumetric flow Q = 2.2 × 105
+m3 per day before it catches fire.
+
+    4.8      Calculate the total energy released per day, 𝐸, (in J day−1 ) by complete isother-        2.0 pt
+             mic combustion of methane at T = 2000 K
+
+The Urtabulak gas leak was ended by detonating a 30-kiloton in TNT equivalent underground nuclear
+explosion that collapsed the reservoir and sealed the leak. 1 ton of TNT equivalent is 4.184 GJ of energy.
+
+    4.9      Using the value from 4.4, calculate the total number of fissions, TN, during              4.0 pt
+             the nuclear explosion. Calculate the mass, m, of enriched uranium used in the
+             explosion (in kg), assuming it contained 90% by mass of the 235 U isotope, and
+             33% of the 235 U underwent fission.
+             If you did not get an answer for 4.4, use Δ𝐸 = 200 MeV.

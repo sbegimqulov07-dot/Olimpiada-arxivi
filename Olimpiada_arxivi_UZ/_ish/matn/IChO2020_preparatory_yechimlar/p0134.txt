@@ -1,0 +1,54 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: THEORETICAL
+
+      𝜐
+𝜔=      = 2142.5 𝑐𝑚−1
+      𝑐
+
+19.6. For a polyatomic molecule
+
+                 𝑛𝑓𝑟𝑒𝑞
+       1
+𝐸𝑧𝑝𝑣𝑒 = ℎ ∑ 𝜈𝑖
+       2
+                 𝑖=1
+
+
+Hence, 𝐸𝑧𝑝𝑣𝑒 = 9.3601 × 10−20 𝐽 ; in cm-1 units 𝐸𝑧𝑝𝑣𝑒 = 4712 𝑐𝑚−1
+
+19.7. Vibrational energy of a polyatomic molecule can be rearranged to:
+
+                              𝑛𝑓𝑟𝑒𝑞
+
+𝐸𝑛1 𝑛2 …𝑛𝑛       = 𝐸𝑧𝑝𝑣𝑒 + ℎ ∑ 𝑛𝑖 𝜈𝑖
+          𝑓𝑟𝑒𝑞
+                               𝑖=1
+
+
+Since ZPVE is a constant value, we may disregard it for a moment when expressing energy
+levels. Then for the water molecule we may write:
+
+𝐸(𝑛1 , 𝑛2 , 𝑛3 ) = ℎ (𝑛1 𝜈1 + 𝑛2 𝜈2 + 𝑛3 𝜈3 )
+
+Further, in cm–1 we may express the energy as follows:
+
+𝐸̃ (𝑛1 , 𝑛2 , 𝑛3 ) = (𝑛1 𝜔1 + 𝑛2 𝜔2 + 𝑛3 𝜔3 ),
+
+where 𝜔1, 𝜔2 , and 𝜔3 are harmonic vibrational frequencies in cm–1. Hence,
+
+𝐸̃ (𝑛1 , 𝑛2 , 𝑛3 ) = (1649 𝑛1 + 3832 𝑛2 + 3943 𝑛3 )
+
+Please note that the first energy level is always the ZPVE level. Hence,
+
+Level-1: (0,0,0)                      𝐸1 = 𝐸𝑧𝑝𝑣𝑒 = 4712 𝑐𝑚−1
+Level-2: (1,0,0)                      𝐸2 = 𝐸𝑧𝑝𝑣𝑒 + 1649 𝑐𝑚−1 = 6361 𝑐𝑚−1
+Level-3: (2,0,0)                      𝐸3 = 𝐸𝑧𝑝𝑣𝑒 + 3298 𝑐𝑚−1 = 8010 𝑐𝑚−1
+Level-4: (0,1,0)                      𝐸4 = 𝐸𝑧𝑝𝑣𝑒 + 3832 cm−1 = 8544 𝑐𝑚−1
+Level-5: (0,0,1)                      𝐸5 = 𝐸𝑧𝑝𝑣𝑒 + 3943 cm−1 = 8655 𝑐𝑚−1
+
+19.8. When the given equations are rearranged we obtain the following formula for bond length:
+                 1
+    1 ℎ 2
+𝑅=   ( )
+   2𝜋 𝜇𝜈
+
+                                                                                          132

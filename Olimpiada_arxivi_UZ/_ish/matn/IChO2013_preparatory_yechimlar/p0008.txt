@@ -1,0 +1,43 @@
+                                                                                                       8
+4.     Consider two initial mixtures: A2 : B2 = x : 1 and A2 : B2 = 1/x : 1 = 1 : x. It is clear that in
+both cases the equilibrium yield is the same, hence (x) = (1/x). The value x = 1 for such
+functions is the extremum point. We can prove it in the following way. Consider the identity:
+                                                                 1
+                                        (1)  ( x ) = (1)    
+                                                                  x
+near the point x = 1. If (x) is an increasing or decreasing function at x = 1, then near this point
+both sides of the identity will have opposite signs. Hence, either (x) = const (which is chemical
+nonsense), or x = 1 is the point of extremum.
+
+5.     a) At x the very large amount of A2 will almost completely shift the equilibrium
+A2 + B2 = 2AB to the right, and almost all B2 will be converted to AB, the yield will tend to 1,
+( x  )  1 .
+       b) At x 0 (1/x) the situation is the same as in (a) if we interchange A2 and B2, that
+is ( x  0)  1 .
+
+6.     From question 5 it follows that at x = 1 the function (x) has a minimum, because at x = 0
+or x =  it approaches the maximum possible value of 1. Qualitatively, the graph is as follows:
+
+
+                            1
+
+
+
+
+                         (x)
+
+
+
+
+                            0
+                                0   1
+                                                         x
+
+
+7.     Suppose we have in total 1 mol of A2 and B2, and the molar ratio A2 : B2 = x : 1. Then,
+the initial amounts of reagents are: n(A2) = x/(x+1), n(B2) = 1/(x+1). It follows from the
+symmetry between A2 and B2 that the equilibrium amount of AB will be the same for the molar
+ratios x and 1/x, hence x = 1 corresponds to the maximum or minimum neq(AB).
+       If x is very large (small), then the initial amount of B2 (A2) will be small and so will be
+neq(AB). Therefore, the maximum amount of AB will be obtained at A2 : B2 = 1 : 1. The
+equilibrium calculation for this case is as follows.

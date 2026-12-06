@@ -1,0 +1,45 @@
+                                                        Preparatory Problems, Theoretical
+
+transitions in which vf = vi+1 can occur in absorption of light that changes the vibrational
+state.
+
+Absorption of light in the IR region changes not only the vibrational state, but also the
+rotational state; i.e., a simultaneous change in v and J is involved now. This is because the
+allowed vibrational plus rotational energies of a molecule are given by
+Erot.+vib.= Erotation + Evibration
+
+a) The force constant of the carbon monoxide molecule is 1901.9 N·m-1. Find  in kJ·mol-1
+     (to 4 significant figures) for each of the following isotopically related CO molecules:
+           12
+     i.     C16O
+           12
+     ii.    C18O
+     iii. 13C18O
+     iv. 13C16O
+
+b) Find the wavelengths (to 4 significant figures) of IR radiation that may be absorbed by a
+     molecule in making a transition from an initial state with (v,J) = (0,0) to a final state with
+     (v,J) = (1,1) for each of the following isotopically related CO molecules:
+           12
+     i.     C16O
+           12
+     ii.    C18O
+     iii. 13C18O
+     iv. 13C16O
+
+
+
+Problem 22                  Particle in a box: Cyanine dyes and polyenes
+In quantum mechanics, particle in a one dimensional box model describes a particle moving
+between two impenetrable walls separated by a distance L. The allowed energies for a
+particle in one dimensional box are
+
+En =                  for n = 1, 2, 3, ....
+
+where h is Plank’s constant, m is the mass of the particle, and L is the box length.
+
+The electronic absorption spectra of conjugated linear molecules can be simulated by the
+one dimensional particle in a box model. The delocalized π electrons are treated as free
+electrons and they are distributed into the allowed energy levels obeying the Pauli Exclusion
+
+                                                31

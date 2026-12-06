@@ -1,0 +1,45 @@
+Name:                                                                       Code:
+
+Task 1                                                        12% of the total
+
+Analysis of Chloride Mixtures
+                                    A      B        1         2         3      Task 1                 x%
+                                 16        16       2         2         6           42                12
+
+
+
+
+A. Determination of total chloride by Fajans Method
+
+
+
+Exact concentration of AgNO3 in standard solution = 0.09968 mol/L
+
+
+
+
+Volume of standard AgNO3 solution used
+
+V=              mL,
+
+     Volume of AgNO3                             15 points                               Vtrue (mL)
+                                                                        Unknown 1        18.00
+                                                                        Unknown 2        20.00
+       pnts = -27.27 (|V-Vtrue|) + 19.09                                Unknown 3        22.00
+                                                                        Unknown 4        24.00
+
+
+
+
+       0 pnts                                                                       0 pnts
+                          -0.7 mL          -0.15 mL 0        +0.15 mL          +0.7 mL
+                                                V-Vtrue
+
+
+
+1 point is for correct number of significant figures from reading volumes.                 (15 +1 points)
+
+
+
+
+43rd IChO Practical Tasks Answer Sheets, Official English version                                          1

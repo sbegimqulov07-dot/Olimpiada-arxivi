@@ -1,0 +1,44 @@
+IChO-2013                                                               Preparatory Problems
+
+
+5.     The densest ice has the cubic crystal structure with two water molecules per one unit cell.
+The edge of the unit cell is 0.335 nm. Calculate the density of ice.
+
+6.     Estimate the enthalpy of fusion of the densest ice.
+
+       Necessary data:
+densities of ordinary ice and water: 0.917 and 1.000 g/cm3, respectively;
+enthalpy of fusion of ordinary ice: +6010 J/mol;
+triple point «water – ice VI – ice VII»: pressure 2200 MPa, temperature 355 K.
+       Hint. Assume that the densities of condensed phases and the enthalpies of phase
+transitions do not vary with pressure and temperature.
+
+
+
+
+Problem 14. Redox reactions in photosynthesis
+
+
+Redox reactions are at the heart of photosynthesis. Some of them are spontaneous, others are
+driven by light or conjugated chemical reactions. The former are named exergonic (∆G < 0), the
+latter – endergonic (∆G > 0).
+
+Every redox reaction consists of two conjugated processes (half-reactions) – oxidation and
+reduction. In photosynthesis, half-reactions are often separated not only in space, but also in
+time. In living organisms, this is performed by dividing redox reactions into many steps
+involving bioorganic substances – enzymes, cofactors, etc.
+
+Every half-reaction is characterized by a standard redox potential E° which refers to 1 M
+concentration of all substances in solution and 1 bar pressure of all gaseous substances. The
+values of E° for several reactions involved in photosynthesis are listed in the table. Biochemists
+usually correct the standard potential to pH 7.0 and designate it as E°’.
+
+Photosynthesis in green plants and algae can be described by an overall equation (see Problem
+2):
+
+                                    H2O + CO2 → CH2O + O2
+
+
+
+
+                                                24

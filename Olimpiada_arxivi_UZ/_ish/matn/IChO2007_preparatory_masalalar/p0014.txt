@@ -1,0 +1,41 @@
+the condensed phase (Gbulk) and vapor (Gvap) are equal. Equation (1) determines the satu-
+rated vapor pressure, p, above a bulk phase
+                     Gbulk = Gvap = G°vap + RT ln p,                 (1)
+G°vap is the standard molar Gibbs energy of vapor at standard pressure p = 1 bar.
+
+
+The substance inside a small spherical sample is under excess pressure, caused by sur-
+face tension:
+                                        DPin = 2σ / r
+r – the radius of the spherical sample, σ – the surface tension at the “condensed phase-
+vapor” interface. The increase of the internal pressure results in a change in the molar
+Gibbs energy of the substance inside the spherical sample. This molar Gibbs energy G*sph
+is larger than Gbulk. The difference in the Gibbs energy of the spherical sample and the bulk
+phase is equal to DPinV :
+
+                 G*sph = Gbulk + DPinV = Gbulk + 2σV / r,                  (2)
+V is the molar volume of the liquid or solid substance. Therefore from equation (1)
+                 G*sph = Gbulk + 2σV / r = Gvap = G°vap + RT ln p*         (3)
+p* is the saturated vapor pressure of the spherical sample with the radius r.
+
+
+1. The saturated vapor pressure of water at T = 298 K is 3.15×10–2 bar. Calculate the satu-
+rated vapor pressure of the spherical droplets of water with the radius of: i) 1 μm and ii) 1
+nm. The surface tension at the liquid-vapor interface of water is 0.072 J/m2.
+
+
+Assuming that the substance retains properties of a bulk while the difference between its
+saturated vapor pressure and the saturated pressure of the bulk is less than 1%, what is
+the minimum radius of the spherical sample that can still be considered as a bulk phase?
+How many molecules of water are there in such a droplet?
+
+
+2. Few droplets of mercury were put inside a SWNT maintained at 400 K. What is the
+minimum vapor pressure of mercury inside the tube? The saturated vapor pressure of bulk
+mercury is 1.38×10–3 bar, the density of mercury ρ(Hg) = 13.5 g/cm3, the surface tension at
+the liquid-vapor interface of mercury is 0.484 J/m2 at the given temperature.
+
+
+
+
+                                              14

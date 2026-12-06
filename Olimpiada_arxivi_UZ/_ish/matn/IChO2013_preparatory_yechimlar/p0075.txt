@@ -1,0 +1,49 @@
+                                                                                              75
+                              CH3        CH3        CH3         CH3
+
+
+
+
+                              COOH       COOH       COOH        COOH
+
+
+
+                           OH2           H2O       OH2          H2O
+
+                                                   +PEO
+                                                   - water release
+
+
+
+                                  CH3      CH3           CH3         CH3
+
+
+
+
+                                  COOH     COOH          COOH        COOH
+
+
+
+                              O                                 O
+                                               O                            O
+
+Dramatic changes in the density of the complexes are observed within a rather narrow range of
+PEG molecular weights (of about 1500 g/mol at 40°C and 2500 g/mol at 25 °C). Such processes
+are often referred to as cooperative.
+
+
+The enthalpy change in PMAA-PEG complex formation being negligible, the entropy gain due
+to the release of water molecules is the driving force of the reaction.
+
+As positions of the repeating units in a polymer chains are constrained, the total entropy of the
+polymer coil is less than that of the same number of unbound monomer units. For longer
+polymer chains such entropy loss is more significant. Consequently, the entropy gain as a result
+of PMAA-PEG complex formation (S = S(complex) + S(water) – S(PMAA) – S(PEG)) is
+increasing with an increase of the PEG chain length (total entropies of released water molecules,
+the complex, and the initial PMAA molecules are nearly the same). This is why the PMAA-PEG
+interaction proceeds efficiently only starting with a certain molecular weight of PEG (<1000
+g/mol at 40°C and of about 1000-2000 g/mol at 25 °C).
+
+Higher efficiency of the complex formation at elevated temperatures (PEG with a lower
+molecular weight is needed to provide for a noticeable viscosity drop) contributes to the
+consideration that the entropy gain is behind the process.

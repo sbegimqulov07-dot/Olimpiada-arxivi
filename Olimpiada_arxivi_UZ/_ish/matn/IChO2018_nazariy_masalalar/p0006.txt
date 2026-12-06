@@ -1,0 +1,44 @@
+                                                                          XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+           Theoretical        Question       1.1    1.2    1.3      1.4   1.5   1.6   Total
+           Problem 1            Points        5      5      4       12    12    24     62
+         7% of the total        Score
+
+
+
+Problem 1. DNA
+Palindromic sequences are an interesting class of DNA. In a palindromic double-
+-stranded DNA (dsDNA) species, the sequence of one strand read in the 5′→3′ direction matches
+the 5′→3′ reading on the complementary strand. Hence, a palindromic dsDNA consists of two
+identical strands that are complementary to each other. An example is the so-called
+Drew–Dickerson dodecanucleotide (1):
+                                        5′-CGCGAATTCGCG-3′
+                                           | | | | || | | | | | |
+                                        3′-GCGCTTAAGCGC-5′
+                                                    (1)
+
+1.1   How many different palindromic double-stranded DNA dodecanucleotides (i.e., dsDNA species
+      with twelve base pairs) exist?
+
+
+
+
+1.2   How many different palindromic double-stranded DNA undecanucleotides (i.e., dsDNA species
+      with eleven base pairs) exist?
+
+
+
+
+The melting temperature of dsDNA, Tm is defined as the temperature at which 50% of the original
+amount of DNA double strands are dissociated into separate strands.
+1.3   Consider the Drew–Dickerson dodecanucleotide (1). Assume that a G–C nucleobase pair
+      contributes to the DNA duplex stability more than an A–T pair does. What is the probability
+      that its Tm increases when a single randomly selected base pair is replaced by a G–C pair?
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                              5

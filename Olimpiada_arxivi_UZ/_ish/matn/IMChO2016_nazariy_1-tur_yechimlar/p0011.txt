@@ -1,0 +1,52 @@
+50th International Mendeleev Olympiad, 2016                                                                                          Moscow
+1st theoretical tour                                                                                                                Solutions
+cycloheptane-1,2-dione. Therefore, Х is 1,2-bis(methylene)cycloheptane. It reacts with acrolein via
+Diels-Alder cycloaddition furnishing bicyclic product Е. Compound А is the product of 1,2-
+addition of :CCl2, i.e. this is the corresponding cyclopropane. В is the cyclopentene derivative
+(formally this is the product of 1,4-addition of :CCl2 despite the real mechanism of its formation is
+the sigmatropic rearrangement of А). The reaction of С=С bond in В with dichlorocarbene produces
+three-membered ring. From the chlorine content in D we can determine its molecular formula as
+С11Н16Cl2. It means that reaction of С with Ph3SnH leads to the substitution of two chlorine atoms
+by two hydrogens. Compound D has diastereomers only if two substitutions proceed at two
+different carbon atoms. The final step of compound I synthesis is the elimination of HCl under
+treatment with strong base – potassium tert-butoxide. This elimination is accompanied by the
+fragmentation of the cyclic system (7 structural formulae, 1 point for each, 7 points in total)
+                                              Cl Cl                                                         Cl
+                                                                                                                          Cl
+                       CH2 :CCl                                                                 :CCl2
+                                  2                             t                     Cl                                       Cl
+                                                                                      Cl                                       Cl
+                       CH2                            CH2
+                  X                               A                          B                                  C
+                                  1) O3
+                         O                                                                                          Ph3SnH
+                            2) Zn
+                          O AcOH                                                                            H
+                                              b       a                                                             Cl
+                                                            O
+                                          c                                               t-BuOK                          Cl
+                                                                                 I
+                                                            O                             DMSO                        H
+                 E                                    F                                                     D
+2.    Structural formulae of diastereomers of D (4 formulae, 0.25 points for each, 1 point in total):
+                  Cl                          Cl
+                                                                                     Cl                          Cl
+
+                             Cl                              Cl                            Cl                             Cl
+
+3.    The Friedel-Crafts alkylation is the reversible process. So, in the presence of acids,
+alkylbenzenes can be protonated at the substituted carbon atom of the aromatic ring affording the
+corresponding s-complex III. The alkyl group migration leads to the new s-complex IV which has
+no steric strains intrinsic to the compound I and cation III. The deprotonation of cation IV
+accomplishes the transformation of I into II. (Structural formula of II – 1 point, structural formulae
+of III and IV – 0.5 points for each; 2 points in total).
+
+
+                             H+
+                                                                                      H              - H+
+                  I                                H        III                                 IV                   II
+
+
+
+
+                                                                    - 11 -

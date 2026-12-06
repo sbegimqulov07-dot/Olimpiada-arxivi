@@ -1,0 +1,51 @@
+chemically equivalent to the amount of analyte titrated. The graph, which shows the
+change of pH as a function of volume of titrant added, is called titration curve.
+The equivalence point of a titration is the theoretical point, which cannot be
+determined experimentally. It can only be estimated by observing some physical
+change associated with the process of the titration. In acid-base titrations, the end
+point is detected by using acid/base indicators.
+Questions
+1. Construct the titration curve by calculating a few characteristic points and select
+indicator for the titration of 50.00 cm3 of 0.1000 M of acetic acid (CH3COOH, Ka =
+1.8×10-5) with 0.1000 M of sodium hydroxide; you may consult Table 1.
+Table 1: Some common acid/base indicators
+Common name                  Transition range, pH          Color change
+Methyl orange                    3.2 - 4.4                   red-orange
+Methyl red                       4.2 - 6.2                   red-yellow
+Bromothymol blue                 6.0 - 7.6                   yellow-blue
+Phenol red                       6.8 - 8.2                   yellow-red
+Phenolphthalein                  8.0 - 9.8                   colorless-red
+Thymolphthalein                  9.3 - 10.5                  colorless-blue
+2. Ascorbic acid (vitamin C, C6H8O6) is a weak acid and undergoes the following
+dissociation steps:
+C6H8O6         C6H7O6- + H+               Ka1 = 6.8×10-5
+C6H7O6-        C6H6O62- + H+              Ka2 = 2.7×10-12
+Hence, ascorbic acid can be titrated with sodium hydroxide according to the first acid
+dissociation constant.
+50.00 cm3 of 0.1000 M of ascorbic acid are titrated with 0.2000 M of sodium
+hydroxide. In the following calculations you can ignore the second dissociation step.
+(i) The initial pH of the solution is:
+a. 7.00, b. 2.58, c. 4.17, d. 1.00
+(ii) The volume of titrant required for the equivalence point is:
+a. 50.00 cm3, b. 35.00 cm3, c. 25.00 cm3, d. 20.00 cm3
+(iii) The pH of the solution after the addition of 12.5 cm3 of titrant is equal to:
+a. 4.17, b. 2.58, c. 7.00, d. 4.58
+(iv). The pH at the equivalence point is:
+a. 7.00, b. 8.50, c. 8.43, d. 8.58
+(v) The indicator, which must be chosen for the titration is: The appropriate indicator
+for the titration is (refer to Table 1):
+a. bromothymol blue, b. phenol red, c. phenolphthalein, d. thymolphthalein
+(vi) The pH of the solution after the addition of 26.00 cm3 of titrant is:
+a. 13.30, b. 11.30, c. 11.00, d. 11.42
+Problem 24: Separation by Extraction
+Extraction is one the most common separation methods and it is based on the
+distribution equilibria of a substance between two immiscible liquids whose densities
+differ appreciably so that they are separated easily after mixing.
+The more usual case is the extraction of an aqueous solution with an organic solvent,
+whereupon the inorganic ions and the polar organic compounds are found mainly in
+the aqueous phase and the polar organic compounds distribute in the organic phase.
+Inorganic ions may be reacted with an appropriate reagent to yield a non-polar
+compound that distributes in the organic phase
+
+
+                                          15

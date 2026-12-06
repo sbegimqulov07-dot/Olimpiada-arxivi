@@ -1,0 +1,48 @@
+                                                          Preparatory Problems, Theoretical
+
+Problem 16             Kinetics in gas phase
+The gas phase reaction
+A2(g) + 2 B(g) → 2 AB(g)
+
+is accelerated by catalyst C. The overall rate constant is found to increase linearly with the
+catalyst concentration. Following measurements are done at 400 K with [C] = 0.050 mol·L-1:
+
+   Experiment No              [A2] (mol·L-1)          [B] (mol·L-1)     Initial rate ( mol·L-1·s-1)
+           1                      0.010                   0.10                1.600×10-10
+           2                      0.010                   0.20                3.200×10-10
+           3                      0.100                   0.20                1.012×10-9
+a) What is the rate law of this reaction?
+b) Calculate the numerical value of koverall at 400 K.
+c) For this hypothetical reaction following mechanism was proposed.
+               k1
+   A2(g)             2 A(g)            fast equilibrium
+               k-1
+
+   A(g) + B(g) +C(g) →         ABC(g) slow step
+
+   ABC(g) →          AB(g) + C(g)
+
+   Check that the suggested mechanism gives the equation for the overall reaction.
+
+d) Show that the suggested mechanism is consistent with the rate law determined
+   experimentally.
+
+e) Calculate the dissociation enthalpy of A2 bond using the following information:
+       At 400 K, when [A2] is 1.0×10-1 mol·L-1, [A] is 4.0×10-3 mol·L-1.
+
+       When the first experiment is repeated at 425 K, the initial reaction rate increases to a
+        three-fold value.
+
+       Activation energy of the slowest step is 45.0 kJ.
+
+
+
+Problem 17             Chemical Equilibrium
+Iodine is an essential trace element for life and is the heaviest element commonly needed by
+living organisms. At high temperatures an equilibrium between I 2(g) and I(g) takes place.
+
+The following table summarizes the initial pressure of I2(g) and the total pressure when the
+equilibrium is reached at the given temperatures.
+
+
+                                                 24

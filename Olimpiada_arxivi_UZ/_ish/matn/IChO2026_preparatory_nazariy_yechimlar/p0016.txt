@@ -1,0 +1,52 @@
+    The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+   b) The total pressure will be higher on the reactant side and vice versa. As the total
+   pressure increases at a constant temperature, the equilibrium will shift toward the product
+   according to Le Chatelier's principle, which in turn increases the equilibrium yield.
+
+6. Stage 𝟐→𝟑 is limiting because the triple bond of nitrogen is breaking, which requires the
+   largest activation energy. In addition, stage 5→6 also has a large activation energy,
+   because two hydrogen molecules dissociate at a time, so, this answer is also accepted.
+
+   Note: In this problem, the simple kinetic model was considered to understand the
+   mechanism. In real experiments, the rate determining step is the dissociative
+   chemisorption of nitrogen, where absorption and dissociation are the intrinsically coupled
+   parts of a single event.
+
+7. The catalyst is produced by reducing Fe3O4. However, the reducing agent cannot reduce
+   the entire volume of Fe3O4, since its concentration decreases as it penetrates the catalyst
+   and does not reach its entire interior. Thus, the catalyst remains unreduced inside.
+   According to this logic, there should be two layers, but an additional layer forms, an
+   under-reduced form of Fe3O4. It is known for certain that the oxidation state of Fe in this
+   layer must be lower than that of Fe3O4 and greater than 0. Only FeO is suitable for this
+   option.
+              10
+8. 𝑛(Fe) = 55.85 = 0.1791 mol
+
+                     4                            5×3
+   𝑛(Fe)in Fe3O4 =     × 3.141 × (50 × 10−7 )3 ×        = 3.3913 × 10−17 mol
+                     3                           231.55
+
+               4                                           5.7
+   𝑛(Fe)in FeO = × 3.141 × (60 × 10−7×3 − 50 × 10−7×3 ) ×       =
+               3                                          71.85
+   = 3.0234 × 10−17 mol
+
+              4                                            7.9
+   𝑛(Fe)in Fe = × 3.141 × (100 × 10−7×3 − 60 × 10−7×3 ) ×       =
+              3                                           55.85
+   = 4.6444 × 10−16 mol
+
+
+        ∑ 𝑛(Fe)in nanoparticle = 3.3913 × 10−17 + 3.0234 × 10−17 + 4.6444 × 10−16
+                    = 5.2859 × 10−16 mol
+                          0.1791
+   𝑁(nanoparticle) =                 = 3.3883 × 1014
+                     5.2859 × 10−16
+   𝑆(nanoparticle) = 4 × 3.141 × (100 × 10−9 )2 = 1.2564 × 10−13 m2
+
+   𝐒𝐭𝐨𝐭𝐚𝐥 = 1.2564 × 10−13 × 3.3883 × 1014 = 𝟒𝟐. 𝟓𝟕 𝐦𝟐
+
+
+                                           16

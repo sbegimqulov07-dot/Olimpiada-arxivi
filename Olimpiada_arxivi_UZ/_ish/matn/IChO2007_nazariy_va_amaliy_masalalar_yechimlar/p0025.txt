@@ -1,0 +1,62 @@
+2.3.2
+The equation for the standard molar Gibbs function of Co (internal layer) reads:
+                                                              2CoO-gas 2CoO-Co 
+                       0
+                    Gsph (Co,ra , rb ) = Gbulk (Co)  V (Co)                    =
+                                                                rb        ra     
+                                           2CoO-gas 2CoO-Co 
+                    = G (Co,s)  V  Co                     
+                                             rb         ra    
+The expression in brackets gives the additional pressure in the internal layer (see the Hint).
+                                                                                     5 marks maximum
+
+2.3.3
+The standard Gibbs energy for reaction (1) with the double-layered nanoparticles is
+               r G 0 (1, ra , rb ) = Gsph
+                                       0
+                                           (CoO, rb )  G (H 2 , gas)  G (H 2O,gas)  Gsph
+                                                                                        0
+                                                                                            (Co, ra , rb ) =
+
+              = G (CoO,s)  G (H 2 , gas)  G (H 2O,gas)  G (Co,s) 
+                  2CoO-gas                   CoO-gas CoO-Co 
+                         V (CoO)  2V (Co)                    =
+                    rb                        rb          ra 
+                            2CoO-gas                      2
+              =  r G (1)            V (CoO)  V (Co)   CoO-Co V (Co)
+                               rb                             ra
+                                                                                                      2 marks maximum
+
+2.3.4.
+Under the assumptions made
+                                                       2CoO-gas                           2CoO-Co
+ r G (1, ra , rb ) =  r G 0 (1, r0 ) =  r G (1)                V (CoO)  V (Co)              V (Co) =
+                                                          rb                                 ra
+                   2CoO-gas            3        
+=  r G (1)                  V (CoO)  V (Co) 
+                       r0               2        
+The term in brackets in the right-hand side is positive
+                                                   3                  –6
+                                        V (CoO)  V (Co)  = 6.5610 m
+                                                                            3
+                                                   2      
+                                             1
+ r G 0 (1, r0 ) is directly proportional to   . The plot (a) is correct.
+                                              r0 
+                                                                                                      3 marks maximum
+
+2.3.5.
+
+The spontaneous forward reaction (1) is possible, when rG(1,r0)  0, and
+                                      2 CoO-gas           3                pH2O
+                         r G 0 (1)              V (CoO)  V (Co)   RT ln
+                                         r0                2                pH2
+The term in brackets in the left-hand side is positive. The left hand side of the inequality becomes
+more positive with the decrease of r0. At certain point the inequality will be violated and the
+spontaneous oxidation will not take place.
+In order to protect nanoparticles from oxidation in this case one has to shorten the radius r0.
+The answer (b) is correct.
+                                                                                     2 marks maximum
+
+
+                                                                                                                   25

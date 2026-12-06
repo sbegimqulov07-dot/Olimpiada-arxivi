@@ -1,0 +1,46 @@
+While developing copolymerization technique it is important to take into account relative
+reactivity of monomers. Kinetics of copolymerization can be described by a set of elemen-
+tary reactions with corresponding rate constants. In the case of binary radical copolymeri-
+zation four elementary reactions of chain propagation should be considered (end-unit
+model):
+
+                                              k11
+                               R1    + M1                     R1
+
+
+
+                                              k21
+                               R2    + M1                     R1
+
+
+
+
+                                               k12
+                                R1   + M2                      R2
+
+
+
+                                               k22
+                                R2   + M2                      R2
+
+
+
+Relative reactivity of monomers in copolymerization is characterized by the ratio of the rate
+                                                            k11           k
+constants of their addition to a given macroradical: r1 =       , and r2 = 22 . These ratios
+                                                            k12           k21
+are referred to as copolymerization constants (r value is always between zero and unity).
+For instance, for styrene and maleic acid anhydride the copolymerization constants are
+0.04 and 0.01, respectively. Sometimes, the same approach is applied to define constants
+of binary ionic copolymerization.
+
+
+1. Complete equations of polymerization reactions below and draw structures of com-
+pounds X1 – X7. Give both detailed and short formulas of all copolymers. In short formulas
+represent styrene units as St, ethylene oxide units as EO, vinyl alcohol units as VA, and
+maleic anhydride units as MA. Use abbreviations from the above table when necessary.
+
+
+
+
+                                             58

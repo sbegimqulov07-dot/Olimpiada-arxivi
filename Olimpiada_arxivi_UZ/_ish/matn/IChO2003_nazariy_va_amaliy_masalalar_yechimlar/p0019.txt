@@ -1,0 +1,40 @@
+                                                           Student Code:
+
+PROBLEM 32: NMR puzzle (9 points)
+An organic compound A (C8H10) gives the following chain of reactions:
+                                             O
+
+                                             N - Br    Bromination
+              A (C8H10)                      O         B (C8H9Br)
+
+
+
+                  Reduction                                (CH3)3CO-K+
+                  (N2H4 + NaOH)
+
+
+              F (C8H8O)                               C (C8H8)
+
+
+
+
+                  Oxidation                                  Ozonolysis
+                  (Pyridinium                                (i.O3, ii.Zn/H3O+)
+                  chlorochromate,
+                  PCC)
+
+
+                           i.CH3MgBr
+              E            ii.H3O+                        D (C7H6O)     (+ HCHO  )
+
+
+
+Based on the 1H-NMR spectra given, draw the structures of compounds A, B, C, D, E
+and F, and match the groups of the hydrogen atoms of each compound to the
+corresponding 1H-NMR peaks, as shown in the example. (1 point per structure and ½
+point for each complete peak assignment)
+
+
+
+
+                                        18

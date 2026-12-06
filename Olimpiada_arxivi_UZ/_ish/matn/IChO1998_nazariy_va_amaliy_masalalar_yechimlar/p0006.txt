@@ -1,0 +1,48 @@
+                                                                               Problem 2
+
+                      Zn-65                         244 days
+                      Ga-67                         78.35 hr
+                      Ga-66                           9.4 hr
+Cu-64 and Co-55 have ideal half-lives for use in nuclear medicine applications and it
+would be useful to isolate them from the wash solution.
+The distribution coefficient D is a measure of the partition of a metal ion between the
+ion-exchange resin and the eluant.
+For a given ion-exchange resin and eluant, D is given by
+                           D = radioactivity per mg of resin
+                                radioactivity per mL of eluant.
+For a reasonable separation of two metal ions their D values should differ by at least 10
+units.
+
+2-3. The wash solution is evaporated to dryness and the residue resuspended in a small
+     amount of 0.2 M HCl 96% methanol and loaded onto an anion exchange column.
+     Use the distribution coefficients D given in Figures 1 and 2 and rank by writing 1
+     to 4 (1 is best) the solvent systems (from given alternatives) for eluting Cu-64 and
+     Co-55.
+
+2-4. Having isolated relevant radionuclides, the presence of some long-lived
+     radionuclides could interfere with medical use of Cu-64 or Co-55 or Ga-67.
+     Indicate whether each of the following statements is true or false.
+
+       a).      Ni-57 may be present as a contaminant of Co-55.
+       b).      Co-57 will interfere with the medical use of Co-55.
+       c).      Cu-67 will interfere with the medical use of Cu-64.
+       d).      Ga-66 will interfere with the medical use of Ga-67.
+       e).      Ga-67 will interfere with the medical use of Cu-64.
+
+2-5     If radionuclide contamination of Cu-64 or Co-55 or Ga-67 occurred, which
+method would reduce the amount of radionuclide contaminant/s? Indicate whether each
+of the following statements is true or false.
+       a).      Remove Ni-57 before isolating Co-55.
+       b).      Separate the Ni-57 from the bombarded target material before
+                isolating the Ga-67.
+       c).      Separate the radionuclides closer to the end of bombardment.
+       d).      Allow the Ni-57 to decay before isolation of Co-55.
+
+2-6.   If zinc of natural isotopic abundance, instead of enriched Zn-68, was bombarded
+       with high energy protons, indicate whether each of the following statements is
+       true or false.
+       a).      Ga-67 would be produced at 5 fold higher yields.
+
+
+
+Official Version                                                                  5 of 19

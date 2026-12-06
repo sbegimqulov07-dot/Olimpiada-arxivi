@@ -1,0 +1,49 @@
+3. Write a balanced equation for the transformation of glucose into carbon dioxide and water.
+   Does this reaction require the presence of dioxygen? (Yes/No)
+
+The concentration of ethanol can vary a lot from one wine to another. Some Riesling wines
+from Germany (named “kabinett”) only contain 7–8% vol of ethanol, while Châteauneuf du
+Pape wines (Rhone Valley, France) usually contain about 14% vol of ethanol (“% vol” means
+“percent of alcohol by volume” and is defined as the ratio between the volume of ethanol
+contained in wine and the total volume of wine, multiplied by 100, at 298 K). It is thus very
+important to control the concentration of ethanol in grape juice during fermentation. To
+determine the concentration of ethanol in a wine, the following protocol was used: wine X is
+diluted 50 times with distilled water. The aqueous solution of wine is added dropwise to a
+100 mL aqueous solution of potassium dichromate (5.0·10‒3 mol L‒1) containing sulfuric acid
+(0.1 mol L‒1). The volume at the equivalence point 𝑉𝑒 is 15 mL.
+4. Write a balanced equation for the oxidation reaction of ethanol by dichromate anions.
+5. Calculate the equilibrium constant of this reaction. Can it be used to determine the
+   concentration of ethanol in wine? (Yes/No)
+6. Calculate the pH of the solution of potassium dichromate and sulfuric acid before starting
+   the titration. Here, sulfuric acid can be treated as a strong monoacid.
+7. Calculate the pH of the solution of potassium dichromate and sulfuric acid at the
+   equivalence point (sulfuric acid is still considered to be a strong monoacid). Is it possible
+   to determine the equivalence point using the pH change of the solution? (Yes/No)
+8. Calculate the concentration (in % vol) of ethanol contained in wine X. Is this wine a
+   German Riesling or a French Châteauneuf du Pape?
+
+Data:
+
+Thermodynamic data (at 298 K):
+                                             CO2(g)      Glucose(s) Ethanol(l)
+                       ΔfH° (kJ mol‒1)       ‒393.5        ‒1274     ‒277.0
+                      S°m (J mol‒1 K‒1)       213.6        212.1      160.7
+
+                                 Cr2O72−/Cr3+               CH3COOH/CH3CH2OH
+                E° (V)              1.33                          0.19
+
+Density of ethanol at 293 K: 0.79 g cm‒3
+
+
+
+Problem 9. Nitrophenols: synthesis and physical properties
+     A multicomponent reaction is a reaction where three or more reactants react together to form a
+product involving all the reactants. For instance, the Ugi-Smiles coupling has been studied by the French
+duo L. El-Kaïm and L. Grimaud in 2005. During the past decade, this coupling has been used for the
+synthesis of various heterocyclic compounds using various post-condensations. This reaction involves
+an aldehyde, an amine, an isocyanide, and activated phenols, such as nitrophenols.
+
+
+
+
+51st IChO – Preparatory problems                                                                      27

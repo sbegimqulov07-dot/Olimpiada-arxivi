@@ -1,0 +1,14 @@
+50th International Mendeleev Olympiad, 2016                                          Moscow
+2nd theoretical tour                                                                Solutions
+               E½(Pb2+) + 0.059/2·lg[Pb2+] = E½(Pb(gly)2) + 0.059/2·lg[Pb(gly)2].
+Equating the right parts of both equations one obtains:
+
+E½(Pb(gly)2) = E½(Pb2+) – 0.059/2·lgb2 – 0.059lg[gly] (2 points), and
+E½(Pb(gly)2) = –0.41 – 0.0295·lg(3.2·107) – 0.059·lg 0.5 = –0.61V (0.5 points).
+Thus, the complex is reduced under more negative potential, which is more difficult than
+reducing the aqua-ion (E½(Pb2+) = –0.41 V, p. 3) (0.5 points).
+
+
+
+
+                                              -7-

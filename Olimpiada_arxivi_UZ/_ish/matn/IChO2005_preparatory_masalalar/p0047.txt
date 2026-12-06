@@ -1,0 +1,31 @@
+23-3   When water freezes, it expands.      Explain this observation using the Clapeyron equation,
+                                      dp   ∆H
+       which may be expressed by         =    . Here, ∆H and ∆V denote the change of molar
+                                      dT T∆V
+       enthalpy and molar volume of water, respectively.
+
+23-4    A glass container partially filled with water is connected to a vacuum pump.           What
+       changes will be observed when the pump is turned on?
+
+23-5   A man is skating on the surface of a sheet of ice where the air pressure is 1 atm and the
+                          o
+       temperature is 0 C. What changes will be observed along the skating track on the
+       surface of the ice, assuming the ice can withstand his weight without cracking?
+
+
+
+
+Problem 24: Standard Deviation in One - Dimensional Quantum Mechanics
+
+Some measurable physical quantity, if measured numerically, may lead to an uncertainty which is
+expressed by a standard deviation, σ.    Such a standard deviation is defined as
+
+                   σ=     < G2 > − < G >2 ,
+
+where G is a measurable physical property; <G> is the average value of G; <G2> is the average
+value of G2.     The average values, <G> and <G2>, can be obtained by integrating the
+corresponding physical quantity multiplied by its probability distribution over all the values of G.
+This definition may be applied to both classical and quantum mechanical worlds. Two examples
+related to the estimate of σ, one for the kinetic property of gaseous molecules and the other for the
+
+                                                 35

@@ -1,0 +1,34 @@
+of the last portions of the solvent the ions are directed to a mass spectrometer to be analyzed
+by the mass-to-charge ratio (m/z).
+     Electrospray is used for determination
+of the molecular mass of proteins. The peaks
+of multiply protonated ions [A + nH]n+,
+where n – the number of protons, attached
+to the molecule A, are registered by mass
+spectrometer. In the figure the mass
+spectrum of lysozyme A is shown. The
+charges of neighboring ions differ by one unit.
+1.   In the mass spectrum choose any two peaks and from the values m/z calculate the
+molecular mass M of A. Express the mass in daltons (1 Da = 1 a.m.u. = 1.66054∙10–27 kg)
+and round it off to the nearest whole number. The proton mass mp = 1.0073 Da.
+2.   Find the charges (z) of all the ions, presented in the mass spectrum (whole numbers in
+elementary charges e = 1.602∙10–19 C).
+     The stability of a charged droplet with respect to ruptures is conditioned by
+competition between electrostatic and cohesion (surface) energy. For a spherical droplet,
+Uel = q2 / 8πε0r, where q – charge of the droplet, r – radius, e0 = 8.854∙10–12 J–1C2m–1,
+Usurf = sS, where S – area of the droplet surface, s - surface tension.
+3.   From energetic considerations derive the stability condition for a spherical droplet with
+respect to rupture into two parts of the same shape and volume (with charges q/2). Inequality,
+expressing the condition, should contain q, r as the variables, and s, e0 as the constants.
+4.   Determine the maximum charge q (in elementary charges e), which can bear a water
+droplet with r = 10–5 cm? Round off the answer to the whole number. Surface tension of
+water s = 7.28∙10–2 J∙m–2.
+     Distinguished     from    electrospray,
+molecules under electron impact ionization
+undergo,    as    a    rule,   considerable
+fragmentation. Mass spectrum of fullerene
+derivative CN(CX3)n, obtained from its
+vapor, is shown in figure. The element X is
+halogen. All the peaks represent ions with
+
+                                               -4-

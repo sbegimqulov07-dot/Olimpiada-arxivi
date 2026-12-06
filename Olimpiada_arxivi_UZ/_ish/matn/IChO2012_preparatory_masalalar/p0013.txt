@@ -1,0 +1,38 @@
+                                     Preparatory Problems IChO 2012
+a) Given the thermodynamic data below, calculate the temperature at which gray Sn is in
+  equilibrium with white Sn (at 1 bar = 10 5 Pa pressure).
+                 Substance              ∆fHº (kJ mol–1)              Sº (J mol–1 K–1)
+                Sn (s, gray)               –2.016                          44.14
+               Sn (s, white)                0.000                          51.18
+b) Crystalline white tin has a somewhat complex unit cell. It is tetragonal, with a = b = 583.2
+  pm and c = 318.1 pm, with 4 atoms of Sn per unit cell. Calculate the density of white tin in
+  g cm–3.
+c) Gray tin adopts a face-centered cubic structure called the diamond lattice, illustrated below.
+  When a crystalline sample of gray tin is examined by X-ray diffraction (using Cu K
+  radiation,  = 154.18 pm), the lowest-angle reflection, due to diffraction from the (111)
+  family of planes, is observed at 2 = 23.74º. Calculate the density of gray tin in g/cm 3.
+
+
+
+
+                              a
+
+                                      a
+
+                                          a
+d) The pressure at the bottom of the Mariana Trench in the Pacific Ocean is 1090 bar. Will the
+  temperature at which the two allotropes of tin are in equilibrium increase or decrease at that
+  pressure, and by how much? In your quantitative calculations, you may assume that the
+  energy (E), entropy (S), and molar volume of the two phases of tin are independent of
+  temperature and pressure.
+
+
+Problem 6. Silanes: Thermochemistry and Bond Dissociation Enthalpy
+
+
+Bond dissociation enthalpies (or bond dissociation energies) are a measure of bond strength in
+chemical compounds. As such they can be useful in estimating whether a reaction is exo- or
+endothermic, that is, in estimating the enthalpy change occurring on reaction.
+  One use of dissociation enthalpies is to determine element–element bond strength, a
+parameter that can often not be measured directly. Here we wish to determine the Si–Si bond
+                                               13

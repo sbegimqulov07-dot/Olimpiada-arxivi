@@ -1,0 +1,64 @@
+                            THE TWELFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                           Linz 1980, Austria
+
+
+SOLUTION
+
+     ∆H 1000 = 35040 J
+           0
+a)
+     ∆S 1000 = 32.11 J mol K
+           0                    -1     -1
+
+
+     ∆G 1000 = ∆H 1000 – T ∆S 1000 = 35040 – 1000 × 32.11 = 2930 J
+           0          0               0
+
+
+     ∆G = – RT ln Kp
+           0
+b)
+                ∆G 0    2930
+      ln Kp = −      =−      = − 0.352418
+                RT      8314
+     Kp = 0.7030
+c)   As the numbers of moles do not change in the reaction, the reaction is independent
+     on the concentration and pressure and therefore, Kx = Kp = Kc (dimensionless).
+     Volume fraction and mole fraction are identical in an ideal gas.
+d)   The original composition of the gas:
+      x0,CO = 0.45;       x0,H2 = 0.35;       x0,H2O = 0.20;        x0,CO2 = 0.00;
+
+     If the mole fraction of the CO2 formed at the equilibrium is denoted as x then the
+     equilibrium concentrations can be obtained from:
+      CO :     x0,CO − x
+      CO2 : x
+      H2O : x0,H2O − x
+      H2 :     x0,H2 + x
+
+                   xCO xH2O          ( x0,CO − x ) ( x0,H2O − x )
+     Kp = Kx =                 =                                    = 0.703
+                   xCO2 xH2                 x ( x0,H2 + x )
+
+
+     ( x0,CO − x ) ( x0,H2O − x ) = K ( x0,H2 + x ) x
+
+
+      x0,CO x0,H2O − x ( x0,H2O + x0,CO ) + x 2 = K x x0,H2 + K x 2
+
+     where K = Kx
+      x 2 (1 − K ) − x ( x0,H2O + x0,CO + K x0,H2 ) + x0,CO x0,H2O = 0
+
+     On substitution of the numerical values,
+     x (1 – 0.703) – x (0.20 + 0.45 + 0.703 × 0.35) + 0.45 × 0.20 = 0
+       2
+
+               2
+     0.297 x – 0.89605 x + 0.09 = 0
+       2
+     x – 3.01703 x + 0.303030 = 0
+
+      x1,2 = 1.508515 ±        2.275618 − 0.303030 = 1.508515 ± 1.972588
+     x = 1.508515 ± 1.404488 = 0.104027
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,               195
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

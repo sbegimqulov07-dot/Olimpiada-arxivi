@@ -1,0 +1,51 @@
+(II) «Kinetic coupling»
+
+The standard Gibbs energy of the gas-phase reaction
+                 k5
+                
+       Br + H 2 ← → HBr + H                                          (5)
+                 k−5
+is positive, ∆G°(5) = 66 kJ⋅mol–1 at Т = 600 К.
+
+                                                                          r5
+2.1. What is the ratio of the rates of forward and reverse reactions,        , at this temperature, standard
+                                                                         r−5
+pressures of H2 and HBr and equal pressures of H and Br?
+
+
+Calculations
+The standard Gibbs energy of reaction (5) at 600К is 66 kJ/mol. The equilibrium constant is
+       K = e−66000/8.314/600 = 1.8 ⋅ 10−6 = k5 / k−5 .                          1 point
+Reaction is considered at standard pressures of all the reactants and products. The ratio of the rates
+of forward and reverse reactions is
+        r5    k [Br][H 2 ]    k
+           = 5             = 5 = 1.8 ⋅ 10−6
+       r−5 k−5 [HBr][H] k−5
+
+         r5
+            = 1.8⋅10–6                                                                 2 points
+        r−5
+                                            Total – 3 points
+If you could not answer this question, for further calculations use reference value r5/r–5 = 3.14⋅10–7.
+
+Reaction (5) proceeds in the forward direction due to the reaction (6) which simultaneously occurs
+in the system:
+
+                  k5
+                 
+        Br + H 2 ←   → HBr + H
+                                                              (5)
+                  k −5
+                 k6
+        H + Br2 → HBr + Br                                   (6)
+
+
+k5, k–5, k6 are rate constants of forward and reverse reaction (5) and forward reaction (6),
+respectively.
+
+This is the kinetic coupling of two reactions.
+
+
+
+
+                                                   14

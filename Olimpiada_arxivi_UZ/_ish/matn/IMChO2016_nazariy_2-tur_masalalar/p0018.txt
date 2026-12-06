@@ -1,0 +1,54 @@
+50th International Mendeleev Olympiad, 2016                                                                                      Moscow
+2nd theoretical tour                                                                                                            Problems
+
+
+                             SECTION V. ORGANIC CHEMISTRY
+Problem 1
+      The Robinson annulation is very important reaction in the synthesis of various natural
+compounds, antibiotics, steroids, etc. This reaction consists of the following steps: ketone
+deprotonation, Michael addition of the formed enolate ion to methyl vinyl ketone (or its derivative),
+aldol condensation producing the corresponding cyclohexanone derivative.
+              O                           O          O
+                                                                                   O                  B:                    O
+                          C2H5ONa                                                           O
+                          C2H5OH                                                                     -H2O
+                                                                                                     B: - base
+      Two reactions are given below. Compound Х is the product of the Robinson annulation.
+Oppositely, Y has no two annulated rings but has two different C=O groups despite its formation
+includes the Michael addition step.
+                            O                                                                          O
+     O                                                                    O
+                                      C2H5ONa                                                                     C2H5ONa
+                  +                                  X                                           +                              Y
+                                      C2H5OH                                        COOCH3                        C2H5OH
+                      O                    C11H14O2                                                                        C13H18O3
+1.    Write down structural formulae of Х and Y.
+      Compound Х was used in the total synthesis of anticancer terpenoid (±)-widdrol:
+
+           N2 H4           CH3I           N2H4            Na2CrO4                 CH2N2         1) CH3MgBr
+     X                A               B              C                        D           E
+         KOH, t           t-BuOK     KOH, t              CH3COOH     1 eq                        2) H3O+                        OH
+                               C13H20O                         C13H20O                                                 Widdrol
+2.    Write down structural formulae of А – Е.
+      The Robinson annulation was also used in the total synthesis of another terpenoid,
+isonootkatone. The started compound in this synthesis is dibromoalkene F, 1Н NMR spectrum of
+which contains 2 signals with the relative intensities of 2:3; one of the products of its ozonolysis is
+acetone.
+                                                                                           O
+                   1) NaCH(COOC2H5)2                 CH3OH                 NaH
+              F                   +              G            +
+                                                                      H             I                         J
+                             2) H                        H                                CH3ONa           C16H22O3
+                                                                                          CH3OH
+                                                                                                           H+ HO      OH
+
+                                                         H+               Li/NH3           1) LiAlH4
+                                                                  M                 L                         K
+                      O                                                C2H5OH             2) CH3SO2Cl
+                           isonootkatone
+3.    Write down structural formulae of F – M.
+
+
+
+
+                                                                      - 18 -

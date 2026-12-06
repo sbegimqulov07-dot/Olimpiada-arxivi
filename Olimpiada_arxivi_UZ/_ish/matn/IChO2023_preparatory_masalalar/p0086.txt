@@ -1,0 +1,36 @@
+                                                                     Q24-5
+Preparatory Problems (Theory)
+
+
+
+                                                                                       English (Official)
+
+
+
+    24.6    Dicyclohexylcarbodiimide (DCC) is a common coupling agent in peptide synthesis. How-
+            ever, a common undesired side reaction when using DCC as a coupling reagent is the
+            epimerization of the amino acid at the α-carbon.
+            Draw the activated ester (E) obtained by reacting Fmoc-Ile-OH with DCC.
+            Draw the intermediates F–I of the epimerization reaction of the activated isoleucine.
+            Hints: F is a urea-derivative, G and I are both cyclic intermediates and are diastereomers
+            of one another.
+
+
+
+
+    24.7    Indicate the amino acids in the sequence of β-CN f193-209 that have a reactive side-chain
+            functional group which would have to be protected during SPPS. For each of these amino
+            acids, choose the most suitable, acid-labile (cleavable by treatment with 95% CF3 CO2 H)
+            protecting group from the selection below. Note: you may use each protecting group for
+            multiple side chains.
+
+
+
+
+Protecting groups do not necessarily have to be labile under the same conditions. Using the concept
+of “orthogonal protecting groups”, we can selectively deprotect certain residues while keeping other
+residues protected.
+
+    24.8    Decide whether the following pairs of protecting groups attached to amino acid side
+            chains are orthogonal under the given conditions. If they are, circle the protecting group
+            that will be cleaved.

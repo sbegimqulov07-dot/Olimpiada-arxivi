@@ -1,0 +1,54 @@
+  volume of the reaction solution in liter:
+               NTotal
+         C                                                                    (12-4)
+               NVN A
+
+  The extinction coefficient of the colloid gold is determined according to Lambert-Beer law, Eq.(12-
+  5):
+         A   lC                                                              (12-5)
+
+                     41103
+                              6.02 1023
+            NTotal     394
+         C                    3
+                                               3.37 108 mol L1
+            NVNA 30865 100 10  6.02 10 23
+
+
+
+                A      0.8
+                              2.37 107 L mol1 cm1
+               lC 1 3.37 108
+
+12-3. According to Lambert-Beer law:
+         A   lC
+  Since the amount of chloroauric acid is excess, the concentration of gold colloid is proportional to
+  that of vitamin C.
+
+         A1   lC x         A2   l  C0  Cx 
+
+         A1   Cx
+            
+         A2 C0  Cx
+
+                   Cx
+         0.3 
+                 5  Cx
+
+         Cx = 2.14 μg mL1
+
+
+Problem 13. Allenes
+13-1-1    Sa
+13-1-2    (a) MeMgBr is a nucleophile; (b) MeMgBr is a base.
+13-2
+
+
+
+
+13-3-1
+
+
+
+
+                                                                                                    12

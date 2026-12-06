@@ -1,0 +1,82 @@
+               The pressure inside modern tennis balls is p0 = 1.80 atm. They are sold in a pressurised
+
+
+               can, with the same pressure in the can as in the ball to stop gas coming out during
+
+               storage.
+
+
+
+               Standard balls contain air and premium balls contain pure N2 . Once the can is opened,
+
+
+               depressurisation begins, and the gas di      uses out of the balls until the internal pressure
+
+               reaches atmospheric pressure. Assume there is no di                    usion of gas into the balls at any
+
+               point. The activation energy for the depressurisation of a premium ball is EA = 50.0 kJ
+
+
+               mol
+                   −1.
+
+               The rate of ball depressurisation (pressure/time) could be described by similar equations
+
+               of those used in chemical kinetics. At T0 = 25.0 °C, once the can is opened, the premium
+
+
+               balls depressurise to p1 = 1.40 atm after t1 = 241 h and to p2 = 1.19 atm after about t2 = 21
+
+
+               days. The initial depressurisation rate of regular balls is 10% faster than premium balls.
+
+
+
+               4.4a Demonstrate that the depressurisation process follows the                                  rst kinetic order by
+
+
+               calculating the depressurisation rate constant           k N2    for N2 in h
+                                                                                                 -1
+                                                                                                      .
+
+
+               Note: If you couldn't calculate the answer, use   k N2   = 10
+                                                                               -3
+                                                                                    h
+                                                                                     -1
+                                                                                        in further calculations.
+
+
+
+
+               4.4b Calculate the (depressurisation) rate constant                  k O2   for O 2 in h
+                                                                                                          -1
+                                                                                                               , assuming the rates
+
+
+               for both gases are additive.
+
+
+
+               As well as today being the IChO 2025 theory paper, it is also (perhaps less importantly) the
+
+               Semi-Finals day at Wimbledon. Amanda Anisimova will start a match in tmatch = 12.0 h from
+
+
+               now. The weather today in Wimbledon is predicted to be a constant TW = 30.0 °C. Assume
+
+
+               a new set of premium balls, which were manufactured and placed in the can at T0 = 25.0
+
+
+               °C, are opened now and quickly change to TW = 30.0 °C.
+
+
+
+
+               4.4c Calculate the pressure pstart (in atm) of the balls at the start of the match.
+ff
+     ff
+     57th IChO 2025, UAE                                                                                                   Page 30 of 51
+          fi
+     Theory Exam, English (Official)

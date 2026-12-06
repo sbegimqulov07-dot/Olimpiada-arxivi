@@ -1,0 +1,52 @@
+                                38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 9: An electrochemical method for determination of Avogadro's
+                number
+
+By definition, Avogadro's number is the number of atoms in exactly 12 g of carbon-12.
+Avogadro's number recommended by CODATA (Committee on Data for Science and
+Technology) in 2002 is 6.0221415(10)×1023 mol-1, where the number in parenthesis
+represents one standard deviation in the last two digits.
+    Avogadro's number can be determined electrolytically. Current and time are
+measured in order to obtain the number of electrons passing through the
+electrochemical cell from Q = I·t (charge = current x time). Copper electrodes were
+used for electrolysis of 0.5 M H2SO4. During electrolysis, copper is lost from the anode
+as the copper atoms are converted to copper ions. The copper ions pass through the
+solution. At the surface of the cathode, hydrogen gas is liberated through reduction of
+hydrogen ions in the acidic solution. Experimental results are as follows:
+        decrease in anode mass: 0.3554 g
+        constant current: 0.601 A
+        time of electrolysis: 1802 s
+
+
+Note that 1 A = 1 C/s or 1 A·s = 1 C and the charge of one electron is 1.602 x 10–19 C.
+
+
+9-1. Write the reactions at both the anode and cathode.
+
+
+9-2. Calculate the total charge that passed through the circuit.
+
+
+9-3. Calculate the number of electrons involved in the electrolysis.
+
+
+9-4. Calculate the mass of a copper atom.
+
+
+9-5. Determine Avogadro's number. Atomic weight of copper is 63.546 g/mol.
+
+
+9-6. What is the percent error in this measurement of Avogadro's number?
+
+
+9-7. It is also possible in principle to collect the hydrogen gas evolved and use its
+    weight to determine Avogadro's number. Calculate the weight of evolved hydrogen
+    gas. Is this determination of Avogadro's number from the weight of evolved
+    hydrogen practical?
+
+
+
+                                            17

@@ -1,0 +1,48 @@
+                             Name: ______________________
+        4        1
+                             Student code:                   ___________                        4        1
+
+
+
+4.1 Atomic mass of X, symbol of X, structures:                                                      (7 points)
+
+                     1)                X + 2 H2         → XH4                                               (1)
+                     2)                2 X + 3 H2       → X2H6                                              (1)
+
+I)                   5.0 g = [n1(X) + n2(X)] · M(X)
+
+II)                  5.628 g = n1(XH4) · [M(X) + 4·1.01 g mol-1] + n2(X2H6) · [2M(X) + 6·1.01 g mol-1]
+
+III)                 n1(XH4) = 2n2(X2H6)                                                                     (2)
+
+III,I) → I’)         2n1(X) · M(X) = 5.0 g
+
+III,II) → II’)       n1(X) · [2M(X) + 7.07 g mol-1] = 5.628 g
+
+I’,II’) → VI)        (5.0 g) · [2M(X)]-1 = (5.628 g) · [2M(X) + 7.07 g mol-1]-1                              (1)
+
+                     M(X) = 3.535 g mol-1 · (5.628 g)-1 ·[(5.0 g)-1-(5.628 g)-1]-1
+
+                     M(X) = 28.14 g mol-1
+
+
+
+
+atomic mass of X          M(X) = 28.14 g mol-1                   chemical symbol of X: Si                    (1)
+
+3D structures of the two products:
+
+
+                                  H                              H        H
+
+                                                                     Si                H
+                                  Si
+                                                             H                Si
+                            H           H
+                             H
+                                                                          H        H                         (1)
+
+
+
+
+Final                                                                                                              8

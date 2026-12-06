@@ -1,0 +1,72 @@
+                                                                            Q4-2
+Theory
+
+
+
+                                                                                       English (Official)
+
+
+    4.3     Give the pH where 𝟫𝟧% of all dissolved acid Y is in the neutral acid form.         3 pt
+            SOLUTION:
+            Solution 1
+            One can suppose that the second dissociation is negligible in such an acidic
+                                −0.8     +    −              + 5
+            medium.Ka1 = 10          = [H ][HA ]/[H2 A] = [H ] 95
+               +      0.5
+            [H ] = 10     ,pH −
+                              −−0.5
+            At this pH, the second dissociation is indeed almost completely shifted to the
+            left.
+            Solution 2
+            Without neglecting the second dissociation:
+            100                          +             + 2
+             95 = 𝑐/[𝐻2 𝐴] = 1 + 𝐾1 /[𝐻 ] + 𝐾1 𝐾2 /[𝐻 ]
+                                                           +      0.5
+            Solving the second order equation gives [H ] = 10         and pH = -0.5.
+
+
+
+                                              −𝟥
+    4.4     Calculate the pH of a 𝟢.𝟢𝟣 mol dm solution of the salt X in pure water.            4 pt
+            SOLUTION:
+            The hydrolysis constant of the anions is so low (11.8) that the dissociation of
+            water also must be taken in account. Also, only the first step of the hydrolysis
+            is important.
+            Equations:
+                          +       −
+                1. Kw −−[H ][OH ]
+                2. K𝑎2 = 10
+                             −2.2
+                                  −[H+ ][A2− ]/[HA− ]
+                                  −
+                        −      2−
+                3. [HA ] + [A ] = c = 0.01M
+                      +      +           −       −      2−
+                4. [K ] + [H ] = [OH ] + [HA ] + 2 [A ]
+            From eq. 2:
+                  2−      +     −      2−      +   +
+            c/[A ] = 1 [HA ]/[A ] = 1 [H ]/K𝑎2 , which, between pH 6 and 8 is equal to
+            1.
+                                        +
+            From eqs. 3-4 ( and [K ] = 2 c):
+                    −      2−         +        −      −    2−
+            2 ([HA ] + [A ]) + [H ] = [OH ] + [HA ] + 2 [A ]
+            thus
+                 −         −        +
+            [OH ] = [HA ] + [H ]
+            Substituting all the equilibrium constants, neglecting the fully protonated acid
+            concentration in the sum and rearranging gives:
+                                   + 2
+            K𝑤 /(c/K2 + 1) = [H ]
+            Solving the equations gives that pH is 7.21.
+
+
+
+The key step in the structure identification of X was the treatment of the anhydrous salt with methyl
+iodide. The salt reacted with two equivalents of methyl iodide. The somewhat volatile compound that
+was obtained had a molar mass of 𝟣𝟩𝟢.𝟣𝟤 g/mol (measured in a mass spectrometer).
+
+
+A number of analogous salts were also identified in the mixture in smaller quantities. The appropri-
+ate potassium salts when treated with two equivalent of MeI gave derivatives with molar masses of:
+𝟣𝟦𝟤.𝟣𝟣 g/mol, 𝟣𝟣𝟦.𝟣𝟢 g/mol, 𝟣𝟫𝟪.𝟣𝟥 g/mol.

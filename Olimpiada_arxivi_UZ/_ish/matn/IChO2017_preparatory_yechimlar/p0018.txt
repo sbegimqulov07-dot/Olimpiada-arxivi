@@ -1,0 +1,45 @@
+15.2)
+               1𝑔           1 𝑚𝑜𝑙 𝐶𝑒 4+            5 𝑚𝑜𝑙 𝑒 −       96,485 𝐶
+5 mg Ce4+(1000 𝑚𝑔) (140.12 𝑔 𝐶𝑒 4+) (5 𝑚𝑜𝑙 𝐶𝑒 4+) (1 𝑚𝑜𝑙 𝑒 −) = 3.44 C
+
+
+15.3)
+                           0.05916
+        Ecell = Eocell –             logQ
+                             𝑛
+
+        Where Q is a reaction quotient.
+                           0.05916          [𝑀𝑛𝑂4− ][𝐻 + ]8 [𝐶𝑒 3+ ]5
+        Ecell = Eocell –             log[      [𝑀𝑛2+ ][𝐶𝑒 4+ ]5
+                                                                        ]
+                             𝑛
+
+                           0.05916           [0.001][.001]8 [0.01]5
+        Ecell = 0.193 –              log[        [0.002][0.01]5
+                                                                        ]
+                              5
+
+        Ecell = 0.481V
+
+
+
+
+Task 16. Calculation of Concentration
+16.1) mol Cu in CuCl2 1.345 g = 1.345 g/ (63.55 + 2(35.45) g mol-1) = 0.0100 mol Cu
+mol Cu in 50.00 cm3 of CuSO4 31.9 g dm-3
+        = (50 cm3 /1000 cm3 dm-3) x (31.9 g dm-3 /159.62 g mol-1) = 0.00999 mol Cu
+Therefore, the total mol Cu is 0.0100 + 0.00999 = 0.01999 = 0.02 mol
+500 cm3 contains 0.02 mol Cu, therefore the concentration is 0.04 mol dm-3.
+
+
+16.2) The concentration of Cu in 100.0 cm3
+        = (25.00 cm3 / 100.0 cm3) x 0.04 mol dm-3 = 0.01 mol dm-3 or 10-2 mol dm-3
+pH = 8.0, implying that [OH-] = 10-6 mol dm-3
+[Cu2+][OH-]2 = (10-2) (10-6)2 = 10-14 which is greater than the KSP(Cu(OH)2), i.e., 4.8 x 10-20
+
+Therefore, the precipitate of Cu(OH)2 is formed.
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                   18

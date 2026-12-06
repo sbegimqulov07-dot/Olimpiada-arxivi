@@ -1,0 +1,52 @@
+                                                                                S6-7
+Theory - SOLUTIONS
+
+
+                                                                                        English (Official)
+
+
+
+    6.9     Draw the structure of the intermediate product and assign protons a and d.          4pt
+
+
+
+
+            The compound has 4 carbon atoms and 6 protons. This leaves 32.02 g/mol
+            for other elements. From the chemical context, we can expect that this corre-
+            sponds to two oxygen atoms. Each of the signals a, b, and c corresponds to a
+            single proton, signal d corresponds to three protons. Together with the chemi-
+            cal shift, we can safely assign signal d to a methyl group. The very large chemi-
+            cal shift of proton a suggests an acidic proton. From the number of protons we
+            can infer a carbon-carbon double bond or a cyclic structure. A cyclic structure
+            cannot be constructed with the groups that we have already assigned. The rela-
+            tively large chemical shift of the methyl protons suggests that the methyl group
+            is next to the carboxylic acid group. The multiplet information safely excludes
+            a structure with the methyl group on the other side of the C=C bond.
+
+            for any molecule with formula C4 O2 H6 (or for stating this formula) 1pt
+            for identifying d as methyl group +1pt
+            for identifying a as acidic; +1pt
+            for exactly correct structure +1pt
+
+            Further clarification of marking scheme:
+            if neither a nor d is identified, but there are CH3 and COOH groups +1pt
+
+
+
+The United States Department of Energy assigned 12 chemical compounds only containing C, H and
+O as platform chemicals. These are the most promising candidates, easy to prepare from renewable
+resources and with multiple target derivatives to be prepared from them.
+
+
+One of them is compound A, that can either be further derivatized or used for example in medicinal
+applications or in detergents.
+
+
+   • 1 H NMR in DMSO: 7.81 ppm (a, s), 13.0 ppm (b, s, broad, disappears when D2 O is added), both
+     signals have the same integral.
+
+
+   • 13 C NMR: 165.1 ppm (1), 150.6 ppm (2) and 120.6 ppm (3).
+
+
+   • MW: 156.03 g mol−1 . Elemental analysis (EA): 46.15 wt.% C, 2.56 wt.% H.

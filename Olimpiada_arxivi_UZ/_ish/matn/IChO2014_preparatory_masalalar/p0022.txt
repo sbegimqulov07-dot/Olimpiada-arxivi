@@ -1,0 +1,38 @@
+        46th International Chemistry Olympiad             Preparatory Problems
+            Hanoi, Vietnam - 2014
+                                                         4−
+where: α Y 4- and α M n+ are fractions of Y4– ( α Y 4- = [Y ] ) and free metal ion Mn+
+                                                       [Y]'
+
+( α M n+ = [M] ), with [Y]’ and [M]’ being the total concentrations of all forms of Y4−
+         [M]'
+
+and Mn+, excluding MY(4−n)−. Given that: H4Y has pKa1 = 2.00; pKa2 = 2.67; pKa3 =
+6.16; and pKa4 = 10.26 (pKa values for H5Y+ and H6Y2+ are ignored).
+                    pKs(Mg(OH) ) =10.95;   log β MgY 2− = 8.69
+                                 2
+
+Mg2+ + H2O        MgOH+ + H+         *
+                                     β = 1.58×10-13; (pKa = -logKa; pKs = -logKs)
+In a typical experiment, 1.00 mL of 0.10 M MgCl2 solution and 1.00 mL of 0.10 M
+Na2H2Y solution are mixed together. pH of the resulting solution is adjusted to
+10.26 by an NH3/NH4+ buffered solution.
+2.1 Calculate conditional formation constant (β’) of the MgY2− complex at pH =
+   10.26 given that acid-base equilibrium of H2Y2− and formation of mononuclear
+   hydroxo complex of Mg2+ occur in the solution.
+2.2 Does the Mg(OH)2 precipitate in this experiment? Check in the appropriate box.
+
+
+            Precipitation                                     No precipitation
+3. In order to titrate metal ions by EDTA, the conditional formation constant (β’)
+of the complex metal – EDTA (MY(4−n)−) must be large enough, usually β’ ≥ 1.00 ×
+108 - 1.00 × 109. To determine the concentrations of Mn2+ and Hg2+ in an analytical
+sample, two experiments are carried out.
+Experiment 1: Add 25.00 mL of 0.040 M EDTA solution to 20.00 mL of the
+analytical solution. Adjust the pH of the resulting solution to 10.50. Titrate the
+excess EDTA with a suitable indicator and 12.00 mL of 0.025 M Mg2+ solution is
+consumed.
+
+
+
+ Chemistry: The flavor of life                                                      22

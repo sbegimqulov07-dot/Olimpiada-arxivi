@@ -1,0 +1,40 @@
+                        29th International Chemistry Olympiad Preparatory Problems
+
+               Similarly, and according to the equation of part a), one can calculate the solubility of
+               hydroxyapatite in water.
+
+                                  Ksp = [Ca2+]5 [PO43-]3 [OH-] = 6.8 x 10-37
+
+                         6.8 x 10-37 = (5x)5 (3x)3 (x) = (3125x5) (27x3) (x) = 84375x9
+
+                                 x = [(6.8 x 10-37)/84375]1/9 = 2.7 x 10-5 mol/L
+               The solubility of hydroxyapatite in water is 2.7 x 10-5 mol/L
+
+     e)        In order to show how the remineralization process is preferred in presence of F- ions, one
+               must evaluate the equilibrium constant of the reaction of hydroxyapatite with F-. This
+               reaction can be described as the sum of the following reactions:
+
+          Ca 5(PO 4) 3OH (s)           5Ca 2+ (aq) + 3PO 43- (aq) + HO - (aq)             Ksp (hydr)
+
+
+          5Ca 2+ (aq) + 3PO 43- (aq) + F - (aq)                     Ca 5(PO 4) 3F (s)     Ksp (fluor) -1
+
+
+          Ca 5(PO 4) 3OH (s) + F - (aq)                  Ca 5(PO 4) 3F (s) + HO -         K
+
+                                      where K = Ksp(hydr.) / Ksp(fluor.)
+
+                                        K = (6.8 x 10-37) / (1.0 x 10-60)
+
+                                                 K = 6.8 x 1023
+
+               Since the value of K is very large, this reaction will always be complete, so that the
+               remineralization process is preferred when hydroxyapatite is in the presence of F- ions.
+
+     f)        Here again, we have to calculate the equilibrium constants of the reactions of
+               hydroxyapatite (or fluoroapatite) with the H+ ions of the acidic medium.
+
+
+
+
+62                                                                          July 1997, Montréal Canada

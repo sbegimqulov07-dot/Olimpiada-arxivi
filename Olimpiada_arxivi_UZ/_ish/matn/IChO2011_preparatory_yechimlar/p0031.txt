@@ -1,0 +1,50 @@
+                                                               Preparatory Problems, Theoretical
+
+b) Write a balanced equation for the combustion of C2H2.
+
+ 2 C2H2(g) + 5 O2(g) → 4 CO2(g) + 2 H2O(l)
+
+
+c) Calculate the total number of moles of gases produced in the cylinder.
+
+        P                             
+ ntotal = T          ntotal =        8 
+                                             = 0.0399 mol = 0.040 mol
+
+
+
+d) Calculate the number of moles of O 2 that was present in the cyclinder.
+
+ ∆rH = 2 × fH°( O2(g)) + fH°(H2O(l)) – fH° ( 2H2(g))
+ H2O(g)          H2O(l)
+  -vapH°= fH°(H2O(l)) – fH°(H2O(g))
+ fH°(H2O(l)) = - 44.0 + - 241.8 = -285.8 kJ/mol
+ ∆rH = 2×(-393.5) – 285.8 – (226.8) = - 1299.6 kJ
+ n(O2) =5/2 n(C2H2)= 5/2  (-7.796)/(-1299.6) = 0.015 mol
+
+
+e) Calculate number of moles of CO2 and H2O produced.
+
+At 300 K, H2O(g) condenses. P(CO2+ O2) = Ptotal – PH2O = 0.897 –         = 0.861 atm
+                 P           8   
+   n(CO2+ O2)=       T
+                         =   8 
+                                          = 0.035 mol
+
+   n(CO2) = 0.035 – 0.015 = 0.020 mol
+   n(H2O) = 0.040 – 0.035= 0.005 mol
+
+
+f) Calculate the weight percentage of CaCO3 and CaCl2 in the original mixture.
+
+n(Ca(HCO3)2 = n(H2O) = 0.005 mol
+
+n(Ca(ClO3)2) =  n(O2) =              0.015 = 0.005 mol
+n(CaCO3) = n(CO2)CaCO3, n(CO2) =n(CO2)CaCO3 + n(CO2)Ca(HCO3)2
+n(CO2) =n(CO2)CaCO3 + 2  n(H2O), 0.0200 = n(CO2)CaCO3 + 2  0.0050
+n(CaCO3) = n(CO2)CaCO3 = 0.020 – 0.010 = 0.010 mol
+m(Ca(HCO3)2 = 0.0050  162.110 = 0.81 g
+
+m(Ca(ClO3)2) = 0.0050  206.973 = 1.03 g
+
+                                                        31

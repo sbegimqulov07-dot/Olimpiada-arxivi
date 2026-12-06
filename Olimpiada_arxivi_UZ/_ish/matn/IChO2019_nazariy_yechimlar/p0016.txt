@@ -1,0 +1,51 @@
+                                                                                       Candidate: AAA-1
+
+
+The activation of the semi-conductor results in a modification of the surface potentials, so that it can
+be seen as two electrodes of different potentials.
+
+7.   Using the data in Fig 2, choose the semiconductor(s) in the following list that, once activated, can
+     play both roles of anode and cathode for water-splitting reaction.
+
+ZrO2                     ZnO                               TiO2                         WO3
+CdS                      Fe2O3                            CdSe                          Si
+            (1 point for each correct answer, −1 point for each error. No negative points in total.)
+Total: 4 points
+8.   Give the semiconductor that, used as both cathode and anode, is expected to be the most efficient
+     for water splitting upon a given solar shining.
+
+CdS
+
+Total: 1 point
+
+The evolution of H2 and O2 when a semiconductor is irradiated by simulated solar light at T = 25 °C at
+patm was recently studied. Using an incident power light of P = 1.0 kW m−2 and a photoelectrode with a
+S = 16 mm2 surface, the production of V = 0.37 cm3 of H2(g) was measured after t = 1 hour of
+reaction.
+
+9.   Calculate the power efficiency direct of the conversion.
+
+Calculation:
+Energy received from light.
+E = P × S × Δt = 103 × 3600 × 16 × 10−6 = 58 J                                            (2 points)
+
+Energy contained in H2
+n(H2) = pV/RT = 1.013 × 105 × 0.37 × 10−6/(8.314 × 298) = 15 µmol                         (2 points)
+n(H2) × ∆rG° = 3.6 J                                                                      (2 points)
+
+Power efficiency direct= 3.6/58 = 6.2 %                                                  (2 points)
+
+direct =      6.2            %
+Total: 8 points
+                         If you could not calculate direct, the value direct = 10%
+                                  can be used in the rest of the problem.
+
+Two modes of converting solar energy to hydrogen can thus be compared: direct photocatalysis, and
+indirect photo-electrolysis combining a photovoltaic panel with an electrolyzer. The efficiency of
+photovoltaic panels on the market is around panels = 20%.
+
+10. Compare the power efficiencies of the two modes, direct and indirect, using Fe2O3 and Pt
+    electrodes for the electrolysis.
+
+
+51st IChO – Theoretical Exam                                                                           16

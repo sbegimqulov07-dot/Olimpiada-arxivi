@@ -1,0 +1,61 @@
+10. 6
+
+                                                                                                                            M
+
+                                                                                                                        θ
+
+                                                                               X                                                                      X
+
+        A line perpendicular to the edge divides the tetrahedral angle into two halves. The
+        length of the edge is 2 rX. The distance from a tetrahedral vertex to the center is rM + rX.
+        The angle is 109,5°/2.
+        sin θ = rX / (rM + rX)          sin (109,5°/2)· (rM + rX) = rX
+        0.816 rM = 0.184 rX             rM/rX = 0.225
+10.7
+                                                                                                                                                      (2rx)2 = (rM + rx)2 + (rM + rX)2
+                 X                                                        X                                                                           4rx2   = 2 (rM + rX)2
+                                                                                                                                                        2 rX = rM + rX
+                                          M                                                                                                           rM/rX    = ( 2 -1) = 0.414
+                                                                                                                                                      rM/rX    = 0.414
+
+
+
+
+Solution problem 11: Titanium Carbide – A High-Tech Solid
+11.1 r(Ti4+)/ r(C4-) = 0.527 ➜ NaCl-type
+11.2 (a)       TiO2 + CO           →     TiC + 1.5 O2                                                                                                           ∆rH = 870.7 kJmol-1
+     (b)       C     + 0.5 O2      →     CO                                                                                                                     ∆rH = -110.5 kJmol-1
+     (a) + 3·(b) :
+     TiO2      + 3C         →      TiC + 2 CO
+     ∆rH = (870.7 + 3·(-110.5)) kJmol-1                                                                                                                          ∆rH = 539.2 kJmol-1
+
+                                                                                                        UL lattice energy
+11.3.                  K+(g)                              +      Cl-(g)                                                         KCl(s)
+                             ∆IEH ionization energy
+
+
+
+
+                                                                          ∆EAH electron affinity
+
+
+
+
+                                                                                                                                   ∆fH Enthalpy of formation
+
+
+
+
+                      K(g)                                       Cl(g)
+                             ∆subH sublimation enthalpy
+
+
+
+
+                                                                          ½ ∆dissH dissociation erngy
+
+
+
+
+                      K(s)                                    ½ Cl2(g)
+72

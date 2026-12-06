@@ -1,0 +1,50 @@
+Normally, acyl groups are transferred by electrophilic reagents (acid chlorides, anhydrides,
+and other carboxylic acid derivatives) to nucleophiles. The Umpolung principle shows the
+way how it can be done by using a pair of reagents of reverse reactivity.
+
+
+The analogy between cyanide and thiazolium is profound and very interesting. Apparently,
+both HCN and thiazolium (with regard to C-2 atom) can be considered as derivatives of
+formic acid.
+                                                         OH
+                        CH3 N              CH3
+
+           +                                         S
+     R N           S         N              N+
+
+               H                 NH2             H
+
+
+                       OH–
+           +                           +                                C N       :C N
+     R N           S             R N        S                 R N   S
+
+               H
+
+
+
+Resonance structures for thiazolium anion suggest that besides carbanionic form there is
+the only one other form, an electroneutral carbene! Indeed, this is a true carbene with 6-
+electron configuration of carbon atom, a lone pair and a vacant orbital. Recent research
+has shown that thiazolium anion and closely related anions of analogous heterocycles
+(e.g. imidazolium) are indeed stable (!) carbenes, which immediately found a lot of applica-
+tions in organic chemistry and catalysis. These carbenes are nucleophilic due to two elec-
+tron-rich heteroatoms connected to carbene center. Thus, it can be assumed that Nature
+employs a stable carbene in the transketolase catalysis.
+
+
+Coming back to the analogy with cyanide, we see that cyanide has a second resonance
+form, isocyanide with carbene-like divalent carbon.
+
+
+As shown above thiamine pyrophosphate, as other thiazolim salts, is very reactive towards
+aldehydes. In the organisms of heavy drunkards there is a lot of alcohol dehydrogenation
+product, acetaldehyde. This reactive aldehyde binds to thiamine thiazolium residue, thus
+stealing the vitamin from vital biochemical processes.
+
+
+Continuation is straightforward to employ the same chemistry as in the steps already
+shown. Catalyst (thiazolium anion or thiazolidene, if we choose the carbene form) is re-
+generated at the last stage exactly as in the benzoin condensation.
+
+                                                              131

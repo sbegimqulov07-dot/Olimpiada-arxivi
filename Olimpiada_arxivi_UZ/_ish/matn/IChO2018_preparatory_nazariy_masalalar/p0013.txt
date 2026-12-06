@@ -1,0 +1,32 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 3. HIV protease
+Human immunodeficiency virus (HIV) is a retrovirus that causes acquired immunodeficiency
+syndrome (AIDS). AIDS is a condition in which the afflicted patient’s immune system fails
+progressively, allowing otherwise benign infections to be life-threatening. The life cycle of HIV
+relies on the enzyme HIV-1 protease. As this enzyme plays a crucial role in the replication of the
+virus, HIV-1 protease has been a prominent target for therapy, with drugs being designed to
+inhibit the action of the enzyme. An HIV-1 protease inhibitor binds to the active site of the
+enzyme more strongly than the substrate that it mimics, thus disabling the enzyme.
+Consequently, without active HIV-1 protease present, viral particles do not mature into
+infectious virions.
+Several inhibitors of HIV-1 protease have been licensed as drugs for HIV therapy. A detailed
+thermodynamic and kinetic study of seven then-available inhibitors of HIV-1 protease was
+performed in 2003 in Uppsala (interested readers are referred to the original publication in J.
+Mol. Recognit. DOI: 10.1002/jmr.655). The molecular structures of six of them are shown below.
+
+
+
+
+The affinity of the selected compounds to the HIV-1 protease was measured in terms of
+equilibrium constants for the dissociation of the protease–inhibitor complex, in a range of
+temperatures from 5 °C to 35 °C under otherwise identical conditions including pH. The
+obtained data are presented below; dissociation constants KD are in units of nM, i.e. 10−9 mol
+dm−3.
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        12

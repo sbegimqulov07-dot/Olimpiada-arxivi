@@ -1,0 +1,37 @@
+Problem 25. RADICAL POLYMERIZATION
+
+
+Radical polymerization is one of the most common methods of polymer synthesis. It in-
+volves the following stages:
+Initiation – the stage at which active particles usually referred to as radicals appear as a
+result of particular chemical reaction and/or changes of physical properties of the system
+(heating, irradiation).
+Chain propagation – consecutive addition of monomer molecules to a radical resulting in
+formation of new radicals of bigger size. Usually the rate constant of propagation is con-
+sidered to be independent of polymerization degree of a growing radical (assumption of
+equal reactivity).
+Chain termination – the stage at which chain growth is stopped due to bimolecular interac-
+tion of radicals. Recombination and disproportionation are possible ways of chain termina-
+tion.
+Chain transfer – the stage at which an inactive polymer molecule is formed due to interac-
+tion of a propagating radical with a chain transfer agent. This process is accompanied by
+transformation of the transfer agent into new radical. The latter can either initiate growth of
+a new polymer chain or terminate the chain. Molecules of the monomer, solvent or special
+additives can act as chain transfer agents.
+
+
+To obtain poly-(methyl methacrylate) (poly-MMA), its monomer (9.4 g) was heated to 60
+°C in the presence of 0.1 g of α,α’-azodiisobutyronitrile (AIBN) and 0.5 g of α-
+chlorotoluene. The density of the reaction mixture is 0.91 g/cm3. The rate constants of
+elementary stages are: kin = 7.2·10–4 s–1 (initiation), kp = 7.1·102 l·mol–1·s–1 (propagation), kt
+= 2.6·107 l·mol–1·s–1 (termination). Initiation efficiency is fin = 0.8. Constants of chain trans-
+fer are: CA = 4.2·10–4 (to α-chlorotoluene) and CM = 1.0·10–5 (to the monomer).
+
+
+Hint: chain transfer constant is defined as the ratio of the rate constants of chain transfer to
+a given species and chain propagation (C = ktr / kp).
+
+
+
+
+                                               52

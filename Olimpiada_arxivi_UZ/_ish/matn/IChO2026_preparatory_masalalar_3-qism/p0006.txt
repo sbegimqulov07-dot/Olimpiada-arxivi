@@ -1,0 +1,44 @@
+                The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Why a microplate for microscale reactions?
+Instead of running one reaction experimental condition at a time with such a small volume,
+we can run up to 96 experiments simultaneously. This is incredibly useful when we need to:
+
+    •   Test multiple samples at the same time.
+    •   Compare how different concentrations of reagents affect different reactions.
+    •   Screen multiple reactions quickly.
+    •   Save time, materials, and space in the laboratory.
+
+Finding your way in a microplate
+The microplate uses a simple coordinate system, like an Excel spreadsheet or the game of
+Battleships:
+
+    • The rows are labelled with letters A–H. There are 8 rows in total.
+    • The columns are numbered with numbers 1–12. There are 12 columns in total.
+Every well has a unique identity. For example, the well in the top-left corner is A1, while the
+well in the bottom-right corner is H12. The well, three rows down and five columns across,
+would be C5. See Figure 3 for clarity. This naming system helps scientists keep track of
+exactly what's in each well and ensures experiments are organised and, hopefully,
+reproducible.
+
+
+
+
+  Figure 3. The classical organisation of a 96-well plate. The discussed wells in the text are
+                                 marked with purple circles.
+Basic terminology
+
+    • Well: the individual container or “box” in the plate.
+    • Micropipette: A special tool that transfers liquid into a single well.
+How to operate a microplate?
+1. Sketch out your plate layout on paper or use a template. It is crucial to know exactly
+   which chemical and which concentration goes in the corresponding well.
+2. Pay attention to the volumes used. Follow the instructions of the experimental
+   procedures where this is denoted.
+3. Beware of cross-contamination. Be careful not to let your pipette tip touch the liquid of a
+   well other than the one you are working with before moving to another well. On a
+   microscale, this will contaminate your samples and ruin your experiment.
+
+
+                                              113

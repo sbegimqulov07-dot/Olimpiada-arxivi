@@ -1,0 +1,49 @@
+           42nd International Chemistry Olympiad
+                  Tokyo, July 19-28, 2010
+
+
+
+
+Problem 8                                          6% of the total
+8a-1     8a-2    8a-3    8b-1    8b-2    Task 8
+ 2        4       3       4       7        20
+
+
+
+
+   The esterification reaction between bi-functional molecules gives one of the typical linear
+chain polymers as shown in eq.(1) by polycondensation (often called “condensation
+polymerization”). The control of polymerization conditions and procedures determines the
+length of polymer strands, i.e., the average degree of polymerization, X (note that X = 2n
+in the present instance). Because X (and also n ) is an averaged number, it is not always
+an integer but a value with decimal figures.
+
+   n HOOC-R1-COOH + n HO-R2-OH → HO-[COR1CO-OR2O]n-H + (2n－1)H2O (1)
+
+  X can be estimated from the consumption of functional groups (here, -COOH and -OH).
+Let us define the degree of reaction, p, as p = (N0 - N) / N0 (≦ 1), where N0 and N denote
+the total numbers of functional groups before and after the polymerization, respectively.
+For each functional group of the dicarboxylic acid molecules (A) and diol molecules (B),
+we add the suffixes of “A” or “B” such as NA0, NB0, NA or NB, respectively, i.e., N0 = NA0 +
+NB0 and N = NA + NB. When the initial feed is unbalanced such as NA0 ≦ NB0, X is
+expressed by pA and r as shown in eq.(2), where r = NA0 / NB0 (≦ 1) and pA = (NA0 – NA) /
+NA0. If r = 1, pA is identical to p and eq.(2) becomes the same to the Carothers equation.
+
+       X = (1 + r) / (1 + r - 2pAr)                                                         (2)
+
+
+a) Some nylon-6,6 sample was prepared by polycondensation between an equimolar
+   mixture of adipic acid (hexanedioic acid) and hexamethylenediamine (hexane-1,6-
+   diamine).
+
+  a-1) Show the chemical structure of this nylon-6,6 sample. [Caution: what are the end
+      groups when polycondensation was started from the equimolar mixture?]
+
+
+  HO-[CO(CH2)4CO-NH(CH2)6NH]n-H or equivalent structures are all OK.
+  Total 2 pts. -0.5 pt for lacking “n,” another -0.5 pt for lacking each of the end group(s).
+
+
+
+
+Theoretical Problems                                                                25/32

@@ -1,0 +1,51 @@
+                                                                  1 mol KI    1 mol PbI 2 461.0 g PbI 2
+             maximum PbI2 mass = 2.503 g KI ×                               ×            ×              =
+                                                                 166.00 g KI 2 mol KI      1 mol PbI 2
+3.476 g PbI2
+Problem 15: Octahedral complexes
+d1 : tg1eg0
+d2 : tg2eg0
+d3 : tg3eg0
+d4 : tg4eg0 (Δ > P) or tg3eg1 (Δ < P)
+d5 : tg5eg0 (Δ > P) or tg3eg2 (Δ < P)
+d6 : tg6eg0 (Δ > P) or tg4eg2 (Δ < P)
+d7 : tg6eg1 (Δ > P) or tg5eg2 (Δ < P)
+d8 : tg6eg2
+d9 : tg6eg3
+Problem 16: Isomerism in Inorganic Chemistry
+              2 2   6 2 6      7 2
+1.    27Co [1s 2s 2p 3s 3p ] 3d 4s
+               Ar
+    Co3+ [Ar]3d6                         ↑↓ ↑      ↑      ↑      ↑
+                                                               2 3
+2. dative covalent by the ligand into an empty metal orbital. d sp hybridization
+
+↑↓       ↑↓        ↑↓    ↑↓       ↑↓             ↑↓                   ↑↓   ↑↓        ↑↓
+                   3d                            4s                        4p
+
+↑↓       ↑  ↑    ↑    ↑          ↑↓                                   ↑↓   ↑↓        ↑↓          ↑↓       ↑↓   ↑↓    ↑↓   ↑↓
+            3d                   4s                                        4p                                  4d
+outer sphere paramagnetic complex
+3.      trans               cis                                  4.        fac                        mer
+              Cl                            NH3                             Cl                        Cl
+
+                        NH3                           Cl                              Cl                       Cl
+H3N           Co        NH3       H3N       Co         Cl        H3N        Rh        Cl   H3N        Rh       NH3
+ H3N                              H3N                            H3N                        Cl
+
+              Cl                            NH3                                NH3                    NH3
+
+                                                                           Α                          Β
+5.           2 enantiomers ± Co(en)33+
+                   N                              N
+
+                              N         N
+     N         Co             N         N         Co              N
+     N                                                            N
+
+                   N                              N
+
+
+
+
+                                                            50

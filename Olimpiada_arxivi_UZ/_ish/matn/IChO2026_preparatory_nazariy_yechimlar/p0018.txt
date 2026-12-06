@@ -1,0 +1,57 @@
+         The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 6. Hydrogen fuel
+ 1.
+      a) H2(g) + 0.5O2(g) → H2O(l)
+      b) CH4(g) + 2O2(g) → CO2(g) + 2H2O(l)
+      c) C8H18(l) + 12.5O2(g) → 8CO2(g) + 9H2O(l)
+
+                                  ∆r 𝐻° = 𝛴∆f 𝐻°products − 𝛴∆f 𝐻°reagents
+
+      ∆c 𝐻°(H2 ) = −𝟐𝟖𝟓. 𝟖 𝐤𝐉/𝐦𝐨𝐥
+      ∆c 𝐻°(CH4 ) = (−393.5 + (−285.8) × 2) − (−74.8) = −𝟖𝟗𝟎. 𝟑 𝐤𝐉/𝐦𝐨𝐥
+      ∆c 𝐻°(C8 H18 ) = (−393.5 × 8 + (−285.8) × 9) − (−260.2) = −𝟓𝟒𝟔𝟎 𝐤𝐉/𝐦𝐨𝐥
+
+                                        1000       1
+ 2. Energy density (H2) = 285.8 ×              ×       = 142.9 MJ/kg
+                                         2    1000
+                                         1000    1
+      Energy density (CH4) = 890.3 × 16 × 1000 = 55.6 MJ/kg
+                                          1000         1
+      Energy density (C8H18) = 5460 × 114 × 1000 = 47.9 MJ/kg
+      Hydrogen is the best fuel, considering energy density.
+
+               3600
+ 3. 𝐸 = 1 × 0.36 = 10,000 kJ
+          10000
+ 𝑛(O2 ) =        × 0.5 = 17.5 mol
+          285.8
+          17.5 𝑅𝑇             8.314 × 298
+ 𝑉(air) =      ×     = 87.5 ×             = 2170 L
+           0.2    𝑃               100
+
+ 4. Total distance = 3.75 × 106 × 22000 = 8.25 × 1010 km
+ Methane used for : 8.25 × 1010 × 0.65 = 5.3625 × 1010 km
+ Gasoline used for : 8.25 × 1010 × 0.35 = 2.8875 × 1010 km
+            5.3625 × 1010 × 5
+ 𝑉(CH4 ) =                      = 2.68125 × 109 m3
+                     100
+                         2.68125 × 109 × 105
+ 𝑛(CO2 )from methane =                        = 1.08221 × 1011 mol
+                             8.314 × 298
+                   2.8875 × 1010 × 9
+ 𝑉(isooctane) =                       = 2.5988 × 109 dm3
+                           100
+                          2.5988 × 109 × 1000 × 0.72 × 8
+ 𝑛(CO2 )from isooctane =                                   = 1.31305 × 1011 mol
+                                        114
+ 𝑛(CO2 )total = 1.08221 × 1011 + 1.31305 × 1011 = 2.39526 × 1011 mol
+              2.39526×1011 ×44
+ 𝑚(CO2 ) =                       = 𝟏𝟎. 𝟓𝟑𝟗 𝐦𝐢𝐥𝐥𝐢𝐨𝐧 𝐭𝐨𝐧𝐬 𝐩𝐞𝐫 𝐲𝐞𝐚𝐫
+                      1012
+ This is approximately 7-8% of the total annual CO2 emissions in Uzbekistan.
+
+
+
+                                                       18

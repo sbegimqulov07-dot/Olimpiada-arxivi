@@ -1,0 +1,39 @@
+                                                           Preparatory Problems, Theoretical
+
+                                                      23
+                            O           OH                       20         22
+                                                9
+                                8
+                                                                                 O
+                        H           1       3
+                                                      11    13
+                                                                  14        18
+
+                            7           5                              16
+                                                OH          21
+                                        Cl
+
+                                    Part B                        Part A
+
+Ascochlorin is an antiviral antibiotic obtained from the filter cake of the fermented broth of
+Ascochyta viciae Libert. It has a strong inhibitory effect on viral growth in cultured cells. The
+absolute stereochemistry of this antibiotic was determined by X-ray analysis. Due to high
+biological activity, the ascochlorin family has attracted the attention of synthetic organic
+chemists.
+Part A (Synthesis of right side of ascochlorin)
+
+Synthesis of cyclohexanone unit (right side of ascochlorin) starts with Diels-Alder reaction
+which is a [4+2] cycloaddition reaction. Reaction of 1,3-butadiene and chiral dienophile 1
+gives the cycloadduct A with the desired stereochemistry of cyclohexanone unit. Basic
+hydrolysis of A affords the sultam 2 and the chiral carboxylic acid B. This carboxylic acid B
+undergoes iodolactonization reaction (initial step is the formation of an iodonium ion
+intermediate) to form the -iodolactone C. Treatment of C with DBU (non nucleophilic base)
+forms the compound D. Reduction of D with LiAlH4 and then hydrolysis with water produces
+the diol E. Selective oxidation of E with pyridinium chlorochromate (PCC) leads to the
+product F. Subsequent protection of the hydroxy group with (CH3)3SiCl produces the
+compound G.
+
+
+
+
+                                                     76

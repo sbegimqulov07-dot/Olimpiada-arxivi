@@ -1,0 +1,28 @@
+Task 14. Spectrophotometric Determination of Iron
+14.1)
+         a)      At CL = 2.20 x 10-2 mol dm-3, [ML3] = 6.25 x 10-5
+                 A = ƐbC, therefore Ɛ = A/bC = 0.750/6.25 x 10-5 = 12,000 L mol-1 cm-1
+         b)      M + 3L         ML3
+                 Kf      = [ML3] / [M] [L]3                              (1)
+                 at CL = 9.25 x 10-5 M, [ML3] = 0.360 / 12000
+                 [ML3] = 3.0x 10-5 mol dm-3               (2)
+        therefore,       [M]     = (3.25 x 10-5) – (3.0x 10-5)
+                         [M]     = 0.25 x 10-5 mol dm-3                  (3)
+                         [L]     = (9.25 x 10-5) – 3 x (3.0x 10-5)
+                         [L]     = 0.25 x 10-5 mol dm-3                  (4)
+        Hence            Kf      = (3.0x 10-5) / (0.25 x 10-5) (0.25 x 10-5)3
+                         Kf      = 7.68 x 1017 dm3 mol-3
+
+
+14.2) mole of C : mole of H : mole of N           =       80/12 : 4.44/1 : 15.56/14
+                                                  =       6.67 : 4.44 : 1.11
+                                                  =       6:4:1
+        therefore, the empirical formula of L is C6H4N
+        The empirical molar mass = (6 x 12) + (4 x 1) + (1 x 14) = 90
+        molar mass/ empirical molar mass = 180 / 2
+        Therefore, the molecular formula of L is C12H8N2.
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                          15

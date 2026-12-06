@@ -1,0 +1,39 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+2nd theoretical tour                                                                             Problems
+
+
+                    SECTION III. INORGANIC CHEMISTRY
+Problem 1
+        The generally accepted laboratory method of obtaining the YNX3 solution (wN = 42.42%) is
+the multistage reduction of HNO2 with the HSO–3 solution.
+1.      Decode YNX3 and write the total equation of its synthesis.
+        YNX3 is characterized by the formation of cations (Z+) in acidified solutions, although a
+number of sulfonate derivatives with formation of anions are known.
+2.      Calculate the content (α, mol.%) of cations in 0.01 mol/L aqueous solution of YNX3 (pH=3,
+KB=6.6·10–9).
+        Two of the sulfonate derivatives are formed during the synthesis of YNX3 in very fast stages,
+which does not allow them to be isolated from solution. Therefore, sulfonate derivatives are
+obtained in the form of salts from alkaline solutions. At 0ºС and 1 atm, 22.40 mL of SO2 and
+0.08500 g of KNO2 are dissolved in 100 mL of 0.01 mol/L KOH solution, and then another
+22.40 mL of SO2 are passed through to form 0.1292 g of salt A (48% yield). Careful hydrolysis of A
+gives salt B, which has one N–S bond less than in А.
+3.      Establish two possible anions 1 and 2 that could be formed in the solution, if their M differ by
+1 g/mol, and 2 has no Y – X bond. Decode A and В.
+4.      Give a complete scheme for the synthesis of YNX3, if after the formation of A and B the
+solution is treated with HCl (100ºC) until the salt with cation Z+ is formed, further treatment of its
+suspension with NaOBu in butanol gives a precipitate of NaCl and a solution of YNX3..
+        Rubidium salt Е, which anion does not contain Х and the bond distances are nearly the same
+as in А, was isolated from the strong alkali solution of А. The salt I was obtained from the solution
+of А, bearing the anions 1 and 2 at pH~12. The anion of salt I has twice as many N–S bonds in
+comparison with E.
+ Salt                         w, wt.%                                   Bond length, nm
+          N            S                X         Rb         N–Y        S–Y      Y–X–Y           N–S
+   E     2.80        12.79             1.20                  0.143      0.145       —            0.175
+   I     3.25                          0.81     49.57        0.142      0.144     0.241          0.172
+5.   Decode Е and I.
+6.      Draw the structural formulas of anions of salts A, B, E, I.
+
+
+
+
+                                                  - 11 -

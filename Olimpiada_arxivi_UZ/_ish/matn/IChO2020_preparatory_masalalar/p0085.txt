@@ -1,0 +1,49 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: THEORETICAL
+
+
+For the decomposition of an organic compound obeying first-order reaction kinetics, the
+following rate constant values are obtained at given temperatures:
+
+ t (°C)     10    30      50       70
+      -4 -1
+ k/10 (s ) 1.1408 17.2075 185.5042 1515.7157
+
+21.1. Using the Arrhenius model, calculate the activation energy.
+
+21.2. Calculate the Arrhenius factor 𝐴.
+
+21.3. Calculate the half-life of the organic compound at 75 °C.
+
+21.4. Assume that the rate constants provided obey the TST model, instead of the Arrhenius
+model. Then, calculate activation free energy at 30 °C.
+
+21.5. Assume that the rate constant obtained from both Arrhenius and TST models are equal to
+each other. Then, derive expressions for activation enthalpy and entropy in terms of the
+activation energy and the Arrhenius factor.
+
+21.6. Using the expressions obtained, calculate the activation enthalpy at 80 °C.
+
+The kinetic isotope effect (KIE) is the change in the reaction rate of a chemical reaction when
+one of the atoms in the reactants, generally hydrogen, is replaced by one of its isotopes,
+generally deuterium. KIE is generally utilized in organic chemistry in a procedure called as
+“deuterium labelling” by changing one or more hydrogen(s) with deuterium(s).
+
+One of the common theoretical approaches to explain KIE is the primary KIE. In the primary
+KIE approach, it is assumed that the change in reaction rate is a quantum chemical effect that
+primarily results from heavier isotopes having lower vibrational frequencies compared to their
+lighter counterparts. Hence, one may assume that the TST model is valid, and the change in the
+activation free energy arises solely from the change in the zero-point vibrational energies
+(ZPVEs). Therefore, we may write the following equation:
+
+                        𝑘𝐻   exp[(𝑍𝑃𝑉𝐸(𝑅, 𝐻) − 𝑍𝑃𝑉𝐸(𝑇𝑆, 𝐻))/𝑅𝑇]
+                           =
+                        𝑘𝐷   exp[(𝑍𝑃𝑉𝐸(𝑅, 𝐷) − 𝑍𝑃𝑉𝐸(𝑇𝑆, 𝐷))/𝑅𝑇]
+
+where 𝑘𝐻 and 𝑘𝐷 are the rate constants of reactions including hydrogen and deuterium,
+respectively, 𝑍𝑃𝑉𝐸(𝑅, 𝐻) and 𝑍𝑃𝑉𝐸(𝑅, 𝐷) are the ZPVE values of the reactants including
+hydrogen and deuterium, respectively, and 𝑍𝑃𝑉𝐸(𝑇𝑆, 𝐻) and 𝑍𝑃𝑉𝐸(𝑇𝑆, 𝐷) are the ZPVE
+values of TSs including hydrogen and deuterium, respectively.
+
+
+
+                                                                                            83

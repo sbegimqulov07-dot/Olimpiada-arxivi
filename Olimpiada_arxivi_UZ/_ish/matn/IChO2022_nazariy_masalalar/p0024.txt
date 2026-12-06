@@ -1,0 +1,57 @@
+                                                                                   Q5-1
+Theory
+
+
+                                             NLD-1 T-5 Q-1
+                                                                                            English (Official)
+
+Interconversion among Nitrogen Oxides
+
+
+
+
+                                              15% of the total
+              Question    5.1   5.2   5.3    5.4   5.5   5.6     5.7   5.8   5.9   5.10   Total
+                Points     4     4     2      4     3    8       4     6     4      6      45
+                Score
+
+
+
+Nitrogen oxides (including N2 O, NO, NO2 , N2 O4 and etc., usually written as NOx ) are one of the main air
+pollutants that can cause a series of problems such as ozone depletion, acid rain, photochemical smog,
+and greenhouse effect. Therefore, the emission and conversion of NOx must be controlled to improve
+air quality. Here let us investigate the oxidation of NO to NO2 via the reaction of 2NO + O2 ⟶ 2NO2 .
+
+Part A
+
+It is generally accepted that this reaction proceeds through the following mechanism in the atmosphere:
+
+
+
+                                              2 NO −
+                                                   ↽−
+                                                    −− N2 O2
+                                                     ⇀                                                       (1)
+
+
+
+                                            N2 O2 + O2 −−→ 2 NO2                                             (2)
+
+
+Reaction (1) and (2) and the reverse of reaction (1) are elementary reactions. Reaction (1) is a pre-
+equilibrium reaction, and its equilibrium constant in terms of concentrations is denoted as 𝐾𝑐1 . Reaction
+(2) is the rate-determining step of the overall reaction, and its rate constant is 𝑘2 .
+
+    5.1     Deduce the rate expression for the overall reaction of 2NO + O2 ⟶ 2NO2 as a             4.0 pt
+            function of [NO], [O2 ], 𝐾𝑐1 and 𝑘2 .
+
+
+
+The temperature dependence of 𝐾𝑐1 could be approximately described as ln 𝐾𝑐1 = 𝑀 − (𝑁 /𝑇 ) (𝑀 and
+𝑁 are constants). The change of 𝑘2 with temperature follows the Arrhenius equation with the pre-
+exponential factor of 𝐴2 and apparent activation energy of 𝐸𝑎,2 . Assume that 𝐸a,2 and 𝐴2 are independent
+of the temperature.
+
+    5.2     Deduce the expressions for the pre-exponential factor (𝐴+ ) and apparent acti-          4.0 pt
+            vation energy (𝐸𝑎+ ) of the reaction of 2NO + O2 ⟶ 2NO2 as functions of 𝑀 , 𝑁 ,
+            𝐴2 and 𝐸𝑎,2 .

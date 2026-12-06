@@ -1,0 +1,48 @@
+                                                       Preparatory Problems, Theoretical
+
+in a higher energy level with J=J f. It may be shown that only those rotational transitions in
+which Jf = Ji+1 can occur in absorption of light that changes the rotational state.
+
+The rotational constant of the 12C16O molecule has been experimentally determined as B =
+23.115 J·mol-1. The isotopic masses of the two atoms in this molecule are known: mass of
+12
+ C = 12 amu by definition, and that of 16O = 15.994915 amu. The longest wavelength of
+electromagnetic radiation that causes a transition between the rotational levels of 12C16O
+molecule in a sample has been observed to be  = 0.25876 cm.
+
+a) What are the values of Ji and Jf for a molecule that absorbs a photon with a wavelength
+     of 0.25876 cm?
+
+b) Calculate the moment of inertia and the bond length of the carbon monoxide molecule.
+c) Predict the values of the rotational constants, B, for each of the following three
+     molecules: 12C18O, 13C18O, and 13C16O. (Additional data: masses of 18O=17.999159 and
+     13
+      C=13.003355 amu.)
+
+d) Calculate the longest wavelengths of microwave radiation that may be absorbed by each
+     of 12C18O, 13C18O, and 13C16O molecules.
+
+Part B: Rotational plus Vibrational Energies
+Within the harmonic oscillator approximation, the list of allowed vibrational energies of a
+diatomic molecule, AB(g) in the gas phase, are given by:
+
+                  1
+E vibration  (v  ),    v  0, 1, 2 , 
+                  2
+where  is a characteristic vibrational property of the molecule defined by
+
+
+      h k
+
+     2 
+
+In this expression h is Planck’s constant, k is called the “force constant “of the molecule, and
+ is the reduced mass of the diatomic molecule. In SI units,  is in joules, k in N·m-1, and  in
+kg. Theory shows that the force constant k is independent of isotopic substitution in the
+molecule. When a sample of gas molecules is exposed to infrared (IR) radiation, a molecule
+in the sample that is initially in a vibrational energy level with v = vi may absorb a photon,
+ending up in a higher energy vibrational level with v = vf. It may be shown that only those
+
+
+
+                                                30

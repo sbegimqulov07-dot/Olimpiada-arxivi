@@ -1,0 +1,57 @@
+                                                                                       Q7-5
+Theory
+
+
+
+                                                                                                    English (Official)
+
+
+    7.3    a) Calculate the amount of nitrogen, present in the system after the 58th cycle                  15.0 pt
+           (before the addition of 59th portion of mixture), if 𝑛0 = 4 mol. Provide 4 decimal
+           places. Hint: a formula for the sum of the terms of a geometric progression is
+           needed.
+           b) Calculate the number of cycles needed to increase the overall yield from
+           15.0% to 97.0%.
+           SOLUTION:
+           Each time, along with the unreacted gases, a stoichiometric mixture of N2 and
+           H2 is added to the synthesis reactor. Let's define 𝑓𝑛 as the number of moles of
+           N2 , which are present in the reactor after the reaction and before adding the
+           next portion. For moles of N2 , the following recurrence relation is obtained:
+                 𝑛                                   𝑛
+           𝑓𝑛 = ( 40 + 𝑓𝑛−1 )(1 − 𝜂), 𝑓1 = (1 − 𝜂) 40 (2 pt each)
+           Applying the relation and using 𝑛0 = 4, we obtain:
+           𝑓2 = (1 + 𝑓1 )(1 − 𝜂) = (1 − 𝜂) + (1 − 𝜂)2
+           𝑓3 = (1 + 𝑓2 )(1 − 𝜂) = (1 − 𝜂) + (1 − 𝜂)2 + (1 − 𝜂)3
+           𝑓4 = (1 + 𝑓3 )(1 − 𝜂) = (1 − 𝜂) + (1 − 𝜂)2 + (1 − 𝜂)3 + (1 − 𝜂)4
+           ...
+                                                                             𝑛
+           𝑓𝑛 = (1 − 𝜂) + (1 − 𝜂)2 + (1 − 𝜂)3 + (1 − 𝜂)4 + … + (1 − 𝜂)𝑛 =         (1 − 𝜂)𝑖 (2 pt)
+                                                                            ∑
+                                                                            𝑖=1
+                     1 − (1 − 𝜂)𝑛     1
+           = (1 − 𝜂)              =     − 1 (1 − (1 − 𝜂)𝑛 ) (2 pt)
+                     1 − (1 − 𝜂)    ( 𝜂    )
+           a) After using the numerical values, we can easily calculate
+           𝑓𝑛 = 5.6662 (2 pt)
+           If student calculated the answer by calculating every single 𝑓𝑛 and got the final an-
+           swer correctly, full marks for the answer are given, but 0 for the equations.
+           For any other reasonable solution, giving the correct answer, full mark will be
+           given.
+
+
+           b) Over n cycles, n moles of nitrogen have entered the system:
+                           1
+                             − 1 (1 − (1 − 𝜂)𝑛 )
+                         (𝜂     )
+           1 − 𝜂𝑓 𝑖𝑛𝑎𝑙 =                         (3 pt)
+                                    𝑛
+           When 𝜂 = 0.15 and 𝜂𝑓 𝑖𝑛𝑎𝑙 = 0.97, the exact answer is n = 188.9, so the required
+           number of cycles is 189 (2 pt).
+           Note: this equation can be easily converted to a linear one by mentioning that
+           (1 − (1 − 𝜂)𝑛 ) ≈ 1, which is practically true after n = 30. For any other reasonable
+           solution, giving the correct answer, full marks will be given.
+           𝑛 = ___189____
+
+           Total: 15 pt
+
+An aqueous solution of 3 is being used to remove CO2 from the mixture.

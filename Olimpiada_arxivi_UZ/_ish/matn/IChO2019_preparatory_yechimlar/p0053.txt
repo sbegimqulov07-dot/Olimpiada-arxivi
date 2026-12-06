@@ -1,0 +1,22 @@
+Problem P2: Oxidation of (‒)-borneol to (‒)-camphor
+8. Reactant quantities:
+                                   𝑚𝑏𝑜𝑟𝑛𝑒𝑜𝑙      2.0 g
+                          𝑛borneol =        =               = 13 mmol
+                                    𝑀borneol 154.2 g mol−1
+                                   𝑚Oxone      4.8 g
+                        𝑛Oxone =           =              = 7.8 mmol
+                                   𝑀Oxone 614.8 g mol−1
+    with OxoneTM as the triple salt 2KHSO5·KHSO4·K2SO4.
+    Given that each Oxone formula gives 2 HSO5– ions, the limiting reactant is (as expected)
+    borneol: nmax = 13 mmol.
+    Expected mass (if 100% yield):
+            𝑚max,camphor = 𝑀camphor × 𝑛max = 152.2 g mol−1 × 13 mmol = 2.0 g
+    The yield is:
+                                                     𝑚
+                                  𝑦(%) = 100 ×
+                                               𝑚max,camphor
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                             53

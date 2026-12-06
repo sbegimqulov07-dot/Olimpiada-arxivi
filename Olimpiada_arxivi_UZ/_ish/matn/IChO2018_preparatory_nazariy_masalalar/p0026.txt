@@ -1,0 +1,32 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 10: Ion exchange capacity of a cation exchange resin
+Ion exchange resins are porous materials, typically used in the form of small beads, with surface
+functional groups capable of ion exchange. As the binding of ions from a solution occurs, other
+ions are released from the resin. For example, the binding of cations from a sample of sea water
+is accompanied by the release of the corresponding amount of hydrogen ions originally bound
+to the sulfonyl acid groups on the surface of a cation exchange resin.
+Let us have a look at the following cation exchange resin – catex A. Since n is very large, the
+terminal hydrogen atoms can be neglected in the following calculations.
+
+
+
+
+                                       Structure of catex A.
+10.1 Calculate the mass percentage of sulfur and carbon.
+10.2 Calculate the theoretical ion exchange capacities Qm given separately by SO3H groups
+     (a strong catex) and COOH groups (a weak catex) in mmol g−1 of the dry catex.
+10.3 Calculate the total theoretical ion exchange capacity, Qm,total, in mmol g−1.
+Frequently, ion-exchange resins become swollen when hydrated, i.e. the volume of the beads
+changes significantly due to the hydration of highly polar ion-exchange functional groups.
+10.4 Calculate the total ion exchange capacity, QV,total, in mmol cm−3 of a swollen resin. The
+     ratio of void volume to the total volume is ε = 0.48, the density of the swollen resin is
+     ρ = 1.28 g cm−3 and the mass ratio of water bound to a resin is w = 0.45.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu       25

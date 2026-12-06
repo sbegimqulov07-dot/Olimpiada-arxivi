@@ -1,0 +1,46 @@
+30th International Chemistry Olympiad Preparatory Problems
+      To determine Kc, we must convert partial pressures into concentrations.
+      Manipulation of PV = nRT and of the various conversion constants indicates that,
+      at 610.25 K, we can convert from Torr to mol L-1 by multiplying by 2.6276 × 10-5
+      mol L-1 Torr-1, yielding [Li2(g)] = 4.701 × 10-9 mol L-1 and [Li(g)] = 2.016 × 10-8
+      mol L-1. Now, with Kc defined as
+                    [Li2 (g)]
+             Kc =
+                    [Li (g)]2
+
+      we obtain a value of Kc = 1.156 × 107.
+
+c).   In this reaction chamber, moles Li = 265.384 g / 6.9410 g mol-1 = 38.234 moles.
+      We can determine that not all of the lithium is in the vapour phase:
+      If all Li(s) were converted to Li2(g), then there would be 38.234 moles in a volume
+      of 5.9474 × 108 litres, corresponding to [Li2(g)] = 3.2143 × 10-8 mol L-1, or a total
+      pressure of 1.2233 × 10-3 Torr. This is higher than the observed pressure;
+      furthermore, since much of the lithium vapour will be atomic rather than diatomic,
+      the total pressure should be significantly higher than 1.2233 × 10-3 Torr if all the
+      lithium is vaporized. We can conclude, since the pressure has stabilized, that the
+      vapour is in equilibrium with solid or liquid lithium: thus the observed pressure
+      corresponds to the vapour pressure of lithium. The vapour pressure of dilithium
+      can be defined as the partial pressure of Li2(g) in the gas phase under these
+      conditions.
+      We can solve this from Kc, by substituting in [Li(g)] + [Li2(g)] = 2.7472 × 10-8 mol
+      L-1 (from the observed pressure, and using the Torr → mol L-1 conversion factor
+      found in b)), from which we find [Li2(g)] = 5.553 × 10-9 mol L-1, corresponding to
+      Pvap(Li2(g)) = 2.113 × 10-4 Torr at 610.25 K.
+
+d).   First, we need to determine the energy necessary to accelerate the Enterprise to
+      half lightspeed. The kinetic energy is E = mv2 / 2, and with m = 3.586 × 106 kg
+      and v = 1.49896 × 108 m s-1, we find E = 4.0286 × 1019 kJ. Since the bond
+      enthalpy of Li2(g) is 102.8 kJ mol-1 (determined in a)), we require 3.919 × 1017
+      moles of dilithium – i.e., 5.44 × 1015 kg of dilithium! (To be pedantic, we would
+      need even more lithium than this because of the equilibrium between gaseous
+      lithium and dilithium ...)
+e).   The calculations in d) indicate that dilithium is not so efficacious a propellant as
+      some researchers have suggested.† However, diberyllium would be even worse:
+
+
+
+† With regard to the continued use of dilithium as the fuel of choice for 24th-century starships, we can
+only assume that 24th century replicator technology is sufficiently advanced to produce very large
+quantities of dilithium out of nothingness!
+
+56                                                               Melbourne, Australia, July 1998

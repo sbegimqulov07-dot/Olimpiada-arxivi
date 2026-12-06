@@ -1,0 +1,55 @@
+IChO-2015
+
+
+
+
+Problem 5. The Second Law of thermodynamics applied to a chemical reaction
+
+
+When does chemical reaction proceed spontaneously? The Second Law gives the answer.
+
+
+Consider a system, a chemical reactor in Fig. 1. Pressure р and temperature Т inside the reactor are
+kept constant. There is no transfer of matter into or out of the system.
+
+                                               p = const
+
+
+
+
+                                                 
+                                                 С
+                                            А В 
+                                                 
+
+                                            Т, nA,nB = const
+
+
+
+
+                                Fig. 1. Chemical reaction inside a reactor
+According to the Second Law, every spontaneous process in such a reactor leads to the decrease of
+the Gibbs free energy, Gsystem, i.e. ΔGsystem < 0.
+
+
+If the chemical reaction, e.g., А + В = С (a), is the only process inside the reactor
+                GSystem  GReaction (a )(a )
+                                                                                                  (1)
+                (a )  nC  n A  nB
+
+where ΔGReaction and Δξ are the Gibbs free energy and the extent of reaction (a), respectively,
+ΔnA, ΔnB, ΔnC are changes of the numbers of moles of A, B, C in the reaction (a).
+
+
+1.1. Relate Δξ to Δni of reactants and products of the following reaction
+                1
+                  C6 H12O6  O2 = CO2  H 2O                                                      (b)
+                6
+1.2. Prove that, according to the Second Law, ΔGReaction < 0 for any single spontaneous chemical
+reaction in the reactor (Fig.1).
+
+
+2. The Gibbs free energy of the chemical reaction (a) is:
+
+
+                                                        13

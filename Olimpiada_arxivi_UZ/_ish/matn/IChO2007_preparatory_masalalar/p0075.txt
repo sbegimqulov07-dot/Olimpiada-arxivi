@@ -1,0 +1,49 @@
+2.4. Calculate the average logKa2 value.
+
+
+Questions
+
+
+Denote as:
+[HA–], [A2–], c – equilibrium concentrations of the corresponding BCB forms and its total
+concentration, respectively; l – cuvette length; Ka2 – acidity constant of HA–; eHA, eA – ex-
+tinction coefficients of the corresponding forms at the chosen wavelength; AHA, AA, A – ab-
+sorbances of BCB solution containing only HA–, only A2– and their mixture, respectively.
+
+
+1. Write down the equations for AHA, AA and A as functions of [HA–], [A2–] and c.
+
+
+2. Express A as a function of AHA, AA and [H+].
+
+
+3. Write down the equation for calculation of Ka2 from AHA, AA, A and [H+].
+
+
+4. Consider the wavelength at which eHA = eA. It is called the isosbestic point.
+
+
+     a) Is it possible to determine Ka of a dye by measuring the absorbance at the isosbes-
+     tic point?
+     b) What analytical information can be obtained from such measurement?
+
+
+
+
+Problem 33. ACID ORANGE 7
+
+
+A very popular azo-dye known under dozens of trade names and widely used in textile,
+leather, food, cosmetics, as well as other industries, Acid Orange 7 (Acid Orange II, Per-
+sian Orange, listed in the Color Index as No. 15510) can be readily obtained by azo-
+coupling of diazotized sulphanilic acid with 2-naphtholate
+
+
+                                                      ONa
+      NH2                        N2Cl
+              1. Na2CO3
+                                                                     N
+              2. NaNO2, HCl                                           N             SO3Na
+       SO3H                      SO3Na                             OH
+
+                                              75

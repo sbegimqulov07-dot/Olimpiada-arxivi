@@ -1,0 +1,55 @@
+                                      32nd International Chemistry Olympiad  Preparatory Problems
+
+
+17 Heather
+
+a.   The derivative is the methyl ester:
+
+
+
+
+b.   Because of a change in the strength of the intramolecular bond.
+
+c.   The molar absorptivity is calculated from:
+           100   e ´ 1 ´ 4.9 ´ 103
+     log       =
+           50           152
+     The result is 9338 M1 cm1
+
+d.   The compound is:
+
+
+
+
+     Acetylsalicylic acid
+
+
+18 DNA  the PCR-method
+
+a.   230  1 copies = 1073741823 copies
+
+b.   260  1 copies = 1.15 ´ 1018 copies
+     dNTP average molar mass = 483 g mol1; M(HP2O73-) = 175 g mol1;
+
+     M (1000 bp double-stranded DNA) = ((483  175) ´ 2 ´ 1000 + 2 ´ 175)g mol1
+     = 616350 g mol1
+
+     Total mass of DNA:
+     m(DNA) = 1.15 ´ 1018/NA ´ 616350 g = 1.18 g
+
+c.   No, since the [g-32P] will be lost with the pyrophosphate in the polymerase reaction.
+           1n2          0.693
+d.   k=        ;   k=          = 0.0488 d1
+            t½          14.2 d
+     A = A0 ekt
+
+     A = 1 µCi/pmol ´ e  0.0488 · 92 = 0.011 µCi/pmol
+
+     1 µCi = 3.7 ´ 104 Bq = 2.22 x 106 dpm (decays per min)
+
+     0.011 µCi/pmol = 24420 dpm/pmol
+
+
+
+
+Copenhagen, Denmark, July 2000                                                                 49

@@ -1,0 +1,51 @@
+Name:                                                                 Code:
+
+Problem 6                                                     7.0% of the total
+                                          a      b      c     d   e   f   g     Problem 6    x%
+                                          5      3      4     2   5   3   1        23        7.0
+
+
+
+Extraction of gold using sodium cyanide, a very poisonous chemical, causes environmental
+problems and gives rise to serious public concern about the use of this so called “cyanide
+process”. Thiosulfate leaching of gold has been considered as an alternative. In this process, the
+main reagent is ammonium thiosulfate, (NH4)2S2O3, which is relatively nontoxic. Although this
+process appears to be environmentally benign, the chemistry involved is very complex and needs
+to be studied thoroughly. The solution used for leaching gold contains S2O32-, Cu2+, NH3, and
+dissolved O2. The solution must have a pH greater than 8.5 to allow free ammonia to be present.
+
+According to the proposed mechanism, a local voltaic micro-cell forms on the surface of gold
+particles during the leaching process and operates as follows:
+
+Anode:
+
+Au(s) + 2 NH3(aq) → [Au(NH3)2]+(aq) + e-
+
+[Au(NH3)2]+(aq) + 2 S2O32-(aq) → [Au(S2O3)2]3-(aq) + 2 NH3(aq)
+
+
+
+Cathode:
+
+[Cu(NH3)4]2+(aq) + e- → [Cu(NH3)2]+(aq) + 2 NH3(aq)
+
+[Cu(NH3)2]+(aq) + 3 S2O32-(aq) → [Cu(S2O3)3]5-(aq) + 2 NH3(aq)
+
+a.   Write the overall cell reaction for this voltaic cell.
+
+Net anode half reaction:
+
+           Au(s) + 2 NH3(aq) → [Au(NH3)2]+(aq) + e-
+
+[Au(NH3)2]+(aq) + 2 S2O32-(aq) → [Au(S2O3)2]3-(aq) + 2 NH3(aq)
+
+__________________            ___________________
+
+          Au(s) + 2 S2O32-(aq) → [Au(S2O3)2]3-(aq) + e-
+
+Net cathode half reaction:
+
+      [Cu(NH3)4]2+(aq) + e- → [Cu(NH3)2]+ (aq) + 2 NH3(aq)
+
+
+43rd IChO Theoretical Problems, Official English Version                                       22

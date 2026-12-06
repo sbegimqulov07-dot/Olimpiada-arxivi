@@ -1,0 +1,52 @@
+          42nd International Chemistry Olympiad
+                 Tokyo, July 19-28, 2010
+
+
+
+
+Synthesis of sodium carbonate by the ammonia-soda process (Solvay process)
+Sodium carbonate (anhydrous soda ash) is a raw material in the manufacture of glass,
+medicaments, alkaline detergents, etc.
+
+e)     The total chemical reaction in the ammonia-soda process is represented as follows:
+
+       2NaCl + CaCO3 → Na2CO3 + CaCl2
+
+       This reaction between sodium chloride and calcium carbonate does not proceed
+       directly. The process comprises the following five reactions involving ammonia:
+
+
+       CaCO3 Δ
+             →[A]+[B]
+
+       NaCl + NH3 + [ B ] + H2O →[ C ] + [ D ]
+           Δ
+       2[C]→ Na2CO3 + H2O + [ B ]
+
+       [ A ] + H2O → [ E ]
+
+       [ E ] + 2 [ D ] → CaCl2 + 2H2O + 2NH3
+
+
+       where Δrepresents applying heat treatment. Insert the chemical formulas of the
+       appropriate compounds in the blank spaces [ A ]–[ E ] in the above reactions.
+
+
+
+     A: CaO
+
+     B: CO2
+
+     C: NaHCO3
+
+     D: NH4Cl
+
+     E: Ca(OH)2
+
+     [Total 5 pts]
+     1 pt for one correct chemical formula.
+
+
+
+
+Theoretical Problems                                                            11/32

@@ -1,0 +1,50 @@
+53rd International Mendeleev Olympiad, 2019                                                     Saint Petersburg
+1st theoretical tour                                                                                   Solutions
+      Reaction 6. A positive test with 2,4-dinitrophenylhydrazine (on aldehydes and ketones) and
+participation in silver mirror reaction clearly indicate that G is an aldehyde. The information about
+molecular mass and unbranched structure leads us to the fact that G is n-heptanal. The use of
+synthesis gas (CO + H2) in the reaction indicates that this is a hydroformylation or oxo-synthesis
+reaction, which was discovered in 1938 by Otto Roelen. The first industrial catalyst for this reaction
+was actually HCo(CO)4.7a At the moment HCo(CO)4 is no longer used in this reaction. Since 1970
+rhodium complexes have been used in oxo-synthesis, however HCo(CO)4 has found its application
+in fine organic synthesis.7b
+                                                                  I
+                                                    HCo(CO)4
+                                      + CO + H2                                     O
+                                                                                        G
+                                                       t, p
+      Reaction 7. From the mass spectrum it can be seen that a carbonyl group has been reduced
+(M(product) = M(initial) + 2); in addition, a positive Lukas test indicates that it is α-phenylethanol.
+In this case, zinc complex [(MeZnOPh)4] (IX) acts as an activator (coordinates to the carbonyl
+group of acetophenone) of the addition of (EtO)3SiH to acetophenone.8
+                                                IX                Si(OEt)3
+                   O                   (MeZnOPh)4             O              NaOH        OH
+                          (EtO)3SiH                                                             H
+              Ph                              THF       Ph                   MeOH
+                                                                                    Ph
+      Reaction 8. The analysis of molecular mass of product J shows that it can contain three
+phenylene and three acetylene fragments (300 = 3∙76 + 3∙24 = 3∙M(C6H4) + 3∙M(C2)). Given the
+symmetry (3-fold symmetry axis) of the compound J, it is not difficult to “construct” its structural
+formula (see the figure). Such a reaction product indicates that acetylene metathesis has occurred
+and the second reaction product is dimethylacetylene I, which is actually a low-boiling liquid
+having 1 signal in 1H NMR spectrum. Tungsten carbyne complex (tBuO)3W≡CCMe3 (III) is among
+the early generation catalysts for this reaction, discovered by Schrock in the early 1980s.9
+
+                                        tBuO
+                                      tBuO W C tBu
+                                        tBuO III
+                                          ∆, PhMe
+                                                                                            I
+
+                                                                      J
+
+      Reaction 9. The information that the reducing ozonolysis of the compound K results only in
+the formation of succinic dialdehyde gives us the general structural formula for the product K. To
+choose n, one can use the information that K gives a product with a 3-fold symmetry axis with
+borane, which is possible only for n = 3. Indeed, such an unusual trimerization of butadiene,
+catalyzed by the nickel allyl complex [Ni(allyl)]2 (IV), was discovered by Wilke in the 1960s.10
+
+
+
+
+                                                     - 14 -

@@ -1,0 +1,41 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 9. Acid-base equilibria in blood
+Acid-base homeostasis is one of the most strictly regulated systems in living organisms. Blood
+buffers are responsible for the short-term stability of pH. The most important one is the
+bicarbonate buffer, the components of which are further regulated by the lungs and kidneys.
+9.1   The daily production of acids in our body is about 60 mmol released into 6 dm3 of blood.
+      For simplification, consider the blood bicarbonate buffer as a closed system initially
+      containing only bicarbonate buffer with pH = 7.4. The partial pressure of CO2 is
+      p(CO2) = 5.3 kPa. Calculate the pH at 37 °C, provided that the above-mentioned acidic
+      burden is buffered by the bicarbonate buffer at physiological conditions.
+9.2   However, blood is best considered to be an open system, taking into account that the
+      partial CO2 pressure is maintained at a constant level by respiration. Calculate the final pH
+      for the bicarbonate buffer under the same conditions as described in task 9.1, assuming
+      that p(CO2) does not change upon the addition of acids. Does the pH value fall into the
+      physiologic range? Explain.
+9.3   During cardiac surgery, patients are cooled down to hypothermia in order to prevent brain
+      damage and to slow down their metabolism. Calculate pH at 20 °C (under the conditions
+      of hypothermia), considering that p(CO2) and the concentration of bicarbonate remain
+      unchanged.
+The importance of pH regulation in a narrow window can be illustrated by its influence on other
+physiological networks, for example, oxygen transport mediated by red blood cells containing
+haemoglobin. Haemoglobin has lower affinity to oxygen in tissues with a lower value of pH.
+9.4   During physical activity, pH in muscles decreases due to anaerobic metabolism. In lungs,
+      on the other hand, CO2 is removed from the bloodstream. How do these processes
+      influence the haemoglobin-mediated oxygen transport?
+
+
+Data for calculations:
+Dissociation constants of dissolved carbon dioxide: pKa (37 °C) = 6.1, pKa (25 °C) = 6.35
+Enthalpy of vaporization: ΔHvap(CO2, blood) = 19.95 kJ mol−1
+Henry’s solubility of CO2 in blood at 37 °C: Hcp(CO2, 37 °C, blood) = 2.3 × 10−4 mol m−3 Pa−1
+Consider ideal behaviour and the concentration of carbonic acid [H2CO3] = 0.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu          24

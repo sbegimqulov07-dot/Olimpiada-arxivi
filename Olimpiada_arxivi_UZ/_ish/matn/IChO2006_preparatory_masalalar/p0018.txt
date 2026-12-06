@@ -1,0 +1,50 @@
+                                 38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 10: Enthalpy, entropy, and stability
+
+All chemical changes in living and non-living systems obey laws of thermodynamics.
+The equilibrium constant of a given reaction is determined by changes in Gibbs free
+energy, which is in turn determined by enthalpy change, entropy change, and the
+temperature.
+
+
+10-1.   Fill in the blanks (a-f) with all that apply from the following:
+        equilibrium constant, Keq
+        entropy change, ∆S
+        enthalpy change, ∆H
+        free energy change, ∆G
+
+
+  a. strongly temperature-dependent                           (        )
+  b. closely related to bond strength                         (        )
+  c. measure of change in randomness                          (        )
+  d. related to the quantity of reactants and products        (        )
+  e. measure of spontaneity of a reaction                     (        )
+  f. measure of heat released or absorbed                     (        )
+
+
+The following equilibrium exists in the vapor phase dissociation of molecular addition
+compounds of donor molecules, D, and boron compounds, BX3.
+
+
+        D⋅BX3(g) ↔ D(g) + BX3(g)
+        Kp = [D][BX3]/[D·BX3]
+
+
+10-2. Dissociation constants (Kp) at 100°C of the molecular addition compounds
+    Me3N·BMe3 and Me3P·BMe3 are 0.472 and 0.128 atm, respectively. Calculate the
+    standard free energy change of dissociation at 100°C for both compounds. Which
+    complex is more stable at this temperature?
+
+
+10-3. The standard entropy change of dissociation, ∆S°, is 45.7 cal/mol⋅K for
+    Me3N⋅BMe3 and 40.0 cal/mol⋅K for Me3P⋅BMe3. Calculate the standard enthalpy
+    change of dissociation for both compounds. Which compound has the stronger
+    central bond? Assume that ∆H and ∆S are temperature-independent.
+
+
+
+
+                                             18

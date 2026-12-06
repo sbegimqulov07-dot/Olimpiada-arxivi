@@ -1,0 +1,45 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+2nd theoretical tour                                                                          Problems
+2.    Obtain an expression for the temperature TK through the parameters m, d and E, assuming the
+kinetic energy of the tunneling particle to be E.
+      Tunneling can be exposed not only to electrons and protons, but also heavy atoms and even
+entire molecules. An example is the reaction of low temperature polymerization of formaldehyde:
+H(OCH2)n + OCH2 → H(OCH2)nOCH2.
+
+
+
+
+3.    Knowing that d0 = 0.320 nm, E = 0.1 eV and taking into account the distance df = 0.0155 nm
+between the adjacent carbon atoms in the final polymer chain, calculate the low temperature limit
+(TK) of the formaldehyde polymerization reaction.
+      At Т1 = 80 K average time of linkage to the polymer chain τ01 = 10-5 s, at lower temperatures
+it reaches a stationary value τ02 = 10-2 s.
+4.    Determine τ02 for the case of absence of tunneling and the validity of the Arrhenius law.
+Accept T2 = 10 K and the activation energy of the polymerization reaction to be 8.4 kJ/mol.
+      Tunneling is a conformationally specific process. An example - the reaction of
+trifluoromethylhydroxycarbene conversion formed during vacuum pyrolysis of 3,3,3-trifluoro-2-
+oxopropanoic acid to trifluoroacetaldehyde at 100 K (reactions 2 and 3). This carbene can be
+isomerized upon irradiation with wavelength of 465 nm (reaction 1). The energies of the ground
+state of the two isomers have sufficiently close values differing by 3.34 kJ/mol only.
+                                     № reaction d, nm ∆Н≠, eV
+                                     1  A↔B        ?   1.14
+                                     2   A→C     0.13    ?
+                                     3   B→C     0.20  1.18
+                                                             H
+
+
+
+                                                      F3C        O
+                                                                 C
+                O           H
+                                 1) 900oC
+                                 - CO2
+                            O                                    H
+        F3C                      2) Ar, 100 K   F3C          O                 F3C           O
+                                                         A                               B
+                      O                                                                      H
+      The O-H bond length is of 0.096 nm.
+
+
+
+                                                    - 16 -

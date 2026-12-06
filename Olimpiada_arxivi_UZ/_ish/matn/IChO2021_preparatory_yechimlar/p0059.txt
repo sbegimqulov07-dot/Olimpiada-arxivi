@@ -1,0 +1,43 @@
+Task 1. Analysis of the saponification rate using a pH meter
+
+1.
+ C1 [mol L-1]                               C2 [mol L-1]
+ When 88.1 mg of ethyl acetate is used:     When the concentration of aqueous solution
+      88.1 × 10'* g                         of NaOH is 0.05005 mol L–1:
+                   ¯                                         2
+                    88.1 g mol'$
+ 𝐶$ =                                       𝐶( = 0.05005 ×
+               0.100 L                                      100
+
+      = 0.0100 mol L'$                         = 0.001001 mol L'$
+
+
+2.    CH3COOC2H5 + NaOH → CH3COONa + C2H5OH
+
+3.
+       Time      Temperature                    Time       Temperature
+                                   pH                                         pH
+     (minutes)      (℃)                       (minutes)       (℃)
+         5                        10.46          35                          9.56
+        10                        10.26          40                          9.45
+        15                        10.11          47                          9.28
+        20                         9.81          51                          9.19
+        25                         9.82          55                          9.11
+        30                         9.70          65                          8.84
+
+4.
+
+
+
+
+      The slope is −2.642 × 10'( min'$ .
+                                 𝑘%
+      −2.642 × 10'( min'$ = − $°2.303
+      Therefore, 𝑘$% = 6.084 × 10'( min'$
+                                                                  '$
+5.    The concentration of ethyl acetate after mixing is 0.0100 mol L °2 = 0.00500 mol L'$
+      𝑘$% = 𝑘( [CH* COOC( H+ ]
+                       '(     '$
+      𝑘( = 6.084 × 10 min °0.00500 mol L'$ = 13.61 mol'$ L min'$
+
+                                                 57

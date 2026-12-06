@@ -1,0 +1,51 @@
+4.2   The heat loss can be minimized by using a layer of polystyrene foam.
+      Calculate the heat loss through a 10 cm polystyrene insulation foam. The wall
+      area again is 150 m2.
+
+It is advantageous to use the heat resistance Λ–1 for the calculation of the heat conductivity
+through a wall consisting of different layers:
+1 d1 d 2 d3
+ = +    +   +K
+Λ λ1 λ2 λ3
+For the different parts of the house (window, wall) the diathermal coefficient can be
+calculated as:
+      Λ1A1 Λ 2 A2 Λ 3 A3
+k=         +      +      +K
+      Atot   Atot   Atot
+Energy-saving actions are of vital importance to decrease the energy requirements of the
+world. Good insulation is not only positive for the environment (reduction of CO2 emissions)
+but also good for the economy. Presently, an energy-saving house has a maximum
+diathermal coefficient of 0.50 W·m-2·K-1
+4.3   Calculate the thickness of a wall that only consists of brick to achieve this
+      requirement.
+4.4   The wall thickness can be minimized by insulation layers. A typical wall consists
+      of a brick layer that has a thickness of d1 = 15 cm at the outside, a concrete layer
+      with a thickness of d2 = 10 cm, an insulation layer (polystyrene foam) of
+      thickness d3 and a gypsum layer with a thickness of d4 = 5 cm on the inside of
+      the wall. Calculate the thickness of the insulation layer and the total thickness of
+      the wall to fulfil the requirements of an energy-saving house.
+4.5   Windows increase the mean value of the energy loss. Assume a wall of 15 m2
+      constructed as in 4.4 including a window of 4 m2 with a mean diathermal
+      coefficient of 0.70 W·m-2·K -1.
+      By what percentage has the thickness of the foam layer of 4.4 to be increased in
+      order to achieve the same average k-value?
+
+
+
+Table 1:         Heat conductivity of different materials
+       Material                                    λ · (W·m-1·K-1)-1
+       Concrete                                         1.10
+       Building brick                                   0.81
+       Polystyrene insulation foam                      0.040
+       Linoleum (floor covering)                        0.17
+       Gypsum                                           0.35
+
+Formula:
+                                          A
+Heat flow through a wall:            Pw =    λ(T2 − T1 )
+                                          d
+Area A, heat conductivity λ, temperature T, thickness d
+
+
+
+10

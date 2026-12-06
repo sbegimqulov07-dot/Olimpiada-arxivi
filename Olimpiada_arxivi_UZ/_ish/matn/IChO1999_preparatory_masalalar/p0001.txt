@@ -1,0 +1,51 @@
+                               31st International Chemistry Olympiad Preparatory Problems
+
+
+Problem 1
+a)    The enthalpy of combustion (∆Ho) and the standard enthalpy of formation (∆H of ) of a
+fuel can be determined by measuring the temperature change in a calorimeter when a
+weighed amount of the fuel is burned in oxygen.
+
+     (i)   Suppose 0.542 g of isooctane is placed in a fixed-volume (“bomb”) calorimeter,
+           which contains 750 g of water initially at 25.000oC surrounding the reaction
+           compartment. The heat capacity of the calorimeter itself (excluding the water)
+           has been measured in a separate calibration to be 48 JK-1. After the combustion
+           of the isooctane is complete, the water temperature is measured to be 33.220oC.
+           Taking the specific heat of water to be 4.184 J g-1 K-1 calculate ∆Uo (the internal
+           energy change) for the combustion of 0.542 g of isooctane.
+     (ii) Calculate ∆Uo for the combustuin of 1 mol of isooctane.
+     (iii) Calculate ∆Ho for the combustion of 1 mol of isooctane.
+     (iv) Calculate ∆H of for the isooctane.
+
+The standard enthalpy of formation of CO2(g) and H2O(l) are -393.51 and -285.83 kJ mol-1,
+respectively. The gas constant, R, is 8.314 J. K-1 mol-1.
+
+b)   The equilibrium constant (Kc) for an association reaction
+
+                        A(g) + B(g)                 AB(g)
+
+       is 1.80 x 103 L mol-1 at 25oC and 3.45 x 103 L mol-1 at 40oC.
+
+     (i)    Assuming ∆H° to be independent of temperature, calculate ∆H° and ∆S°.
+     (ii)   Calculate the equilibrium constants Kp and Kx at 298.15 K and a total pressure
+            of 1 atm.
+
+       (The symbols Kc, Kp and Kx are the equilibrium constants in terms of
+       concentrations, pressure and mole fractions, respectively.)
+
+
+c)     Although iodine is not very soluble in pure water, it can dissolve in water that
+       contains
+ -
+I (aq) ion,
+
+                      I 2 (aq) + I − (aq)            I 3- (aq)
+
+The equilibrium constant of this reaction is measured as a function of temperature with
+these results:
+               Temperature (°C)     :      15.2         25.0           34.9
+               Equilibrium constant :      840          690            530
+
+       Estimate the ∆H° of this reaction.
+
+Bangkok, Thailand, July 1999                                                                1

@@ -1,0 +1,58 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 29: Synthesis of Tamiflu
+   Shikimic acid is not only an important intermediate in biosynthesis, but also a useful
+chiral reagent leading to the production of various valuable medicines because the
+molecule of shikimic acid contains several chiral carbons.
+   Tamiflu is now a specific medicine for the inhibition of influenza virus propagation, and
+can be synthesized starting from shikimic acid which was derived from natural Star anise
+(Illicium verum). A part of the synthetic scheme is shown below.
+
+
+            CO2H                              CO2C2H5                       CO2C2H5                         CO2C2H5
+
+                             [a]                           [b]                            [c]
+                                                                                                                  O
+    HO             OH                HO              OH             O              OH              O             OSCH3
+            OH                                OH                            O                               O     O
+                                                                 C2H5                           C2H5
+         shikimic acid                                                    C2H5                          C2H5
+
+
+
+
+                                   CO2C2H5                                                  CO2C2H5
+
+    Et3SiH/TiCl4                                    [d]             [e]            C2H5
+                     C2H5                                  [A]
+                                            O
+              C2H5       O                 OSCH3                            C2H5     O                 N3
+                                   OH       O                                               OH
+
+
+
+
+                     CO2C2H5                               CO2C2H5                                     CO2C2H5
+
+            C2H5                     [f]            C2H5                                  C2H5
+
+     C2H5     O                              C2H5     O            N3              C2H5     O               NH2・ H3PO4
+                         NH
+                                                           NH2                                         NHCOCH3
+
+                                                                                                TamifluTM
+
+
+
+a) Show chemical reagents necessary for the transformations of a, b, c, d, e, and f
+   in the above scheme.
+b) Show the reaction mechanism for the transformation of b.
+c) Show the molecular structure of intermediate A.
+d) How many stereoisomers are possible in the molecular structure of Tamiflu?
+
+
+
+
+Preparatory Problems                                                                                                     43

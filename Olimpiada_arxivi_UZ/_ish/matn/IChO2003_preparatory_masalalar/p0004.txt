@@ -1,0 +1,75 @@
+or “inorganic”) stabilization, steric (“organic”) stabilization or a combination of both.
+Electrostatic stabilization occurs by the adsorption of ions to the often electrophilic
+metal surface. This adsorption creates an electrical double (real multi-) layer, which
+results in a Coulombic repulsion force between individual particles (Fig. 1a). Steric
+stabilization is achieved by surrounding the metal center by layers of material that are
+sterically bulky, such as polymers or surfactants. These large adsorbates provide a
+steric barrier, which prevents close contact of the metal particles centers (Fig. 1b).
+
+                   -
+                - - - + -
+                        -
+                - ++ -
+             + - +         +                                                             M
+                    M +
+              - + ++ -
+               -         -
+                 -
+               +    - - +
+                    -
+                     a                                                                   b
+
+      Figure 1. A schematic illustration for (a) an electrostatically stabilized metal
+      (M) particle and (b) a sterically stabilized metal particle.
+Metal clusters are constructed by successively packing layers- or shells- of metal atoms
+around a single metal atom. Metal clusters that have a complete, regular outer geometry
+are designated full-shell or “magic number” clusters. The total number of metal atoms,
+y, per nth shell is given by the equation y = 10n2+2 (n = 1, 2, 3, …) (Fig. 2.)
+    Full-Shell or
+    “Magic Number”
+    Clusters
+    Number of Shells                   1       2        3          4           5
+    Figure 2. Idealized representation of hexagonal close-packed full-shell “magic
+    number” clusters. Each metal atom has the maximum number of nearest
+    neighbors, which impart some degree of extra stability to full-shell clusters.
+The most widely used technique for characterizing nanoclusters is transmission
+electron microscopy (TEM) or high resolution TEM (HR-TEM), techniques which
+provide direct visual information on the size, shape, dispersity, structure and
+morphology of nanoclusters.
+
+                                                            60
+
+
+                                                            50
+                                            Frequency (%)
+
+
+
+
+                                                            40
+
+
+
+                                                            30
+
+
+                                                            20
+
+
+
+                                                            10
+
+
+
+                                                             0
+                                                                 1,0   1,5   2,0   2,5   3,0   3,5   4,0   4,5   5,0
+
+                                                                             Nanocluster diameters (nm)
+
+                   a                                           b
+       Figure 3. (a) Transmission electron microscopy image of Pd(0) nanoclusters
+       stabilized by a polymer. (b) Histogram of the Pd(0) nanocluster diameters.
+
+
+
+                                           10

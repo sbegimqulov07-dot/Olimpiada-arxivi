@@ -1,0 +1,36 @@
+     33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+Table 1. Data from protein sequenator .
+
+                          Position number
+Treatment                 1       2       3         4       5       6          7       8
+a) CNBr:                  Arg     Gln     Asn       Arg     Asn     Arg        Ala     Ala
+                          Asp     Pro     Pro       His     Ilu     His        Gly     Lys
+        (Met)             Glu     Thr     Ser       Ilu     Leu     Trp        Phe     Met
+                          Gly     Tyr     Tyr       Val     Phe     Val        Thr     Tyr
+
+
+
+
+b) Trypsin:               Asp     Cys     His       Ala     Ilu     Arg        Cys     Glu
+                          Gly     His     Met       Asn     Leu     Phe        Lys     Leu
+ (Arg or Lys)             Gly     Pro     Thr       Glu     Thr     Ser        Ilu
+                          Phe     Pro     Tyr       Val     Trp     Ser
+                          Tyr     Tyr
+
+
+
+
+f.       What will be the size of the DNA segment (exon) coding for this polypeptide of
+         40 amino acids? Give the size in base pairs as well as in daltons. (consider
+         average molecular weight of a nucleotide in DNA = 330).
+
+g.       Assuming that the DNA corresponding to the exon contains equal numbers of
+         Adenine and Cytosine, calculate the number of H-bonds which will hold this
+         double helix.
+
+
+
+
+  36                                                                    Mumbai, India, July 2001
+36

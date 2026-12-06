@@ -1,0 +1,42 @@
+                                                                                   Q1-2
+Theory
+
+
+
+                                                                                             English (Official)
+
+promising. However, in this procedure, there is a competing reaction that produces CO:
+
+
+                                CO2 (g) + 3 H2 (g) ↽
+                                                   −−
+                                                    −− CH3 OH (g) + H2 O (g)
+                                                     ⇀
+
+
+                                    CO2 (g) + H2 (g) ↽
+                                                     −−
+                                                      −− CO (g) + H2 O (g)
+                                                       ⇀
+
+                                   ∘
+Into a reactor maintained at 250 C and 50 bar, a mixture containing CO2 ∶ H2 in a molar ratio of 𝟣 ∶ 𝟦 is
+fed. It has been found that the CO2 conversion is 30% and the H2 conversion is 18.5% when these two
+reactions are at equilibrium. No other processes need to be considered.
+
+                                                                               ∘
+     1.4     Calculate the thermodynamic equilibrium constants (at 250 C) of the two re-             5 pt
+             actions.
+
+
+
+Heterogeneous copper-containing catalysts are commonly used for CO2 hydrogenation. Two specific,
+Cu-containing catalysts (A and B) showed promise for converting CO2 to methanol. These catalysts differ
+not only in their catalytic rates, but also in surface area, Cu content, and Cu dispersion (the ratio of surface
+Cu to the total Cu in the catalyst).
+
+
+Cu dispersion is important, because only Cu species at the surface are active in CO2 hydrogenation.
+Under this assumption, 1 mole of active sites corresponds to 1 mole of surface Cu. The efficiency of
+these active sites is shown by their turnover frequencies (TOF, moles of product formed per moles of
+active site in a given time).

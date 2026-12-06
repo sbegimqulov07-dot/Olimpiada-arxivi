@@ -1,0 +1,41 @@
+                                                                                    Candidate: AAA-1
+
+
+                                                      0 for any other answer, or multiple answers.
+Demonstration:
+                       𝛾
+We need 𝑘obs ≃ 1+𝐾 [𝐂], so 𝛾 ≫ 𝑘2 [C]0, so k2 ≃ 0 : slow isomerization           (1 point)
+                        c
+
+
+Total: 3 points
+
+9.   Assuming the condition(s) in task 8 satisfied, determine Kc by a linear regression using the data
+     below. You may use a calculator or plot a graph.
+      [C]0 (mol L−1)                t1/2 (s)            [C]0 (mol L−1)                t1/2 (s)
+            0                         3.0                 3.0·10−3                      5.9
+        1.0·10−4                      3.2                 5.0·10−3                      7.7
+        5.0·10−4                      3.6                 7.5·10−3                      9.9
+        1.0·10−3                      4.1                 1.0·10−2                     12.6
+
+
+
+
+Equation of the linear regression:
+Using a graphical representation or linear regression on the calculator one can determine:
+         𝑙𝑛2
+t1/2 =         (1 + 𝐾c [𝑪]0 ) = 3.1 + 936 [C]0       (2 points : 1 slope + 1 intercept within 20%)
+         𝛾
+                               𝑠𝑙𝑜𝑝𝑒
+                       Kc =                                                                      (1 point)
+                              𝑖𝑛𝑡𝑒𝑟𝑐𝑒𝑝𝑡
+                                                                           Kc = 302          (2 points)
+
+Total: 5 points
+
+Formation of nanomachines
+
+
+
+
+51st IChO – Theoretical Exam                                                                           34

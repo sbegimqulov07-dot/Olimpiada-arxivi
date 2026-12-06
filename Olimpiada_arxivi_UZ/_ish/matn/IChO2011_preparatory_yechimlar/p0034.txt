@@ -1,0 +1,54 @@
+                                                                 Preparatory Problems, Theoretical
+
+Problem 13                Decomposition kinetics of sulfuryl dichloride
+Sulfuryl dichloride (SO2Cl2) is a compound of industrial, environmental and scientific interest
+and widely used as chlorinating/sulfonating agent or as component of the catholyte system in
+batteries. At room temperature, SO2Cl2 is a colorless liquid with a pungent odor; its boiling
+point is 70 °C. It decomposes to SO2 and Cl2 when heated to or above 100 °C.
+
+         SO2Cl2(g)  SO2(g) + Cl2(g)
+
+An empty container is filled with SO2Cl2. Its decomposition to SO2 and Cl2 is followed by
+monitoring the change in total pressure at 375 K. The following data are obtained.
+
+
+
+ Time (s)           0         2500      5000       7500          10000
+ P total (atm)      1.000 1.053         1.105      1.152         1.197
+
+
+a) By graphical approach, show that the decomposition is a first order reaction and calculate
+     the rate constant at 375 K.
+
+
+
+SO2Cl2(g)  SO2(g) + Cl2(g) Ptotal                          = 1.0 +
+Ptotal                    = 1.0 +
+PSO2Cl2 1-
+
+After 2500 s:       = 0.053         PSO2Cl2 = 0.947 atm
+After 5000 s:       = 0.105         PSO2Cl2 = 0.895 atm
+After 7500 s:       = 0.152         PSO2Cl2 = 0.848 atm
+After 10000 s:      = 0.197         PSO2Cl2 = 0.803 atm
+
+Time(s)           P(SO2Cl2)          ln(P)
+                                                                0.00
+0                 1.000              0.000                  -0.05
+2500              0.947             -0.05446                -0.10
+                                                          lnP
+
+
+
+
+5000              0.895             -0.11093                -0.15
+7500              0.848             -0.16487                -0.20
+10000             0.803             -0.2194                 -0.25
+                                                                       0     5000        10000
+                                                                              time (s)
+
+
+
+Since lnP vs time plot is linear, decomposition reaction is first order.
+
+
+                                                     34

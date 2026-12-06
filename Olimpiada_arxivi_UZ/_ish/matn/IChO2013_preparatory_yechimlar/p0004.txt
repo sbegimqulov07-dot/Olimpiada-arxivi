@@ -1,0 +1,43 @@
+                                                                                                 4
+form an intermediate complex with an enhanced coordination number. The chromium(3+)
+complex is inert and has no possibility to bind a proton. Therefore it is the most stable complex
+in the acidic media.
+
+7.      [Ru(NH3)6]2+ + H2O + H+ [Ru(H2O)(NH3)5]2+ + NH4+
+                [Ru(NH3)6]2+ + H+ [RuH(NH3)6]3+                rate r1
+                [RuH(NH3)6]3+ + H2O + H+ [RuH(NH3)5(H2O)]3+ + NH4+ (fast, rate r2)
+                [RuH(NH3)5(H2O)]3+ [Ru(NH3)5(H2O)]2+ + H+ rate r3
+        r = r3 = r2 = r1 (steady state) = k[H+][Ru(NH3)62+]
+
+See J.D. Atwood, Inorganic and organometallic reaction mechanisms, 2 nd edition, Wiley-VCH,
+pp.85-86 and P.C. Ford et al, Inorg. Chem., 1968, 7, 1976.
+
+
+
+
+Problem 4. Preparation of inorganic compound
+
+
+1.      The common mineral of tin is cassiterite, SnO2. Thus, 1.05 g of Х after decomposition
+give 0.8664 g of SnO2 that contains 5.738 mmol of tin. Under decomposition 0.069 g (3.833
+mmol) of water form. As the ratio n(Sn) : n(H2O) is equal to 1.5 (or 3 : 2), the brutto formula of
+Х contains 3 equivalents of SnO2, 4 of H and 2 of O (from 2 water molecules). In addition, it
+also contains nitrogen and probably more oxygen. Their mass is 1.05 – 0.8664 – 0.069 = 0.1146
+g and the average molar mass is M = 0.1146 / (0.00383/2) = 60 g/mol, which corresponds to
+N2O2. Thus, the formula of X is Sn3O10N2H4, or Sn3O2(NO3)2(H2O)2.
+
+2.      All the operations should be performed in an inert atmosphere, because tin(II) hydroxide
+is oxidized in air.
+
+3.      If all the metal atoms in the cation are equivalent they have the same coordination sphere.
+So, we may suppose the formula [Sn3(OH)4]2+, that is a combination of three pyramids linked by
+joint edges in a cycle (See J.D. Donaldson et al, JCS Dalton Trans, 1995, 2273.):
+
+                                            Sn
+                                                      OH
+
+                                       HO        OH
+                                                           Sn
+
+                                                           OH
+                                            Sn

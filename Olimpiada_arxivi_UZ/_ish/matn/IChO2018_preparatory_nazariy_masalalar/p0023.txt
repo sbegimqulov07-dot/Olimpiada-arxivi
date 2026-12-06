@@ -1,0 +1,47 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 8. Fuel cells
+Let us consider a classical hydrogen cell with porous electrodes. Such electrodes are
+permeable to gases and the cathode also to liquid water. The cathode is fed with oxygen and
+the anode with hydrogen. The produced water is led out from the cathode compartment. The
+space between the electrodes is separated by a membrane which is permeable only to H+ ions,
+so that they can conduct the electric current. Such a fuel cell is quite efficient as there is no
+other way for hydrogen and oxygen to react except for electron-transfer via electrodes and H+
+exchange through the membrane. Assume all gases behave as ideal. In this task, assume
+standard temperature 298 K and standard pressure 1 bar.
+8.1   Determine the standard electromotive force (EMF) of the above described fuel cell working at
+      298 K with 1 bar hydrogen and 1 bar oxygen. Assume that water is produced in the liquid
+      state.
+8.2   Determine the standard EMF of the above described fuel cell working at 298 K with 1 bar
+      hydrogen and 1 bar oxygen. Assume that water is produced in the gas state.
+8.3   Calculate the ideal thermodynamic efficiency (thermodynamic or maximum or ideal
+      efficiency is the ratio between the maximum extractible work and the heating value) of the
+      fuel cells described in previous questions at (a) the standard temperature of 298 K and (b)
+      373 K. Neglect the enthalpy and entropy temperature dependence in all the calculations.
+It is possible to construct a fuel cell very similar to the one described above, but working with
+butane and oxygen.
+8.4   Write the balanced chemical equations for the cathode and anode half-reaction.
+8.5   Calculate the EMF of the butane–oxygen fuel cell. Assume that butane is fed to the
+      electrodes at the standard temperature and 1 bar and that it reacts with oxygen at 1 bar.
+      Assume that water is produced in the liquid state.
+8.6   Calculate the ideal thermodynamic efficiency of the butane fuel cell.
+A modified construction of the butane fuel cell uses an oxide-conducting electrolyte, in which the
+following electrode half-reactions occur:
+                                        O2 + 4 e− → 2 O2−
+                            4 CO2 + 5 H2O + 26 e− → C4H10 + 13 O2−
+8.7   Determine the standard EMF of this modified butane fuel cell with an oxide-conducting
+      electrolyte.
+Another fuel cell works with the formal combustion of methanol. The EMF of such a cell at the
+standard temperature of 298 K is 1.21 V, and at 373 K it drops by 10 mV.
+8.8   Write balanced chemical equations for the cathode and anode half-reaction. Write also the
+      overall reaction that takes place in the methanol fuel cell.
+8.9   Write down the Nernst equation for the EMF of this cell. Choose the appropriate standard
+      states for the reactants and products.
+8.10 Calculate the standard reaction enthalpy and entropy of the reaction taking place in the
+     methanol fuel cell related to lowest integer coefficients in the chemical reaction involved in
+     the fuel cell.
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu         22

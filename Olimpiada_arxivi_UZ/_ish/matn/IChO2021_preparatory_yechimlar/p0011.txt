@@ -1,0 +1,47 @@
+Problem 4. Synthesis of diamonds
+
+1.
+               C(graphite) + O2 ! CO2                           Δ𝒄 𝑯∘ (graphite) = −393.5 kJ mol−1
+              C(diamond) + O2 ! CO2                             Δ𝒄 𝑯∘ (diamond) = −395.3 kJ mol−1
+     Therefore,
+              C(graphite) ! C(diamond)                                Δ𝑯 = +𝟏. 𝟖 kJ mol−1
+     For the reaction above, the change in entropy is Δ𝑆 = −3.25 J K−1 mol−1.
+     Δ𝐺 = Δ𝐻 − 𝑇Δ𝑆 = +2.77 kJ mol–1
+
+                   $                                                        𝟐𝟓𝟗𝟔𝟓
+                   N!
+                        C60+ O2 ! CO2                    Δ𝒄 𝑯∘ (𝑪𝟔𝟎 ) = −    𝟔𝟎
+                                                                                    = −𝟒𝟑𝟐. 𝟖 kJ mol−1
+     Therefore,
+                                 $
+                  C(graphite) ! N! C60                               Δ𝑯 = +𝟑𝟗. 𝟑 kJ mol−1
+     For the reaction above, the change in entropy is Δ𝑆 = +1.54 J K−1 mol−1.
+     Δ𝐺 = Δ𝐻 − 𝑇Δ𝑆 = +38.8 kJ mol–1
+
+     The order of stability is thus graphite > diamond > C60.
+
+2.   The reaction rate is very slow due to the high activation energy.
+
+3.
+        Cathode:                          2 C(diamond) + CaF2 + 2 e− ! CaC2 + 2 F−
+         Anode:                           2 F− + CaC2 ! 2 C(graphite) + CaF2 + 2 e−
+
+4.   The change in Gibbs free energy of the conversion reaction from diamond to graphite is Δ𝐺 =
+     −𝑛𝐹𝐸 = −1100 − 4.64𝑇 (n is the number of moles of electrons transferred per 1 mole of carbon,
+     which is n = 1 in this case). The thermodynamic quantities for the conversion reaction of graphite
+     to diamond are obtained by changing the sign. By comparing the result with Δ𝐺 = Δ𝐻 − 𝑇Δ𝑆, the
+     enthalpy and entropy are found to be Δ𝐻 = +1.10 kJ mol−1 and Δ𝑆 = −4.64 J K−1 mol−1.
+
+5.
+
+
+
+
+6.   Left: 3R, center: 2H, right: 1H.
+
+7.   Left: lonsdaleite, right: diamond.
+
+
+
+
+                                                   9

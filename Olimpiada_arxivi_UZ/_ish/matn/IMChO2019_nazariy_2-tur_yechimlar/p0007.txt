@@ -1,0 +1,51 @@
+53rd International Mendeleev Olympiad, 2019                                                                     Saint Petersburg
+2nd theoretical tour                                                                                                   Solutions
+amino acid suitable for the cases of 4 and 5 oxygen atoms. Thus, B is pyruvic acid, and A is L-
+alanine.
+      The total negative charge at pH 7 strongly suggests that a carboxylic group is present in the
+side substituent of D. Then, C contains more than 3 carbon atoms.
+      In the case of 4 carbon atoms: 12∙4/0.4109=116.81. Subtracting masses of 4 carbon and
+2+1+2=5 oxygen atoms, one gets –11.81. In the case of 5 carbon atoms: 12∙5/(0.4109)–16∙5–
+12∙5=6, which corresponds to 6 hydrogen atoms. Then, C is α-keto glutaric acid, and D is L-
+glutamic acid (0.5 point for each calculation, 0.75 point for each structure, 4 points in total)
+                 O                         O                               O         O                     O        O
+
+                     OH                        OH                     HO                 OH        HO                   OH
+            NH2                        O                                         O                               NH2
+              A                     B                    C                      D
+2.    S1 is the amino group donor, ES1 and ES2 are enzyme-substrate complexes, S2 is the amino
+group acceptor (0.5 point for the attribution of each form, 2 points in total).
+3.    Of the PLP groups potentially available for interaction, only carbonyl one can enter the
+reaction with the amino group of S1. As a result, a Schiff base is formed, which is followed by
+tautomerization, ketamine formation and hydrolysis. The subsequent steps are just reverse reactions
+of those considered above (0.5 point for each structure, 1.5 point in total).
+                 O                                                                                     O
+       R                                                                                  R
+        1            OH                        H2N                                            2
+                                                                                                           OH
+                                                                        O
+             N                                                              O-                     N
+                                               HO                        P
+                           O                                           O                                         O
+                               O-                                          O-                                       O-
+        HO                  P                                                                 HO                  P
+                          O                              N                                                      O
+                              O-                                                                                   O-
+                 N                                                                                     N
+                ES1                              E'                             E'S2
+Note. In real systems, PLP in its initial state exists in the form of a Schiff base with the lysine
+residue of the active site, the bond being cleaved upon the attack of an α-amino acid substrate.
+4.    The directed graph for the “ping-pong” mechanism (1 point)
+
+                                               k1[S1]          ES1     k2
+                                                         k-1
+                                               E                            E'
+                                                    k4                  k3[S2]
+                                                               E'S2
+
+5.    (0.5 point for each spanning tree, 2.5 points in total)
+
+
+
+
+                                                               -7-

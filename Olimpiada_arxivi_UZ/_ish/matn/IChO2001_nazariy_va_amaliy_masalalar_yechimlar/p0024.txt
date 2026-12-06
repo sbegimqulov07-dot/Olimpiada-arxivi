@@ -1,0 +1,58 @@
+33rd IChO  Problem 5                                                               Student code:
+
+
+
+
+         r
+             3  1  0.732
+         r
+                                                                                                         1.5 marks
+
+5.14   Using Cu K X–rays ( λ = 154 pm), diffraction by a KCl crystal (fcc structure) is
+       observed at an angle () of 14.2 . Given that (i) diffraction takes place from
+       the planes with h2 + k2 + l2 = 4, (ii) in a cubic crystal dhkl = a/ (h2 + k2 + l2)1/2,
+       where 'd' is the distance between adjacent hkl planes and 'a' is the lattice
+       parameter, and (iii) reflections in an fcc structure can occur only from planes
+       with 'all odd' or 'all even' hkl (Miller) indices, calculate the lattice parameter 'a'
+       for KCl.
+            λ  2d sin                                                                                  (0.5)
+                         λ
+            d 200             314 pm                                                                   (0.5)
+                      2 sin 
+
+                                a                            a                  a
+            d 200                                                                                     (0.5)
+                      (h 2  k 2  l 2 )1/ 2       (2 2  0 2  0 2 )1/ 2       2
+
+
+             a  628 pm                                                                                  (0.5)
+
+                                                                                                          2 marks
+
+5.15   Indicate in the table given below the required information for the 2 nd and 3rd
+       nearest neighbours of a K+ ion in the KCl lattice.
+
+                  2nd nearest neighbours                                            3rd nearest neighbours
+
+                               sign of                                                      sign of
+                                                   distance                                              distance
+           number                the                                   number                 the
+                                                     (pm)                                                  (pm)
+                               charge                                                       charge
+              12                  +                   444                   8                             544
+
+                                                                                                          3 marks
+
+5.16   Determine the lowest value of diffraction angle  possible for the KCl structure.
+
+         Lowest  value is for the plane with hkl = (111)                                        (0.5)
+                        a               628
+         d                                   363 pm                                          (0.5)
+                   12  12  12          3
+
+                                                                                                 (0.5)
+                       λ     154 pm
+          sin 111 
+Official version                      0.212                                                       Page 24 of 58
+                     2d111 2  363 pm
+                                                                                                 (0.5)

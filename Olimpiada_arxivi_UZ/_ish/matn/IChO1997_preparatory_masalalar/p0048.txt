@@ -1,0 +1,50 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+
+
+
+                                         N         N                        N        N
+                                              Mg                                Mg
+                                         N         N                        N        N
+                   benzene
+
+
+                                                                          18 π system
+                                                       chlorophyll core
+
+
+     The energy of the molecular orbitals (MO’s) of an electron confined to a ring of radius r is given
+     by:
+                                         h 2l 2
+                                     E =               l = 0, ±1, ±2, ±3…
+                                      n 2mr 2
+
+                  h
+     where h =       (h = Planck’s constant; 1 x 10-34 joules sec), m is the mass of the electron, and l
+                 2π
+     is the rotational quantum number of the electron (the equivalent of ml in an atom). As an
+     approximation, the C-C bond distance can be assumed to be 1.50 x 10-8 cm.
+
+
+     a)     Why does the magnesium not supply π-valence electrons to the chlorophyll ring?
+
+     b)     What is the radius rb of the benzene ring and rc, that of the chlorophyll ring?
+
+
+     c)     Find an expression for the energy of the highest occupied molecular orbital (HOMO) of
+            each ring in terms of h , m, and rb. Similarly, find the expression for the energy of the
+            lowest unoccupied molecular orbital (LUMO).
+
+
+     d)     Find an expression for the lowest (i.e. first) absorption band of each ring. The
+            experimental absorptions occur at 300 nm for benzene and for 600 nm for chlorophyll.
+            Suggest an improvement of the ring model which will bring the theoretical and
+            experimental data more into agreement.
+
+     e)     Would you expect chlorophyll to be diamagnetic or paramagnetic? Explain in terms of
+            the total spin of the π-system.
+
+
+
+
+26                                                                          July 1997, Montréal Canada

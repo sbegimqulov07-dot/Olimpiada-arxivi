@@ -1,0 +1,32 @@
+          47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.     ABC-1
+
+
+
+
+                           Fig. 6. “Chemistry-Practicum” software interface
+
+
+Note! Setting the parameters (step 4) is needed only prior to the first measurement.
+
+   5) Click the        button («Start measure for chosen sensors») to switch on the thermostat and
+       observe the lamp heating up the solution in the cuvette. Follow the current temperature reported
+       in the line above the plot. Wait until the thermostat lamp switches off, reflecting the set up
+
+       temperature is attained. Stop the measurements by clicking      button (is activated and turns to
+       red-orange when the measurement is on).
+   6) Click any part of the absorbance plot pattern to activate it. Take 2 mL of the KMnO4 solution
+
+       using the 2 mL pipette. Click the      button («Start measure for chosen sensors») in the Menu
+       bar of the Measurements window and quickly blow out (press the pipette piston) the
+       permanganate solution from the pipette into the cuvette.
+
+
+Note! Make sure the temperature in the cuvette equals 30 °C before adding the KMnO4 solution!
+
+
+   7) Observe the progress of the kinetic curve on the screen. Continue measurement for 50 s after
+       adding the KMnO4 solution, then terminate the measurement by clicking the «Stop
+
+       measurements»        button.
+                                                  25
+                                                        Practical examination. Official English version.

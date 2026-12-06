@@ -1,0 +1,50 @@
+IChO-2015                                                      Solutions to Preparatory Problems
+
+Also, sodium borohydride is stable in alkaline medium, whereas it undergoes decomposition with
+hydrogen evolution in neutral and especially in acidic medium. In neutral medium, the reaction
+equation is written down as:
+                                     NaBH4 + 4H2O=Na[B(OH)4] + 4H2
+
+
+The mechanism of the lactone disruption is as follows:
+                                     O                                       OH
+                                                                                -
+                         O                                               O    O
+
+
+                                            -
+                                     + OH
+        H3C                                              H3C
+                                 -
+                             O                                                  OH
+                                                    OH                                     OH
+                                                         H2O
+                                                               -
+                                                O        -OH                           O
+           H3C                                                     H3C
+
+
+
+2.     4-(4-Methylphenyl)-4-hydroxybutanoic acid is a weak acid. Its solubility in water in the
+non-dissociated form is low. By contrast, the solubility of the anionic form is considerably higher,
+since its negative charge effectively interacts with the solvent. The anionic form predominates in
+the alkaline medium. Addition of a strong acid leads to the carboxylate protonation, and the non-
+dissociated acid precipitates.
+
+
+3.     Readiness to reduction correlates with the value of the partial positive charge (δ +) on the
+carbon atom in the carbonyl group. Both alkyl groups in ketones produce the +I-effect on the
+carbonyl carbon atom. At the same time, there is only one group of this type in aldehydes. Thus, the
+value of δ+ on the carbon atom is higher in the case of the aldehyde group, and it is more readily
+reduced with sodium borohydride.
+
+
+4.     Reduction of a carboxyl group in the presence of a carbonyl one turns out to be a much more
+complicated task. The carbonyl group should be first protected, e.g. by the formation of a cyclic
+acetal as a result of the reaction with ethylene glycol in acidic medium. Then a strong reagent (e.g.
+lithium aluminum hydride) is applied to reduce the carboxyl group. Finally, the protecting group is
+removed under mild acidic conditions.
+
+
+
+                                                         58

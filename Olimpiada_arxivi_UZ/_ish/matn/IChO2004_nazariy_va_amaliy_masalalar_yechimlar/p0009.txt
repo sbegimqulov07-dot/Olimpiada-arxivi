@@ -1,0 +1,40 @@
+  Coordination         Surrounding of     Radius ratio     Structure type        estimated
+  number of M                X               rM//rX                             ∆LH0 for CaCl
+         3              Triangular        0.155-0.225              BN          - 663.8 kJ mol-1
+         4              Tetrahedral       0.225-0.414             ZnS          - 704.8 kJ mol-1
+         6              Octahedral        0.414-0.732             NaCl         - 751.9 kJ mol-1
+         8                Cubic           0.732-1.000             CsCl         - 758.4 kJ mol-1
+∆LH0(CaCl) is defined for the reaction Ca+(g) + Cl-(g) → CaCl(s)
+
+
+3.5a) What type of structure is CaCl likely to have?
+      [r(Ca+) ≈ 120 pm (estimated), r(Cl-) ≈167 pm)]
+
+
+
+
+Not only the lattice energy ∆LH0 for CaCl is important for the decision whether CaCl is
+thermodynamically stable or not. In order to decide whether it is stable to decompositon into
+its elements, the standard enthalpy of formation ∆fH0 of CaCl has to be known.
+3.5b) Calculate the value of ∆fH0 (CaCl) with the aid of a Born-Haber-cycle.
+
+heat of fusion            ∆fusionH0(Ca)                                         9.3 kJ mol-1
+ionization enthalpy       ∆1. IEH(Ca)            Ca → Ca+                   589.7 kJ mol-1
+ionization enthalpy       ∆2. IE H(Ca)           Ca+ → Ca2+                1145.0 kJ mol-1
+heat of vaporization      ∆ vap H0(Ca)                                       150.0 kJ mol-1
+dissociation energy       ∆dissH(Cl2)            Cl2 → 2 Cl                 240.0 kJ mol-1
+enthalpy of formation     ∆fH0(CaCl2)                                       -796.0 kJ mol-1
+electron affinity         ∆EAH(Cl)               Cl + e- → Cl-             - 349.0 kJ mol-1
+
+
+
+To decide whether CaCl is thermodynamically stable to disproportionation into Ca and CaCl2
+the standard enthalpy of this process has to be calculated. (The change of the entropy ∆S is
+very small in this case, so its influence is negligible.)
+3.6     Does the disproportionation of CaCl take place from a thermodynamic point of
+        view? Base your decision on a calculation!
+
+
+
+
+Final                                                                                             9

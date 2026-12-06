@@ -1,0 +1,36 @@
+                 Student name                                        VN-01
+
+The lattice dissociation energies for a range of compounds may be estimated using this
+simple formula:
+
+
+
+
+Where: Vm (nm3) is the volume of the formula unit and C (kJ·nm·mol–1) is an empirical
+constant which has a particular value for each type of lattice with ions of specified
+charges.
+The formula unit volumes of some oxides are calculated from crystallographic data as the ratio
+between the unit cell volume and the number of formula units in the unit cell and listed as below:
+                                Oxides                  Vm (nm3)
+                                CuIIO                   0.02030
+                                AgIII2O3                0.06182
+                                AgIIAgIII2O4            0.08985
+
+2b. Calculate Ulat for the hypothetical compound AgIIO. Assume that AgIIO and CuIIO
+have the same type of lattice, and that Vm (AgIIO) = Vm (AgIIAgIII2O4) – Vm (AgIII2O3).
+Ulat (AgIIO)
+
+
+
+
+2c. By constructing an appropriate thermodynamic cycle or otherwise, estimate the
+enthalpy change for the solid-state transformation from AgIIO to 1 mole of AgIAgIIIO2.
+ (Use Ulat AgIIO = 3180.0 kJ·mol-1 and Ulat AgIAgIIIO2 = 8310.0 kJ·mol-1 if you cannot
+calculate Ulat AgIIO in Part 2b).
+
+
+
+
+                                                                                               15
+      th
+The 46 IChO – Theoretical Examination. An official English version

@@ -1,0 +1,79 @@
+Problem 14: Lead iodide
+1. The graph obtained is one of two straight lines, meeting at a peak of about 2.50 g
+Pb(NO3)2.
+
+                                                                        _
+
+
+
+
+                                          Mass of PbI2(s) in g
+                                                                 5.00
+
+
+
+                                                                 4.00
+                                                                        _
+
+
+                                                                        _
+                                                                                                    .
+Data according to the reaction
+2 KI(aq) + Pb(NO3)2(aq)                                          3.00
+→ 2 KNO3(aq) + PbI2(s)
+
+Mass of Pb(NO)3 (g)    Mass of PbI2 (g)                                 _
+                                                                 2.00                  *
+                                                                                                              .
+0.500                  0,696
+1.000                  1.392
+1.500                  2.088
+4.000 (1.000 g KI)     1.389
+                                                                        _       *
+3.000 (2.000 g KI)     2,778                                     1.00
+                                                                            *
+                                                                                 _
+
+
+
+
+                                                                                                     _
+
+
+                                                                                                               _
+
+
+                                                                                                                           _
+                                                                                1.00        _
+                                                                                           2.00    3.00      4.00         5.00
+
+                                                                                             Mass of Pb(NO3) 2(aq) in g
+2. The total quantity of reactant is limited to 5.000 g. If either reactant is in excess, the
+amount in excess will be “wasted”, because it cannot be used to form product. Thus,
+we obtain the maximum amount of product when neither reactant is in excess; there is
+a stoichiometric amount of each.
+         The balanced chemical equation for this reaction,
+                 2 KI(aq) + Pb(NO3)2(aq) → 2 KNO3(aq) + PbI2(s)
+shows that stoichiometric quantities are two moles of KI (166.00 g/mol) for each mole
+of Pb(NO3)2 (331.21 g/mol). If we have 5.000 g total, we can let the mass of KI equal
+x g, so that the mass of Pb(NO3)2 = (5.000 – x) g. Then we have
+                                 1 mol KI          x
+         amount KI = x g KI ×                 =
+                                166.00 g KI 166.00
+                                                   1 mol Pb(NO3) 2       5.000 - x
+amount Pb(NO3)2 = (5.000 – x) g Pb(NO3)2 ×                            =
+                                                  331.21 g Pb(NO3)2       331.21
+At the point of stoichiometric balance, amount KI = 2 × amount Pb(NO3)2
+            x          5.000 - x
+                  =2×              or 331.21x = 10.00 × 166.00 – 332.00x
+         166.00         331.21
+                  1660.0                         1 mol KI
+         x=                  = 2,503 g KI ×                 = 0.01508 mol KI
+             331.21 + 332.00                   166.00 g KI
+                                            1 mol Pb(NO3) 2
+         5.000 – x = 2.497 g Pb(NO3)2 ×                         = 0.007539 mol Pb(NO3)2
+                                           331.21 g Pb(NO3) 2
+To determine the proportions precisely, we use the balanced chemical equation.
+
+
+                                                                 49

@@ -1,0 +1,51 @@
+Your work
+With regard to 1a, three variants (n(H)>n(C)>n(O), n(C)>n(H)>n(O), and n(C)>n(O)>n(H)) are
+possible for X1. For each inequality, one can write down the corresponding formula using elements
+of a geometric progression (q is the progression common ratio), equations for calculation of mass
+fractions of carbon and its roots
+                                                                             The first     The second
+      Inequality     Formula                     Equation
+                                                                             root (q1)      root (q2)
+                                            12.01qn
+ n(H)>n(C)>n(O) СqnHq2nOn                                      = 0.5453        2.00           7.93
+                                  12.01qn + 1.008q 2n + 16.00n
+                                             12.01q 2 n
+ n(C)>n(H)>n(O) Сq2nHqnOn                                       = 0.5453      –1.21           1.32
+                                  12.01q 2 n + 1.008qn + 16.00n
+                                             12.01q 2 n
+ n(C)>n(O)>n(H) Сq2nHnOqn                                       = 0.5453      –0.06           1.66
+                                  12.01q 2 n + 1.008n + 16.00qn
+There is only one positive integer root, thus the empirical formula is C2H4O.
+                                                                           problem formulation – 1p
+                                                                                         derivation – 1p
+                                                                                              result – 2p
+                                             Total 4 pts
+(alternative approaches are possible)
+Empirical formula of X1: C2H4O
+
+
+The biotransformation of X into X1 occurs in two enzymatically catalyzed steps according to the
+hereunder reaction balanced equations (NAD+ and NADH are the oxidized and reduced forms of
+nicotinamide adenine dinucleotide, respectively):
+                       Х + NAD+ → X0 + NADH + H+                      (1)
+                                   +                      +
+                       X0 + NAD + H2O → X1 + NADH + H                 (2)
+
+
+1c.    Derive the molecular formula of X.
+Your work
+Since (1) and (2) are the reaction equations, one can write down the formula of X as: C2nH4nOn +
+2H − 1O = C2nH4n+2On-1. With an account for the known mass fraction of hydrogen:
+              1.008(4n + 2)
+                                          = 0.1194 . Finally, n = 3, and the molecular formula of X is
+12.01 ⋅ 2n + 1.008(4n + 2) + 16.00(n − 1)
+C6H14O2.
+                                                                                         derivation – 2p
+                                                                                             result – 2p
+                                             Total 4 pts
+Molecular formula of X: C6H14O2
+
+
+
+
+                                                  36

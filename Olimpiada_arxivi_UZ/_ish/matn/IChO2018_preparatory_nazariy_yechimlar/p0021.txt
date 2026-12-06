@@ -1,0 +1,34 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 10. Ion exchange capacity of a cation exchange resin
+10.1 The molecular formula of one unit of the catex polymer is C17H16O5S1, which corresponds
+     to the molecular weight of 332.369 g mol−1. Mass percentage of an atom wx is
+                                                      a𝑥 𝐴𝑥
+                                               𝑤𝑥 =
+                                                        𝑀
+     where ax and Ax are the number of atoms and the atomic weight of an atom X, respectively.
+     M is the molecular weight of one unit of the catex polymer. For sulfur (aS = 1,
+     AS = 32.06 g mol−1) and carbon (aC = 17, AC = 12.011 g mol−1), the mass percentage is
+     wS = 9.65% and wC = 61.43%, respectively.
+10.2 The theoretical ion exchange capacity is the amount of exchange groups in one unit of the
+     catex polymer per mass of the unit, i.e.
+                                                        a𝑥
+                                               𝑄m,x =
+                                                        𝑀
+     For -SO3H (one ion exchange group, aSO3H = 1) and -COOH (one ion exchange group
+     aCOOH = 1) we get Qm,SO3H = Qm,COOH = 3.01 mmol g−1.
+10.3 The total ion exchange capacity is a sum of individual strong and weak exchange capacities.
+     For Qm,SO3H = Qm,COOH = 3.01 mmol g−1 we get Qm,total = 6.02 mmol g−1.
+10.4 The total ion exchange capacity in mmol cm−3 of a swollen resin QV,total is
+                                  𝑄V,total = 𝑄m,total (1 − ε) ρ (1 − 𝑤)
+     where ε and ρ are porosity and density, respectively, of a swollen resin and w is the mass
+     ratio of water bound to the resin. For Qm,total = 6.02 mmol g−1, ε = 0.48, ρ = 1.28 g cm−3, and
+     w = 0.45 we get QV,total = 6.02 × (1 − 0.48) × 1.28 × (1 − 0.45) = 2.20 mmol cm−3.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu          20

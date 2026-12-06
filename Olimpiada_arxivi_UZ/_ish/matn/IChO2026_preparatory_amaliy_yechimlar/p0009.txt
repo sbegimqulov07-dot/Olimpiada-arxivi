@@ -1,0 +1,51 @@
+            The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+Problem 33. Titration of apple juice
+Typical experimental results are given below.
+Q1. Result of potentiometric titration with 0.1000 M NaOH solution by adding 0.5 mL probes of the
+titrant:
+
+VNaOH      0.0       0.5           1.0             1.5              2.0      2.5         3.0          3.5            4.0          4.5
+
+ pH       3.78       3.81          3.96            4.12             4.28    4.46        4.63          4.79           4.98         5.17
+
+VNaOH      5.0       5.5           6.0             6.5              7.0      7.5         8.0          8.5            9.0          9.5
+
+ pH       5.46       5.86          6.91            8.87             9.75    10.21       10.45             -           -            -
+
+The maximum value of ΔpH corresponds to the equivalence point, which is in 6.0-6.5 mL range here:
+
+  VNaOH    0.0   □    0.5      □    1.0        □     1.5        □     2.0   □     2.5   □       3.0   □        3.5   □      4.0   □      4.5
+
+  VNaOH    4.5   □    5.0      □    5.5        □     6.0        X     6.5   □     7.0   □       7.5   □        8.0   □      8.5   □      9.0
+
+We can draw the graph of pH = f(VNaOH) function to clearly demonstrate the equivalence point:
+                     12
+                     10
+
+                      8
+                      6
+                      4
+                      2
+
+                      0
+                           0               2                    4           6               8                 10
+
+Q2. For a more precise titration, we need repeat the potentiometry for the 6.0-6.5 mL range by
+adding 0.1 mL probes of the titrant:
+
+                     VNaOH          6.0             6.1              6.2        6.3         6.4           6.5
+
+                      pH            7.14            7.56             8.09       8.57        8.93       9.14
+
+The maximum value of ΔpH we find at 6.1-6.2 mL range. This is a more precise equivalent volume
+range of 0.1000 M NaOH solution.
+Q3. HOOC-CH2-CH(OH)-COOH + 2NaOH → NaOOC-CH2-CH(OH)-COONa + 2H2O
+                                                    0.1∙6.2∙134
+Q4. For VNaOH = 6.2 mL, 𝐶𝑚𝑎𝑙𝑖𝑐 𝑎𝑐𝑖𝑑 =                                = 4.15 mg/mL.
+                                                         2∙10
+
+
+
+
+                                                                      9

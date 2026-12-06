@@ -1,0 +1,48 @@
+                                                             Preparatory Problems, Theoretical
+
+   resonance structure.
+
+e) Compound C was first used as rocket fuel during World War II. Today, it is used as a low-
+   power propellant in spacecrafts. In the presence of certain catalysts such as carbon
+   nanofibers or molybdenum nitride supported on alumina, one of the              decomposition
+   reactions of C involves production of ammonia and nitrogen gas. Write a balanced
+   equation for the decomposition reaction of compound C generating ammonia and
+   nitrogen gas.
+
+ 3 N2H4(l) → N2H4(g) → NH3(g) + N2(g)
+
+
+f) Estimate the energy associated with the decomposition of compound C into ammonia
+   and nitrogen gas and standard enthalpy of formation of NH 3 at 298 K. Standard enthalpy
+   of formation of liquid and gaseous C are 50.6 and 95.4 kJ·mol-1, respectively, at 298 K.
+   Average bond energies of N≡N, N=N, N-N and N-H are 946, 418, 163, and 389 kJ·mol-1,
+   respectively, at 298 K.
+
+ ∆rH = - 1BE(N N) – 43BE(N-H) + 31BE(N-N) + 34BE(N-H) + 3∆vapH (N2H4(l))
+
+ ∆vapH (N2H4( )) = ∆fH(N2H4(g)) - ∆fH(N2H4(l)) = 95.4 - 50.6 = 44.8 kJ·mol-1
+
+  ∆rH= -946 - 43389 + 3163 + 34389 + 344.8 = -322.6 kJ
+
+ ∆rH = 4∆fH(NH3(g)) - 3∆fH(N2H4(l)) = -322.6 kJ
+
+ ∆fH (NH3(g))=( -      . + ⨉       . )/ = - 42.7 kJ·mol-1
+
+
+g) In an experiment, 2.00 mL of C is placed in a 1.00 L evacuated reaction vessel containing
+   a suitable catalyst at 298 K. After decomposition, the reaction vessel is cooled down to
+   298 K. Calculate the final pressure inside the vessel (density of liquid C is 1.0045 g·cm-3).
+
+
+d = 1.0045 =                    m = 2.00  1.0045 = 2.00 g
+
+ n (N2H4(l)) =       = 0.0625 mol
+
+                                           
+n(total) after the decomposition               == 0.1042 mol
+
+P = nRT/V = (0.1042  0.082  298) / 1.00 = 2.54 atm
+
+
+
+                                                   15

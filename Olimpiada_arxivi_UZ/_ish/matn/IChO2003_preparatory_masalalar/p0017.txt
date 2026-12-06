@@ -1,0 +1,76 @@
+Problem 29: Oleuropein hydrolysis
+One of the geographical areas where nutritional habits have drawn attention as a prototype of
+nutrition is the island of Crete in Greece. In a five countries study, Cretan diet has been
+associated with low rates of coronary heart disease (CHD). The mortality rate from CHD was
+7 in 10000 subjects, while it was 566, 424, 317 and 200 in Finland, USA, the Netherlands and
+Italy, respectively. This has been attributed to the high olive oil consumption, which is rich in
+oleuropein (A), a powerful antioxidant. (R represents an alkylpolyphenolic group)
+                                                                                                          COOCH3
+                                                                                            O
+                                                                                  R
+                                                                                      O
+                                                                                                               O
+
+                                                                                                        O
+
+                                                                                                      O
+                                                                                                                      OH
+                                                                                            HO
+
+                                                                                                               OH                      A
+                                                                                                       OH
+1. The acid-catalyzed hydrolysis of oleuropein gives apart from glucose, two other
+compounds, one alkylpolyphenolic (A1) and one monoterpenoid (A2).
+Indicate with an arrow in the formula of oleuropein:
+    (a) The oxygen atom that will be protonated in the acid hydrolysis leading to
+        polyphenolic compound A1.
+    (b) The most likely carbon-oxygen bond to be cleaved in order to form glucose.
+
+2. In the mass spectrum of A1, the peak corresponding to the molecular ion is situated at 154
+mass units. The 400 MHz 1H-NMR spectrum of compound A1 in DMSO/D2O is shown
+below. The hydroxylic protons are exchangeable and therefore do not appear in the spectrum:
+
+
+
+                                                                                                            b                                                                            a
+                                       e d                      c
+       Integral
+
+
+
+
+                                                                                                            2.0000
+
+
+
+
+                                                                                                                                                                                        2.0554
+                                       0.6791
+
+                                                 0.6281
+
+
+
+                                                            0.7535
+
+
+
+
+                   7.30         7.20            7.10        7.00           6.90        6.80           4.1            4.0   3.9   3.8       3.7   3.6     3.5   3.4   3.3   3.2   3.1    3.0
+                                                 (ppm)                                                                                                 (ppm)
+
+
+                                                                                                                                                        b                                a
+
+                   edc
+
+
+
+
+     7.4          7.2     7.0    6.8   6.6            6.4   6.2      6.0     5.8      5.6       5.4   5.2   5.0            4.8   4.6       4.4   4.2     4.0   3.8   3.6   3.4    3.2      3.0   2.8
+                                                                                                       (ppm)
+
+
+
+
+                                                                                                        23

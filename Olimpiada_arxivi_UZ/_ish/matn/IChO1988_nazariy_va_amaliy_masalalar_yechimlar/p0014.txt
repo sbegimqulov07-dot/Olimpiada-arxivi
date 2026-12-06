@@ -1,0 +1,53 @@
+                         THE TWENTIETH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Espoo 1988, Finland
+
+
+
+
+PROBLEM 4
+     Chloride ions are analytically determined by precipitating them with silver nitrate. The
+precipitate is undergoing decomposition in presence of light and forms elemental silver
+and chlorine. In aqueous solution the latter disproportionates to chlorate(V) and chloride.
+With excess of silver ions, the chloride ions formed are precipitated whereas chlorate(V)
+ions are not.
+
+
+a) Write the balanced equations of the reactions mentioned above.
+b) The gravimetric determination yielded a precipitate of which 12 % by mass was
+    decomposed by light. Determine the size and direction of the error caused by this
+    decomposition.
+c) Consider a solution containing two weak acids HA and HL, 0.020 molar and 0.010
+    molar solutions, respectively. The acid constants are 1 × 10 for HA and 1 × 10 for
+                                                                        -4              -7
+
+
+    HL. Calculate the pH of the solution.
+d) M forms a complex ML with the acid H2L with the formation constant K1. The solution
+    contains another metal ion N that forms a complex NHL with the acid H2L. Determine
+                                                                                   +
+    the conditional equilibrium constant, K'1 for the complex ML in terms of [H ] and K
+    values.
+              [ML]
+    K1 =
+             [M][L]
+              [ML]
+    K 1′ =
+             [M′][L′]
+[M'] = total concentration of M not bound in ML
+[L'] = the sum of the concentrations of all species containing L except ML
+
+
+In addition to K1, the acid constants Ka1 and Ka2 of H2L as well as the formation constant
+    KNHL of NHL are known.
+            [NHL]
+K NHL =
+          [N] [L] [H+]
+                                                            +
+You may assume that the equilibrium concentration [H ] and [N] are known, too.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              395
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,32 @@
+                    The fraction of bound haemoglobin HbO2 (with respect
+                    to the initial amount of Hb) as function of time.
+                    Crosses denote the end of reaction
+      (Figure 2a from the original Hill’s paper: R. Hill. Oxygen produced by
+      isolated chloroplasts. – Proc. R. Soc. B, 1939, v. 127, pp. 192-210)
+
+ 3.   a. From the figure, estimate the Fe / O2 mole ratio at the end of reaction. Do not take
+      into account the iron from Hb.
+      b. Write the equation of Hill reaction assuming that it proceeds with a high yield.
+      c. Using the table of standard electrode potentials, determine the Gibbs energy of
+ the Hill reaction at T = 298 K, oxygen pressure 1 mm Hg, pH = 8 and standard
+ concentrations of other species. Is this reaction spontaneous at such conditions?
+
+                                  Half-reaction                   E, V
+                        O2 + 4H+ + 4e  2H2O                     +1.23
+                        CO2 + 4H+ + 8e  {CH2O} + H2O             –0.01
+                        Fe3+ + e  Fe2+                          +0.77
+                        Fe3+ + 3e  Fe0                           –0.04
+                        [Fe(C2O4)3]3– + e  [Fe(C2O4)3]4–        +0.05
+                        [Fe(C2O4)3]4– + 2e  Fe + 3C2O42–         –0.59
+
+a. Calculations
+
+The upper curve in the saturation limit gives ~ 75% of HbO2
+
+n(Fe) / n(O2) = c(Fe) / c(HbO2) = 2.010–4 / (0.750.610–4) = 4.4 : 1                  2p
+
+b. Ratio ~ 4:1 shows that Fe(III) is reduced to Fe(II), which in the presence of
+excess oxalate exists as a complex:
+
+       2H2O + 4[Fe(C2O4)3]3–  O2 + 4[Fe(C2O4)3]4– + 4H+.                               2p
+                                               8

@@ -1,0 +1,43 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+      ∆H°f(Li(g)) = 159.4 kJ mol-1
+      IE(Li(g)) = 5.392 eV [1 eV = 96.486 kJ mol-1]
+      D0(Li2+(g)) = 129.8 kJ mol-1 [D0(Li2+(g)) is the bond strength of Li2+(g)]
+      IE(Li2(g)) = 5.113 eV
+      Using these values, determine ∆H°f(Li2(g)) and D0(Li2(g)).
+
+b).   The chief warp plasma chemist on the Enterprise is testing the performance of the
+      warp nacelles. He transports 122.045 g of pure lithium into the evacuated
+      reaction chamber within the port warp nacelle. The reaction chamber has a
+      volume of 5.9474 × 105 m3, and is maintained at an operating temperature of
+      610.25 K. A highly sensitive pressure monitor indicates that the pressure within
+      the reaction chamber stabilizes at 9.462 × 10-4 Torr (1 Torr = 0.133322 kPa); a
+      spectrophotojargonometric analysis of the inner surface of the reaction chamber
+      shows that all of the lithium has vaporized. (The reaction chamber, of course, is
+      made from a duranium alloy which has zero vapour pressure at 610.25 K.) What
+      are the concentrations of gaseous lithium and dilithium in the reaction chamber?
+      What is the equilibrium constant, Kc, for reaction (1) at this temperature?
+            [R = 8.31441 J K-1 mol-1; Mr(Li) = 6.9410 g mol-1]
+
+c).   Next, 265.384 g of lithium is transported into an identical, evacuated reaction
+      chamber (also at 610.25 K) within the starboard warp nacelle. The pressure gauge
+      on this chamber stabilizes at 1.0455 × 10-3 Torr. What is the vapour pressure of
+      dilithium at 610.25 K?
+d).   Assuming that the reaction 2Li(g) → Li2(g) is the sole source of propulsive energy
+      for the starship Enterprise, calculate the minimum mass of lithium which must be
+      carried as fuel if the Enterprise is to accelerate from rest to a velocity of half
+      lightspeed. The total mass of the Enterprise, which is a large spaceship with a
+      complement of several hundred crew members, is 3.586 × 106 kg (excluding fuel).
+      To simplify your calculation, you can assume the following:
+      •     relativistic effects can be ignored
+      •     the reaction chambers can be maintained indefinitely at 610.25 K without
+            any energy cost
+      •     solid lithium, transported into the reaction chamber, can be vaporized to
+            lithium atoms without any energy cost (conversely, the reverse process does
+            not release any energy)
+      •     the Li-Li bond enthalpy can be converted with 100% efficiency into the
+            starship's kinetic energy
+
+
+
+10                                                        Melbourne, Australia, July 1998

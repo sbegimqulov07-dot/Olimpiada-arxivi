@@ -1,0 +1,45 @@
+53rd International Mendeleev Olympiad, 2019                                                              Saint Petersburg
+2nd theoretical tour                                                                                            Solutions
+8.    According to the difference of the data obtained by methods 2 and 1 (question 3), it is
+possible to calculate the content of ammonia in the form of neutral molecules in the salt Р
+(0.75 points):
+              n(NH3) = n(NH3)total − n(NH4+) = 8.478·10–4 − 2.825·10 4 = 5.653·10–4 mol
+Note that the amount of water is obtained for the sample of 1.000 g, and the rest of the data is
+obtained based on a 0.1000 g sample. Therefore, to derive the formula, we have to use the following
+number of moles: n(H2O) = 2.825·10–4 mol (0.75 points).
+      Then we can find the ratio:
+      n(NH4+) : n(NH3) : n(SCN−) : n(H2O) = 2.825·10–4 : 5.653·10–4: 1.13·10–3 : 2.825·10–4, or
+      n(NH4+) : n(NH3) : n(SCN−) : n(H2O) = 1 : 2 : 4 : 1 (0.75 points).
+If the salt contains one Cr3+ ion, the resulting ratio agrees well with the total charges of the cation
+and complex anion:
+      NH4+[Cr(NH3)2(SCN)4]‒ ∙ H2O, МР = 354 g/mol;
+If the salt contained two Cr3+ ions, the molar mass would exceed 600 g/mol (0.75 points).
+9.    The reaction of the salt decomposition with alkali in the ionic form (reaction 4) (1 point):
+                 NH4[Cr(NH3)2(SCN)4] + 4ОН− = Cr(OH)3↓ + 4SCN− + 3NH3↑ + H2O;
+10.   The reaction equation of salt Р synthesis (reaction 5а) in the melt in ionic form:
+       4Cr2O72– + 3SCN– + 26Н+ = 8Cr3+ + 3SO42– + 3OCN– + 13Н2О (reaction 5а) (2 points)
+The total equation for the synthesis of salt P in the melt in molecular form (reaction 5б) (2.5 points):
+4(NH4)2Cr2O7 + 35NH4SCN = 8NH4[Cr(NH3)2(SCN)4] + 3(NH4)2SO4 + 3NH4OCN + 10NH3 + 13H2O
+Problem 2 (author Shved A.M.)
+1.    Ferulic acid (trans-4-hydroxy-3-methoxycinnamic acid):
+
+
+
+
+      Formate buffer is composed of formic acid and its salt, so the buffer region is about pKa±1,
+i.e. from 2.75 to 4.75 in our case. In that region the acidity is too high for deprotonation of phenol
+group (pKa is about 9–10), while carboxylic acids dissociate much easier at this value of pH (pKa is
+about 4–5) (1 point for a structural formula, 0.5 point for encircled carboxylic group, total 1.5
+points).
+2.    The expression for k (total 1.5 points):
+                                                                                              Ka
+                                                                   −
+                                                                               k HA + k A− ⋅
+                                                   [ HA]k HA + [ A ]k A−                   aH + γ A−
+                     k = χ HA k HA + χ A− k A− =                           =                         .
+                                                      [ HA] + [ A− ]               1+
+                                                                                        Ka
+                                                                                      aH + γ A−
+3.    The filled table is as follows:
+
+                                                          - 27 -

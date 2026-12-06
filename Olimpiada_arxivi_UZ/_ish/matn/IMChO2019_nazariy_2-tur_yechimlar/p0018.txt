@@ -1,0 +1,43 @@
+53rd International Mendeleev Olympiad, 2019                                               Saint Petersburg
+2nd theoretical tour                                                                             Solutions
+
+
+                       SECTION IV. ORGANIC CHEMISTRY
+Problem 1 (author Volochnyuk D.M.)
+1.      A. Obviously, only light elements can be present in interstellar space and m/z = 3 can only
+give С4+ or Н3+. It is clear that it is impossible to apply the concept of aromaticity to a single atom
+or its ion, therefore, Particle A is the cation Н3+. The catione structure is a regular triangle with a
+bond length of 0.90 Å, which is formed by a delocalized three-center 2-electron bond with an
+energy of about 104 kcal/mol.1
+        В. Based on the molecular weight of the ion, it can be calculated that it contains one Na atom
+and four Al atoms. Based on the symmetry of the particle, it can be assumed that it contains a cycle
+of 4 aluminum atoms with a charge of –2, if the sodium is positively charged. The number of
+electrons in the Al42- cluster are 3 ∙ 4 + 2 = 14, which satisfies the Hückel’s rule. The structure of
+the anion NaAl4– is shown in table 1.2
+        С. Based on the material balance, it is easy to calculate that particle C is a Si56+ cation. The
+number of electrons involved in the formation of particles is 5 ∙ 4 – 6 = 14, therefore, it is aromatic.3
+        D. Similarly, in the case of the Na3Hg2 amalgam, the number of electrons for Hg46– is
+2 ∙ 4 + 6 = 14, which means that it is isoelectronic with Al42–.4
+        E. It is difficult to determine the composition of the ion without special modeling due to the
+presence a lot of isotopic peaks in the mass-spectrum.However, it can be accurately determined that
+it contains only one Zn atom and one Pt atom with composition ZnPtHn–, where n = 3-5. From the
+symmetry of the particle (5th order axis), it is unambiguously concluded that n = 5 and the structure
+that satisfies the condition is given in Table 1.5. The number of electrons in the σ-aromatic anion
+Н5– is 6, which also satisfies the Hückel’s rule (0.5 points for each structure and 0.5 points for the
+correct number of electrons, 5 points in total).
+                                  Table 1. The answer to the question №1.
+     Particle             A                   B                 C             D                 E
+                              +                    -
+                                            Na
+     Structure           H
+                                          Al Al
+                        H H
+                                          Al Al
+Number of е-              2                   14                14            14                6
+2.      The solution of the second question of the problem can be started with decoding the
+compounds F and G. First, we need to define the element X. Considering that this section of the
+problem deals with the synthesis and properties of compounds that are both π-and σ-aromatic, it is
+easy to assume that X is carbon. Moreover, π-aromatic cycles are most characteristic of carbon. In
+addition, the scale of chemical shifts from question 4 are also typical for carbon. From the binary
+compounds СхYy, which most likely already possesses π-aromaticity, with x = 6 and y = 6 we find
+                                                       - 18 -

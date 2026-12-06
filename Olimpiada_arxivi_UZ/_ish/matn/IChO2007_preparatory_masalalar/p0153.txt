@@ -1,0 +1,44 @@
+     Z – Ang (2-10), since is being formed by cutting off N-terminal amino acid.
+     2 - Amino peptidase;
+     1 and 3 - Carboxypeptidase.
+
+
+4. Gross amino acid content of Ang I can be determined from its molecular mass using the
+following calculations:
+M(Ang I) – sum of molecular masses of amino acids formed as a result of hydrolysis +
+9M(H2O) = molecular mass of the repeating amino acid (this is correct only if Ang I does
+not contain Asn).
+
+
+If Ang I contains Asn, the calculated above value of molecular mass will be different from
+the molecular mass of the repeating amino acid by 1 g/mol (in case 1 residue of Asn pre-
+sent) or 2 g/mol (in case 2 residues of Asn present). This deviation is due to the difference
+of the molecular masses of Asn and Asp (132 and 133 g/mol, respectively).
+
+
+Calculations:
+M (repeating-amino acid) = 1295 – (155 + 2×131 + 133 + 174 + 117 + 181 + 115 + 165 –
+18×9) = 155.
+
+
+The value corresponds to histidine as the repeating amino acid and Asp. Thus, the gross
+amino acid content of Ang I is: 2His : 1Asp : 1Arg : 1Ile : 1Leu : 1Phe : 1Pro : 1Tyr.
+
+
+5. Z1 is formed in two ways: from Ang I in the trypsin catalyzed reaction and from
+nonapeptide Z (Ang (2-10)) in the AM-N (N-peptidase) catalyzed reaction. Thus, Z1 is Ang
+(3-10), whereas Arg is the 2nd amino acid residue in Ang I.
+
+
+Studying the transformation of Ang II to Ang IV, we come to the conclusion that Ang III is a
+heptapeptide (pay attention to the reactions catalyzed by enzymes 7, 8, 10). Since Ang IV
+is formed from heptapeptide Ang III and further hydrolyzed to pentapeptide Y3, it is a
+hexapeptide. Taking into account that Ang IV is formed from both Ang (3-10) and Ang (1-
+8), we finally attribute Ang IV to Ang (3-8). Thus, on the way from Ang II to Ang IV the 1st
+and 2nd amino acids residues are consecutively cut off. The 2nd residue was earlier found
+to be Arg. The first residue can be easily determined from the difference of molecular
+masses of Ang II and Ang IV: 1045 – 774 – 174 + 2×18 = 133, which corresponds to Asp.
+
+
+
+                                             153

@@ -1,0 +1,68 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY                                Preparatory problems: THEORETICAL
+
+
+The equation can be expressed as
+
+𝑙𝑛 𝑘 = −𝐸𝑎 /𝑅𝑇 + 𝑙𝑛 𝐴
+
+A plot of ln k versus 1/T is a straight line whose slope and intercept are equal to –Ea/R, and ln
+A, respectively.
+             -1,5
+                3,0E-03       3,1E-03         3,2E-03       3,3E-03         3,4E-03        3,5E-03
+               -2
+                                                                      y = -4.4E3x + 10.9
+             -2,5                                                            R² = 1
+   ln k
+
+
+
+
+              -3
+
+             -3,5
+
+              -4
+
+             -4,5
+                                                    1/T (K-1)
+
+
+
+𝑆𝑙𝑜𝑝𝑒 = −𝐸𝑎 /𝑅 => 𝐸𝑎 = − (− 4400 × 8.3145 𝐽 𝐾 −1 𝑚𝑜𝑙 −1 ) = 36.6 𝑘𝐽 𝑚𝑜𝑙 −1
+
+25.5. The equation can be rearranged in such a way that
+
+    𝑘      H ‡ 1       𝑘𝐵   S ‡
+ln ( ) = −        + ln ( ) +
+    𝑇       𝑅 𝑇         ℎ     𝑅
+
+The plot of ln(k/T) versus 1/T produces a straight line whose slope and intercept are equal to –
+H‡/R and ln(kB/h) + S‡/R, respectively.
+               -8
+                3,0E-03   3,0E-03   3,1E-03   3,1E-03   3,2E-03   3,2E-03    3,3E-03    3,3E-03   3,4E-03   3,4E-03
+             -8,2
+                                                                         y = -4.08E3x + 4.1
+             -8,4
+                                                                                R² = 1
+             -8,6
+
+             -8,8
+   ln(k/T)
+
+
+
+
+              -9
+
+             -9,2
+
+             -9,4
+
+             -9,6
+
+             -9,8
+                                                            1/T (K-1)
+
+
+
+                                                                                                                      163

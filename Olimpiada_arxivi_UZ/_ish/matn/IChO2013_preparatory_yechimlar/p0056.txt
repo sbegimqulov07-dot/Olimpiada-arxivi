@@ -1,0 +1,73 @@
+                                                                                                  56
+As seen, the titration curves are strongly non-linear, which makes their analysis complicated.
+
+             [𝐀𝐛∗𝐀𝐠]      [𝐀𝐛∗𝐀𝐠]
+3.     K 𝑏 = 𝐀𝐛 ∙[𝐀𝐠] ⇒     [𝐀𝐠]
+                                  = K 𝑏 (C𝐀𝐛 − [𝐀𝐛 ∗ 𝐀𝐠])
+
+
+Thus, a plot in such coordinates (referred to as the Scatchard ones) should be a straight line with
+the slope of –Kb and the intercept of CAbKb (CAb is the total Ab concentration).
+
+This is proved by plotting Set A data, point #6 is seemingly an outlier:
+
+                                               1.5
+                             [Ab*Ag]/[Ag]
+
+
+
+
+                                               1.0
+
+
+
+
+                                               0.5
+
+
+
+
+                                               0.0
+                                                     0       20         40          60      80
+
+                                                                  [Ab*Ag], mol/L
+
+
+From the experimental data, Kb = 2·104 L/mol.
+According to the above equation, with a 10 times higher Kb, values for both the intercept (1.64
+from the original data) and the slope should be 10 times higher:
+
+                                               20
+
+
+
+
+                                               15
+                                [Ab*Ag]/[Ag]
+
+
+
+
+                                               10
+
+
+
+
+                                                5
+
+
+
+
+                                                0
+                                                     0       20         40          60      80
+
+                                                                  [Ab*Ag], mol/L
+
+
+4.     If all the binding sites are independent, and Kb does not depend on the fraction of
+occupied binding sites, mathematically there is no difference between x molecules of antibody
+with valence N and N·x molecules of antibody with valence 1. Thus, the above mentioned
+Scatchard equation is only slightly modified to account for several binding sites per antibody:
+                                                     [𝐀𝐛∗𝐀𝐠]
+                                                       [𝐀𝐠]
+                                                             = K 𝑏 (N · C𝐀𝐛 − [𝐀𝐛 ∗ 𝐀𝐠]).

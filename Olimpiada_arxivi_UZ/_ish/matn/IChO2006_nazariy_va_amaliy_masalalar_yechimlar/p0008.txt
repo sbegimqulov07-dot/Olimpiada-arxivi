@@ -1,0 +1,39 @@
+3. Interstellar Chemistry                                                  (5 pts)
+
+
+Early interstellar chemistry is thought to have been a prelude to life on Earth.
+Molecules can be formed in space via heterogeneous reactions at the surface
+of dust particles, often called the interstellar ice grains (IIGs). Imagine the
+reaction between H and C atoms on the IIG surface that forms CH. The CH
+product can either desorb from the surface or further react, through surface
+migration, with adsorbed H atoms to form CH2, CH3, etc.
+
+    Depending on how energetically a molecule “jumps” from its anchored site,
+it either leaves the surface permanently (desorption) or returns to a new position
+at the surface (migration). The rates of desorption and migratory jump follow the
+Arrhenius formula, k = A exp(-E/RT), where k is the rate constant for desorption
+or migratory jump, A the jumping frequency, and E the activation energy for the
+respective event.
+
+   3-1. Desorption of CH from the IIG surface follows first-order kinetics.
+      Calculate the average residence time of CH on the surface at 20 K.
+      Assume that A = 1 x 1012 s-1 and Edes = 12 kJ mol-1.
+
+   3-2. Consider the shortest time it would take for one CH unit to move from its
+      initial position to the opposite side of an IIG by successive migratory
+      jumps. Assume that the activation energy for migration (Emig) is 6 kJ mol-1,
+      and the IIG is a sphere with a 0.1 μm radius. Each migratory jump
+      laterally advances the molecule by 0.3 nm. Show work and choose your
+      answer from (a)-(e) below.
+
+        (a) t ≤ 1 day          (b) 10 day ≤ t ≤ 102 yr   (c) 103 yr ≤ t ≤ 106 yr
+
+        (d) 107 yr ≤ t ≤ 1010 yr     (e) t ≥ 1011 yr
+
+   3-3. Consider the reaction of CO with H2 to form H2CO. The activation
+      energy on a metal catalyst is 20 kJ mol-1, which produces formaldehyde
+
+
+
+
+                                                                                     4

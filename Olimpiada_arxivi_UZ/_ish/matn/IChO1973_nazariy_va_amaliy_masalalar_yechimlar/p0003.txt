@@ -1,0 +1,42 @@
+                           THE FIFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Sofia 1973, Bulgaria
+
+
+               m              96500 C
+      E =           = 0.458 ×         = 12.7
+             3480 C            3480 C
+               F
+     In relation to (1): Mr (compound) = 76.2 × z                             (2)
+
+
+               y × Mr (O) × 100
+c)    %O =
+               Mr (compound)
+              y × 16 × 100
+      49 =
+             Mr (compound)
+     Mr(compound) = 32.7 y
+
+
+d)   Mr(compound) = 6 Mr (C) + x Mr (H) + y Mr (O) + z Mr (N)
+     Mr (compound) = 6 × 12 + x + 16 y + 14 z
+     Taking into consideration the general formula of the unknown hydroxy derivative of
+     benzene:
+     x = 6 – (y – 2 z) – z + y – 2 z
+     x = 6–z                                                                  (4)
+     Then: Mr(compound) = 72 + 6 – z + 16 y + 14 z
+      Mr(compound) = 78 + 16 y + 13 z                                         (5)
+     By solving equations (2), (3), (4), and (5) we obtain:
+     Mr(compound) = 229
+     x=3
+     y=7
+     z=3
+     The molecular formula of the compound is: C6H3O7N3 or C6H2(OH)(NO2)3.
+     The compound is 2, 4, 6-trinitrophenol
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         50
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

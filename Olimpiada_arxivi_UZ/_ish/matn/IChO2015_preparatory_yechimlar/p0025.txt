@@ -1,0 +1,43 @@
+IChO-2015                                               Solutions to Preparatory Problems
+
+b) The practical titre is (use the density of methanol (0.7918) as the density of mixture):
+       m(H2O) = (5 / 0.7918)  0.01 / 19 = 3.3 mg / mL.
+
+
+c) The results obtained differ because of the presence of water in the reactants, but also because of
+water vapor in the air.
+
+
+d) The amount of iodine that reacted with mercaptans:
+       (I2) = 0.01 / 32 / 2 mol.
+Multiplying this value by the molar mass of water, the value of overstatement can be calculated (in
+milligrams):
+       m(H2O) = (I2)M(H2O) = 2.8 mg.
+The total mass of determined water is therefore:
+       m(H2O) = 7.53.3 = 24.8 mg.
+The mass of water in the sample is:
+       m(H2O) = 24.8 – 2.8 = 22.0 mg.
+Water content (mass %) in the sample is:
+       (H2O) = 22.0 mg / 1.00 g  100% = 2.20%.
+
+
+3.2. a) In oxidation of iodine two electrons are involved. Then, using the Faraday equation water
+content (mass %) is calculated:
+       m(H2O) = MQ / (nF) = 18375.3 / (296500) = 0.0035 g.
+       (H2O) = 0.035 / 10  100% = 0.35%.
+
+
+b) The charge passed during the titration of the sugar sample is:
+       Q = 567.2 – 31.1 = 536.1 C.
+Then, water mass is 0.050 g (from Faraday law), and the content (mass %) is 5.0%. The mole
+fraction of water is (sucrose – С12Н22О11):
+                      0.05
+        (H 2O) =      18      100% = 50%.
+                  0.05 0.95
+                        
+                   18     342
+
+
+
+
+                                                   25

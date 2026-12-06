@@ -1,0 +1,48 @@
+52nd International Mendeleev Olympiad, 2018                                                          Minsk
+1st theoretical tour                                                                              Solutions
+      As an illustration, A(t) calculated with parameters of this problem is plotted below (pay
+attention: the time scale is logarithmic).
+
+
+
+                  2A0
+
+
+
+
+                    A0
+
+
+
+
+                      -1                    0           1                 2               3
+                                                       lg(t)
+
+
+
+
+Problem 8 (author Shved E.N.)
+1.    Taking into account the properties of Н2С=О, dithiane I and reagent’s role the structures of A,
+B, C, D, F, G, II depicted below (each structure 0.5 points, 3.5 points in total):
+                                CH3OH A
+                                                                     SH            n-C4H9Li
+                                    NaBH4
+            HO      OH / H      +                                                 THF/-200C
+        O                                                            SH       S               S
+                                         2A/ H+
+                                H2C O               CH2(OCH3)2                                     Li
+        O                                               G                     S               S
+            B      EtCHO                1. n-C3H7MgBr                     I                       II
+                   NaOH                     2. H3O+        DMSO,
+                                                           (COCl)2
+            HO             O                                                          F
+                            C                   D    OH                           O
+2.    According to 1H NMR spectra and the reagent’s role, compounds J, L and C bearing an
+aldehyde function. Doublet in 1H NMR of L and C indicate one α-proton towards aldehyde group
+moreover triplet in 1H NMR of J showed two ones. The structures of compounds H, X, J, K, L
+depicted below (each structure 0.5 points, 2.5 points in total):
+
+
+
+
+                                                     - 12 -

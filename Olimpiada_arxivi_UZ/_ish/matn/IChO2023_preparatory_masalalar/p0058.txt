@@ -1,0 +1,51 @@
+                                                                         Q14-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                         English (Official)
+
+Enzymes that have Everything "in Order"
+Switzerland is a world-famous producer of chocolate and cheese. What is common in their processing
+from a chemical point of view? Fermentation is the answer! It is a process of changing the chemical
+composition by enzymatic reactions.
+The Michaelis–Menten model is mainly used to describe the enzyme kinetics. It was originally derived
+for single-substrate reactions. However, approximately 60% of the known enzymatic reactions are in fact
+bimolecular. Here is one of the possible mechanisms for an ordered sequential reaction of substrates A
+and B, giving the products PA and PB under the catalysis of enzyme E:
+
+
+
+
+    14.1    a) Assuming rapid equilibrium for the formation of complex EA and the steady state ap-
+            proximation for complex EAB, derive the expressions for [𝐸] and [𝐸𝐴] via the concentra-
+            tions of EAB, A, and B. Use the dissociation constant:
+
+
+                                                       𝑘−1   [𝐸] ⋅ [𝐴]
+                                                𝐾1 =       =
+                                                        𝑘1    [𝐸𝐴]
+            b) Using a mass balance for the total concentration of enzyme [𝐸]0 , express the mole
+            fraction of EAB (𝛼𝐸𝐴𝐵 ).
+            c) Derive an expression for the initial rate of formation of PA and PB .
+
+When the concentration of either substrate A or B is kept constant, the expression for the initial reaction
+rate takes a Michaelis–Menten form.
+
+    14.2    Fill in the gaps in the following statements:
+            a) If the concentration of A is kept constant (𝑐𝐴,0 ), the initial rate                 (in-
+            creases/decreases) with increasing [𝐵] and has a minimum value 𝑣min =
+            and a maximum value (𝑣max ), which                        (depends/doesn’t depend) on 𝑐𝐴,0 .
+            b) If the concentration of B is kept constant (𝑐𝐵,0 ), the initial rate                 (in-
+            creases/decreases) with increasing [𝐴] and has a minimum value 𝑣min =
+            and a maximum value (𝑣max ), which                        (depends/doesn’t depend) on 𝑐𝐵,0 .
+
+
+    14.3    Derive expressions for 𝑣max under conditions mentioned in both tasks 2a) and 2b) to
+            confirm your statements.
+
+
+    14.4    Express Michaelis constants 𝐾𝑀 of the classical Michaelis–Menten equation for both
+            cases from tasks 2a) and 2b).
+
+In some cases, when an enzymatic reaction doesn’t follow Michaelis–Menten kinetics, a more compli-

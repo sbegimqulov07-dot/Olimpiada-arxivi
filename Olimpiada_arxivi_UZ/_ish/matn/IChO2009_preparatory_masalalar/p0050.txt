@@ -1,0 +1,54 @@
+                                                                     Preparatory Problems
+
+b)   i)         Δ vapG° = Δ vap H ° − T Δ vap S ° = +8.50 kJ mol−1
+
+     ii)        liquid ( Δ vapG° > 0 )
+
+                        Δ vap H °
+     iii)       TB =                = 384 K
+                        Δ vap S °
+
+c)   Δ bond H °(Bz − Bz) = 2Δ f H °(Bz, g) − Δ f H °(Bz − Bz, g) = 277.3 kJ mol–1.
+
+
+
+Problem 7               Interstellar chemistry
+a)   We can apply the SSA to NH+, NH2+, NH3+ and NH4+.
+
+     d[ NH + ]
+               = 0 = k1[ N + ][H 2 ] − k 2 [ NH + ][H 2 ]
+        dt
+
+            + k1[ N + ]
+     [ NH ] =
+                k2
+                    +
+     d[ NH 2 ]                                    +
+               = 0 = k 2 [ NH + ][H 2 ] − k3 [NH 2 ][H 2 ]
+         dt
+
+                k 2 [ NH + ] k 2 k1 +
+                +                          k
+     [ NH 2 ] =             =        [N ] = 1 [N+ ]
+                      k3      k3 k 2       k3
+                    +
+     d[ NH 3 ]                +                    +
+               = 0 = k3 [ NH 2 ][H 2 ] − k 4 [ NH 3 ][H 2 ]
+         dt
+                                    +
+            +  k [ NH 2 ] k1 +
+     [ NH 3 ] = 3        = [N ]
+                   k4     k4
+                    +
+     d[ NH 4 ]                 +                     +                    +
+               = 0 = k 4 [ NH 3 ][ H 2 ] − k 5 [ NH 4 ][e − ] − k 6 [ NH 4 ][e − ]
+         dt
+                                    +
+                k 4 [ NH 3 ][H 2 ] k1[ N + ][H 2 ]
+                +
+     [ NH 4 ] =                   =
+                 (k5 + k 6 )[e − ] (k5 + k 6 )[e − ]
+
+
+
+                                                    5

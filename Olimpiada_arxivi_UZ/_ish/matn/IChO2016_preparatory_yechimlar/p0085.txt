@@ -1,0 +1,53 @@
+40th International Chemistry Olympiad                              Preparatory Problems
+
+
+c)   For the first cell:
+     Anode: H2 = 2 H+ + 2 e-
+     Cathode: Cl2 +2 e– = 2 Cl–
+     For the second cell:
+     Anode: Pb + 2 Cl– = PbCl2 + 2 e-
+     Cathode: 2 H++2 e– = H2
+     For the third cell:
+     Anode: Pb + SO42– = PbSO4 + 2 e–
+     Cathode: PbCl2 + 2 e– = Pb + 2 Cl–
+
+             ⎛ ∆ G0 ⎞
+d)   K = exp ⎜ − r ⎟
+             ⎝ RT ⎠
+     For the first cell: K = 1.02·1046
+     For the second cell: K = 1.05·1011
+     For the second cell: K = 952
+
+e)   If we suppose that the thermodynamic data are independent of the temperature in a
+     limited range, then the following expression
+                 ∆r H ∆r S
+     Ecell = −       +     T
+                 nF    nF
+     shows that the temperature dependence of the cell potential is determined by the
+     reaction entropy. For the first cell this is negative, therefore the electromotive force
+     decreases with increasing temperature. For the other two cells the electromotive
+     force increases with increasing temperature.
+
+              ∆ rG
+f)   ηmax =
+              ∆r H
+     For the first cell: ηmax = 78.5 %
+     For the second cell: ηmax = 252 %
+     For the third cell ηmax = –118 %
+     In the first cell, the strongly exothermic reaction proceeds, although there is a
+     significant entropy decrease resulting from the disappearance of gases. This entropy
+     decrease during the reaction necessarily means energy dissipation and efficiency
+     less than 100 %
+     In both the other two cells, there is an entropy increase associated with the reaction
+     (a gas forms or the number of dissolved ions increases). The maximal work is thus
+     larger than the reaction enthalpy. The difference must be taken from the
+     environment, meaning that both cells could extract heat from the environment and
+     convert it into electrical work.
+     In the third cell an endothermic cell reaction is driven by the entropy increase. Energy
+     from the environment for the operation of the galvanic cell dominates over the
+     reaction enthalpy, so the efficiency parameter is ill-defined in this case.
+
+
+
+
+Budapest, Hungary, 12-21 July 2008                                                     85

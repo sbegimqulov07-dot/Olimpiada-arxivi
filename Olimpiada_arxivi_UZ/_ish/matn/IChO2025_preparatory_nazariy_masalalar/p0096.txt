@@ -1,0 +1,58 @@
+                                                     22. Kinetics of oxygen di    usion
+
+
+
+                                "Data and semiconductors fuel the information age" - Jim Gray
+
+
+
+            Semiconductor          transistors       are   essential    in   modern    electronics   for   switching     and
+
+            amplifying signals. The formation of silicon dioxide (SiO             2) at the interface between silicon
+            (Si)   and    oxygen    (O   2) is   a   key   step   in   semiconductor    manufacturing      to   create   the
+
+
+            semiconductor-insulator interface.
+
+
+
+            Both SiO     2 and Si have cubic unit cells, as shown below.
+
+
+
+
+            The Si unit cell parameter is 5.43 Å and the Si-O bond length is 1.54 Å. Assume that Si-O-Si
+
+            bond angle is     180o.
+            (a) How many SiO        2 units are located in a SiO 2 unit cell?
+
+            (b) The volume of material increases upon oxidation. Calculate the ratio of the volume of
+
+            SiO    2 to Si containing the same number of silicon atoms.
+
+
+
+
+                           3 chamber with initial pressure of O                o
+            In a 0.5 dm                                     2 of 1.5 bar at 923 C, an oxide layer was
+                                                                2
+            obtained on a 0.466 g Si wafer with surface 200 mm under equilibrium conditions (silicon
+
+                                      3
+            density is 2.33 g/cm ). The Henry 's law constant, K = 2.35 M/bar.       Assume that the surface
+            area of the wafer remains constant, only its thickness is changing as it oxidises and the density
+            of the SiO    2 layer formed is the same as for bulk SiO 2. The Henry 's law constant shows the
+            partition of O    2 molecules between the gas phase and the solid phase at equilibrium. The
+            only di      erence between a solid and a liquid is that in the solid, oxygen atoms are not
+
+            homogeneously distributed. We will still express the quantity of oxygen in the solid as a
+
+            molarity, as we generally do in liquid solutions.
+
+
+
+            (c) Calculate the thickness of the wafer after equilibrium is reached.
+     ff
+          57th IChO 2025, UAE                                                                                   Page 96 of 119
+          Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+ff

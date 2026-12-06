@@ -1,0 +1,53 @@
+                                                                                 Preparatory Problems
+
+c)          For ideal gases, vol % is the same as the mole fraction
+
+            If 0.2 vol % CH4 remains then there must be 0.2 vol % H2O as well.
+            Remaining 99.6% correspondes to the products H2 and CO in ratio 3 : 1.
+            Therefore there is 24.9% CO and 74.7% H2.
+
+                              p ( H 2 ) 3 p (CO )                p                p
+                                      () (        )    ( x( H 2 ) tot ) 3 ( x(CO ) tot )
+                    3
+      a ( H 2 ) a (CO )          p°          p°                   p°               p°
+Kp =                     =                           =
+     a ( H 2O) a (CH 4 )     p ( H 2 O) p (CH 4 )                 p                p
+                           (            )(          ) ( x( H 2 O) tot ) ( x(CH 4 ) tot )
+                                 p°          p°                    p°               p°
+       x( H 2 ) 3 x(CO )    p
+=                        × ( tot ) 2
+      x( H 2 O) x(CH 4 )     p°
+
+                                      0.747 3 × 0.249 1013252
+                              Kp =                   ×        = 26640
+                                      0.002 × 0.002 1000002
+
+d)        Van’t Hoff isochore :
+
+                                     K2   Δ H° 1 1
+                                ln      =− r  ( − )
+                                     K1     R T2 T1
+                                              R     K   1
+                                T2 = (−           ln 2 + ) −1 = 1580 K
+                                           Δ r H ° K1 T1
+
+
+Problem 6                 The bonds in dibenzyl
+
+
+
+a)        C7H8 + 9O2 → 7CO2 + 4H2O.
+
+b)        (all at 298 K)
+
+          i) Δ c H °(C7 H8 , l) = 7 Δ c H °(CO 2 , g) + 4Δ f H °(H 2 O, l) − Δ f H °(C7 H 8 , l)
+
+                            ⇒ Δ f H °(C7 H8 , l) = +12.2 kJ mol–1
+
+ii)        Δ f H °(Bz, g) = Δ f H °(C7 H8 ,l) + Δ vap H °(C7 H8 ) + Δ bond H °(Bz − H) − 12 Δ at H °(H 2 , g)
+
+          = 210.6 kJ mol–1.
+
+
+
+                                                         4

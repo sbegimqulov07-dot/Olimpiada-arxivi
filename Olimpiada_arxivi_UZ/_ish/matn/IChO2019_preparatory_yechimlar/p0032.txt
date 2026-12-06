@@ -1,0 +1,37 @@
+   as S(IV) reacts completely and quickly with the intermediate I. Thus, no melanoidin is
+   likely to be formed.
+
+5. Reaction (2) is hindered by the faster reaction (3) between I and S(IV), thus, reaction (1)
+   gives: [I] = [Fru]0 – [Fru].
+   Reaction (3) between I and S(IV) is fast and complete. Knowing what remains of S(IV) in
+   the presence of Ellman’s reagent, the concentration of I at a time t can be deduced:
+   [I] = [S(IV)]0 – [S(IV)].
+   It can thus be shown that: [Fru] = [Fru]0 – [S(IV)]0 + [S(IV)].
+                                d[Fru]
+6. According to question 2:− d𝑡 = 𝑘1 [Fru]𝛼
+   As no M is produced, the reaction can be followed by a kinetic order analysis.
+   Case α = 0: [Fru] = [Fru]0 – k1t
+   Case α = 1: ln[Fru] = ln[Fru]0 – k1t
+                 1       1
+   Case α = 2: [Fru] = [Fru] + 𝑘1 t
+                           0
+    The following plot is a straight line: the assumption α = 0 is the correct one.
+
+7. By graphical calculation of the slope:
+
+
+
+
+    k1 = 7.3·10–5 mol L‒1 h‒1
+
+8. By graphical measurement of the slope:
+
+
+
+
+    d𝐴470⁄                    ‒1
+          d𝑡 |𝑡=80h = 0.019 h
+
+
+
+51st IChO – Preparatory problems – Solutions                                               32

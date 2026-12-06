@@ -1,0 +1,66 @@
+                                        RD
+                             THE 23          INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+PROBLEM 4
+      The energy of stable states of the hydrogen atom is given by: En = –2.18×10 /n [J]
+                                                                                                             -18   2
+
+
+where n denotes the principal quantum number.
+4.1 Calculate the energy differences between n = 2 (first excited state) and n = 1 (ground
+      state) and between n = 7 and n = 1.
+4.2 In what spectral range is the Lyman series lying?
+4.3 Can a single photon, emitted in the first and/or sixth line of the Lyman series, ionize:
+      a)    another hydrogen atom in its ground state?
+      b)    a copper atom in the Cu crystal?
+      The electron work function of Cu is ΦCu = 7.44×10
+                                                                            -19
+                                                                                  J.
+4.4 Calculate the de Broglie wavelength of the electrons emitted from a copper crystal
+      when irradiated by photons from the first line and the sixth line of the Lyman series.
+
+
+h = 6.6256×10                       me = 9.1091×10                         c = 2.99792×10 m s
+                -34                                            -31                              8    -1
+                      J s;                                           kg;
+_______________
+
+
+
+SOLUTION
+4.1 ∆En→1 = En – E1 = 2.18×10
+                                              -18         2
+                                                    (1 - n )
+      ∆E2→1 = 1.635×10
+                              -18
+                                    J
+      ∆E7→1 = 2.135×10
+                              -18
+                                    J
+4.2 The Lyman series is due to ∆En→1 varying from 1.635×10                                   J (n = 1) to 2.135×10
+                                                                                       -18                           -18
+                                                                                                                           J
+      (n → ∞), which corresponds to 121.5 nm and to 93.0 nm, respectively. This is in the
+      UV-region.
+            The ionisation energy is equal to ∆E∞→1 = 2.18×10                                J. Both ∆E2→1 and ∆E7→1
+                                                                                       -18
+4.3 a)
+
+            are smaller than ∆E∞→1 and a single photon emitted from these transitions is
+            not able to ionize a hydrogen atom.
+
+
+      b)    Ionization of copper in a Cu-crystal is related to the photoelectric effect:
+            hν = ΦCu + Ekin = ΦCu + ½ mev
+                                                           2
+
+
+            Because ∆E2→1 > ΦCu and ∆E7→1 > ΦCu both photons are indeed able to ionize
+            a Cu-atom in the crystal.
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                      480
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

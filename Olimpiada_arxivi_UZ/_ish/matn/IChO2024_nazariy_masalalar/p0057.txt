@@ -1,0 +1,71 @@
+                                                                                                                         Q9-3
+Theory
+
+
+
+                                                                                                                          English (Official)
+
+
+    9.5     Indicate: a) the charge “𝘯+” of phosphorus porphyrin complexes; b) the num-                                           2.0 pt
+                                                            n+
+            ber of planes of symmetry 𝘕(𝜎) that complex [Y1] has.
+
+
+
+                                                   n+              n+                n+
+    9.6     Draw the structures of [Y1] , [Y2] , and [Y3] .                                                                       4.0 pt
+
+
+
+
+Part C. Porphyrin sandwiches
+
+Porphyrin sandwich-type complexes form when there are several porphyrin rings aligned relative to each
+other. Examples are Zr(OEP)2 , Eu2 (OEP)3 , Bi2 (OEP)2 Cl2 that have at least 3 planes of symmetry each.
+Note that the hole size in the OEP ligand is ca. 4.0 Å, and the average metal–N distances in these com-
+plexes are 2.4, 2.5, 2.3 Å, respectively.
+
+
+    9.7     Suggest the structures of Zr(OEP)2 , Eu2 (OEP)3 , and Bi2 (OEP)2 Cl2 . You may use                                    3.0 pt
+            a simplified representation of the OEP ligand.
+
+
+
+Another type of porphyrin sandwich-type complex is metal–porphyrin dimers with single or multiple
+metal–metal bonds. For example, [Ru(OEP)]2 has a Ru−Ru double bond (considering only d-electrons).
+Below is the molecular orbital diagram for an eclipsed dimer of the type [M(porphyrin)]2 (interaction
+between d𝘹 𝟤 −𝘺 𝟤 is not considered as these orbitals lie high in energy):
+
+
+
+                             E                 x
+                                                                            s*
+                                          y
+                                                               z
+
+
+
+                                                                            p*
+
+
+
+
+                                                   d 2                                        d 2
+                                                       z                                          z
+                                 d        d                                                            d        d
+                                     xz       yz                                                           xz       yz
+
+
+                                                                            d*
+                                                   d                                          d
+                                                       xy                                         xy
+
+                                                                            d
+
+                                                                            p
+
+
+                                                                            s
+
+
+                                                           M            M        M        M

@@ -1,0 +1,41 @@
+Preparatory Problems (Theory)
+
+
+                                                                    G0-13          English (Official)
+
+
+H304: May be fatal if swallowed and enters airways
+H311: Toxic in contact with skin
+H311+H331: Toxic in contact with skin or if inhaled
+H312: Harmful in contact with skin
+H312+H332: Harmful in contact with skin or if inhaled
+H314: Causes severe skin burns and eye damage
+H315: Causes skin irritation
+H317: May cause an allergic skin reaction
+H318: Causes serious eye damage
+H319: Causes serious eye irritation
+H331: Toxic if inhaled
+H332: Harmful if inhaled
+H335: May cause respiratory irritation
+H336: May cause drowsiness or dizziness
+H351: Suspected of causing cancer
+H361: Suspected of damaging fertility or the unborn child
+H361d: Suspected of damaging the unborn child
+H361f: Suspected of damaging fertility
+H371: May cause damage to organs
+H372: Causes damage to organs through prolonged or repeated exposure
+H373: May cause damage to organs through prolonged or repeated exposure
+H-phrases Environmental Hazards
+H400: Very toxic to aquatic life
+H410: Very toxic to aquatic life with long lasting effects
+H411: Toxic to aquatic life with long lasting effects
+H412: Harmful to aquatic life with long lasting effects
+H441: Very toxic to terrestrial invertebrates
+Prevention precautionary statements
+P202: Do not handle until all safety precautions have been read and understood.
+P210: Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking.
+P220: Keep/Store away from clothing/.../combustible materials.
+P223: Do not allow contact with water.
+P231: Handle and store contents under inert gas/...
+P232: Protect from moisture.
+P233: Keep container tightly closed.

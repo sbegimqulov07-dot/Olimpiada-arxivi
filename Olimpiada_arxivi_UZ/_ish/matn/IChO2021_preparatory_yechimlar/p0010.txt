@@ -1,0 +1,55 @@
+5-2. Because 𝑟G = 𝑟H at equilibrium:
+                                          𝑘G 𝑃𝑆 = 𝑘H 𝑎.
+    Thus:
+                                          𝑎    𝑘G
+                                             =    =𝐾
+                                         𝑃𝑆 𝑘H
+    Dividing each side of the equation by 𝑆! and using 𝑆 = 𝑆! − 𝑎 and 𝜃 = 𝑎/𝑆! , we obtain:
+                                                𝐾𝑃
+                                          𝜃=
+                                              1 + 𝐾𝑃
+
+5-3. Solving the above equation for P, we obtain:
+                                                  I
+                                          𝑃 = J($'I) .
+    In the case of 𝜃 ≪ 1, P can be approximated as:
+    𝑃 = 𝜃/𝐾.
+
+5-4. The total amount 𝑛K of gas molecules introduced into the container is given as:
+                                                L) 1
+                                          𝑛K = 23
+     At equilibrium, the number of molecules in the gas phase (𝑛- ) and the number of molecules
+                                                 L1
+    adsorbed on the metal surface (𝑛G ) are 𝑛- = 23 and 𝑛G = 𝜃𝑆! 𝐴𝑚, respectively.
+    As the total number of molecules is conserved before and after equilibrium:
+                                            𝑛K = 𝑛- + 𝑛G
+    From these equations, we obtain 𝑃 = 58.7 Pa and 𝜃 = 0.998.
+
+6-1. Similarly to Q5, we obtain:
+                                  𝑎     𝑘G:          𝑏   𝑘GE
+                                      = : = 𝐾:          = E = 𝐾E
+                                𝑃: 𝑆 𝑘H             𝑃E 𝑆 𝑘H
+    Using 𝑆 = 𝑆! − 𝑎 − 𝑏, we obtain:
+                                             J L$
+                                     𝜃: = $AJ L$ AJ  L
+                                                         (1)
+                                                $ $      - -
+                                                J L
+                                       𝜃E = $AJ L- AJ
+                                                    -
+                                                      L
+                                                               (2)
+                                                $ $      - -
+
+
+
+6-2. Using expressions (1) and (2), we obtain 𝜃: = 0.538 and 𝜃E = 0.462.
+
+6-3. 𝜃: = 𝐾: 𝑃: , 𝜃E = 𝐾E 𝑃E
+
+6-4. When 𝑃E = 60.0 Pa, 𝜃: = 0.368, thus, it is 68.4% of the coverage 𝜃: at 𝑃E = 30.0 Pa.
+
+
+
+
+                                                 8

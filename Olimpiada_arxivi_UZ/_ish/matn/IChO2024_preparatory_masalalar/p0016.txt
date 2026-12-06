@@ -1,0 +1,44 @@
+In a small family business producing apple cider vinegar from apple juice, one day the
+final product did not contain any alcohol but tasted sweet rather than sour. The chief
+chemist discovered that the same apple juice was used as in the previous day when
+everything went OK. There was a pH-meter in good working order in the small lab and
+some equipment for acid-base titrations. To discover what went wrong, a few
+experiments were carried out. The chief chemist also remembered some important facts
+that were established by earlier investigations when the business was started:
+           •   The acidity of apple juice is practically only caused by malic acid.
+           •   The acidity of proper apple cider vinegar is practically only caused by
+               acetic acid.
+
+           •   Neither apple juice, nor apple cider vinegar contains any metals in
+               concentrations comparable to those of their major organic components
+               (not even potassium and sodium).
+First, the 2.00 cm3 of the proper apple cider vinegar produced on the previous day was
+titrated with 0.1000 mol/dm3 sodium hydroxide solution using phenolphthalein as an
+indicator. The end point was reached at 21.72 cm3. Then a sample was prepared by
+mixing 2.00 cm3 of the proper apple cider vinegar with 10.86 cm3 of 0.1000 mol/dm3
+sodium hydroxide solution and enough water to bring the final volume to 25.00 cm3. The
+pH of this solution was measured as 4.76.
+2.7.    Calculate the acetic acid content of proper apple cider vinegar in g/dm3 units,
+        and then estimate the pK a of acetic acid.
+Next, 10.00 cm3 of apple juice was titrated with 0.1000 mol/dm3 sodium hydroxide
+solution using phenolphthalein as an indicator. The end point was reached at 11.01 cm3.
+In this case, two samples were prepared for pH measurement. In the first, 10.00 cm3 of
+apple juice was mixed with 3.67 cm3 of 0.1000 mol/dm3 sodium hydroxide solution and
+the final volume was adjusted to 25.00 cm3: the pH was measured as 3.67. In the second,
+10.00 cm3 of apple juice was mixed with 7.35 cm3 of 0.1000 mol/dm3 sodium hydroxide
+solution and the final volume was adjusted to 25.00 cm3: the pH was measured as 4.95.
+2.8.    Calculate the malic acid content of apple juice in g/dm3 units, and then estimate
+        the two pK a values of malic acid.
+2.9.    Based on the data already available, estimate the sugar content of apple juice in
+        g/dm3 units assuming that the volume of the solution does not change
+        significantly during fermentation. Assume 100% efficiency in all steps.
+Then it was time to analyze the sweet batch obtained. 5.00 cm3 of this solution was diluted
+to 100.00 cm3, the pH of the resulting solution was 3.03. Then another 5.00 cm3 of the
+solution was mixed with 5.00 cm3 of 0.1000 mol/dm3 NaOH first and diluted to 100.00
+cm3. The pH of the resulting solution was 4.52.
+2.10.   Calculate the concentrations of acetic and malic acids in the sweet batch in g/dm3
+        units.
+2.11.   Calculate the concentration of sugars in the in the sweet batch in g/dm3 units.
+
+
+56th IChO Preparatory Problems                                                         19

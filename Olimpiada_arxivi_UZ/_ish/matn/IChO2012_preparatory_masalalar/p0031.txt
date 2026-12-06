@@ -1,0 +1,62 @@
+                                                      Preparatory Problems IChO 2012
+Problem 20. Mechanism of Catalysis by Lactate Dehydrogenase
+
+
+The structures of the 20 amino acids found in proteins are shown in the Figure at the end of this
+problem.
+The enzyme lactate dehydrogenase (LDH) catalyzes the reversible reduction of pyruvate anion to
+lactate anion, with NADH as the reducing agent. The reaction is formally the transfer of hydride
+ion (H ¯) from NADH to pyruvate:
+                                                        NH2                                                                     NH2
+                                                O                                                                           O
+               H3C       CO2-
+                                                  H                                          H3C              CO2-
+                                   + H+ +                        N       R                                              +              N   R
+                     O                            H
+                                                                                                      OH
+                 pyruvate                               NADH                                        lactate                     NAD+
+
+       The enzyme also catalyzes a reaction of sulfite (SO32-) and NAD+:
+                                                        NH2                                                       NH2
+                                                O                                                        O
+
+                                                                                                         H
+                                SO32-       +                    N       R
+                                                                                                    -
+                                                                                                                        N   R
+                                                                                                        O3S
+
+
+       The structure of the substrates pyruvate and NADH bound in the active site of LDH is
+shown schematically in Scheme 1. Several key amino acid residues in the active site are
+indicated. The dotted lines between fragments of LDH indicate weak intermolecular interactions
+among groups in the active site.
+                                                                     Scheme 1
+                                                                             Gln-102                Thr-246
+                                            Arg-109
+                                                        NH
+                                                                     O             NH2       H3C            OH
+                                                  H2N        NH
+                                                             H               CH3
+                                                                                         H
+                                    His-195                      O           C                          N     R
+                                                        N    H                           H
+                                                N                    O            O              Dihydronicotinamide
+                                            H                                          O
+                                                                                                       (NADH)
+                                                                     H            H          NH2
+                                   O        O                    HN               NH
+                                                                                           H3C          C2H5
+
+                                        Asp-168                              NH
+                                                            Arg-171                                Ile-250
+
+
+       The pH dependence of the rate of the reactions catalyzed by LDH was determined with
+pyruvate and NADH as the substrates for the forward reaction, and with lactate and NAD+ as the
+substrates for the reverse reaction. The data indicate the participation in catalysis of a group with
+pKa = 7, which corresponds to His-195 of LDH.
+       The pH vs. reaction rate [log(kcat/Km)] curves were different depending on whether the
+rate of the forward (pyruvate + NADH) or reverse (lactate + NAD+) reaction was measured, as
+shown in Figure below.
+                                                                              31

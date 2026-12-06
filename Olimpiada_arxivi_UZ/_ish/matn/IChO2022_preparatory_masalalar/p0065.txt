@@ -1,0 +1,38 @@
+22-9 Polymer P1 and P2 can be almost completely degraded, and their degradation products can be
+recycled for synthesis of new materials. Choose the correct degradation mixture under different
+conditions and mark whether they are R1, R2 and R3.
+
+
+
+
+Problem 23. The combustion of water gas
+     Water gas is a mixture of H2 (g) and CO (g) with the molar ratio of 1:1. In order to achieve its
+complete combustion, the amount of O2 provided in the form of air (21% O2 and 79% N2) should be
+twice of the amount needed from the reaction. At 298 K, the thermodynamic data of the species
+involved in the reactions are listed in the table below.
+
+                                                        H2O(g)   CO(g)     N2(g)   O2(g)   CO2(g)
+             f H md (298K) (kJ mol−1)                  −241.83 −110.52                    −393.51
+             f Gmd (298K) (kJ mol−1)                            −137.27                   −394.38
+                  C pd,m (J mol−1 K−1)                   33.58    29.14    29.12   29.36    37.13
+
+Assume that C pd,m does not change with temperature.
+
+23-1 Calculate the highest temperature that the system can reach if the initial temperature is 298 K,
+the pressure is maintained constant at 105 Pa, and the combustion proceeds in an adiabatic manner.
+
+23-2 The enthalpy and entropy changes with temperature are given by the equations：
+
+    Δ r H md (T2 )=Δ r H md (T1 )+Δ r C pd (T2 − T1 )
+                                            T
+    Δ r Smd (T2 )=Δ r S md (T1 )+Δ r C pd ln 2
+                                            T1
+                                           1
+Calculate the  r Gm of the reaction CO(g)+ O2 (g) ⎯⎯
+                                                    → CO2 (g) at 310 K.
+                                           2
+
+
+
+
+   54th IChO – Preparatory Problems                                                                  64

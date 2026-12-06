@@ -1,0 +1,49 @@
+53rd International Mendeleev Olympiad, 2019                                                          Saint Petersburg
+1st theoretical tour                                                                                        Solutions
+5.    With due account for linear character of D and E molecules, the number of types of atoms
+present, and instability of compounds with two amino groups attached to one carbon atom, only the
+hereunder structures are left under consideration (0.25 for each structure, 1.25 points in total):
+                        H2 N                          D1
+                                               NH2
+                                                                      H2 N              NH2   E1
+                                           H
+                                           N          D2
+                               N
+                               H
+                                                                              N     N         E2
+                                   H                                          H     H
+                                   N                  D3
+                                       N
+                                       H
+6.    The imino group (the third nitrogen atom) in C must be positioned so that the maximum
+symmetry is attained. The final choice for D and E of the above structures is unambiguous (0.25
+point for D and E, 0.5 point for C, 1 point in total):
+              H2 N                                   NH2   H2N                          H2N        NH2
+                            N                                                  NH2
+                            H
+                     C, homospermidine                       D, putrescine                     E
+7.    The molecular formula of A is: С3H10N2 + C8H21N3 – C4H12N2 = C7H19N3.
+      The structure of A is found with due account for the order of the substituent exchange in the
+enzymatic reaction A (spermidine):
+                                                NH2
+               H2N             N                            H2N               NH2
+                               H                                       E
+                                   A
+
+                       H2N                                           H2N                           NH2
+                                        NH2                                          N
+                                                                                     H
+                           D, putrescine                                     C, homospermidine
+Comparison of the A and D suggests the structural fragment to be duplicated in B (spermine) to
+attain the maximum symmetry (the initial fragment of putrescine is highlighted bold). The structure
+is double checked with respect to the molecular formula found earlier (1 point for each structure, 2
+points in total):
+                                                 H
+                               H2 N              N                                       B
+                                                                 N            NH2
+                                                                 H
+
+
+
+
+                                                           -7-

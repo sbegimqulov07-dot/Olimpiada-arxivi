@@ -1,0 +1,44 @@
+                                                                   Preparatory Problems
+
+f)
+
+
+
+
+Problem 27           Mass spectrometry of a peptide
+a)       i) If Glx are both the same amino acid then the number of unique sequences
+         is given by 10!/(4! x 2!). This gives 75600 sequences.
+
+         ii) If Glx are two different amino acids then the number of unique sequences
+         is given by 10!/4!. This gives 151200 sequences.
+
+b)       There are six possible peptides that could be formed depending upon the
+         identity of Asx and Glx:
+
+
+     Amino Acids            Peptide mass            Amino Acids             Peptide Mass
+
+
+     Asn, Gln, Gln               1213              Asp, Gln, Gln                 1214
+
+
+     Asn, Gln, Glu               1214              Asp, Gln, Glu                 1215
+
+
+     Asn, Glu, Glu               1215              Asp, Glu, Glu                 1216
+
+
+c)       The mass of ion b1 can be used to determine the identity of the first amino
+         acid in the polypeptide:
+
+                     Mr(amino acid 1) = mass(b1) + Mr(O) + Mr(H) = 129.2.
+
+This does not correspond to the mass of any of the 20 amino acids typically found in
+proteins, therefore amino acid 1 must be Mod.
+
+The identity of amino acids 2 to 9 can be determined using consecutive b-ions:
+
+
+
+
+                                             29

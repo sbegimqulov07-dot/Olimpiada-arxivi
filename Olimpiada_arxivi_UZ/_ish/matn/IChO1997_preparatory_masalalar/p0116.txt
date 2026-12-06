@@ -1,0 +1,20 @@
+                     29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 43
+  Calculate grams of cleaner titrated:
+            (10.000 g / (10.000 g +90.012 g) ) (5.000 g) = 0.4999 grams solution
+
+     Calculate moles of NH3 from titration:
+            moles HCl used = moles NH3 present = (0.04211 L) (0.05042 M) = 2.123 x 10-3 mol
+
+     Determine grams of NH3 from molecular weight:
+            (2.123 x 10-3 mol NH3) (14.0067 + 3 (1.00797) g /mol) = 3.616 x 10-2 g NH3
+
+
+     Determine percent NH3 in titrated sample:
+           wt % NH3 = 100 (3.616 x 10-2 g NH3 / 0.4999 g solution) = 7.233 %
+
+
+
+
+94                                                                   July 1997, Montréal Canada

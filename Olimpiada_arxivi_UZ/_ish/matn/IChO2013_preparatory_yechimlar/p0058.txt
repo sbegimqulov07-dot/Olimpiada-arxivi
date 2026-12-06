@@ -1,0 +1,40 @@
+                                                                                               58
+                                               [P    ][H O]
+                                         𝐾 = P mOH
+                                                 +n    2
+                                                           .
+                                                m   [P OH ]
+                                                       n
+
+
+
+As polyphosphates of various degrees of polymerization are not distinguishable, each of
+concentrations [Pm], [Pn], [Pm+n] can be substituted with the total concentration of all phosphate
+species, thus,
+                                         [Pm+n ][H2 O]   [H2 O]
+                                   𝐾=                  =
+                                         Pm OH [Pn OH]     Pi
+
+4.     The following reasons should be taken into account. First, the free energy of hydrolysis is
+strongly negative, which means that the free energy of condensation (the reverse reaction) is
+positive. Thus, the equilibrium constant of an elementary condensation stage is low (less than 1),
+which is not consistent with the high-polymeric phosphate species. In general, lower equilibrium
+concentration of (poly)phosphate molecules means that more individual condensations have
+taken place, which is equivalent to the higher average degree of polymerization of the product.
+This is true for process ii): lower water concentration (at a certain equilibrium constant value)
+corresponds to lower equilibrium concentration of phosphate molecules (from the expression
+derived in i. 3). Thus, process ii) is more favorable than i). However, process iii) is the most
+favorable. According to the equation
+
+
+
+
+a highly volatile HCl is formed, which is efficiently removed from the reaction mixture by
+heating. As a result, the equilibrium is shifted rightwards.
+
+Indeed, only route iii) can be applied in practice for the preparation of polyphosphoric acids.
+Condensation in concentrated solutions (process ii)) is quite slow, and yields significant amounts
+of polyphosphoric acids only upon heating (molten H3PO4, 230-250°C). Direct condensation in
+dilute solution (process i)) is so unfavorable that may come true only when coupled with a
+certain exoergic reaction (for instance, substrate phosphorylation in various biochemical
+processes) with the actual mechanism much more complicated than direct condensation.

@@ -1,0 +1,32 @@
+Problem 23. Tea party
+
+In Japan, the cultivation of tea leaves and the green-tea culture started in the early 1200s. This culture
+has grown and developed ever since into the current form of the traditional ‘tea ceremony’, during
+which matcha is prepared and drunk. Moreover, regular green tea for daily consumption has become
+a staple of Japanese diet. Catechins, which are responsible for the characteristic taste of green tea, have
+been associated with a variety of health benefits. Tea leaves contain several catechins such as
+epicatechin, epigallocatechin, epicatechin gallate, and epigallocatechin gallate. Green tea also contains
+caffeine, which is bitter, and theanine, which adds a savory (umami) flavor.
+
+                                                                                X
+                                                                                    OH
+                                       X
+                                            OH           HO         O
+                                                                                    OH
+                  HO          O 2
+                                            OH                              O
+                                                              OH                     OH
+                                 3   OH                                 O
+                         OH
+                                                                                     OH
+                                                                                OH
+                   X = H: (–)-epicatechin             X = H: (–)-epicatechin gallate
+                   X = OH: (–)-epigallocatechin       X = OH: (–)-epigallocatechin gallate
+
+1.   Assign the absolute configuration of the stereocenters at the 2- and 3-positions of (–)-epicatechin
+     using the R/S nomenclature.
+
+
+
+
+                                                    77

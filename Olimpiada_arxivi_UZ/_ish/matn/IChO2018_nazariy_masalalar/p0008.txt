@@ -1,0 +1,36 @@
+                                                                      XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+       K=
+
+
+The mean contributions to the Gibbs energy of association of two single strands to form dsDNA were
+estimate over a certain range of experimental conditions, and they amount to −6.07 kJ mol−1 per one
+G–C pair, and −1.30 kJ mol−1 per one A–T pair present in a dsDNA.
+1.5   How many base pairs are there in the shortest dsDNA oligonucleotide that has Tm above
+      330 K? At this Tm, consider the following values of the equilibrium constant of association of
+      single strands to form a dsDNA: Knp = 1.00 × 106 for a non-palindromic dsDNA, Kp = 1.00 × 105
+      for a palindromic dsDNA. Is the shortest oligonucleotide palindromic or non-palindromic?
+
+       Calculation of the number of base pairs:
+
+
+
+
+       The needed length of a non-palindromic dsDNA:
+
+
+
+
+       The needed length of a palindromic dsDNA:
+
+       The shortest oligonucleotide is
+       ☐ palindromic (P)
+       ☐ non-palindromic (NP).
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                           7

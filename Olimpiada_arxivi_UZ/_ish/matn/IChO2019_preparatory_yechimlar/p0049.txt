@@ -1,0 +1,38 @@
+8.
+
+
+
+
+Back to 1990: Aqueous solutions of copper salts
+1. The acidity measured through the pH can be explained by the following reaction:
+   Simplified equation: Cu2+(aq) + H2O(l) = CuOH+(aq) + H+(aq)
+   Full equation: Cu(H2O)42+(aq) + H2O(l) = [Cu(OH)(H2O)3]+(aq) + H3O+(aq)
+
+2. pH = ½ pKa – ½ log c thus pKa = 2 pH + log c = 9.30 – 2.00 = 7.30
+
+3. Ksp = [Cu2+][OH‒]2 = 10‒20
+   At the beginning of the precipitation, [Cu2+] = 1.00·10‒2 mol L‒1 thus [OH‒]2 = 10‒18, and
+   pH = 5.
+   pH << pKa and [CuOH+] is negligible.
+
+4. Disproportionation: redox reaction of a chemical species with itself.
+                                             [Cu2+ ]
+     2 Cu+(aq) = Cu2+(aq) + Cu(s)      𝐾° = [Cu+]2
+     ECu2+/Cu ‒ ECu+/Cu = 0.52 – 0.16 = 0.36 = 0.06 log K°, so K° = 106
+
+5. Two equivalents of Cu+ yield one equivalent of Cu2+ and one equivalent of Cu. Then:
+   [Cu+] + 2[Cu2+] = 10-2 mol L‒1
+   And at equilibrium: K° = 106 = [Cu2+]/[Cu2+]2, so: [Cu+] + 2·106 [Cu+]2 = 10‒2 mol L‒1
+                 √2
+     [Cu+ ] =       × 10−4 = 7.07 · 10−5 mol L‒1
+                 2
+                  993                            ‒1
+     [Cu2+ ] =        × 10−5
+                             = 4.96 · 10−3
+                                           mol L
+                  2
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                49

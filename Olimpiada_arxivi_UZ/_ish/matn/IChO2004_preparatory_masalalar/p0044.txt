@@ -1,0 +1,45 @@
+Problem 33: Microemulsions
+
+
+Small polymer particles are of interest for many reasons, ranging from their use as coatings,
+effective support for catalysts due to their large surface area, to more ”smart” applications
+such as biomedical carriers.
+Well-defined spherical polymer particles within the size range from 10 nm to 200 nm can be
+synthesized by the method of microemulsion polymerization: a microemulsion consists of
+small oil droplets having surfactant layers on their surfaces and being dispersed in water.
+The system is in thermodynamic equilibrium. By using a monomer as an oil phase
+polymerization takes place resulting in small polymer particles in the volume of the initial oil
+droplet. The size of the droplets is controlled by the ratio of surfactant to oil.
+
+
+
+
+A: microemulsion droplet with liquid monomer inside
+B: polymerized microemulsion: polymer particle covered with surfactant
+
+You would like to synthesize small polystyrene spheres, using a mixture of styrene
+(vinylbenzene) and p-divinylbenzene (mass ratio 10:1) as a monomer and
+cetyltrimethylammoniumbromide as a surfactant. A hydrophobic starter is added so that a
+radical polymerization takes place within the droplets.
+Density of monomer, polymer and surfactant: 1g·cm-3
+Length of surfactant b = 2 nm.
+The surfactant is assumed to be a dense layer on the oil surface where hydrocarbon tails do
+not penetrate the oil phase.
+33.1 What is the function of p-divinylbenzene?
+33.2 Calculate the mass ratio of surfactant to monomer you have to use in order to
+     produce polymer particles with sizes of d = 20 nm, d = 40 nm and d = 120 nm (d =
+     diameter of the particle without surfactant).
+33.3 Calculate the total surface area of 1 g of polystyrene particles (after removal of
+     the surfactant) for the three samples.
+
+You would like to produce particles with an enzyme function by incorporating an enzyme into the
+polymer particle.
+         33.4 Which kind of enzyme would you choose for this purpose?
+                                                                                  true false
+a) a hydrophilic enzyme
+b) a hydrophobic enzyme
+c) an amphiphilic enzyme with the active center in the hydrophilic part
+d) an amphiphilic enzyme with the active center in the hydrophobic part
+
+
+42

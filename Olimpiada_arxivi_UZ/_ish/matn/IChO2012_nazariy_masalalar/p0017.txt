@@ -1,0 +1,33 @@
+Name:                                                           Code:
+
+
+PROBLEM 3                                                      7.5 % of the Total
+                                          a      b       c-i      c-ii   Problem 3
+                                          4      12       6       12        34       7.5%
+
+
+Thiomolybdate ions are derived from molybdate ions, MoO42-, by replacing oxygen
+atoms with sulfur atoms. In nature, thiomolybdate ions are found in such places as the
+deep waters of the Black Sea, where biological sulfate reduction generates H2S. The
+molybdate to thiomolybdate transformation leads to rapid loss of dissolved Mo from
+seawater to underlying sediments, depleting the ocean in Mo, a trace element essential for
+life.
+
+   The following equilibria control the relative concentrations of molybdate and
+thiomolybdate ions in dilute aqueous solution.
+
+        MoS42- + H2O(l)       MoOS32- + H2S(aq)                K1 = 1.3×10-5
+        MoOS32- + H2O(l)       MoO2S22- + H2S(aq)              K2 = 1.0×10-5
+        MoO2S22- + H2O(l)       MoO3S2- + H2S(aq)              K3 = 1.6×10-5
+        MoO3S2- + H2O(l)       MoO42- + H2S(aq)                K4 = 6.5×10-6
+
+
+a. If at equilibrium a solution contains 1×10-7 M MoO42- and 1×10-6 M H2S(aq), what
+would be the concentration of MoS42-?
+
+
+
+
+                                                                                       16
+        th
+The 44 IChO – Theoretical Examination. The official English version

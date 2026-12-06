@@ -1,0 +1,26 @@
+                                                                                  S7-3
+Theory - SOLUTIONS
+
+
+                                                                                          English (Official)
+
+
+𝑘 is the rate constant of one of the reactions. The same equilibrium constant 𝐾 characterizes the disso-
+ciation of either substrate from the corresponding active site of E.
+
+    7.3     Show that equation (3) takes the MM form (1) if the concentration of substrate        2pt
+            B is maintained at a constant value 𝑐0 . Give the expression for 𝑣max in this case.
+
+            If the concentration of substrate B is maintained constant, 𝑐0 :
+                                                       𝑘[𝐸]0 𝑐0
+                                   𝑘[𝐸]0 [𝐴]0 𝑐0        𝐾+𝑐0 [𝐴]0   𝑣  [𝐴]
+                           𝑣0 =                      =            = 𝑚𝑎𝑥 0
+                                (𝐾 + [𝐴]0 )(𝐾 + 𝑐0 )    𝐾 + [𝐴]0   𝐾𝑀 + [𝐴]0
+
+            Thus, the maximum rate 𝑣𝑚𝑎𝑥 corresponds to the expression:
+
+                                                       𝑘[𝐸]0 𝑐0
+                                              𝑣𝑚𝑎𝑥 =
+                                                       𝐾 + 𝑐0
+
+            (1pt for the MM form, 1pt for 𝑣𝑚𝑎𝑥 , 2pt in total)

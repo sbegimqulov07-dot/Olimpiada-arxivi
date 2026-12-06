@@ -1,0 +1,41 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+
+                                V (mL)                PV (atm mL)
+                                 1000                      2.49
+                                  500                      2.45
+                                  200                      2.36
+                                  100                      2.25
+                                   50                      2.12
+                                   20                      1.92
+                                   10                      1.78
+
+     PV is proportional to the number of moles of gas present in the container.
+     Evidently, the number of moles of gas is decreasing as V decreases. This is due
+     to the following equilibrium:
+           2NO2 (g)             N2O4 (g).
+     If we assume that the pressure at V = 1000 mL is due to NO2 only (which is a fair
+     initial approximation, since PV changes only slightly between 1000 and 200 mL),
+     then we can determine P(NO2) and P(N2O4) for any other volume, since there is a
+     conversion of 2 moles → 1 mole in going from left to right:
+           P(N2O4) = P(1000 mL) × (1000 / V) - Ptot
+           P(NO2) = Ptot - P(N2O4).
+
+     For the measurement at 10 mL, for example,
+           P(N2O4) = 7.1 × 10-2 atm
+           P(NO2) = 0.107 atm
+           KP = P(N2O4)/(P(NO2)2) = 6.20.
+     We can now use this value to test whether our hypothesis, that only NO2 is
+     present at V = 1000 mL, is correct. From P(N2O4) = 6.20 × P(NO2)2, and
+     assuming P(N2O4) << P(NO2), we get P(N2O4) = 3.84 × 10-5 atm (and, by
+     subtraction from Ptot, P(NO2) = 2.45 × 10-3 atm) at V = 1000 mL. This means we
+     need to revise our equations for the partial pressures:
+           P(N2O4) = 2.53 × 10-3 atm × (1000 / V) - Ptot
+           P(NO2) = Ptot - P(N2O4),
+     where 2.53 × 10-3 atm is 2P(N2O4) + P(NO2) at V = 1000 mL, i.e. the total
+     pressure if all N2O4 was converted to NO2 at this volume.
+     We can now recalculate KP from the V = 10 mL measurement. [Any other
+     measurement would also serve for this purpose, but the lowest volume will have
+
+
+80                                                       Melbourne, Australia, July 1998

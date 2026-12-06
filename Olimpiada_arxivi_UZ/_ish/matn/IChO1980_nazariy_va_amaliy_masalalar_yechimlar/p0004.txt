@@ -1,0 +1,67 @@
+                             THE TWELFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                            Linz 1980, Austria
+
+
+
+
+PROBLEM 2
+     Water gas equilibrium
+       The homogeneous gas reaction
+              CO2(g) + H2(g) → CO(g) + H2O(g)
+     is termed the water gas reaction.
+Problems:
+
+a) Calculate the Gibbs reaction energy, ∆G1000
+                                          0
+                                               , for the water gas reaction at 1000 K from
+      the reaction enthalpy: ∆H1000
+                               0
+                                    = 35040 J mol −1
+                                                                −1
+      and the reaction entropy: ∆S1000 = 32.11 J mol
+                                          0
+                                                                     K −1 .
+b) What is the value of the equilibrium constant Kp of the water gas reaction at 1000 K?
+c) What are the values of the equilibrium constants Kx and Kc (x: mole fraction,
+                                         -3
+      c: concentration in mol dm              at the same temperature (1000 K)? (Note: The gas
+      behaves ideally.)
+d) A mixture of gases containing 35 vol. % of H2, 45 vol. % of CO and 20 vol. % of H2O
+      vapours is heated to 1000 K. What is the composition of the mixture after the
+      establishment of the water gas equilibrium?
+
+e) Calculate the reaction enthalpy value, ∆H1400
+                                            0
+                                                 , at 1400 K from the reaction enthalpy
+
+      value, ∆H1000
+               0
+                    , and the values of the molar heat, c p0 , (valid in the temperature range
+
+      1000 K to 1400 K)
+
+      ∆H1000
+        0
+             = 35040 J mol −1
+
+      c p0 (CO2 ) = 42.31 + 10.09 ×10−3 T J mol−1 K −1
+
+      c p0 (H2 ) = 27.40 + 3.20 ×10 −3 T J mol−1 K −1
+
+      c p0 (CO) = 28.34 + 4.14 ×10−3 T J mol−1 K −1
+
+      c p0 (H2O) = 30.09 + 10.67 ×10−3 T J mol−1 K −1
+                      b
+      (It holds that ∫ (c 1 + c 2 x)dx = c 1(b − a) + 0.5 c 2 (b 2 − a 2 ) )
+                      a
+
+      What can you say on the basis of the above findings on ∆H about the shift in the
+                                                                               0
+f)
+      water gas equilibrium with increasing temperature?
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                194
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,53 @@
+48th International Chemistry Olympiad                             Preparatory Problems
+
+
+Problem 12
+The Fe3+/Fe2+ and the H3AsO4/H3AsO3 systems are important redox systems in analytical
+chemistry, because their electrochemical equilibrium can be shifted by complex formation
+or by varying the pH.
+
+a)   Calculate the standard redox potential, Eº3 of the reaction Fe3+ + e– → Fe2+.
+The standard redox potential of the Fe3+/ Fe2+ system in 1 mol/dm3 HCl is 0.710 V.
+
+b)   Give an estimate for the stability constant of the complex [FeCl]2+.
+Both Fe3+ and Fe2+ ions form a very stable complex with CN– ions.
+
+c)   Calculate the ratio of the cumulative stability constants for the formation of
+     [Fe(CN)6]3– and [Fe(CN)6]4– ions.
+
+d)   H3AsO4 and K4Fe(CN)6 are dissolved in water in a stoichiometric ratio. What will the
+     [H3AsO4]/[H3AsO3] ratio be at equilibrium if pH = 2.00 is maintained?
+
+e)   Are the following equilibrium concentrations possible in an aqueous solution? If yes,
+     calculate the pH of the solution.
+     [H3AsO4] = [H3AsO3] = [I3–] = [I–] = 0.100 mol/dm3.
+
+     Fe2+/Fe                   Eº1 = –0.440 V
+     Fe3+/Fe                   Eº2 = – 0.036 V
+     [Fe(CN)6]3–/[Fe(CN)6]4–   Eº4 = +0.356 V
+     H3AsO4 /H3AsO3            Eº5 = +0.560 V
+     I2/2 I–                   Eº6 = +0.540 V
+
+
+Problem 13
+The solubility product of silver chloride is 2.10·10–11 at 9.7 °C and 1.56·10–10 at room
+temperature (25 °C).
+
+a)   Estimate the solubility product and the solubility (in mg/dm3) of AgCl at 50 °C.
+Although AgCl is practically insoluble in water, it dissolves in solutions containing
+complexing agents. For example, in the presence of a high excess of Cl– ions, a part of the
+AgCl precipitate dissolves forming [AgCl2]– ions.
+The equilibrium constant of the reaction Ag+(aq) + 2 Cl–(aq)  AgCl2–(aq) is β = 2.50·105 at
+25 °C.
+
+b)   Calculate the concentration of a KCl solution (at room temperature), in which the
+     solubility of AgCl is equal to its solubility in water at 50 °C.
+If a substance is present in a solution in various oxidation states, it cannot be determined
+directly by a redox titration. In this case, the sample has to be first reduced. For this
+purpose, so-called reductors are used. A reductor is a column, containing a strong
+reducing agent in the solid phase. An acidified sample is passed through the reductor,
+collected, and titrated with a strong oxidizing titrant of known concentration (for example
+KMnO4). The most common version is the so-called Jones-reductor that contains
+amalgamated zinc granules.
+
+Tbilisi, Georgia, 23 July – 1 August, 2016                                              21

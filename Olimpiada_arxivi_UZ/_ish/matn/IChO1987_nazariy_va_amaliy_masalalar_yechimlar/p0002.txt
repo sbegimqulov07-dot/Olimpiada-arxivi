@@ -1,0 +1,58 @@
+                       THE NINETEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                Veszprém - Budapest 1987, Hungary
+
+
+
+
+THE NINETEENTH
+INTERNATIONAL
+INTERNATIONAL CHEMISTRY OLYMPIAD
+
+VESPZPRÉM – BUDAPEST 1987
+HUNGARY
+_______________________________________________________________________
+
+
+THEORETICAL PROBLEMS
+
+
+PROBLEM 1
+      Treating waste water in a sewage plant, 45 % of its carbohydrate (CH2O)n is
+completely oxidized, 10 % undergoes anaerobic decomposition by fermentation (two
+                                                                                    3
+components) and the rest remains in the sludge. The total gas formation is 16 m per day
+(25 °C, 100 kPa).
+a) What is the amount of carbohydrate remaining in the sludge measured in kg per day?
+                                                                    -1
+b) Using the heat of combustion of methane (– 882 kJ mol ), calculate the amount of
+     energy that can be produced by combustion of the methane formed per day.
+                                                                                         -3
+c) Knowing that the concentration of the carbohydrate in the waste water is 250 mg dm ,
+                                                                               3
+     calculate the daily amount of waste water processed in the plant in m of water per
+     day.
+
+
+
+
+SOLUTION
+
+a)    (CH2O)n + n O2 → n CO2(g) + n H2O(l)          (1 mol gas/ mol carbohydrate)
+      (CH2O)n → 0.5 n CO2(g) + 0.5 n CH4(g) (1 mol gas/ mol carbohydrate)
+                 3                      pV
+      For 16 m of gases: n(gas) =          = 646 mol (55 %) with the rest (45 %) therefore
+                                        RT
+      being in the sludge.
+                                     45
+      The amount in the sludge is       × 646 = 528 mol, that is 15.85 kg/day.
+                                     55
+                  5
+b)    n(CH4) =      × 646 = 58.71 mol
+                 55
+      ∆H = – 882 × 58.71 = – 5.178 × 10 kJ/day
+                                           4
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS PART I,             366
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

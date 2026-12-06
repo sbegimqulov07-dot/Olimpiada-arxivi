@@ -1,0 +1,62 @@
+                                                                                       S2-2
+Theory - SOLUTIONS
+
+
+                                                                                                English (Official)
+
+
+                  Cell reaction                                      E, V vs. SHE
+                       2+
+                  Cu           −
+                            + 2e ⟷ Cu                                +0.34
+
+                     +
+                  2H + 2e− ⟷ H2                                      0.00
+
+
+
+   Table 2. Selected half-cell reactions and corresponding standard potentials under the standard
+                                               conditions.
+
+
+    2.1    Write and balance the chemical equation of the half-cell reactions for the fol-              2pt
+           lowing electrochemical reduction processes in acidic environment (i) CO2 to
+           ethanol; (ii) CO2 to n-propanol.
+
+               • (i) Ethanol: 2CO2 + 12H+ + 12e¯ ⇌ C2 H5 OH + 3H2 O 1pt
+               • (ii) Propanol: 3CO2 + 18H+ + 18e¯ ⇌ C3 H7 OH + 5H2 O 1pt
+
+
+
+    2.2    Combine the half-cell of the reduction process with an H2 /2H+ half-cell where               8pt
+           the latter acts as anode. Calculate the value of the standard cell potential of
+           the CO2 to ethanol reduction.
+           Process a)
+           2CO2 + 12H(+) + 12e(−) . ⟷ C2 H5 OH + 3H2 O (R1) cathode. 1pt
+           H2 ⋅ (– 6) ⟷ 2 H+ + 2 e– 1pt
+           6 H2 ⟷ 12 H+ + 12 e– (R2) anode
+           Combining the two half cells we get:
+           2 CO2 + 6 H2 ⟷ C2 H5 OH + 3 H2 O (R3) 1pt
+           ΔH𝑅3 = - 276 + (–3 285.83) – 2 (- 393.52) = - 346.45 kJ / mol 1pt
+           ΔS𝑅3 = 3 ⋅ S𝐻2 𝑂 +S𝐶2 𝐻5 𝑂𝐻 - 2 ⋅ S𝐶𝑂2 + -6 ⋅ S𝐻2 = –842 J/(K ⋅ mol) = –0.842 kJ/(K ⋅ mol)
+           1pt
+           ΔG𝑅3 = ΔH𝑅2 – TΔS𝑅2 = –346.45 kJ / mol – 298.15K ⋅ (–0.842 kJ / (K ⋅ mol)) = -95.53
+           kJ/mol 1pt
+           ΔE𝑅3 = – ΔG𝑅3 /nR3 F = 95 530 J / mol : (12 ⋅ 96485 C / mol) = 0.0825 V 1pt
+           ΔE𝑅3 = Ecathode – E anode.
+           Ecathode = ΔE(R3) + Eanode. = 0.0825 V + 0.00 V =. 0.0825 V 1pt
+
+
+    2.3    Write all the reduction and oxidation half-cell reactions taking place at the cath-          3pt
+           ode and the anode, respectively.
+           Anode reaction
+           Oxidative oxygen evolution reaction (OER): 2H2 O ⟶ O2 + 4H+ + 4e− 1pt
+           Cathode reaction
+           Reductive hydrogen evolution reaction (HER):
+           2H+ + 2e- ⟶ H2 (proton reduction) 1pt
+           2H2 O + 2e- ⟶ H2 + 2OH- (water splitting)
+           Metal deposition / reduction of cupric ions: Cu2+ + 2e- ⟶ Cu 1pt
+
+
+
+Figure 1 shows the principle of dynamic hydrogen bubble-templated metal deposition.

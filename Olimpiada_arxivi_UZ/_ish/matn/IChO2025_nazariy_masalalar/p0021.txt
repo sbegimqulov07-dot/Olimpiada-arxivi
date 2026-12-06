@@ -1,0 +1,50 @@
+     The angle between the two N    →Pd bonds from the same ligand controls which structure
+     forms. Larger angles give larger structures.
+
+
+
+
+     Where free rotation around a bond is possible, the ligand adopts a conformation to
+
+     form a structure with the smallest possible angle.
+
+
+
+     3.1 Tick the smallest angle (approximately) between the N      →Pd bonds which could be
+     achieved by ligands A, B, and C.
+
+
+
+
+     3.2 Using “<”, rank ligands D, E, and F, from smallest angle to largest angle between the
+
+     N →Pd bonds that they could form.
+
+
+
+
+     One series of structures can be modelled as polyhedra with tetracoordinated Pd(II) ions
+
+     at the vertices. All structures have eight triangular faces (F 3 ), with various numbers of
+
+
+     square faces (F 4 ).
+
+
+
+     The triangular and square faces can be placed onto a square grid, where the relative
+
+     position of two nearest triangles is described with integer coordinates h and k. Q is then
+
+     given by the equation:
+
+
+
+                                            Q = h2 + k2
+     Part of the grid for a structure with h = 2 and k = 4 is shown below.
+
+
+
+
+57th IChO 2025, UAE                                                                    Page 21 of 51
+Theory Exam, English (Official)

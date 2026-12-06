@@ -1,0 +1,63 @@
+                           14
+                           12
+                           10
+                            8
+
+
+
+
+                      pH
+                            6
+                            4
+                            2
+                            0
+                                    0   20      40        60       80
+                                                               3
+                                        Volume of NaOH, cm
+                Titration curve of 0.1000 M acetic acid with 0.1000 M NaOH
+e) Selection of indicator
+Since the pH at the equivalence point is 8.72, the appropriate acid base indicator is
+phenolphthalein.
+2. (i) b, (ii) c, (iii) a, (iv) b, (v) c, (vi) d
+Problem 24: Separation by extraction
+1 Starting with an amount W0 of S in phase 1, after the extraction this amount is
+distributed between the two phases as follows:
+        W0 = (CS)1V1 + (CS)2V2
+Since D = (CS)2 / (CS)1, we have
+        W0 = (CS)1V1 + D(CS)1V2 = (DV2 + V1)(CS)1
+Therefore, after removing phase 2, the remaining amount of S in phase 1 is:
+                         V1
+W1 = (CS)1V1 = W0
+                      DV2 +V1
+By repeating extraction with a fresh portion of volume V2 of phase 2, the amount W1
+of S is similarly distributed. After removing phase 2, the remaining amount of S in
+phase 1 is:
+                                                      2
+                        V1               V1      
+W2 = (CS)1V1 = W1               = W0            
+                    DV2 +V1            DV 2 +V 1 
+
+and so on. Therefore after n extractions with a fresh portion of volume V2 of phase 2,
+the remaining amount of S in phase 1 will be:
+                      n
+              V1    
+Wn = W0            
+            DV2 +V1 
+2. (a) The remaining fraction of S after 1 extraction with 100 mL of chloroform is
+calculated using Equation 1.4:
+                                1
+    W         50        
+f1 = 1 =                = 0.135,
+    W0  3.2 × 100 + 50 
+therefore the percentage of S extracted is 100 −13.5 = 86.5%
+(b) The remaining fraction of S after 4 extractions with 25 mL of chloroform each
+time is similarly calculated:
+                            4
+    W        50        
+f4 = 4 =               = 0.022,
+    W0  3.2 × 25 + 50 
+
+
+
+
+                                              56

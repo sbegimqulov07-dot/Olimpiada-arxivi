@@ -1,0 +1,35 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+2nd theoretical tour                                                                          Solutions
+      The reaction of the peroxyvanadine cation reduction to the vanadyl with the formation of
+oxygen molecule occurs under the action of strong oxidizing agents, but in the presence of silver
+this reaction occurs with persulfate, where Ag+ plays the role of a catalyst:
+          [VO(O2)]2SO4 + K2S2O8 = 2(VO)SO4 + K2SO4 + 2O2, D - K2S2O8, C – (VO)SO4
+      Potassium persulphate is synthesized by electrolysis of potassium hydrogen sulfate solution,
+and because of the poor solubility, the product precipitates:
+                                   2KHSO4 = K2S2O8 + H2, G – KHSO4
+      The careful interaction of persulfates with concentrated sulfuric acid upon cooling leads to the
+formation of peroxodisulfuric acid solution:
+                          K2S2O8 + H2SO4 conc = H2S2O8 + K2SO4, F – H2S2O8
+      This acid is decomposed with water by itself to form of hydrogen peroxide, however, upon
+cooling, the formation of peroxymonosulfuric acid, Caro’s acid, occurs:
+                             2H2S2O8 + H2O = 2H2SO5 + H2SO4, H – H2SO5
+      In industry, the Caro’s acid is obtained from sulfuric anhydride SO3 (ω(O) = 59.95%) by
+reaction with hydrogen chloride with the formation of chlorosulfonic acid:
+                             SO3 + HCl = HOSO2Cl, I – SO3, K – HOSO2Cl
+      Further, the interaction of anhydrous hydrogen peroxide with chlorosulfonic acid:
+HOSO2Cl + H2O2 = H2SO5 + HCl (0.5 points for each compound and reaction, 9 points in total)
+2.    The mechanism of potassium persulfate with a peroxyvanadium complex interaction involves
+the formation of divalent silver ions, which oxidize VO3+ to VO32+, with following decomposition
+into oxygen and the vanadyl cation:
+                               S2O82- + 2Ag+ = 2SO42- + 2Ag2+ (0.5 points)
+                                 VO3+ + Ag2+ = Ag+ + VO32+ (0.5 points)
+                           VO32+ = VO2+ + O2 (0.5 points, 1.5 points in total)
+3.    In K3[VO(O2)2(C2O4)] compound, the vanadium atom coordinates four oxygen atoms from
+two peroxide ions, one oxygen atom with a short vanadyl bond and two oxygen atoms from the
+oxalate ion. Thus, the coordination number of vanadium is 7 (0.5 points for coordination number,
+1 point for structure, 1.5 points in total)
+
+
+
+
+                                                  - 32 -

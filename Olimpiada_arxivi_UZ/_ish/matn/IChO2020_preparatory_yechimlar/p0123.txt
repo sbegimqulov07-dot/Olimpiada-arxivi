@@ -1,0 +1,55 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY                    Preparatory problems: THEORETICAL
+
+
+          0,7
+
+
+
+          0,6
+
+
+
+          0,5                                            y = -0,0585x + 0,7276
+                                                               R² = 0,9969
+   Ep/V
+
+
+
+
+                                 y = -0,0583x + 0,6971
+                                       R² = 0,9969
+          0,4
+
+
+
+          0,3
+
+
+
+          0,2
+                0,0     1,0      2,0         3,0
+                                                   pH 4,0        5,0         6,0    7,0
+
+
+
+When graphs are drawn for both pa and Epc vs. pH, we obtain equations of Epa(V) = −0.0585
+pH + 0.7276 and Epc(V) = −0.0583 pH + 0.6971, respectively. The slopes are 0.0585 and
+0.0583. These values are very close to the theoretical value of 0.0592𝑥2/𝑛 for the electron
+number of 2.
+
+17.6.
+
+
+
+
+17.7. SCE reaction: 𝐻𝑔2 𝐶𝑙2 (𝑠) + 2𝑒 − → 2𝐻𝑔(𝑙) + 2𝐶𝑙 −
+The Nernst equation of this reaction at 25 °C is
+
+                  0.0592
+𝐸 = 𝐸𝑜 −                 log[𝐶𝑙 − ]2
+                     2
+
+
+
+
+                                                                                                        121

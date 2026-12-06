@@ -1,0 +1,44 @@
+be stuffed into the same container”. He was the first to formulate such a problem termed
+later as Kepler Conjecture. In 1998 Professor Thomas Hales1 announced a solution to the
+Kepler Conjecture, which was published in a series of papers in “Discrete and Computa-
+tional Geometry” starting from 1997. He considered 150 more variants of space filling be-
+sides that asserted by Kepler. Hales’ solution required about 250 pages in a printed ver-
+sion and a size of 3 Gb in computer files. Thus, the term of close-packing of spheres
+(c.p.s.) widely accepted in the field of solid state chemistry passed through the rigorous
+mathematical proof and remained valid.
+
+
+We do not request that you provide an alternative solution to this problem. However, you
+can check with our help how the basic law of space filling is applicable to our everyday life.
+
+
+1. In order to avoid smashing tomatoes during their transportation, it is useful to arrange
+them on a shelf in a uniform single layer. Let us consider two types of packing (Fig. 2).
+
+
+        a) Calculate the density of tomatoes packing (φ) for the case A and B as
+        φ = Stomato / (Svoid + Stomato).
+
+
+        b) Which type of the packing requires less shelf area?
+
+
+                                                                 2R
+                            2R
+                                                         R
+                 R
+
+
+
+
+               A                                         B
+Fig. 2. Two possible types of packing tomatoes.
+
+
+
+
+1
+    Currently at the University of Pittsburgh, PA
+
+
+                                                    31

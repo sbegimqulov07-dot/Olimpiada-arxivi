@@ -1,0 +1,16 @@
+Considering that 1 𝐴ℎ = 3600 𝐶, one can calculate moles of electrons, which moves from
+anode to cathode:
+                 3600 𝐶 × 0.5 𝐴ℎ        3600 𝐶 × 0.5 𝐴ℎ
+                                  =                          = 0.0187 𝑚𝑜𝑙
+                     1 𝐴ℎ × 𝐹        1 𝐴ℎ × 96485 𝐶 𝑚𝑜𝑙 −1
+Taking into account that 1 mol of Mg3Bi2 releases 6 moles of electrons and 1 mol of Mo6S8
+accepts 4 moles of electrons, masses of Mg3Bi2 and Mo6S8 can be calculated as follows:
+         0.0187 𝑚𝑜𝑙                           0.0187 𝑚𝑜𝑙
+m(Mg) =             × M(Mg3Bi2) 𝑔 𝑚𝑜𝑙 −1 =               × 490.88 𝑔 𝑚𝑜𝑙 −1 = 1.53 𝑔
+              6                                    2
+           0.0187 𝑚𝑜𝑙                          0.0187 𝑚𝑜𝑙
+m(Mo6S8) =            × M(Mo6S8) 𝑔 𝑚𝑜𝑙 −1 =                 × 832.12 𝑔 𝑚𝑜𝑙 −1 = 3.9 𝑔
+                4                                     4
+Total mass of the Mo6S8 and Mg3Bi2 is 3.9 g + 1.53 g = 5.43 g
+Total mass of the battery = 5.43 /0.5 = 10.9 g
+Mass increase = 10.9 g - 8.3 g = 2.6 g

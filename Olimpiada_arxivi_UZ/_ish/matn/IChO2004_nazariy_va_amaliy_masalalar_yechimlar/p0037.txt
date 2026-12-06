@@ -1,0 +1,64 @@
+                        Name: ______________________
+        8   3
+                        Student code:                            ___________                            8     3
+
+
+
+8.5 Modification of CaCO3:                                                                                   (5 points)
+
+The charge of the particles is caused by the number of protolized COOH groups per particle.
+c(COO-) ≈ c0(COOH), α ≈ 1
+
+                                                                      Z
+Number of COOH groups per particle:                     NCOOH =              NCOOH = 800                          (1)
+                                                                      α
+
+                                                                       NCOOH
+Number of polymer chains per particle: :                Npolymer =           = 100                                (1)
+                                                                         8
+
+
+The number of polymers per particle indicates the mass of polymer per particle. Thus, the mass of the
+calcium carbonate particle can be calculated:
+
+
+
+        M (CaCO3 particle)        = M (total particle) – Npolymer ·M(polymer)                                     (1)
+                                             8           -1                           -1
+        M (CaCO3 particle)        = 8.01·10 g mol – 100 · 3574.66 g mol
+        M (CaCO3 particle)        = 8.01·108 g mol-1
+
+
+        Mass of one CaCO3 particle:        m(CaCO3particle) = M (CaCO3 particle) · NA-1                        (0.5)
+
+
+
+
+                                                              4
+and with the volume of the spherical particle (V =              ⋅ π ⋅ r 3 ) the density can be calculated:
+                                                              3
+
+
+                            m( CaCO3 particle ) 3 ⋅ m( CaCO3 particle )
+        ρ(CaCO3)        =                        =                                                             (1)
+                            V ( CaCO3 particle )         4π ⋅ r 3
+
+                            3(M (total particle) - N polymer ⋅ M(polymer) )
+                        =
+                                                 N a ⋅ 4π ⋅ r 3
+
+
+                            3 ⋅ 8.01 ⋅ 10 8 g mol -1
+                        =                    −6     3
+                                                      = 2.54 g cm-3                                            (0.5)
+                            N A ⋅ 4π ( 5 ⋅ 10 cm )
+
+
+
+
+The modification of calcium carbonate is                Calcite             Vaterite x        Aragonite 
+
+
+
+
+Final                                                                                                                   20

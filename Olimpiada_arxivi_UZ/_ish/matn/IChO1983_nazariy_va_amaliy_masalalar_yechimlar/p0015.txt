@@ -1,0 +1,72 @@
+                        THE FIFTEENTH INTERNATIONALCHEMISTRY OLYMPIAD
+                                     Timisoara 1983, Romania
+
+
+
+
+                   x      x    
+                       p      p
+    pC H ⋅ pH2O     1+ x   1+ x     x2
+Kp = 2 4        =                  =        p
+      pC2H5OH           1- x          1- x 2
+                             p
+                        1+ x
+
+
+
+
+1.   p' = 101.325 kPa
+              x2      0.9062
+      Kp =         =           = 4.56
+             1- x 2 1 − 0.9062
+
+
+
+
+     Kx = Kp p ∆ ; p' = 101.325 kPa; ∆n = 1; Kx = 4.56
+                - n
+2.
+                c RT  ∆n
+      Kc = K p  0           R = 8.314 Jmol-1 K -1; c 0 = 1mol dm-3 ; T = 400 K
+                p0 
+     Kc = 0.139
+
+
+
+
+       x2      Kp   4.56
+3.         2
+             =    =
+      1- x     p     p
+
+              x2      4.56
+     a)           2
+                    =      = 0.912             x = 0.69
+             1- x      5
+
+              x2      4.56
+     b)           2
+                    =      = 0.456             x = 0.56
+             1- x      10
+
+              x2      4.56
+     c)           2
+                    =      = 0.0912            x = 0.29
+             1- x      50
+
+              x2      4.56
+     d)           2
+                    =      = 0.0456            x = 0.21
+             1- x     100
+
+              x2      4.56
+     e)           2
+                    =      = 0.0228            x = 0.15
+             1- x     200
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,        281
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

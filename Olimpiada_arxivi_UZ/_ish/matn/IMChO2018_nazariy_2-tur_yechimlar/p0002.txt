@@ -1,0 +1,58 @@
+52nd International Mendeleev Olympiad, 2018                                                                                                     Minsk
+2nd theoretical tour                                                                                                                         Solutions
+      Amino group is the only reactive moiety in the side chain of L-lysine. Its interaction with the
+CH2=C fragment of the dehydroalanine residue leads to protein cross-linking via L-lysinoalanine
+(X) residue:
+                                                                                                    R1
+                         R1                             O                                                                               R4
+                                                                R4                            HN         O                     HN
+                                                            N                            H
+                 HN           O                                                          N
+             H                            +                 H                   R2                                       N              O
+             N                                O        NH                                                                H
+        R2                              NH2                                                  O                                HN        O
+                 O                                R3
+                                                                                                                                   R3
+      Since dehydroalanine is optically inactive, two stereoisomers of X are formed (1 point for
+each structure of X and Y, 3 points in total):
+                         NH2                           COOH                          NH2                                     COOH
+
+               HOOC                       N             O       +       HOOC                                 N           O
+                                          H                                                                  H
+                                                  NH2 (1)                                                            NH2 (2)
+4.    (1.5 points)
+
+                              NH2                               NH2             H2O           NH3                    O
+                     O                                  O                                                O
+                                  CH2                               CH3                                                  CH3
+                         O                                  O                                                    O
+5.    The dehydroalanine residue can be formed because of elimination of H2O and H2S molecules
+in the presence of hydroxide ions from the residues of canonical amino acids serine (Ser) and
+cysteine (Cys), respectively. Note that these amino acids are similar to Y with respect to the
+hydrocarbon skeleton (0.75 point for each amino acid, 1.5 points in total):
+                                          COOH                                                   COOH
+                                  HO                                            HS
+                                                  Ser                                                    Cys
+                                        NH2                                                  NH2
+6.    The net formulas of Z1 and Z2 are:
+                                                            41.71 5.43 35.53 13.33
+Z1                            n(C):n(H):n(N):n(O) = 12.01:1.008:16.00:14.01 = 12:17:7:3
+                                                             45.57 5.10 40.47 8.86
+Z2                             n(C):n(H):n(N):n(O) = 12.01:1.008:16.00:14.01 = 6:8:4:1
+
+      Taking into account similarity of Z1 and Z2 structures, their molecular formulae are
+С12H17N3O7 and С12H16N2O8, respectively. The 2'-deoxyribose residue is intact towards
+glycidamide action. Since epoxides readily react with nucleophiles with the ring opening, whereas
+Z2 is a 2'-deoxyuridine residue, the general formula of Z2 is given as:
+                                                                 O
+                                                                                     R
+                                                                        N
+                                                                                OH
+                                                  HO                N       O
+                                                            O
+                                                                                     Z2
+                                                        OH
+
+
+
+                                                                -2-

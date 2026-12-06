@@ -1,0 +1,35 @@
+                                                                      Q25-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                        English (Official)
+
+Gentian goes Chemistry
+Gentian is a flowering plant occurring in mountainous habitats, which typically has violet or vivid blue
+trumpet-shaped flowers. Its root is used as a characteristic flavoring for distilled beverages like gen-
+tian liqueur produced in the Alps. The gentian root can also serve as feedstock for a variety of natural
+products. Loganin, a monoterpene glucoside occupying a central position in the biosynthetic pathway
+towards structurally similar alkaloids, has been isolated from natural gentian samples.
+
+
+
+
+    25.1    Calculate the number of possible stereoisomers of loganin. How many possible
+            stereoisomers remain if you ignore all stereocenters at the sugar moiety?
+
+To ascertain the structure of a newly identified natural product, especially its stereochemistry, it was a
+common technique to compare characteristic data (melting point, optical rotation, IR, ...) with molecules
+of an established structure. Degradation of the loganin aglycone to olefins C and D allowed for com-
+parison with literature-known olefins to identify the single stereoisomer present in nature and depicted
+above.
+
+
+
+
+    25.2    Give the structures for molecules A to D. Take into consideration that the hemiacetal is
+            more reactive towards etherification under the given conditions.
+
+The first (formal) total synthesis of loganin was accomplished by Swiss chemist George Büchi. After an
+initial [2+2] cycloaddition, the central 5/6-fused bicycle was constructed via a retro-aldol reaction, the
+formal reverse of the aldol reaction.

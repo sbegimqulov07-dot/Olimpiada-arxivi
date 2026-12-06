@@ -1,0 +1,50 @@
+                            Analytical Chemistry Experiment
+                 TITRATION OF ASCORBIC ACID WITH POTASSIUM IODATE
+
+
+Introduction
+Ascorbic acid (vitamin C, C6H8O6, symbolized below as AscH2) is a weak acid and undergoes
+the following dissociation steps:
+       AscH2       AscH + H+          Ka1 = 6.8105
+       AscH       Asc2 + H+          Ka2 = 2.71012
+Ascorbic acid is readily oxidized to dehydroascorbic acid according to the half reaction:
+       C6H8O6        C6H6O6 + 2H+ + 2e
+
+                       HO         OH                                O        O
+
+
+              HO            O      O                      HO            O     O
+                      OH                                          OH
+               Ascorbic acid (C6H8O6)                  Dehydroascorbic acid (C6H6O6)
+
+A typical titrant used for the redox titration of ascorbic acid is potassium iodate, KIO3. If the
+titration is carried out in 1 M HCl medium, then the reaction proceeds as follows:
+       3C6H8O6 + IO3        3C6H6O6 + I + 3H2O
+The end point is detected by the reaction of the first excess of iodate with iodide ions already
+present in the solution, producing I2 which colours starch indicator blue:
+       IO3 + 5I + 6H+         3I2 + 3H2O
+
+Principle of the method
+Ascorbic acid will be titrated by using a solution of potassium iodate of known concentration. The
+titration will be carried out in 1 M HCl, while starch solution will be used as indicator to detect
+the end point.
+
+Solutions
+1. Solution of potassium iodate of known concentration.
+   Make a note here of the concentration written on the bottle:
+                                Molarity of KIO3 =             M
+2. Solution of 2 M HCl
+3. Starch solution
+
+Risk and Safety Information
+Potassium iodate
+Formula                     KIO3
+Molecular weight            214.00
+Melting point               560 oC
+Density                     3.930 g/cm3
+R8          Contact with combustible material may cause fire
+R36/38      Irritating to eyes and skin
+R42/43      May cause sensitisation by inhalation and skin contact
+
+
+                                                  12

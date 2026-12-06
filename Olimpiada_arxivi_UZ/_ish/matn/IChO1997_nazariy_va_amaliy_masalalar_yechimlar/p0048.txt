@@ -1,0 +1,28 @@
+                                 SOLUTION 7 (continued)
+
+Entropy S is a function of two variables of state. Since in Process 1 the known variables are T
+and P, expression of S is chosen as S(T,P).
+
+
+Ssys = S1 + S2 and C p  C v  R = 28.66 + 8.314 = 36.97 J K-1 mol-1
+
+                T2       P                  239            1
+S1  nC p ln       nRln 2  1.0(36.97) ln      8.314ln
+                T1       P1                 300           100
+     = -8.40 + 38.29 = 29.89 J K-1
+
+For the phase transition (constant temperature), by definition S2 = Q/T
+Since the pressure is constant in this case, Q/T = Qp/T = H/T
+
+        H 2 (0.1)(20420)               H 2 (0.1)(20420)
+S2                       8.54 S2                     8.54 J K-1
+         T         239                    T         239
+
+
+
+Ssys = 29.89 - 8.54 = 21.35 J K-1
+
+
+
+
+                                        - 19 -

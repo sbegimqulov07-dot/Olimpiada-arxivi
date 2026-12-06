@@ -1,0 +1,49 @@
+                                                 SOLUTION 6
+
+a)
+i)     The PtCl62- anion consists of a Pt(IV) centered in a regular octahedron of Cl- ions. The
+       PdCl42- anion consists of a Pt(II) centered in a square of Cl- ions.
+
+
+                                                  2-
+                                    Cl                                                  2-
+                            Cl              Cl                    Cl             Cl
+                                    Pt                                   Pd
+                          Cl              Cl                    Cl            Cl
+                                    Cl                                 PdCl 2-
+                                                                           4
+                                 PtCl 62-
+ii)    Like PdCl42-, Pd(NH3)2Cl2 is also square planar. However, in this case there are two distinct
+       ways in which the two different substituent groups (ligands) can be arranged. One places the
+       two Cl- on adjacent corners of the square (and axiomatically, the two NH3 on the other two
+       adjacent corners). This arrangement is called the cis isomer. The second arrangement has the
+       pairs of the same ligand placed on diagonally opposite corners of the square. This arrangement
+       is called the trans isomer. There are only these two stereoisomers possible for a monomeric
+       form of the complex.
+
+                               Cl              NH3               H3N               Cl
+                                     Pd                                  Pd
+                           Cl               NH3                  Cl             NH3
+                                    cis          Pd(NH 3) 2Cl2          trans
+
+
+iii)   The FeSO4 [i.e. Fe(II)] acts as a reducing agent. Under the conditions used in the process, the
+       Fe(II) is a strong enough reducing agent to reduce Au(III) to Au(0), but not to reduce Pd(II) or
+       Pt(IV).
+
+
+                 HAuCl4 + 3 FeSO4                Au(0) + HCl + FeCl3 + Fe2(SO4)3
+
+iv)
+                   Pd(NH3)2Cl2 + O2                Pd(0) + N2 + 2H2O + 2HCl
+                                    Pd2+ + 2e  Pd0 reduction
+                                    2O0 + 4e  2O2- reduction
+                                     2N3- - 6e              2N0 oxidation
+
+
+                                                        or
+
+
+
+
+                                                       - 14 -

@@ -1,0 +1,47 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+                     [MLm(n-m)+ ]
+              βm =
+                     [Mn+] [L –]m
+
+       by substituting, for [L–], the parameter αL– CT(L), where CT(L) indicates the total
+       concentration of L in all forms in solution [whether as HL or as L– or as MLi(n-i)+]
+       and αL– is that fraction of 'total L' which is in the appropriate form of L–. Such an
+       approach is often used, for example, in titrimetric analysis involving EDTA, since
+       EDTA ("H4Y") is a weak tetraprotic acid which is capable of effective
+       complexation reactions only in its fully deprotonated form, Y4–. It can be shown
+       that αY4– has the form
+
+                                           αY4– =
+                                     Ka,1 Ka,2 K a,3 Ka,4
+
+      [H+]4 + Ka,1[H+]3 + Ka,1 Ka,2[H+]2 + Ka,1 Ka,2 Ka,3[H+] + Ka,1 Ka,2 Ka,3 Ka,4
+
+
+       where Ka,i is the ith acid dissociation constant of EDTA (values are, respectively,
+       1.02 × 10-2, 2.14 × 10-3, 6.92 × 10-7, and 5.50 × 10-11).
+a).    Determine values for the parameter αY4– at pH's of, respectively, 2, 6, and 10.
+       What is the concentration of the fully deprotonated anion Y4–, in a 500 mL
+       solution containing 3.252 g of EDTA at each of these pH values?
+b).    The complex formation constant KY, for complexation of Mn+ with Y4–, has
+       values of 6.3 × 1021 (Hg2+), 2.1 × 1014 (Fe2+), and 5.0 × 1010 (Ca2+). Which of
+       these metal ions will form EDTA complexes at better than 99.9% yield, in a
+       solution containing 5.00 × 10-3 mol L-1 total EDTA buffered to a pH of
+       i).    2
+
+       ii).   6
+
+       iii). 10?
+
+c).    The mercuric ion, Hg2+, has a high affinity for chloride:
+              Hg2+ + 4Cl–                HgCl42–,
+
+       for which the formation constant is βCl = 3.98 × 1015. For a solution containing
+       0.5 mol L-1 total chloride and 5.00 × 10-3 mol L-1 total EDTA, determine the
+       fraction of Hg existing as the free ion, as the tetrachloride anion, and as the EDTA
+       complex, at a pH of
+       i).    2
+
+       ii).   6
+
+24                                                          Melbourne, Australia, July 1998

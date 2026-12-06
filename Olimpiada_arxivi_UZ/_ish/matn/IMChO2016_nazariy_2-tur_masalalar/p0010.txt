@@ -1,0 +1,46 @@
+50th International Mendeleev Olympiad, 2016                                                                     Moscow
+2nd theoretical tour                                                                                           Problems
+Problem 2
+ E                                                          The Born - Haber cycle based on Hess law, is a
+               2+      -
+           A        + 2e + 2Cl(g)                   convenient         graphical        method   for     studying   the
+
+           A2+ + 2e- + Cl2 (g)
+                                      V    VI       thermodynamics of chemical reactions. Such a cycle for the
+
+                                            B       formation reaction of the chloride of metal A, which
+                                                    comparing two ways of this process – from simple
+                                 III, IV
+                                                    substances (I) and an ideal gas of ions of the substance
+           A (g) + Cl2 (g)
+                                                    (VII), is shown in left figure. The latter passes through the
+
+                                 II         VII     stages: sublimation of A (II), ionization of A (III, IV),
+           A (s) + Cl2 (g)                          dissociation of chlorine (V), ionization of chlorine atoms
+                             I                      (VI).
+            ACl2 (s)
+                               Stage                  II           III       IV            V       VI
+                           Energy, kJ/mol            164          549       1064          243     -349
+      Upon dissolution of the carbonate of metal A in the hydrochloric acid 69.7 kJ of heat is
+absorbed ACO3(s) + 2HCl(l) = ACl2(sol) + CO2(g) + H2O(l). АСl2 crystallizes from the solution as
+hexahydrate. For it’s decomposition with the aim of obtaining anhydrous salt it is necessary to
+spend 344.3 kJ of heat.
+1.    а) Calculate the lattice energy (Еlat) АСl2. б) Write the composition of the particles
+corresponding to state В.
+       Compound                   ACO3(s)         ACl2(sol)      H2O(l)      H2O(g)         ACl2∙6H2O(s)      CO2(g)
+     ∆fH0298, kJ/mol               -1220           -805.4        -285.8      -241.8           -2624           -393.5
+      Metal A with a density of 2.54 g/cm3 has a cubic face-centered crystal lattice. The radius of
+atom A is equal to r = 0.217 nm.
+2.    а)        Express r through the parameter а of the unit cell.                b)     Determine А.
+      The above cycle describes the processes that occur at a fixed temperature, pressure and other
+parameters. Building of three-dimensional Born - Haber cycle with changeable external parameters
+allows to predict the most thermodynamically favored route of complex chemical reactions. In the
+following figure, as an example, a diagram of a simple reaction between metal A and hydrochloric
+acid at three different temperatures of 348, 298 and 170 K (the scale of energy is not respected) is
+shown. At 170 K chlorine and hydrochloric acid are the liquids.
+Description: QT ≡ ∆rH0T; a = ∆fH0348(HCl, g); c = [∆Hlat + 3RT]; f = [Cp(A2+, g) + 2Cp(Cl-, g) +
+2Cp(H2, g)]∆T; g = [Cp(ACl2, s) + Cp(H2, g)]∆T; h = ∆fH0298(HCl, g) = -92.3 kJ/mol;
+j = [∆Hlat + 3RT]; о = ∆fH0170(HCl, l); b = -2976 kJ/mol, e = 4.39 kJ/mol; d = 4.171 kJ/mol;
+k = -92.0 kJ/mol; l = -92.09 kJ/mol; n = -76.97 kJ/mol.
+3.    Write the expression of the energies of processes b, d, e.
+                                                              - 10 -

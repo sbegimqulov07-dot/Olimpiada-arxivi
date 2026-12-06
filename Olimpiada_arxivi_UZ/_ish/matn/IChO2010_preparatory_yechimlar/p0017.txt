@@ -1,0 +1,46 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+quantity of the ester＝88.12 × 0.672066＝59.2225≒59.2(g)
+
+
+
+b) Ｋ＝ｐｎW/(1－ｐ)2
+
+
+
+c) From b), βｐ2－(2β＋1)ｐ＋β＝０.             As ｐ≦１, then,
+
+
+ ｐ＝[(2β＋1)－{(2β＋1)2－4β2}0.5]/2β＝[(2β＋1)－(4β＋1)0.5]/2β.
+
+
+ Since β≫１, 2β＋1≒2β and 4β＋1≒4β, therefore, ｐ＝(2β－2β0.5)/2β＝1－β-0.5.
+
+
+ Put this answer into the Carothers eq.[eq.(6)], Ｘ＝1/(1－ｐ)＝β0.5
+
+
+
+d) In order to realize Ｘ≧100, β0.5＝(Ｋ/ｎw)0.5≧100. At Ｋ＝4.00, ｎw≦4.00 x 10－4（mol）
+
+
+or 4.00 x 10－2 mol%.
+
+
+
+ NOTE: The relation between ｎw and Ｘ was estimated (at Ｋ＝4.00) and illustrated in
+
+
+ Fig.1.   In order to produce PET with Ｍ＝4.00×104 (Ｘ≒416.3), the same degree of
+
+
+ polymerization discussed before, ｎw should be less than 9.20 × 10－3 mol%. Careful
+
+ removal of water is understood to be the key point.
+
+
+
+
+Preparatory Problems                                                           16
+Solutions

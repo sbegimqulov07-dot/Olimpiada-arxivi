@@ -1,0 +1,40 @@
+52nd International Mendeleev Olympiad, 2018                                                        Minsk
+2nd theoretical tour                                                                            Solutions
+
+
+                   SECTION III. ANALYTICAL CHEMISTRY
+Problem 1 (author Beklemishev M.K.)
+1.    а. It is necessary to introduce (2.9 + 2.0) – 1.5 = 3.4 mM EDTA, or 3.4 L of 1 M solution (1 point)
+      b. Note that 6.3 = pH = рK1 of the carbonic acid, i.e. at this acidity, a half of the carbonic acid
+is in the form of H2CO3, and the other half is in the form of HCO3– (which is evident from the
+expression K1 = [H+][HCO3–] / [H2CO3]). Hence, [HCO3–] = 1.8 / 2 = 0.9 mM (1.5 points),
+[CO2] = [HCO3–] = 0.9 mM (1.5 points).
+      c. The condition for non-precipitation of the least soluble carbonate (CaCO3) will be the
+following:
+[CO32–][Ca2+] < KS, or [CO32–]·2.9·10–3 < 3.8·10–9, or [CO32–] < 1.31·10–6 М (1 point). From the
+expression for the dissociation constant of H2CO3 by the second stage K2 = [H+][CO32–] / [HCO3–]
+we can obtain: [H+] = K2·[HCO3–] / [CO32–] (1 point for the solution in general form).
+      Assuming that the concentration of hydrocarbonate is equal to the total concentration of
+carbonate, and substituting the equilibrium concentration of carbonate from the inequality (see
+above), we will have:
+[H+] = 4.8·10–11·1.8·10–3 / 1.31·10–6 = 6.6·10–8, рН 7.2 (1 point for the numerical answer).
+      To verify the assumptions made above, we can estimate the molar fractions of the forms of
+carbonic acid at pH 7.2. In the expression for the molar fraction of the carbonate ion
+                                a(CO32–) = 1 / (1 + [H+]/K2 + [H+]2/K1K2)
+the terms corresponding to carbonate, hydrocarbonate and carbonic acid are equal to unity, 1375
+and 2·10–20, respectively, i.e. hydrocarbonate is really the predominant form.
+2.    a. As stated in the problem situation, metals form stable complexes with EDTA having the
+composition of MetY(4–x)–; therefore, the reactions should be written as follows:
+                               Ca2+ + H2Y2– ® CaY2– + 2H+ (1 point) and
+                                 Mg2+ + H2Y2– ® MgY2– + 2H+ (1 point),
+or, taking into account the binding of protons by the excess of EDTA:
+                              (Ca, Mg)2+ + 3H2Y2– ® (Ca, Mg)Y2– + 2H3Y–
+      Since complexation, as we can see, is accompanied by a decrease in pH, the following
+reaction also occurs:
+                                     HCO3– + H+ ® Н2CO3 (1 point).
+      b. First of all, we may note that the added solution of Na2H2Y is acidic (its pH is 4.4; this
+value is an intermediate between рK2 и рK3 of EDTA and can be obtained from the formula for pH
+of an ampholyte: [H+] =        K 2 K 3 = 10–4.4. This is not required for the solution). As can be seen
+
+
+                                                  - 14 -

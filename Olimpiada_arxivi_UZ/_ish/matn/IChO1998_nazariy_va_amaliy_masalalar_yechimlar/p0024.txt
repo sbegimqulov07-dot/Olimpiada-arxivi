@@ -1,0 +1,73 @@
+                                                                                                      Problem 1
+
+                   It complexes the lead
+                   It reacts with the Xylenol Orange
+                                                                                                           1 mark
+1-7. Write a balanced ionic equation for the reaction that occurs in Step 7.
+         From the graph of log KMY vs pH, it can be seen that the fluoride forms a stable
+                        4+                2+
+         complex with Sn but not with Pb at pH 6, displacing EDTA:
+         SnY + n F + 2 H  SnFn
+                       -             +         (n-4)-         2-
+                                                         + H2 Y              where n is typically 4-6.
+                                                                                                           1 mark
+
+1-8. Write a balanced ionic equation that explains why the colour changed from red to
+     yellow in Step 7 of this analysis.
+         The released EDTA destroys the small amount of red PbXO complex, producing free
+         (yellow) XO. (Charge on XO ignored)
+                                     PbY
+              2-               2+        2-                             +
+         H2 Y      + PbXO                     + XO (yellow) + 2 H           or similar
+                                                                                                           1 mark
+1-9. Write a balanced ionic equation that explains why the lines on the graph of
+     log K‟MY vs pH for Pb+EDTA and Pb+EDTA+F- are coincident below pH 2.
+                           -                                                                          2+
+         Below pH 2, F is protonated and does not compete effectively with Y for Pb
+         H + F  HF or something similar.
+          +        -
+
+
+                                                                                                           1 mark
+1-10. Calculate the percentage by mass of Sn and Pb in the alloy.
+         From step 6, calculate the amount of EDTA in excess from the amount of standard
+           2+                               2+
+         Pb titrant: n(xs EDTA) = n(std. Pb )
+                                                                             -4
+         = (24.05 mL)(0.009970 mol/L)/ (1000 mL/L) = 2.398 x 10 mol
+         Next, calculate the original amount of EDTA present in a 25.00 mL aliquot of the
+         solution of dissolved alloy, n(init. EDTA)
+                                                                                  -4
+         = (25.00 mL /250.0 mL)(25.00 mL)(0.2000 mol/L)/1000 mL/L = 5.000 x 10 mol
+                                                                              2+            4+
+         Now calculate how much EDTA was consumed by the Pb                        and Sn        in a 25 mL
+         aliquot of the solution of dissolved alloy:
+                                                    -4             -4
+         n(EDTA consumed) = 5.000 x 10 - 2.398 x 10 mol
+                     -4            2+    4+
+         = 2.602 x 10 mol   = n(Pb + Sn ) in a 25 mL aliquot
+         From the titre in step 7, we calculate the amount of EDTA that is released from SnY
+                                                                                             -
+         by reaction with fluoride. (The fluoride is in large excess: 2.0 g NaF = 0.048 mol F or
+         0.3 M in the 160 mL solution)
+                                          2+
+         n(released EDTA) = n(std. Pb )
+                                                                        -4
+         = (15.00 mL)(0.009970 mol/L)/ (1000 mL/L)          = 1.496 x 10 mol
+                 4+
+         = n(Sn ) in the 25 mL aliquot, so
+              2+                                    -4            -4                 -4
+         n(Pb ) in a 25 mL aliquot = (2.602 x 10 - 1.496 x 10 ) mol = 1.106 x 10 mol
+         So in the original 0.4062 g sample of alloy:
+                                                   -4
+         m(Sn) = (250 mL/25.00 mL)(1.496 x 10 mol)(118.69 g/mol) = 0.1776 g and
+                                                   -4
+         m(Pb) = (250 mL/25.00 mL)(1.106 x 10 mol)(207.19 g/mol) = 0.2292 g
+                                  -1/2 if sum of these masses used instead of sample mass
+         The percentages of tin and lead:
+         Sn: 100 x (0.1776/0.4062) = 43.72 % and Pb: 100 x (0.2292/0.4062) = 56.42 %
+
+
+
+
+Official version                                                                                           2 of 17

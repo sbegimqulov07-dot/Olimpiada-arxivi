@@ -1,0 +1,35 @@
+written as 𝑊<= = 𝑉/ /Δ𝑉. Thus:
+                                        𝑊<= 𝑉/ /Δ𝑉 𝑉/
+                                              =       =
+                                         𝑊<     𝑉4 /Δ𝑉 𝑉4
+Now suppose that chamber A is filled with n moles of gas molecules, while no molecules are present
+in chamber B (State 1), i.e., chamber B is a vacuum. Then, the boundary wall is removed so that the
+gas in chamber A expands spontaneously throughout the entire container (State 2) at a constant
+temperature.
+
+3.   Express the change in entropy Δ𝑆 = 𝑆/ − 𝑆4 in terms of the gas constants R, V1, and V2.
+
+4.   Calculate the difference in entropy for an isothermal expansion of the two-chamber system
+     described above when chamber A is initially filled with oxygen molecules (0.30 mol). Use 𝑉4 =
+     0.10 m3 and 𝑉/ = 0.40 m3.
+
+As shown in Figure 2, let State 1 be the case in which chambers A and B, whose volumes are identical,
+are each filled with a different kind of gas molecules. Suppose that these gases are mixed isothermally
+in a chamber with the same volume as chambers A and B (State 2).
+
+
+
+
+Figure 2. Isothermal mixing of different kinds of gas molecules in chambers with the same volumes.
+
+5.   Calculate the difference in entropy associated with the mixing process.
+
+As shown in Figure 3, two kinds of gas molecules, a (na moles) and β (nβ moles), are separately filled
+into chambers A (volume VA) and B (volume VB), respectively, at a temperature T and a pressure P
+(State 1). Let State 2 represent the complete mixture of the gas molecules after removing the boundary
+wall.
+
+
+
+
+                                                  24

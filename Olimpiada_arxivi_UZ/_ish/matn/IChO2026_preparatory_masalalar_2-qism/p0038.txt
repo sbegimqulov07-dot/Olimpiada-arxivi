@@ -1,0 +1,32 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Dissociation of a photoacid in the ground and excited states can be described with a combined
+Förster and Jablonski diagram:
+
+
+
+
+S0, S1, …, Sn stand for different electronic states, each of them having multiple vibrational levels.
+ΔH and ΔH* indicate changes in the enthalpy of dissociation in the ground and excited states,
+respectively. ν1 and ν2 are the frequencies of S1 to S0 (0–0) transitions for the photoacid and its
+deprotonated form, respectively. Internal conversion (IC) is a spin-allowed non-radiative transition
+from a higher to a lower electronic state and does not show any peak in the spectra. Fluorescence,
+on the other hand, is the emission of a photon during a transition between the states with the same
+spin quantum number (for example, S1 → S0). Vibrational relaxation (VR) is a non-radiative
+transition from a higher vibrational level to a lower one in the same electronic state of the molecule.
+VR is very fast, so it occurs right after light absorption and precedes other radiative processes like
+fluorescence.
+
+In practice, transition wavelengths λ1 and λ2 are commonly used instead of corresponding
+frequencies.
+
+4.   Assuming ΔH°* − ΔH° = ΔG°* − ΔG°, derive the relationship between ΔpKa, λ1, λ2, and
+     temperature. ΔpKa = pKa − pKa*.
+5.   Determine the pKa* of the excited state (ES) of 2-naphthol at 298 K. Calculate
+     [ArOH*]/[ArO−*] at pH = 5.
+
+
+
+
+                                                  49

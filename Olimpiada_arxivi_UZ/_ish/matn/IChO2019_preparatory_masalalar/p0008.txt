@@ -1,0 +1,58 @@
+1H NMR
+
+
+Chemical shifts of hydrogen (in ppm /TMS)
+
+  phenols
+
+                                        alcohols
+
+                       alkenes
+
+                      aromatics                                     alkynes
+
+                             carboxylic acids              CH3—NR2                                 CH3—SiR3
+
+                      aldehydes                          CH3—OR                                  ketones
+
+                                                                                          CH3—CR3
+
+  11.0      10.0       9.0        8.0       7.0    6.0   5.0        4.0       3.0          2.0       1.0         0.0
+
+
+H-H coupling constants (in Hz)
+
+                     Hydrogen type                                            |Jab| (Hz)
+                        R2CHaHb                                                     4-20
+                                                                                  2-12
+                                                                         if free rotation: 6-8
+                     R2HaC—CR2Hb
+                                                                      ax-ax (cyclohexane): 8-12
+                                                                  ax-eq or eq-eq (cyclohexane): 2-5
+                                                                        if free rotation: < 0.1
+                   R2HaC—CR2—CR2Hb
+                                                                        otherwise (rigid): 1-8
+                                                                                cis: 7-12
+                      RHaC=CRHb
+                                                                              trans: 12-18
+                       R2C=CHaHb                                                0.5-3
+                     Ha(CO)—CR2Hb                                                   1-3
+                   RHaC=CR—CR2Hb                                               0.5-2.5
+
+IR spectroscopy table
+
+                   Vibrational mode                             σ (cm−1)                         Intensity
+             alcohol O—H (stretching)                          3600-3200                          strong
+         carboxylic acid O—H (stretching)                      3600-2500                          strong
+                 N—H (stretching)                              3500-3350                          strong
+
+                ≡C—H (stretching)                                3300                             strong
+                =C—H (stretching)                              3100-3000                           weak
+                 C—H (stretching)                              2950-2840                           weak
+               –(CO)—H (stretching)                            2900-2800                           weak
+
+                    C≡N (stretching)                             2250                             strong
+
+
+
+51st IChO – Preparatory problems                                                                             8

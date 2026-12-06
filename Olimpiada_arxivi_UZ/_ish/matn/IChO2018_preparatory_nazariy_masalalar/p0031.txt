@@ -1,0 +1,47 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 14. Chemical elements in fireworks
+Low explosive pyrotechnics used in fireworks contain inorganic elements in the fuel or as
+oxidizers or additives. Typical fuels are based on metal or metalloid powders and typical
+oxidizers are based on perchlorates, chlorates and nitrates with added alkali, alkaline earth and
+some transition metals. All these substances can easily be determined in an analytical
+laboratory.
+14.1 Explain the principle of qualitative flame tests used for the detection of sodium, barium
+     and lithium ions dissolved in aqueous solution. Which flame colours are associated with
+     these elements?
+Ions of alkaline earth metals and transition metals can by determined by complexometric
+titrations with EDTA, which is a weak acid with pKa1 = 2.00, pKa2 = 2.67, pKa3 = 6.16 and pKa4 =
+10.26.
+14.2 Sketch the structure of a metal–EDTA complex. Which forms of EDTA will be present in a
+     solution with a pH = 10 at molar concentration higher than 0.5% of the total?
+The determination of calcium, strontium and barium ions by the reaction with EDTA is often
+performed in the presence of an ammonium buffer, which keeps the pH of the solution around
+10.
+14.3 What is the chemical composition of an ammonium buffer? What is the role of an alkaline
+     pH in these reactions?
+A combustible mixture used in fireworks (containing zinc, magnesium, lead, and no other
+multivalent ions) in a paper cartridge was analyzed in the following three steps:
+   i.   The sample (0.8472 g) was dissolved and an excess of cyanide was added to mask the
+        zinc in solution. This mixture was titrated with 0.01983 mol dm−3 EDTA and V1 =
+        35.90 cm3 was required to reach the equivalence point.
+  ii.   Next, 2,3-disulfanylpropan-1-ol (DMP) was added and the released EDTA was titrated
+        with 12.80 cm3 of 0.01087 mol dm −3 of Mg2+ standard solution to reach the equivalence
+        point.
+ iii.   Finally, formaldehyde was introduced to release the zinc ions, which were subsequently
+        titrated with V2 = 24.10 cm3 of 0.01983 mol dm−3 EDTA to reach the equivalence point.
+14.4 Write both ionic equations for the masking and the releasing of the zinc ions.
+14.5 Explain the role of the DMP addition.
+14.6 Calculate the mass (in mg) of all three elements in 1 g of the original sample.
+14.7 10.00 cm3 of 0.0500 mol dm−3 Ca2+ solution was mixed with 50.00 cm3 of 0.0400 mol dm−3
+     EDTA in a 100 cm3 volumetric flask and after the pH was set to 6, the flask was filled up to
+     the mark with distilled water. Calculate the concentration of free Ca2+ ions in the solution.
+     Decimal logarithm of the stability constant for the complex of Ca2+ ions with EDTA is
+     10.61. Consider only the equilibria that have been mentioned so far.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        30

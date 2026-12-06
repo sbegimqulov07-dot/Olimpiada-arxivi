@@ -1,0 +1,29 @@
+                      Figure 1. Schematic illustration of the experimental setup.
+
+7.3 mL of the HB solution was titrated with the C solution, and the electromotive force was measured
+during the titration using an electrode that responds to HB. The obtained electric voltage, Ei, can be
+expressed by:
+          Ei = E° + RT/F ln[HB]                                                               (6)
+The resulting electric voltages as a function of the amount of the C solution added, Vi, are shown in
+Figure 2.
+
+
+
+
+                     Figure 2. Electric voltages during the titration of the HB solution
+                     as a function of the amount of the C solution added (Vi).
+
+The total concentration of protons, CH, and the total concentration of imidazole, Cim, can be expressed
+by:
+           CH = [HB] + [CH+]                                                                   (7)
+                           +
+           Cim = [C] + [CH ]                                                                   (8)
+In the following problems, assume that the temperature of the solutions is 25 °C.
+
+2.   First, let us consider the case where there is an excess of HB. At the point of neutralization, the
+     observed electric voltage changes drastically. This indicates that Ks is very small, and therefore
+     almost all C added prior to the point of neutralization is protonated ([C] << [CH+]).
+
+
+
+                                                  38

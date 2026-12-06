@@ -1,0 +1,42 @@
+                                                                  Preparatory Problems, Theoretical
+
+
+
+ [Pb2+] = 1.00×10-2 mol·L-1
+
+ Using Ksp, [Pb2+] [OH-]2 = 8.0×10-16                   [OH-] = 2.8×10-7 mol·L-1
+
+ Using Kw = 1.00×10-14 = [H3O+] [OH-]                   [H3O+] = 3.5×10-8 mol·L-1                     pH = 7.45
+
+
+b) Starting from the value in (b), when pH is increased to a certain value, precipitate is
+   redissolved. At what pH value does the precipitate dissolve completely?
+
+
+ At relatively high pH, solubility is predominantly represented by Pb(OH) 3- ion.
+
+ [Pb(OH)3-] = 1.00×   -2          · -1
+
+ Using Ka expression, [Pb(OH)3-][H3O+] = . ×             -15 , [H3O+] =    . ×    -13        · -1, pH = 13.00
+
+ Using Ksp, [Pb2+] = 8.00×     -14         · -1, insignificant as compared with 1.00×                  -2      · -1
+
+
+c) Write a general expression for molar solubility, s, of PbO.
+
+ s = [Pb2+] + [Pb(OH)3-]
+
+
+d) Theoretically, the minimum solubility is achieved when pH is 9.40. Calculate the molar
+   concentration of all the species and the molar solubility at this pH.
+
+ [H3O+] = 10-9.40 = . ×      -10         · -1, Using Kw = 1.00×    -14,   [OH-] = . ×            -5         · -1
+
+ From Ksp, [Pb2+] = 1.3×     -6          · -1 , From Ka, [Pb(OH)3-] = 2.5×       -6       · -1
+
+ For molar solubility, s = [Pb2+] + [Pb(OH)3-], s = 1.3×           -6 + 2.5×          -6 = 3.8×        -6      · -1
+
+
+
+
+                                                        29

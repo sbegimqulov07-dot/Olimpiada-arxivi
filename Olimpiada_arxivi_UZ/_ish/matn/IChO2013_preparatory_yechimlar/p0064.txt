@@ -1,0 +1,30 @@
+                                                                                            64
+During titration of a mixture of hydrochloric and phosphoric acids, the proton of hydrochloric
+acid and the first proton of phosphoric acid react with sodium hydroxide simultaneously. By the
+second endpoint H2PO4– is converted into HPO42–.
+
+2.     The first and second equivalence points of H3PO4 are observed at pH of about 4.7 and
+9.6, respectively. For determination of hydrochloric and phosphoric acids in their mixture, one
+can use indicators with color change around these pH values (for example, bromocresol green
+and thymol phthalein for the first and second titrations, respectively).
+
+3.     The following reaction takes place on addition of HCl to the sample:
+                             (NH4)2HPO4 + 2HCl = 2NH4Cl + H3PO4
+Formaldehyde reacts with ammonium salts to form hexamethylene tetrammonium cation:
+                             4NH4+ + 6H2CO = (CH2)6(NH+)4+ 6H2O
+The equations describing the titration of hexamethylene tetrammonium salt, hydrochloric and
+phosphoric acids with sodium hydroxide:
+                             (CH2)6(NH+)4 + 4OH– = (CH2)6N4 + 4H2O
+                                   HCl + NaOH = NaCl + H2O
+                                H3PO4 + NaOH = NaH2PO4 + H2O
+                              NaH2PO4 + NaOH = Na2HPO4 + H2O
+
+4.     A typical analysis of potentiometric titration data is shown in Fig. 2. The most steeply
+rising portion on the curve (a) corresponds to the endpoint, which can be found more precisely
+by studying dependences of the first (maximum on curve (b)) or second (zero value on curve (c))
+derivatives. In the presence of ammonium salts, the reaction corresponding to the second end
+point in H3PO4 titration
+                                  H2PO4– + OH– = HPO42– + H2O
+is overlaid by the process
+                                    NH4+ + OH– = NH3 + H2O,
+which makes the potential rise gradually rather than sharply (ammonium buffer).

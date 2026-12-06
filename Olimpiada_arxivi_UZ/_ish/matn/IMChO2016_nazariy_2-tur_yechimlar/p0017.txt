@@ -1,0 +1,45 @@
+50th International Mendeleev Olympiad, 2016                                                       Moscow
+2nd theoretical tour                                                                             Solutions
+                                           Yield, %
+                       τ, s                                            Ci, %
+                                 B       C         D         E
+                       1         0        2         0        9           11
+                       6         2       18         4       26           50
+                      12         6       22         9       38           75
+                      20        17       15        12       46           90
+                      30        40        5         2       50           97
+      b. (4 points) To describe dependence of conversion of A on contact time, consider the kinetics
+of reaction in the catalyst layer. Since A to B is irreversible first-order reaction, we can integrate the
+mass action law:
+
+
+
+where v is the reaction rate, A – concentration of A and k – rate constant, getting:
+
+
+where A0 – concentration of A at the initial time. Thus, concentration of A decrease exponentially
+with the time of passing through catalyst layer, i. e. contact time. Then, conversion of A is equal to
+
+
+
+5.    (1 point) To define how conversion of A depends on temperature we only need to calculate
+rate constants at each temperature (4). Rate constants depend on temperature via Arrhenius
+equation:
+
+
+where Ea is activation energy, T – absolute temperature, R - universal gas constant and A – pre-
+exponential factor.
+      To calculate rate constant at 210oC we divide Arrhenius equation written for T1 = 200°C to
+that for T2 = 210°C:
+
+
+
+Using the value of k1 = 7 min-1 calculated from the equation
+
+
+we obtain k2 = 9 min–1. Therefore, conversion of A at this temperature will be 60%.
+
+
+
+
+                                                  - 17 -

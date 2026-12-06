@@ -1,0 +1,45 @@
+                                                                                                                     17
+                                                   X , R             Y , R              P , R
+                                                             0                  0                   0,            (1)
+                                                    t                  t                   t
+where Δν X,R, ΔνY,R, ΔνP,R are the changes of the quantities for the substances X, Y and P in the
+reactor during time Δt. The quantity of the substance in the reactor may change due to input
+flow, chemical reaction, and output flow:
+                       X , R                            
+                                    X ,R    X ,R          X ,R                                              (2)
+                        t           t input  t reaction  t output
+The same is true for Y and P.
+        Input flow rates of the substances are
+                        X , R                               Y , R                      P , R 
+                                  f X cX , I                           fY cY , I                  0,        (3)
+                       t input                              t input                     t input
+where fX and fY are the input volumetric flows of the solutions of X and Y, cX,I and cY,I –
+concentrations of X and Y in the respective solutions.
+        Let the balanced reaction equation be
+                                                      nX X + nY Y = nP P
+where nX, nY and nP are the stoichiometric coefficients for the corresponding substances. Due to
+a chemical reaction the quantities of the substances in the reactor change with the rates
+       X , R                                Y , R                                 P , R 
+                   nX rVR                               nY rVR                                 nP rVR ,   (4)
+      t reaction                            dt reaction                             t  reaction
+where r – the reaction rate, VR – the reactor volume.
+        The output flows of the substances are:
+               X , R                             Y , R                          P, R 
+                         fO cX , R                          fO cY , R                       fO cP , R ,     (5)
+              t output                           t output                        t output
+where fO is the volumetric output flow, cX,R, cY,R and cP,R – the concentrations of substances X, Y
+and P in the reactor. Since the process is stationary and the reaction proceeds in the liquid phase,
+the output volumetric flow equals the sum of input volumetric flows:
+                                                             f O  f X  fY                                          (6)
+
+Thus the material balance equations (2) considering expressions (1) and (3)-(6) are
+                                  X , R
+                                              f X cX , I  nX rVR  cX , R  f X  fY   0
+                                   t
+                                   Y , R
+                                              fY cY , I  nY rVR  cY , R  f X  fY   0
+                                    t
+                                         P , R
+                                                      nP rVR  cP , R  f X  fY   0
+                                             t
+Hence

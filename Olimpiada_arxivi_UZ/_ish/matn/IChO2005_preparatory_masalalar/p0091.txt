@@ -1,0 +1,29 @@
+Answer 27: Enzyme Catalysis
+
+27-1    A = εbC;     ∆C = ∆A/ ∆εb;        ∆mol = ∆C x V (volume)
+                               3            -3            -8
+        [0.1 / ((27.7-9.2) x 10 )] x 5 x 10 = 2.7 x 10 mol/sec
+
+27-2    Four electrons are needed to reduce one molecule of oxygen, therefore, the oxygen
+                                     -8                  -9
+        consuming rate is 2.7 x 10 / 4 = 6.75 x 10 mol/sec
+                                                                -9                     -9               -3
+27-3    By definition, the turnover number equals 6.75 x 10 (mol/sec) / (2.7 x 10 M x 5 x 10 L).
+        Therefore, oxidase has a turnover number of 500.
+
+
+
+
+Practical Problems
+Answer 30: Identification of Unknown Solutions                       II
+1. Use the indicator to find out NaOH, HCl, and H2SO4 (confirmed by Pb2+)
+2. Find out the Na2S by the odor, and use it to find Cd2+ and Zn2+ (by precipitation. and color).
+3. By electrolysis of the four solutions remained, KI solution can be found by the trace of yellowish
+    brown (I2) formed in the anode.
+4. The color of I2 will be disappeared by Na2S2O3 solution.
+5. The concentration of unknown solution is about 0.5 M (mol/L)
+
+
+
+
+                                                   106

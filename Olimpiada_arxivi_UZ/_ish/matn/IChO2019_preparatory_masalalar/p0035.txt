@@ -1,0 +1,39 @@
+4. Show that the rate can now be written as:
+                                                 ["excess"][1] + [1]2
+                                       𝑟=𝑎                            [4]tot
+                                                       1 + 𝑏[1]
+                   𝑘1 𝑘2                         𝑘1 + 𝑘2
+where 𝑎 = 𝑘                       and 𝑏 = 𝑘
+              −1 +𝑘2 ["excess"]               −1 +𝑘2 ["excess"]
+
+
+For a given set of conditions, the values [4]tot and [“excess”] are constant, thus leaving [1] as
+the only variable. Hence, there is a direct relationship between the rate of the reaction r and the
+instantaneous concentration of one reactant [1], which can be easily accessed, for instance by
+absorbance measurements.
+Reaction calorimetry is a technique that can also be used. The heat flowing in or out of the
+reactor is measured over time, while the temperature is controlled and kept constant. Let us
+assume that only one transformation 1 + 2 → 3 is occurring in the reactor.
+5. Express the relationship between the heat flow dq(t) at a given time t evaluated during the
+   period dt, the volume V of the reactor, the reaction enthalpy rH and the rate r.
+
+By combining the results from these different experimental procedures, it is possible to
+construct reaction progress analysis graphs where the rate r is expressed as a function of the
+concentration of 1. The figure below shows experimental results for the relation between the
+rate r of the Heck reaction as a function of substrate concentration, ArX. Two different initial
+conditions with the same total catalyst concentration and [“excess”] values have been
+considered.
+
+
+
+
+                    Experiment A: [ArX]0 = 0.16 mol L‒1 and [alkene]0 = 0.24 mol L‒1
+                    Experiment B: [ArX]0 = 0.12 mol L‒1 and [alkene]0 = 0.20 mol L‒1
+
+6. For a given concentration [ArX] on the plot, which experiment yielded more product?
+   (Experiment A / Experiment B)
+7. For a given concentration [ArX] on the plot, which is the reaction in which the catalyst has
+   completed the more turnovers? (Experiment A / Experiment B)
+
+
+51st IChO – Preparatory problems                                                                35

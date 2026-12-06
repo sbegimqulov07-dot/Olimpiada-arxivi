@@ -1,0 +1,49 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 21. Fluorinated radiotracers
+Fluorodeoxyglucose, namely the 18F isotopomer 2-deoxy-2-[18F]fluorodeoxyglucose (18F-FDG),
+is a compound used in cancer diagnostics in a technique called positron emission tomography
+(PET). In this technique, the patient is treated with a radiotracer which is preferentially taken up
+by cancer cells. Upon radioactive decay, a positron is formed which rapidly annihilates with
+a nearby electron. A pair of γ-photons flying in opposite directions are produced and detected.
+This allows for the localization of the tumour with high sensitivity and spatial resolution.
+
+
+
+
+21.1 The isotope 18F is produced by a proton bombardment technique. Which isotope of which
+     element is used for the production of 18F?
+Since the amount of 18F-FDG used in PET is very low, the dose is defined by units of
+radioactivity instead of the more commonly used molar concentration.
+21.2 What is the amount of 18F-FDG (in moles) present in one dose of 300 MBq (3 × 108 s−1)?
+     The half-life of 18F is 109.771 min.
+Assume that all molecules of 18F-FDG decay to 18O-glucose, which eventually undergoes
+standard biochemical transformation into carbon dioxide and water.
+
+
+
+
+21.3 At what time point will the chemical energy of 18O-glucose, produced by the decay of
+     18
+       F-FDG, be equal to the total energy of γ-photons not yet released from the remaining
+     18
+       F-FDG? In other words, at which time point would decomposing all obtained 18O-
+     glucose into CO2 and H2O produce the same amount of energy as the radioactive decay
+     of all remaining 18F-FDG? The heat of combustion of glucose is 2 800 kJ mol−1.
+Nevertheless, 18F-FDG is not the only fluorinated radiotracer in use. Compound 1 is a
+radiotracer used in the diagnostics of Parkinson’s disease (PD). Molecule 1 binds to the
+dopamine transporter (DAT), a membrane protein characteristic of dopaminergic neurons.
+Degeneration of this class of neurons is a symptom of PD. Therefore, targeted imaging of neural
+cells expressing DAT is advantageous in the diagnostics of the neurodegenerative disorder.
+A freshly synthesized sample of K18F reacts with ditosylate A, producing monofluorinated
+precursor B. Molecule B further reacts with amine 2 to give the final radiotracer 1.
+21.4 Propose the structures of tosylates A and B. What additive X is required to render the
+     fluoride anion nucleophilic enough that the reaction runs to completion within minutes?
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu          45

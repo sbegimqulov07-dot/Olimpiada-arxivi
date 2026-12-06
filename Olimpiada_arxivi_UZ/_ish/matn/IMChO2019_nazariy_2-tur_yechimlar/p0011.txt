@@ -1,0 +1,33 @@
+53rd International Mendeleev Olympiad, 2019                                             Saint Petersburg
+2nd theoretical tour                                                                           Solutions
+
+             S                                    NH                      NH
+                     O                   HS            O          S            O
+
+                 NH                               NH                       NH
+         O                                    O                       O
+                 O                                O                        O
+                                 H2N
+                             +
+
+                            O                               O                          O
+                                 O                              O                           O
+
+
+
+      According to the reaction mechanism, the monomer should have been completely consumed
+in the presence of the equivalent amount of propylamine if the yield at the first step had been
+quantitative. Since the monomer conversion was of 90%, the yield at the first step equals 90%.
+Then, if the yield at the second step (monomer addition) was quantitative, the product would be a
+single cyclic macromolecule with the polymerization degree of 0.9·0.001·6.02·1023 = 5.4·1020. That
+of the actually formed product with the molar mass of 36050 is as low as 90 due to incomplete
+transformation at the second step. The product with the polymerization degree of 90 is formed as a
+result of exactly 89 sequential Michael reactions, followed by a process leading to the loss of
+reactivity at the 90th step. Hence, the yield at the second stage can be estimated as 89/90 = 98.9%
+(0.5 point for each step and the yield at the first step, 1 point for the yield at the second step, 2.5
+points in total).
+
+
+
+
+                                                   - 11 -

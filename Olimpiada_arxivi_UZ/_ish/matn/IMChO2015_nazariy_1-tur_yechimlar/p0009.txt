@@ -1,0 +1,42 @@
+Problem 8 (author D.G. Gulevich)
+1.   Considering the variable J as continuous, one should solve the equation dNJ / dJ = 0.
+Differentiation of by J leads to the equation (2J + 1)2 = 4kBTI / ћ2, from where
+J = (kBTI)½ – ½ = 6.69. Since the values of J can be only integer, rounding, we get J = 7
+(differentiation of equation 1 point, the value of J 1 point, 2 points in total).
+U                                            2.           a)    On the horizontal axis r = r0. At this point
+                                             U = 0. On the vertical axis U = -e, i.e. e - the depth
+                                             of the potential well. b)                 The equilibrium value of
+                                             r corresponds to the minimum energy U. Equating
+                                          r the dU / dr to zero, and solving the equation for r, we
+ 0     r0
+                                             find re = 6 2r0 (0.25 points for each r0 and ε, 0.5
+                                             points for re, 1 point in total).
+ e
+3.   For neighboring rotational levels ΔEJ = EJ+1 - EJ = Be(J + 1)(J + 2) - BeJ(J + 1) =
+2Be(J + 1). Therefore the spectrum is a series of lines spaced apart by the same distance 2Be.
+Thus, ν1 = 2Be/h = 2 ∙ 7.093∙10-24 / 6.63∙10-34 = 2.14∙1010 Hz; ν2 = 2ν1 = 4.28∙1010 Гц (1.5
+points for ΔEJ expression, 0.75 points for each ν1 and ν2 calculation, 3 points in total).
+4.   The energy difference between the levels DE = DEJn = E00 – E11 = 2Be + ћw = 2Be + ћ k / μ
+                                                                127 + 35
+     DE = 2 ∙ 2.26∙10–23 + 1.055∙10–34          239 (127 + 35) ∙ 1.66∙10–27 = 4.52∙10
+                                                                                            –23
+                                                                                                  + 7.64∙10–21
+
+                                  DE = 7.68∙10–21 J (1.5 points)
+Further l = hc / DE = 6.63∙10-34 ∙ 3∙108 / 7.68∙10-21 = 2.59∙10-5 m (1 point, 2.5 points in total)
+5.   Using the expression ω = k / μ , and the fact that k for both molecules is the same, we
+write (1.25 points):
+                               ω(81BrF)      ω( 79 BrF)        2.55×10-26
+                                 79
+                               ω( BrF)
+                                       =       81
+                                             ω( BrF)
+                                                     =         2.56×10 -26
+                                                                             = 0.998
+
+w(81BrF) = 0.998 ∙ 1326 = 1323 cm-1 (0.25 points, 1.5 points in total).
+
+
+
+
+                                                      -9-

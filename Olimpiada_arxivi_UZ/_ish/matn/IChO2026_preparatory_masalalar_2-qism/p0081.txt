@@ -1,0 +1,36 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 26. Sensing of acetaldehyde
+
+Acetaldehyde (AA) is a reactive aldehyde primarily produced in cells as a metabolic intermediate
+during ethanol oxidation:
+
+
+
+
+ADH – alcohol dehydrogenase, ALDH – aldehyde dehydrogenase.
+
+Excess AA, often resulting from impaired AA detoxification, leads to aberrant DNA, protein,
+and/or lipid damage, and increases risk of diseases such as cancer, hepatitis, and cirrhosis.
+Recently, G. Li, C. Chang et al. reported the development of a highly selective method for the
+detection of AA in living cells. In this system, AAP-1 reacts with AA to form a fluorescent product
+P by the following mechanism:
+
+
+
+
+A is an enamine, C is an inorganic byproduct, and P contains the same number of rings as
+AAP-1. The above mechanism includes [4+2] and retro [4+2] cycloaddition reactions:
+
+
+
+
+1.   Draw the structures of intermediates A–B, product P, and determine the inorganic byproduct
+     C. Note: Molecular ions of AAP-1 and P in mass spectra have peaks with masses of 494 and
+     492, respectively.
+
+
+
+
+                                                92

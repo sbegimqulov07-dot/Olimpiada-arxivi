@@ -1,0 +1,42 @@
+                                                                               Q3-3
+Preparatory Problems (Theory)
+
+
+
+                                                                                          English (Official)
+
+
+
+
+     Figure 2: a) Potential-dependent product distribution of the CO2 RR carried out over the Ag
+     foam catalyst shown in figure a-d. b) Product distribution of the CO2 RR carried out over the
+     Ag foil catalyst (reference).
+
+
+We consider a water/CO2 co-electrolysis taking place in a classical three-electrode arrangement using a
+divided electrolysis cell (anolyte and catholyte compartments are separated from each other by a mem-
+brane). In the following we focus, however, only on the cathode side of the electrolysis cell where the
+CO2RR takes place. As electrolyte we use a CO2 -saturated 0.5 M KHCO3 aqueous solution. The electrol-
+ysis potential applied to the cathode was -1.0 V vs. RHE. A silver foil (𝐴 = 10 cm2 ) served as the catalyst
+(see Figure 1a). The only products formed over the Ag foil during electrolysis were CO (𝐹 𝐸𝐶𝑂 = 76%)
+and hydrogen (𝐹 𝐸𝐻2 = 24%).
+
+    3.3      Write the balanced equations for the production of CO from CO2 (CO2 RR) and for the par-
+             asitic hydrogen evolution reaction (HER) through water splitting. For the CO2 RR consider
+             water as the proton source.
+
+
+    3.4      Calculate the (total) current density (𝑗𝑡𝑜𝑡 ; current normalized to the surface area) when 5
+             mmol carbon monoxide (CO) were produced within 10 hours of electrolysis.
+
+
+    3.5      Consider the electrolysis current density as constant. Calculate the partial current density
+             for the parasitic hydrogen evolution reaction (𝑗𝐻2 ).
+
+
+Consider a CO2 reduction over the improved Ag foam electrocatalyst. A product distribution analysis
+revealed that the total current density of the electrolysis reaction at -1.5 V vs RHE is composed of partial
+                                                               2                                         2
+current densities of methane formation (𝑗𝐶𝐻4 = −18.8 mA cm ), ethane formation (𝑗𝐶2 𝐻6 = −1.8 mA cm ),
+                                  2                                               2
+CO formation (𝑗𝐶𝑂 = −4.8 mA cm ), and hydrogen evolution (𝑗𝐻2 = −8.5 mA cm ).

@@ -1,0 +1,43 @@
+Name:                                                        Code:
+
+
+c. Graphene is a sheet of carbon atoms arranged in a two-dimensional honeycomb pattern.
+It can be considered as an extreme case of a polyaromatic hydrocarbon with essentially
+infinite length in the two dimensions. The Nobel Prize for Physics was awarded in 2010
+to Andrei Geim and Konstantin Novoselov for groundbreaking experiments on graphene.
+        Consider a sheet of graphene with planar dimensions of Lx=25 nm by Ly=25 nm.
+A section of this sheet is shown below.
+
+
+
+
+i. The area of one hexagonal 6-carbon unit is ~52400 pm2. Calculate the number of 
+electrons in a (25 nm  25 nm) sheet of graphene. For this problem you can ignore edge
+electrons (i.e., those outside the full hexagons in the picture).
+
+The number of hexagonal units in the graphene sheet:
+
+         Ar egar a p h e2 n5 e0 0p0m2
+Nu n i t s                             1 2 0 0u0n i t s
+          Ar euan i t 5 2 4 0p0m2
+2points
+
+Since each carbon atom in a graphene sheet is shared by three hexagonal units, each unit
+of the area 52400 pm2 contains 6/3=2 carbon atoms contributing 2 -electrons total.
+
+2points
+
+Therefore, 12000 units contribute 12000 pairs of -electrons.
+Answer: 24,000 electrons.
+
+1 point; total is 5 points
+
+
+ii. We can think about the  electrons in graphene as being free electrons in a 2-
+dimensional box.
+In systems containing large numbers of electrons, there is no single highest occupied
+energy level. Instead, there are many states of nearly the same energy above which the
+
+                                                                                         47
+        th
+The 44 IChO – Theoretical Examination. The official English version

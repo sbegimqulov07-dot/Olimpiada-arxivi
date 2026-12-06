@@ -1,0 +1,50 @@
+                                                                                                            33
+Problem 19. Chrysanthemic acid
+
+
+1.           Chrysanthemic acid is formed as a result of hydrolysis of its ethyl ester, F, which, in turn,
+is obtained by cyclopropanation of E with diazoacetic ester. Therefore, E is 2,5-dimethylhex-
+2,4-diene with molecular formula C8H14. This conclusion is supported by the molecular formula
+of D. Evidently, transformation of D to E is elimination of two water molecules.
+
+Eight carbon atoms of D originate from A and B. The other reaction between these compounds
+affords L containing 5 carbon atoms (N is formed from H and C7H7O2SNa; the number of
+carbon atoms in H and L is the same). The provided information strongly suggests that A is
+acetylene (C2H2). Hence, A is composed of 2, and B should be composed of 3 carbon atoms.
+Reaction between A and B was disclosed by Favorskii in 1905 as that between acetylenes and
+carbonyl compounds. It means that B is either propionic aldehyde (C2H5CHO) or acetone
+(CH3COCH3). Accounting for the structure of E, B is acetone. E is also formed through the
+Grignard reaction of acetone with the corresponding RMgBr followed by elimination of water.
+The structure of H can be unambiguously deduced from that of E – it is prenyl bromide. So, the
+natural alcohol is prenol (3-methylbut-2-en-1-ol). L is formed from A and B under the same
+reaction conditions but when A to B ratio is of 1:1. Therefore, L is 2-methylbut-3-yn-2-ol. Its
+hydrogenation in the presence of Lindlar catalyst leads to the corresponding alkene M.
+Subsequent reaction with HBr affords prenyl bromide H via nucleophilic substitution with
+double bond migration. The reaction of H with sodium 4-toluenesulfinate results in the
+corresponding sulfone N.
+                 O
+
+                 B                                H2          HO
+C2H2                     HO              OH
+         KOH, C6H6                               Pd/C                       OH
+     A   0,4-0,9 MPa               C                               D
+
+                                                                       H+
+                                                                       t
+                                              1) Mg
+                      PBr3                    2) (CH3)2CO                        N2CHCO2C2H5                    OC2H5
+               OH                      Br     3) H+, t
+                                                                                                            O
+         G                         H                               E                                   F'
+
+
+                 O
+                                                                                                                  O
+                                                                                               SO2Na
+                 B                          H2                     HBr                                           S
+C2H2                     HO                              HO                                                        O
+                                                                                      Br
+         KOH, C6H6                     Pd/BaSO4
+         0,4-0,9 MPa                   quinoline                                  H
+     A                         L                              M
+                                                                                                                 N

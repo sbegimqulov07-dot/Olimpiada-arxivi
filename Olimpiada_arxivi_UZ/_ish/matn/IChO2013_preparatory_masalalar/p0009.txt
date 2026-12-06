@@ -1,0 +1,43 @@
+IChO-2013                                                             Preparatory Problems
+
+
+Problem 2. Efficiency of photosynthesis
+
+
+Photosynthesis is believed to be an efficient way of light energy conversion. Let’s check this
+statement from various points of view. Consider the overall chemical equation of photosynthesis
+performed by green plants in the form:
+
+                                   H2O + CO2 → CH2O + O2
+
+where CH2O denotes the formed carbohydrates. Though glucose is not the main organic product
+of photosynthesis, it is quite common to consider CH2O as 1/6(glucose). Using the information
+presented below, answer the following questions.
+
+1.     Calculate the standard enthalpy and standard Gibbs energy of the above reaction at 298
+K. Assuming that the reaction is driven by light energy only, determine the minimum number of
+photons necessary to produce one molecule of oxygen.
+
+2.     Standard Gibbs energy corresponds to standard partial pressures of all gases (1 bar). In
+atmosphere, the average partial pressure of oxygen is 0.21 bar and that of carbon dioxide – 3⋅10–4
+bar. Calculate the Gibbs energy of the above reaction under these conditions (temperature 298
+K).
+
+3.     Actually, liberation of one oxygen molecule by green plants requires not less than 10
+photons. What percent of the absorbed solar energy is stored in the form of Gibbs energy? This
+value can be considered as the efficiency of the solar energy conversion.
+
+4.     How many photons will be absorbed and how much biomass (in kg) and oxygen (in m3 at
+25 oC and 1 atm) will be formed:
+       a) in Moscow during 10 days of IChO;
+       b) in the MSU campus during the practical examination (5 hours)?
+
+5.     What percent of the solar energy absorbed by the total area will be converted to chemical
+energy:
+       a) in Moscow;
+       b) in MSU?
+This is another measure of photosynthesis efficiency.
+       Necessary information:
+Average (over 24 h) solar energy absorbed by Moscow region in summer time – 150 W⋅m–2;
+
+                                                9

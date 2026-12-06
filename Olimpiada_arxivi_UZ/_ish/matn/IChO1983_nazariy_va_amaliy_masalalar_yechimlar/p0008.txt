@@ -1,0 +1,55 @@
+                          THE FIFTEENTH INTERNATIONALCHEMISTRY OLYMPIAD
+                                       Timisoara 1983, Romania
+
+
+
+
+PROBLEM 3
+     A sample containing a mixture of sodium chloride and potassium chloride
+weights 25 g. After its dissolution in water 840 ml of AgNO3 solution (c = 0.5 mol dm-3)
+is added. The precipitate is filtered off and a strip of copper weighing 100.00 g is
+dipped into the filtrate. After a given time interval the strip weights 101.52 g.
+     Calculate the mass percent composition of the mixture.
+
+
+
+
+SOLUTION
+
+
+Ar(Cu) = 63.5          Ar(Ag) = 108
+Cu + 2 AgNO3 → Cu(NO3)2 + 2 Ag
+y                                  x
+
+
+x = the quantity of deposited silver
+y = the quantity of dissolved copper
+
+
+63.5 2 × 108
+    =
+ y      x
+x – y = 101.52 – 100          x = 1.52 + y
+
+
+63.5    2 × 108
+     =
+                                                              +
+                              y = 0.63            x = 2.15 g Ag
+ y     1.52 + x
+Mass of silver nitrate:
+ 840
+     × 0.5 × 170 = 71.4 g AgNO3
+1000
+
+
+170 g AgNO3 71.4                              +
+           =                  x = 45.36 g Ag
+  108 g Ag   x
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         274
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

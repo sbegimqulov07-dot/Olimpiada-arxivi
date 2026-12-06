@@ -1,0 +1,30 @@
+                                                        Preparatory Problems
+
+Polypeptide X was sequenced using MS-MS. The masses of the b ions are shown in
+the table below:
+
+    ion          m/z            ion            m/z         ion          m/z
+
+    b1          112.2           b4             509.7       b7          872.0
+
+    b2          226.4           b5             646.7       b8          985.0
+
+    b3          412.5           b6             743.8       b9          1082.2
+
+   c) What is the sequence of Polypeptide X? You may use Mod for the modified
+      amino acid.
+
+   d) What is the mass of the modified amino acid?
+
+
+
+The 13C NMR spectra of Mod in D2O is
+shown on the right.
+
+The 1H NMR spectra, taken in an organic
+solvent, and in D2O are shown below.
+
+
+
+
+                                          34

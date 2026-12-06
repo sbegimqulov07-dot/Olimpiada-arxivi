@@ -1,0 +1,34 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Part 2. Thermodynamics of micelle formation
+The micelle formation process can be seen as an equilibrium between two states:
+                                 n[M](surfactant) ⇌ [Mn](micelle)
+                                            [M𝑛 ]     −∆r 𝐺°micelle
+                                     𝐾𝑛 =         = 𝑒      𝑅𝑇
+                                            [M]𝑛
+where n is the aggregation number, i.e. the number of surfactant molecules (further referred to as
+monomers) in the micelle; [M], [Mn] reflect the concentrations of monomers and micelles,
+respectively.
+7.   Derive the equation for the fraction of monomers present in micelles as a function of [M], n
+     and Kn.
+8.   Choose which of the suggested conditions would lead to the maximum number of monomers
+     inside the micelles. Assume that in all conditions the equilibrium constants are the same and
+     the monomer concentration is lower than 1 mol·dm−3.
+     (a) Low concentration of monomers with low aggregation number.
+     (b) Low concentration of monomers with high aggregation number.
+     (c) High concentration of monomers with low aggregation number.
+     (d) High concentration of monomers with high aggregation number.
+At the critical point, the monomers inside the micelles start to account for the largest fraction. This
+is the so-called “critical micelle concentration (CMC)”, above which the monomers will mostly be
+within the micelles.
+9.   Describe CMC as a function of aggregation number.
+The dependence of specific conductivity on the concentration of surfactant monomers is shown in
+the picture below at temperatures T1 and T2:
+
+
+
+
+10. Assuming that the Gibbs energy of micelle formation, ΔrG°micelle, and the aggregation number
+     remain constant, compare T1 and T2.
+                                                  55

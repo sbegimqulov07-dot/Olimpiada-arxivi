@@ -1,0 +1,50 @@
+                           30th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 12.
+a).   Neutral helium has 2 electrons; a 'hydrogen-like' species has only one electron.
+      Therefore, the species in question is He+.
+b).   The hydrogen spectrum obeys the relation
+                                              1  1
+                                ∆E = RH ( 2 -       )
+                                             ni nf2
+
+      and so, in the present case, the He+ lines should obey
+                                                     1      1
+                                    ∆E = RHe+ (          -     )
+                                                     4 2   nf2
+
+      which, with ∆E = hν = hc / λ, may be rearranged to yield
+                                                      1      1 -1
+                                 RHe+ = (hc / λ) (        -     ) .
+                                                      4 2   nf2
+
+      We must now attempt to fit the spectrum to such a relation. Assume that the
+      longest wavelength observed, 6558 Å (which is the least energetic transition)
+      corresponds to nf = 5; we obtain
+
+
+
+                       λ                        nf                 "RHe+"
+                  6.558 × 10-7                  5              1.35 × 10-17 J
+                  5.410 × 10-7                  6              1.06 × 10-17 J
+                  4.858 × 10-7                  7              0.97 × 10-17 J
+                  4.540 × 10-7                  8              0.93 × 10-17 J
+                  4.338 × 10-7                  9              0.91 × 10-17 J
+
+      If the assignment is correct, all transitions should yield the same RHe+ value.
+      Clearly, this is not the case: we must try again.
+      If we choose nf = 6 for the 6558 Å transition, we get
+
+
+
+                       λ                        nf                 "RHe+"
+                  6.558 × 10-7                   6             8.72 × 10-18 J
+                  5.410 × 10-7                   7             8.72 × 10-18 J
+                  4.858 × 10-7                   8             8.72 × 10-18 J
+                  4.540 × 10-7                   9             8.72 × 10-18 J
+                  4.338 × 10-7                  10             8.72 × 10-18 J
+
+
+
+
+Melbourne, Australia, July 1998                                                    61

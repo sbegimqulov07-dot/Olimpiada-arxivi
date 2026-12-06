@@ -1,0 +1,53 @@
+Laboratory task I
+
+ Do not start Laboratory Task 2 until you have finished Laboratory
+ Task 1. The experimental part of Laboratory Task 1 can be
+ completed in approximately 1.5 hours (calculation time not
+ included).
+
+A Kinetic Study of the Acid Catalysed Reaction Between Acetone and
+Iodine in Aqueous Solution
+INTRODUCTION
+
+         The reaction between acetone and iodine in aqueous solution is catalyzed by H+.
+               O                                          O
+                                             +
+                                            H                              +
+         CH3 C CH3 (aq) + I2 (aq)                  CH3 C CH2 I (aq) + H (aq) + I (aq)
+
+        In this experiment, the kinetics of the iodination is measured to determine the rate law
+of the reaction. The rate equation for the loss of I2(aq) has been shown to have the form
+                                                x y + z
+          Rate =         - d[I
+                            dt
+                              2]   = k[CH3COCH3] [I2] [H ]
+
+
+where H+ ions are the catalyst.
+         In order to determine the rate constant k and the kinetic orders x, y and z, the initial
+rate of reaction is measured.
+
+                                        x y +z
+          Initial rate     = k[CH3COCH3] 0 [I2] 0[H ] 0
+
+Where [ ]0 are the initial concentrations of acetone, I2 and H+, respectively.
+
+       If the initial rates are measured for various initial concentrations of the reactants then
+the order with respect to each reactant can be obtained.
+
+        The initial rate is obtained by measuring the decrease in the I2(aq) concentration after
+a short time interval (7.0 min. in this experiment) after the start of the reaction. Aqueous
+sodium acetate solution is added to stop the reaction after 7 minutes. The acetate ion reacts
+immediately with the H+ to produce acetic acid and so reducing the concentration of H+. The
+reaction is thus stopped as there is no catalyst present.
+        Since the reaction does not come to a complete halt, the solution should be titrated
+immediately after the addition of the sodium acetate solution.
+
+         The remaining iodine I2 (aq) is determined by titration with sodium thiosulphate,
+Na2S2O3. As the end point of the titration is approached, starch indicator is added and the
+titration is continued until the blue colour disappears.
+
+
+
+
+Task I                                 17/9/09 13:08 AM                          Page 3 of 69

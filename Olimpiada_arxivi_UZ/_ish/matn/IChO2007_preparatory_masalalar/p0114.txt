@@ -1,0 +1,56 @@
+Applying recurrence formula, we obtain: a9 > 0.7, a40 > 0.9, a437 > 0.99.
+
+
+Answer. a) n = 8; b) n = 39; c) n = 436.
+
+
+
+
+Problem 11. RADIOCARBON DATING
+
+
+1.
+                                              14
+                                               7   N + 01n ® 146 C + 11 H
+                                                      b-
+                                              14
+                                               6   C ® 147 N
+
+
+2. Dependence of the activity (a) on time:
+
+                                                    a = a0e -lt
+                             a0
+                            ln    = lt ;
+                              a
+                                ln2
+                            l=          = 1.245 × 10-4 years -1
+                                t '1/ 2
+                                               230
+                                   ln
+                            t=          480 × 1000 / 3600 = 4380 years
+                                         1.245 × 10-4
+
+3. Activity 230 Bq/kg corresponds to the following 14C/12C ratio:
+                                               m                 ln 2     m
+                             a = NAk                   w = NA                     w
+                                            M ( C)
+                                               12
+                                                                 t1/ 2 M ( 12 C )
+
+(neglecting 13C content)
+
+                    at1/ 2 M ( 12 C )       230 × 5730 × 365 × 24 × 3600 ×12
+               w=                       =                                    = 1.20 ×10-12
+                      N A m ln 2                6.02 × 10 × 1000 × ln 2
+                                                          23
+
+
+
+
+Since 6.0×10–13 / 1.20×10–12 = 1/2, one half-life time elapsed (we use the value 5568 year
+for the age determination). The archaeologists thought that the powder was made ap-
+proximately in 3560 BC.
+
+
+                                                           114

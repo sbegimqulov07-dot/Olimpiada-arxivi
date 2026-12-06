@@ -1,0 +1,47 @@
+51th International Mendeleev Olympiad, 2017                                                    Astana
+2nd theoretical tour                                                                         Problems
+molecule ends, 2'-deoxythymidines are found at the 3rd, 9th, 11th and 12th positions. All the 15
+nucleotide residues of miravirsen consecutively (without loops and omissions) bind to a fragment of
+miR-122.
+3.    Draw a single strain DNA, which, being a miravirsen analog, binds with exactly the same
+RNA fragment of miR-122 as the drug does.
+      Beside 2’-deoxynucleotide residues, miravirsen contains locked nucleotides (LNA). The
+ribose moiety and phosphate residues of the latter are modified as compared to their natural analogs.
+Thus, the compound Z with the molecular formula of C11H14N5O6SP contains 4 cycles. Being an
+adenosine-5’-monophosphate analog, Z belongs to the LNA class. Derivatives of the hereunder
+substance play the key role in the laboratory synthesis of Z:
+                                                  HO            OH
+                                                          O
+
+                                                  HO   OH OH
+4.    Deduce the structure of Z. Note that Z-based RNA is much more resistant towards hydrolysis
+than a natural one.
+5.    Indicate which method of miravirsen administration is least favorable.
+      A DNA duplex can also be modified. In 2014, researchers from University of California, San
+Diego have designed the first living thing (originating from E.coli) with 6 nitrogenous bases. A
+synthetic X-Y pair supplemented two conventional A–T and G–C ones.
+
+
+                        d5SICS, X                               dNaM, Y
+
+
+                                                                               O
+                                        N     S                      HO
+                          HO                                               O
+                                    O
+
+                                                                          OH
+                                OH
+6.    How many hydrogen bonds do exist in the complementary X-Y pair within the duplex of the
+semi-synthetic DNA?
+      In 2016, the researchers introduced changes in the nucleotides transporter and obtained a colony
+of semi-synthetic bacteria containing X–Y pair, which underwent replication with high accuracy,
+was presumed and inherited. The improvements became possible due to introduction of a diatom
+Phaeodactylum tricornutum gene into E.coli genome. The gene encodes the NTT protein, which is
+very efficient in transporting X and Y containing nucleotides from nutrient medium into the cell.
+7.    Deduce the structure of the substance W (15.00% P and 31.01% O by mass), which, being an
+X metabolite, was added to the nutrient medium and then efficiently transported by the NTT protein
+inside E.coli.
+
+
+                                                       - 11 -

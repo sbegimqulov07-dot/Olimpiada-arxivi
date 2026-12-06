@@ -1,0 +1,64 @@
+                                       31st International Chemistry Olympiad Preparatory Problems
+                                              [HOCl] = k1[OCl-/k2[I-]                       (2)
+
+
+
+                                              d[HOCl]   k 1 k 2 [OCl − ][I − ]
+      (2) in (1) ;                     rate =         =              −
+                                                                               = k1[OCl-]             (3)
+                                                 dt            k 2 [I ]
+
+              Mechanism III
+                                                                            k 1 k 2 [OCl − ][I − ]
+                                       rate                      =                                    (4)
+                                                                          k −1 [OH − ] + k 2 [I − ]
+              if k2 << k--1
+                                                       k 1 k 2 [OCl − ][I − ]
+                                       rate =                            (5)
+                                       k −1 [OH − ]
+              if k2 >> k-1 rate = k1[OCl-]                               (6)
+              Therefore, Mechanism III is the most appropriate for observed kinetic
+              behaviour when k2 << k-1
+
+      (ii)    For Mechanism III
+                       k1k 2
+              k =
+                        k −1
+              Ea = Ea1 + Ea2 – Ea-1
+                        A1A 2
+              A =
+                        A −1
+      (iv)    In a buffer solution, [OH-] is constant and rate = k[OCl-][I-],
+              therefore, the reaction is second order.
+
+      (iv)    Kw = [H3O+][OH-] ; [OH-] = Kw / [H3O+]
+                                   −    −
+              rate = k[OCl −][I ] = k [OCl-][I-][H3O+]
+                             [OH ]                    Kw
+
+      (v)     rate = k . [OCl-][I-][H3O+]
+                        Kw
+              rate = kcat[OCl-][I-]
+              kcat = . [H3O+]
+              log kcat = log k - pH
+                                       Kw
+
+
+Problem 6
+a)                     NH3
+                             +
+
+                                                                 -
+              -
+                                   S                         CO2
+      (i)     O2C                       S
+                                                             +
+                                                       NH3
+       (ii)       reducing agent
+                                   +
+                                 NH3
+                                                  -
+                                            SO3
+      (iii)          HO2C
+      (iv)      +4
+Bangkok, Thailand, July 1999                                                                                33

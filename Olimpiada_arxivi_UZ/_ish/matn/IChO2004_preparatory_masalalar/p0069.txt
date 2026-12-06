@@ -1,0 +1,59 @@
+5.3   The results in the table above show that a 10 bar change in pressure near the critical
+      temperature results in nearly double the density. Far above the critical temperature,
+      however, such a change requires higher pressures. Hence, it is useful to work near the
+      critical temperature/pressure.
+
+5.4   a) Main reaction:                     C6H5-CH2OH + ½ O2 →                            C6H5-CHO + H2O
+      b) Side reactions: C6H5-CHO + ½ O2                                       →    C6H5-COOH (Acid)
+                 C6H5-COOH + C6H5-CH2OH                                        → H2O + C6H5-CO(OCH2-C6H5) (ester)
+
+5.5   a)        CH3OH + CO2                                                →               CH3O-CO-OCH3 + H2O
+                CH3OH + COCl2                                              →               CH3O-CO-OCH3 + 2 HCl
+      b)        C4H8ONH + CO2 + Red          →             C4H8ON-CHO + Red-O
+                The reaction requires a reducing agent, e.g. hydrogen, hence:
+                C4H8ONH + CO2 + H2           →             C4H8ON-CHO + H2O
+                C4H8ONH + CO                 →             C4H8ON-CHO
+
+5.6   The advantage of using carbon dioxide is that it is not poisonous in contrast to carbon
+      monoxide and phosgene. CO2 makes the process safer. Moreover, using CO2 both as
+      reactant and as solvent is advantageous, since no additional solvent is necessary.
+      Another reason may be the reduction of the CO2-emission, but this will not be
+      significant.
+      One of the disadvantages is that CO2 is much less reactive than CO or COCl2 –
+      therefore a search for suitable catalysts is inevitable (catalysts have been found only
+      for a few reactions, such as the formylation of amines).
+
+
+
+
+Solution problem 6: Chemical Kinetics of the Peroxodisulfate Ion
+                                  -2
+6.1             -2
+                     -            O                            -2
+                O          +6                -1                O
+                              S        -1    O         +6
+                                       O                S           -2 -
+                     O                                              O
+                     -2
+                                                  O
+                                                  -2
+6.2    r = k·c(S2O82-)·c(I-)
+6.3   reaction order: 2
+      partial reaction order of S2O82-: 1
+      partial reaction order of I- : 1
+                          r                         1.1⋅ 10 −8 mol ⋅ L−1 ⋅ s −1
+6.4   k=                                     =                                         = 0.011 L ⋅ mol −1 ⋅ s −1
+           c(S 2 O82− ) ⋅ c(I− )                  0.1⋅ 10 −3 ⋅ 1 ⋅ 10 − 2 mol 2 ⋅ L− 2
+6.5   Using the Arrhenius equation we may write
+                         Ea                             Ea                         Ea  1   1
+                                                                                     − 
+                     −
+                         R ⋅T1
+                                                   −
+                                                       R ⋅T2                k     R T T 
+      k1 = A ⋅ e                 ,k2 = A ⋅ e                               ⇒ 1 = e  2 1
+                                                                            k2
+      because k1/k2 = 1/10, it follows that
+
+
+66

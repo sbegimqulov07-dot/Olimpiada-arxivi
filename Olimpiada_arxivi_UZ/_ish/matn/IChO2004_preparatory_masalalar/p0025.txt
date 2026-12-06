@@ -1,0 +1,38 @@
+The reduced mass for the highest frequency vibration in a XY4 molecule is given by
+      3mX * mY                                                               k
+µ=                   and the vibrational frequency ν is given by   2πν =         .
+     3mX + 4mY                                                              µ
+15.1 Calculate the force constant of CF4 and SiF4 and compare their relative strengths
+     with each other.
+
+The heats of formation of CF4 and SiF4 are -1222 kJmol-1 and -1615 kJmol-1.
+15.2 What kind of relation is there between them and the force constants of vibration
+     that you have calculated?
+
+The enthalpies of vaporization of carbon and silicon are 717 kJmol-1 and 439 kJmol-1.
+15.3 Take these values into account and comment on the relation between the heat of
+     formation of the gases and the vibrational frequencies again.
+
+
+
+
+Problem 16: Spectroscopy in Bioorganic Chemistry
+It is well known that strawberries help to reduce minor headaches. The substance A that is
+responsible for this effect is also used as an aroma substance in bubble gums. However, it
+does not taste like strawberries!
+5.00 g of substance A yield 2.37 g of water and 6.24 L of carbon dioxide (at 303.7 K and
+106.3 kPa). In addition, the infrared (IR), the mass (MS), the 1H-NMR, and the 13C-NMR
+spectra of the substance have been recorded:
+
+                   MS spectrum                                            IR spectrum
+
+
+
+
+              1                                                      13
+                  H-NMR spectrum                                       C-NMR spectrum
+
+
+
+
+                                                                                        23

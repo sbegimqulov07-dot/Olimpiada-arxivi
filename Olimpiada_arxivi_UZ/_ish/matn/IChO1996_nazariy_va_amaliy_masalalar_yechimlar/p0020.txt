@@ -1,0 +1,77 @@
+                                    TH
+                          THE 28         INTERNATIONAL CHEMISTRY OLYMPIAD, 1996
+
+
+
+5.7 Mixing solutions I and II gives intense blue colour. What species is characterized by
+     this colour? Write the reaction equation.
+_______________
+
+
+
+SOLUTION
+5.1 Nernst equations:
+
+                        3+    2+
+                                          Fe3+ 
+     a)     EI = E°(Fe /Fe ) + 0.0590 log
+                                           Fe2+ 
+
+                                                                    Fe ( CN) 3– 
+                                                     ) + 0.0590 log             
+                               3–               4–                           6
+     b)     EI = E°(Fe(CN)6 / Fe(CN)6
+                                                                    Fe ( CN) 4– 
+                                                                            6   
+
+5.2 The units of pre-logarithm factor: V
+
+
+
+5.3 The ratio of stability constants
+     β{Fe(CN)6 } / β{Fe(CN)6 } = 8.90×10
+                  3–                     4–              6
+
+
+
+
+     Calculations:
+      EII = E °(Fe(CN)3-
+                      6 /Fe(CN)6 ) + 0.0590 log[Fe(CN)6 /Fe(CN)6 ] =
+                               4-                     3-       4-
+
+
+
+          = E °(Fe3+ /Fe2+ ) + 0.0590 log( β1 / β 2 ) + 0.0590 log([CN- ]6 /[CN- ]6 ) +
+
+             + 0.0590 log[Fe(CN)3-
+                                6 /Fe(CN)6 ] = 0.242
+                                         4-
+
+
+
+     (where β1 and β2 are stability constants for Fe(CN)64- and Fe(CN)3-
+                                                                      6 , respectively.)
+
+
+             6 ] / [Fe(CN)6 ] = [Fe ] / [Fe ] , therefore
+      [Fe(CN)3-           4-       3+      2+
+
+
+
+     ∆E = EII - EI = 0.0590⋅log (β1 / β2), and β2/β1 = 8.90×10 .
+                                                                          6
+
+
+
+
+5.4 The ranges of variation:
+     a)     from 0 to 100
+     b)     from 0 to ∞
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2,             611
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

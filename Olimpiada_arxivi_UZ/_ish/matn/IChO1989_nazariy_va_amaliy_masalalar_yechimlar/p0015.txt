@@ -1,0 +1,72 @@
+                                              ST
+                                     THE 21        INTERNATIONAL CHEMISTRY OLYMPIAD, 1989
+
+
+
+        O                        O                                   O              Cl
+
+                     (-)                                                           32
+Cl      P             N          P        Cl                  Cl     P     N            P   Cl       +       POCl3
+
+
+       Cl                    Cl                                     Cl              Cl
+
+
+            Cl               Cl
+                      P
+                     (+)
+        Cl                  Cl
+
+
+                                                          2nd mechanism
+
+
+4.5 Specific activities                   Asp(II) = 18.6 Bq/mg,
+                                          Asp(III) = 0.18 Bq/mg,
+                                          Asp(IV) = 18.5 Bq/mg.
+      Because of Asp(II) ≈ Asp(IV) the first mechanism, proposed in d), is probable and
+                                      +
+      therefore it is PCl4 that attacks the O-atom.
+
+
+4.6 Given data: Ksp = [Mg2+][ NH+4 ][ PO3-4 ] = 10-12.6; [ NH+4 ] = 0.1;                     pH = 10; pK1 = 2.2;
+
+      pK2 = 7.2; pK3 = 12.4.
+      Exact solution:
+             2+                                +                                                 -
+      2 [Mg ] + [ NH+4 ] + [H3O ] = [ H2PO-4 ] + 2 [ HPO2-          3-
+                                                        4 ] + 3 [ PO 4 ] + [OH ]
+
+
+                           [PO3-    +
+                              4 ] [H ]
+          4 ] =
+      [HPO2-
+                              K3
+
+                [HPO2-    +
+                    4 ] [H ]   [PO3-4 ] [H+ ]2
+      [H2PO ] =  -
+                 4           =
+                   K2            K2 K3
+
+                             K sp
+         4 ] =
+      [PO3-
+                       [NH ] [Mg2+ ]
+                             +
+                             4
+
+
+                     [H+ ]2 2 [H+ ]      K
+      ⇒ 2 [Mg2+ ] =         +                                                 (
+                                     + 3  sp+ − [Mg2+ ] [NH+4 ] + [H+ ] − [OH- ]                        )
+                     K1 K 3   K3         [NH4 ]
+      etc.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                        419
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

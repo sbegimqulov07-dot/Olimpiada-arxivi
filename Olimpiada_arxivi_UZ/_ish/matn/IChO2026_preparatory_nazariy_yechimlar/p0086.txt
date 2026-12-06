@@ -1,0 +1,59 @@
+          The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 25. The equilibria in DNA
+      1. n = 4 · 4 · 1 · 1 = 16. They are: 5’-AATT-3’, 5’-TTAA-3’, 5’-ATAT-3’, 5’-TATA-3’,
+         5’-GGCC-3’, 5’-CCGG-3’, 5’-GCGC-3’, 5’-CGCG-3’, 5’-AGCT-3’, 5’-GATC-3’,
+         5’-ACGT-3’, 5’-CATG-3’, 5’-GTAC-3’, 5’-TGCA-3’, 5’-CTAG-3’, 5’-TCGA-3’.
+      2. At 10 °C:
+
+                             [ss − DNA] + 2[ds − DNA] = 1 × 10−5 M
+{                                                                                            →
+  2.44 × 104 cm−1 M −1 × 5 cm × [ss − DNA] + 2.93 × 104 cm−1 M −1 × 5 cm × [ds − DNA] = 0.89
+  [ss − DNA] = 3.23 × 10−6 M                   3.38 × 10−6
+{                         −6    → 𝐾(10 ℃) = (3.23 × 10−6 )2 = 3.24 × 105
+  [ds − DNA] = 3.38 × 10 M
+
+At 30°C:
+
+                             [ss − DNA] + 2[ds − DNA] = 1 × 10−5
+{                                                                                            →
+  2.44 × 104 cm−1 M −1 × 5 cm × [ss − DNA] + 2.93 × 104 cm−1 M −1 × 5 cm × [ds − DNA] = 1.17
+  [ss − DNA] = 8.97 × 10−6 𝑀                 5.13 × 10−7
+{                              → 𝐾(30  ℃) =                 = 6.38 × 103
+  [ds − DNA] = 5.13 × 10−7 𝑀                (8.97 × 10−6 )2
+
+
+Combining the results at different temperatures we obtain the following:
+
+ Δ 𝐻° − 283.15 × Δr 𝑆° = − 8.314 × 283.15 × ln(3.24 × 105 ) = −29870.1 J mol−1
+{ r                                                                             →
+ Δr 𝐻° − 303.15 × Δr 𝑆° = − 8.314 × 303.15 × ln(6.38 × 103 ) = −22080.9 J mol−1
+ Δ 𝐻° = −140157.0 J mol−1 = −140.2 kJ mol−1 ,
+{ r
+           Δr 𝑆° = −389.5 J mol−1 K −1 .
+
+      3. At Tm:
+
+    [ds − DNA] = 2.5 × 10−6 M             2.5 ×10−6
+{                        −6   → 𝐾(𝑇m ) = (5.0 ×10−6 )2 = 1.0 × 105
+    [ss − DNA] = 5.0 × 10 M
+
+                  −140157.0 − 𝑇m × (−389.5) = −8.314 × 𝑇m × ln(1.0 × 105 )
+
+𝑇m = 288.85 K = 15.70 ℃.
+
+      4. Dimerisation with pairing four pairs of complementary nucleotides:
+
+5’-ACCGG-3’             5’-ACCGG-3’
+     +      ⇌               ││││
+3’-GGCCA-5’              3’-GGCCA-5’
+
+
+5’-CCGGT-3’   5’- CCGGT-3’
+     +      ⇌      ││││
+3’-TGGCC-5’    3’-TGGCC-5’
+
+
+
+                                                86

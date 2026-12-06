@@ -1,0 +1,55 @@
+                     46th International Chemistry Olympiad                                            Preparatory Problem
+                          Hanoi, Vietnam – 2014                                                       Solutions
+
+
+3.
+Ignoring the volume change upon mixing and supposing that aspirin occupies
+only negligible volume:
+In the 5×10-4 M solution of acetylsalicylic acid, the concentration of NaOH =
+(5.0 × 10-3 mol L-1× 40 mL)/50 mL – 5.0 × 10-3 mol L-1 = 3.5 × 10-3 mol L-1
+
+
+4. Determine the order with respect to the concentration of aspirin and the pseudo -
+order rate constant of the reaction.
+The UV-Vis absorption obtained in the experiments is given below:
+Time/minute                        5                10         20    30                        40                    50         60             ∞
+Absorbance
+                              0.549            0.829       1.178    1.389                     1.506           1.569            1.602      1.653
+               A
+
+               1.2
+                                                                                   0.5
+
+               1.0                                                                 0.0
+
+               0.8                                                                 -0.5
+     [A - A]
+
+
+
+
+                                                                                   -1.0
+                                                                       ln(A - A)
+
+
+
+
+        8      0.6
+                                                                           8       -1.5
+               0.4                                                                 -2.0        y = -0.056x + 0.372
+                                                                                                    R2 = 0.999
+               0.2                                                                 -2.5
+
+                                                                                   -3.0
+               0.0
+                     0   10   20       30     40     50   60   70                  -3.5
+                                       t /minutes                                         0     10      20       30       40   50    60   70
+                                                                                                                 t /minutes
+
+
+                 Figure 1. Plot of (A∞ - A) versus time                              Figure 2. Plot of ln(A∞ - A) vs. t
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                                                                             169

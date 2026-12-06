@@ -1,0 +1,30 @@
+     The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+7.
+
+                                                    0.02 + 0.02
+                                 𝑒𝑒homochiral =                 = 0.04
+                                                     0.022 + 1
+
+     So, the ee of the system rises. For more significant initial conditions, ee will drastically
+     converge to 1 when chain length is increased.
+     For ee taken as 5%, the answer is 9.98%≈ 10%.
+                          [L ]−[D ]
+8. For final 𝑒𝑒homo = [Ln ]+[Dn ] > 99% ⇒ χLn > 99.5%, 𝜒D𝑛 < 0.5%
+                           n     n
+
+
+
+                                             0.525 𝑛 99.5
+                                         (         ) >
+                                             0.475     0.5
+
+                                              𝑛 > 52.89
+
+     So, 𝑛min = 53
+
+
+
+
+                                               37

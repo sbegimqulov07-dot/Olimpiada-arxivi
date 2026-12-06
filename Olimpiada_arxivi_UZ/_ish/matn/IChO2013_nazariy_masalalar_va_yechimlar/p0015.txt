@@ -1,0 +1,50 @@
+K1 
+      A  C                                                                                 0.5p
+      A C
+K2 
+      A'  C'                                                                               0.5p
+       A  C
+The rate of reaction is:
+r  k  A'  C' B
+                                                                                              0.5p
+Final expression:
+r  k  A'  C' B  kK1K2  A BC                                                      1.5p
+
+Answer:
+Order in carbonyl compound: 1                                                                 0.5p
+Order in isopropanol: 1                                                                       0.5p
+Order in the catalyst: 1                                                                      0.5p
+
+                                                                                    Total: 4.5p
+
+MSPV reaction can be used to obtain chiral alcohols, if the chiral catalyst is employed.
+For instance, Campbell et al. used the catalyst based on the chiral 2,2’-dihydroxy-1,1’-
+binaphtyl (BINOL), which is synthesized in situ from binaphtol and trimethylaluminium:
+
+
+                  OH    Al(CH3)3                 O               iPrOH                O
+                                                      Al                                    Al O
+                  OH                             O                                    O
+
+
+
+
+                                                                          (BINOL)Al(OiPr)
+                                                                                   (3)
+The chirality of BINOL is due to the sterically hindered rotation around the C-C bond.
+Though perfectly stable at room temperature, BINOL may racemize when heated.
+
+3. Which of the phenols below can form stable (at room temperature) enantiomers so that
+they can be used in the same fashion to produce a chiral catalyst?
+Warning: erroneously ticked boxes will result in penalty points
+
+Substance                          Can be used       Substance                 Can be used
+                       OH                                                OH
+                                           V
+                       OH                                                OH
+                       OCH3
+
+
+                       OCH3
+
+                                                 15

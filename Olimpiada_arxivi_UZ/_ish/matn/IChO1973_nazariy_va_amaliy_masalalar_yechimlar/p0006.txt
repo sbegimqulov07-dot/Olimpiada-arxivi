@@ -1,0 +1,69 @@
+                           THE FIFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                       Sofia 1973, Bulgaria
+
+
+
+
+PROBLEM 3
+                                  3
+     Equal volumes (10 cm ) of 0.01-molar solutions of CH3COOH and HClO were mixed
+                                                        3
+and then diluted to a total volume of 100 cm . Ionisation constant of CH3COOH is equal to
+1.8 × 10 and that for HClO is 3,7 × 10 .
+        -5                                -8
+
+
+
+
+Problems:
+Calculate:
+1. degree of ionisation for each of the acids in the solution,
+2. degree of ionisation of HClO if the diluted solution would not contain CH3COOH,
+3. pH value for the solution containing at the same time CH3COOH and HClO.
+
+
+
+
+SOLUTION
+
+     CH3COOH: K1, α1, c1
+
+     HClO: K2, α2, c2
+     c1 = c2 = 1 ×10 mol dm = c
+                      -3          -3
+
+
+
+
+              [H3O + ] [CH3COO- ]  (α + α 2 ) c × α1 c          (α1 + α 2 ) α1 c
+1.    K1 =                        = 1                       =                      (1)
+                 [CH3COOH]            (1 − α1) c                    1 − α1
+
+
+              [H3O+ ] [ClO- ]   (α1 + α 2 ) α1 c
+      K2 =                    =                                                    (2)
+                 [HClO]             1 − α2
+
+
+     K1 >> K2, therefore also α1 >> α2 and α1 + α2 ≈ α1
+              K1 (1 - α1) = α1 c
+                              2
+
+
+     c α1 + K1 α1 – K1 = 0
+          2
+
+
+                      α1 = 0,125
+     When (2) is divided by (1):
+      K2   (1 − α1 ) α 2
+         =
+      K1   (1 − α 2 ) α1
+
+     After substitution of α1: α2 = 2.94 . 10
+                                                   -4
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              53
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

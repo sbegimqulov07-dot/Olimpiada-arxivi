@@ -1,0 +1,33 @@
+IChO-2013                                                          Preparatory Problems
+
+
+                                                                      Specific viscosity of the
+     Composition         Temperature, °С          Flow time, s
+                                                                              solution
+Water                            25
+PMAA, 1 g/l                      25
+PMAA+PEG-1000                    25
+PMAA+PEG-2000                    25
+PMAA+PEG-3000                    25
+PMAA+PEG-6000                    25
+water                            40
+PMAA, 1 g/l                      40
+PMAA+PEG-1000                    40
+PMAA+PEG-2000                    40
+PMAA+PEG-3000                    40
+PMAA+PEG-6000                    40
+
+
+Questions and data analysis
+
+1.    Calculate the specific viscosity (see the explanation in Problem 34) for each of the
+measured samples.
+
+2.    Plot specific viscosity against molecular weight of PEG for each temperature.
+
+3.    Explain the dependences of the viscosity on temperature and molecular weight of PEG.
+
+
+
+
+                                             77

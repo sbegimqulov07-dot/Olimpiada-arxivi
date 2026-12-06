@@ -1,0 +1,41 @@
+4.   First, let us estimate the ocean acidification due to the rise in 𝑥@I& , ignoring chemical equilibria
+     other than those of carbonic acid. A variety of ions are dissolved in the ocean. The difference in
+     the concentration of the cations and anions originating from strong electrolytes, 𝐶@.< , appears as
+     a constant in the charge balance equation.
+
+                            [H 3 ] + 𝐶@.< = [OH . ] + [HCOK . ] + 2ŸCOK /.
+
+     Calculate the pH shift when 𝑥@I& increases from 410 to 820 ppm, with 𝐶@.< = 0.72 mM.
+
+5.   In real seawater, chemical equilibria other than those of carbonic acid affect this pH shift. Let us
+     calculate the pH shift taking into account the following ion-pair formation constant for MgCOK
+     (dissolved species):
+
+                     Mg /3 + COK /. ⇌ MgCOK                   𝐾\ = 10/.LL
+
+     The charge balance equation can be written as:
+
+                     2[Mg /3 ] + [H 3 ] + 𝐶@.< = [OH . ] + [HCOK . ] + 2ŸCOK /.
+
+     where 𝐶@.< = −105.0 mM. Use 𝐶]N = 53.0 mM as the total concentration of Mg-related species.
+     Calculate the pH when 𝑥@I& changes from 410 to 820 ppm. It may be helpful to use an
+     approximation, (1 − 𝑥).4 ~ 1 + 𝑥, for x ≪ 1. Can corals survive?
+
+
+
+Let us consider the meaning of the pH shift evaluated in Q3 and Q4 using a virtual weak acid HA
+which dissociates as follows:
+
+                                            HA ⇌ H 3 + A.
+
+with the acid dissociation constant 𝐾U = 10.K.(( (note that this constant is different from that of
+carbonic acid). A solution is prepared using a given concentration of HA, 𝐶9< , and a given
+concentration of its conjugate base salt NaA, 𝐶JU< . The pH of the solution depends on these
+concentrations. The dependence of the pH on p𝐶9< (= −log4( 𝐶9< ) and p𝐶JU< (= −log4( 𝐶JU< ) is
+shown as a contour map below. A doubling in 𝐶9< corresponds to a –0.30 shift of p𝐶9< to the left in
+this contour map.
+
+
+
+
+                                                   47

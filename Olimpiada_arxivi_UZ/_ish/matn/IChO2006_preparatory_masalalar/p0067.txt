@@ -1,0 +1,53 @@
+                                     38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 35: Synthesis of β-dimethylaminopropiophenone hydrochloride
+
+Introduction
+
+
+Prozac is a famous antidepressant, also known as the “happy drug” as it can help
+alleviate depression. The active ingredient in Prozac is fluoxetine. Fluoxetine is
+prepared from β-dimethylaminopropiophenone in a four step sequence.
+
+                                                            F3C
+
+             O
+                                                 steps
+                               CH3                                           O
+                         N
+                                                                                               CH3
+                         CH3                                                               N
+                                                                                           H
+
+
+
+
+                                                                      fluoxetin (Prozac)
+
+
+
+The target molecule can be obtained through a one-pot reaction involving three or
+more starting compounds, also known as a multicomponent reaction (MCR). Among
+MCRs classic name-reactions have developed into popular organic-chemical reactions
+in the pharmaceutical industry for the preparation of compound libraries of low
+molecular drug-like compounds. For example, the Mannich reaction is a “one pot”
+combination reaction of three synthetic fragments to make a single product. This multi-
+component reaction can be applied to the synthesis of β-dimethylaminopropiophenone,
+as paraformaldehyde and dimethylamine hydrochloride are combined in the presence
+of acetophenone to produce directly β-dimethylaminopropiophenone.
+
+
+         O                                                                       O
+                             O                   CH3
+                                                          HCl                                        CH3
+               CH3   +                 +                                                       N
+                                            HN                                                     HCl
+                         H       H                       EtOH,
+                                                 CH3                                           CH3
+
+
+
+
+                                                   67

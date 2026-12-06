@@ -1,0 +1,54 @@
+27. Przewalskin B: Medicine for the
+heart
+(±)-Przewalskin is a diterpenoid found in a Chinese plant Salvia przewalskii, a member of
+the Labiatae plants family. Many species of this widely distributed genus have been used
+for centuries as folk medicine to treat a variety of illnesses. Przewalskin, first isolated in
+2007, is used to treat cardiovascular diseases. Zhixiang Xie’s group outlined the total
+synthesis shown below.
+                      CHO
+O    O                                         1. N2H4, KOH               OHC       OTBS
+                                     A                        B                                    C
+                                               2. HCl                         LiHDMS
+
+
+
+
+                  O                                               O       COOMe                O       COOMe
+                                           CH3C(OMe)3
+ TBAF                               OH    CH3CH2COOH
+                                                                                +
+
+              H                                               H                            H
+                  D                                               E                                F
+                                                                                               O
+                                                                                           O       OH
+  NaBH4                                                                                              O
+                                         DBU
+              G + H                                     I
+                                                  C16H22O2                             H
+
+                                                                                    Przewalskin B
+
+     TBS              LiHMDS                     TBAF                 DBU
+
+                                                        F
+                      Si       Si                                     N
+     Si                    N
+                                                  N
+                           Li                                             N
+
+
+
+
+Compound A is made regioselectively via a Diels–Alder cycloaddition reaction. Then, A is
+reduced using Wolff–Kishner reduction and deprotected using HCl. Aldol condensation
+between B and protected aldehyde gave C which, after deprotection with TBAF, afforded
+a bicyclic intermediate D. The next step provided an inseparable mixture of stereoisomers
+E and F. The oxo group in both E and F can be reduced using NaBH 4 to yield stereoisomers
+G and H, respectively. This gives a new chirality center, which has the (S) configuration in
+both G and H.
+
+
+
+
+56th IChO Preparatory Problems                                                                           122

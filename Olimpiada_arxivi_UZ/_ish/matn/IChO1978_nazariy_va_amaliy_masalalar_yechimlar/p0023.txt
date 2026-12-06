@@ -1,0 +1,34 @@
+                          THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Torun 1978, Poland
+
+
+     The exact concentrations of the aqueous solutions of sodium hydroxide and
+     ammonia are determined by titrations with the volumetric solution of hydrochloric
+     acid. The exact concentration of the acetic acid solution is then determined by a
+     titration with the sodium hydroxide solution.
+2.   When the specific heat capacities of glass and thermometer are neglected the
+     neutralisation heat can be then calculated according to a simple relation:
+     ∆Hneutr. = (m1 + m2) c (T2 − T1)
+     m1 − mass of the first solution,
+     m2 − mass of the second solution,
+     c    − specific heat capacity of the solutions,
+     T1 − temperatures of the solutions before mixing,
+     T2 − temperatures of the solutions after mixing.
+     If the temperatures of the solutions before mixing are not equal then T1 will be the
+     mean temperature of both. Finally, the neutralisation heat value should be related to
+     1 mole of water formed.
+3.   The results obtained for the neutralisation of a strong base with a weak acid and vice
+     versa, as well as for the reaction of a weak acid with a weak base, are lower than
+     those obtained for the neutralisation of a strong acid with a strong base. A part of the
+     heat is consumed for ionisation of a weak electrolyte:
+                                         CH3COO− + H3O
+                                                             +
+           CH3COOH + H2O
+      A similar equation can be written for NH3.H2O.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              166
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

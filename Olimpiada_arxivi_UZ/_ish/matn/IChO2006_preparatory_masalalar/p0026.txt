@@ -1,0 +1,50 @@
+                                 38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 14: Measuring the ozone level in air
+
+Ozone both helps protect and leads to damage of life forms. As the oxygen level in the
+Earth’s atmosphere built up significantly about 2 billions years ago during which time
+the, ozone level in the upper atmosphere also increased. This ozone layer effectively
+blocked ultraviolet radiation and made life on land possible. Today, the ozone layer
+appears to be depleting - developing a large hole - thus, the fate of this layer is of great
+concern. On the other hand, ozone is a health hazard in our immediate environment at
+ground level. It is a key constituent of photochemical smog.
+    A simple method for measuring the concentration of ozone in the ground-level
+atmosphere is as follows. Air is bubbled through an acidic aqueous solution containing
+iodide and the atmospheric ozone oxidizes iodide to triiodide via the following
+unbalanced reaction:
+
+
+                         O3(g) + I−(aq) → I3-(aq) + O2(g)         (1)
+
+
+At the end of the sampling period, the triiodide concentration is determined with a UV–
+Vis spectrophotometer at 254 nm.
+    Air was bubbled for 30.0 min into 10 mL of an aqueous solution containing excess
+of KI under the following atmospheric conditions: pressure = 750 torr, temperature =
+298 K, flow rate = 250 mL min-1. The absorbance of the resulting I3- solution was
+measured in a 1.1-cm cell by using a spectrophotometer equipped with a photocell.
+The photocell resistance is inversely proportional to the light intensity. Resistance
+values for the blank and the sample solution were 12.1 kΩ and 19.4 kΩ, respectively.
+The molar absorption coefficient of the I3- solution was determined to be 2.4 x 105 M-1
+·cm-1. In various useful units, the universal gas constant is: R = 8.314472 J · K-1 · mol-1
+= 0.08205746 L · atm · K-1 · mol-1 = 62.3637 L · torr · K-1 · mol-1 = 1.987 cal · K-1 · mol-1
+
+
+14-1. Balance equation (1).
+
+
+14-2. Draw the Lewis structure for ozone.
+
+
+14-3. Calculate the number of moles of ozone in the sampled air.
+
+
+14-4. Assuming that the gases behave ideally under the conditions used, calculate the
+    concentration in ppb of ozone present in the sampled air.
+
+
+
+                                              26

@@ -1,0 +1,48 @@
+       (a) Draw all possible arrangements of camels in a camel train that is three camels
+
+       long.
+
+
+
+       (b) Draw all possible arrangements of camels in a camel train that is four camels
+
+       long.
+
+
+
+
+       When camels are tied up for the night, they are sometimes arranged side by side.
+
+       Let’s   rst   consider    a parking   arrangement      where two     camels    are side by side.
+
+       Again, Colin was a bit forgetful and didn’t pay attention to which way round he was
+
+       tying the camels. There are three possible side by side arrangements of two camels.
+
+
+
+
+       When viewed from overhead, and described going left to right, we can call these
+
+       arrangements HH, HT, and TH respectively. Again, we might think there is a fourth
+
+       possible arrangement of camels (TT), but this is the same as HH if viewed from the
+
+       other side. The HT and TH arrangements are also interesting, as they are chiral
+
+       arrangements        of   camels. Even though an individual camel is           achiral, these two
+
+       arrangements of camels are chiral overall, and they are enantiomers of each other.
+
+
+
+       (c) Draw all possible arrangements of camels when three camels are tied side by
+
+       side, indicating which arrangements are achiral and which arrangements are chiral.
+
+
+
+
+     57th IChO 2025, UAE                                                                    Page 14 of 119
+fi
+     Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

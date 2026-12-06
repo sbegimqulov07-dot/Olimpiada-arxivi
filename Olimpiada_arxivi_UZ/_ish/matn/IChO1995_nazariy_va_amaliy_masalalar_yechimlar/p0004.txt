@@ -1,0 +1,76 @@
+                                          TH
+                                 THE 27         INTERNATIONAL CHEMISTRY OLYMPIAD, 1995
+
+
+
+SOLUTION
+1.1 i)
+              2 CuCI(s) + H2O(l) → Cu2O(s) + 2 H (aq) + 2 Cl (aq)
+                                                                         +                –
+     a)
+              Cu2O(s) + ½ O 2(g) + H2O(l) + H (aq) + Cl (aq) → Cu2(OH)3Cl(s)
+                                                                    +        –
+     b)
+              2 CuCl(s) + ½ O 2 (g) + 2 H2O(l) → Cu2(OH)3Cl (s) + H (aq) + Cl (aq)
+                                                                                                      +   –
+     c)
+                   ∆G = 69 kJ mol
+                         0                        -1
+     ii)      a)
+                   ∆G = – 824 kJ mol
+                         0                                 -1
+              b)
+                   ∆G = – 755 kJ mol
+                         0                                 -1
+              c)
+     iii)     Calculation (dilute HCl solution can be considered as an ideal solution)
+              ∆rG = ∆rG + 2 RT ln [H ] [Cl ] = – 22.3 kJ mol < 0
+                             0                         +        –                    -1
+
+
+              Spontaneous: to the right
+
+
+                                 kc (T2 ) Ea  1 1 
+1.2 i)        Formula: ln                =    − 
+                                 kc (T1 ) R  T1 T2 
+                                         -1
+              Ea = 34.2 kJ mol
+     ii)      overall reaction order = 0
+              when b p(O2) ≫ 1
+                              kc b p(O2 )
+              r = kc θ =                  ; r = kc                  zero order
+                             1 + b p(O2 )
+
+1.3 i)        (C ) E > 0
+     ii)      Net cell reaction: Cu(1) = Cu(2)
+     Thermodynamic reason for choosing 3 (C) is ∆rG < 0, ∆rG = – nFE and E > 0
+
+
+1.4 r = 1.30×10
+                     –10
+
+
+     formula: a = 2 2r
+
+             4 ( 63.5 × 0.75 + 65.4 × 0.25 ) ×10−3
+      d=                                                                = 8.51×10
+                                                                                    -3           -3
+                                                                                          kg m
+                                     a3 N
+                                            A
+
+
+     r = 2.209×10
+         3               -30         3
+                                 m
+     r = 1.30×l0
+                   -10
+                         m
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                 572
+Edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

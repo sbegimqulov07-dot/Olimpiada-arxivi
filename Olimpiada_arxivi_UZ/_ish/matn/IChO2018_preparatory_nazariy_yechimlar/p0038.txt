@@ -1,0 +1,51 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 18. The fox and the stork
+Large stones
+18.1 Each layer consists of one sphere only: n = 50 / (2 × 5) = 5
+                                         4           4
+18.2 The volume of 5 spheres: 𝑉 = 5 × 3 𝜋𝑟 3 = 5 × 3 𝜋 × 53 = 2 618 cm3
+
+     The volume of cylinder: 𝑉 = 𝜋𝑟 2 × 𝑣 = 𝜋 × 52 × 50 = 3 927 cm3
+     The fraction of volume: f = 2 618 / 3 927 = 0.667, i.e. 66.7 %
+18.3 The free volume: Vfree = 3 927 − 2 618 = 1 309 cm3
+
+
+Pebbles
+18.4 Radius: r = 10 / 6 = 1.667 cm
+18.5 Number of layers: N = 50 / (2 × 1.667) = 15
+18.6 Number of spheres: n = 15 × 7 = 105
+                                              4              4
+18.7 The volume of 105 spheres: 𝑉 = 105 × 𝜋𝑟 3 = 105 × 𝜋 × (1.667)3 = 2 036 cm3
+                                              3              3
+
+     The fraction of volume: f = 2 036 / 3 927 = 0.518, i.e. 51.8 %
+18.8 The free volume: Vfree = 3 927 − 2 036 = 1 891 cm3
+
+
+18.9 The interlayer distance can be calculated as a height of a regular
+     tetrahedron formed by 4 spheres with edge a = 2 × r (the formula can be
+     simply derived from the Pythagorean theorem):
+                2                 2
+     ℎ = 𝑎 × √3 = 2 × 1.667 × √3 = 2.722 cm
+
+     The distance of the first and the last layer from the bases of the cylinder will be at minimum
+     equal to r. Thus the maximum number of layers:
+     N = (50 − 2 × r) / h + 1 = (50 − 2 × 1.667) / 2.722 + 1 = 18.14  18 layers
+18.10 The total number of spheres: each of the 9 odd layers contains 7 spheres, each of the
+      9 even layers contains 3 spheres, the total number is:
+       n = 9 × 7 + 9 × 3 = 90
+                                             4            4
+18.11 The volume of 90 spheres: 𝑉 = 90 ×       𝜋𝑟 3 = 90 × 𝜋 × (1.667)3 = 1 745 cm3
+                                             3            3
+
+       The fraction of volume: f = 1 745 / 3 927 = 0.444, i.e. 44.4 %
+18.12 The free volume: Vfree = 3 927 − 1 745 = 2 182 cm3
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu         37

@@ -1,0 +1,43 @@
+                       29th International Chemistry Olympiad Preparatory Problems
+
+   d)     Each of E, S and G are state functions and are thus independent of the pathway.
+          Therefore:
+          ∆Erev = ∆Eirrev = 0
+          ∆Srev = ∆Sirrev = nRln2
+          ∆Grev = ∆Girrev = -nRTln2
+
+
+   e)     For spontaneity and irreversibility: ∆S > 0 and ∆G < 0.
+
+   f)     From the Second Law of Thermodynamics, ∆Stotal = 0 or ∆Stotal = ∆Ssys + ∆Ssurr = 0
+
+                     dq rev
+          ∆ Ssys = ∫        = nRln 2
+                      T
+                      dq
+          ∆ Ssurr = -∫ rev = − nR ln 2
+                        T
+
+   g)     Note that if each particle has two possible states, then with No particles there are 2No
+          possible arrangements.
+          ∆S = S2 - S1
+              = klnW2 - klnW1
+              = kln(2No) - kln(1No)
+              = kln(2No)
+              = Nokln2
+              = nRln2 (since k = R/No)
+
+
+SOLUTION 32
+  a)   The process is adiabatic and thus q = 0 and thus
+
+          ∆E = -w = n Cv ∆T = 1( Cp - R)∆T = 1(28.2 - 8.314)(-30) = -597 J
+          (also ∆E = ∆H - ∆(PV) = ∆H - nR∆T = -846 - 8.314(-30) = -597 J)
+          and therefore w = +597 J.
+
+          ∆H = n Cp ∆T = 28.2(-30) = -846 J
+
+
+
+
+   Montréal Canada, July 1997                                                                        83

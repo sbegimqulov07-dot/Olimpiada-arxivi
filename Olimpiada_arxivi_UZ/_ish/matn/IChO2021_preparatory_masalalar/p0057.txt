@@ -1,0 +1,52 @@
+For certain elements A and B, the Pauling electronegativities χA and χB are defined according to the
+following equation:
+
+(χA – χB)2 = DAB – (DAA + DBB) / 2
+
+DAB: Bond dissociation energy of an A–B bond [eV]
+DAA: Bond dissociation energy of an A–A bond [eV]
+DBB: Bond dissociation energy of a B–B bond [eV]
+
+The Pauling electronegativities of hydrogen, nitrogen, and chlorine are as follows: χH = 2.10, χN = 3.04,
+χCl = 3.16. The bond-dissociation energies [kJ mol–1] are as follows: N≡N: 945, O=O: 498, N–N: 158,
+H–H: 436, H–Cl: 426, Cl–O: 206, O–H: 467.
+
+2-1. Based on these values, calculate the bond-dissociation energies DNH, DNCl, and DClCl for the N–
+     H, N–Cl, and Cl–Cl bonds, respectively.
+
+2-2. Write the molecular formulae that can apply to blanks A to D in the following sentence, and
+     calculate the numerical value that applies to blank Q.
+
+The Pauling electronegativities of nitrogen and chlorine are χN = 3.04 and χCl = 3.16, respectively, and
+thus, the polarity of the N–Cl bond can be considered to be N+–Cl–. For example, in the hydrolysis
+reaction of monochloroamine (H2NCl), it would be expected that nitrogen-containing product A and
+chlorine-containing product B will be produced based on the N+–Cl– polarization. In the actual reaction,
+however, nitrogen-containing product C and chlorine-containing product D are produced, as shown in
+the equation below. This result cannot be interpreted in terms of the Pauling electronegativities. The
+reaction between monochloroamine and water can be written as follows, and the enthalpy change in
+this reaction can be calculated as ΔH = Q [kJ] based on the values of the bond-dissociation energies,
+suggesting that this reaction should proceed endothermically.
+
+                          (eq.) H2NCl + H2O → C + D              ΔH = Q [kJ]
+
+Allred and Rochow defined electronegativity using the equation below. The Allred–Rochow
+electronegativity (χAR) depends on the values of the effective nuclear charge for the valence electrons
+(ZVEeff) and the covalent radius of the atom (r [pm]), based on the idea that electronegativity should be
+determined by the strength of the electric field on the atomic surface.
+
+                                               𝑍 ab "cc – 0.35
+                                𝜒`E = 3590 ^                  _ + 0.744
+                                                      𝑟/
+
+The effective nuclear charge (Zeff) can be estimated according to Slater’s rules as follows:
+(i) Write the electron configuration for the atom using the following pattern, in which electrons in
+      the s and p orbitals should be combined into the same group, while those in the d orbitals should
+      be independent from those in the s and p orbitals. For example, [1s], [2s, 2p], [3s, 3p], [3d].
+(ii) Identify the electron of interest and ignore all electrons in higher groups (larger “n” in [ns,np]
+      group.). These do not shield electrons in lower groups.
+(iii) Regarding the shielding experienced by an s- or p- electron, electrons within the same group
+      contribute 0.35 to the shielding, except for 1s electrons, which contribute 0.30 to the shielding.
+(iv) For the electrons in an [ns, np] group, the electrons in the n-1 group contribute 0.85 to the
+      shielding.
+(v) For the electrons in an [ns, np] group, electrons in the n-2 or lower groups contribute 1.00 to the
+                                                   54

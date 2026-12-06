@@ -1,0 +1,38 @@
+                  The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 20. Pacman, Hangman, Cageman
+
+Scientists often look for analogies in culture to explain
+their discoveries. One example of such a comparison was
+the arcade video game Pacman, popular in the 1980s and
+1990s, where the main task of the yellow ball (Pacman)
+is to eat all the dots on the map.
+
+The same task must be performed by the molecules
+Pacman 1 and Pacman 2, which must “eat” small
+molecules such as CO2, N2, or O2, catalysing their
+transformations. Pacman molecules are two catalytically
+active structural fragments connected by a linker at a
+certain angle. Inspiration for such molecules comes from
+the active site of natural cytochrome P450, which contains a porphyrin macrocycle. Porphyrin is
+a macrocycle with an 18 π-electron Hückel aromatic system, which can coordinate metal ions in
+the middle. The synthesis of Pacman 1 is shown below:
+
+
+
+
+Note: C–H bonds of porphyrin rings are not involved in chemical transformations in this problem.
+
+1.   Draw the structures of compounds B and С, if it is known that neither of these compounds,
+     nor Pacman 1–2 contain oxygen. The nitrogen content (by mass) in compounds B and C is
+     11.12% and 9.70%, respectively.
+
+Unfortunately, it was impossible to isolate Pacman 1. As a result, another approach to the stable
+Pacman 2 with two different porphyrin rings was suggested. In the mass spectrum of this
+compound, the molecular ion peak was at m/z 1535.04.
+
+
+
+
+                                               72

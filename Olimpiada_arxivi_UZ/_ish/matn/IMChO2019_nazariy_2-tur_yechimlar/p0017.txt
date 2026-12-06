@@ -1,0 +1,21 @@
+53rd International Mendeleev Olympiad, 2019                                            Saint Petersburg
+2nd theoretical tour                                                                          Solutions
+      31250 = σ0·exp(–Eg/600·kB)
+      50000 = σ0·exp(–Eg/1200·kB)
+      Then Eg ≈ 0.049 eV (2 points for the value of band gap)
+5.    Calculate the ratio of copper atoms in different oxidation states in unsubstituted Cu12Sb4S13
+tetrahedrite. Sb is in +3 oxidation state, and S is in -2 oxidation state, then from the principle of
+electroneutrality 12 copper atoms have a charge of +14, therefore, 10 copper atoms are in +1
+oxidation state, and the remaining 2 atoms in +2 oxidation state. After substitution copper by iron:
+Cu2+ exactly 1 atom remained. Iron-substituted tetrahedrite has the formula Cu12-xFexSb4S13, copper
+and iron still have a charge of +14 together, given that all iron is in +3 oxidation state, it’s not
+difficult to make the equation:
+                                   1·(+2) + (11 – x) ·(+1) + x·(+3) = 14
+                                                  x = 0.5
+      Then the formula of iron-substituted tetrahedrite is Cu11.5Fe0.5Sb4S13 (2 points for the
+composition)
+
+
+
+
+                                                   - 17 -

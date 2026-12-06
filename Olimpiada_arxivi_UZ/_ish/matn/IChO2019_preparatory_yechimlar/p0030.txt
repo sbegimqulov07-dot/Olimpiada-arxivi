@@ -1,0 +1,33 @@
+5. The number of attached ester groups counts every ester bond twice (once per attachment).
+   Consequently, we have:
+                                      2𝑁E 𝑁A           𝑁B
+                                 𝑛̅ =      =     𝑛EA +    𝑛
+                                       𝑁      𝑁         𝑁 EB
+                                                                                𝑁     3
+   A and B are mixed in a 3:4 ratio. So 3 out of 7 molecules are an A molecule ( 𝑁A = 7) and
+                                           𝑁     4
+     4 out of 7 molecules are a B molecule ( 𝑁B = 7).
+     Therefore, per molecule, the number of formed ester bonds can be expressed as:
+          3       4       24
+     𝑛̅ = 7 4 𝜁 + 7 3 𝜁 = 7 𝜁.
+
+6. To obtain a crosslinked network, a molecule should on average have more than two links
+                                                7
+   to a neighbor. Then, 𝑛̅ > 2, which means 𝜁 > 12.
+
+7.
+
+
+
+
+     U, W are protonated intermediates, given in above figure
+     V = methanol (HOCH3), X = H+ see also the above figure.
+            1    1       𝐸
+8. 𝜂(𝑇) ∝ 𝑘 = 𝐴 exp (𝑅𝑇A ) hence
+             𝐸       1
+     ln(𝜂) = 𝑅A × 𝑇 + 𝐶 where C is a constant.
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                             30

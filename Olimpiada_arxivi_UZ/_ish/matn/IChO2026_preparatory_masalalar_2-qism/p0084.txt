@@ -1,0 +1,42 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 27. Archaeal metabolism
+
+Archaea, along with bacteria and eukaryotes, constitute a distinct domain of living organisms.
+Archaea were previously grouped with bacteria, but this classification is now considered obsolete,
+as it has been established that archaea have their own independent evolutionary history and are
+characterised by many biochemical features that distinguish them from other life forms. Archaea
+appeared on Earth 3.5–4 billion years ago during the Archean Eon and have evolved continuously
+since then.
+1.   Select from the options provided a measurable, planetary-scale quantitative parameter that has
+     not changed within reasonable accuracy throughout the entire evolution of archaea and to
+     changes to which they can quickly adapt:
+     a) Chemical parameters: the concentration of a gaseous substance in the atmosphere (oxygen,
+        nitrogen or carbon dioxide), the composition of the environment (reservoirs) as the ratio of
+        various compounds (salinity, pH, buffer capacity), etc.
+     b) Physical parameters: temperature, atmospheric pressure, radioactivity, gravitational force,
+        total luminosity of the Sun.
+
+To demonstrate the differences between the three main domains of living organisms, one can cite
+as an example the quinone derivatives that play a role in oxidation-reduction processes in archaea
+(menaquinone MK-7), bacteria (menaquinone MK-10), and eukaryotes (ubiquinone, presented in
+the form of coenzyme Q10, CoQ10):
+
+
+
+
+2.   Draw the structure of the two-electron reduction product of MK-7.
+The standard biochemical redox potentials, E°’, of some redox pairs are given in the table below.
+                               Redox pair                           E°’ / V
+                               0.5 O2/H2O                            0.82
+                  cytochrome с (+3)/ cytochrome с (+2)               0.22
+                            CoQ10/CoQ10H2                            0.10
+                           fumarate/succinate                        0.03
+                           MK-10/MKH2-10                            –0.07
+                          acetaldehyde/ethanol                      –0.20
+
+
+
+
+                                                95

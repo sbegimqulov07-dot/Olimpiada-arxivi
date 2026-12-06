@@ -1,0 +1,44 @@
+                       THE THIRTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Burgas 1981, Bulgaria
+
+
+ SOLUTION
+
+(1)    S + O2 → SO2
+(2)    2 SO2 + O2 → 2 SO3
+(3)    SO3 + H2O → H2SO4
+(4)    2 KOH + H2SO4 → K2SO4 + 2 H2O
+
+           4 - 2 e- → S 2O8
+       2 SO2-             2-
+(5)
+
+(6)    SO2 + 2 KOH → K2SO3 + H2O
+(7)    K2SO3 + S → K2S2O3
+(8)    K2S2O3 + H2SO4 → K2SO4 + S + SO2 + H2O
+(9)    H2 + S → H2S
+(10) H2S + 2 KOH → K2S + 2 H2O
+(11) K2S + x S → K2S(x+1)
+(12) K2S(x+1) + H2SO4 → K2SO4 + x S + H2S
+(13) SO2 + 2 H2O + K2S2O8 → K2SO4 + 2 H2SO4
+(14) K2SO3 + H2O + K2S2O8 → 2 K2SO4 + H2SO4
+(15) K2S2O3 + 5 H2O + 4 K2S2O8 → 5 H2SO4 + 5 K2SO4
+(16) H2S + 4 H2O + 4 K2S2O8 → 5 H2SO4 + 4 K2SO4
+(17) K2S + 4 H2O + 4 K2S2O8 → 4 H2SO4 + 5 K2SO4
+(18) K2S(x+1) + (4x + 1) H2O + 4 x K2S2O8 → 5 x H2SO4 + (4x + 1) K2SO4        (+S)
+(19) SO2 + 2 H2O + I2 → H2SO4 + 2 HI
+(20) K2SO3 + H2O + I2 → K2SO4 + 2 HI
+(21) 2 K2S2O3 + I2 → 2 KI + K2S4O6
+(22) H2S + I2 → 2 HI + S
+(23) K2S + I2 → 2 KI + S
+(24) K2Sx + I2 → 2 KI + x S
+A: S             B: SO2            C: SO3            D: H2SO4
+E: K2SO          F: K2S2O8         G: K2SO3          H: K2S2O3
+I:    H2S        J: K2S            K: K2Sx           L: K2S4O6
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,          222
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

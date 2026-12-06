@@ -1,0 +1,58 @@
+                          THE TWELFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                         Linz 1980, Austria
+
+
+
+THE TWELFTH
+INTERNATIONAL CHEMISTRY OLYMPIAD
+
+LINZ 1980
+     1980
+AUSTRIA
+_______________________________________________________________________
+
+
+THEORETICAL PROBLEMS
+
+PROBLEM 1
+      The dissociation of (molecular) chlorine is an endothermic process, ∆H = 243.6 kJ mol .
+                                                                                           -1
+
+
+The dissociation can also be attained by the effect of light.
+ st
+1 question:        At what wavelength can the dissociating effect of light be expected?
+ nd
+2 question:        Can this effect also be obtained with light whose wavelength is smaller or
+                   larger than the calculated critical wavelength?
+ rd
+3 question:        What is the energy of the photon with the critical wavelength?
+      When light that can effect the chlorine dissociation is incident on a mixture of
+gaseous chlorine and hydrogen, hydrogen chloride is formed. The mixture is irradiated
+with a mercury UV-lamp (λ = 253.6 nm). The lamp has a power input of 10 W. An amount
+of 2 % of the energy supplied is absorbed by the gas mixture (in a 10 litre vessel). Within
+2.5 seconds of irradiation 65 millimoles of HCl are formed.
+ th
+4 question:        How large is the quantum yield (= the number of product molecules per
+                  absorbed photons)?
+ th
+5 question:        How can the value obtained be (qualitatively) explained? Describe the
+                  reaction mechanism.
+
+
+
+
+SOLUTION
+             c
+1.    λ1 =        from ∆H = NA h ν1 it follows that
+             ν1
+
+             c N A h 3 . 10 8 × 6.02 . 10 23 × 6.6 . 10 −34
+      λ1 =          =                                       = 4.91 . 10 − 7 m = 491 nm
+               ∆H                 2.436 . 10 5
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,               192
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

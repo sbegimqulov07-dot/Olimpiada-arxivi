@@ -1,0 +1,29 @@
+IChO-2013                                                                Preparatory Problems
+
+
+
+
+Each square box in the pictures stands for a nucleotide residue with one of the canonical nitrogen
+bases: adenine (A), guanine (G), uracil (U) or cytosine (C). Hydrogen bonds are formed
+according to the complementary principle (Chargaff’s rule) between the bases with boxes
+opposite to each other. The only exceptions are:
+-   Nucleotides with boxes filled grey: pairs are formed by either two pyrimidines or these are
+    unusual pairs A-C or G-U
+-   Nucleotides with boxes filled black: pairs are formed by two purines
+-   Nucleotides located in the middle of the upper loops and visually close to each other due to
+    way of the hairpins representation.
+The mRNA triplet (codon) identical for all three sequences is circled.
+
+Fragments of mRNA sequences belonging to different organisms are given in the hereunder
+Table in an arbitrary order. These sequences contain Elements X depicted in the above images.
+
+    №                                     Nucleotide sequence (5´→3´)
+
+    1        …GCUGCUAAUGAAGAAAUGACUAUAAAUAGAUGGGUCAUGCCUGACACGCAAAG…
+
+    2    …AGGCACUCAUGACGGCCUGCCUGCAAACCUGCUGGUGGGGCAGACCCGAAAAUCCCAC…
+
+    3       …GACGAGAUAAUGAAGAAAUGGUCCUAAACAGAUGGGUCGUUCCUGACACCCCGG…
+
+
+                                                 40

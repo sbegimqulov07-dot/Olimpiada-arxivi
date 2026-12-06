@@ -1,0 +1,60 @@
+                                                                                 XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+3.5   A polymer membrane electrolyzer facility operates at the voltage of 2.00 V and is powered by
+      a 10.0 MW wind turbine plant which was running at full power from 10 pm to 6 am. The
+      electrolysis yielded 1 090 kg of pure hydrogen. Calculate the electrolysis yield defined as the
+      mass of produced hydrogen divided by its theoretical produced mass.
+
+       Calculations:
+       Electric energy produced:
+
+                           W = P × τ = 10 × 106 W × 8 × 3 600 s = 2.88 × 1011 J
+       is sufficient to transfer the charge:
+
+                                       W   2.88 × 1011 J
+                                    Q=   =               = 1.44 × 1011 C
+                                       U        2V
+       between the electrodes. Water formation is a two-electron process. Thus, the theoretical
+       mass of hydrogen produced is:
+
+                              QM         1.44 × 1011 C
+                    mtheory =       =                  –1
+                                                          × 2.02 × 10–3 kg mol–1 = 1 507 kg
+                              |z| F   2 × 96 485 C mol
+       The efficiency of the electrolysis can be evaluated as the ratio:
+                                              mreal            1 090
+                            ηelectrolysis =           × 100% =       × 100% = 72.3%.
+                                              mtheory          1 507
+
+       ηelectrolysis =             %
+
+       7 points in total for the numerically correct final result calculated in any correct way. Some of the steps
+       may be condensed or performed implicitly. As long as this is performed correctly, full marks will be
+       scored for all elementary steps. If only the final equation for mtheory is derived correctly, but its
+       numerical value is wrong, 4 points will be scored for mtheory. If a wrong numerical subresult is used in
+       subsequent steps which are performed correctly but yield a wrong numerical value, 4 points will be
+       scored for mtheory. 0 points will be scored for any numerical (sub)result given with wrong or missing
+       units.
+       1 point for the correct formula for W
+       1 point for the numerically correct value of W
+       1 point for the correct way of calculation of Q
+       1 point for the numerically correct value of Q
+       1 point for any correct way of calculation of the theoretical amount of hydrogen
+       1 point for the numerically correct theoretical amount of hydrogen
+       1 point for the numerically correct electrolysis efficiency
+
+
+
+3.6   Calculate the mass of hydrogen required to drive the distance between Prague and Bratislava
+      (330 km) at the average speed of 100 km h−1 with a car fitted with a 310 kW electric engine
+      running on average at a 15% rate of its maximum power. Assume that the efficiency of the
+      hydrogen cell producing electrical energy is 75%, the efficiency of the electric engine is 95%,
+      and the Gibbs energy change for combustion of hydrogen fuel is ΔrG = −226 kJ mol−1.
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                         24

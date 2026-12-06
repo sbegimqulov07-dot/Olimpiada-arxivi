@@ -1,0 +1,37 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+On the other hand, another proposed mechanism, Mechanism 2, involves a concerted
+substitution step yielding intermediate 3, which is further hydrolyzed to 4 in the same fashion as
+in Mechanism 1.
+
+
+
+
+27.5 Draw the transition state structure F for the concerted substitution step 2 → 3. Use a
+     dotted line for bonds which are being formed and cleaved.
+The following experimental evidence was gathered to determine whether the transformation
+2 → 3 in the mechanism of the oxidation of zoniporide (and related nitrogen heterocycles) by
+aldehyde oxidase is stepwise (Mechanism 1) or concerted (Mechanism 2):
+   a) The kinetic isotope effect, kH / kD, for zoniporide (deuterated in quinoline position 2)
+      oxidation by aldehyde oxidase was 5.8 at 37 °C.
+   b) The introduction of electron withdrawing groups on the heterocycle core led to an
+      increase in the reaction rate and a slight decrease in kH / kD.
+27.6 Which of the two mechanisms (Mechanism 1 or Mechanism 2) of quinoline oxidation by
+     aldehyde oxidase is more plausible based on the aforementioned experimental evidence?
+     Rationalize your answer.
+The molybdenum cofactor further needs to be reoxidized to its original state. The reducing
+equivalents from one reaction are transferred, via an iron sulfide cluster cofactor and a flavin
+cofactor, to a single molecule of oxygen as the stoichiometric oxidant.
+27.7 What small molecule byproduct is formed by the reduction of O2 in this process?
+Deuterium is not the only heavy isotope of hydrogen. In theory, an even higher kinetic isotope
+effect would be expected using tritium. The isotope 3H is not used in practice to slow down the
+metabolism of drugs due to economic and safety reasons but let us at least theoretically look at
+3
+ H-zoniporide.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        58

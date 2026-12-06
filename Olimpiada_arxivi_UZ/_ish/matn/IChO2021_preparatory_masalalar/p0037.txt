@@ -1,0 +1,34 @@
+donating the hydrogen is called the ‘donor’, whereas the molecule receiving the hydrogen on the lone
+pair is called the ‘acceptor’. The hydrogen bond between two HF molecules is most stabilized when
+the lone pair of the acceptor and the H–F bond of the donor are aligned linearly. In this situation, the
+hydrogen atom is shared by the two fluorine atoms.
+
+4.   Based on this description, draw a chemical scheme for the molecular associate (HF)2. Use a dotted
+     line to represent the hydrogen bond, and show apparently the lone pairs of the accepter fluorine
+     atom.
+
+5.   In the IR spectrum, a new absorption peak corresponding to the hydrogen-bonded acceptor is
+     encountered. Does this new peak appear at a lower or higher wavenumber relative to the IR peak
+     of the isolated HF molecule? Choose the correct shift with the most appropriate reason. Consider
+     the fact that the H–F vibration becomes an F–H–F vibration with a different apparent mass, and
+     that the bond order of the H–F bond is reduced when the hydrogen atom is shared by the two
+     fluorine atoms.
+
+     (1) k becomes smaller and μ becomes smaller; a prediction of the peak shift is difficult.
+     (2) k becomes smaller and μ becomes larger, which results in a shift to a lower wavenumber.
+     (3) k becomes larger and μ becomes smaller, which results in a shift to a higher wavenumber.
+     (4) k becomes larger and μ becomes larger; a prediction of the peak shift is difficult.
+
+Active IR absorption modes are those with a vibrational energy transition of Dv = +1; such transitions
+are observed between various energy levels. At low temperature, however, only the v = 1 ¬ v = 0
+transition needs to be considered. Here, the leftward arrow indicates an upward energy transition. This
+approximation is allowed because the occupation number at v = 1, g1, is much lower than that at v = 0,
+ g 0 . As a result, higher energy transitions such as v = 2 ¬ v = 1 can be ignored.
+
+6.   Calculate the ratios g1 g0 at temperatures of 12 K and 25 °C for an absorption peak at 3953.8 cm-
+     1. The occupation number for a given level is proportional to the distribution ratio at that level.
+
+
+
+
+                                                  34

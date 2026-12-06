@@ -1,0 +1,54 @@
+     33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+          Antibonding orbital
+          Nodal surface between the nuclei. Electronic energy decreases monotonically
+          with internuclear distance. Hence bound state is not possible.
+
+b.        Re = 1.32 × 10−10 m
+          D = −1.36 – (−15.36) = 1.76 eV
+
+c.        It will dissociate to a hydrogen atom in 2s state and a bare hydrogen nucleus
+          (proton).
+
+d.        The two electrons occupy the same molecular orbital with the lowest energy.
+          By Pauli’s principle, their spins must be antiparallel. Hence the total electronic
+          spin is zero.
+
+e.        In the first excited state of H2, one electron is in ψ1 (bonding orbital) and the
+          other in ψ1 (antibonding orbital). It will dissociate into two hydrogen atoms.
+
+f.        Using the aufbau principle, in the ground state two electrons of He2 are in ψ1
+          (bonding orbital) and two in ψ1 (antibonding orbital). The bond order is
+          ½ (2 −2) = 0
+         Therefore, bound He2 is unstable and difficult to detect. However, if one or
+         more electrons are elevated from the antibonding orbital to (higher energy)
+         bonding orbitals, the bond order becomes greater than zero. This is why it is
+         possible to observe He2 in excited states.
+
+
+7.        Fission
+
+a.
+           92 U +         →             +                     +
+          235                 94                140
+                    n         38 Sr              54 Xe            2n
+
+
+          235
+           92 U     + n   →    141
+                                56 Ba       +         92
+                                                      36 Kr   + 3n
+
+b.        The net nuclear reaction is
+          235
+           92   U + n     →    94
+                               40   Zr +        140
+                                                 58   Ce + 2n + 6e − + (Q)
+
+
+          The energy released is
+
+
+          Q = [m N( 235 U) − m N ( 94 Zr) − m N ( 140 Ce) − m n − 6m e ] c 2
+
+6868                                                                         Mumbai, India, July 2001

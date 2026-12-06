@@ -1,0 +1,55 @@
+                         Fundamental Constants, Equations and Conversion Factors
+
+
+                                                                                      -27
+Atomic mass unit                              1 amu = 1.6605                    10          kg
+                                                                     23              -1
+Avogadro’s number                             N = 6.02          10 mol
+                                                                               -23              -1
+Boltzmann’s constant                           k = 1.38065            10             JK
+                                                                           -19
+Electron charge                                e = 1.6022            10          C
+                                                                           4                    -1
+Faraday’s constant                             F = 9.6485            10 C mol
+                                                                      -31
+Mass of electron                              me = 9.11         10          kg
+                                                                                          -27
+Mass of neutron                               mn = 1.67492716                    10             kg
+                                                                                          -27
+Mass of proton                                mp = 1.67262158                    10             kg
+                                                                 -34
+Planck’s constant                             h = 6.63          10         Js
+                                                            8         -1
+Speed of light                                c=3       10 m s
+Nernst equation (T = 298 K)                    E = E˚ – (0.0592 / n) log K
+
+Clausius-Clapeyron equation                   ln P = - ∆Hvap / RT + B
+Ideal gas equation                            PV = nRT
+De Broglie relation                           λ = h / mv
+Free energy                                    G = H - TS
+                                                      -Ea/RT
+Arrhenius equation                             k = Ae
+E = hv
+∆U = q + w
+∆G = ∆G˚ + RT ln Q                            ∆G = - nFE
+w = - P∆V
+
+Standard atmosphere             = 101325 Pa
+                                        -1
+RT at 298.15 K         = 2.4790 kJ mol
+Pi (π)   = 3.1415927
+
+          -10                                                        -1
+1 Å = 10        m                                 1W=1Js
+                2 -2
+1 J = 1 kg m s                                    1 cal = 4.184 J
+                 -1 -2           -2                              5
+1 Pa = 1 kg m s = 1 N m                           1 bar = 10 Pa
+                            5
+1 atm = 1.01325           10 Pa = 760 mmHg (torr)
+                                       -1
+1 eV / molecule = 96.4853 kJ mol
+
+
+
+                                                        V

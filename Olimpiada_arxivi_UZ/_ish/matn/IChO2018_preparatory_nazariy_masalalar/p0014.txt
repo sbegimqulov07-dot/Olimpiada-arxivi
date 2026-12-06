@@ -1,0 +1,47 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+ Temperature
+             Amprenavir          Indinavir    Lopinavir    Nelfinavir     Ritonavir      Saquinavir
+     °C
+       5             1.39          3.99         0.145          6.83          2.57          0.391
+       15            1.18          2.28         0.113          5.99          1.24          0.320
+       25           0.725          1.68         0.101          3.67         0.831          0.297
+       35           0.759          1.60        0.0842          2.83         0.720          0.245
+
+
+3.1   Which of the compounds binds most strongly to the protein at 35 °C?
+3.2   Calculate the standard Gibbs energy of binding (i.e. association) for each compound at
+      each temperature. It may be of advantage to use a spreadsheet application.
+3.3   Use the temperature-dependent data to calculate the standard enthalpy and entropy
+      of binding of each of the compounds. Consider the enthalpies and entropies to be
+      independent of temperature in the interval 5–35 °C.
+The dissociation rate constants kD (in the units of 10−3 s−1) of the protease–inhibitor complexes
+for each inhibitor at two temperatures are presented below:
+
+ Temperature
+             Amprenavir          Indinavir    Lopinavir    Nelfinavir     Ritonavir      Saquinavir
+     °C
+       5             1.85          1.88         0.506         0.912          1.93          0.146
+       25            4.76          3.44         0.654          2.17          2.59          0.425
+
+
+3.4   Identify the inhibitor with the slowest dissociation from the protease at 25 °C.
+3.5   Calculate the rate constants of association (i.e. binding) of the protein–inhibitor
+      complexes, kA, at 25 °C for all inhibitors. Which of the inhibitors exhibits the fastest
+      association with the protease?
+3.6   Using the Arrhenius equation, calculate the activation free energy of dissociation ΔG‡
+      (or Ea) of Lopinavir as well as that of the slowest dissociating inhibitor from question 3.4,
+      and the compound with the largest association rate constant (which were obtained in
+      question 3.5). Assume that the activation free energy is constant in the respective
+      temperature range.
+3.7   Is the inhibitor with the largest activation energy for dissociation the same compound as
+      the strongest binder which was identified in question 3.1? We may extrapolate this finding:
+      What relationship is there between the strength of binding expressed by the dissociation
+      constant and the rate of dissociation expressed by the activation energy of dissociation?
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu            13

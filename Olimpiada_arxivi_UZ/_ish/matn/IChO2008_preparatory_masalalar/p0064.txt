@@ -1,0 +1,48 @@
+     The concentration of the NaCN solution is 0.0010 mol/dm3. From the calibration of
+     the electrode it follows that Eº = 220.1 mV and:
+                     E o −E
+         −
+     [CN ]eq = 10   59.1 mV
+
+
+     The electrode reading is 585.9 mV at pH = 7.5. From this:
+     [CN–]eq = 6.46·10–7 mol/dm3 ⇒ [HCN]eq = [H+]eq[CN–]eq/Ka = 3.32·10–5 mol/dm3
+     The concentration of complexed cyanide is then:
+     [CN–]compl = [CN–]total – [CN–]eq – [HCN]eq = 9.66·10–4 mol/dm3
+     All complexed cyanide is in the hexacyano iron(II) complex, therefore its
+     concentration is:
+     [Fe(CN)64–]eq = [CN–]compl/6 = 1.61·10–4 mol/dm3
+     The total amount of iron(II) added is 1.44·10–4 mol
+     The amount of iron(II) that reacts with O2 is 1.00·10–4 mol
+     The amount of iron(II) present as the hexacyano complex is 1.61·10–5 mol
+     The concentration of free iron(II) is 2.78·10–4 mol/dm3
+     The stability product is:
+     β6 = [Fe(CN)64–]eq/([Fe2+]eq[CN–]eq6) = 7.99·1036
+
+d)   The concentrations of free CN– and HCN are [CN–]eq = 6.46·10–7 mol/dm3 and
+     [HCN]eq = 3.32·10–5 mol/dm3, respectively. This corresponds to a total noncomplexed
+     cyanide concentration of 0.88 mg/dm3, which is less than half of the LC50 value. The
+     concentration of practically non-toxic [Fe(CN)6]4– is high. These data are in
+     agreement with the presented experiment, although prolonged exposure to these
+     conditions would probably cause adverse health effects in fish.
+
+e)   2 Cu2+ + 2 CN– → 2 Cu+ + (CN)2
+     Cu+ + n CN– = [Cu(CN)n](n–1)–    (n = 2-3)
+
+f)   From the electrode reading and the pH [CN–]eq = 4.77·10–6 mol/dm3
+     Since [Cu+] = 2·10–15 mol/dm3, the product of the two concentrations is < LCuCN,
+     therefore there is no precipitation of CuCN.
+
+g)   [Cu+]tot = 0.021 g/dm3 / 63.55 g/mol = 3.30·10–4 mol/dm3, practically all complexed.
+     [CN–]total = 0.026 g/dm3 / 26.02 g/mol = 1.00·10–3 mol/dm3
+     The concentration of cyanide ions:
+     [CN–]eq = 4.77·10–6 mol/dm3     ⇒ [HCN]eq = 2.45·10–4 mol/dm3
+     [CN–]compl = [CN–]total – [CN–]eq – [HCN]eq = 7.50·10–4 mol/dm3
+     The average number of ligands in cyanocopper complexes:
+     [CN–]compl/[Cu+]tot = 2.27
+     This means that the mixture contains [Cu(CN)2]– and [Cu(CN)3]2– complexes.
+     [Cu(CN)32–]eq = [CN–]compl – 2·[Cu+]tot = 8.9·10–5 mol/dm3
+     [Cu(CN)2–]eq = ([CN–]compl – 3·[Cu(CN)32–]eq)/2 = 2.4·10–4 mol/dm3
+
+
+64

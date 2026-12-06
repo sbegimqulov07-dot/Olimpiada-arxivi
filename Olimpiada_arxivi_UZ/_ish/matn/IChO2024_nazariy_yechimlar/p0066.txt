@@ -1,0 +1,49 @@
+                                                                                  Q8-1
+Theory
+
+
+
+                                                                                                English (Official)
+
+Problem 8 Safflower
+In Saudi culture, safflower drink is a traditional remedy used for its calming effects.
+
+
+
+
+One ingredient with health benefits is kaempferol. The following scheme shows its total synthesis.
+
+
+
+                                             CHO
+
+
+                                                    KOH
+                              O
+                OMe                                                               OH O
+                                  Cl         OMe                   AlCl3
+
+                             ZnCl2
+                                       A                      B
+     MeO              OMe                                                  MeO        OMe              OMe
+
+
+                                                                                  OH O
+                                                                                             OH
+           I2                Me2SO4           DMDO                BBr3
+                       C               D                  E                  HO          O
+                  C17H14O5
+           N                                 DMDO                                                     OH
+                                                                                   Kaempferol
+                                              O O
+
+
+
+
+Hints:
+
+
+   • C has a tricyclic system. Also, it has the same number of hydroxyl groups as the compound preced-
+     ing it.
+   • The step C to D is necessary to avoid any unwanted reactivity with DMDO.
+   • DMDO is a hydroxylating agent.

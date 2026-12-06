@@ -1,0 +1,65 @@
+                                                                          Q16-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                             English (Official)
+
+
+
+
+     16.4    Upon contact of 18 O2 with the metal oxide, chemically analogous superoxide species are
+             formed. Assuming an identical vibrational force constant for different isotopologues,
+             calculate the expected wave number of the above-mentioned vibration in the case of
+               O2 superoxide anion. Take the mass of 16 O isotope equal to 16 Da and mass of 18 O
+             18 −
+
+             isotope equal to 18 Da.
+             The angular vibrational frequency can be calculated as 𝜔 = √ 𝜇𝑘 where k is the vibrational
+             force constant (independent of isotopic composition) and 𝜇 is the reduced mass of the
+             system. For a diatomic species consisting of atoms with masses of 𝑚1 and 𝑚2 , 𝜇 = 𝑚 +𝑚 .
+                                                                                               𝑚1 ⋅𝑚2
+                                                                                                       1   2
+
+
+
+
+In solid, diffusion of the labelled atoms from the surface to the bulk occurs. The main mechanism of
+oxygen diffusion in solid involves travelling of oxygen vacancies within the crystal. Vacancies are defects
+of the crystal which have no atom at a site where one would be expected. As oxygen vacancies are active
+within the diffusion mechanism, their concentration influences the rate of diffusion.
+The ratio of vacancies and total atomic sites can be estimated by 𝑁𝑁𝑉 = exp(− 𝑄  𝑅𝑇 ), where 𝑁𝑉 is the
+                                                                                  𝑉
+
+
+number of vacancies, 𝑁 the number of lattice sites of a particular atom, 𝑄𝑉 the energy of formation of
+the vacancy, 𝑅 the ideal gas constant and 𝑇 the temperature in Kelvin.
+
+     16.5    For 0.4860 g of our given compound SmCoO3 , calculate the number of oxygen vacancies
+             at 298.0 K given the molar energy of vacancy formation of 1.006 eV mol−1 .
+
+Given that diffusion takes place via oxygen vacancies, their number influences the diffusion rate, which
+manifests itself in a change in diffusion coefficient. The diffusion coefficient was determined for several
+different vacancy concentrations and the results given in the table below.
+                                                                                                 𝑥
+Assume that the diffusion coefficient has a polynomial dependence of the form 𝐷 = 𝑘( 𝑁𝑁𝑉 ) , where 𝐷 is
+
+the diffusion coefficient, 𝑘 is a proportionality constant, 𝑁𝑁𝑉 is the ratio of vacancies to total atomic sites
+and 𝑥 is the order of that dependence.
+
+     16.6    From this table, determine 𝑥 and 𝑘 to show the influence of the concentration of oxygen
+             vacancies on the diffusion coefficient.
+
+
+
+                             𝑁𝑉 /𝑁            Diffusion coefficient 𝐷 / (cm2 s−1 )
+                             1.225 x 10−17    3.80 x 10−10
+                             2.204 x 10−17    6.96 x 10−10
+                             9.062 x 10−17    2.79 x 10−9
+                             1.46 x 10−16     4.33 x 10−9
+
+
+When the diffusion coefficient is measured at several different temperatures, its temperature depen-
+dence can be approximated by an Arrhenius-type equation and thus an activation energy of the diffusion
+process can be estimated. For our material of interest, the diffusivity at several different temperatures
+is given below.

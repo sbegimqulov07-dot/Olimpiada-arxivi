@@ -1,0 +1,47 @@
+                                  38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Procedure
+
+
+1.   Prepare 0.5, 1, 2, 3, 4, 6% solution of hydrogen peroxide by diluting the given 30%
+     hydrogen peroxide with deionized water.
+2.   Make potato juice by blending pieces of potato with approximately equal weight of
+     water. Squeeze the juice with cheesecloth. Keep the juice in an ice bath.
+3.   Add 2 mL of the juice to 30 mL of the diluted hydrogen peroxide solutions and
+     shake. As a control, use 30 mL of deionized water.
+4.   Measure the volume of oxygen produced using a set-up shown below. Make a
+     soap bubble with the rubber bulb and measure time needed to produce a certain
+     volume (20 mL for example) of oxygen gas at room temperature.
+5.   Repeat with 6% hydrogen peroxide using the juice heated in boiling water bath for
+     10 min to denature the enzyme.
+6.   If pure catalase is available, repeat the whole experiment using catalase at a
+     known concentration (1 micromolar, for example).
+
+
+Questions
+
+
+36-1. Calculate the molar concentration of hydrogen peroxide, [S].
+
+
+36-2. Calculate the number of moles of oxygen produced in a given time for each [S].
+
+
+36-3. Calculate v for each [S].
+
+
+36-4. Plot v against [S] and see if it approaches a maximum value.
+
+
+36-5. Develop a Lineweaver-Burk plot to determine KM and Vmax.
+
+
+36-6. If [E]tot is known, calculate k3 from Vmax = k3 [E]tot. What is the turn-over number of
+     catalase per second?
+
+
+
+
+                                              75

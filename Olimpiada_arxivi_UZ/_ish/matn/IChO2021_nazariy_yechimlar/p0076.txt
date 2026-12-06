@@ -1,0 +1,46 @@
+                                                                                  Q9-7
+IChO
+
+
+
+                                                                                             English (Official)
+
+
+
+
+No C6 D6 molecule is encapsulated in 1 2 . In line II, the entropy change (Δ𝑆) is ( 1 ) and enthalpy change
+(Δ𝐻) is ( 2 ), indicating that the driving force for the encapsulation in line II is ( 3 ). Therefore, line I
+corresponds to ( 4 ), and line II corresponds to ( 5 ).
+
+    A.5      Choose the correct options in gaps (1)–(5) in the following paragraph from A            3pt
+             and B.
+
+                                    A                            B
+                    (1)             positive                     negative
+                    (2)             positive                     negative
+                    (3)             Δ𝑆                           Δ𝐻
+                    (4)             1 2 and CH4                  2 2 and AdA
+                    (5)             1 2 and CH4                  2 2 and AdA
+
+
+
+
+  (1): A            (2): A             (3): A
+  (4): A            (5): B
+  3 points in total
+  2 points for correct answers for (1)-(3).
+  1 point for correct answers for (4) and (5).
+  No points when the former part ((1)-(3)) is incorrect even if the latter part ((4) and (5)) is correct.
+
+   Transforming Δ𝐺 = −𝑅𝑇 ln 𝐾𝑎 = Δ𝐻 − 𝑇 Δ𝑆 gives
+             Δ𝐻     Δ𝑆
+  ln 𝐾𝑎 = −       +
+              𝑅𝑇     𝑅
+  (If Δ𝐻 is negative, the slope is positive; if the y-intercept is negative, Δ𝑆 is negative.)
+  The relationship between 1 2 and CH4 is that the entropy change is unfavorable (Δ𝑆 < 0) given that
+  the two components become one component. Nevertheless, the encapsulation of CH4 occurs (Δ𝐺 <
+  0), indicating that the enthalpy change is exothermic and favorable (Δ𝐻 < 0). This result indicates a
+  plot with a positive slope and a negative y-intercept for 1 2 and CH4 .
+  Therefore, the plot with a negative slope (Δ𝐻 > 0) and positive y-intercept (Δ𝑆 > 0) is 22 and AdA.
+  This is due to the release of the two molecules of C6 D6 that were initially encapsulated and the en-
+  capsulation of one molecule of AdA.

@@ -1,0 +1,44 @@
+     b) How many peaches (maximum) per one watermelon can the farmer place using
+     c.s., h.c.p., b.c.c. and f.c.c. types of packing?
+
+
+     c) What is the maximal φ value for c.s., b.c.c. and f.c.c. packings containing peaches
+     in voids?
+
+
+4. The fruits can go bad due to insufficient ventilation in the van.
+
+
+     a) In order to keep the voids in b.c.c. and f.c.c. packings the go-ahead farmer decided
+     to put peaches only in the octahedral voids which are not linked by edges and faces.
+     How many peaches per one watermelon can be packed in this case?
+
+
+     b) The enterprising farmer has got another idea: to feel all the octahedral voids in
+     f.c.c. with peaches (you know about it), whereas (it’s brilliant!) the tetrahedral voids
+     with apples. How many apples per one watermelon can he arranged in this way?
+
+
+Nature invents puzzles like the Kepler Conjecture. Opal is a natural stone composed of
+c.p.s.-packed SiO2 microspheres. The main feature of opal is the distinguished shining
+(the so-called iridescence) when it is illuminated. This phenomenon is explained by the dif-
+fraction of visible light in accordance with Bragg’s law:
+                                         λ = 2d sin θ
+where λ is the wavelength of light, d is the distance between layers in c.p.s. of opal, 2θ is
+the angle between incident and diffracted beams (or, in other words, θ the inclination angle
+of the beam with respect to the surface of opal stone).
+
+
+Opal is a prototype of photonic crystals, materials composed by closely packed micro-
+spheres with high refraction index. Optical spectra of photonic crystals demonstrate un-
+usual features, for instance, photonic band gap (like electron band gap in semiconductors).
+Photonic crystals are considered to be the main active elements in photonics, the informa-
+tion technology of the future.
+
+
+5.   a) Find the minimal values of Miller indices – (h k l) related to the first “permitted” re-
+     flection in f.c.c.
+
+
+
+                                               33

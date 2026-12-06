@@ -1,0 +1,51 @@
+                                                                                  Q4-1
+Theory
+
+
+
+                                                                                           English (Official)
+
+T4. The nuclear past of Uzbekistan
+
+                                                       6%
+                   4.1    4.2     4.3    4.4     4.5    4.6    4.7    4.8   4.9     ∑
+                    2      3       3      2       2      2      2     2     4      22
+
+
+Natural uranium consists primarily of two isotopes, 235 U and 238 U. 235 U is responsible for sustaining
+nuclear fission reactions.
+
+    4.1      Calculate the atomic abundance of 235 U in natural uranium, assuming it con-          2.0 pt
+             sists only of isotopes 235 U (235.04 a.u.) and 238 U (238.05 a.u.).
+             SOLUTION:
+             Using the average atomic mass of uranium from the Periodic Table as 238.03
+             a.u., and isotope masses as 235.04 a.u. for 235 U and 238.05 a.u. for 238 U, we
+             can calculate the atomic abundance, 𝑥, of 235 U.
+
+             Equation:
+             238.03 = 𝑥 × 235.04 + (1 − 𝑥) × 238.05     (1)
+             238.03 = 235.04𝑥 + 238.05 − 238.05𝑥
+             238.03 − 238.05 = 𝑥 (235.04 − 238.05)
+             − 0.02 = 𝑥 (−3.01)
+             𝑥 = −0.02
+                   −3.01
+                         = 0.00664 = 0.66%
+
+             The atomic abundance of 235 U in natural uranium is approximately 0.66%,
+             which is a slightly lower estimate compared to the commonly accepted value
+             of about 0.72%, influenced by rounding and exact values used.
+             The atomic abundance of 235 U is 0.66%
+             2 points total: 1 point for equation (1);
+             1 point for the correct answer.
+
+The main reaction occurring in nuclear power plants is the reaction where 235 U absorbs a neutron and
+undergoes fission, releasing energy and producing three additional neutrons, thus sustaining a chain
+reaction.
+
+                                              235 U +1 n → … + 31 n
+                                              92     0          0
+
+Neutrons that induce the chain reaction are produced by several ways:
+a) Reaction of 11 B with 𝛼-particles inside the reactor core
+b) Interaction of 𝛾 rays with 2 D nuclei present in the reactor coolant water
+c) Reaction of 9 Be with 𝛼-particles produced in an externally installed neutron source.

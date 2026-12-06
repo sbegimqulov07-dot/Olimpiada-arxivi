@@ -1,0 +1,56 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+                       [S]
+             K m ln        + [S] − [S]0              = − k 2 [E]0 t                    (13)
+                      [S]0
+             If at t = T, [S] = 1/2[S]0,
+
+                                                   1
+              T k 2 [E]0        =       K m ln 2 +      [S]0                           (14)
+                                                   2
+                                         2.0 x 10 −12 mol
+             Here [E]0              =                        =    2.0 x 10 −9 M
+                                           1.0 x 10− 3 L
+             k2   =     2.0 x 103 s−1,               Km = 5.0 x 10−5 M,
+
+             [S]0 = 3.0 x 10−3 M
+
+             Substituting these values in eq. (14) gives
+
+             T = 384 s
+
+             Thus 50% of the antibiotic dose is inactivated in 384 s.
+
+d.     i.    The differential rate equations for the situation are :
+
+              d
+                 [ES]       =       k1 [E] [S] − k|1 [ES] − k 2 [ES ]                  (15)
+              dt
+
+              d
+                 [EI]    =      k 3 [E] [I] − k |3 [EI]                                (16)
+              dt
+
+              d
+                 [P]    =       k 2 [ES]                                               (17)
+              dt
+
+
+                           |
+             where k3 and k 3 are the forward and backward rate constants for the
+             enzyme-inhibitor reaction.
+
+             Applying steady-state approximation to [ES] and [EI],
+                                k1 [E] [S]                                             (18)
+              [ES]      =
+                                k |1 + k 2
+
+
+                                     k 3 [E] [I]
+             and [EI]           =                                                      (19)
+                                         k|3
+             Now        [E]0        = [E] + [ES] + [EI]                                (20)
+
+
+
+
+6262                                                                        Mumbai, India, July 2001

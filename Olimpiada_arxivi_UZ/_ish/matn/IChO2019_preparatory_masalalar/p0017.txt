@@ -1,0 +1,48 @@
+∆combH°(A) and ∆combG°(A) are respectively the standard enthalpy of reaction and the standard
+Gibbs free energy of reaction associated with reaction (1).
+
+The hydrogen fuel cell
+
+The global reaction in the hydrogen fuel cell is the same as that of H2 combustion. In this
+problem, compounds of the hydrogen fuel cell will be considered in their standard state at
+298 K.
+1. Write down the redox half-reactions occurring at the anode and the cathode. Write down
+   the balanced chemical equation for the global reaction, for one equivalent of dihydrogen.
+2. Compute the open circuit voltage of such a cell.
+3. Compute the theoretical maximum electrical energy recoverable by mole of dihydrogen
+   consumed.
+4. Electric cars consume between 10 and 20 kWh / 100 km. Compute the volume of
+   dihydrogen necessary to produce an electrical energy of 20 kWh at 1.0 bar.
+
+The thermodynamic eﬃciency of a cell is defined as:
+                                                   ∆r 𝐺°
+                                       𝛾thermo =
+                                                   ∆r 𝐻°
+where ∆rG° and ∆rH° are respectively the standard Gibbs free energy of reaction and the
+standard enthalpy of reaction associated with the global reaction of the running cell.
+5. Calculate the standard enthalpy of the combustion reaction of gaseous dihydrogen
+   ∆combH°298K(H2(g)) at 298 K. Deduce the thermodynamic eﬃciency of the dihydrogen fuel
+   cell.
+
+The thermodynamic eﬃciency is smaller than 1 because there is a variation of the entropy of
+the system.
+6. Calculate the standard entropy of the dihydrogen combustion reaction ∆combS°298K(H2(g))
+   at 298 K.
+7. Determine if the sign of this standard entropy is consistent with the balanced chemical
+   equation for the reaction (Yes/No). Justify it by a short calculation using the stoichiometric
+   coefficients.
+
+The liquid methanol cell
+
+The low energy density of dihydrogen and the necessity of a large pressure for its storage have
+motivated the development of batteries using other fuels. In a cell using liquid methanol as a
+fuel, the global reaction is that of the combustion of liquid methanol.
+8. Determine the oxidation state of the carbon atom in methanol and in carbon dioxide.
+9. Write down the redox half-reactions occurring at the anode and the cathode. Write down
+   the balanced chemical equation for the global reaction of the running cell for one equivalent
+   of liquid methanol.
+
+
+
+
+51st IChO – Preparatory problems                                                              17

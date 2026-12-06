@@ -1,0 +1,32 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Phosphorescence can also be influenced by singlet state quenchers. There are several approaches
+to reducing the likelihood of collisions between quencher and phosphorescent molecules. One
+effective method is to increase the rigidity of the molecule. This rigidity also reduces non-radiative
+decay by limiting additional vibrational modes and suppressing vibrational relaxation pathways.
+
+Phosphorescence molecule DA1 was heated at 120 ℃ with PFMA and the product obtained
+suppressed the non-radiative decay (kN) of the triplet state.
+
+
+
+
+9.   Draw the structure of P, which is an adduct of the following [4+2] cycloaddition reaction:
+
+
+
+
+At low temperatures, the process of quenching is limited by an energy barrier:
+
+                                   ∆𝐸 = 𝐸(𝑇1Host ) − 𝐸(𝑇1Guest )
+
+Therefore, non-radiative decay can be suppressed by maintaining rigidity with a polymer matrix
+under this condition. At higher temperatures, vibrations increase and triplet energy transfer from
+the triplet state of the phosphorescent guest molecule to the polymer matrix (host) becomes
+possible:
+
+
+
+
+                                                 45

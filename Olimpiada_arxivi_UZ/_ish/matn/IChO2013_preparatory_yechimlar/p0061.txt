@@ -1,0 +1,26 @@
+                                                                                                61
+Problem 29. Conductometric determination of ammonium nitrate and nitric
+acid
+
+
+1.        Equilibria in the system can be described by the following equations:
+
+     H+ + OH– ⇆ H2O                                                                      (1)
+     NH4 + OH ⇆ NH3 + H2O
+          +      –
+                                                                                         (2)
+
+2, 3.     Conductivity of a solution is primarily dependent on the concentration of H+ and OH–
+ions (species with the highest mobility) as well as on that of salts. Solutions A and B contain the
+same amount of NH4NO3 (solution A with an excess of ammonia reveals a bit higher
+conductivity). On the titration curves, there are monotonously descending portions reflecting the
+displacement of the weak base (NH3) from its salt (reaction 2). Minimum conductivity is reached
+when the concentration of protons appearing from NH4+ hydrolysis is minimal (reaction 2
+completed). This is further changed by a sharp rise corresponding to the increasing excess of
+alkali.
+In the case of solution C, the first descending portion is steeper (than those for A and B) and is
+associated with diminishing concentration of free protons coming from HNO3. The first
+equivalence point causes a sharp break of the curve (reaction 1 completed). The second
+descending portion characterized by a lower slope reflects the displacement of the weak base
+from its salt (reaction 2). Minimum conductivity is also reached when reaction 2 is completed,
+which is followed by a sharp rise of conductivity due to the alkali excess.

@@ -1,0 +1,35 @@
+17.6)
+
+
+
+
+17.7)
+
+
+
+
+17.8)
+
+
+
+
+Task 18. Silver Iodide
+18.1) 0
+      The reduction of Ag+ to Ag0 causes the change of color.
+
+
+18.2) AgF > AgCl > AgBr > AgI
+      The stronger interaction between Ag+ and I– as well as the low hydration energy of I–
+      result in the poor solubility of AgI. The smaller size of other halide ions led to poorer
+      interaction with Ag+; hence, higher solubility.
+
+18.3) – 0.028 V
+                       Go = – nFEo
+        For (a),       Goa = – (– 1)(96,500)(0.80) = – 77,200 J (mol Ag)–1
+                       Go = – RT lnK
+        For (c),       Goc = – (8.314)(298)(ln1014) = – 79,867 J mol–1
+        The reduction half reaction of [AgI3]2– :
+        (d) [AgI3]2– (aq) + e–          Ag (s) + 3 I– (aq)
+        Eqn (d) = (a) – (c)
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                   20

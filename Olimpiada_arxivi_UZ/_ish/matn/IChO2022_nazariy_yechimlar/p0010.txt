@@ -1,0 +1,50 @@
+Theory-Marking Scheme
+
+
+                                                                            M3-4         English (Official)
+
+
+
+ 3.10 (7.0 pt)
+
+  Volume of one spherical cage:
+
+  𝑉Cage    = (4/3) × 3.14 × (1.16 nm/2)3 = 0.817 nm3                        1 point
+
+  Volume of the unit cell:
+
+   𝑉cell   = (1.632 nm)3 = 4.347 nm3                                        1 point
+
+  Porosity:
+
+      𝑅    = 2 × 𝑉Cage /𝑉cell = 2 × 0.817 nm3 /4.347 nm3 = 0.376           2 points
+
+          1 point for the coefficient 2
+                                      4 3
+             2 × 𝑉cage × 𝑁A × 1 g       𝜋𝑟 × 𝑁A × 1 g
+     𝑉p =                           = 3
+               12 × 𝑀Zn(C4 H5 N2 )2   6 × 𝑀Zn(C4 H5 N2 )2
+                                                    −1
+             0.817 × 10 −21
+                            cm × 6.02 × 1023 mol × 1 g
+                                 3
+          =                                −1
+                                                          = 0.360 cm3      3 points
+                           6 × 227.6 g mol
+ 3 points: 1 for the correct formula, 1 for properly introducing data; 1 for correct calculation result
+
+ 7 points in total.
+
+ Some of the steps in the derivation and in the calculation may be taken implicitly or simultaneously.
+ As long as they are correct, full marks will be scored for each of the partial steps.
+
+
+ 3.11 (2.0 pt)
+ I     (b)                        II    (d)
+ 2 points in total, 1 point for each correct selection.
+
+
+ 3.12 (2.0 pt)
+ Zn (C4 H5 N2 )2 + CO2 + H2 O ⟶ ZnCO3 + 2C4 H6 N2
+ or Zn(mIm)2 + CO2 + H2 O ⟶ ZnCO3 + 2HmIm
+ 2 points in total

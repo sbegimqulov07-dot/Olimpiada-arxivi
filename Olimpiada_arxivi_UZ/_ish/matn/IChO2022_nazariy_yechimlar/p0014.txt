@@ -1,0 +1,55 @@
+Theory-Marking Scheme
+
+
+                                                                           M4-4         English (Official)
+
+
+
+ 4.8 (4.0 pt)
+
+
+
+  Li2 S6 (I)(DME) ⟶ Li2 S6 (II)(DME)
+
+    I⟶II = Δ𝐺d1 (I)−Δ𝐺d1 (II) =20.68 kJ mol
+  Δ𝐺−                                          − 18.92 kJ mol−1 = 1.76 kJ mol−1
+     ⊖
+     −       −
+             ⊖−       −
+                      ⊖−                    −1
+
+
+  or
+
+    I⟶II =Δ𝐺dr (I)−Δ𝐺d𝑟 (II) = 45.13 kJ mol
+  Δ𝐺−                                          − 43.37 kJ mol−1 = 1.76 kJ mol−1   (1 point)
+     ⊖
+     −      −
+            ⊖−       −
+                     ⊖−                     −1
+
+
+
+    I⟶II = −𝑅𝑇 ln 𝐾I⟶II
+  Δ𝐺−                                                                             (1 point)
+     ⊖
+     −             −⊖
+                    −
+
+
+                        1.76 kJ mol × 1000
+                                   −1
+   −⊖
+    −
+  𝐾I⟶II = exp (−                                    ) = 0.492                     (1 point)
+                    8.314 J mol−1 K−1 × 298.15 K
+         [Li S (II)]/𝑐−⊖−     [Li S (II)]
+   −⊖
+    −
+  𝐾I⟶II = 2 6               = 2 6           = 0.492                               (1 point)
+          [Li2 S6 (I)]/𝑐−⊖−    [Li2 S6 (I)]
+
+ 4 points in total
+ For each calculation, consider whether the logic for solving this question is correctly established;
+ If not, no points will be given.
+ −1 point if the answer is not correct due to miscalculation.

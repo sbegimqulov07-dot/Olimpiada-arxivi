@@ -1,0 +1,53 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 3. Unusual inorganic synthesis
+1. Cathode: 2H+ + 2𝑒 − → H2.
+
+𝑄 = 10 ∙ 0.785 ∙ 0.12 ∙ 3600 = 282.6 C
+
+      282.6 ∙ 22.4 ∙ 103
+𝑉H2 =                    = 32.8 mL
+         96485 ∙ 2
+2. I𝟐 + 2S2 O2−    −      2−
+             3 → 2I + S4 O6
+
+3. From the text of the problem it can be understood that А1-А4 contain the same unknown
+element in different oxidation states, the oxidation state of the element increases in the series:
+А3 < А4 < А2 < А1.
+
+Let's compare the oxidation potential of S0 and S1:
+
+0.100 ∙ 10.10 ∙ 10−3 ∙ 500
+                           = 0.0505 mol of electrons for 𝐒𝟎
+            10
+0.100 ∙ 1.35 ∙ 10−3 ∙ 100
+                          = 1.35 ∙ 10−3 mol of electrons for 𝐒𝟏
+           10
+During electrolysis, the following amount of electrons are removed from the anion A2:
+
+282.6 ∙ 11.5 ∙ 10−2
+                    = 3.37 ∙ 10−4 mol of electrons
+     96485
+If simplify the ratio 0.0505 ∶ 1.35 ∙ 10−3 ∶ 3.37 ∙ 10−4, we obtain the ratio 150 : 4 : 1. That
+means that the first titration determines the concentration of anion A1 formed in solution S1, and
+the second titration determines the initial concentration of anion A2 in solution S0. So, in the
+first titration anion A2 was reduced and removed from solution S2 in the form A4.
+
+Element A4 is a product of following conproportionation reactions:
+
+Step S1 → S2: A2 + A3 → A4 (yellow),
+
+Step S3 → S4: A1 + A3 → A4 (yellow).
+
+Volatile, yellow element A4 is Br2 (this is further confirmed by calculating the atomic mass of
+the enriched isotope of X). So, anion A3 has an oxidation state less than 0, this is Br − .
+
+The following diagram shows the redox properties of anion A1 according to our calculations:
+    −1𝑥 e−     +4𝑥 e−
+𝐀𝟐 →         𝐀𝟏 →       Br − .
+
+In case x = 1, A1 is BrO2− and A2 is BrO. This is incorrect because A2 must be an anion.
+
+
+                                                9

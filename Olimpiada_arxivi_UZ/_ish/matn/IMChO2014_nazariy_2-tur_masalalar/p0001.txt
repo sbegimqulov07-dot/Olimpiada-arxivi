@@ -1,0 +1,40 @@
+                    SECTION I. PHYSICAL CHEMISTRY
+Problem 1
+     Baxendale and George showed, that the dissociation rate of Fe(NH4C5–C5H4N)2+
+                                                                               3 (tris-
+                                                         +
+bipyridylferrum (ІІ)) (after Fe(bipy)2+
+                                     3 ) depends on the Н concentration:
+
+         С(Н+), mol/L     0   0.02 0.05 0.1 0.2 0.4 0.5 1.0 2.0
+            kH∙102       3.52 8.57 12.48 15.60 18.12 19.83 20.22 21.50 21.50
+     The resulting dependence they explained by protonation process, that preceded
+
+                      3 + Н ⇄ Fe(bipy)3Н , and considered, that Fe(bipy) 3 dissociates
+                           +            3+
+dissociation Fe(bipy) 2+                                                 2+
+
+
+slower than Fe(bipy)3Н3+, аnd the speed limit is reached when only Fe(bipy)3Н3+ is present
+in the solution. However this mechanism was disproved by the results of electron
+spectroscopy and another one was proposed. It included the break of one bond Fe–N (k1, k–1)
+followed by two streams: the first with break of the second bond Fe–N (k2); the second –
+protonation of atom N (k3) with subsequent break of the second bond Fe–N (k4).
+1.   Draw the plot of dependence kH = f(С(Н+)) and estimate the value of С(Н+)
+corresponding to the start of achieving the speed limit.
+2.   Give the reason, why the spectra at С(Н+) = 0 and С(Н+) = 2 disproved the mechanism.
+3.   Write down the second mechanism with the help of structural formulae. Derivate
+kinetic equation and the equation for kH.
+4.   Give the value of the rate constant k1, considering that at high С(Н+) the limit rate is
+observed.
+5.   Find the ratio between the period of the first bond formation Fe–N and the period of
+breaking of the second bond Fe–N at С(Н+) = 0.
+6.   Determine the structure of low-spin Fe(bipy)2+                      2+
+                                                 3 and high-spin Fe(bipy) 2 by the CFT
+
+method and point the dissociation rate of what complex is higher.
+
+
+
+
+                                             -1-

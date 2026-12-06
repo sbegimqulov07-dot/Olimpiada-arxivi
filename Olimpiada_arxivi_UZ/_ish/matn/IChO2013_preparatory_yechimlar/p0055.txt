@@ -1,0 +1,59 @@
+                                                                                                 55
+between Pro, Arg, Gly, and Ala is 1:1:1:1. However, with account of the limited length of the
+oligopeptide (about 33 amino acid residues), there could be significant deviations from the above
+ratio. So, variant 6 is the most correct choice.
+
+8.     Using the table of genetic code, one can write down the nucleotide sequences of the
+initial and mutant mRNA fragments (see designations of N and N1/N2 in Problem 22, i. 6):
+                           UGG-CAU/C-AUG-GAA/G-UAU/C (initial);
+                               UGG-ACN-UAU/C-GGN-GUN (mutant).
+
+Comparison of two sequences suggests that the mutation (insertion of A) occurred right after the
+first codon. Mutations influencing polypeptide biosynthesis are classified into two groups: the
+substitution of base pairs and the frameshift. The latter happens upon deletion or insertion of
+nucleotides in a number not multiple of three. Then, the initial sequence can be rewritten as:
+                                               UGGCAUAUGGAGUAU/С
+
+If the mutant protein ends up with the 234rd amino acid residue, the biosynthesis is terminated by
+a STOP codon present next. Since STOP codons always start with U, the completely deciphered
+sequence of nucleotides is:
+                                               UGGCAUAUGGAGUAU
+
+
+
+
+Problem 26. Analysis of complex formation
+
+              [𝐀𝐛∗𝐀𝐠]
+1.     K 𝑏 = 𝐀𝐛 ∙[𝐀𝐠]
+
+               [𝐀𝐛∗𝐀𝐠]             K 𝑏 𝐀𝐛 ∙[𝐀𝐠]              K 𝑏 [𝐀𝐠]
+2.     𝑛=                  =                          =
+             𝐀𝐛∗𝐀𝐠 +[𝐀𝐛]       K 𝑏 𝐀𝐛 ∙[𝐀𝐠]+[𝐀𝐛]           K 𝑏 [𝐀𝐠]+1
+
+
+
+                                               Kb = 1010
+                                   1.0
+
+
+                                                   Kb = 109
+                                   0.8
+                                                                          Kb = 108
+                                   0.6
+                               n
+
+
+
+
+                                   0.4
+
+
+
+                                   0.2
+
+
+
+                                   0.0
+                                         0.0          2.0x10-8          4.0x10-8     6.0x10-8
+                                                                 [Ag]

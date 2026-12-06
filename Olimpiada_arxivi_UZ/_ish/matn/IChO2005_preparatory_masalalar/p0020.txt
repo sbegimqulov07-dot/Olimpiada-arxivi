@@ -1,0 +1,54 @@
+                            2+          -                                                        -6
+      Ca(OH)2(s) → Ca         (aq) + 2OH (aq)                                   Ksp = 6.50x10
+                                   -        +                                                    -2
+      H2C2O4(aq) ↔ HC2O4 (aq) + H (aq)                                          Ka1 = 5.60x10
+             -                2-        +                                                        -5
+      HC2O4 (aq) ↔ C2O4 (aq) + H (aq)                                           Ka2 = 5.42x10
+                  +           -                                                                  -14
+      H2O ↔ H (aq) + OH (aq)                                                    Kw = 1.00x10
+
+
+4-1    Write a balanced equation for the reaction that takes place upon the addition of urea (Step
+       2).
+
+
+4-2    The calcium content of a 25.00 mL aqueous sample was determined using the above
+                                                                                     -3
+       procedure and found to require 27.41 mL of a 2.50 x 10 M KMnO4 solution in the final step.
+                                                2+
+       Find the concentration of Ca                  ions in the sample.
+
+
+4-3    Calculate the solubility of CaC2O4 in an aqueous solution buffered at pH 4.0.                                 (Neglect
+       activity coefficients)
+
+
+In the above analysis, a possible source of error was neglected.  The precipitation of CaC2O4 in
+                                              2-
+Step 1 will be incomplete if an excess of C2O4 ions is added, due to the following reactions:
+                      2+           2-                                                            3
+                 Ca     (aq) + C2O4 (aq) → CaC2O4(aq)                           Kf1 = 1.0 x 10
+                                       2-                       2-
+                 CaC2O4(aq) + C2O4 (aq) → Ca(C2O4)2 (aq)                        Kf2 = 10
+
+                                                                           2+              2-
+4-4    Calculate the equilibrium concentrations of Ca                           and C2O4        ions in solution after optimal
+       precipitation of CaC2O4 is reached.
+
+                                                        +            2+
+4-5    Calculate the concentrations of H and Ca                           in a saturated solution of CaC2O4. (Neglect
+       activity coefficients. Any assumptions made during calculation must be clearly stated.)
+
+
+
+
+Problem 5: Nitrogen in Wastewater
+
+In natural water and waste water, the forms of nitrogen of greatest interest are nitrate, nitrite,
+ammonia, and organic nitrogen.                       All these forms of nitrogen, as well as nitrogen gas, are
+biochemically interconvertible and are components of the nitrogen cycle.
+
+
+5-1    The Macro-kjeldahl method, in combination with a titration method, is often used in the
+
+                                                                8

@@ -1,0 +1,37 @@
+Problem 1. Proton tunneling
+Proton tunneling through energy barriers is an important effect, which can be observed in many
+complex species containing hydrogen bonds (DNA, proteins, etc.). Propanedial (malonaldehyde)
+is one of the simplest molecules for which intramolecular proton transfer can occur.
+
+1.1.1 Draw the condensed formula of propanedial and the structures of two of its isomers, which
+can exist in equilibrium with propanedial.
+
+1.1.2 In a water solution propanedial is a weak acid, its strength being comparable with that of
+acetic acid. Specify the acidic hydrogen atom. Explain its acidity (choose one version in the
+Answer Sheet).
+
+On the plot below an energy profile of the intramolecular proton transfer is given (the
+dependence of energy on the distance of proton motion (in nm)). Energy curve has a symmetric
+double-well form.
+                            Energy, arb. units
+
+
+
+
+                                                 -0,06   -0,04       -0,02       0,00       0,02       0,04      0,06
+
+                                                                 L           Distance, nm          R
+1.2.1 Draw the structures corresponding to two minima on this curve.
+
+A proton is delocalized between two atoms and oscillates between two minima L and R with an
+angular frequency  = 6.481011 s–1. Probability density for a proton depends on time as follows:
+                    2 ( x, t ) =   2L ( x)   2R ( x)    2L ( x)   2R ( x)  cos  t   ,
+                                 1
+                                 2
+wave functions  L ( x) and  R ( x) describe a proton localized in the left and right wells,
+respectively:
+
+
+
+
+                                                                                                              Official English version

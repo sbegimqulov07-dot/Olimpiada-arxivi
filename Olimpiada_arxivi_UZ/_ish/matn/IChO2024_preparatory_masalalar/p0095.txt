@@ -1,0 +1,43 @@
+37. TLC experiments with xanthine
+alkaloids
+In this task, you will explore food items containing biologically active compounds known
+as xanthine alkaloids. Cocoa, chocolate, coffee, cola nuts, and tea all contain similar
+compounds that may have stimulant or mood-enhancing effects.
+
+
+
+
+caffeine: R1 = R2 = R3 = CH 3 , R8 = H theobromine: R1, R8 = H, R2 = R3 = CH 3
+In analytical chemistry, separating compounds with closely
+related     structures    is   a    challenge.     Thin-layer         dissolved
+                                                                      molecule
+chromatography (TLC) is a highly effective method in these                                mobile phase
+                                                                  adsorbed
+situations, using adsorption equilibria on a solid surface for    molecule
+the separation of mixtures.
+                                                                                    stationary phase
+In Figure 1, the interaction of two substances with a solid                  adsorption
+surface (adsorbent) is illustrated. The substance denoted by      desorption
+solid circles () exhibits stronger binding to the surface,
+whereas the substance marked with empty circles () has
+                                                                               strongly weakly
+weaker binding. As a solvent flows along the surface, it                       adsorbed adsorbed
+carries these two components at different rates, resulting in                   mobile phase ﬂow
+spatial separation. The component with stronger adsorption
+() lags behind the weakly bound component ().
+The technique employed is known as chromatography,
+where the solid surface is referred to as the stationary phase,
+and the solvent is called the mobile phase or eluent.
+To become acquainted with the technique, an initial TLC
+analysis is conducted using samples of theobromine and                             Figure 1
+caffeine.
+The stationary phase you use consists of a uniform layer of fine silica particles attached to
+a thick aluminum foil. Handling of this composite sheet is similar to thicker paper,
+allowing tasks like cutting with scissors and marking with a pencil. The separation takes
+place on the white side of the sheet.
+As the separation occurs on the surface, it is crucial to avoid touching the silica layer.
+Finger grease can significantly alter the binding affinity of the surface. Therefore, always
+handle the sheet by the edges or with tweezers.
+
+
+56th IChO Preparatory Problems                                                                           172

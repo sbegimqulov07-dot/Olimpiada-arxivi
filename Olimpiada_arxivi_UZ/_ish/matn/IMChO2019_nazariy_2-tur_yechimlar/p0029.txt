@@ -1,0 +1,56 @@
+53rd International Mendeleev Olympiad, 2019                                                           Saint Petersburg
+2nd theoretical tour                                                                                         Solutions
+5.    The expression from question 2 can be linearized with respect to the unknowns k HA , k A− K a
+
+and K a :
+
+                                                               1              k
+                                    k = k HA + k A− K a ⋅             − Ka
+                                                            aH + γ A−      aH + γ A−
+      Inserting k , aH + и γ A− , найденные для каждого уравнения, получаем систему из трёх
+
+уравнений с тремя неизвестными. Её решение позволяет найти искомые pKa феруловой
+кислоты и соответствующие факторы удерживания k HA и k A− .
+
+                                              1                   1.333
+              1.333 = k HA + k A− K a ⋅ 10−3.15 ⋅ 0.93 − K a ⋅ 10−3.15 ⋅ 0.93
+                                                                                k HA = 1.34
+                                              1                   1.297         
+              1.297 = k HA + k A− K a ⋅ −3.93          − K a ⋅ −3.93          ⇒ k A− K a = 1.64 ⋅10−6
+                                        10      ⋅ 0.90         10      ⋅ 0.90 
+                                                                                                   −6
+                                              1                   1.233          K a = 4.79 ⋅10
+              1.233 = k HA + k A− K a ⋅ 10−4.35 ⋅ 0.89 − K a ⋅ 10−4.35 ⋅ 0.89
+              
+                                   pK a = 5.32; k HA = 1.34; k A− = 0.34 .
+      If suggested in the task values of γ A− and k were used, in similar way we would get:
+
+pK a = 4.80; k HA = 1.51; k A− = 0.35 (2 points for composing a system of equations, 1 point for
+
+each parameter found, total 5 points).
+6.    In aqueous solution the polarity of the medium is higher, so the acid becomes stronger and
+therefore the pKa will be lower (total 1 point).
+
+
+
+
+Problem 3 (author Shved A.V.)
+1.    The values of pKa,1 and pKa,2 are calculated as decimal cologarithms of the corresponding
+values of acid dissociation constants (0.5 point for each expression, total 1 point):
+                                        pK a,1 = − lg(9.12 ⋅10 −4 ) = 3.04
+                                        pK a,2 = − lg(4.26 ⋅10−5 ) = 4.37 .
+2.    Acid salts of tartaric acid are classified as ampholytes, therefore the formula for calculation of
+pH of ampholytes can be used to find the required pH. This exactly corresponds to the maximum
+amount of hydrotartrate ions (HA–) in the solution:
+                                            pK a,1 + pK a,2
+                                                 3.04 + 4.37
+                                 pH max =                     =
+                                                              = 3.71 .
+                                        2              2
+      The same answer can be obtained by the analysis of the expression for mole fraction of HA–
+dependence on the concentration of [H+] (total 1.5 points for calculation in every way):
+
+
+
+
+                                                        - 29 -

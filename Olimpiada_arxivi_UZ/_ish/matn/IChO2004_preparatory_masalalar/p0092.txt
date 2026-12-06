@@ -1,0 +1,56 @@
+23.3 There is the following reaction sequence: reduction of the nitro group to the amine (A),
+     acylation (B) and sulfonation in the para position to form C (ortho substitution is not
+     consistent with the symmetric NMR, because that would require 4 CH signals (see
+     spectrum). The reaction with NaOH under harsh conditions results in the formation of
+     the phenol D which is finally alkylated to ether E (Williamson ether synthesis).
+
+                                   O                       O                  O
+                                             O
+                      NH2              NH                      NH                 NH
+                                                 NH
+
+
+
+
+                      A                B    C              D OH           E       O
+                                                 SO3H
+
+
+       NMR spectrum:
+
+
+              O
+                       b
+          a       NH
+                           c
+                           d
+                  O            f
+                       e
+
+
+
+
+                                                      signal b c,d                e            a f
+       An unambigous assignment of c and d is not possible from the given NMR spectrum.
+
+
+
+
+23.4                                                                                                    no
+                                                                     true              false         decision
+                                                                                                     possible
+At pH = 9 phenacetin is more polar than acetylsalicylic
+acid (ASS can be deprotonated to form an anion,                                         X
+phenacetin not)
+Both compounds can be deprotonated by NaHCO3                                            X
+The aromatic ring in phenacetin is more electron rich
+than in acetylsalicylic acid (two donor substituents, ASS             X
+has two acceptor groups)
+None of them is chiral.                                               X
+On a silica gel TLC plate, developed with 5% acetic
+acid in ethyl acetate, the Rf value for phenacetin is                 X
+larger than for acetylsalicylic acid. (ASS is more polar
+than E, hence has a lower Rf)
+
+
+                                                                                                           89

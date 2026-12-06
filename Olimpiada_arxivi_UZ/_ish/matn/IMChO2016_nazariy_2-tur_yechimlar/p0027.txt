@@ -1,0 +1,51 @@
+50th International Mendeleev Olympiad, 2016                                                                              Moscow
+2nd theoretical tour                                                                                                    Solutions
+5.    a) Structure of F is the product of acetylene alkylation. Structures of С10Н12 and G can be
+determined from the structure of the final product (naphthalene).
+
+
+
+
+      b) Н is product of (2+2+1)-cycloaddition with the introduction of some functional group.
+Accounting for further transformations, this functionality is carbonyl group (structural formulae of
+F – Н, С10Н12, К – 1 point for each, 5 points in total)
+
+
+
+
+6.    Accounting for carbon content and reagents used, I is alkyl iodide containing two C≡C groups
+(С8Н9Х). Indeed, М(І) = (8.12)100/41.38 = 232 a.e. and М(Х) = 127 a.e. Х is iodine. N was
+obtained by the transformation of silyl ether К into lithium enolate followed by its alkylation with
+iodide. Step N→O is a protection of the carbonyl group. Step O→II is cycloaddition similar to the
+F→G reaction. The last two steps do not change carbon skeleton, II, P and Q are isomers; Q has
+two rings more than P. Therefore, Q has a polycyclic structure similar to that of estrone:
+                                                                 OH                                 I
+
+                                    1. 3BuLi                                  1. TsCl
+
+                                   2.       ; 3. H3O+                          2. NaI
+                                        O                 L                                     I
+                                                O                                        O
+
+                                                                          OH        O
+                         1. LiNH2/NH3                      HO
+                OSiMe3                                                                              Me3Si           SiMe3
+                                                                      +
+                         2.   I                                  H3O                                    (C5H5)Co(CO)2
+                                                  N
+                                                                                             O
+
+                                                                                                                        O
+                                                                          O     O                                           O
+                              O    O
+                                                                                                                H
+      Me3Si                                                                             Me3Si
+                                        t     Me3Si
+                                                                                                            H       H
+      Me3Si                   II                                                        Me3Si
+                                              Me3Si                       P                                         Q
+
+
+
+
+                                                        - 27 -

@@ -1,0 +1,35 @@
+                                                            Student Code:
+
+QUESTION 26: CO spectrum (5 points)
+Rotational energy levels of diatomic molecules are well described by the formula EJ =
+B J (J+1), where J is the rotational quantum number of the molecule and B its
+rotational constant. B is related to the reduced mass μ and the bond length R of the
+                                       h2
+molecule through the equation B  2 2 .
+                                    8 R
+In general, spectroscopic transitions appear at photon energies which are equal to the
+energy difference between appropriate states of a molecule (h  = E). The observed
+rotational transitions occur between adjacent rotational levels, hence E = EJ+1 – EJ =
+2 B (J+1). Consequently, successive rotational transitions that appear on the spectrum
+(such as the one shown here) follow the equation h (Δν) = 2 B.
+% Transmittance
+
+
+
+
+By inspecting the spectrum provided, determine the following quantities for 12C16O
+with appropriate units:
+a) ν
+
+
+
+b) B
+
+
+
+c) R
+
+
+
+
+                                          10

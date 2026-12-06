@@ -1,0 +1,57 @@
+     The number of electrons is n = 6.
+     For the half reaction VO2+ + 4H+ + 3e– → V2+ + 2H2O:
+            1.00V + 0.36V − 0.255V
+     Eº =                          = 0.368V
+                       3
+                                        0.059V
+     At pH = 1, Eº’ = 0.368V +                 ·lg 0.14 = 0.290 V
+                                           3
+     Eºcell = 0.290 V – (–0.76 V) = 1.05 V.
+                 o
+              nFEcell
+
+     K3 = e    RT
+                        = 2.9 ⋅ 10106
+
+f)   The reaction that takes place is:
+     Fe3+(aq) + Ag(s) U Fe2+(aq) + Ag+(aq)
+     Eºcell = 0.77 V – 0.80 V = –0.03 V
+                 o
+              nFEcell
+
+     K4 = e    RT
+                        = 0.31
+     If [Ag+] = [Fe2+] = x, [Fe3+] = 0.05 – x, thus:
+        x2
+              = 0.31
+     0.05 − x
+     From here x = [Ag+] = [Fe2+] = 4.4·10–2 mol/dm3 and [Fe3+] = 6·10–3 mol/dm3.
+     Thus 88 % of the Fe3+ ions are reduced.
+
+g)   The reaction taking place is:
+     Fe3+(aq) + Ag(s) + Cl–(aq) U Fe2+(aq) + AgCl(s)
+     The potential of the half reaction AgCl(s) + e– → Ag(s) + Cl–(aq) is:
+                                         L2
+     Eº’ = 0.80 V + 0.059 V·lg                 = 0.22 V
+                                        [Cl− ]
+     Eºcell = 0.77V – 0.22 V = 0.55 V.
+                 o
+              nFEcell
+     K5 = e    RT
+                        = 1.99 ⋅ 109
+
+h)   If [Fe3+] = y, [Fe2+] = 0.05 – y ≈ 0.05 mol/dm3, [Cl–] = 1 – y ≈ 1 mol/dm3 (since the
+     equilibrium constant is relatively high).
+              [Fe2+ ]     0.05
+     K5 =      3+     −
+                        =      = 1.99 ⋅ 109 .
+            [Fe ][Cl ]     y
+     From here, y = [Fe3+] = 2.51·10–11 mol/dm3.
+
+i)   Both reactions have a standard potential under 0.22 V, so the cations are not
+     reduced.
+
+
+
+
+68

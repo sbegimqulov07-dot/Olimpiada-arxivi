@@ -1,0 +1,43 @@
+Task 1                                                                                  18% of the total
+                                       a            b          c         d         e       f         g           Task 1   18%
+                                       10           2      10            12        16     12         8            70
+
+
+
+
+     Kinetics, Isotope Effect, and Mechanism of Iodination of
+                               Acetone
+       Discoveries about the mechanisms of chemical reactions underlie advances in catalysis and
+synthesis. One of the most powerful tools for probing reaction mechanisms is the study of kinetics
+because the way in which reaction rates vary with reaction conditions follow directly from the
+mechanism of reaction. A second powerful tool is the study of isotopically substituted molecules.
+While isotopes impart similar reactivity, there are slight differences in reaction rates as a function of
+nuclear mass.
+       In this task you will use both kinetics and isotope effects to provide information about the
+iodination of acetone in acidic aqueous solution:
+                             O                                           O
+                                       + I3   -                                         + R+ + 2I-
+                                                                                    I
+                       R3C       CR3                               R3C        C
+                                                                              R2
+
+                                                  R = H or D
+
+The reaction takes place with a rate law
+                                       Rate = k[acetone]m[I3-]n[H+]p
+where the rate constant k and the integer reaction orders m, n, and p are for you to determine. You
+will also compare the reactivity of acetone with that of acetone-d6, where the six atoms of protium
+(1H) have been replaced by deuterium (2H, D), to determine the isotope effect (kH/kD) of the
+reaction. From these data you will make inferences about the mechanism of this reaction.
+
+
+Please read the whole description of this task and plan your work before you begin.
+
+
+Procedure
+Reaction rates are dependent on temperature. Record the temperature in the room you are
+working in (ask the room assistant):
+
+                                                                                                         o
+                                                                                                             C
+                                                                                                                            4

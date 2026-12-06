@@ -1,0 +1,53 @@
+                        THE TWENTIETH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Espoo 1988, Finland
+
+
+
+
+     mol/s and T the temperature of the gases entering the catalyst (the same as the
+     temperature of the leaving exhaust gases). T0 is a reference temperature (373 K) and
+     k is equal to 3.141 s/mol. Calculate the composition (% by volume) of the exhaust
+     gases leaving the catalyst.
+
+
+
+
+SOLUTION
+
+a)    Mr(C8H18) = 114.0,
+      Cylinder volume (V0) = 4.00 × 10 m , p0 = 101 000 Nm , T0 = 373 K
+                                          -4   3                     -2
+
+
+      Considering one cylinder during one burn cycle one obtains (f = fuel):
+                                        nf = 1.4004 × 10 mol
+                                                          -4
+      mf = 0.400 / 25 g = 0.0160g,
+      (mf = mass of fuel, nf = amount of substance of fuel)
+      nG = nf + nA = p0V0 / (RT0) = 0.0130 mol
+      (nG = number of moles of gases, nA = moles of air)
+      ⇒    nA = 0.0129 mol
+      ⇒    Air intake of one cylinder during 25 burn cycles:
+           VA = 25 nA R T0 / p0 = 9.902 ×10 m /s
+                                               -3   3
+
+                                                                                    3
+      ⇒    The air intake of the whole engine is therefore: Vtotal = 4 VA = 0.0396 m /s
+
+b)    The composition of the exhaust gases of one cylinder during one burn cycle is
+      considered:
+      before:     nO2 = 0.21 nA = 2.709 mmol
+
+                  nN2 = 0.79 nA = 10.191 mmol
+
+
+      0.1 x C8H18 + 8.5 O2 → 8 CO + 9 H2O                  (10% C)
+      0.9 x C8H18 + 12.5 O2 → 8 CO2 + 9 H2O                (90% C)
+                 C8H18 + 12.1 O2 → 0.8 CO + 7.2 CO2 + 9 H2O
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,               392
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

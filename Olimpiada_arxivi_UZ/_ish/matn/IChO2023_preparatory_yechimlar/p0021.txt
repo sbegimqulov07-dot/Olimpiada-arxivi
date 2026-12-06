@@ -1,0 +1,49 @@
+                                Vacuum-UV Modification of PDMS
+8.1
+
+
+
+
+8.2
+
+ Process                                   Number
+ x-ray photon absorption                   4
+  -photon absorption                       5
+ IR-photon absorption                      1
+ Electron transfer between molecules       2
+ Ionization of a molecule                  3
+
+
+8.3
+
+Ephoton = h = h c/ = 6.6261·10-34 J s · 3·108 m·s-1 / 172 · 10-9 m = 1.155·10-18 J
+
+For 1 mol photons: Em = NA · Ephoton = 6.0221·1023 mol-1 = 695.4 kJ/mol. Hence, the absorption of one photon
+is sufficient to break the bond.
+
+8.4
+
+Lambert-Beer law: A = l c. We have 3.5 = 1 m · c, hence c = 3.5·106 m-1. A = ln(I0/Is). If 99% of the
+light is absorbed, A = ln(1/0.01) = 4.605. The material depth is l = A/( c) = 4.605/3.5·106 = 1.32 m.
+
+8.5
+
+ G = G(·Si) – G(·CH2Si) = -RT lnK = -8.314 J·mol-1·K-1 · 298 K · ln(1/8) = 5.152 kJ/mol.
+
+8.6
+
+Since 13C and 29Si have low natural abundance, hyperfine splitting from only the protons with spin I = ½ is
+observed. Two protons lead to three lines.
+
+8.7
+
+☐ Oxidation reduces the molar extinction coefficient. Thus, more light penetrates into the sample in later
+pure nitrogen phases and more radicals are formed.
+
+(this cannot be the case, as the light is completely absorbed in all cases, see task 1.4)
+
+☐ During the whole experiment, radicals are formed with the same rate, but in the presence of oxygen
+their signal is invisible.
+
+(this cannot be the case, since the signal is not immediately restored after switching back to nitrogen and
+since some signal is seen in the presence of oxygen).

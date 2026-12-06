@@ -1,0 +1,52 @@
+                          Name: ______________________
+        1    2
+                          Student code:                   ___________                        1      2
+
+
+
+1.3 Energy for heating the water:                                                                 (4 points)
+
+
+Volume of water:             Vwater = 22.5 m3                                                (0.5 points)
+nwater = Vwater ρwater (Mwater)-1 = 22.5 m3 · 106 g m-3 · (18.02 g mol-1)-1 =1.249·106 mol   (0.5 points)
+Ewater = nwater · Cp · ∆T = 1.249·106 mol · 75.30 JK-1 mol-1 · 14 K = 1316 MJ                (0.5 points)
+
+
+Ewater = 1316 MJ                                                                             (1.5 points)
+
+
+
+
+Energy for heating the air
+
+Volume of the house is: Vair = 15 m · 8 m · 3 m + 0.5 · 15 m · 8 m · 2 m = 480 m3  (1 point)
+nair    = pV · (RT) = 1.013·10 Pa · 480 m · (8.314 J (K mol) · 283.15 K) = 2.065·104 mol (0.5)
+                     -1            5           3                  -1            -1
+
+
+Cp(air) = 0.21 · 29.4 J (K mol)-1 + 0.79 · 29.1 J (K mol)-1 = 29.16 J (K mol)-1    (0.5 points)
+                                        4                      -1
+Eair    = nair · Cp(air) · ∆T = 2.065·10 mol · 29.17 J (K mol) · 20 K = 12.05 MJ   (0.5 points)
+
+
+Eair = 12.05 MJ                                                                                         (2.5)
+
+1.4 Energy for maintaining the temperature:                                                      (2 points)
+
+surface area of the house:
+Ahouse = 3 m · 46 m + 8 m · 2 m + ((2 m)2 + (4 m)2)1/2 · 2 · 15 m = 288.16 m2                   (1 point)
+
+Heat conductivity: λwall = 1 J (s K m)-1
+
+Energy flux along a temperature gradient (wall thickness d = 0.2 m)
+J = Eloss (A · ∆t)-1 = λwall · ∆T · d -1
+
+Eloss = 288.16 m2 · (12·60·60 s) · 1 J (s K m)-1 · 25 K · (0.2 m)-1 = 1556 MJ                    (1 point)
+
+
+
+
+Eloss = 1556 MJ
+
+
+Final                                                                                                           2

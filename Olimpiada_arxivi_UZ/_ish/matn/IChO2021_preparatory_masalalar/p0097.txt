@@ -1,0 +1,38 @@
+3.   Two molecules of D form an aggregate via hydrogen-bonds upon addition of DBU (a kind of
+     weakly nucleophilic but strong organic base; see the structure below) to a chloroform solution of
+     D. Among (a) – (d), choose the most probable structure for the dominant hydrogen-bond network
+     of dimers of D. Refer to the graph showing the ratio of dimer (%) as a function of the amount of
+     DBU added to a solution of D (0.25 mmol) in chloroform.
+
+                     Dimer ratio (%)   100
+                                       80
+                                       60
+                                       40
+                                       20
+                                        0
+                                             0   0.5      1        1.5   2
+                                                 DBU added (mmol)
+
+
+
+
+The dimeric capsule of D (host) described in Q3 can encapsulate other molecules (guests). In solution,
+the encapsulation and release of the guest(s) are reversible. The association constant K for this process
+is given by
+
+                                                       [𝑠𝑜𝑙𝑣𝑒𝑛𝑡][𝑔𝑢𝑒𝑠𝑡@ℎ𝑜𝑠𝑡]
+                                                 𝐾 =
+                                                       [𝑠𝑜𝑙𝑣𝑒𝑛𝑡@ℎ𝑜𝑠𝑡][𝑔𝑢𝑒𝑠𝑡]
+
+Here, the encapsulation of guest A by host B is expressed as A@B. The relative association constant
+Krel can be calculated by measuring the ratio of free and encapsulated guests in the coexisting state.
+Thus, Krel is given by
+
+          𝐾/   [𝑠𝑜𝑙𝑣𝑒𝑛𝑡][𝑔𝑢𝑒𝑠𝑡2@ℎ𝑜𝑠𝑡] [𝑠𝑜𝑙𝑣𝑒𝑛𝑡][𝑔𝑢𝑒𝑠𝑡1@ℎ𝑜𝑠𝑡] [𝑔𝑢𝑒𝑠𝑡2@ℎ𝑜𝑠𝑡][𝑔𝑢𝑒𝑠𝑡1]
+ 𝐾+,d =      =                       /                      =
+          𝐾4   [𝑠𝑜𝑙𝑣𝑒𝑛𝑡@ℎ𝑜𝑠𝑡][𝑔𝑢𝑒𝑠𝑡2] [𝑠𝑜𝑙𝑣𝑒𝑛𝑡@ℎ𝑜𝑠𝑡][𝑔𝑢𝑒𝑠𝑡1] [𝑔𝑢𝑒𝑠𝑡1@ℎ𝑜𝑠𝑡][𝑔𝑢𝑒𝑠𝑡2]
+
+
+
+
+                                                              94

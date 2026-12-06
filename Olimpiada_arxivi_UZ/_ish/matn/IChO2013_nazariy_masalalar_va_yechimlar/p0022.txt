@@ -1,0 +1,50 @@
+with the equilibrium constant K:
+                   nAads (mol/m2 )
+              К
+                     pAgas (bar)
+(such assumption holds if a small number of molecules is adsorbed on the surface)
+
+Adsorption properties of graphene can be estimated from the data for adsorption on a
+regular three-dimensional graphite. The enthalpy of adsorption (ΔHo of reaction (1)) of
+any molecule A on graphene is on average by 10% less negative compared to that on
+graphite. On graphite, the adsorbed molecule is bound more strongly due to the
+interaction with the lower graphene layers in the lattice (Fig. 1b) and hence the enthalpy
+of adsorption is more negative. The standard entropies of adsorption on graphene and
+graphite are assumed to be the same.
+
+2. How many moles, n, of CCl4 are adsorbed on 1 g of graphene at p(CCl4) = 10–4 bar
+if 2.010–7 mol of CCl4 are adsorbed on 1 m2 of graphite at p(CCl4) = 6.610–5 bar?
+Assume that graphene is placed onto the surface of a solid support and the interaction of
+CCl4 with the support does not change the enthalpy of adsorption of CCl4 on
+graphene.The temperature in both cases is 293 K. ΔHo of adsorption of CCl4 on graphite
+is –35.1 kJ/mol.
+    The equilibrium constant for the adsorption on graphite surface is
+                    n(CCl 4 on graphite) 2.0  107
+     K (graphite)                                 5
+                                                        3.0  103 mol/m2 /bar      1 pt
+                         p(CCl 4 )         6.6  10
+
+   The equilibrium constant need to be re-calculated for the graphene surface. There is a
+   10% difference in enthalpies of adsorption on graphene and on graphite, respectively,
+   while the entropies are the same, so
+    K (graphene)     ( H graphene H graphite )/ RT
+                 e                                     e 3510/(8.314293)  0.24
+    K (graphite)                                                                             2 pts
+    K (graphene)  0.24 K (graphite)  7.2  104 mol/m 2 /bar
+
+   The adsorption of CCl4 on graphene is calculated based on the equilibrium constant
+   for graphene surface and the area of graphene surface in m2 /g. One side of the
+                                                             m2
+   graphene layer works in this case, Stotal  2590/2  1295
+                                                             g
+   n mol/g  K (graphene)mol/m2 /bar  p(CCl 4 ) bar  S (graphene) m2 /g 
+                             (7.2  104 )  104  1295  9.3  105 mol/g          1 pt
+
+   NO penalty if the area is multiplied by two.
+   The area of the graphene surface (the number!) determined in question 1a is used
+   here. Possible mistake in calculating this area will be considered only once. No
+   double punishment!
+                                                                               Total: 4 pts
+
+
+                                                            22

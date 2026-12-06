@@ -1,0 +1,31 @@
+              29th International Chemistry Olympiad Preparatory Problems
+
+
+
+
+                      a = d/2;      b2 = 2a2;       c2 = a2 + b2 = 3a2
+
+                                 c = (3a2)1/2 = [3(d/2)2]1/2
+
+                             c = [3 x ((4.36 x 10-8 cm)/2)2]1/2
+
+                                    c = 3.78 x 10-8 cm
+
+                             dSi-C = c/2 = (3.78 x 10-8 cm)/2
+
+                                  dSi-C = 1.89 x 10-8 cm
+
+                    Atomic radius of Si = dSi-C - Atomic radius of C
+
+              where atomic radius of C = (1.54 x 10-8 cm)/2 = 0.77 x 10-8 cm
+
+                Atomic radius of Si = (1.89 x 10-8 cm) - (0.77 x 10-8 cm)
+
+                           Atomic radius of Si = 1.12 x 10-8 cm
+
+             (literature value = 1.17 x 10-8 cm; Butler & Harrod, 1988, p. 48)
+
+
+
+
+Montréal Canada, July 1997                                                       75

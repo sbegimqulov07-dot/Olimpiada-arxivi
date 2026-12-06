@@ -1,0 +1,54 @@
+be coupled into a singlet) is P, predict the ground state electron configuration for these
+complexes. Hint: The Aufbau principle and the Pauli exclusion principle must be
+obeyed.
+Problem 16: Isomerism in Inorganic Chemistry
+Isomerism is traditionally introduced in Organic chemistry courses. However,
+Inorganic Chemistry also offers many different types of isomerism, especially
+structural. The modern study of coordination compounds began with Alfred Werner1
+and Sophus Mads Jorgensen, more than one hundred years ago. It was their
+experiments that established the octahedron as the premier structural entity for
+coordination number six (6) rather than the planar hexagon or the trigonal prism, for
+example in the complex ion Co(NH3)63+. Thus, there are two isomers corresponding to
+the chemical formula CoCl3·4NH3 , the praseo and violeo complexes. There are also
+two structural isomers for the complex Rh(py)3Cl3 (py: pyridine – only its N-atom
+                                          need be considered). The far infrared spectra
+                                          in the 450–200 cm-1 region of these two
+                                          complexes are shown in the figure below.
+                                          Rotation of plane polarized light is not
+                                          limited to organic molecules with a chiral
+                                          carbon atom. The general condition for
+                                          optical activity is that the molecule or ion
+                                          should not possess an improper axis of
+                                          rotation, and because S2 ≡ i and S1≡ σ the
+                                          molecule may not possess a center or plane of
+                                          symmetry. Thus, although there is only one
+                                          cis–[Co(NH3)4Cl2]Cl complex, there are two
+                                          cis–[Co(en)2Cl2]Cl complexes (en: ethylene
+                                          diamine or 1,2 diamino ethane, a symmetric
+                                          bidentate ligand) which are enantiomers.
+                                          1
+                                            Nobel prize in Chemistry 1913
+Questions:
+1. What is the electronic configuration of Co in Co(NH3)63+?
+                                                        3+
+2. What is the type of bonding of NH3 in Co(NH3)6 , which is a low spin complex,
+    and of fluoride ion in CoF63–, which is a high spin complex? Place electrons from
+    the ligands in appropriate metal orbitals according to Valence Bond Theory.
+3. Write the stereochemical formulae and structures for the praseo and violeo
+    complexes.
+4. Write the stereochemical formulae and structures for the two Rh(py)3Cl3
+    complexes. Assign the spectra to each of the two complexes.
+5. How many isomers does the complex with the formula [Co(en)3]I3 exibit ?
+Problem 17: Tetrahedral and square complexes
+Four coordination is much less common than six coordination in first row d-block
+elements, mainly due to energy stabilization by the ligands. The most symmetric
+spatial location of ligands about a central ion is the tetrahedron, but square planar
+complexes are also well known. In tetrahedral geometry only one MA2B2 complex is
+possible, whereas two isomers are possible in square planar geometry. The
+hybridization of metal atomic orbitals for tetrahedral geometry is sp3 or sd3 and for
+square planar geometry dsp2.
+Ni2+ is [Ar]3d8. With chloride ion a paramagnetic NiCl42– complex ion is formed,
+whereas with cyanide (CN–) ion a diamagnetic Ni(CN)42– complex ion is formed.
+
+
+                                            8

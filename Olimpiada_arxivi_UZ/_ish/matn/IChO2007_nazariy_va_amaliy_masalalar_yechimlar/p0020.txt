@@ -1,0 +1,50 @@
+                                          Problem 1. Proton tunneling
+1.1.1 The structures of propanedial and two of its isomers
+       O=CHCH2CH=O                       1 mark
+                    H
+              O         O
+              C         C
+         H         C         H
+
+                   H                                      1 mark
+              OH
+              C          H
+         H         C
+                   C
+             H           O                                1 mark
+                                                                             3 marks maximum
+
+1.1.2
+Acidic hydrogen atom is in CH2 (in enol forms acidic hydrogen is in OH).
+                                           1 mark
+Acidity of СН2 group is caused by the stability of carbanion due to conjugation with two carbonyl
+groups. The first answer is correct.
+                                           2 marks
+                                                          3 marks maximum
+
+1.2.1 The distance between two minima on the energy curve is 0.06 nm. In a purely aldehyde form
+                                                          H            O
+
+
+                                                          H            O
+such distance between two possible positions of proton is impossible. Tunneling takes place only in
+enol Z-form:
+                    H                           H
+              O         O                  O        O
+
+              C         C                  C        C
+         H         C         H        H        C         H
+
+                   H                           H                    1 mark for each structure
+                                                                           2 marks maximum
+
+1.3.1 Expressions and plots of probability density
+                 1
+(а)  2 ( x, 0) =   2L ( x)   2R ( x)   2L ( x)   2R ( x)  =  2L ( x)   1 mark
+                 2
+The probability density is concentrated in the left well:
+
+
+
+
+                                                                                                 20

@@ -1,0 +1,56 @@
+                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+P3.2 Enter the experimental and accepted values from Step 1 into the table.
+
+       (You do not need to fill in all the rows.)
+        Analysis            Catex volume            NaOH consumption
+          No.                  V1 [cm3]                 V2 [cm3]
+
+             1                                          e.g. 19.00
+
+             2                   5.00                   e.g. 19.50
+
+             3                                          e.g. 19.70
+
+                         Accepted value V2
+                                                        e.g. 19.40
+                         4 significant figures
+
+Maximum 20 points based on the agreement between the master and accepted values V2 (specified in Marking
+notes; the number of replications is not evaluated).
+
+
+P3.3 Using the accepted value of V2, calculate the ion exchange volume capacity Qv(H+) in
+     mmol cm−3.
+
+       Calculation:
+
+                     +  V2 × c(NaOH) 19.40 cm3 × 0.2660 mol dm–3
+              Qv (H ) =             =                            = 1.032 mmol cm–3
+                             V1                5.0 cm3
+       1 point for the correct calculation procedure
+       1 point for correct result
+
+
+      If you cannot find the Qv(H+) value, use 1.40 mmol cm−3 for further calculations.
+
+2.a Using a graduated cylinder, measure 5.00 cm3 of the swollen catex (volume V3). Transfer the
+   measured catex quantitatively into the 250 cm3 beaker. Using a pipette, add 50.00 cm3 of your
+   sample (volume V4). Swirl the mixture occasionally for about 5 minutes. Use the Erlenmeyer flask
+   as a stand for the funnel and to collect the filtrate. Then filter the catex through a fritted funnel
+   (porosity S1) and wash it with deionized water to a neutral pH (check with pH paper). Discard the
+   filtrate.
+2.b Using deionized water, transfer the catex quantitatively from the funnel into a titration flask and
+   discard the filtrate.
+2.c Add 3–4 drops of bromothymol blue indicator and about 1 g (half a spoon) of solid NaCl and
+   titrate the suspension with the standard sodium hydroxide solution (volume V5) from yellow to
+   blue. Repeat the experiment as necessary.
+2.d After the titration, decant and discard most of the aqueous solution in the titration flask above
+   the catex and transfer the suspension to the Waste catex container.
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                         24

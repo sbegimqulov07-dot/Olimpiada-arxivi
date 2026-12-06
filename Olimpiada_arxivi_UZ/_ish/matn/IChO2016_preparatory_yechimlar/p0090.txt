@@ -1,0 +1,58 @@
+g)                      Br2 is the limiting reagent.
+
+h)                      The plot of the kinetic curve:
+
+                        2.0
+
+
+
+                        1.5
+     [Br2] (µmol/dm )
+ 3
+
+
+
+
+                        1.0
+
+
+
+                        0.5
+
+
+
+                        0.0
+                               0         25            50        75          100          125         150
+                                                                t (s)
+                        This is not a straight line; the process is not zeroth-order. Testing for first-order
+                        behavior is possible by constructing a semilogarithmic graph. This plot looks like:
+
+                         0.0
+
+
+
+                        -0.5
+ ln([Br2]/[Br2]0)
+
+
+
+
+                        -1.0
+
+                                       y = -0.0128x + 0.0039
+                                            R2 = 0.9992
+                        -1.5
+
+
+
+                        -2.0
+                               0          25             50       75         100          125         150
+                                                                 t (s)
+                        The points fit to a reasonably straight line. Thus, the process is first-order with
+                        respect to Br2.
+                        An alternative solution: estimating the half life from various concentration pairs in the
+                        dataset gives a constant value. Therefore the decay of Br2 follows first-order kinetics.
+
+
+
+90

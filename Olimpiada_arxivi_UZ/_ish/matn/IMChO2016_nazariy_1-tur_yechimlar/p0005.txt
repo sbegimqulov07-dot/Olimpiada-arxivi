@@ -1,0 +1,51 @@
+50th International Mendeleev Olympiad, 2016                                                                     Moscow
+1st theoretical tour                                                                                           Solutions
+Problem 4 (authors B.N. Garifullin, Yu.S. Holovko)
+1.    The three isomers of the diprotic aromatic carboxylic acid with the molecular formula of
+С8H6O4 are:
+                      HOOC                                  COOH
+                                                                          HOOC              COOH
+                   HOOC                 HOOC
+                    phthalic acid             isophthalic acid                terephthalic acid
+      The following polyesters are produced by polycondensation of these acids with ethylene
+glycol:
+
+
+                     O                                 O
+               O                                            O                 O                   O
+              O                          O
+                                                                              O                   O
+                                         O                                                                 n
+              O
+                              n                                       n
+      The most probable choice is polyethylene terephthalate (PET), a thermoplastic widely used
+for food packing (0.25 points for each isomer, 0.25 point for the correct choice, 1 point in total):
+
+                                              O                   O
+                                              O                   O
+                                                                          n
+2.    Any of the above mentioned polycondensation reactions describes the interaction of ethylene
+glycol with a carboxylic acid. The hereunder calculation confirms that about 30% of the polymer
+mass originates from ethylene glycol (EG) (1 point):
+                                                       62
+                                       ω(EG) = 62 + 166 = 27% ≈ 30%
+
+3.    Sugar-cane (attention to the name!) contains substantial amount of sucrose (up to 21 wt% in
+the stem) that is converted into ethanol upon fermentation:
+                     C12H22O11 + H2O → C6H12O6 (glucose) + C6H12O6 (fructose);
+                                  C6H12O6 (glucose) → 2C2H5OH + 2CO2
+In turn, ethanol can be transformed into ethylene glycol in three stages via the industrial processes
+(0.5 point for each reaction, 2.5 points in total):
+                           -H2O                    1                          +H2O
+                                                    /2 O 2       H2C CH2                              OH
+                    OH               H2C CH2
+                          T, Al2O3                T, P, Ag          O         T, H+    HO
+
+4.    The bottles can be distinguished by means of the isotopic analysis. The conventional packing
+produced via processing of a fossil fuel contains practically no 14C isotope, since its half-decay
+period (5700 years) is far below the date of the fossil fuels formation (tens of millions years). On
+the contrary, the packing produced from contemporary phytogenous raw materials contains almost
+maximum possible fraction of the 14C isotope that was assimilated by the plant used in the bottle
+production from atmosphere upon vegetation (2 points).
+
+                                                           -5-

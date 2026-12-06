@@ -1,0 +1,58 @@
+                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+In the next step, you are going to perform complexometric analysis to determine the concentration
+of Ca2+ and Mg2+ together (hereinafter written as M2+).
+3. Pipette 10.00 cm3 (V6) of the sample into the titration flask and add ca. 25 cm3 of deionized water.
+   Adjust pH by adding 3 cm3 of the buffer solution. Add some Eriochrome black T indicator (EBT,
+   on the tip of the spatula) and titrate with the standard EDTA solution from wine red to blue (V7).
+P3.7 Enter the experimental and accepted values from Step 3 into the table.
+       (You do not need to fill in all the rows)
+          Analysis           Sample volume              EDTA consumption,
+             No.                  V6 [cm3]                  V7 [cm3]
+
+              1                                             e.g. 14.20
+
+              2                     10.00                   e.g. 14.25
+
+              3                                             e.g. 14.25
+
+                            Accepted value V7
+                                                            e.g. 14.25
+                           4 significant figures
+
+Maximum 20 points based on the agreement between the master and accepted values V7 (specified in Marking
+notes; the number of replications is not evaluated).
+
+P3.8 For the accepted volume of V7, calculate the molar concentration of M2+ cations in mineral
+     water, c(M2+) in mmol dm−3.
+
+       Calculation:
+
+                                  V7 × c(EDTA)
+                      c(M2+ ) =
+                                       V6
+                                  14.25 cm3 × 5.965 mmol dm–3
+                      c(M2+ ) =                               = 8.500 mmol dm–3
+                                           10.00 cm3
+
+
+        1 point for the correct calculation procedure
+        1 point for correct result including unit
+
+
+
+      If you cannot find the c(M2+) value, use 15.00 mmol dm−3 for further solution.
+
+4. Use Table P3.2 in next identification procedure.
+
+P3.9 In Table P3.2, write down experimentally found values from tasks P3.6 and P3.8 and tick (✓)
+     all the lines with approximate match (±10%) of the found parameter c(M2+) and c*(M+) with the
+     data from the label.
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                         26

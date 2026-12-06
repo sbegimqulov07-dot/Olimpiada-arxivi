@@ -1,0 +1,38 @@
+                                                                               Q3-7
+Experiment
+
+
+
+                                                                                          English (Official)
+
+it would be impossible to reach pH 3 with these concentrations of HA and HB if HB is a very weak acid.
+Therefore X3 is H2 C, which seems to be a rather strong acid in the first step but weak in the second step.
+In the case of X6, we observe that the volume of NaOH to reach the first equivalence point is approx-
+imately two times larger than the volume of NaOH to further reach the second equivalence point. For
+1:1 mixtures of given acids, it is only possible for HA + H2 C or for HB + H2 C. Knowing that H2 C shows
+two distinct pH jumps when titrated, the first jump for X6 is due to the neutralisation of either HA and
+H2 C (first proton) or HB and H2 C (first proton). With the titre of MV±0.25 mL NaOH to reach the first
+equivalence point, the solution X6 would then contain y mM HA/HB and y mM H2 C. However, as the pH
+of the initial solution is 3, it cannot contain y mM of strong acid HA with the same amount of a rather
+strong acid H2 C. Therefore, we can conclude that X6 is 1:1 HB+H2 C, while X2 must be 1:1 HA+H2 C, as
+there are no other curves left with two pH jumps and 2:1 titre ratio.
+X1 and X4 exhibit single pH jumps, and the only acids left are HB and the 1:1 mixture of HA+HB. The
+much larger titre of 34.75 mL for X1 than MV±0.25 mL for X4 indicates that X1 is the solution of a weak
+acid HB. This is due to a higher concentration of a weak acid alone, rather than its mixture with the strong
+acid HA, which will be needed to create a solution with pH 3. Therefore. X1 is HB, and X4 is 1:1 HA+HB.
+
+    Q3.5    Give the pH of the resulting solution after mixing equal volumes of X1–X6.            1 pt
+            SOLUTION:
+            After mixing of equal volumes of X3–X6 (or X1–X6 in general), firstly, the con-
+            centration of H+ doesn’t change, because the moles of H+ and the volume of
+            solution increase by the same amount. Secondly, in the following equilibria,
+            the ratios of acid and conjugate base don’t change because they depend only
+            on [H+ ]:
+
+
+
+
+            Thus, pH remains unchanged. Students can mix equal volumes of available
+            solutions (X3–X6) and measure the pH of the resulting solution.
+            pH = 3
+            1 pt for the correct answer. The answer must be consistent with Q3.1 or Q3.2.

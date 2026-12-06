@@ -1,0 +1,33 @@
+                                      Preparatory Problems IChO 2012
+b) What chemical modification of peptides occurs in isotopic tagging reactions, resulting in Tag
+  1 and Tag 2? What is the role of acetyl chloride?
+       Peptides undergo multiple protonation during ionization to form cations with the overall
+charge of +1, +2, +3 etc. As a result, a peptide with monoisotopic mass M (molecular mass
+based on most abundant isotopes of elements) can produce in its ESI mass spectrum signals of
+[M+H]+, [M+2H]2+, and [M+3H]3+ ions. The ion charge (“charge state”) corresponding to a
+given peak in a mass spectrum can be determined from the mass-to-charge (m/z) spacing
+between the isotopic peaks.
+       A series of peaks corresponding to a tagged peptide in the mass spectrum of the mixture
+of two samples (Mix 1 and Mix 2) was found at m/z values of 703.9 (100), 704.4 (81), 704.9
+(36), 705.4 (61), 705.9 (44), and 706.4 (19). The numbers in parentheses show the relative areas
+under the peaks.
+c) What is the charge state of the tagged peptide in this series of peaks?
+d) Identify the monoisotopic peak corresponding to the light isotope tagged peptide and calculate
+  the monoisotopic mass of the tagged peptide based on this peak.
+e) Which m/z values have contributions from the heavy isotope tagged peptide?
+f) Calculate the monoisotopic mass of the untagged peptide.
+       Analysis of the peptide mass and fragmentation patterns led the chemist to the conclusion
+that this series of peaks belongs to a tagged peptide originating from myoglobin.
+g) Assuming that ionization efficiency is not affected by isotopes, calculate the relative
+  abundance of myoglobin in the two protein samples using the relative areas of peaks in the
+  series.
+h) What would the relative peak intensities be if our chemist used 13CH3OH rather than CD3OH?
+  The isotopic distribution patterns can be assumed to be the same for 12CH3OH and 13CH3OH
+  tagged peptides within the experimental errors of mass spectrometric measurements.
+i) Which of the reagents is a better choice for relative quantification of samples: 13CH3OH or
+  CD3OH?
+
+
+
+
+                                                38

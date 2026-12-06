@@ -1,0 +1,38 @@
+J     0               0            1+1                 1       5 in total   C 67.22%, H 5.22%
+K    1+1              1          2+1+1+1               0           1        C 59.24%, H 6.23%
+L 1+1+1+1+1           1        2+2+1+1+1+1             0       5 in total   C 61.21%, H 6.18%
+
+F and G are isomers of A1. G has three CH groups instead of the cyclopropane
+fragment, two equivalent ester groups and unchanged aromatic fragment. So, G is
+ArCH=CHCH(CO2Me)2 which is formed by cyclopropane-to-alkene isomerization as (4p)
+(E)-isomer (more stable than Z-isomer).                                                     (2p)
+                                                                                            6p
+F has CH2 and CH groups, two different ester groups and unchanged aromatic fragment.
+F is formed from A1 and undergoes secondary isomerization into G. Therefore, F is
+ArCH2CH=C(CO2Me)2.                                                                          8p
+I has twice as many protons as A1. It means that isomeric H and I are dimers of A1.
+Indeed, in problem it is directly stated that two molecules of A1 react when I is formed.   (4p)
+H is highly symmetric. The aromatic fragment is not changed during its formation. So,
+H is a result of the symmetric dimerization of A1 when positive end of B1 of one
+molecule reacts with negative end of B1 of another molecule, and vice versa. Such (4p)
+dimerization produces cyclohexane. Its cis-isomer has C2 axis of symmetry; trans- (4p)
+isomer has center of symmetry. Therefore, H is cis-isomer.                                  12 p
+According to symmetry and table data, K is symmetric dimer of A2. Moreover, (4p)
+aromatic/non-aromatic protons ratio in K less than that in A2. Accounting for question
+1, it is possible to deduce that benzylic carbon atom of one A2 molecules reacts as
+electrophiles with ortho-position of aromatic fragment (nucleophilic center) of another (4p)
+molecule, and vice versa. In this reaction A2 reacts as an equivalent of 1,3-zwitterion
+B2. Therefore, K is 9,10-dihydroanthracene derivative. The major isomer has the center (4p)
+of symmetry, i.e., it has trans-arrangement of alkyl substituents.                          12 p
+I has 7 aromatic protons, i.e., it has one aromatic proton less than H in which arene (4p)
+fragments are intact. In the process leading to I, one molecule of A1 reacts as an
+equivalent of B1, another A1 reacts as an equivalent of B2. In other words, one new C-C
+bond in I is formed via Friedel-Crafts alkylation of aromatic group in the first A1
+molecule by positive end of 1,3-zwitterion producing from the second A1 molecule. (4p)
+Another C-C bond is formed via coupling of electrophilic benzylic carbon of the first
+A1 molecule with nucleophilic malonate carbon of the second A1 molecule. Therefore, I (4p)
+is tetraline derivative.                                                                    12 p
+J has 12 protons. From composition data its molecular formula can be determined as
+C13H12O4, i.e. it has one C atom, four H atoms, and one O atom less than A1. Moreover, (4p)
+J has no aliphatic hydrogens except the protons of methyl and OH groups. It is possible
+                                                27

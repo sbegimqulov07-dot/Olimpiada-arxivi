@@ -1,0 +1,48 @@
+Problem 1: Combustion Energy
+1.1   Write down the chemical equations for the total burning of propane and butane
+      gas in air. Indicate whether the substances are liquid (l), gaseous (g), or solid (s)
+      under standard conditions.
+1.2   Calculate the combustion energies for the burning of 1 mol of propane and
+      butane. It can be assumed that all reactants and products are obtained under
+      standard conditions.
+1.3   How much air (volume composition: 21% of oxygen and 79% of nitrogen) is used
+      up in this process?
+      Assume that oxygen and nitrogen behave like ideal gases.
+
+The products are usually not obtained under standard conditions but at increased
+temperatures. Assume for the following that the products are produced at a temperature of
+100° C and at standard pressure, while the reactants react at standard conditions.
+1.4   Calculate the combustion energies for the burning of 1 mol of propane and
+      butane gas in air under these conditions.
+1.5   What is the efficiency in % of the process in 1.4. compared to 1.2. and how is the
+      energy difference stored?
+1.6   Calculate the efficiency of the combustion process as a function of the
+      temperature of the products between 25°C and 300°C. Assume that the water
+      does not condense. Plot the efficiency as a function of the temperature
+      (reactants still react at standard conditions).
+1.7   Compare the combustion energy stored in a 1 liter bottle of propane and butane.
+      Assume that the product temperature is 100°C.
+      The density of liquid propane is 0.493 g cm-3, while the density of liquid butane is
+      0.573 gcm-3.
+
+Thermochemical data:
+Propane (g): ∆fH0 = -103.8 kJ mol-1        Cp = 73.6 J mol-1K-1
+Butane (g):  ∆fH0 = -125.7 kJ mol-1        Cp = 140.6 J mol-1K-1
+CO2 (g):     ∆fH0 = -393.5 kJ mol-1        Cp = 37.1 J mol-1K-1
+H2O (l):     ∆fH0 = -285.8 kJ mol-1        Cp = 75.3 J mol-1K-1
+H2O (g):     ∆fH0 = -241.8 kJ mol-1        Cp = 33.6 J mol-1K-1
+O2 (g):      ∆fH0 = 0 kJ mol-1             Cp = 29.4 J mol-1K-1
+N2 (g):      ∆fH0 = 0 kJ mol-1             Cp = 29.1 J mol-1K-1
+
+
+
+
+Problem 2: Haber-Bosch Process
+Ammonia is one of the most important intermediates. It is used, for example, for the
+production of fertilizers. Usually, ammonia is produced from hydrogen and nitrogen in the
+Haber-Bosch process.
+2.1   Write down the chemical equation for this reaction.
+
+
+
+                                                                                            7

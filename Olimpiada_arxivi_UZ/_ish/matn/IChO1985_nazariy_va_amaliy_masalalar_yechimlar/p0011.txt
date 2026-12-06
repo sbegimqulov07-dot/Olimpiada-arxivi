@@ -1,0 +1,56 @@
+                        THE SEVENTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                   Bratislava 1985, Czechoslovakia
+
+
+
+
+PROBLEM 5
+     The equilibrium voltage of the cell,
+
+       Zn / ZnSO4 (0.0125 M) || Ag2SO4 (0.0125 M) / Ag
+
+was measured at several temperatures and the results of the measurements are given in
+the following table:
+
+
+      t / °C              10          20       30
+      E/V               1.5784       1.5675   1.5566
+
+Problems:
+1) Give the equation for the reaction occurring in this galvanic cell.
+2) Determine the value of the cell voltage at the temperature T = 298 K.
+3) Determine ∆rG298 of the cell reaction.
+4) Determine ∆rH298 of the cell reaction.
+
+
+
+
+SOLUTION
+
+1)   Zn + Ag2SO4 → ZnSO4 + 2 Ag
+2)   The temperature dependence is described by the equation,
+                     dE
+      ET = E T 0 +      .(T − T0 )
+                     dT
+      It follows from the plot for the slope,
+      dE
+         = − 1.09 × 10 −3 V K −1
+      dT
+     Hence,
+     E298 = 1.5675 − 1.09 × 10 × 5 = 1.562 V
+                                      -5
+
+
+
+
+3)   The relationship,
+      ∆rG = − n F E
+     holds for ∆rG. Then
+     ∆rG298 = − 2 × 96484.6 × 1.563 = − 301417.9 J mol
+                                                              -1
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,      328
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

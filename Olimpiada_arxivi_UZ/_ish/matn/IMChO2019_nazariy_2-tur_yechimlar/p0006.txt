@@ -1,0 +1,50 @@
+53rd International Mendeleev Olympiad, 2019                                                    Saint Petersburg
+2nd theoretical tour                                                                                  Solutions
+5.    The first step of L-methionine methyl ester modification includes protection of the amino
+group with subsequent oxidation of sulfur affording D1:
+                                                                OBn
+
+                                                       HN           O
+                                                                                 D1
+                                       H3 C                         OCH3
+                                              S
+                                              O                 O
+      Pyrolysis followed by treatment with acid results in D1 transformation into L-vinylglycine
+isomeric to the compounds A – C (1.25 points for each structure, 2.5 points in total):
+                                                      NH2
+                                                                OH         D
+                                                            O
+6.    E is an α-amino acid, which can be formed in one step (note that only one enzyme is needed,
+whereas the substrate does not leave the active site) from one of А, В, С, or D. Thus, E is
+undoubtedly D-vinylglycine (1 point):
+                                                       NH2
+                                                                OH        E
+
+                                                            O
+7.    (1 point)                               NH2                               NH2
+                                                      OH                                 OH
+
+                                                  O                                  O
+8.    Carbon dioxide and nitrogen are very realistic candidates for the combustion products present
+in the molar ration of 12:1, since that of C to N atoms in leucine equals 6:1. Then, the molar ratio of
+the unknown combustion product to nitrogen (6:1) is transformed into that of 3:1 with due account
+for triple substitution of the hydrogen atoms in leucine by an unknown particle. Hydrogen halide
+turns out to be the only option. Molecular halogens are formed upon burning of bromine -
+and iodne-containing compounds, leaving only chlorine and fluorine under consideration.
+However, hydrogen fluoride does not meet the molar mass lower limit. Any of two equivalent
+methyl groups of leucine are the only targets of triple hydrogen substitution by chlorine. Since the
+enzyme stereospecificity is not known, there are two possible variants of the structure of F (1.25
+points for each structure, 2.5 points in total):
+                                  HO      NH2                       HO         NH2
+                                                      (1)                                (2)
+                                   O                                  O
+                                                  CCl3                               CCl3
+
+
+Problem 2 (author Larionov K.V.)
+1.    An α-keto acid formed as a result of a canonical α-amino acid transamination contains 3 to 5
+oxygen atoms. In the case of 3 atoms: 16∙3/(0.5454)=88.008. Subtracting masses of the carboxylic
+and keto groups one gets: 88–45–28=15, which corresponds to the methyl group. There is no α-
+
+
+                                                            -6-

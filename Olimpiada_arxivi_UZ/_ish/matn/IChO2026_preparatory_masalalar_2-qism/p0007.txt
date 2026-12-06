@@ -1,0 +1,48 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 3. Unusual inorganic synthesis
+
+Until 1968, it was believed that anion A1 and its salts were unstable. However, in 1968, Evan H.
+Appelman performed an unusual synthesis of A1. A 90% enriched isotope of element X was first
+irradiated with thermal neutrons, then dissolved in nitric acid and oxidised by ozone in alkaline
+solution, giving anion B, which within a few minutes spontaneously turned into A1 without
+absorbing or releasing any chemical substances. 1.613 g of anion B was obtained from 1.000 g of
+X.
+
+After the first unusual but successful attempt, scientists managed to oxidise anion А2 to А1 using
+electrolysis. For this purpose, Pt electrodes were immersed into 3.0 mL of the solution containing
+A2 (solution S0) and into HClO4 solution. Electrolysis was carried out with a current strength of
+10 A/cm2 for 1 hour. The work surface of each Pt electrode was 0.785 mm2, the current yield for
+A1 was 11.5%.
+
+1.   Write the equation of the half-reaction occurring at the cathode and calculate the total volume
+     (in mL at 0 ℃, 1 atm) of the gas released at the cathode during electrolysis.
+
+After electrolysis, the analyte contained a mixture of anions A1 and A2 (colourless solution S1).
+The Pt electrode was removed from the analyte, an excess of diluted (~1 M) acidic solution
+containing anion A3 was added, and a yellow solution S2 (containing elemental substance A4)
+was obtained. A4 was removed by bubbling argon through S2, and a colourless solution S3 was
+obtained. An excess of saturated (~10 M) acidic solution containing A3 was added to solution S3,
+and a yellow solution S4 (also containing elemental substance A4) was obtained. The whole
+volume of S4 was diluted to 100.0 mL, and thus solution S5 was obtained. An excess of acidified
+KI solution was added to a 10.0 mL aliquot of solution S5, and the I2 formed was titrated with
+0.100 M Na2S2O3 solution. A titre of 1.35 mL of Na2S2O3 solution was obtained.
+
+Another 3.0 mL sample of solution S0 was not subjected to electrolysis. Instead, it was diluted to
+500.0 mL giving solution S6. An excess of acidified KI solution was added to a 10.0 mL aliquot
+of S6, and the I2 formed was titrated with 0.100 M Na2S2O3 solution. A titre of 10.10 mL of
+Na2S2O3 solution was obtained.
+
+2. Write the equation of the reaction occurring during titration between I2 and Na2S2O3.
+3. Determine the chemical composition of A1–A4, B, and X (with atomic mass of enriched
+   isotope). Note: A1–A4 contain the same element.
+4. Calculate the molar concentration (in M) of A2 in solution S0.
+
+A1, formed within a few minutes from anion B, spontaneously decomposes within a few hours
+into gaseous elemental substances C and D in a molar ratio 1:2. The reaction scheme shows the
+formation and decay of A1 with the corresponding rate constants
+
+
+
+                                                18

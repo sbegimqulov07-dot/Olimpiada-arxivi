@@ -1,0 +1,53 @@
+25. Henna
+Henna is an essential product in the Saudi
+Arabian and Middle Eastern cultures.
+Traditionally, women use henna to make
+gorgeous ornaments on their hands, arms and
+feet for special occasions such as weddings
+and the two Eid holidays. Henna is a red or
+brown dye that is typically obtained from
+dried leaves of the henna tree (Lawsonia
+inermis). Henna leaves contain a dye molecule
+that is called lawsone. This molecule binds to
+the keratin in the skin and hair and the colour
+lasts for 2 to 6 weeks.
+Lawsone exists in three tautomeric forms that are in equilibrium. The
+1,4-naphthoquinone structure is the most stable form, followed by A and then B, which is
+the least stable.
+                       O
+
+                                                          A                   B
+                              OH
+                       O
+                    Lawsone
+
+25.1.   Draw the structures of lawsone tautomers A and B.
+A short route to lawsone and other similar naphthoquinones was described by Heerding
+and Moore, proceeding via 4-aryl-3-tert-butoxy-4-hydroxycyclobutenones as illustrated
+below.
+25.2.   Draw the missing compounds C, D, and E in the total synthesis of lawsone.
+Hint: D contains a hydroquinone motif.
+
+                      O            1. Li
+
+           tBu O
+                                                               C     MeCN
+                                                                     Reflux
+                                                                                  D
+                      O            2.      NH4Cl
+
+
+                                                                     O
+                   Ag2O
+                                    E
+                                                   TFA
+
+                   K2CO3                                                     OH
+                                                                      O
+                                            TFA       O            Lawsone
+
+                                               F3 C       OH
+
+
+
+56th IChO Preparatory Problems                                                        115

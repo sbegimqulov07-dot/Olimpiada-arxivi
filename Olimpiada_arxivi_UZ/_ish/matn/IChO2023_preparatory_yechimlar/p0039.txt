@@ -1,0 +1,37 @@
+13.4
+In case 𝐾𝑀 ≫ [𝑐ℎ𝑜𝑐𝑜𝑙𝑎𝑡𝑒], the relative flow is the product of substrate concentration and catalytic
+efficiency ε:
+                                                [S ]           [S ]
+                                  j = kcat               kcat      =  [S ]
+                                             K M + [S ]        KM
+In case 𝐾𝑀 ≪ [𝑐ℎ𝑜𝑐𝑜𝑙𝑎𝑡𝑒], e.g., when Michi as the enzyme is completely “saturated” with
+chocolates as substrates, the relative flow becomes equal to the kcat , i.e., turnover number
+(TON):
+                                             [S ]           [S ]
+                               j = kcat               kcat      = kcat = TON
+                                          K M + [S ]        [S ]
+
+
+13.5
+As there was a relatively big number of chocolates in the Magic Box, Michi can be treated as
+completely “saturated” with chocolates. Thus, the ratio of relative flows is equal to the ratio of
+kcat,i. The fact that Michi produced n times more X chocolate papers than Y in one year implies
+that the ratio of flows is n as well:
+
+                                                j X kcat , X
+                                                   =         =n
+                                                jY kcat ,Y
+
+The sum of Michi’s kcat for X and Y is 2 week–1, or 2·52.5 = 105 year–1, which means that he ate
+105 chocolates in total in one year: kcat , X + kcat ,Y = 105 year −1 . Knowing that n is an integer two-
+digit number, there are only 3 valid options: a) n = 102/3 = 34; b) n = 100/5 = 20; c) n = 98/7 = 14.
+Let’s consider that initially, there were 2m chocolates in the Magic Box, i.e., m chocolates of each
+brand. Considering the first option, the ratio between chocolates left in the Magic Box after one
+year:
+                                           NY   m−3
+                                              =        = 1.150
+                                           N X m − 102
+
+From this equation, we obtain m = 762. Thus, the total initial number of chocolates in the Magic
+Box was 2m = 1524. Other options don’t give integer values of m. That means that the ratio of
+chocolate papers and, therefore, flows is n = 34.

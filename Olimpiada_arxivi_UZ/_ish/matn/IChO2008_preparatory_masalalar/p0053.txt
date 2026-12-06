@@ -1,0 +1,51 @@
+40th International Chemistry Olympiad                              Preparatory Problems
+
+e)   The criterion for disproportionation is: Eox < Ered, where Eox is the redox potential for
+     the oxidation process and Ered is the redox potential for the reduction. A species is
+     prone to disproportionate if there is a larger number on the Latimer diagram on its
+     right side than on its left side. It follows that both Cr(V) and Cr(IV) are unstable with
+     respect to disproportionation.
+     For the 3 Cr2+ = 2 Cr3+ + Cr process the equilibrium constant can be calculated from
+     standard redox potential values: ∆rGº = –2·F·(–0.90 V – (–0.42 V)) = 93 kJ/mol. From
+     ∆rGº we obtain the equilibrium constant by using the formula
+     K = exp(–∆rGº/RT) = 5.91·10–17
+
+f)   In order to calculate the solubility constant of Cr(OH)3 we turn to the Latimer diagram
+     for pH = 14. Comparing the standard potentials in volts for the Cr(III) → Cr(0)
+     processes for pH = 0 and pH = 14 we can write:
+                       0.059 ⎛ L ⎞
+     –1.33 = –0.74 +        lg ⎜    − 3 ⎟
+                         3     ⎝ [OH ] ⎠
+     This gives pL = 30.
+     Similarly for the overall stability constant of the tetrahydroxo-chromate(III) anion we
+     can write:
+                       0.059 ⎛ [Cr(OH)−4 ] ⎞
+     –1.33 = –0.74 +        lg ⎜      − 4 ⎟
+                         3     ⎝ K [OH ] ⎠
+     Substituting 1.0 for [Cr(OH)4–] and [OH–] we obtain: pK = –30.
+
+g)   The highest possible standard cell potential belonging to these species in acidic
+     conditions is 1.33 V – 0.695 V = 0.635 V. Thus in acidic solution hydrogen peroxide is
+     oxidized to O2 and Cr(VI) is reduced to Cr(III). The reaction equation is:
+     Cr2O72− + 3 H2O2 + 8 H+ = 2 Cr 3 + + 3 O2 + 7 H2O
+     In basic solution OH– formation and the oxidation of Cr(III) to Cr(VI) is associated with
+     the highest standard cell potential: 0.87 V – (–0.72 V) = 1.59 V. The reaction
+     equation is:
+     2 [Cr(OH)4 ]− + 3 HO2− = 2 CrO24− + 5H 2 O + OH−
+
+
+
+Problem 4
+a)   4 and 2
+
+b)   In 1 cm3 we have ρ·NA/M(SiO2) = 2.208·1022 SiO2 units. For 1 unit we obtain a
+     volume of 4.53·10–23 cm3.
+     Every Si atom forms 4 Si-O bonds. Hence a volume element having 1 SiO2 unit has 4
+     Si-O bonds.
+
+c)   Let us denote the number of Si atoms in the sample by n. We have 1.9n O atoms
+     which form 3.8n Si-O bonds. The 4n and 3.8n valence electrons contributed by the Si
+     and O atoms form (2 + 1.9)n bonds (Si-O and Si-Si together). The remaining
+     3.9n – 3.8n bonds are the Si-Si bonds. Their ratio is
+
+Budapest, Hungary, 12-21 July 2008                                                      53

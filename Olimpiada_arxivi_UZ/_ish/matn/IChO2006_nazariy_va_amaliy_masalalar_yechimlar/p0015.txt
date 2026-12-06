@@ -1,0 +1,35 @@
+7. Hydrogen Economy                                                      (4 pts)
+
+   Hydrogen is more energy-dense than carbon, by mass. Thus, historically
+there has been a move toward fuel with higher hydrogen content: coal → oil
+→ natural gas → hydrogen. Cost-effective production and safe storage of
+hydrogen are two major hurdles to the successful inauguration of a hydrogen
+economy.
+
+   7-1. Consider hydrogen in a cylinder of 80 MPa at 25 oC. Using the ideal gas
+      law, estimate the density of hydrogen in the cylinder in kg/m3.
+
+   7-2. Calculate the ratio between heat generated when hydrogen is burned
+      and heat generated when the same weight of carbon is burned. The
+      difference comes to a large extent from the fact that the most abundant
+      isotope of hydrogen has no neutron and hydrogen has no inner electron
+      shell. Hfo [H2O(l)] = -286 kJ/mol, Hfo [CO2(g)] = -394 kJ/mol.
+
+   7-3. Calculate the theoretical maximum work produced by the combustion of
+      1 kg hydrogen (a) from the electric motor using hydrogen fuel cell and (b)
+      from the heat engine working between 25 oC and 300 oC. The efficiency
+      (work done/heat absorbed) of an ideal heat engine working between Tcold
+      and Thot is given by [1 – Tcold/Thot].
+
+             So298[H2(g)] = 131 J/(K mol)
+             So298[O2(g)] = 205 J/(K mol)
+             So298[H2O(l)] = 70 J/(K mol).
+
+
+      If the fuel cell is working at 1 W and the standard potential difference,
+      how long will the electric motor run at what current?
+
+
+
+
+                                                                              11

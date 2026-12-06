@@ -1,0 +1,64 @@
+                                            TH
+                                   THE 25        INTERNATIONAL CHEMISTRY OLYMPIAD, 1993
+
+
+
+      Before reaction: ntot = nCH4 + nO2 + nN2 = 1 + 2 + 8 = 11
+               1/2
+      KII pCO pO2    xCO ( xO2 p )1/2
+         =         =
+      KI   pCO2           xCO2
+
+                  nCO2        1 − nCO    1
+      xCO2 =              =           =    since nCO << nCO2 as a consequence of KII << KI
+                  ntot          ntot    11
+
+                 K (2 / p)
+                               1/2
+                                         2.13 ×1022 × 1.414
+      x   3/2
+                = II                 =                      = 5.93 ×10 −7
+                                           4.62 ×1027 × 11
+          CO
+                 KI   11
+
+      xCO = 7.06 ⋅10
+                              -5
+
+
+
+
+3.4   ntot = nCH4 + nO2 + nN2 = 1 + 4 + 16 = 21
+
+      At equilibrium: nO2 = 4 − (2 nCO2 + 1.5 nCO ) = 2 + 0.5 nCO = 2
+
+      nCO2 = 1 − nCO
+                       1/2
+      KII xCO ( xO2 p )
+         =                 = xCO (2 / 21)1/2 × 21 = (42)1/2 xCO
+      KI       xCO2
+
+                   −1/2   KII     −1/2 2.13 ×1022
+      xCO = 42                = 42 ×              = 7.11×10 −7
+                          KI           4.62×10 27
+
+
+
+
+3.5 As a consequence of the condensation of water vapour, the number of moles in the
+      gaseous phase changes from 11 to 9 in case c), and from 21 to 19 in case d).
+      Therefore the mole fraction of CO changes to:
+                                     11
+      xCO = 7.06 ×10−5 ×                = 8.63 ×10−5 and to:
+                                     9
+                                     21
+      xCO = 7.11×10−7 ×                 = 7.86 ×10−7 in case 3.4
+                                     19
+      These values correspond to 86 and 0.8 ppm, respectively.
+
+
+
+
+ THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2               533
+ Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

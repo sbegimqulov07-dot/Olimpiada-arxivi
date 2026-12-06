@@ -1,0 +1,57 @@
+Answer 24: A Particle in 2-D Box Quantum Mechanics
+
+24-1                      E1,1 = 2E0
+                 E1,2 = E2,1= 5E0
+                          E2,2 = 8E0
+                 E1,3 = E3,1= 10E0
+                 E2,3 = E3,2= 13E0
+                 E1,4 = E4,1= 17E0
+                          E3,3 = 18E0
+                 E2,4 = E4,2= 20E0
+                 E3,4 = E4,3= 25E0
+                 E1,5 = E5,1= 26E0
+                    2            2
+       where E0 = h / 8 mL
+
+24-2   The total number of electrons in the highest occupied energy level is 4.
+
+24-3   Ground state is diamagnetic.
+
+24-4   The longest-wavelength excitation energy is ∆E = (25-20) E0, where
+                    -34      2                        -31            -9     2          -20
+       E0= (6.63 10       Js) / [8 • 9.11 10                kg • (1 10 m) ] = 6.02 10        J        (1)
+
+                                            -19
+       ∆E = (25-20) E0 = 3.01 10                  J                                                   (2)
+
+       The wavelength is
+                                     -34              8             -19
+       λ = hc / ∆E = [6.63 10              Js • 3 10 ] / 3.01 10          = 660 nm                    (3)
+
+
+
+Answer 25: Spectrum Analysis
+
+25-1   Λ = 355.00 / 2 sin60.00° = 204.96
+
+       λDFDL = 2 × 1.40 × 204.96 = 573.89 nm
+
+
+
+
+Answer 26: Time-of-Flight Mass Spectrometer
+
+26-1   (a)
+                                      -19                                            -27          ½
+       ν = [(2 × 1 × 1.6022×10              C × 20000 V) / (12362 ×1.6605×10               kg)]
+
+       ν =17669.5 m/s
+
+26-2   (c)
+
+       t = 1.00 m / 17669.5 m/s = 56.59 µ
+
+
+
+
+                                                              105

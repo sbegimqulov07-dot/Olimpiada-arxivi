@@ -1,0 +1,48 @@
+7.5.
+        Pb (and Cd): bonding through O and S; Hg bonding through the two S since the Hg IR
+        spectrum shows no -COO– band.
+
+
+
+
+7.6.    The Hg complex has two free carbonic acid group; when losing a proton the resulting
+        carboxylate anion is stabilized by an additional hydrogen bond from the other
+        carboxylic group. This reaction is similar to malonic acid.
+        The Pb complex has only one carboxylic group, the pka is in the range of acetic acid.
+
+
+7.7.
+                                      DMSA [mol/L]               Pb [mol/L]              Pb(DMSA)
+
+              Initial                 4.12 E-4                   4.12E-6                 0
+
+              End                     4.12E-40.995 =            4.12E-6 – (4.12         (4.12E-4  0.005) =
+                                                                 E-4  0.005) =
+                                      4.0994 E-4                 2.06 E-6                2.06 E-6
+
+
+
+
+7.8.
+We test for a first order reaction mechanism:
+
+ t in min           0            60              120          180          240          300         360
+
+ ln c ( mol/L)      0.722        0.507           0.293        0.074        -0.140       -0.356      -0.580
+
+
+It gives a linear graph; thus:
+
+a) t1/2 = 192.5 min;        k = – 0.0036 mol L–1min–1
+
+7.9. 90 g/L = 0.494 mol/l                   thus: 396.7 min
+
+
+
+7.10.   DMSA-Pb +           Cd2+(aq) → DMSA-Cd +         Pb2+(aq)
+              K =           [DMSA-Cd ] [Pb2+(aq)]/ [DMSA-Pb] [Cd2+(aq)]
+
+7.11.    K = KCd : KPb = 1016.5 : 1017.6 = 10-1.1
+
+7.12. [Pb-DMSA]= 0.0847 mol/L;                           [Cd-DMSA] = 0.0153 mol/L
+            [Pb2+ ]= 0.0153 mol/L;                             [Cd2+ ] = 0.0347 mol/L

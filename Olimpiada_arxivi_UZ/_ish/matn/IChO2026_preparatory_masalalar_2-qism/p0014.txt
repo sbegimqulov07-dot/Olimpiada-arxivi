@@ -1,0 +1,49 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 6. Hydrogen fuel
+
+Note: Necessary thermodynamic data are at the end of the problem.
+
+Hydrogen is an environmentally clean fuel which is, in principle, ideal for powering the millions
+of vehicles on our roads.
+
+1.   Write the combustion reaction equations and calculate ΔcH° at T = 298 K, P = 1 bar for:
+     a) Hydrogen
+     b) Methane
+     c) Isooctane
+2.   Determine the energy density (MJ·kg−1) for these fuels at T = 298 K and P = 1 bar. Choose
+     the substance that is the best fuel, considering the energy-to-mass ratio?
+
+For the rest of this problem, assume that air consists of 20% O2 and 80% N2 by mole fraction.
+
+3.   Determine the volume of air at T = 298 K and P = 1 bar required for an internal combustion
+     engine (ICE) operating on hydrogen fuel (η = 36%) with a power of 1 kW to work for 1 hour.
+
+Hydrogen-fuelled cars do not release CO2, in contrast to both gasoline and methane engines, which
+emit CO2 as a direct product of fuel combustion. Uzbekistan maintains a national fleet of
+approximately 3.75 million cars. 65% of them operate on methane, while 35% run on gasoline
+(assume that isooctane is used). An average vehicle in the country travels 22 000 km per year.
+
+Note:
+●   Gasoline engines consume 9 dm3 of fuel per 100 km (ρgasoline = 0.72 kg·dm−3).
+●   Methane engines consume 5 m³ of fuel per 100 km (T = 298 K and P = 1 bar).
+
+4.   Estimate the amount of CO2 emissions (in million tons) from cars that would be avoided
+     annually, if every vehicle in Uzbekistan operated solely on hydrogen.
+5.   Calculate the amount (in moles) of nitrogen contained in an isolated system with initial
+     temperature, Tinitial = 298 K, and constant pressure (P = 1 bar), containing 1 mol of H2 and
+     excess air, if after combustion, the temperature of the system reached T = 800 K.
+
+When stoichiometric mixtures undergo combustion, the system temperature increases to such a
+high level that the combustion reaction begins to proceed in the reverse direction. As a result, a
+situation arises in which both the composition of the mixture and the final temperature after
+combustion are unknown.
+
+6.   In another isolated reactor, the process takes place under a constant pressure (P = 1 bar) and
+     an initial temperature, Tinitial = 298 K, with the assumption that only the combustion reaction
+     takes place.
+
+
+
+                                                25

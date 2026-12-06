@@ -1,0 +1,58 @@
+26. Natural products syntheses
+Part A
+Vernolepin is a highly functionalized elemanolide dilactone isolated from sweet bitterleaf
+(Vernonia hymenolepis) that grows in tropical Africa. Thanks to its platelet anti-
+aggregating and irreversible DNA polymerase inhibiting properties, it may serve as
+antitumor agent. Compound E serves as a key intermediate in the total synthesis of
+vernolepin. It can be prepared in several steps, starting with a series of cycloaddition
+reactions as shown below.
+                                                                            OMe
+                                                               1.
+
+
+                                                               TMSO
+               +
+                                 ∆
+                                                      A                +
+                                                                                            B
+                   CO2Me                                       2.     H                 C12H14O3
+                                                  C8H10O2
+
+
+
+
+    1. NaOH(aq)                                                               DBU
+                             C
+                                                Br2
+                                                               D                            E
+    2. H
+           +
+                           C11H12O3         NaHCO3          C11H11BrO3                  C11H10O3
+
+
+
+
+                                                  OH          TMS                 DBU
+                                 O
+                                                                       Me               N
+                             O                                      Me Si                   N
+                                        H
+                                            O                          Me
+                                                  O
+                                     Vernolepin
+
+26.1.      Draw the structures of compounds A−E (stereochemistry is not required).
+Hints:
+   1) B contains two fused rings and two carbon–carbon double bonds.
+   2) E contains two carbon–carbon double bonds.
+
+
+Part B
+(+)-Cassaine is a toxic compound which is found in the tree genus Erythrophleum. Since
+ancient times, it has been used as an ordeal poison by African tribes and as an arrow
+poison by the Casamance people of Senegal. It inhibits Na+, K+-ATPase, thereby changing
+the force and energy of cardiac muscle contractions. One synthetic route to (+)-cassaine
+is depicted below.
+
+
+56th IChO Preparatory Problems                                                                  119

@@ -1,0 +1,40 @@
+                                                                                                   30
+As a result of oxygen involvement, a higher amount of free iodine is obtained, which results in a
+greater amount of Na2S2O3 titrant spent and lower apparent concentration determined.
+
+4.     The amount of chromium is found as follows: 3nCr = nthios = 0.0485 M·5.01 mL = 0.2430
+mmol (nCr = 0.081 mmol). This corresponds to 26.2 mg of PbCrO4 (M = 323.2 g/mol) in the
+aliquot, or 131 mg totally.
+
+5.     Owing to the fast redox equilibrium:
+                              [Fe(CN)6]4– + Fe3+  [Fe(CN)6]3– + Fe2+,
+a certain amount of [Fe(CN)6]4– will be present in the system. The side reaction
+                  CrO42– + 3[Fe(CN)6]4– + 8H+  Cr3+ + 3[Fe(CN)6]3– + 4H2O
+produces an amount of [Fe(CN)6]3– equivalent to CrO42– reacted. At the titration stage that
+hexacyanoferrate(III) would also liberate free iodine; hence, the side process can be neglected.
+
+6.     Acidification of the sample: CrO42– + 3[Fe(CN)6]4– + 8H+  Cr3+ + 3[Fe(CN)6]3– + 4H2O
+Titration: MnO4– + 5[Fe(CN)6]4– + 8H+  Mn2+ + 5[Fe(CN)6]3– + 4H2O
+Hexacyanoferrates may be partially precipitated in the form of Pb2+ salts but this does not
+preclude them from the redox reactions.
+
+7.     On acidification of the 2nd aliquot, chromium is reduced by [Fe(CN)6]4– (see i. 5). Then
+permanganate is spent for the oxidation of [Fe(CN)6]4–, namely, the amount of [Fe(CN)6]4– added
+plus the amount contained initially in the sample less the amount spent for the reduction of
+Cr(VI): 5nMnO4 = nFe added + nFe from sample – 3nCr. From this equation we can find nFe from sample =
+5nMnO4 – nFe added + 3nCr = 5·0.00500·2.85 – 10·0.0300 + 0.2430 = 0.07125 – 0.3000 + 0.2430 =
+0.0142 mmol [Fe(CN)6]4–. One mol of [Fe(CN)6]4– results from 0.5 mol of Fe3[Fe(CN)6]2 (see
+solution to question 1), therefore, the answer is 4.21 mg of Fe3/2[Fe(CN)6] (M = 295.6 g/mol) in
+the aliquot, or the total amount of 21.1 mg.
+
+
+
+
+Problem 18. Chemistry of phenol
+
+
+1-2.   Structures of benzene A and propene B are commonly known.
+
+The interaction between A and B under acidic condition proceeds as Friedel-Crafts alkylation of
+the aromatic ring with the thermodynamically more stable secondary propyl carbocation as an
+electrophile. Being a product of the interaction of equal amounts of A and B, C turns out to be

@@ -1,0 +1,41 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: THEORETICAL
+
+
+
+
+For a square shaped graphene sheet with 𝐿1 = 𝐿2 = 11 Å:
+
+18.4. The distance between two adjacent carbons in the hexagonal 6-carbon unit is
+approximately 1.4 Å. Calculate the number of electrons in a (11 Å × 11 Å) sheet of graphene.
+For this problem you may ignore edge electrons. (Area of a regular hexagon with a side of L is
+     3√3
+𝐴=         𝐿2 ).
+      2
+
+
+18.5. Calculate the energy of the HOMO.
+
+18.6. Calculate the energy of the LUMO.
+
+18.7. The difference between energies of the LUMO and HOMO is called the band gap (Eg).
+Calculate the band gap.
+
+The models for a particle in a one- and two-dimensional box can be extended to a three-
+dimensional rectangular box of dimensions 𝐿1 , 𝐿2 , and 𝐿3 , yielding the following expression
+for the allowed energy levels:
+
+                                             ℎ2 𝑛12 𝑛22 𝑛32
+                               𝐸𝑛1 ,𝑛2 ,𝑛3 =    ( + 2 + 2 ),
+                                             8𝑚 𝐿21 𝐿2  𝐿3
+
+where 𝑛1 , 𝑛2 , and 𝑛3 are the quantum numbers of the first, second, and third dimensions,
+respectively. For a particle in a cubic box of length 𝐿:
+
+18.8. Give the expressions for the five different lowest energies.
+
+18.9. Draw a diagram showing all the five energy levels. Indicate degeneracy of each level.
+
+
+
+
+                                                                                            77

@@ -1,0 +1,44 @@
+  (d) Draw all possible arrangements of camels when four camels are tied side by
+
+  side, indicating which arrangements are achiral and which arrangements are chiral.
+
+
+
+  Although camels are famous for going for long periods without water, they do
+
+  sometimes need to drink. A particular well has space for four camels to stand
+
+  around it and drink water. To do this, the camels should be arranged around the
+
+  well as shown.
+
+
+
+
+  However, Colin was forgetful again and did not pay attention to which was the head
+
+  end, and which was the tail end, when tying them up.
+
+
+
+  (e) Draw all possible arrangements of camels around the well, indicating which
+
+  arrangements are achiral and which arrangements are chiral.
+
+
+
+  Carrying people across the desert is an arduous task for camels. Camels bend their
+
+  front legs to sit down when carrying a rider and sometimes this leads to them
+
+  injuring a leg. An individual camel who has injured one leg is no longer achiral and
+
+  becomes a chiral camel. We will call chiral camels who have injured their front right
+
+  leg as   R camels and camels who have injured their front left leg as S camels.
+
+
+
+
+57th IChO 2025, UAE                                                           Page 15 of 119
+Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

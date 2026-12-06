@@ -1,0 +1,56 @@
+                                  16
+                                    O/18O Isotope Exchange
+     15.1.
+α is number of 18O atoms divided by total number of all oxygen atoms
+                                              1
+                                        𝑓36 + 2 𝑓34           1
+                                 𝛼=                   = 𝑓36 + 𝑓34
+                                      𝑓36 + 𝑓34 + 𝑓32         2
+     15.2.
+                     1                                     1
+From       𝛼 = 𝑓36 + 𝑓34       can      get      𝑓36 = 𝛼 − 𝑓34.      Since      𝑓36 + 𝑓34 + 𝑓32 = 1,
+                     2                                     2
+                                1                        1
+𝑓32 = 1 − 𝑓36 − 𝑓34 = 1 − (𝛼 − 𝑓34 ) − 𝑓34 = 1 − 𝛼 − 𝑓34
+                                2                        2
+     15.3.
+     0        0              0
+𝛥𝑟 𝐺298  = 𝛥𝐻298 − 298 ∗ 𝛥𝑆298  = −298 𝐾 ∙ 11.3 𝐽 ∙ 𝑚𝑜𝑙 −1 ∙ 𝐾 −1 = −3.43 𝑘𝐽 ∙ 𝑚𝑜𝑙 −1
+           0
+      −𝛥𝑟 𝐺298         0
+                  −𝛥𝑟 𝐻298     0
+                           𝛥𝑟 𝑆298
+𝐾=𝑒     𝑅𝑇     = 𝑒 𝑅𝑇 · 𝑒 𝑅 = 𝑒 0 · 𝑒 2𝑙𝑛2 = 4
+                                                                                   𝛥𝑟 𝑆0
+                                                                                       298
+The change in enthalpy is equal to zero. Therefore, at any temperature 𝐾 = 𝑒          𝑅      = 4. Same
+conclusion origins from Chatelier's principle.
+              The constant increases with increase in temperature.
+              The constant decreases with increase in temperature.
+             ✓ Temperature has no effect on the constant.
+
+     15.4.
+In the course of reaction 𝑥 mole of both 16O2 and 18O2 are transformed into 2·x mole of 16O18O.
+The total amount of oxygen remains constant and equal to 1 mole, therefore at equilibrium fraction of
+16
+  O2 and 18O2 are equal to 0.5 − 𝑥, fraction of 16O18O is equal to 2𝑥.
+          𝑒𝑞 2
+       (𝑓34 )             (2𝑥)2
+𝐾 = 𝑒𝑞 𝑒𝑞 =                              =4
+      𝑓36 ∙ 𝑓32    (0.5 − 𝑥) ∙ (0.5 − 𝑥)
+Taking square roots from both sides
+        2𝑥
+2=            ; 𝑥 = 0.25
+     0.5 − 𝑥
+𝑓36 = 𝑓32 = 0.5 − 0.25 = 0.25; 𝑓34 = 0.25 ∗ 2 = 0.5
+           𝑁( 18O)                𝑁( 18O)                      0.25 ∙ 2 + 0.5 ∙ 1
+𝛼 = 18              16   = 18             16   =                                               = 0.5
+      𝑁( O) + 𝑁( O) 𝑁( O) + 𝑁( O)                 (0.25  ∙ 2 + 0.5 ∙ 1) + (0.5 ∗ 1 + 0.25 ∙ 2)
+System at equilibrium contains 50% of 16O18O, 25% of 16O2 and 25% of 18O2, 𝛼 = 0.5.
+     15.5.
+α is constant during the experiment, while the second is differential equation for the first-
+                                                           𝑒𝑞
+order reaction and indicates that parameter 𝑓34 tends to 𝑓34  exponentially. Simultaneously,
+                                               𝑒𝑞       𝑒𝑞
+𝑓32 and 𝑓36 are exponentially decreasing to 𝑓32 and 𝑓36 .
+For 𝑓36 = 𝑓32 = 0.25; 𝑓34 = 0.5 graph is the following:

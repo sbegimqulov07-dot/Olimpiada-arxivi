@@ -1,0 +1,44 @@
+                                                               Preparatory Problems
+
+The temperature of a gas reflects the distribution of particle velocities within the gas.
+For a given gas, the particle speeds will be higher, on average, at higher
+temperatures.
+
+   a) Given the above information, and assuming the gas is initially at room
+      temperature and atmospheric pressure, consider how carrying out the
+      following actions would be likely to affect the pressure. Would the pressure
+      double, halve, increase slightly, decrease slightly, or remain unchanged?
+
+              i) Doubling the number of particles in the gas.
+
+              ii) Doubling the volume of the container in which the gas is confined.
+
+              iii) Doubling the mass of the particles in the gas (assume that the
+                   particle velocities remain constant).
+
+              iv) Increasing the temperature by 10°C.
+
+
+The ideal gas model assumes that there
+are no interactions between gas
+particles. Particles in a real gas do
+interact through a range of forces such
+as dipole–dipole forces, dipole–induced–
+dipole forces, and van der Waals
+interactions (induced–dipole–induced–
+dipole forces). A typical curve showing
+the potential energy of interaction
+between two particles is shown right:
+
+
+The force between two particles in a gas at a given separation r may be calculated
+from the gradient of the potential energy curve i.e. F = –dV / dr.
+
+   b) What is the force at the four points marked A, B, C and D on the figure?
+
+                          (attractive / repulsive / approximately zero)
+
+
+
+
+                                            5

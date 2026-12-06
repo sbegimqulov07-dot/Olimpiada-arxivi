@@ -1,0 +1,46 @@
+                                                              Preparatory Problems
+
+                    ΔcH°(C7H8, l, 298K) = –3910.2 kJ mol–1
+
+                    ΔvapH°(C7H8, l, 298K) = +38.0 kJ mol–1
+
+                    ΔatH°(H2, g, 298K) = +436.0 kJ mol–1.
+
+             i) Calculate ΔfH°(C7H8, l, 298K)
+
+             ii) Estimate ΔfH° for the benzyl radical C6H5CH2·(g) at 298 K.
+
+   b) The standard entropy of vaporisation of toluene is 99.0 J K–1 mol–1.
+
+             i) Calculate ΔvapG° for toluene at 298 K.
+
+             ii) What is the reference state of toluene at 298 K?
+
+             iii) Calculate the normal boiling point of toluene.
+
+   c) The standard enthalpy of formation of dibenzyl (1,2–diphenylethane) is
+      143.9 kJ mol–1. Calculate the bond dissociation enthalpy for the central C–C
+      bond in dibenzyl, C6H5CH2–CH2C6H5.
+
+
+Problem 7         Interstellar chemistry
+A possible ion–molecule reaction mechanism for the synthesis of ammonia in
+interstellar gas clouds is shown below
+
+                    N+ + H2 → NH+ + H                  k1
+
+                    NH+ + H2 → NH2+ + H                k2
+                    NH2+ + H2 → NH3+ + H               k3
+                    NH3+ + H2 → NH4+ + H               k4
+
+                    NH4+ + e– → NH3 + H                k5
+                    NH4+ + e– → NH2 + 2H               k6
+
+   a) Use the steady state approximation to derive equations for the concentrations
+      of the intermediates NH+, NH2+, NH3+ and NH4+ in terms of the reactant
+      concentrations [N+], [H2] and [e–]. Treat the electrons as you would any other
+      reactant.
+
+
+
+                                           9

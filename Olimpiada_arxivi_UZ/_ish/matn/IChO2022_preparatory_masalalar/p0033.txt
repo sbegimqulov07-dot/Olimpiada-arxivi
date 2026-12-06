@@ -1,0 +1,45 @@
+Problem 11. Determination of Calcium Ions by Titration with Ethylene
+Bis(oxyethylenenitrilo) Tetraacetic Acid (EGTA)
+     Aminocarboxy ligands are a class of reagents with amino groups and carboxylic groups. These
+reagents, containing oxygen and nitrogen as coordination atoms, can bind to many metal ions to form
+stable chelates. The reagents are widely used in analytical chemistry and biochemistry as masking
+agents, separation reagents and titrants. Ethylene bis(oxyethylenenitrilo) tetraacetic acid (EGTA, H4E)
+is one such aminocarboxy ligand reagents. Its molecular formula is C14H24N2O10. EGTA is a
+hexaprotic acid when it combines two other protons. The following species can exist: H 6E2+, H5E+,
+H4E, H3E−, H2E2−, HE3− and E4−. The first two dissociations are those of strong acids and its remaining
+four dissociation constants pKa3-pKa6 are 2.08, 2.73, 8.93 and 9.53, respectively. EGTA can coordinate
+with calcium ions and magnesium ions to form chelates. The formation constants of the calcium-
+EGTA and magnesium-EGTA chelates are lgKCaE = 10.97, lgKMgE = 5.21, respectively.
+
+11-1 H4E is dissolved in 0.10 mol L−1 NaOH solution to prepare EGTA solution of 0.020 mol L −1.
+Why it is not dissolved in distilled water directly?
+
+11-2 Calculate the coefficient of acid effect αE(H) of H4E at pH10 in the buffer solution.
+
+11-3 Titrate 0.01000 mol L−1 Ca2+ in the presence of 0.01000 mol L−1 Mg2+ with 0.01000 mol L−1
+H4E at pH10 in the NH3-NH4Cl buffer solution. Using Eriochrome Black T (EBT) as indicator, Ca2+
+ions concentration at end-point pCat = 3.8, calculate the titration error. Mg2+ ions can form a colored
+complex with EBT, and pMgt = 5.4.
+
+11-4 Because of the large error in the above determination, calconcarboxylic acid should be used as
+indicator. Titrate 0.01000 mol L−1 Ca2+ in the presence of 0.01000 mol L−1 Mg2+ with 0.01000 mol
+L−1 H4E at pH12 in the sodium hydroxide solution, using calconcarboxylic acid as indicator, and Ca2+
+concentration at end-point pCat=5.6, calculate the titration error. Known Mg(OH)2, pKsp=10.74, and
+acid effect of H4E is negligible.
+
+11-5 Standardization of EGTA solution: A 2.4907g of primary standard calcium carbonate is dissolved
+in 0.1 mol L−1 hydrochloric acid, and the solution diluted to 1000.00 mL in a volumetric flask. Then
+the 10.00 mL solution is withdrawn and diluted to 100.00 mL in another volumetric flask to obtain
+standard solution. A 25.00 mL aliquot standard solution is withdrawn, adding the sodium tetraborate
+buffer solution and calconcarboxylic acid as indicator, titrated with solution of H 4E. When the color
+of solution from red to bright yellow to indicate the end-point, required 25.85 mL of H4E solution.
+Calculate the concentration of H4E solution. A 0.80 mL aliquot serum sample is withdrawn, adding
+buffer solution and indicator, titrated with 0.83 mL solution of H4E using 5 mL burette, the color of
+solution from red to bright yellow to indicate the end-point. The blank experiment was carried out
+with distilled water 10 times the volume of serum sample as the sample, it required 0.20 mL solution
+of H4E to reach the end-point. Calculate the content of calcium (mmol L−1) in the serum sample.
+
+
+
+
+   54th IChO – Preparatory Problems                                                              32

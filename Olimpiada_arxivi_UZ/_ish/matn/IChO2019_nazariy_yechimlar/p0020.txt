@@ -1,0 +1,64 @@
+                                                                                                           Candidate: AAA-1
+
+
+                   [Ag(NH3 )n + ][Cl− ]
+            log(                          )
+so 𝑛 =                        K°
+                    log([NH3 ])
+                                                                                                               (1 point)
+        n=2                            (If K = 10−3 is used, n = 4 is found. )                           (1 point)
+
+Total: 4 points
+
+6.   Write the balanced chemical equation corresponding to quote E.
+
+[Ag(NH3)2]+(aq) + 2 H+(aq) + Cl–(aq) = AgCl(s) + 2 NH4+(aq)
+         2 points for the balanced equation (H+ or H3O+ must appear as a reactant)
+       0 point if the equation is not balanced.
+Total: 2 points
+7.   Assuming that seawater is slightly basic and rich in dioxygen, and that silver metal can reduce
+     dioxygen in such conditions, write a balanced chemical equation corresponding to the formation
+     of the solid mentioned in quote F. A stoichiometric coefficient of 1 will be chosen for dioxygen.
+     Calculate its equilibrium constant at 298 K.
+
+Equation:
+O2(aq) + 2 H2O(l) + 4 e– = 4 OH–(aq) (reduction of O2)
+Ag(s) + Cl–(aq) = AgCl(s) + e– (oxidation of Ag)
+
+4Ag(s) + 4Cl–(aq) + O2(aq) + 2 H2O(l) = 4AgCl(s) + 4 OH–
+
+                                                                                        (3 points: if correct equation)
+                                                                     without 1 for the stoichiometry for O2: –1 point
+                                                                                 without AgCl precipation: –1 point
+
+
+Calculation:
+First possibility:
+            4       ′              −
+𝐾 = 100.06[𝐸 (O2 /HO ) −𝐸°(AgCl/Ag)]                                                                           (1 point)
+At the equilibrium, all potentials are equal, so:
+Eeq(AgCl/Ag) = Eeq(Ag+/Ag)                                                                                     (1 point)
+E°(AgCl/Ag) + 0.06 log(1/[Cl-]) = E°(Ag+/Ag) + 0.06 log [Ag+]
+so: E°(AgCl/Ag) = E°(Ag+/Ag) + 0.06 log KS1 = 0.22 V                                                           (1 point)
+                                                                     4
+                                                                         [0.75 −0.22]
+                                                    K=         10   0.06             = 2.93 × 1035             (1 point)
+                                                                      4
+            𝑅𝑇 ln 10                                                      [0.75 −0.22]
+       If                    = 0.059 is used then K = 10            0.059                = 2.57 × 1035
+                𝐹
+OR
+                                                          4
+                                                               [0.75 −0.80]
+Second possibility:                    K = (1/Ks1)4 × 100.06                                                   (3 points)
+                                                                                    35
+                                                          𝐾 = 2.93 × 10                                        (1 point)
+                             𝑅𝑇 ln 10
+                        If              = 0.059 is used then 𝐾 = 2.57 × 1035
+                                   𝐹
+                                       without AgCl precipitation: 1 point for the determination of the constant
+Total: 7 points
+
+
+
+51st IChO – Theoretical Exam                                                                                                20

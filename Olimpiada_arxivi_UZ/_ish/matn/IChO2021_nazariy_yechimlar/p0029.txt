@@ -1,0 +1,53 @@
+                                                                                Q4-3
+IChO
+
+
+
+                                                                                            English (Official)
+
+
+
+    A.2     A saturated aqueous solution of Zn(OH)2 (s) with pH = 7.00 was prepared and             5pt
+            filtered. NaOH was added to this filtrate to increase its pH to 12.00. Calculate
+            the molar percentage of zinc that precipitates when increasing the pH from 7.00
+            to 12.00. Ignore the volume and temperature changes.
+
+
+  For pH=12.00:
+  log[Zn(OH)2−4 ] = −29.19 + 2 pH = −5.19
+  log[Zn(OH)2 (aq)] = −5.58
+  log[Zn2+ ] = 11.24 − 2 pH = −12.76
+  Thus, 𝑆 = 9.0865 × 10−6 mol L−1 (1')
+  For pH=7.00:
+  log[Zn(OH)2−4 ] = −29.19 + 2 pH = −15.19
+  log[Zn(OH)2 (aq)] = −5.58
+  log[Zn2+ ] = 11.24 − 2 pH = −2.76
+  Thus,
+  𝑆 = 1.7404 × 10−3 mol L−1 (2')
+  The percentage of zinc precipitated is:
+  1.7404 × 10−3 − 9.0865 × 10−6
+                                 = 0.9948 = 99.5%
+          1.7404 × 10−3
+  5 points in total:
+  2 points for the correct value of (1′).
+  2 points for the correct value of (2′).
+  1 point for the final correct answer. The calculation for the negligible component is not required.
+
+
+Part B
+Next, the recovered zinc hydroxide is heated to obtain zinc oxide according to the reaction below:
+
+
+
+
+The zinc oxide is then reduced to metallic zinc by reaction with hydrogen:
+
+
+
+
+    B.1     In order for reaction (7) to proceed at a hydrogen pressure kept at 1 bar, it is nec-   4pt
+            essary to reduce the partial pressure of the generated water vapor. Calculate
+            the upper limit for the partial pressure of water vapor to allow reaction (7)
+            to proceed at 300 ∘ C. Here, the Gibbs formation energies of zinc oxide and
+            water vapor at 300 ∘ C and 1 bar for all gaseous species are Δ𝐺ZnO (300∘ C) =
+            −2.90 × 102 kJ mol−1 and Δ𝐺H2 O (300∘ C) = −2.20 × 102 kJ mol−1 , respectively.

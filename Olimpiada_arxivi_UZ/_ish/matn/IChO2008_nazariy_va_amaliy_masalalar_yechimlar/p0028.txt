@@ -1,0 +1,50 @@
+Name:                                                                Code: XXX-
+
+Problem 9                                                     6 % of the
+total
+        9a 9b 9c 9d Task 9
+        12 21 15 9 57
+
+
+Thallium exists in two different oxidation states: Tl+ and Tl3+. Iodide ions can combine with
+iodine to form tri-iodide ions (I3–) in aquous solutions,
+The standard redox potentials for some relevant reactions are:
+       Tl+(aq) + e– → Tl(s)           Eº1 = – 0.336 V
+       Tl3+(aq) + 3e– → Tl(s)         Eº2 = + 0.728 V
+                  –     –
+       I2(s) + 2e  2I (aq) Eº3 = + 0.540 V
+The equilibrium constant for the reaction I2(s) + I–(aq) → I3–(aq): K1 = 0.459.
+Use T=25 °C throughout this problem.
+
+a)      Calculate the redox potential for the following reactions:
+        Tl3+(aq) + 2 e– → Tl+(aq)       Eº4
+
+
+               3E2  E1
+        E4              1.26 V       6 pts
+                  2
+
+
+Eº4 =
+        I3–(aq) +2 e– →3 I–(aq)         Eº5
+
+
+
+        Eº5 = Eº3 + 0.059/2 lg(1/K1) = 0.550 V        6 pts
+
+
+
+Eº5 =
+
+b)      Write empirical formulae for all theoretically possible neutral compounds that contain
+        one thallium ion and any number of iodide and/or tri-iodide ion(s) as anion(s).
+
+         TlI, TlI3, TlI5, TlI7, TlI9    1 pt each
+
+
+There is an empirical formula that could belong to two different compounds. Which one?
+
+     TlI3 can be either Tl3+(I–)3 or Tl+(I3–)       4 pts
+
+
+40th IChO Theoretical Problems, Official English version                                   28

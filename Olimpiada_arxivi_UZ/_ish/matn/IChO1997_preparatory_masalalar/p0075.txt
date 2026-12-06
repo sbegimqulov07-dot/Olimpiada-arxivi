@@ -1,0 +1,46 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+SOLUTION 16
+  The reaction of chlorohydrocarbons with an aqueous solution of AgNO3 leads to the
+   corresponding alcohols by means of an SN1 mechanism. Since the rate limiting step in SN1
+   reactions is the formation of the carbocation, the compound that generates the most stable cation
+   will react more rapidly. Compound A is the least reactive since the carbocation cannot be planar
+   due to its bridge nature. Also the carbocation cannot be stabilized by resonance because
+   delocalization introduces too much strain into the system.
+
+   Compound C is the most reactive. Its carbocation is tertiary, can adopt a planar structure, and is
+   stabilized by resonance involving the three aromatic substituents. Compound B has a reactivity
+   intermediate between those of A and C.
+
+
+SOLUTION 17
+  Sodium ethoxide: 2-methyl-2-bromopropane yields more alkene
+
+                              NaOC 2H5      H3C         H
+            (CH 3) 3C-Br                          C C           (exclusively)
+                                            H3C         H
+
+
+                               NaOC 2H5                                         H3C         H
+              (CH 3) 2CH-Br                  (CH 3) 2CH-OC 2H5 and some               C C
+                                                                                 H          H
+
+
+   Aqueous 60% ethanol: 2-methyl-2-bromopropane still yields more alkene
+                        aqueous                                          H3C        H
+        (CH 3) 3C-Br                (CH 3) 3C-OH + (CH 3) 3C-OC 2H5 +         C C
+                        ethanol                                          H3C        H
+                                                                             (some)
+
+                            aqueous
+          (CH 3) 2CH-Br                  (CH 3) 2CH-OH + (CH 3) 2CH-OC 2H5
+                            ethanol
+   The stronger the base, the higher the percentage of elimination and thus more elimination occurs
+   in sodium ethoxide. Elimination is also favoured over substitution on tertiary halides since the
+   double bond formed is more stable and the substitution site is more sterically hindered than in
+   secondary halides. In the case of aqueous ethanol, a mixture of alcohol and ether are obtained
+   since both water and ethanol can compete as nucleophiles.
+
+
+
+   Montréal Canada, July 1997                                                                           53

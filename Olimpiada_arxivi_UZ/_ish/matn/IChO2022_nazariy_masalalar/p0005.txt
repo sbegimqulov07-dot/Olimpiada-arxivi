@@ -1,0 +1,19 @@
+Theory
+
+
+                                      NLD-1 T-0 G-5                   G0-5       English (Official)
+
+
+                                                                         ln2
+         Half-life time for a first order process:                𝑡1/2 =
+                                                                          𝑘
+                                                                           1
+         Half-life time for a second order process (A + A ⟶ B):   𝑡1/2 =
+                                                                         𝑘[A]0
+         Lambert–Beer equation:                                   𝐴 = 𝜀𝑙𝐶
+         Electric work:                                           𝑊 = 𝑈 𝐼𝑡 = 𝑈 𝑄
+         Quantity of electric charge:                             𝑄 = 𝐼𝑡
+                                                                      4
+         Volume of a sphere:                                      𝑉 = 𝜋𝑟3
+                                                                      3
+         Surface area of a sphere:                                𝑆 = 4𝜋𝑟2

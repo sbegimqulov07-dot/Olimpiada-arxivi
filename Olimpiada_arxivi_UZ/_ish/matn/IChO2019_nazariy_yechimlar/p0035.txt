@@ -1,0 +1,38 @@
+                                                                                      Candidate: AAA-1
+
+
+
+
+   Fig. 5 – Cleavage of an azobenzene ̶ cyclodextrin inclusion complex induced by a light-triggered
+                     isomerization, which allows delivery of a dye (grey circles).
+
+Another azobenzene compound (for which Kc << Kt), initially in the trans form, is covalently grafted
+on silica (Fig. 5). The silica pores are filled with a dye (rhodamine B, grey circles in Fig. 5). Upon
+addition of C, an inclusion complex is formed, which blocks the pores and prevents the release of the
+dye.
+
+10. Choose the most appropriate condition (one choice only) so that the pores are initially blocked in
+    the presence of C, and the dye can be released upon irradiation.
+
+ Kt >> 1                                                               (1 point)
+ Kt >> 1 and Kc << 1                                                   (2 points)
+ Kt / Kc << 1                                                          (0 point)
+ Kt >> 1 and Kc >> 1                                                   (0 point)
+ Kc << 1                                                               (1 point)
+0 point if multiple answers except for  Kc << 1 AND  Kt >> 1: 1 point
+Total: 2 points
+This azobenzene-silica powder loaded with a dye is placed in the corner of a cuvette (Fig. 6) so that
+the powder cannot move into solution. The powder is irradiated at a wavelength λ1 to trigger the
+release of the dye from the pores (Fig. 5). To monitor this release by absorbance spectroscopy we
+measure the absorbance of the solution at wavelength λ 2.
+
+
+
+
+ Fig. 6 – Left: experimental setup used to monitor the release of the dye; right: absorption spectra of
+       trans-azobenzene (full line), cis-azobenzene (dotted line) and rhodamine B (dashed line).
+
+11. Determine λ1.
+
+λ1 = 330 nm (trans azobenzene is irradiated to form the cis compound which dissociates)
+51st IChO – Theoretical Exam                                                                          35

@@ -1,0 +1,57 @@
+        42nd International Chemistry Olympiad
+               Tokyo, July 19-28, 2010
+
+
+
+  a-2) When this nylon-6,6 sample carries an average molecular weight, M, of 5507.25
+       (g mol-1), give its X value to the second decimal place.
+
+
+
+Calculation procedures must be shown by suitable equation(s) (otherwise, no
+score will be provided):
+
+ The unit molecular weight, Mu, is calculated to be,
+ Mu = (12.01 × 12 + 1.01 × 22 + 14.01 × 2 + 16.00 × 2) / 2 = 226.36 / 2 = 113.18
+  X = (5507.25 - 18.02) / Mu = (5507.25 - 18.02) / 113.18 = 48.50, or
+  X = 2n = 2 × [(5507.25 - 18.02) / 226.36] = 48.50
+
+  X = 48.50
+
+ Black parts are prewritten in the answer boxes (same to all questions in Problem 8).
+ Underlined (or equivalent) calculation procedures are required. Total 4 pts. -1 pt for
+ calculation mistakes.
+
+   a-3) Give the p value necessary to prepare this nylon-6,6 sample of M = 5507.25
+        (g mol-1) to the fifth decimal place. If you get no numerical answer in a-2), use
+        52.50 instead.
+
+
+  From eq.(3) at r = 1 (Carothers eq.), X = 48.50 = 1 / (1 - p), then p = 0.979381
+  ≒ 0.97938
+
+  p = 0.97938 (0.98095 when X = 52.50.)
+
+  Total 3 pts. -1 pt for calculation mistakes.
+
+
+b) The low-molecular-weight polyester (oligoester) is prepared from the mixture of 36.54
+   (g) of adipic acid (hexanedioic acid) and an unknown amount [W (g)] of butane-1,4-diol
+   (Bdiol). Under the condition of pA→１, the oligoester with X = 11.00 carrying Bdiol units
+   in both chain ends is obtained.
+
+    b-1) Show the precise chemical structure of this oligoester of X = 11.00.
+
+
+  [HO(CH2)4O]1.000-[CO(CH2)4CO-O(CH2)4O]5.000-H or
+   HO(CH2)4O-[CO(CH2)4CO-O(CH2)4O]5.000-H is accurate, however,
+   HO(CH2)4O-[CO(CH2)4CO-O(CH2)4O]5-H        is acceptable.
+
+  Total 4 pts, -1 pt for lacking the number of unit repeating or writing “n” instead of “5.00
+  (or 5)”. Another -1 pt for lacking HO- and/or -H end group(s). No point if lacking the left-
+  most HO(CH2)4O- group.
+
+
+
+
+Theoretical Problems                                                                 26/32

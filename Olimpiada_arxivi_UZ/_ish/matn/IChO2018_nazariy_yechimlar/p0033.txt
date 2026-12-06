@@ -1,0 +1,53 @@
+                                                                               XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+       Calculation:
+
+
+
+
+       VR(Cu species) = 69.7 cm3 (answer with 1 digit after the decimal)
+       VR(Zn species) = 297 cm3 (answer with 0 digit after the decimal)
+       2 points in total (1 point for each VR)
+
+
+If you cannot find the answer, use VR(Cu species) = 49.9 cm3 and VR(Zn species) = 324 cm3 for
+further calculations.
+
+Using the simple experimental formula, separation of two sets of species, A and B, can be
+considered complete if
+                                 V0.001(A) – V0.999(B) > 10Vc
+where V0.001 is the mobile phase volume at which 0.1% of A has been eluted from the column, and
+V0.999 is the mobile phase volume at which 99.9% of B has been eluted from the column.
+                                   V0.001 (A) = VR (A) × (1 – 6.91√dp /Lc )
+
+                                   V0.001 (B) = VR (B) × (1 – 6.91√dp /Lc)
+                                        V0.999 (B) = 2VR (B) – V0.001 (B)
+4.5   Based on a calculation, decide whether copper species were separated completely from zinc
+      species. The volume of the column filled with the swollen resin Vc = 10.21 cm3, the resin particle
+      diameter dp = 0.125 mm, and the height of the wet resin in a swollen state in the column
+      Lc = 13.0 cm.
+
+       According to the retention volumes (VR), V0.001(A) corresponds to V0.001(Zn species) and
+       V0.999(B) corresponds to V0.999(Cu species)
+
+       V0.001(A) = 297 cm3 × (1 – 6.91 × √0.125 mm/130 mm) = 233 cm3
+       2 points (1 point if Lc and dp are used with different units;)
+
+       V0.999(B) = 2 × 69.7 cm3 − 54.8 cm3 = 84.6 cm3
+       1 point (even with the wrong VR and V0.001 for Cu species)
+
+       where V0.001(Cu species) = 69.7 cm3 × (1 – 6.91 × √0.125 mm/130 mm) = 54.8 cm3
+       2 points (1 point if Lc and dp are used with different units)
+
+       It is possible to separate copper species from zinc species.
+
+                                           ☒ True          ☐ False
+       2 points for the correct decisions based on V0.001 and V0.999 calculations
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                               32

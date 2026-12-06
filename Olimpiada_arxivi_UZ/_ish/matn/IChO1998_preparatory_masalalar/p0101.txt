@@ -1,0 +1,46 @@
+                               30th International Chemistry Olympiad Preparatory Problems
+     We already suspect in principle that
+
+
+           CH 3 C(CH 2 )7 CO2 H                        CH3 CH(CH 2 )7 CO 2 H                  CH3 CH CH(CH 2 )6 CO2 H
+                 O
+                         (A)                                    (B)                                      (C)
+
+     and our hypothesis is confirmed since C cleaves with ozone and an oxidant to
+     yield acetic acid and a straight chain dicarboxylic acid
+           CH 3 CH CH(CH 2 )6 CO 2 H                                  CH3 C O
+                                                                          HO
+
+
+                                                                         O C(CH 2 )6 CO2 H
+                                                                             HO
+
+     This uniquely defines C and hence we are certain of A.
+     Q we are now certain is simply a molecule which contains a ketone (as does A), a
+     carboxylic acid (as does A) and a double bond.
+     But Q on ozonolysis and oxidation affords
+           HO        C    C OH
+                   O O
+     together with E.
+     It turns out that we don’t need to worry about E because the small fragment can
+     only come from a molecule of the general type
+            R CH CH CO2 H                  R C O + O C               C O
+                                                                OH                    OH OH
+
+     This uniquely defines Q as
+           CH3 C         (CH2 )5         CH       CH     CO2 H
+                 O
+     The only problem remains in the cis/trans isomerisation of the double bond
+           CH3                                                   CH3
+
+                 C                                                       C
+            O                                                        O
+                         (CH2 )5              CO2 H                          (CH2 )5          H
+
+                               C         C                 or
+                                                                                  C       C
+
+                         H                    H                               H               CO2 H
+                                   cis                                                trans
+
+Melbourne, Australia, July 1998                                                                        87

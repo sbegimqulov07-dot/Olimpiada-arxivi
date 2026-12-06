@@ -1,0 +1,56 @@
+6.     The low-spin has smaller spin then the central atom does 0 < 2 (1 point). The high-spin
+has the same spin as the central atom does 2 = 2 (1 point):
+
+                                                                                             b1g
+                                                                       N        N
+              N
+                                                                           Fe
+         N         N
+              Fe                                                       N        N
+                                                                                             b2g
+         N         N                                     eg
+              N
+
+
+                                                                                             a1g
+
+                                                         t2g                                 eg
+
+       Fe(bipy)2+
+               2 has bigger dissociation rate, because it has smaller energy of stabilization
+
+by crystal field (1 point, 3 points in total).
+
+
+
+
+Problem 2 (author D.V. Kandaskalov)
+1.     a)    The central atom belongs to the cell completely, while each of 8 atoms in the
+corners - only by ⅛ part. Thereby, elementary cell contains 2 atoms (1 point).
+       b)    Let us put down the equation for calculation of the metal molecular mass:
+                                  m Ar × N           r × N A × a03
+                              r= =            Þ Ar =
+                                  V N A × a03             N
+                                              th
+       As each cell contains 2 atoms, each 64 atom of the metal is absent. This correction
+one can make by coefficient k = 63 / 64, which affects the average number of atoms in the cell:
+                      r × N A × a03 7.73 × 6.02 ×1023 × (2.87 ×10-8 )3
+                Ar =               =                                   = 55.9 g × mol-1 ,
+                         k×N                  (63 / 64) × 2
+Thus, the metal is iron (Fe) (4 points, 5 points in total).
+2.     The relationship between the enthalpy and internal energy: ΔH = ΔU + Δ(PV)
+       To neglect the second term, we must neglect the pressure and volume change (1 point).
+3.     Let’s write the diffusion equation in logarithmic form:
+                                      æ E ö                         E
+                           D = D0 expç - D ÷ Þ ln D = ln D0 - D
+                                      è RT ø                        RT
+       Using the plot, we should take at least 2 points to derive the equation, which describes
+the line. Let’s take two terminal points (-71; 0.002) and (-160; 0.0047) (2 points):
+                                                                                                  -1
+     ì y1 = kx1 + b   ì - 71 = k × 0.002 + b      ìk = -32963 = - ED R ì ED = 241000 J × mol
+     í               Þí                          Þí                       Þí               2 -1
+       y
+     î 2  = kx 2 + b  î - 160 = k × 0 . 0047 + b  î  b = - 5 . 07 = ln D0  î D0 = 0.0062 sm s
+
+
+                                                   -2-

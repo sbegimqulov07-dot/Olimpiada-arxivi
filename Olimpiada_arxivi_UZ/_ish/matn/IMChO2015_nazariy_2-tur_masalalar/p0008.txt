@@ -1,0 +1,44 @@
+                   SECTION III. PHYSICAL CHEMISTRY
+Problem 1
+     Substitution of an element in the molecule by another isotope changes the reaction rate,
+if the atom is involved in breaking or forming of chemical bonds at the rate-limiting stage of
+the reaction. This phenomenon is called kinetic isotope effect (KIE) and numerically it is
+characterized by the rate constants ratio kH / kD of the reaction involving hydrogen and
+deuterium substituted reagents. With the help of KIE the mechanisms of a large number of
+reactions were investigated.
+1.   Calculate the KIE for the reaction of bromination of acetone in acidic medium at 298 K.
+Assume that KIE is caused only by the difference in the activation energies of the reactions.
+                     Reaction        СН3СОСН3 + Br2         СD3СОСD3 + Br2
+                    ЕA, kJ/mol           31.0                   35.8
+     The rate of this reaction is described by the kinetic equation:
+                               d[CD3OCD3]
+                         ν=        dt     = k[CD3OCD3]n[Br2]m[H+]l,
+where n, m, l – reaction orders for acetone, bromine and H+, respectively.
+                        [CD3COCD3], М [Br2], М [H+], М             ν, M∙s-1
+                    1        0.3        0.05     0.05              5.7∙10–5
+                    2        0.3         0.1     0.05              5.7∙10–5
+                    3        0.3        0.05      0.1              1.2∙10–4
+                    4        0.4         0.2      0.2              3.1∙10–4
+2.   a)     Determine the n, m, и l from the given above experimental data.
+b)   What is the overall reaction order?
+     The mechanism of electrophilic aromatic substitution has the form:
+                                         k          k
+                            С6L6 + EÅ →   C6L6EÅ →3 C6L5E + LÅ
+                                        1
+                                      ←
+                                      k
+                                                                                (L = H or D)
+                                         2
+
+                          Electrophile       NO+2   СH3COCl/SbCl5
+                              KIE             1         2.22
+3.   Based on the above data, indicate the limiting stage for both reactions.
+     Solution of CuSO4 in normal water has blue color. The split energy (Dо) of d-level of
+Cu2+ ions in the octahedral ligand field for the complex [Cu(D2O)6]2+ is equal to 14403 cm–1.
+The Jahn – Teller effect is ignored. 1 cm–1 = 1.986∙10–22 J.
+           Absorption region      Substance              Absorption region  Substance
+                 l, nm              color                     l, nm           color
+          Violet    400 – 424      Yellow               Yellow 575 – 585      Blue
+          Green     490 – 575      Purple                Red      647 – 710  Green
+
+                                              -8-

@@ -1,0 +1,50 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 7. Designing a photoelectrochemical cell
+7.1   Reduction potentials for reactions b), c), d), f) and h) are dependent on pH.
+7.2   The potential dependence on pH is a linear function with intercept equal to E° and slope
+      equal to:
+                            𝑅𝑇    [𝐀red ]          𝑅𝑇     [𝐀red ]
+                 𝐸 = 𝐸° −      ln       + 𝑛
+                                            = 𝐸° −    (ln         − 𝑛 × ln[H + ]) =
+                            𝑧𝐹 [𝐀ox ][H ]          𝑧𝐹      [𝐀ox ]
+
+                   𝑛𝑅𝑇                           𝑛𝑅𝑇                              𝑛𝑅𝑇
+        = 𝐸° +             × log[H + ] = 𝐸 ° −           × (−log[H + ]) = 𝐸 ° −           × pH
+                 𝑧𝐹 log(𝑒)                     𝑧𝐹 log(𝑒)                        𝑧𝐹 log(𝑒)
+
+7.3   Standard potential E°(C) is more positive than E°(B), hence substance C is a stronger
+      oxidizer and will therefore oxidize substance B (a), and the standard reaction potential 𝐸𝑟°
+      will be 0.288V (b):
+                                 𝐂ox + 2e− → 𝐂red     𝐸C° = +0.824 V
+                                 𝐁red → 𝐁ox + 3e−      𝐸B∗ = −0.536 V
+
+                                         3𝐂ox + 6e− → 3𝐂red
+                                         2𝐁red → 2𝐁ox + 6e−
+                                    3𝐂ox + 2𝐁red → 3𝐂red + 2𝐁ox
+                            𝐸r° = 𝐸C° + 𝐸B∗ = 0.824 − 0.536 V = +0.288 V
+      c) using formula:
+                                      ∆𝐺 ° = −𝑅𝑇ln(𝐾) = −𝑧𝐹𝐸𝑟°
+
+                                𝑧𝐹𝐸𝑟°          6 × 96 485 × 0.288
+                    𝐾 = exp (         ) ≅ exp (                   ) ≅ 1.62 × 1029
+                                 𝑅𝑇             8.3145 × 298.15
+
+7.4   Reaction E is pH-dependent and its potential drop is 52 mV per pH unit (as can be
+      calculated from formula derived in question 7.2: z = 1, n = 1, T = 262 K). The reaction
+      potential Er = EE – ED is calculated from the equilibrium constant:
+                                   𝑅𝑇ln(𝐾) 8.3145 × 262 × ln(2.56 × 105 )
+             𝑅𝑇ln(𝐾) = 𝑧𝐹𝐸𝑟° ⇒            =                               ≅ 0.28 𝑉
+                                     𝑧𝐹             1 × 96 485
+
+      The potential for the reduction of substance E is EE = ED + Er = 0.55 V + 0.28 V = 0.83 V.
+      This value of potential is achieved at pH = 2.31. The two lines cross at pH = 7.7 (roughly);
+      D will oxidize E in the pH range from 7.7 to 13.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu               14

@@ -1,0 +1,40 @@
+Task 2. Solubility of Calcite
+
+According to Gosol = -RT ln Ksp = Hosol -TSosol,
+we have ln Ksp = -Hosol/(RT) + Sosol/R.
+Assuming that Hosol and Sosol are temperature-independent,
+ln (Ksp1/Ksp2) = -Hosol/R (1/T1-1/T2)
+ln (9.50/2.30) = -Hosol/R (1/273 – 1/323)
+Solving this equation to get Hosol = -21 kJ mol-1.
+
+
+
+Task 3. Expansion of Ideal Gas and Thermodynamics of Liquid Mixing
+
+
+
+3.1) U = 0, q = -w
+w = -(1.00 atm)(2.42-0.200 dm3)(101.325 J dm-3 atm-1)
+  = -225 J
+q = 225 J
+Ssurr = -225 J/295.4 K = -0.762 J K-1
+Ssys =[(0.100 mol)(8.3145 J mol-1 K-1) (295.4 K) ln(2.42 dm3/0.200 dm3)]/(295.4 K) = 2.07 J K-1
+Suniv = 2.07 + (-0.762) = 1.31 J K-1
+
+
+3.2) Hmix = Vmix = 0
+The other functions are given by these equations:
+     mix                             mix
+G          RT  xi ln xi and S            R  xi ln xi .
+                i                                i
+The mole fraction of A is 3.00/(3.00+5.00) = 0.375.
+The mole fraction of B is 1.000-0.375 = 0.625.
+                        -1
+G mix = (8.314 J mol        K-1)(298.0 K){0.375ln(0.375)+0.625ln(0.625)} = -1639 J mol-1
+                         -1
+S mix = -(8.314 J mol        K-1){0.375ln(0.375)+0.625ln(0.625)} = 5.50 J K-1 mol-1
+
+
+
+
+Solutions to the Preparatory problems: 49th IChO, Thailand 2017                                5

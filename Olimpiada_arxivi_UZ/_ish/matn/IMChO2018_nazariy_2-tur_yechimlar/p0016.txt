@@ -1,0 +1,52 @@
+52nd International Mendeleev Olympiad, 2018                                                                Minsk
+2nd theoretical tour                                                                                    Solutions
+Having two test solutions, we obtain a system of two equations:
+                                                        ì            0.2094
+                      ì0.2094 = S × ( pH inner - 4.00) ï pH inner = S + 4.00
+                      í                                Þí
+                      î0.0352 = S × ( pH inner - 7.00 ) ï pH inner = 0.0352 + 7.00
+                                                        î               S
+As a result, we can find parameter S and pH of electrode inner solution:
+                   0.0352           0.2094
+                           + 7.00 =         + 4.00 Þ S = 0.0581 Þ pH inner = 7.604
+                      S                S
+(1 point for each correct answer, 2 points in total).
+2.    A 2018% error in the concentration measurement is due to presence of Na+ ions, which
+increases the total ion concentration. For the measurement error we have the next equation:
+                                     [ H + ]test + k H / Na × [ Na + ]
+                               c=                                      × 100% = 2018%
+                                                [ H + ]test
+We obtain: (2.5 points)
+               2018 - 100                                                 Kw
+                          × [ H + ]test = k H / Na × [ Na + ] Þ 19.18 ×     -
+                                                                              = k H / Na × [ Na + ] Þ
+                  100                                                   [OH ]
+                                     Kw                  10-14
+               k H / Na = 19.18 ×      - 2
+                                             = 19.18 ×            2
+                                                                      = 4.71×10 -12
+                           [OH ]           0.2018
+3.    In the diagram, we see 4 curves, each corresponds to one of the A-containing particles.
+Considering that one form is completely deprotonated, HnA acid should be tribasic (n = 3) and has
+the following forms: H3A, H2A–, HA2–, and A3– (1 point).
+4.    Taking into account the fact that at low pH the concentration of protons is high, the more to
+the left of the diagram the form is located, the more protons it should contain. Thus, from left to
+right, we have graphs, respectively, for particles: H3A, H2A–, HA2–, A3–(0,25 points for each
+correct answer, 1 point in total).
+5.    Knowing the calculated parameters, we can calculate the pH of these two solutions. For a
+solution of NanA salt, taking into account the selectivity to sodium ions (1 point):
+                                           [ H + ]test + k H / M × [ M + ]
+                          DE = 0.0581× log                                 Þ
+                                                     [ H + ]inner
+                                                       [ H + ]test + 4.71 × 10 -12 × 0.1 × 3
+                          - 0.2376 = 0.0581× log                                             Þ
+                                                                     10 -7.604
+                          [ H + ]test = 6.17 × 10 -13 Þ pH = 12.21
+      For a solution of the acidic salt, the selectivity to sodium ions can be neglected, since the
+second term in the numerator will be 7–8 orders of magnitude smaller than the first term (1 балл):
+       0.1803 = 0.0581 × (7.604 - pH test ) Þ pH test = 4.50                    A 3- + HOH Û HA 2 - + OH -
+
+
+
+
+                                                         - 16 -

@@ -1,0 +1,49 @@
+                                                                                                Rh(PPh3)2(CO)Cl R3P
+                   O    O                                Cl                                                  O
+                              O                 POCl3         N          HCOOH          N
+     O                                                                    Et3N                   1) LiAlH4
+                                           HN       O                                                         N
+                      130°C O                                                               H    2) H3O+
+                   NH2                                                 chiral Ru
+     O                            F                                    complex                                    H
+                                      HO                           G
+                  NaBH4                                 O         O                O      O                       E
+                                                                                   crispine A
+                                                                                                          O   O
+     O
+                       H2 O                    AgOAc
+                                                                  NH          1) Et2O BF3         MgBr
+                  N Rh/C                                                     Me3Si                   O
+     O                                     N    O
+                        O
+                                  I                                           SiMe3 2) H3O+
+     (±)-crispine A                                           H                                                       N
+                                                    O                                                 O
+         Singlets at 3.6 and 3.9 ppm in 1Н NMR spectrum of I have the relative intensities 3
+and correspond to two methoxy groups. Multiplets at 3.0 and 4.0 ppm correspond to СН2-
+groups. Two singlets at 7.0 and 6.7 ppm correspond to hydrogen atoms of dimethoxyphenyl
+fragment. Other signals belong to protons of pyrrole ring (structural formulae of D, G, I –
+2 points for each; structural formulae of A – C, E, F, H – 1 point for each; assignment of
+signals in 1Н NMR spectrum – 2 points; 14 points in total).
+2.       According to scheme, rotation angle of crispine A with ee 95% is 95.2°. Therefore, the
+optically pure crispine A (ее 100%) should have rotation angle 95.2 / 0.95 = 100.2°. So,
+rotation angle of 43.9° corresponds to ее = 100 ∙ 43.9 / 100.2 = 43.8%. It means that
+enantiomers ratio is 71.9 : 28.1 (1 point).
+
+
+Problem 2 (author Е.N. Shved)
+1.       From carbon content we can determine molecular formulae of D and E as С14Н12.
+From statement of problem Е has one plane of symmetry more than D. Therefore, D is
+trans-stilbene, Е is cis-stilbene. The first step is hydroboration of phenylacetylene which
+proceeds with syn-stereoselectivity in a such way that more electropositive boron atom adds
+in according to Markovnikov rule to more hydrogenated carbon atom of СºС bond yielding
+А. Then, treatment of vinylborane simultaneously with iodine and base affords (Е)-2-
+iodostyrene with retention of configuration at C=C bond. Oppositely, the treatment of
+vinylborane with bromine followed by addition of base furnishes (Z)-2-bromostyrene with
+inversion of configuration. The subsequent cross-coupling (Suzuki reaction) produces (E)-
+and (Z)-stilbenes D and Е, respectively (structural formula of A – 1 point; structural
+formulae of B – E – 0.75 points for each; 4 points in total).
+
+
+
+                                                        - 19 -

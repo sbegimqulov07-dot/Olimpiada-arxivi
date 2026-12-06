@@ -1,0 +1,34 @@
+Figure 5 shows a molecular arrangement of ice (solid H2O); a central water molecule is coordinated
+by four water molecules in a tetragonal fashion.
+
+
+
+
+                     Figure 5. Arrangement of water molecules in an ice crystal.
+
+All the water molecules are arranged in the crystal according to the so-called ‘ice rules’:
+(1) Each hydrogen atom must be located between two adjacent oxygen atoms.
+(2) Two of the four hydrogen atoms that surround each oxygen atom must be positioned closer to that
+     oxygen than to the neighboring oxygen atoms, while the other two hydrogens should be located
+     closer to one of the neighboring oxygen atoms.
+
+9. Now, let us estimate the molar residual entropy of ice using the following procedures.
+9-1. There are two stable sites for a hydrogen atom between two adjacent oxygen atoms. Calculate the
+     number of possible configurations of hydrogen atoms in a crystal composed of 1 mole of water
+     (NA molecules) without any constraints of the ice rules.
+
+9-2. Calculate the number of possible configurations for four hydrogen atoms around the central
+     oxygen atom in Figure 5.
+
+9-3. Some of the configurations calculated in Q9-2 such as (H3O)+, in which three protons are arranged
+     closest to one oxygen atom, violate the ice rules. List all chemical species that break the ice rules
+     and calculate the number of configurations for each species. Then, calculate the number of
+     configurations that satisfy the ice rules.
+
+9-4. Based on these considerations, calculate the molar residual entropy when the orientation of water
+     molecules is completely random in ice.
+
+
+
+
+                                                   26

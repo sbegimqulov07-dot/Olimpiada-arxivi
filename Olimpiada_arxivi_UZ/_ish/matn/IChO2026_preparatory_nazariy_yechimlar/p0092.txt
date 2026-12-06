@@ -1,0 +1,50 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+4. The first thing to consider is a way of oxidation of ubiquinol (a hydroquinone derivative) with
+a bromine-containing reagent to ubiquinone. It should also be noted that the benzene ring in
+ubiquinol is completely devoid of hydrogen atoms, which prevents electrophilic substitution
+reactions. The reaction with Br2 should be carried out strictly in the dark to avoid side processes,
+such as benzylic bromination.
+
+Second, ubiquinol, which is predominantly found in the mitochondrial membrane of eukaryotes,
+is a mixture of several compounds differing in the number of isoprenyl groups (from 6 to 10).
+Note how carefully the formulae and names of the three coenzymes are reflected in the problem
+statement, with the number of C5H7 units always indicated as a subscript. Therefore, coenzyme
+Q10, whose structure is given in the problem statement, is only one representative of the
+ubiquinol family. Therefore, the substance isolated from cell culture will behave experimentally
+as a mixture of compounds with varying numbers of unsaturated bonds.
+
+5. Using mass balance for reaction equation (1), we write the mathematical equation:
+
+                                  Mr(X) = Mr(X1) + Mr(X2) – 2
+
+Taking into account the inequality Mr(X) < 250, we obtain:
+
+                                     Mr(X1) + Mr(X2) < 252
+
+Since the inequality Mr(X1) > Mr(X2) is valid, the upper estimate of Mr(X2) is Mr(X2) ≤ 125,
+where Mr(X1), Mr(X2)∈ℕ.
+
+6. In accordance with the answer to the previous question, the element E2 in X2 accounts for no
+more than 1.3 g/mol of the molar mass. Therefore, E2 is hydrogen, and in the formula unit of
+both X1 and X2 it is represented by only one atom (since even in the limit, the inequality 250 ×
+0.010 < 3 is valid). Hence, X contains no hydrogen (0% by mass), since both hydrogens in the
+products of reaction (1) originate from ubiquinol.
+
+7. Knowing the mass fraction of oxygen in X, we first find three possible values for the sum
+Mr(X1) + Mr(X2) with high precision: 70.35, 138.68, and 207.01. However, only for the third
+option is it possible to obtain the relative mass corresponding to two hydrogen atoms by
+multiplication. Based on the number of significant digits in the mass fraction of hydrogen, we
+note    the     closeness    of    the    values   of     the    terms     in   the   expression
+Mr(X1) + Mr(X2). Accordingly, it is necessary to examine the sums 103 + 104, 102 + 105, 101 +
+106, etc., to determine whether the correctly rounded mass fraction of hydrogen for Mr(X1)
+exceeds the lower limit of the range, equal to 0.950%. In this case, Ar(H) should be taken as
+1.008 in the calculations. At values of Mr(X1) > 106, the mass fraction of hydrogen becomes less
+than    0.95.     Hence,    the     range    of   possible    molar     masses     of   X1     is
+{104, 105, 106}, meaning for X2 the range will be {101, 102, 103}.
+
+
+
+
+                                                92

@@ -1,0 +1,43 @@
+50th International Mendeleev Olympiad, 2016                                                  Moscow
+2nd theoretical tour                                                                        Problems
+Problem 3
+Polarography is a technique applied for the                              Scheme of an apparatus
+                                                                         for polarographic analysis:
+determination of metal ions. The potential                               1 – electrochemical cell
+                                                                         (with     pool     mercury
+between a dropping mercury cathode and a                                 electrode); 2 – dropping
+mercury pool anode is varied (for example, from                          mercury electrode;
+                                                                         3 – galvanometer;
+0.0 to –1.5 V), and the corresponding changes in                         4 – potentiometer;
+                                                                         5 – current source.
+current    I    are   measured.       When    reducible
+substances are present in the solution, a sharp rise in current occurs
+at the certain potential. The recorded plot of current against applied
+voltage I = f(E) (polarogram) is characterized by wave height h
+(cm), or diffusion current Imax (A), that are proportional to the
+concentration of the unknown ion, and by the potential at the
+midpoint of the wave E1/2 (half-wave potential) depending on the nature of the analyte.
+    1. A weighed amount of PbCl2 was dissolved in 100 mL (V0) of 1M KNO3 solution (the
+salt is used to ensure conductivity). A 10.00-mL aliquote (V1) of the prepared solution was
+transferred into the electrochemical cell and subjected to polarographic analysis. The
+polarographic wave obtained displays a height of 5.0 mm (h1). After addition of 4.50 mL
+(V2) of PbCl2 solution (с2 = 3 mg/L) into the cell the wave height became 8.1 mm (h2).
+Derive the formulae and calculate the mass of PbCl2 taken for the analysis.
+    2. Calculate the solubility product (KS) of PbCl2, if the polarographic wave recorded
+during analysis of its saturated solution in 1M KNO3 exhibits Imax = 43.2 mА. If a standard
+PbCl2 solution (5.0 mM) is analyzed under the same conditions, Imax =
+                                                                               Ion         E1/2, V
+13.6 mА.
+                                                                               Zn(II)      -0.99
+    3. A weighed sample of alloy containing zinc, lead and cadmium
+                                                                               Cd(II)      -0.62
+was dissolved and the polarogram of this solution was recorded (the Pb(II)                 -0.41
+potential was varied from 0 to –1.2V). Before the measurement an inert O2                  -0.1, -0.9
+gas was passed through the solution in the cell.
+    a) Draw the current–potential plot on the graph (curve No 1), using the data from the
+table and the marked values of Imax. Point out the proper E1/2 values on each wave.
+    b) Draw the polarogram of this solution recorded without preliminary oxygen removal
+(curve No 2). Give the chemical equations for the half-reactions with oxygen that take place
+on the dropping mercury cathode in basic and acidic media.
+
+                                                  -3-

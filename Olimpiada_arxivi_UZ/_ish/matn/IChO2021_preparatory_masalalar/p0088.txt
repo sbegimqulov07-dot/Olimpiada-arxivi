@@ -1,0 +1,38 @@
+Problem 26. Planar chirality
+
+A cyclophane consists of aromatic units (typically benzene rings) and aliphatic chains that form
+bridges between two non-adjacent positions of the aromatic rings. As shown below, if the bridge is
+ethylene (-CH2-CH2-) and the substitution pattern is para, it is called [2.2]paracyclophane. For some
+kinds of [2.2]paracyclophanes, enantiomers can be isolated depending on the substituent
+configurations on the aromatic rings given that these cannot rotate.
+
+Brominating [2.2]paracyclophane affords mono-brominated A, which exhibits planar chirality, i.e.,
+(Rp)- and (Sp)-isomers. Here, as shown in the dotted square, the definition of (Rp) is that the ortho-
+substituent is oriented in clockwise direction when traced from the other aromatic unit through the
+ethylene bridge. Further bromination of A furnished dibrominated products B-E.
+
+
+                        Br2
+                       FeBr3
+
+
+
+                                    Br                                 Br                     Rp
+ [2.2]paracyclophane                     (Rp)-A                   (Sp)-A
+
+                                                                  Br        Br
+
+                        Br2
+                       FeBr3                                                                      Br
+                                               Br
+
+
+                                     Br                  Br                 Br           Br
+                                           B                  C                  D            E
+
+1.   Choose from B-E all products that are optically active.
+
+
+
+
+                                                    85

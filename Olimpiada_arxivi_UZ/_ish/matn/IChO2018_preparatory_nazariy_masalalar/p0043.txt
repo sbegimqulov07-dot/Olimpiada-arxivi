@@ -1,0 +1,41 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 19. Structures in the solid state
+The structure of sodium chloride, NaCl, is one of the basic crystal structure types of ionic
+compounds. Its face-centred cubic unit cell is shown in Figure 1. The lattice constant of NaCl is
+a = 5.64 Å and the radius of the sodium(I) ion is r(Na+) = 1.16 Å.
+
+
+
+
+                 Figure 1. Unit cell of NaCl. Colour code: Na+ yellow, Cl– green.
+19.1 Calculate the ionic radius of a chloride ion, r(Cl−).
+Potassium chloride, KCl, crystallizes in the same crystal structure type. The density of solid KCl
+is (KCl) = 1.98 g cm−3.
+19.2 Calculate the ionic radius of a potassium ion, r(K+).
+The structure of ionic compounds can be estimated using relative sizes of the cation and anion,
+as r+/r− ratio determines what kind of cavity found in the anionic lattice could be occupied by the
+cation.
+19.3 The ionic radius of a lithium ion is r(Li+) = 0.90 Å. Estimate whether LiCl adopts the same
+     crystal structure type as NaCl or not.
+Some ionic compounds of divalent ions also crystallize in the crystal structure type of NaCl, for
+example galena, PbS. Its lattice constant is a = 5.94 Å.
+19.4 Calculate the density of galena.
+Since silver(I) ions can be substituted for lead(II) ions in the structure of PbS, galena is a very
+important silver ore. To ensure electro-neutrality of the crystal, the decrease in the overall
+positive charge is compensated by the vacancies of sulphide anions. The composition of such a
+phase can be expressed by a general formula Pb1−xAgxSy.
+19.5 Derive the value of y as a function of x.
+A sample of silver-containing galena, in which a part of the lead(II) ions are substituted by
+silver(I) ions and the decrease in charge is compensated by the vacancies of sulphide ions, has
+a density of 7.21 g cm−3. The lattice constant of this sample is a = 5.88 Å.
+19.6 Calculate the value of the stoichiometric coefficient x.
+Zinc blende (sphalerite, ZnS) crystallizes in a different crystal structure type, which is closely
+related to the structure of diamond. Both types of structures are shown in Figure 2.
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu         42

@@ -1,0 +1,37 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY      Preparatory problems: PRACTICAL
+
+
+
+ Solution:
+
+
+Part A. Preparation of Paracetamol Calibration Curve
+
+In this section, absorbance values of standard paracetamol solutions are recorded.
+
+Table 1. Absorbance data of standard paracetamol solutions.
+
+ Vparacetamol (mL) Cparacetamol (ppm) Absorbance
+          1                  2           0.25
+          2                  4           0.40
+          3                  6           0.55
+          4                  8           0.70
+          5                 10           0.85
+
+
+Calibration Curve
+
+The paracetamol calibration curve is drawn using the data from Table P1 by means of
+millimetric paper.
+
+
+
+
+The calibration equation is recorded:
+
+ Calibration equation A = 0.0745 C (ppm) + 0.105
+
+
+
+
+                                                                                          174

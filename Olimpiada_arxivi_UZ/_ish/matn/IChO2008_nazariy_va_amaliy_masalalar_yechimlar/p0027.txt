@@ -1,0 +1,50 @@
+Name:                                                                Code: XXX-
+g)      Estimate the amount of substance of the gas collected in the chamber.
+
+        ppartial = pfinal  pinitial = 114075 Pa  102165 Pa = 11910 Pa
+
+        n = ppartialV/(RT) = 11910 Pa·0.000068 m3 /(8.314 J/mol/K·295.15 K) = 3.3·104 mol
+        2 pts
+ngas:
+At this point, Ms. Z turned off the light and pressed the ignition button. When the chamber
+cooled down to the initial temperature, the final pressure was 104740 Pa.
+Suggest the formula(s) of the gas(es) formed and collected, and give the balanced
+equation for the original chemical reaction taking place under illumination.
+
+
+                  identity of gases: H2, O2 4 pts
+Gas(es):
+                                  h
+                  reaction: 2H2O  2H2  O2 1pt
+
+Reaction:
+
+h)      What would be the final pressure after the ignition if the chamber was being filled for
+        24 hours before ignition?
+
+              Final pressure: 104740 Pa (saturated water vapour)
+p=
+
+i)      Estimate the quantum yield of product formation in the Ce(III) solution.
+
+         Quantum yield:
+         3.3·104 mol gas formed altogether: 2.2·104 mol H2 and 1.1·104 mol O2.
+                                             0.0500 J/s 
+         Light beam intensity 0.0500 Js1                  1.06  10 7mols 1 photon
+                                                 hcN A
+         Total time 18.00 h = 64800 s
+         Total number of absorbed photons: 64800 s·1.06·107 mols1 = 6.87·103 mol
+
+         Quantum yield for H2 production:  = 2.2·104 mol / 6.87·103 mol = 0.032
+         Quantum yield for O2 production:  = 1.1·104 mol / 6.87·103 mol = 0.016
+
+         Either value or the quantum yield of the gas production (0.048) is acceptable
+         when demonstrated in a calculation.
+
+
+
+
+Quantum yield:
+
+
+40th IChO Theoretical Problems, Official English version                                    27

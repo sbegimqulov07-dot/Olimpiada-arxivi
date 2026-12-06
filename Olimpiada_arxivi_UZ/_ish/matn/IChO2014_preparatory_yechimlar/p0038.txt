@@ -1,0 +1,35 @@
+        46th International Chemistry Olympiad              Preparatory Problem
+             Hanoi, Vietnam – 2014                         Solutions
+
+Problem 14. Magnetism of transition metal complexes
+
+
+1. Two compounds are octahedral complexes of Mn2+ (d5).
+1.1 K4[Mn(CN)6].3H2O is low spin, 1 unpaired electron.
+          K4[Mn(SCN)6] is high spin, 5 unpaired electrons.
+1.2 CN- is strong field ligand, electronic configuration is (t2g)5(eg)0
+          SCN- is weak filed ligand, electronic configuration is (t2g)3(eg)2
+2. Ni2+ (d8) in octahedral field has electronic configuration of (t2g)6(eg)2 with two
+unpaired electrons. The spin only χeff is 2.83 MB.
+                           4(−315) 
+3.     µeff = 2.83 × 1 −            (BM)
+                            8500 
+
+Thus, µeff is 3.25 MB
+4.
+4.1 d8 in square planar field is diamagnetic.
+4.2 C is neutral, DBM is monoanionic form. Mc = 504 (g/mol). A should be
+hydrate form of C, MA = MB / 0.932 = 540.8 (g/mol), corresponding to two
+molecules of H2O per [Ni(DBM)2]. Thus, the formula is [Ni(DBM)2].2H2O
+4.3 Water should coordinate to Ni center due to the change of color and magnetic
+property. µeff value of A is close to that of [Ni(H2O)6]Cl2. So, an octahedral
+complex is expected for A.
+4.4 There are three isomers, the trans isomer and two optical cis isomers.
+4.5 B should be an octahedral complex, due to the color and magnetic moment are
+similar to those of A. Octahedral geometry can be formed by oligomerization /
+polymerization of B on heating, the DBM may play as bridging ligand.
+
+
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014               129

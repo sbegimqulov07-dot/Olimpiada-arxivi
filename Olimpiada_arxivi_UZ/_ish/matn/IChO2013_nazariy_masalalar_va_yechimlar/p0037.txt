@@ -1,0 +1,19 @@
+b. Fill in the boxes with the amino acid abbreviations (from N- to C-terminus).
+Note that the number of boxes is excessive. If there is more than one possibility,
+write all separated by “/”. If the translation is stopped in a particular position,
+write “STOP” and leave all the boxes to the right empty.
+Your work:
+
+Since only one codon is responsible for the incorporation of X residues into
+proteins in archaea, it is UGA or UAG. There are more than one X residue in
+the polypeptide fragment, thus it is UAG (met twice), while UGA encodes Sec.
+(No penalty if STOP instead of Sec).
+                                                                                      4p
+ X       Asn     X       Arg      Asn     Arg      Gly     Ses
+                                                                                      7p
+                                                                            Total:
+
+
+
+
+                                              37

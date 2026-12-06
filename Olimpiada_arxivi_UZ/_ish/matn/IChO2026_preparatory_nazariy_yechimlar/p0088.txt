@@ -1,0 +1,23 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 26. Sensing of acetaldehyde
+1.
+
+       𝑀𝐀𝐀𝐏−𝟏 − 𝑀𝑷 = 494 − 492 = 𝑀𝐀𝐀𝐏−𝟏 − (𝑀𝐀𝐀𝐏−𝟏 + 𝑀𝐀𝐀 − 𝑀H2 O − 𝑀𝐂 ) = 𝑀𝐂 − 26
+
+                                            𝑀𝐂 = 28
+
+Therefore this is nitrogen (N2). This means that the tetrazine ring of AAP-1 is involved in the
+reaction.
+
+By analysing the mechanism, we can understand that B is a product of intramolecular [4+2]
+cycloaddition of A, and P is formed as a result of retro [4+2] cycloaddition followed by
+aromatisation. The intermediate product of the retro [4+2] cycloaddition of B does not count as P
+given that P contains the same number of rings as AAP-1. The complete deciphered mechanism
+looks like this:
+
+
+
+
+                                               88

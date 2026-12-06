@@ -1,0 +1,35 @@
+                                                                                                              Q7-8
+Theory
+
+
+
+                                                                                                               English (Official)
+
+
+  7.9    Calculate the percentage of the grafted groups that are not part of a crosslink                               4 pt
+         (𝘱𝘯𝘤 ).
+         SOLUTION:
+         Given the absorption coefficient for the unique vibrating bonds, the Beer-
+         Lambert law can be used to calculate the concentration as follow:
+         From the infrared data we can conclude that the number of all boronic acid
+         moieties is proportional to:
+         𝘯𝘣𝘰𝘳 𝘰𝘯𝘪𝘤 ∼ 𝘈𝜀 𝟣𝟨𝟢𝟢 + 𝟤 𝘈𝜀 𝟣𝟧𝟤𝟢
+                       𝟣𝟨𝟢𝟢        𝟣𝟧𝟤𝟢
+         The number of maleimide groups:
+         𝘯𝘮𝘢𝘭𝘦𝘪𝘮𝘪𝘥𝘦 = 𝘯𝘨𝘳 𝘢𝘧 𝘵𝘦𝘥 ∼ 𝘈𝜀 𝟣𝟩𝟣𝟢
+                                         𝟣𝟩𝟣𝟢
+         So the number of bifunctional grafting agents grafting via only 1 group: 𝘯𝘣𝘪𝘧 ,𝘯𝘤 =
+         𝘯𝘣𝘰𝘳 𝘰𝘯𝘪𝘤 − 𝘯𝘮𝘢𝘭𝘦𝘪𝘮𝘪𝘥𝘦 .
+         The non-crosslinking grafted groups are the monofunctional grafting agents
+         and the bifunctional grafting agents grafting via only 1 group.
+         Their ratio is:            𝘈      𝘈  𝘈 𝘈
+                                      𝟣𝟨𝟢𝟢    𝟣𝟨𝟢𝟢       𝟣𝟧𝟤𝟢   𝟣𝟩𝟣𝟢
+                                     𝜖𝟣𝟨𝟢𝟢 + 𝜖𝟣𝟨𝟢𝟢 +𝟤⋅ 𝜖𝟣𝟧𝟤𝟢 − 𝜖𝟣𝟩𝟣𝟢       𝟤⋅ 𝟢.𝟢𝟤𝟤   𝟢.𝟢𝟦𝟤  𝟢.𝟦𝟧𝟣
+                 𝘯𝘮𝘰𝘯𝘰 +𝘯𝘣𝘪𝘧 ,𝘯𝘤                                              𝟢.𝟤𝟪 +𝟤⋅ 𝟢.𝟨𝟪 − 𝟤.𝟨𝟩
+         𝘱𝘯𝘤 =      𝘯𝘨𝘳 𝘢𝘧 𝘵𝘦𝘥   =                 𝘈𝟣𝟩𝟣𝟢               =            𝟢.𝟦𝟧𝟣            = 𝟢.𝟨𝟨
+                                                   𝜖𝟣𝟩𝟣𝟢                            𝟤.𝟨𝟩
+
+
+             0.5 pt for correct application of the Beer-Lambert Law    0.5 pt denominator
+         is correctly considered.      1 pt monofunctional grafting agents are considered.
+         2 pt bifunctional grafting agents with 1 connection are considered.

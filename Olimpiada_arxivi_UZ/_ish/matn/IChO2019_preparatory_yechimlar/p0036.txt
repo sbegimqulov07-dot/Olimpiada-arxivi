@@ -1,0 +1,43 @@
+5.
+
+
+
+
+6. N(t) = N(0)×e−λt, hence λ = ln(2) / t1/2 = 0.0063 min−1
+
+7. (i) One hour (60 min) is required between injection and imaging, and N(0) = 370 MBq so
+   the remaining activity at the time of imaging is N(60) = N(0)×exp(‒0.0063 × 60) = 254 MBq
+    (ii) Similarly after 4 h (240 min), N(240) = 370×exp(‒0.0063 × 240) = 81.5 MBq
+
+8. Correct answer: second-order nucleophilic substitution
+
+9.
+
+
+
+
+10.
+
+
+
+
+11. Correct answer: nucleophile
+
+12. Correct answer: base
+
+13. Mesomeric structures featuring the positive charge on both oxygens are also acceptable.
+
+
+
+
+14. Correct answer: F
+
+15. Correct answer: Crypt-222 provides a chelation of potassium ion enhancing the fluoride
+    nucleophilicity.
+
+16. Correct answer: Crypt-222 is eluted in first place, then [18F]-FDG.
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                             36

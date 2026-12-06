@@ -1,0 +1,39 @@
+                                                                               Q2-4
+Theory
+
+
+                                                                                          English (Official)
+
+
+a bimetallic Cu-Ag foam catalyst (90 wt.% Cu, 𝑀𝐶𝑢 = 63.546 g 𝑚𝑜𝑙−1 ; 10 wt.% Ag, 𝑀𝐴𝑔 = 107.868 g 𝑚𝑜𝑙−1 )
+was galvanostatically deposited onto a Cu foil (1 cm2 ) at a current density of 𝑗 = −3 A cm−2 applied for
+20 s (the minus sign accounts for a reductive/cathodic process).
+
+    2.5     Calculate the Faradaic efficiency (FE in %) of this metal deposition process. FE      5pt
+            is defined as 𝑄product /𝑄total ⋅ 100%. 𝑄 denotes the charge.
+
+
+
+We consider a CO2 electrolysis experiment carried out in 35 mL CO2 -saturated 0.5 M KHCO3 electrolyte
+solution over the bimetallic Cu-Ag foam catalyst (90 wt.% Cu; 10 wt.% Ag). The CO2 electrolysis was car-
+                                                                     −2
+ried out at a constant (total) current density of 𝑗(𝑡𝑜𝑡) = −30 mA cm for 3600 s (note the current density is
+normalized to the geometric surface area of 1 cm2 ; the minus sign accounts for a reductive/cathodic pro-
+                                                                                                         −1
+cess). A product analysis, carried out after the electrolysis, revealed mass concentrations of 41.3 mg L
+               −1
+and 7.4 mg L for ethanol and n-propanol, respectively. Both alcohols are liquid reaction products and
+accumulate in the electrolyte in the course of the electrolysis reaction. We assume that gaseous hydro-
+gen (H2 ) is formed as the only by-product of the process.
+
+    2.6     Calculate the current densities required for the formation of (a) ethanol             8pt
+                                      −1                                                 −1
+            (𝑀 𝑊 ethanol = 46.08 g mol ) and (b) n-propanol (𝑀 𝑊 𝑛-propanol = 60.10 g mol )
+            assuming that the current densities do not change with electrolysis time.
+
+
+    2.7     Calculate the volume of the formed hydrogen on the 1 cm2 catalyst area at             4pt
+            298.15 K and 1 bar, assuming ideal behavior of the formed hydrogen, and its
+            complete release into the gas phase.
+            If you did not get a result in Task 2.5, continue with 𝐹 𝐸(𝐸𝑡𝑂𝐻) = 45.1% and
+            𝐹 𝐸(𝑃 𝑟𝑂𝐻) = 4.8%.

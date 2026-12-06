@@ -1,0 +1,56 @@
+                                                                            XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+4. Close the test tube with its screw-on cap. Make sure that the tube is closed tightly, because you
+   will be shaking it. Caution: Do not force the cap beyond its end-point, because the tube will
+   start leaking. If this happens, you must ask for a replacement immediately (penalty rules apply).
+5. Have the stopwatch ready in your hand, in timing mode. The moment you begin shaking the test
+   tube, start timing. You must shake vigorously during the initial 10 seconds, so that the two
+   solutions mix perfectly. It is crucial that you do not cut down the shaking time.
+6. Return the test tube into the Erlenmeyer flask, open the lid and watch the solution inside closely.
+   It may help to shield away the daylight with your hand. Eventually, you will see a flash of blue light
+   through the whole solution. At that moment, stop timing.
+7. Immediately, insert the metal probe of the digital thermometer into the black test tube. Wait for
+   the reading to stabilize (typically 10–30 s) and record the reaction time and the reaction
+   temperature.
+8. Using tweezers, remove the small centrifuge tube from the black test tube. After each experiment,
+   empty and wash both tubes and dry them with paper wipes.
+
+
+    Measured data and their evaluation
+P2.1 In the following table, record your experimental results for concentration set #1. To the
+     displayed temperature add the thermometer’s calibration constant. Look up the value of the
+     normalization coefficient nx→25 for each temperature in Table P2 and calculate the reaction
+     times normalized to 25 °C. In an unlikely case that your temperatures are not listed in Table
+     P2, get the value of nx→25 from the lab assistant.
+Note: Just as the tolerance for correct values in titration is ±0.1 cm3, the tolerance for correct values
+      of the normalized times in the concentration set #1 is ±2.3 s.
+            (Use as many replicates as you consider necessary, you do not need to fill in all the rows.
+            Points will be awarded for the accepted value only.)
+
+                                               Displayed        Corrected         Reaction time
+                          Reaction time
+                                              temperature      temperature      normalized to 25 °C
+               Repli-          [s]
+                                                  [°C]            [°C]
+                cate         1 decimal                                                   [s]
+                                               1 decimal         1 decimal
+                               place                                             3 significant figures
+                                                 place             place
+
+                 1             57.1               27.5               27.4                68.3
+
+                 2             56.0               27.7               27.6                68.0
+  Conc.
+  set #1         3             55.7               27.8               27.7                68.2
+
+                           Accepted value of the normalized reaction time
+                                                                                         68.2
+                                                  for concentration set #1
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                         17

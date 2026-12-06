@@ -1,0 +1,53 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 8. Fuel cells
+8.1   First, find the driving force, i.e., the Gibbs energy of the reaction H2 + ½ O2 → H2O
+      under standard conditions (298 K and 1 bar). Then, convert it to the EMF (voltage).
+      The standard reaction enthalpy and entropy are
+      Δ𝑟 𝐻° = Δ𝑓 𝐻°(H2 O(l)) = −286 kJ mol−1
+                                         1                          205
+      Δ𝑟 𝑆° = 𝑆°(H2 O(l)) − (𝑆°(H2 (g)) + 𝑆°(O2 (g))) = 70 − (131 +     )=
+                                         2                           2
+                     = − 163.5 J K −1 mol−1
+      The standard change of Gibbs energy is
+      Δ𝑟 𝐺° = Δ𝑟 𝐻° − 𝑇Δ𝑟 𝑆° = −286 − 298 × (−163.5 × 10−3 ) = −237.3 kJ mol−1
+      The standard EMF is then
+               Δ𝑟 𝐺° −237.3 × 103
+      𝐸° = −        =             = 1.23 V
+               |𝑧|𝐹   2 × 96 485
+8.2   The solution is similar to the previous one with the difference of water state.
+      Δ𝑟 𝐻° = Δ𝑓 𝐻°(H2 O(g)) = −242 kJ mol−1
+                                         1                           205
+      Δ𝑟 𝑆° = 𝑆°(H2 O(g)) − (𝑆°(H2 (g)) + 𝑆°(O2 (g))) = 189 − (131 +     )=
+                                         2                            2
+                     = − 44.5 J K −1 mol−1
+      The standard change of Gibbs energy is
+      Δ𝑟 𝐺° = Δ𝑟 𝐻° − 𝑇Δ𝑟 𝑆° = −242 − 298 × (−44.5 × 10−3 ) = −228.7 kJ mol−1
+      The standard EMF is then
+               Δ𝑟 𝐺° −228.7 × 103
+      𝐸° = −        =             = 1.19 V
+               |𝑧|𝐹   2 × 96 485
+8.3   The ideal thermodynamic efficiency is:
+             Δ𝑟 𝐺° Δ𝑟 𝐻° − 𝑇Δ𝑟 𝑆°       Δ𝑟 𝑆°
+      𝜂𝑡 =         =              =1−𝑇×
+             Δ𝑟 𝐻°     Δ𝑟 𝐻°            Δ𝑟 𝐻°
+      For both cells and for various temperatures, we get:
+                                        −163.5
+      𝜂𝑡 (H2 O(l), 298 K) = 1 − 298 × (           ) = 0.830
+                                       −286 × 103
+                                        −163.5
+      𝜂𝑡 (H2 O(l), 373 K) = 1 − 373 × (           ) = 0.787
+                                       −286 × 103
+                                         −44.5
+      𝜂𝑡 (H2 O(g), 298 K) = 1 − 298 × (           ) = 0.945
+                                       −242 × 103
+                                         −44.5
+      𝜂𝑡 (H2 O(g), 373 K) = 1 − 373 × (           ) = 0.931
+                                       −242 × 103
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu            16

@@ -1,0 +1,45 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+             Accepted
+                                  V7 = –                              V8 = 17.00 cm3
+             volumes
+   Indicate with a  the identified component in sample A
+       HCl                          CH3COOH                          (R(OH)x(COOH)y)
+   Indicate with a  the identified component in sample B
+       HCl                           CH3COOH                          (R(OH)x(COOH)y) 
+
+
+P3.5    - Strong hydrochloric acid will give the same result in all the procedures.
+        - Weak acids react slowly in Procedure a, the equivalence point is not indicated properly.
+        - In Procedure b, hydroxy derivative acts as a strong acid and the equivalence point can
+          be indicated as for the strong acid in Procedure a.
+P3.6                              I2 + 2 S2O32− → 2 I− + S4O62−
+                                  IO3− + 5 I− + 6 H+ → 3 I2 + 3 H2O
+P3.7    Calculation in Procedure a (for a strong acid)
+        n(S2O32−) / n(I2) = 2/1
+        n(I2) = (1/2) × n(S2O32−) = (1/2) × c(S2O32−) × V(S2O32−)
+        n(H+) / n(I2) = 6/3 = 2
+        n(H+) = 2 × n(I2) = 2 × (1/2) × n(S2O32−) = n(S2O32−) = c(S2O32−) × V(S2O32−)
+        c(HCl) = c(S2O32−) × V(S2O32−) / V(HCl)
+        c(HCl) = c(S2O32−) × V3 / V11
+        Justification: A strong acid can be determined using the simplest procedure (although all
+        three procedures are possible) – direct titration and minimized number of added
+        compounds minimize the possible error sources.
+P3.8    Calculation in the case of Procedure b (shown for citric acid H3A)
+        n(S2O32−) / n(I2) = 2/1
+        n(I2) = 1/2 × n(S2O32−) = 1/2 × c(S2O32−) × V(S2O32−)
+        n(H+) / n(I2) = 6/3 = 2
+        n(H+) = 2 × n(I2) = 2 × 1/2 × n(S2O32−) = n(S2O32−) = c(S2O32−) × V(S2O32−)
+        n(H+) / n(H3A) = 3/1
+        n(H3A) = 1/3 n(H+)
+        c(H3A) = 1/3 × c(S2O32−) × V(S2O32−) / V(H3A)
+        c(H3A) = 1/3 × c(S2O32−) × V6 / V12
+        Justification: The addition of Ca2+ increases the strength of hydroxy acid species. The
+        direct titration then works well.
+P3.9    As there is excess of thiosulfate in Procedure c, the equilibrium of the reaction
+        iodate/iodide is shifted to the reaction products due to the consumption of iodine by the
+        reaction with thiosulfate present in the mixture.
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                        www.50icho.eu     7

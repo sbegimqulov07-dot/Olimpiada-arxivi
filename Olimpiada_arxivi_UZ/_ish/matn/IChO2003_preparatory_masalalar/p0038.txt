@@ -1,0 +1,62 @@
+   dissolved ions. The large amount of heat required for solvation will necessitate some
+   freezing of water.
+   A Hess cycle of 3 steps will be considered.
+   A. mixing at 0 °C with ΔH1 > 0
+   B. lowering of the temperature of the mixture to its final temperature with ΔH2 < 0
+   C. freezing of some water ms with ΔH3 < 0
+                                                      n
+   The final temperature is given by θ 2 = −K f 2            where Kf is the cryoscopy
+                                                    m − ms
+   constant, 2 is the number of particles per formula weight for NH4NO3, n the number
+                                 80 g
+   of moles of NH4NO3 n =                 = 1 mol , m = 1000 g.
+                              80 g mol −1
+   ΔH1 = Δhs n = -25.69 kJ mol-1 x 1 mol = -25.69 kJ
+              m
+    ∆H 2 = c P θ 2 where cP is the molar heat capacity of water and M its molecular
+              M
+   mass (18 g mol-1).
+                 m
+    ∆H 3 = − ∆h f s where Δhf is the molar enthalpy of fusion.
+                  M
+   ΔH1 + ΔH2 + ΔH3 = ΔHtotal = 0 because no heat is allowed to be exchanged between
+   the system and its surroundings.
+   Substituting for θ2 and solving for ms yields the following expression
+                                          2
+         m ∆h s nM           m ∆h s nM         2nK f c P m
+     ms = +        ±         −             +
+         2 ∆h f 2             2 ∆h f 2            ∆h f
+   We discount the solution derived from the + sign as unphysical (ms > m) and arrive at
+   the result ms = 28.52 g ice.
+   Hence θ2 = -3.83 °C.
+   If we made the simplification that we expect ms << m, then θ2 is immediately
+   calculated as –3.72 °C, which yields a value for ms = 29.9g. If this result is used to
+   improve the θ2 value using the exact expression, we get θ2 = -3.83 °C. Then, ms can
+   be further improved to 28.5 g.
+   The process is spontaneous, irreversible, one where separation of components is
+   possible, adiabatic, isobaric, isenthalpic, nearly isoenergetic.
+   The equation ΔG = ΔH - T ΔS can be used here because T varies less than 2%. ΔG <
+   0 because the process is spontaneous and ΔH = 0, hence ΔS > 0. This is also to be
+   expected from stability criteria under the constraint ΔH = 0.
+   Problem 7: Carbon dioxide
+   A rather accurate phase diagram for CO2 is shown here using data from Landolt-
+                                                           Börnstein New Series
+                                                 (Pc,Tc)   IV/20B, p. 22 which
+     6000
+Pressure (kPa)
+
+
+
+
+                                                           has been based on
+                          solid            liquid          Dykyi, J. Repas, M.:
+     4000                                                  Saturated        Vapor
+                                 (P3,T3)                   Pressure of Organic
+     2000                                                  Compounds, Bratislava,
+                                                 gas       Czech.:       Slovakian
+         0                                                 Academy    of  Science,
+                                                           1979.
+                 100       150     200       250             300
+                             Temperature (K)
+
+                                              44

@@ -1,0 +1,48 @@
+Country:                                        Language:
+
+Gold is too noble to react with nitric acid.     However, gold does react with aqua regia because the
+                    −
+complex ion AuCl4 forms.         Consider the following half-reactions:
+
+
+                        Au3+(aq) + 3 e−             Au(s)                  Eο = +1.50 V
+                   AuCl4−(aq) + 3 e−                Au(s) + 4 Cl−(aq)      Eο = +1.00 V
+
+An electrochemical cell can be formed from these two redox couples.
+
+                                                           −
+4A-5   Calculate the formation constant for AuCl4 at 25°C:
+                             −       3+    −
+                K = [AuCl4 ] / [Au ] [Cl ]4
+
+
+
+4A-6   The function of HCl is to provide Cl¯.             What is the purpose of the Cl¯ for the above
+       reaction.        Select your answer from the following choices.
+           (a) Cl¯ is an oxidizing agent
+           (b) Cl¯ is a reducing agent
+           (c) Cl¯ is a complexing agent
+           (d) Cl¯ is a catalyst
+
+
+
+B
+Gold Nanoparticles
+The synthesis and characterization of gold nanoparticles is currently an active research area.     The
+Brust-Schiffrin method for the synthesis of gold nanoparticle (AuNP) allows the facile preparation of
+thermally stable and air-stable AuNPs of reduced polydispersity with a controlled size distribution
+ranging in diameter between 1.5 and 5.2 nm.           The preparative procedure is briefly described as
+follows.   An aqueous solution of HAuCl4 is mixed with a toluene solution of tetra-n-octylammonium
+bromide.     The solution is mixed with dodecanethiol and is treated with an excess of NaBH4.
+Formation of the AuNPs is evidenced by the immediate, pronounced darkening of the toluene phase.
+After ca. 24 h, the toluene solvent is removed with a rotary evaporator and the resulting solid washed
+on a frit with ethanol and hexane to remove excess thiol.        These AuNPs can be repeatedly isolated
+and re-dissolved in common organic solvents without irreversible aggregation or decomposition.
+
+
+4B-1   Is the methodology for this fabrication referred to a top-down or a bottom-up
+       approach?         Select your answer from the following choices.
+       (a) top-down approach, which entails reducing the size of the smallest structures to
+            the nanoscale
+       (b) bottom-up approach, which involves manipulating individual atoms and molecules
+                                                     15

@@ -1,0 +1,55 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+
+Problem 26: Glycolysis
+Glucose is used as an energy source for short-term activity in most organisms. Glucose is
+metabolized into pyruvic acid via a series of reactions catalyzed by various enzymes.
+                                          OH
+
+                                HO                           O
+                                          O             2
+                                                                 COOH
+                                HO             OH
+                                      OH                 pyruvic acid
+                                glucose
+
+The first half of the metabolic pathway proceeds as follows. The first step is the
+phosphorylation of α-glucose to form α-glucose-6-phosphate (1). Next, 1 is transformed
+into open-form glucose-6-phosphate (2), which isomerizes to open-form
+fructose-6-phosphate (4). This isomerization reaction occurs through the tautomer A of 2
+and 4. Phosphorylation of 4 affords fructose-1,6-diphosphate (5), which cleaves into
+carbonyl compounds B and C by retro-aldol reaction. Compounds B and C are able to
+interconvert via the common tautomer as similar to 2 and 4, and both produce pyruvic acid.
+
+               OPO32-                         OPO32-
+
+     HO                         HO
+               O
+                                              O
+     HO             OH          HO                  3
+        1     OH                      OH OH
+
+
+
+
+                   OPO32-                     OPO32-                 OPO32-
+
+      HO                         HO                     HO
+                   OH                         OH                     OH
+                                                                                B+C
+                   CHO
+      HO                         HO               OH    HO             OPO32-
+              OH                          O                      O
+          2                                   4
+                                                                 5
+                            A
+
+a)   A solution of glucose was treated with an equal amount of phenylhydrazine in acetic
+     acid. Draw the structure of the major product.
+b)   Draw Fischer projections of glucose-6-phosphate (2) and fructose-6-phosphate (4),
+     respectively.
+c)   Draw the structure of tautomer A.
+d)   Draw the structures of carbonyl compounds B and C.
+
+Preparatory Problems                                                                   39

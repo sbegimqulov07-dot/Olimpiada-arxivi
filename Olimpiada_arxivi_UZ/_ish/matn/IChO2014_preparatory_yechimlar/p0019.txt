@@ -1,0 +1,41 @@
+        46th International Chemistry Olympiad                   Preparatory Problem
+             Hanoi, Vietnam – 2014                              Solutions
+       n=                        1           2      3           4      5     6
+                 n
+        2n 
+                100% =        16.67       8.16   5.27         3.9   3.1   2.63
+        D + 2n 
+                                        n
+
+       n = 5 → n 100% = 
+               x            2n 
+                                   < 4%
+               C0         D + 2n 
+
+Thus, the optimal approach is to divide 500 mL of solvent into 5 portions and
+extract 5 times.
+Other schemes are acceptable, if all calculations and justifications are reasonable.
+
+
+
+
+Problem 7. Applied thermodynamics
+1.
+1.1 Based on the above data:
+                      ∆GoT = ∆HoT - T∆SoT
+Reaction (1):         ∆GoT (1) = (- 112298.8 + 5.94T) – T(54.0 + 6.21lnT)
+                      ∆GoT (1) = - 112298.8 – 48.06T – 6.21TlnT
+∆GoT (1) decreases with an increase in temperature.
+Reaction (2):         ∆GoT (2) = (- 393740.1 + 0.77T) – T(1.54 - 0.77lnT)
+                      ∆GoT (2) = - 393740.1 – 0.77T + 0.77TlnT
+1.2 ∆GoT (2) increases with an increase in temperature.
+
+2.
+2.1            C(graphite) + ½ O2(g) → CO(g)              (1)
+               C(graphite) + O2(g) → CO2(g)               (2)
+(2) – (1) → CO(g) + ½ O2 → CO2(g)                         (3)
+We have,       ∆GoT (3) = ∆GoT (2) - ∆GoT (1)
+
+
+
+Chemistry: The flavor of life                                                      110

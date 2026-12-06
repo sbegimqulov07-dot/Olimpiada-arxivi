@@ -1,0 +1,48 @@
+  Worked Solutions to the Problems
+
+Solution problem 1: Combustion Energy
+
+1.1   1 C3H8(g) + 5 O2(g)        →          3 CO2(g) + 4 H2O(l)
+      2 C4H10(g) + 13 O2(g) →               8 CO2(g) + 10 H2O(l)
+
+1.2   Combustion energy (reaction enthalpy): ∆cH0 = Σp∆fH0 (p) - Σr∆fH0 (r)
+      ∆cH0(propane) = 3·(-393.5 kJ mol-1) + 4·(-285.8 kJ mol-1) - (-103.8 kJ mol-1)
+      ∆cH0(propane) = -2220 kJ mol-1
+
+      ∆cH0(butane)       = 4·(-393.5 kJ mol-1) + 5·(-285.8 kJ mol-1) - (-125.7 kJ mol-1)
+      ∆cH0(butane)       = -2877 kJ mol-1
+
+1.3   On the assumption that oxygen and nitrogen behave like ideal gases, the volume is
+      proportional to the molar amount:
+                  VN2
+      nN2 = nO2         = nO2 ⋅ 3.76 .
+                  VO2
+      5 mol of O2 and 18.8 mol of N2 are needed for the burning of 1 mol of propane.
+      6.5 mol of O2 and 24.4 mol of N2 are needed for the burning of 1 mol of butane.
+      When         V     = n·R·T·p-1, the volumes of air are:
+      propane:     Vair = (5 + 18.8) mol · 8.314 J (K mol)-1 · 298.15 K · (1.013·105 Pa)-1
+                   Vair = 0.582 m3
+      butane:      Vair = (6.5 + 24.4) mol · 8.314 J (K mol)-1 · 298.15 K · (1.013·105 Pa)-1
+                   Vair = 0.756 m3
+
+1.4   Under these circumstances, water is no longer liquid but gaseous. The combustion
+      energies change due to the enthalpy of vaporization of water and higher temperature of
+      the products.
+      Energy of vaporization of water at 250C:
+      ∆vH0(H2O) = ∆fH0(H2O(l)) - ∆fH0(H2O(g)) = -285.8 kJ mol-1 - (-241.8 kJ mol-1)
+      ∆vH0(H2O) = 44 kJ mol-1
+      The energy needed to increase the temperature of the products up to 1000C is:
+                        ∑
+      ∆H(T) = (T-T0) i ni Cp (i )
+      The energy E released by burning of 1 mol of gas is:
+      E(propane, T) = (-2220 + 4·44) kJ + (T-T0) (3 ·37.1 + 4 ·33.6 + 18.8 mol·29.1) JK-1
+      E(propane, T) = -2044 kJ + (T-T0) · 792.8 JK-1                                   (1)
+                                            -1
+      E(propane, 373.15 K) = -1984.5 kJ mol .
+      E(butane, T)   = (-2877 + 5·44) kJ + (T-T0) (4 ·37.1 + 5 ·33.6 + 24.4 mol·29.1) JK-1
+      E(butane, T)   = -2657 kJ + (T-T0) · 1026.4 JK-1                                  (2)
+                                            -1
+      E(butane, 373.15 K) = -2580.0 kJ mol .
+
+
+                                                                                               61

@@ -1,0 +1,54 @@
+                                  ND
+                        THE 22         INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+      It is assumed that at the active site, the enzymatic dehydrogenation occurs on the
+succinate, in the most stable conformation as proposed in 6.1. The dehydrogenation
+stereochemistry can be syn or anti.
+6.2 On the basis of the Newman projections of the most stable conformations of each
+      isomer and the above facts, determine the percentage of dideuterated fumarate
+      formed by syn and anti dehydrogenation.
+      (Assume that the percentages of dideuterated fumarate are 0 or 50 %, respectively.)
+6.3 Show the stereochemistry of the enzymatic dehydrogenation.
+
+
+      In the following step of the Krebs cycle and in the presence of fumarase enzyme,
+fumarate adds on a water molecule to yield (S)-malate (also called as L-malate).
+Fischer projection of (S)-malate:
+                                                        COO-
+
+                                               HO              H
+
+                                                   H           H
+
+
+                                                        COO-
+
+
+6.4 The 2,3-dideuterofumarate reacts with fumarase to (2S,3S)-2,3-dideuteromalate
+      (through addition of water). Show the stereochemical pathway of the reaction. Use
+      the schematic drawing below to answer this question.
+                                                                                         (1)
+                                                        COO-                             C
+                            D
+
+                                   C         C                                  C     C (2)
+                                       (3)   (2)                                (3)
+                                                    D
+                     -OOC                                                 C
+                            (4)
+                                                                         (4)
+
+
+                       2,3-dideuteriofumarate                        (2S,3S)-2,3-dideuteriomalate
+
+
+      The acetylcoenzyme A, CH3COSCoA reacts with glyoxylate, OHC-CO2-, in the
+presence of malate synthetase enzyme to (S)-malate.
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                  449
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

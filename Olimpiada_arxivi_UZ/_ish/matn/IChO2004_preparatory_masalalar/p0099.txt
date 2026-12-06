@@ -1,0 +1,53 @@
+31.3
+
+
+
+
+31.4
+                 c (B)
+       a) K =             and     c(A) + N·c(B) = c0
+                c( A) N
+                           c 0 − c( A)
+       relationship: K =
+                            Nc ( A)N
+                                                              1
+
+                                                   1 − f  N −1
+       b) When c(A) = f · c0,              c(A) =        
+                                                   fNK 
+
+
+       f                     0.9999            0.5                  0.01   1·10-3     10-4
+       c(A) ·mol-1L           0.011           0.013                0.015    0.015    0.016
+       c0     ·mol-1L         0.011           0.027                1.477   15.481   162.265
+       N c(B) ·mol-1L       1.11·10-6         0.013                1.462   15.466   162.249
+       c(B)    ·mol-1L      2.23·10-8       2.69·10-4              0.029    0.309    3.245
+
+
+31.5 a) For spherical aggregates with radius l and aggregation number N, micelle volume V
+        and micelle surface A are:
+                               4 πl 3
+           (I)        V = Nv =             (v = volume of surfactant molecule)
+                                 3
+           (II)       A = Na = 4πl2        (a = head group area of surfactant molecule)
+                                           v   l                            v   1
+             division of (I) by (II):        =                or              =
+                                           a 3                              al 3
+
+       b) For cylindrical aggregates with radius l we consider a part of the cylinder with length
+          b and the aggregation number N. Micelle volume V and micelle surface A are:
+              (I)         V = Nv = πl2b
+             (II)         A = Na = 2πlb
+                                         v   l                              v   1
+             division of (I) by (II):      =                  or              =
+                                         a 2                                al 2
+
+       c) For a flat bilayer with the thickness 2l we consider a part of the size (area) x and
+          aggregation number N. Micelle volume V and micelle surface A are:
+              (I)         V = Nv = x·2l
+             (II)         A = Na = 2x
+                                         v                                  v
+             division of (I) by (II):      =l                 or               =1
+                                         a                                  al
+
+96

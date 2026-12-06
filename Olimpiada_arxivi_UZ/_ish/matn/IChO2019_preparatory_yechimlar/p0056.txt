@@ -1,0 +1,65 @@
+Problem P4: Illuminated Europe
+2. The reaction is performed with stoichiometric amounts of reactants.
+                                                     𝑚   0.70 𝑔
+                    𝑛2,6−pyridinedicarboxylic acid = =          = 4.2 mmol
+                                                     𝑀 167.1 g
+   Given that 3 equivalents of 2,6-pyridinedicarboxylic acid react with 1 equivalent of
+   lanthanide salt:
+                                                4.2 mmol
+                             𝑛𝑚𝑎𝑥,complex =              = 1.4 mmol
+                                                    3
+   Required mass for the different lanthanide salts:
+   - EuCl3,6H2O: 𝑚 = 1.4 mmol × 366.4 g mol−1 = 0.51 g
+   - LuCl3,6H2O: 𝑚 = 1.4 mmol × 389.4 g mol−1 = 0.55 g
+   - TbCl3,6H2O: 𝑚 = 1.4 mmol × 373.4 g mol−1 = 0.52 g
+
+
+5. Expected mass (if 100% yield):
+    𝑚𝑚𝑎𝑥,Eu complex = 𝑀Eu complex × 𝑛𝑚𝑎𝑥,complex = 827.5 g mol−1 × 1.4 mmol = 1.16 g
+    𝑚𝑚𝑎𝑥,Lu complex = 𝑀Lu complex × 𝑛𝑚𝑎𝑥,complex = 850.5 g mol−1 × 1.4 mmol = 1.19 g
+    𝑚𝑚𝑎𝑥,Tb complex = 𝑀Tb complex × 𝑛𝑚𝑎𝑥,complex = 834.5 g mol−1 × 1.4 mmol = 1.17 g
+
+   The yield is:
+                                                                                                        𝑚
+                                                          𝑦(%) = 100 ×
+                                                                                  𝑚𝑚𝑎𝑥,complex
+
+6. Europium complex: red fluorescence (see the fluorescence spectrum below)
+   Lutetium complex: no fluorescence
+   Terbium complex: green fluorescence (see the fluorescence spectrum below)
+   Mixture of europium and terbium complex: yellow fluorescence
+                                              Europium                                                                  Terbium
+                          1.0                                                                     1.0
+
+
+                          0.8                                                                     0.8
+                                                                            Fluorescence (a.u.)
+    Fluorescence (a.u.)
+
+
+
+
+                          0.6                                                                     0.6
+
+
+                          0.4                                                                     0.4
+
+
+                          0.2                                                                     0.2
+
+
+                          0.0                                                                     0.0
+
+                            400   450   500   550   600   650   700   750                           400     450   500   550   600   650   700   750
+
+                                                (nm)                                                                      (nm)
+
+
+7. Red dots, red stars and red door: Europium complex
+   Green stars, green background and green flag: Terbium complex
+   Yellow stars on the little flag: mixture of Europium and Terbium complexes
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                                                                                    56

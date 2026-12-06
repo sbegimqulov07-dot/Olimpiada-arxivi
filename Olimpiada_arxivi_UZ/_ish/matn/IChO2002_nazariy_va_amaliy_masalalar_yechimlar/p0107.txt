@@ -1,0 +1,62 @@
+Name:                                                             Student Code:
+
+Determination of Iron in Iron Pills
+Introduction
+Iron is an essential component of hemoglobin, transporting oxygen in the blood to all parts of the
+body. It also plays a vital role in many metabolic reactions. Iron deficiency can cause anaemia
+resulting from low levels of hemoglobin in the blood. Iron deficiency is the most widespread mineral
+nutritional deficiency worldwide. One way to reduce iron shortage is by treatment with iron pills.
+The active ingredient in the iron pill to be examined, is iron(II) present as iron(II) fumarate. Besides
+this organic iron(II) compound the pill contains other compounds such as binding agents. The
+structure of fumaric acid is:
+
+                                               OH
+                                                             O
+                                           O
+                                                         OH
+                                               Fumaric acid
+
+Iron(II) and 1,10-phenanthroline form an orange/red coloured complex [(C12H8N2)3Fe]2+. The
+absorbance of this complex, determined at 510 nm in a buffer solution (pH=8) is a measure for the
+iron content of the iron pill. Since 1,10-phenanthroline only binds to iron(II) and iron(II) is readily
+oxidized to iron(III), hydroxylammonium chloride is added to reduce all iron(III) to iron(II). A
+simplified reaction scheme is:
+                                          3+               +                2+
+                        2 NH2OH + 4 Fe → N2O + 4 H + H2O + 4 Fe
+
+
+                                                       N
+                                                N
+
+          1,10-Phenanthroline
+Procedure
+The weight of the iron pill is determined                      with an accuracy of 1 mg using a
+balance. The pill is carefully pulverized 1,10
+                                          in aphenantroline
+                                                 mortar and transferred quantitatively into a 100 mL
+beaker with the aid of a small amount of distilled water. Hydrochloric acid (5 mL, 4 M) is added. The
+                                                          o
+content of the beaker is heated up to approximately 60 C on a hotplate. The solution turns a yellow
+colour.
+
+The beaker is then placed in an ultrasonic bath for at least 5 minutes. The beaker is kept in place by
+styrofoam. The suspension is filtered by suction using a Hirsch funnel containing a small layer of
+moistened hi-flow filter aid pressed onto the filter. The hi-flow filter aid is washed with ample distilled
+water. The filtrate is carefully transferred into a volumetric flask (250 mL) and the final volume
+adjusted by adding distilled water and with regular mixing. An amount of 10 mL is pipetted from this
+solution and transferred into a volumetric flask of 100 mL. Again the volume is adjusted with distilled
+water while mixing the content of the flask.
+From this solution, 10 mL is pipetted and transferred into a volumetric flask of 100 mL. Subsequently,
+1,10-phenanthroline solution (10 mL) and hydroxylammonium chloride solution (1 mL) are added.
+Then the volume is adjusted with buffer solution (pH 8).
+
+The absorbance of this solution is measured with a spectrophotometer at 510 nm against water as a
+blank in a 1.000 cm cuvet.
+Calculate the amount of iron in the iron pill on basis of the known molar absorptivity (extinction
+coefficient, ) of the iron(II)phenanthroline complex at 510 nm. The molar absorptivity of the
+iron(II)phenanthroline complex at 510 nm is 11100 M-1cm-1.
+
+
+
+
+Official Version                                                                                     8

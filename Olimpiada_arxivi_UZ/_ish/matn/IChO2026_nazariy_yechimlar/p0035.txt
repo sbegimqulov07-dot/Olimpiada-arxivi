@@ -1,0 +1,36 @@
+                                                                             Q5-3
+Theory
+
+
+
+                                                                                        English (Official)
+
+
+   5.2      Draw the structure of one enantiomer of PL1. Draw the structure of Y in a way       6.0 pt
+            that shows the stabilisation that explains the difference between 𝑝𝐾𝑎1 and
+            𝑝𝐾𝑎2 . Use the abbreviation R for the fatty acid residues.
+            SOLUTION:
+            To obtain the diastereomer of PL1 with a plane of symmetry, we must construct
+            a symmetric structure from the given fragments. Glycerol backbones can only
+            be linked through phosphate groups since there is no peroxide bond present.
+            The number of glycerol moieties suggests that one glycerol occupies the central
+            position with the remaining fragments arranged around it to achieve an overall
+            plane of symmetry. The number of a fragments in PL1 is n = 3·3 – 2·2 – 4 = 1.
+            So, PL1 has 𝑑2 𝑐 − 𝑏 − 𝑐(𝑎) − 𝑏 − 𝑐𝑑2 skeleton. Two options, presented below, can
+            have a plane of symmetry:
+
+
+
+
+            The PL0 structure is achiral, so it cannot be PL1. All possible stereoisomers of
+            PL1 are as follows:
+            SOLUTION:
+
+
+
+
+            Enantiomer 2 is found in prokaryotes and eukaryotes. These organisms use
+            glycerol 3-phosphate for cardiolipin synthesis, while archaea use glycerol 1-
+            phosphate for this purposes and synthesise enantiomer 1:
+
+SOLUTION:

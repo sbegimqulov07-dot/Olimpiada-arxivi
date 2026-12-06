@@ -1,0 +1,50 @@
+2.   Compound 2 is transformed into Taiwaniaquinol (3) using a Nazarov cyclization as a key step.
+     Draw the structures of B, C, D, E.
+
+                           Br
+                       O   N      O                                                      O
+             OMe
+                                                                          n-BuLi
+                                                     B
+     MeO                                                                  –BuBr
+             2
+
+
+                                  AcO OAc
+                                      I OAc                                            O O
+                                       O                                                S
+                                                                                   Si O   CF3
+                                                                                    (1.1 equiv)   hydrolysis
+              C                            O                  D
+           C21H32O3             Dess-Martin              C21H30O3
+                                oxidation
+
+
+
+
+                                                         OH       O
+                                2 steps                               H
+                 E
+                                               MeO
+            C21H30O3
+                                                      OH
+                                                 Taiwaniaquinol B (3)
+
+
+Optional problem:
+The frontier molecular orbitals of the allyl cation, which consist of three carbon atoms and one π orbital
+shown below. The lowest unoccupied molecular orbital (LUMO) and the highest occupied molecular
+orbital (HOMO) are labeled in this figure. Draw the molecular orbitals of the pentadienyl cation using
+the same style as given in the example and label the LUMO and HOMO orbitals.
+
+                                                  φ3
+
+                                                  φ2                              LUMO
+
+                            allyl cation
+                                                  φ1                              HOMO
+
+
+
+
+                                                   76

@@ -1,0 +1,33 @@
+                       THE EIGHTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                    Leiden 1986, Netherlands
+
+
+
+
+PROBLEM 6
+     In recombinant DNA technology specific endonucleases can recognize and hydrolyse
+the phosphoric ester bound in each of both strands. Cla I for example hydrolyses the bond
+between two nucleotides in the sequence:
+                                       5'-pApT│ pCpGpApT- 3'
+a) Give the base sequence of the complementary strand in the 5' - 3' direction and
+    indicate with arrows the location where the hydrolysis by Cla I would occur.
+                                                                                        5
+b) How often on average will this sequence occur in one strand of DNA molecule of 10
+    base pairs? You can assume that the four bases occur equally often and that they
+    randomly distribute in the two chains.
+
+
+
+
+Taq I hydrolyses a long double strand DNA molecule into fragments which are on average
+256 base pairs long. The 3' end of these fragments treated by cleavage turns out to be a
+thymine(T)- and the 5' end a cytosine(C) -end.
+c) How long is the sequence recognized by Taq I?
+d) Give the two possible base sequences (in the direction 5' - 3') which form the
+    recognition pattern for Taq I (must obviously have some symmetry).
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIAD Part I,           353
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

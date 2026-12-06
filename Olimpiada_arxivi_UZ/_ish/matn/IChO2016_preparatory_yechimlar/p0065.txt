@@ -1,0 +1,49 @@
+40th International Chemistry Olympiad                               Preparatory Problems
+
+     Therefore:
+     β2 = [Cu(CN)2–]eq/([Cu+]eq[CN–]eq2) = 5.3·1021
+     β3 = [Cu(CN)32–]eq/([Cu+]eq[CN–]eq3) = 4.1·1026
+
+h)   From the electrode reading and the pH:
+     [CN–]eq = 5.04·10–7 mol/dm3           ⇒ [HCN]eq = 2.59·10–5 mol/dm3
+     [CN–]compl = [CN–]total – [CN–]eq – [HCN]eq = 9.74·10–4 mol/dm3
+     The total amount of iron(II) added is 1.44·10–4 mol, of this 1.00·10–4 mol reacts with
+     O2. The total iron(II) concentration remaining in the solution is therefore
+     4.4·10–4 mol/dm3.
+     From the definition of β6 and conservation of mass:
+     β6[CN–]eq6 = [Fe(CN)64–]eq/([Fe2+]tot – [Fe(CN)64–]eq)
+     Solving this equation gives
+     [Fe(CN)64–]eq = 5.04·10–5 mol/dm3 and [Fe2+]eq = [Fe2+]tot – [Fe(CN)64–]eq =
+     3.9·10–4 mol/dm3
+     Combining the two complex formation reactions gives the following:
+     3 [Cu(CN)2]– + Fe2+ = 3 Cu+ + [Fe(CN)6]4–
+     KR1 = β6/β23 = 5.34·10–29
+     From this process the following ratio can be calculated:
+
+        [Cu + ] eq                 [Fe 2 + ] eq
+                 −
+                      = 3 K R1              4−
+                                                  = 7.43 ⋅ 10 −10
+     [Cu(CN) 2 ] eq              [Fe(CN) 6 ] eq
+
+     This means that practically all the copper is complexed in the solution.
+     The concentration of cyanide complexed in copper complexes:
+     [CN–]Cu,compl = [CN–]compl – 6·[Fe(CN)64–]eq = 6.73·10–4 mol/dm3
+     Therefore the concentrations of cyanocopper complexes are:
+     [Cu(CN)32–]eq = [CN–]Cu,compl – 2·[Cu+]tot = 1·10–5 mol/dm3
+     [Cu(CN)2–]eq = ([CN–]Cu,compl – 3·[Cu(CN)32–]eq)/2 = 3.2·10–4 mol/dm3
+     Precipitation of CuCN is possible, and this should be checked for:
+     [Cu+]eq = 7.45·10–10· [Cu(CN)2–]eq = 2.4·10–13 mol/dm3
+     [Cu+] eq[CN–]eq = 1.2·10–19 < LCuCN
+     This solution contains toxic [Cu(CN)2]– in high concentration relative to the lethal
+     concentration (37 mg/dm3 > LC50), so it is toxic in agreement with the experiment not
+     shown on TV.
+
+
+Problem 12
+a)   Eº3 = (3 Eº2 – 2 Eº1) = 0.772 V
+
+b)   E3 = Eº3 + 0.059 lg([Fe3+]/[Fe2+]) = 0.710 V
+     ([Fe3+]/[Fe2+]) = 0.0890
+
+Budapest, Hungary, 12-21 July 2008                                                   65

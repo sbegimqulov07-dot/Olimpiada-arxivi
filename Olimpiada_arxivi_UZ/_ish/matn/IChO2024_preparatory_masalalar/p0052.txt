@@ -1,0 +1,38 @@
+21. NMR puzzle
+One day Dr. Preping found a sealed container in his lab, filled with a white powder. The
+label only said has disappeared. He did not want to dispose of it, so he tried to figure out
+what it was. Upon dissolving the powder in water, he experienced intensive bubbling and
+the solution turned slightly basic afterwards. When he dissolved the powder in alcohol,
+he experienced gas evolution again, but less intensive than before. He could not observe
+melting in the range of his apparatus (up to 300 °C). The compound could not be dissolved
+in ether and was only slightly soluble in THF. He asked for the help of Prof. Speclock, who
+examined the filtrate of the THF suspension, and found an interesting group of signals in
+the 1H NMR spectrum. See the figure. (The numbers at the bottom are integrals of the
+respective signals.)
+
+
+
+
+She immediately knew what the unknown compound could be. She showed Dr. Preping
+the following table.
+
+                     Spin       Natural                    Spin        Natural
+        Isotope      quantum    abundance     Isotope      quantum     abundance
+                     number     (%)                        number      (%)
+        1H           ½          99.99         29Si         −½          4.69
+        2H           1          0.0115        31P          ½           100
+        6Li          1          7.42          32S          0           99.24
+        7Li          3/2        92.58         33S          3/2         0.76
+        10B          3          19.9          35Cl         3/2         75.53
+        11B          3/2        80.1          37Cl         3/2         24.47
+        12C          0          98.93         47Ti         5/2         7.28
+        13C          ½          1.07          49Ti         7/2         5.51
+        14N          1          99.64         117Sn        ½           7.61
+        15N          −½         0.36          119Sn        ½           8.58
+        16O          0          99.96         121Sb        5/2         57.21
+        17O          −5/2       0.04          123Sb        7/2         42.79
+        19F          ½          100           203Tl        ½           29.5
+        27Al         5/2        100           205Tl        ½           70.5
+
+
+56th IChO Preparatory Problems                                                         101

@@ -1,0 +1,29 @@
+                                                                                   S1-1
+Theory - SOLUTIONS
+
+
+                                                                                           English (Official)
+
+Molecular Imaging - Solutions
+
+
+                                                  5% of total
+              Question      1.1   1.2   1.3   1.4    1.5   1.6   1.7   1.8   1.9   1.10 Total
+              Points        1     2     2     1      1     2     4     4     2     3    22
+              Score
+
+
+
+Molecular imaging is a powerful tool in medical diagnostics. The nuclear isomer 99m Tc (m = metastable)
+of the isotope 99g Tc (g = ground state) has excellent radiation properties (𝛾 − emitter, 𝑡1/2 = 6.015 h) for
+radioimaging. 99m Tc is obtained by 𝛽 − decay of a mother nuclide in a so-called technetium generator as
+99m
+    Tc-pertechnetate [99m TcO4 ]– .
+
+    1.1      Identify the mother nuclide (A) of 99m Tc and and the emitted particle (B).           1.0pt
+             A ⟶ 99m Tc + B
+
+             𝛽 - decay: [99 MoO4 ]2- ⟶ [99m TcO4 ]- + e- + v
+             so A = 99 Mo and B = e-
+             The students will not be penalized should the antineutrino not be mentioned.
+             1pt

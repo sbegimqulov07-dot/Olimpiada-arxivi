@@ -1,0 +1,41 @@
+Problem 17. Metal oxides
+
+1.   In the crystal structures of most metal oxides, the oxide ions (O2‒) form a close-packed structure,
+     wherein the metal ions occupy the voids created by O2‒. Figure 1(a) shows the cubic close-packed
+     structure created by O2‒. Note that the ionic radius of O2‒ is 0.140 nm. Answer the following
+     questions.
+
+
+                                  (a)
+
+
+
+
+                         (b)                                (c)
+
+
+
+
+                  Figure 1. (a) Cubic close-packed structure formed by O2‒ in metal
+                  oxides, (b) octahedral void, (c) tetrahedral void. ● O2‒ ions, ● voids.
+
+1-1. Considering O2‒ as solid spheres in contact with each other, calculate the percentage volume of
+     the voids in a cubic close-packed structure.
+
+1-2. With reference to Figure 1(b) and (c), calculate the maximum radii of the spheres that can be
+     placed in the octahedral and tetrahedral voids of a cubic close-packed structure composed of O2‒,
+     respectively.
+
+1-3. Write the chemical formula for a ternary metal oxide AxByOz wherein one metal ion (A) occupies
+     1/8 of the tetrahedral voids in a cubic close-packed structure composed of O2‒, and a second metal
+     ion (B) occupies 1/2 of the octahedral voids.
+
+1-4. Regular arrays of atoms, ions, or molecules in solids are represented by a repeating unit known as
+     the unit cell. In SrTiO3, which adopts a perovskite structure, the ionic radii of Sr2+ and O2‒ are
+     comparable, and a cubic close-packed structure is formed by Sr2+ and O2‒. The Ti4+ ions occupy
+     all octahedral voids formed by O2‒. Based on this information, draw the unit cell of SrTiO3 with
+     reference to Figure 2, assuming Ti4+ (●) is located at the center of the cube. Draw Sr2+ as ● and
+     O2‒ as ×.
+
+
+                                                   59

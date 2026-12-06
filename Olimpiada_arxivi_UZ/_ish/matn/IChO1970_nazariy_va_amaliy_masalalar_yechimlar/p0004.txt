@@ -1,0 +1,52 @@
+                              THE THIRD INTERNATIONAL CHEMISTRY OLYMPIAD
+                                          Budapest 1970, Hungary
+
+
+
+
+PROBLEM 2
+      A sample of crystalline soda (A) with a mass of 1.287 g was allowed to react with an
+                                               3
+excess of hydrochloric acid and 100.8 cm of a gas was liberated (measured at STP).
+      Another sample of different crystalline soda (B) with a mass of 0.715 g was
+                          3
+decomposed by 50 cm of 0.2 N sulphuric acid.
+      After total decomposition of soda, the excess of the sulphuric acid was neutralized
+                          3
+which required 50 cm of 0.1 N sodium hydroxide solution (by titration on methyl orange
+indicator).
+
+
+Problems:
+1. How many molecules of water in relation to one molecule of Na2CO3 are contained in
+    the first sample of soda?
+2. Have both samples of soda the same composition?
+
+
+Relative atomic masses:         Ar(Na) = 23;       Ar(H) = 1;   Ar(C) = 12;   Ar(O) = 16.
+
+
+
+
+SOLUTION
+
+Sample A:          Na2CO3 . x H2O
+      m(A) = 1.287 g
+                   pV
+      n(CO2 ) =       = 0.0045 mol = n(A)
+                   RT
+                    1.287 g
+      M(A) =                 = 286 g mol −1
+                  0.0045 mol
+      M(A) = M(Na2CO3) + x M(H2O)
+
+
+              M ( A ) − M (Na 2 CO 3 )   (286 − 106) g mol −1
+      x =                              =                      = 10
+                      M (H2 O)               18 g mol −1
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                 24
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

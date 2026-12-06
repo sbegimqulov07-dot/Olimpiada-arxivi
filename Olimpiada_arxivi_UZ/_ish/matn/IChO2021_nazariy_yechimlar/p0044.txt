@@ -1,0 +1,36 @@
+                                                                                Q6-3
+IChO
+
+
+
+                                                                                            English (Official)
+
+
+
+
+  The coordinates of Mn2+ and Cr2+ are (0, 0.095) and (0.42, 1.97), respectively. The linear regression
+  line calculated from these coordinates would be
+  y = 4.46x + 0.100
+  ΔCFSE of Co2+ is 0.27ΔO
+  Therefore, 𝐷 = exp(4.46 × 0.27 + 0.100) = 3.68 (= 3.7)
+
+  Whether the graph is drawn does not affect grading.
+  If the coordinates of Mn2+ and Cr2+ are correctly plotted and the 𝐷 is estimated with guide of the
+  graph, full mark is given.
+
+
+
+
+  3 points for the calculation of 𝐷.
+  Partial credit of 2 points if the ln𝐷 is correctly estimated from the linear regression line or the graph.
+  If the intercept of the linear regression line is assumed as zero (i.e., Mn2+ is at the origin of the
+  coordinate), full mark is given.
+  In order to avoid double punishment with A.1: If the answers of A.1 were wrong but the coordinates
+  of Mn2+ and Cr2+ are correctly plotted in the graph (or simultaneous equations are given) according
+  to the answers of A.1, and 𝐷 of Co2+ is correctly estimated from ln𝐷 assuming a linear relationship,
+  full mark is given.
+
+Metal oxides MO (M: Ca, Ti, V, Mn, or Co) crystallize in a rock-salt structure wherein the Mn+ adopts an 𝑂h
+geometry with a high-spin electron configuration. The lattice enthalpy of these oxides is mainly governed
+by the Coulomb interactions based on the radius and charge of the ions and some contributions from
+the CFSE of Mn+ in the 𝑂h field.

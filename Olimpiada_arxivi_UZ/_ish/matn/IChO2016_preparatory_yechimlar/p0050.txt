@@ -1,0 +1,48 @@
+Worked Solutions
+Problem 1
+     80.0 °F = 26.67 °C = 299.82 K
+     3.068 cubic feet = 3.068·(30.48)3 cm3 = 86.876 dm3
+            101325 Pa·0.086876 m3
+     n=                           = 3.531 mol
+                 R·299.82 K
+     This is the amount of the gas produced from 28.35 g of the unknown substance.
+     Thus, 1 mol of gas is produced when 8.028 g of the substance reacts with water.
+     Together with the flammability of the gas and the color of the flame, this leads us to
+     conclude that the substance is lithium hydride:
+     LiH + H2O = LiOH + H2
+     On subsequent neutralization with HF, one would expect the formation of 7 g + 19 g
+     = 26 g LiF from 8 g LiH, i.e. 3.25 times the original mass. But Holmes had only
+     observed a 3.125-fold mass increase, i.e. only 25 g LiF had formed from 1 mol of
+     LiH. This cannot be explained if all elements were present in their naturally occurring
+     isotopic composition. The mass of 1 mol of LiF is, however, 25 g if it contains the
+     pure stable isotope 6Li, which accounts for approximately 7 % of naturally occurring
+     lithium (19F is the only stable isotope of fluorine). Since the molar mass of the
+     substance is still 8 g/mol, it must be a compound of 6Li with deuterium. 6Li deuteride
+     used to be (and still probably is) the principal fusion fuel in thermonuclear weapons.
+     After the capture of neutrons produced by a fission chain reaction, the following
+     processes take place:
+     6
+     3   Li + 01n → 31H + 42 He
+     3
+     1   H + 21H → 42 He + 01n
+
+
+
+Problem 2
+a)   The composition of A:
+     n(N) : n (H) : n (O) = (11.97 / Ar(N)) : (3.45 / Ar(H)) : (41.03 / Ar(O)) = 1 : 4 : 3
+     From these molar ratios it is clear that A contains ammonium ions.
+     The amount of the metal H in 100 g A is 43.55 g. Supposing that one mol of A
+     contains one mol of both H and nitrogen, the molar mass of H is 43.55 g / 0.8550 mol
+     = 50.94 g/mol. That is vanadium. From here, the compounds (species) A-K are the
+     following:
+     A: NH4VO3                                            H: V
+     B: V2O5                                              I: VCl4
+     C: VO2+                                              J: VCl3
+             –
+     D: VO3                                               K:VCl2
+     E: V2+
+     F: VO2+
+     G: V3+
+
+50

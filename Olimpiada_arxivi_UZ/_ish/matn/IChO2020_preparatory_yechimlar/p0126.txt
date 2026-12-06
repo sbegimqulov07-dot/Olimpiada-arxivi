@@ -1,0 +1,48 @@
+52nd International Chemistry Olympiad, Istanbul, TURKEY       Preparatory problems: THEORETICAL
+
+
+
+
+ Problem 18. Particle in a Box Problem: Free Electron Model
+
+The particle in an one-dimensional box model is a crude approximation for conjugated
+molecules. In this model, π electrons are assumed to move freely over the carbon framework of
+conjugated bonds. Therefore, this model is also called the free electron model (FEM). The
+length of the box may be approximated via 𝐿 = 𝑛𝐶 × 1.40 Å, where L is the box length and 𝑛𝐶
+is the number of carbons. Furthermore, the Pauli principle is applied when electrons are filled
+to the energy levels. The energy of a particle in an one-dimensional box can be written as
+follows:
+
+                                                  𝑛2 ℎ2
+                                           𝐸𝑛 =
+                                                  8𝑚𝐿2
+
+where 𝑚 is the mass of the particle, ℎ is the Planck constant, and 𝑛 is a positive integer.
+
+For the 1,3,5,7-octatetraene molecule assuming FME:
+
+18.1. Draw an energy diagram, fill the electrons, and calculate orbital energies.
+
+18.2. Calculate the total π energy of the molecule.
+
+18.3. Determine the wave length of the light (in nm) that require to excite an electron from the
+highest occupied molecular orbital (HOMO) to the lowest unoccupied molecular orbital
+(LUMO).
+
+For two-dimensional conjugated systems, we may use the particle in a two-dimensional box
+model. In this case the total energy can be written as follows:
+
+                                              ℎ2 𝑛12 𝑛22
+                                    𝐸𝑛1 ,𝑛2 =    ( + 2)
+                                              8𝑚 𝐿21 𝐿2
+
+where 𝐿1 and 𝐿2 are the lengths and 𝑛1 and 𝑛2 are the quantum numbers of the first and second
+dimensions, respectively.
+
+Graphene is a sheet of carbon atoms in the form of a two-dimensional hexagonal lattice in which
+one atom forms each vertex.
+
+
+
+
+                                                                                              124

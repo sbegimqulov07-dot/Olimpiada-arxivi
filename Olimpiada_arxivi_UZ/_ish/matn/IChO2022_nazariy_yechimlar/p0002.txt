@@ -1,0 +1,49 @@
+Theory-Marking Scheme
+
+
+                                                                                 M1-2          English (Official)
+
+
+
+ 1.3 (4.0 pt)
+
+  The volume of a gold nanoparticle:                                                             1 point
+                  3                             −7    3
+          4    𝐷   4           30.0 × 10
+  𝑉𝑁𝑃 =     𝜋 ( ) = × 3.14 × (                       ) = 1.41 × 10−17 cm3 or 1.41 × 10−23 m3
+          3    2   3                2
+  The mass of a gold nanoparticle:                                                               1 point
+
+  𝑚𝑁𝑃 = 𝜌𝑉𝑁𝑃 = 19.3 × 1.41 × 10−17 = 2.72 × 10−16 g
+
+  The number of gold atoms in each particle:                                                     2 point
+        𝑚𝑁𝑃         2.72 × 10−16
+  𝑁=         ⋅ 𝑁𝐴 =              × 6.022 × 1023 = 8.31 × 105
+        𝐴𝑊𝐴𝑢            197.0
+  OR                                                                                            4 points
+                        3                                 23           −7 3
+        𝑉𝑁𝑃     𝜋𝜌𝑁𝐴 𝐷   3.14 × 19.3 × 6.022 × 10 × (30.0 × 10 )
+  𝑁=          =        =                                         = 8.34 × 105
+        𝑉atom     6𝑀                      6 × 197.0
+  OR
+
+  The volume of a gold nanoparticle:                                                             1 point
+                  3                                   3
+          4    𝐷   4           30.0 × 10−7
+  𝑉𝑁𝑃 =     𝜋 ( ) = × 3.14 × (             ) = 1.41 × 10−17 cm3 or 1.41 × 10−23 m3
+          3    2   3                2
+  The mass of each gold atom:                                                                    1 point
+        𝐴𝑊𝐴𝑢       197.0
+  𝑚=         =              = 3.271 × 10−22 g
+         𝑁𝐴    6.022 × 1023
+  The volume of each gold atom:                                                                  1 point
+                             −22
+            𝑚   3.271 × 10
+  𝑉atom =     =                    = 1.69 × 10−23 cm3
+            𝜌        19.3
+  The number of gold atoms in each particle:                                                     1 point
+        𝑉𝑁𝑃      1.41 × 10−17
+  𝑁=          =               = 8.34 × 105
+       𝑉atom     1.69 × 10−23
+ 4 points in total
+ −1 point for calculating error.

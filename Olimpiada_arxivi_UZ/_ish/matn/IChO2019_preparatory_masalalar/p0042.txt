@@ -1,0 +1,33 @@
+PDMS synthesis is performed in THF, starting with D3 and n-BuLi at the concentration [BuLi]0.
+Variations of temperature of the reaction medium and/or of [BuLi]0 have consequences on the
+product obtained. We introduce the polydispersity index denoted Ip = Mw/Mn, where Mw is the
+weight average molecular weight and Mn is the number average molecular weight.
+12. To better understand the meaning of the polydispersity index, fill in the gaps in the
+    following sentence with the word “low” or “high”:
+
+       “Mn is more sensitive to molecules of _______ molecular mass while Mw is more sensitive to
+       molecules of _____ molecular mass. Therefore the more the polymer chains approach uniform chain
+       length, the more Ip is close to 1.”
+
+Three experiments (V. Bellas et al., Macromolecules, 2000) in different reaction conditions are
+performed and the polydispersity index Ip is determined in each case.
+(I) 25 °C until 50% conversion is reached. The SEC analysis gives Ip =1.06.
+(II) conditions (I) followed by polymerization at ‒20 °C for 8 days.
+(III) 25 °C until 100% conversion is reached. The SEC analysis gives Ip =1.3.
+The SEC analysis or the three experiments is represented in the figure below.
+
+
+
+
+13. A qualitative analysis of the experimental curves obtained with SEC allows to associate
+    which reaction conditions lead to the highest Mn. Which of the 3 curves is related to the
+    highest Mn?
+14. Match each curve with reaction conditions (I, II or III with (a), (b) or (c)).
+
+We (finally!) synthesize the block copolymer following the procedure depicted below, and
+monitor the reaction by SEC.
+
+
+
+
+51st IChO – Preparatory problems                                                                   42

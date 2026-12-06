@@ -1,0 +1,50 @@
+      O                                 O                            O                                         O H
+                            450°C                          KOH                          (CH2=CH)2CuLi
+
+                                                     A                          B
+                                                                                                                             C
+      Molecular formulae demonstrate that during С to D transformation hydrogen atom is
+replaced by C6H5S fragment. The bulky base (LDA) deprotonates more accessible a-carbon
+atom (СН2). Fragment C6H5S is connected with this atom. Oxidation of PhS-group followed
+by PhSOH elimination affords a,β-unsaturated ketone Е:
+
+O H                                                  O H                                         O H                     O H
+                  1) LiN(i-Pr)2, THF                                  NaIO4
+                     2) PhSSPh                  S                       120°C                S
+                                                                                            O
+           C                                                     D                                                                   E
+                                                                                                 H
+      Molecular formula of F shows that E → F step includes Michael addition of thiol to
+conjugated C=C bond and then transformation of ketone into ketal. Hydroboration followed
+by oxidation of borane with H2O2 leads to product of anti-Markovnikov alkene hydration.
+This alcohol was then transformed into tosylate G.
+
+ O H                                        O                                       O                                    O
+                     1) PhSH                                1) B2H6                                  3) TsCl, Py
+                                    O                                       O                                      O
+                    2) (CH2OH)2             H             2) H2O2, NaOH             H                                    H
+                          H+
+              E                     S                F                          S                                    S
+                                                                                             OH                                  OTs
+                                                                                                                                 G
+      The comparison of molecular formulae of I and J shows that during this step C6H5O2S
+fragment was replaced by hydrogen atom. It is possiple to conclude that oxidation of G with
+meta-chloroperbenzoic acid produces the corresponding sulfone which undergoes reductive
+elimination under treatment with sodium amalgam. Therefore, I formation is accompanied by
+TsOH elimination. Accounting for zizaene structure, we can conclude that this is the result
+of СН–SO2Ph fragment deprotonation and nucleophilic substitution of tosylate by carbanion.
+
+              O                                       O
+       O                    mCPBA               O                 t-BuOK                    O        O       Na/Hg       O       O
+               H                                      H            HMPA                                     Na2HPO4
+                                                                                                 H                           H
+                                                                                    O 2S                    NaH2PO4
+          S                                         SO2
+               G      OTs                                 H OTs                         I                                            J
+      The final steps are quite clear as molecule of J resembles the target molecule of
+zizaene (12 structural formulae, 1 point for each; 12 points in total).
+
+
+
+
+                                                               - 24 -

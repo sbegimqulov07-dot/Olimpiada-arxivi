@@ -1,0 +1,47 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+This example of kinetic resolution has demonstrated the chiral amplification of single monomeric
+units. However, the origin of life requires processes for the ligation of monomers into the
+homochiral polymeric molecules that constitute proteins and enzymes and the genetic polymers of
+RNA. Can a pool of partially enantioenriched monomers successfully produce homochiral
+polymers?
+
+Let’s consider two amino acids in their L- and D- forms. The possible reactions between them are
+listed below:
+
+                             L1 + L2 → L1L2,         r = khomo[L1][L2]
+
+                             D1 + L2 → D1L2,         r = khetero[D1][L2]
+
+                             L1 + D2 → L1D2,         r = khetero[L1][D2]
+
+                             D1 + D2 → D1D2,         r = khomo[D1][D2],
+
+where khomo and khetero denote the homochiral and heterochiral dimer formation rate constants,
+respectively.
+
+6.   Considering that khomo = khetero and thus neglecting kinetic control, derive that:
+                                               [L1 L2 ] − [D1 D2 ]    𝑒𝑒1 + 𝑒𝑒2
+                               𝑒𝑒homochiral =                      =
+                                               [L1 L2 ] + [D1 D2 ] 1 + 𝑒𝑒1 𝑒𝑒2
+     where ee1 and ee2 stand for:
+                                        [L1 ] − [D1 ]              [L2 ] − [D2 ]
+                                 𝑒𝑒1 =                ,    𝑒𝑒2 =
+                                        [L1 ] + [D1 ]              [L2 ] + [D2 ]
+7.   Calculate eehomochiral for the prebiotic lake system from question 4 with ee1 = ee2 = eeq4.
+     Note: If you could not solve question 4, consider eeq4 = 0.05 (5%).
+8.   Now, considering that only homochiral oligomers are responsible for chain propagation, find
+     the smallest number of amino acid residues needed for a resulting polymeric chain to have
+     eehomochiral > 0.99. For initial amino acids, assume each amino acid has an ee = 0.05.
+
+The mathematical model above was found valid for a real biochemical system, where the initial
+transamination reaction with pyridoxamine catalysed by a strictly homochiral dipeptide molecule
+aa1-aa2 yields a racemic amino acid molecule aa and pyridoxal. The amino acid molecules formed
+react with another amino acid’s derivative molecule K, which results in a dipeptide derivative. The
+latter yields the dipeptide aa1-aa2, thus looping the cycle:
+
+
+
+
+                                                40

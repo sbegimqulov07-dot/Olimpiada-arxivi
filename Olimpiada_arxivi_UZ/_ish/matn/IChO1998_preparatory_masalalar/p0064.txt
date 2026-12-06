@@ -1,0 +1,51 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+
+PROBLEM 4.
+a).
+
+
+                                                          F
+                      F Xe F                            F Xe F
+                                                          F
+      XeF2 has 5 electron pairs on Xe, so the structure will be based on a trigonal
+      bipyramidal electron configuration. Of the three possibilities,
+                            F                    F
+
+                       F    Xe            F   Xe         F           Xe      F,
+
+
+      the linear structure minimizes the repulsion between the lone pairs (which will be
+      held closer to Xe than the electrons involved in Xe-F bonds) and so the linear
+      geometry is favoured.
+      XeF4 has 6 electron pairs on Xe, so the structure will be based on a octahedral
+      configuration. Of the two possibilities,
+                                  F                      F
+
+                            F    Xe       F        F    Xe           F
+                                      F
+                                                         F               ,
+
+      The planar structure minimizes the lone-pair repulsion and is consequently
+      favoured.
+b).   F always has an oxidation number of -1. Therefore the oxidation numbers of Xe
+      are +2 (XeF2) and +4 (XeF4). These species are powerful oxidizing agents!
+
+c).    Ignoring energy level differences for H and He, we can draw the following MO
+      diagrams:
+                                                   σ∗
+
+                            1s                                       1s
+                                                   σ             +
+                                 He                          H
+
+                                                   σ∗
+
+                            1s                                       1s
+                                                   σ         +
+                                 He                      He
+
+
+
+
+50                                                           Melbourne, Australia, July 1998

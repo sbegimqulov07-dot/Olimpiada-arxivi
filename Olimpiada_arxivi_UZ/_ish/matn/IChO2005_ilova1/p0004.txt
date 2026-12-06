@@ -1,0 +1,49 @@
+Country:                                   Language:
+
+Problem 1: Chemistry of Amides and Phenols
+
+                                             Total Scores: 38 points
+                                                         1-1 1-2 1-3 1-4 1-5 1-6 1-7 1-8
+
+                                             Points       4    4    4    4   6    4      8   4
+
+
+
+Condensation of a carboxylic acid with an amine gives an amide product.            For example,
+condensation of formic acid with dimethylamine forms N,N-dimethylformamide (DMF), which can be
+described as the following resonance structures.
+
+
+
+
+                            O                                  O
+                            C       CH3                        C     CH3
+                        H       N                          H       N
+                                CH3                                CH3
+
+
+
+1-1    Predict the order of melting points among N,N-dimethylformamide (compound A),
+       N-methylacetamide (CH3CONHCH3, compound B), and propionamide (CH3CH2CONH2,
+       compound C).     Express your answer from high to low melting point as follows:
+
+
+                   ____ > ____ > ____                  (Insert compound codes A, B, C)
+
+
+1-2    Carbonyl groups are usually identified by their characteristic strong absorptions in
+       the infrared spectra.    The position of the absorption is dependent on the strength of
+       the C=O bond, which in turn is reflected in their bond lengths. In amides, the strength
+       of the carbonyl groups can be shown by the resonance structure noted above.           For
+                                                                        -1
+       example, cyclohexanone shows an absorption at 1715 cm for the carbonyl group
+       (C=O).   In comparison with cyclohexanone, predict the absorption band for the
+       carbonyl group in propionamide.      Select your answer from the following choices.
+                   -1
+       (a) 1660 cm because of the shorter carbonyl bond length
+       (b) 1660 cm-1 because of the longer carbonyl bond length
+       (c) 1740 cm-1 because of the shorter carbonyl bond length
+       (d) 1740 cm-1 because of the longer carbonyl bond length
+
+
+                                                   4

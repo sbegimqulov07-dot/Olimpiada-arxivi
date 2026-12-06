@@ -1,0 +1,44 @@
+Country:                                      Language:
+
+Problem 8: Protein Folding
+                                         Total Scores: 26 points
+                                                         8-1   8-2   8-3   8-4    8-5   8-6   8-7
+
+                                           Points        2     2     6     4       4    2      6
+
+
+
+Most proteins exist usually only in two forms, the native form (N) and the unfolded form (U) when
+they are thermally or chemically denatured, without appreciable concentrations of other stable
+intermediates in equilibrium with the native and unfolded forms.                 For these proteins, the
+folding-unfolding equilibrium can be described by the following simple chemical equation:
+
+                            K(T)
+              N                            U
+where N and U denote the folded state (native state) and the unfolded state (denatured state) of the
+protein, respectively.   K(T) is the equilibrium constant for the process at absolute temperature T.
+
+
+
+
+8-1    What is the equilibrium constant for the process when the native and denatured
+       states are present in equal proportions at equilibrium?
+
+
+
+8-2    What is the standard free energy change of the process (ΔG°(T)) when the native and
+       denatured states are present in equal proportions at equilibrium?                    Express your
+       answer in SI units.
+
+
+
+8-3    If (CN)eq and (CU)eq denote the equilibrium concentrations of N and U in solution,
+       respectively, and C is the total concentration of the protein, the fraction of the total
+       protein that is unfolded under the equilibrium condition is given by fU = (CU)eq/C.
+       Deduce an expression for fU in terms of the equilibrium constant K.                Show all work
+       on the answer sheet.
+
+
+
+
+                                                    24

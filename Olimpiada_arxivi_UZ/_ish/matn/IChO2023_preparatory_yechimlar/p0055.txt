@@ -1,0 +1,57 @@
+18.9.       The loading of H and N before and after the reaction can be calculated as:
+                                                mg
+                     𝑤𝑡%𝑁,𝑏𝑒𝑓𝑜𝑟𝑒            1.6                  mmol
+                                                 g
+    𝑞𝑁𝐻2 ,𝑏𝑒𝑓𝑜𝑟𝑒 =      𝑀𝑊𝑁
+                                     =             g   = 0.11     g
+                                           14.01
+                                                 mol
+
+                                          mg
+                  𝑤𝑡%𝐻,𝑏𝑒𝑓𝑜𝑟𝑒         0.2                      mmol
+                                           g
+    𝑞𝐻,𝑏𝑒𝑓𝑜𝑟𝑒 =      𝑀𝑊𝐻
+                                 =          g      = 0.20       g
+                                     1.01
+                                          mol
+
+                                        mg
+                 𝑤𝑡%𝐻,𝑏𝑒𝑓𝑜𝑟𝑒         3.1                   mmol
+                                         g
+    𝑞𝐻,𝑎𝑓𝑡𝑒𝑟 =       𝑀𝑊𝐻
+                               =          g       = 3.07    g
+                                   1.01
+                                        mol
+
+    Using the reaction equation found in task 8, the yield can be calculated based on the increase in
+    the loading of H due to bound stearyl amide:
+
+              𝑞𝑎𝑚𝑖𝑑𝑒,𝑎𝑓𝑡𝑒𝑟 (𝑞𝐻,𝑎𝑓𝑡𝑒𝑟 − 𝑞𝐻,𝑏𝑒𝑓𝑜𝑟𝑒 )/34
+    𝑦𝑖𝑒𝑙𝑑 =                =
+              𝑞𝑁𝐻2 ,𝑏𝑒𝑓𝑜𝑟𝑒         𝑞𝑁𝐻2 ,𝑏𝑒𝑓𝑜𝑟𝑒
+                              mmol          mmol
+                        (3.07       − 0.20       ) /34
+                               g              g
+                      =                                = 77 %
+                                      mmol
+                                 0.11 g
+
+18.10.      The specific surface area of the particles prior to functionalization is:
+                                        2
+            𝐴𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒          4 ∙ 𝜋 ∙ 𝑟𝑡𝑜𝑡𝑎𝑙
+    𝑆𝑆𝐴 =             =
+            𝑚𝑝𝑎𝑟𝑡𝑖𝑐𝑙𝑒 𝜌𝑐𝑜𝑟𝑒 ∙ 𝑉𝑐𝑜𝑟𝑒 + 𝜌𝑠ℎ𝑒𝑙𝑙 ∙ 𝑉𝑠ℎ𝑒𝑙𝑙
+                                                                      4 ∙ π ∙ (31.0 nm)2
+                      =
+                               g      1 cm 3                     g     1 cm 3
+                          7.69   3 ∙( 7    ) ∙ 113100 nm3 + 2.26 3 ∙ ( 7    ) ∙ 11500 nm3
+                             cm      10 nm                      cm    10 nm
+                      = 1.35 ∙ 1019 nm2 /g
+    Accordingly, the amine loading can be expressed as a coverage instead:
+
+                                                       −3 mol
+           𝑞𝑁𝐻2 ,𝑏𝑒𝑓𝑜𝑟𝑒 ∙ 𝑁𝐴 0.11 ∙ 10                          ∙ 6.022 ∙ 1023 mol−1
+                                                           g
+    𝛼𝑁𝐻2 =                  =                                                2         = 4.91 nm−2
+                  𝑆𝑆𝐴                                               nm
+                                                        1.35 ∙ 1019      g

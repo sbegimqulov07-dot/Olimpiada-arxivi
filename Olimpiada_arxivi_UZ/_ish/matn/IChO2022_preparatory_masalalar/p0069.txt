@@ -1,0 +1,34 @@
+28-3 Assuming that the max of 1, 3, 5-hexatriene is 268 nm, calculate d.
+
+     The electrons in anthracene can be viewed as particles moving in a two-dimensional box whose
+length is a and width is b. The energies of the π electrons in the box are defined by:
+                                                                                          a
+                h 2  nx2 ny 
+                              2
+
+     Enx ,ny =        +  (nx = 1, 2, …; ny = 1, 2, …;).
+               8ml 2  a 2 b 2 
+                                                                                                      b
+28-4 The max of its absorption spectrum is 357 nm. Assuming a = 3b, calculate b.
+
+     When treating linear polyenes with the HMO theory, the energies of the π electrons are defined
+                      n
+by En =  + 2 cos         (n =1, 2, …2k), where  and  are negative numbers, and  represents the
+                    2k + 1
+energy of an electron in an isolated 2pz orbital, and β is the interaction energy between two
+neighboring 2pz orbitals.
+
+28-5 Calculate the energy levels of all the occupied orbitals and HOMO of 1, 3, 5-hexatriene.
+
+     The energy levels of the π molecular orbitals of polyacenes include E =  +  and E =  −  ,
+and the rest of the 4N energy levels are given by
+                            p  
+    E =      1  9 + 8cos          ( p = 1, 2,3,..., N )
+             2              N + 1  
+
+28-6 The max of its absorption spectrum is 357 nm, calculate the value of .
+
+
+
+
+   54th IChO – Preparatory Problems                                                             68

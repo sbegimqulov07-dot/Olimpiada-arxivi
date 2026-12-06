@@ -1,0 +1,56 @@
+Country:                                                        Language:
+
+Problem 6: Alkalinity of Water and Solubility of CO2
+
+                                     Total Scores: 40 points
+                                                          6-1     6-2        6-3          6-4         6-5      6-6      6-7    6-8
+
+                                      Points              4           4          6        6               4    6         6      4
+
+
+                                               +
+The capacity of water to accept H ions is called alkalinity.                         Alkalinity is important in water treatment
+and in the chemistry and biology of natural waters.                          Generally, the basic species responsible for
+                                    -                2-               -                                         +
+alkalinity in water are         HCO3 ,         CO3 , and OH .              At pH values below 7, H in water detracts
+significantly from alkalinity.         Therefore, the complete equation for alkalinity in a medium where
+    -     2-       -
+HCO3 , CO3 , and OH are the only contributors to alkalinity can be expressed as
+
+                                                    -            2-          -        +
+                      alkalinity = [HCO3 ] + 2[CO3 ] + [OH ] – [H ]
+
+
+The contributions made by different species to alkalinity depend upon pH.                                           Relevant chemical
+equations and equilibrium constants (at 298 K) are shown below:
+                                                                                                     -2
+          CO2(g) ⇄ CO2(aq)                                                  KCO2 = 3.44x10
+
+                                                                                                          -3
+          CO2(aq) + H2O ⇄ H2CO3                                             KH2CO3 = 2.00x10
+
+                                 -         +                                                    -4
+          H2CO3 ⇄ HCO3 + H                                                  Ka1 = 2.23x10
+
+                 -          2-         +                                                        -11
+          HCO3 ⇄ CO3 + H                                                    Ka2 = 4.69x10
+
+                                2+             2-                                               -9
+          CaCO3(s) ⇄ Ca              + CO3                                  Ksp = 4.50x10
+
+                       +         -                                                              -14
+          H2O ⇄ H + OH                                                      Kw = 1.00x10
+
+
+
+
+Note: Calculations must be shown.
+
+
+
+6-1     Natural waters (river or lake water) generally contain dissolved CO2.                                            The ratio of
+                        -        2-
+        [H2CO3 ] : [HCO3 ] : [CO3 ] in a water at [H+] = 1.00 × 10-7 M will be:
+           (a)       : 1.00 :        (b) .          Calculate (a) and (b).
+
+                                                                      19

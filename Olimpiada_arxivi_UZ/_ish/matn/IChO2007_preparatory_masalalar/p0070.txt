@@ -1,0 +1,44 @@
+Questions
+
+
+1. Compare equations 1 and 2 or 3 and 4 in the Scheme above. Why are the rate con-
+stants identical for enantiomers XL and XD?
+
+
+2. The control parameter for this problem is the product of concentrations of reagents.
+Solve the system of kinetic equations numerically and draw on one graph the kinetic
+curves for XL and XD using the initial conditions: [XL]0 = 0, [XD]0 = 0.01. Consider two oppo-
+site cases: [S] [T] is small, [S] [T] is large. By varying the parameter [S] [T] determine its
+“break” value at which the shape of kinetic curve(s) changes drastically.
+
+
+3. At fixed value [S] [T] = 5 study the influence of initial chiral asymmetry on kinetic curves.
+Consider two cases: [XD]0 = 0.001, [XD]0 = 0.1.
+
+
+Let us determine which elementary reactions are essential for chiral asymmetry amplifica-
+tion.
+
+
+4. Consider the role of reversibility. For this purpose, given the same initial concentrations
+compare kinetic curves for two mechanisms: with reversible (k–1 ≠ 0; k–2 ≠ 0) and with irre-
+versible formation of the enantiomers (k–1 = k–2 = 0).
+
+
+5. Consider the simplified scheme in which the first two reactions are absent. Whether or
+not amplification of chiral asymmetry is possible in such system?
+
+
+6. Compare the open and closed systems. You have already treated the open system. In
+the closed system the reagents S and T are no more introduced to a reaction vessel dur-
+ing reaction, therefore they should be included in the system of kinetic equations. Whether
+or not amplification of chiral asymmetry is possible in a closed system?
+
+
+Draw the conclusions. What conditions are necessary for amplification of chiral asymmetry
+to be observed? What elementary stages appear to be essential for it?
+
+
+
+
+                                              70

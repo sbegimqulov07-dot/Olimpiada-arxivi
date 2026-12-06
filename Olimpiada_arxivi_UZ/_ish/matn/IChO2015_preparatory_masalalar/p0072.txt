@@ -1,0 +1,49 @@
+IChO-2015
+
+
+
+
+Chemicals and reagents:
+     Potassium permanganate
+     Manganese(II) sulfate
+     Oxalic acid
+
+                                                                               GHS Hazard
+ Substance                  Name                           State
+                                                                                Statement
+                                                                             H272, H302, H400,
+     KMnO4          Potassium permanganate            aqueous solution
+                                                                                   H410
+     MnSO4           Manganese(II) sulfate            aqueous solution          H373, H411
+     C2H2O4              Oxalic acid                  aqueous solution          H314, H318
+
+Equipment and glassware:
+     Analytical balance (± 0.0001 g)
+     Visible spectrophotometer (or photometer with fixed wavelength of 405 nm) equipped with
+      thermostated cell holder
+     Spectrophotometer cells
+     Tissue to clear cell surfaces
+     Thermostat
+     Thermometer
+     PC (or other computing techniques) with Microsoft Excel software (English version)
+     Volumetric flask, 100 mL, with a tight stopper (4 ea.)
+     Graduated cylinder, 100 mL
+     Volumetric pipettes, 5 and 10 mL
+     Pipette filler
+     Spatula
+
+Procedure
+A.      Preparation of stock solutions
+Read the Procedure to the end and calculate the concentrations of stock solutions of potassium
+permanganate, manganese(II) sulfate, and oxalic acid that will allow easy preparation of the
+reaction mixture to be analyzed. Prepare the stock solutions of potassium permanganate,
+manganese(II) sulfate, and oxalic acid in the volumetric flasks according to standard procedures.
+
+
+B.      General design of the task
+The reactions are carried out at five different temperatures, always with the same concentrations of
+the reagents (0.012 M manganese(II) sulfate, 0.085 M oxalic acid, and 0.002 M potassium
+permanganate). The disproportionation progress is always followed photometrically at the
+wavelength of 405 nm by detecting the decrease of the complex ion concentration. The reactions are
+
+                                                 72

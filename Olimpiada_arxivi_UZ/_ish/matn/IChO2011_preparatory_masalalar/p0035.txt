@@ -1,0 +1,36 @@
+                                                      Preparatory Problems, Theoretical
+
+Problem 24          Enzyme-substrate interaction
+In biological systems, it is very common for proteins such as enzymes or receptors to bind to
+multiple ligands or substrates at the same time. Binding of the first ligand usually affects the
+binding of the second ligand either positively or negatively. In this question, imagine that
+there is a protein P which can bind to two different ligands L and MH+ as shown in the figure
+given below.
+
+
+
+
+For simplicity, assume that the binding of these two ligands are independent of each other;
+i.e. binding of the first ligand does not change the binding constant (complex formation
+constant) for the second ligand.
+
+a) Equal volumes of 100 μM solutions of ligand L and protein P are mixed in a buffer
+   solution of pH 9.50. The formation constant is Kf(P-L) = 2.22×104. Calculate molar
+   concentration for all the species present in this solution. What percentage of the protein P
+   is complexed with the ligand L?
+
+b) Ligand M has a free amine group and only its protonated form, i.e. MH+, can bind to
+   protein P. What percentage of the ligand M is protonated at pH 9.50? pKa(MH+) = 10.00.
+
+c) Equal volumes of 100 μM solutions of ligand M and protein P are mixed in a buffer
+   solution of pH 9.50. Calculate molar concentration for all the species present in this
+   solution. What percentage of the protein P is complexed with the ligand MH+?
+   Kf(P-MH+) = 5.26×105.
+
+d) 100 μL of 100 μM protein P, 50 μL of 200 μM of ligand L and 50 μL of 200 μM of ligand M
+   are mixed in a buffer solution of pH 9.50. What percentage of the protein P is bound to (i)
+   only L, (ii) only MH+ and (iii) both L and MH+? Calculate molar concentration for all the
+   species present in this solution.
+
+
+                                              35

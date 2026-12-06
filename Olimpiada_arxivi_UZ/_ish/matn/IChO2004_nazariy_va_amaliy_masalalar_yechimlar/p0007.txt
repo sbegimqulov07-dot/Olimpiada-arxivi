@@ -1,0 +1,53 @@
+2.3 c) The rate r of the decomposition of gas molecules at a solid surface depends on the
+       surface coverage θ (reverse reaction neglected): r = k·θ
+          Give the order of the decomposition reaction at low and at high gas pressures
+          assuming the validity of the Langmuir isotherm given above (products to be
+          neglected).
+
+2.3 d) Data for the adsorption of another gas on a metal surface (at 25°C)
+
+        3000
+
+        2500
+
+        2000                                                           x axis: p · (Pa)-1
+                                                                       y axis: p·Va-1 · (Pa cm-3)-1
+     1500
+  y axis                                                               Va is the gas volume that has
+     1000                                                              been adsorbed.
+
+        500
+
+          0
+               0        200        400   600 800 1000 1200
+                                          x axis
+          If the Langmuir isotherm can be applied, determine the gas volume Va,max
+          needed for a complete coverage of the metal surface and the product K·Va,max.
+          Hint: Set θ = Va / Va,max .
+
+Assume that the catalytic oxidation of CO on a Pd surface with equal surface sites proceeds
+in the following way:
+In a first step adsorbed CO and adsorbed O2 form adsorbed CO2 in a fast equilibrium,
+                                                                k1
+                                    CO (ads.) + 0.5 O2 (ads.)            CO2 (ads.)
+                                                                k -1
+
+In a slow second step, CO2 is then desorbed from the surface:
+
+                                             CO2 (ads.) →
+                                                         k2
+                                                            CO2 (g)
+
+
+2.4     Derive the formula for the reaction rate of the CO2(g) - formation as a function of
+        the partial pressures of the reaction components.
+        Hint: Use the Langmuir isotherm with the proper number of gas components
+                        K i ⋅ pi
+        θ(i) =                                  j: relevant gas components
+                   1+   ∑j
+                             K j ⋅ pj
+
+
+
+
+Final                                                                                                  7

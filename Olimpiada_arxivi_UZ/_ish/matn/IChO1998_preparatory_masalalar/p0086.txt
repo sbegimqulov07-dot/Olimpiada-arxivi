@@ -1,0 +1,47 @@
+30th International Chemistry Olympiad Preparatory Problems
+                                                            18
+                                       →       CH 3C          OD
+
+                                                     O
+      with the two isotopomers formed in equal amounts (provided that the ethanoic
+      acid / hydroxide system had sufficient time to attain equilibrium). The former
+      isotopomer will yield the same product as i); the latter will give unlabelled propyl
+      ethanoate and labelled water (or, to be more precise, labelled HOD).
+
+PROBLEM 17.
+a).   The volume of a sphere is V = (4/3) π r3.
+      r = 3.5 x 10-10 m, so V = 1.796 × 10-28 m3.
+
+      Now for the pressure: PV = nRT, so P = nRT / V.
+      n = 1 atom = (6.02205 × 1023)-1 = 1.661 × 10-24 moles.
+
+      so P = 2.2907 × 104 kPa (i.e. 229 atmospheres)
+b).   First, we need the number of moles of C60 in 1 gram:
+      Mr(C60) = 60 × 12.011 = 720.66 g mol-1
+
+      so 1 g ≡ 1.388 × 10-3 moles.
+      Now, we need the number of moles of 3He from 1 gram of C60:
+
+      n = PV / RT     (P = 1.00 × 105 Pa, T = 298 K)
+      so n(3He) = 1.00 × 105 Pa × 1.15 × 10-13 m3 / (8.314 J K-1 mol-1 × 298 K)
+      n(3He) = 4.642 × 10-12 moles / gram C60.
+
+      [so only one in every 2.99 × 108 molecules of C60 contains a 3He atom!] We shall
+      denote the fraction of C60 molecules containing 3He: f(3He) = 3.34 × 10-9.
+
+      This corresponds to an effective mean partial pressure:
+      Pmean(3He) = P(He@C60) × f(3He) = 7.66 × 10-5 kPa.
+
+      Similarly for 4He, we obtain
+      n(4He) = 8.436 × 10-9 moles / gram C60, (f(4He) = 6.08 × 10-6) and
+
+      Pmean(4He) = 0.139 kPa.
+
+c).   Patm = 1.00 × 102 kPa.
+
+      The atmospheric partial pressure of           4He   equals total pressure × mole
+      fraction(4He):
+      P(4He)atm = 1.00 × 102 kPa × 5.24 × 10-6 = 5.24 × 10-4 kPa.
+
+
+72                                                         Melbourne, Australia, July 1998

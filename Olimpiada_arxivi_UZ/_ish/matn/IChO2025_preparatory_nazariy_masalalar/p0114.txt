@@ -1,0 +1,69 @@
+                                            29. Vibrational modes
+
+
+
+       The modes of a molecule describe the possible motion of the atoms in the molecule
+
+       that do not result in a change in position of the centre of mass. If the bond length
+
+       increases    and decreases      during a vibration then the mode is              called stretching,
+
+       whereas if the bond angle (between three atoms) changes, it is called bending.
+
+
+
+       (a) How many modes of vibration does the CO                2 molecule have?
+
+       (b) How many bands are expected in its infrared spectrum?
+
+
+
+       (c) Does the spectrum of SO        2 show the same number of bands?
+
+       The simplest theoretical model for a vibrating molecule describes two atoms bound
+
+       to each other through a weightless spring (harmonic oscillator). According to this
+
+       model, the frequency of the vibration can be calculated as:
+
+
+
+
+                                                    ν = 21π   √   k
+                                                                  μ
+
+       Where     k is the force constant of the chemical bond, and μ is the reduced mass: (m1
+       and   m2 being the mass of atoms 1 and 2, respectively).
+
+                                             μ −1    = m−1
+                                                        1 + m2
+                                                             −1
+
+       (d) In the infrared spectrum of SO       2 the band assigned to the asymmetric stretching
+       appears at 1151 cm
+                               −1. Calculate the force constant, k, of the S=O bond.
+
+       (e) Estimate the energy of the asymmetric stretch.
+
+
+
+       (f ) Would the wavenumber of the band be di                    erent if the S-O bond were single?
+
+       Explain why.
+
+
+
+       Calcium sulfate can be found in three forms: anhydrite (anhydrous calcium sulfate),
+
+       plaster    of   Paris   (calcium   sulfate    hemihydrate)        and   gypsum   (calcium   sulfate
+
+       dihydrate). The following picture shows the spectra of the three forms of calcium
+
+       sulfate.
+
+
+
+
+     57th IChO 2025, UAE                                                                     Page 114 of 119
+     Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+ff

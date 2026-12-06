@@ -1,0 +1,52 @@
+40th International Chemistry Olympiad                            Preparatory Problems
+
+
+     Therefore a charge of 4 mol e− is necessary to produce 2 mol H2.
+     For 1 kg hydrogen: 2·1000 g/ M(H2) = 992 mol e−, 9.55·107 C charge is needed.
+     E = 1.6 V·9.55·107 C = 1.5·108 J
+     The electricity necessary taking the efficiency into account:
+     1.5·108 J /(0.90·3.6·106 J/kWh) = 47 kWh
+     The cost of electricity for producing 1 kg hydrogen is therefore
+     47 kWh·0.10 euro/kWh = 4.7 euro, which is more than the present industrial price of
+     1 kg hydrogen (2 euro), so electrolysis does not seem economical.
+
+b)   The free energy of hydrogen burning at 298 K: H2(g) + 0.5 O2(g) → H2O(l)
+     ∆rGº = ∆fHº(H2O) − T(Sº(H2O) − Sº (H2) − 0.5 Sº(O2)) = −237 kJ/mol
+     The gravimetric energy density: 237 kJ/mol / 0.00202 kg/mol = 1.17·105 kJ/kg
+     The molar volume of hydrogen can be estimated from the ideal gas law:
+     Vm = RT/p = R·298 K / 101325 Pa = 0.02445 m3/mol
+     The volumetric energy density: 237 kJ/mol / 0.02445 m3/mol = 9.69·103 kJ/m3
+
+c)   Rearranging the van der Waals equation gives:
+                 RT     a   ab
+     Vm = (b +      )−    +
+                  p    pVm pVm2
+     Using this as an iterative formula to find Vm for p = 200 bar at T = 298 K.
+
+                        −4       −1 1.24 ⋅ 10−9 m6mol−2 3.30 ⋅ 10 −14 m9mol−3
+     VM (i + 1) = 1.50 ⋅ 10 m mol −
+                             3
+                                                       +
+                                            Vm (i )             Vm2 (i )
+     If one starts the iteration with Vm(0) = 1·10−2 m3 mol−1
+     Vm(1) =1.50·10−4 m3mol−1; Vm(2) = 1.43·10−4 m3mol−1; Vm(3) = 1.43·10−4 m3mol−1
+     Therefore Vm = 1.43·10−4 m3 mol−1 under these conditions. The volume of the cylinder
+     is 0.050 m3, so it contains 0.050 m3 / 1.43·10−4 m3 mol−1 = 350 mol H2.
+     The total mass of the cylinder is therefore 93 kg + 350 mol·0.00202 kg/mol = 93.7 kg.
+     The gravimetric energy density: 350 mol·237 kJ/mol / 93.7 kg = 8.85·102 kJ/kg
+     The volume of the filled cylinder is 50 dm3 + 93 kg / 7.8 kg/dm3 = 62 dm3
+     The volumetric energy density: 350 mol·237 kJ/mol / 0.062 m3 = 1.3·106 kJ/m3
+
+d)   1 mol NaBH4 gives 4 mol H2.. A greatly simplified chemical equation of the reaction is
+     given. (The actual chemical form of borate ions is much more complicated.)
+     NaBH4 + 2H2O → NaBO2 + 4H2
+
+e)   The gravimetric energy density: 4 mol·237 kJ/mol / 0.03784 kg = 2.51·104 kJ/kg
+     The volumetric energy density: 2.51·104 kJ/kg·1070 kg/m3 = 2.68·107 kJ/m3
+
+f)   i. Burning of graphite: C(s, gr) + O2(g) → CO2(g)
+     ∆rGº = ∆fGº(CO2) = −394.4 kJ/mol
+     The gravimetric energy density: 394.4 kJ/mol / 0.01201 kg/mol = 3.28·104 kJ/kg
+
+
+Budapest, Hungary, 12-21 July 2008                                                  81

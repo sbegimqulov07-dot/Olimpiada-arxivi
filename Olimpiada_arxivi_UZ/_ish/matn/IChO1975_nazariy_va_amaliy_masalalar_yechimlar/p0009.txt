@@ -1,0 +1,54 @@
+                         THE SEVENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                      Veszprém 1975, Hungary
+
+
+
+
+PROBLEM 5
+      A certain aldehyde B is subsequent to an aldehyde A in the homologous series of
+aldehydes. An amount of 19 g of aldehyde B is added to 100 g of an aqueous solution
+containing 23 mass % of aldehyde A. Addition of AgNO3 in ammonia solution to 2 g of the
+aldehydes solution results in a precipitation of 4.35 g of silver.
+
+
+Problems:
+1. Determine by calculation what aldehydes were used.
+2. Give the structural formulas of the aldehydes.
+
+
+Relative atomic masses:
+Ar(C) = 12.01;       Ar(O) = 16.00;      Ar(H) = 1.01;      Ar(Ag) = 107.87
+
+
+
+
+SOLUTION
+1.   Equation:
+
+                 O                                    O
+      R    C         + 2 Ag+ + H2O           R    C          + 2 Ag + 2 H+
+                 H                                     OH
+
+
+                     4.35 g
+      n(Ag) =                   = 0.04033 mol
+                 107.87 g mol-1
+     n(A) + n(B) = 0.02017 mol
+      m( A )      m(B)
+             +              = 0.02017 mol                        (1)
+      M ( A)   M ( A ) + 14
+                  23 g
+      m( A ) =         × 2 g = 0.39 g
+                 119 g
+                  19 g
+      m(B) =           × 2 g = 0.32 g
+                 119 g
+     According to equation (1):
+                          -1
+     M(A) = 30 g mol
+                         -1
+     M(B) = 44 g mol
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         87
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

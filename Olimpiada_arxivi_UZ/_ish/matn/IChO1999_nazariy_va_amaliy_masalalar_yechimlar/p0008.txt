@@ -1,0 +1,54 @@
+                                                                                      Problem 5
+(-) 1-Phenylethane-1-d, C6H5CHDCH3 can be prepared in optically active form and the
+magnitude of its rotation has the relatively high value, []D is equal to -0.6.
+
+                    C6H5SO2Cl                          1) LiAlD4/ether            CH3
+      C8H10O                            Compound O                            D     H
+                    pyridine                                    +
+       (-) N                                           2) H3O                     C6H5
+                                                                         (-) 1-phenylethane-1- d
+
+The absolute configuration of (-) 1-phenylethane-1-d is related to (-) E according to the
+following reactions.
+
+      C8H8O3         Ag2O          C12H16O3     1) LiAlH4/ether          C10H14O2
+                     C2H5I                               +
+                                        (-) J   2) H3O                    (-) K
+      (-) E
+                                                                C6H5SO2Cl pyridine
+                                                     1) LiAlH4/ether
+                       C6H5CHCH3(OC2H5)                                  Compound L
+                                                                    +
+                                                        2) H3O
+                                (-) M
+Compound (-) M can also be obtained from compound N as follows.
+
+                               1) potassium
+                C8H10O                          C6H5CHCH3(OC2H5)
+                  (-) N        2) C2H5I                      (-) M
+
+       5-3.     Deduce the absolute configuration of (-) E and the structure with configuration
+                of each intermediate (J-O) in the sequence with the proper R,S-assignment as
+                indicated in the answer sheet.
+
+       5-4.     Choose the mechanism involved in the conversion of compound O to
+                1-phenylethane-1-d.
+
+                          Table 5.1 Characteristic Infrared Absorption
+
+Stretching Vibration      Region (cm-1)                Stretching Vibration              Region (cm-1)
+
+C-H (alkane)              2850-2960                    O-H (free alcohol)                3400-3600
+C-H (alkene)              3020-3100                    O-H (H-bonded alcohol)            3300-3500
+C=C                       1650-1670                    O-H (acid)                        2500-3100
+C-H (alkyne)              3300                         C-O                               1030-1150
+CC                       2100-2260                    NH, NH2                           3310-3550
+C-H (aromatics)           3030                         C-N                               1030, 1230
+C=C (aromatics)           1500-1600                    C=N                               1600-1700
+C-H (aldehyde)            2700-2775, 2820-2900         CN                               2210-2260
+C=O                       1670-1780
+
+
+
+
+Version 19.45                                                                            Page 8 of 9

@@ -1,0 +1,43 @@
+                             THE FOURTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                     Moscow 1972, Soviet Union
+
+
+                       0.24 g
+            n(Fe) =              = 0.03 mol                            (2)
+                      8 g mol −1
+     c)    Formation of water after reduction:
+           0.90 g H2O, i.e. 0.05 mol
+           0.05 mol = n(Fe) + 3 n(Fe2O3)                               (3)
+           By solving equations (1), (2), and (3):
+           n(FeO) = 0.02 mol
+           n(Fe2O3) = 0.01 mol
+     d)    Consumption of acid:
+           Fe + 2 HCl → FeCl2 + H2
+           FeO + 2 HCl → FeCl2 + H2O
+           Fe2O3 + 6 HCl → 2 FeCl2 + 3 H2O
+           n(HCl) = 2 n(Fe) + 2 n(FeO) + 6 n(Fe2O3) =
+                   = 0.06 mol + 0.04 mol + 0.06 mol = 0.16 mol
+           A part of iron reacts according to the equation:
+           Fe + 2 FeCl3 → 3 FeCl2
+           n(Fe) = 0.5 × n(FeCl3) = n(Fe2O3)
+           n(Fe) = 0.01 mol
+           It means that the consumption of acid decreases by 0.02 mol.
+           The total consumption of acid: n(HCl) = 0.14 mol
+                              nM    0.14 mol × 36.5 g mol −1
+            V (7.3% HCl) =        =                    −3
+                                                             = 68 cm 3
+                              w ρ    0.073 × 1.03 g cm
+2.   Volume of hydrogen:
+     Fe + 2 HCl → FeCl2 + H2
+     Iron in the mixture: 0.03 mol
+     Iron reacted with FeCl3: 0.01 mol
+     Iron reacted with acid: 0.02 mol
+                                                     3
+     Hence, 0.02 mol of hydrogen, i.e. 0.448 dm of hydrogen are formed.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,   39
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

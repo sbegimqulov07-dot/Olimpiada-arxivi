@@ -1,0 +1,3 @@
+The height of the DNA molecule is z = N·p = N·2π·r·tgα. The length L of one DNA chain is L = z/sinα =
+N·2π·r/cosα = 2023·2π·20/cos(20°) = 270533 (Å). Having two helixes in the DNA molecule, the total
+length is 2L = 541066 Å, i.e., ca. 0.054 mm.

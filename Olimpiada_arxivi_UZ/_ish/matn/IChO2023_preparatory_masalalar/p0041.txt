@@ -1,0 +1,41 @@
+                                                                             Q8-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                        English (Official)
+
+Vacuum-UV Modification of PDMS
+Poly(dimethylsiloxane) (PDMS) is a transparent polymer used, among else, in heat-resistant tiles. Indus-
+trial synthesis starts from dichlorodimethylsilane. By vacuum-UV (VUV) irradiation in presence of oxygen,
+PDMS coatings can be modified to hard and transparent SiO2 -like coatings. The precursor polymer con-
+tains reactive silanol end groups.
+
+
+
+
+    8.1     Draw structures A-C.
+
+
+    8.2     Order the following processes by ascending energy by assigning numbers from 1 to 5.
+
+                                 Process                                 Number
+                                 x-ray photon absorption
+                                 𝛾-photon absorption
+                                 IR-photon absorption
+                                 Electron transfer between molecules
+                                 Ionization of a molecule
+
+
+
+For modification to a SiO2 -like layer, PDMS is irradiated with UV light with a wavelength of 172 nm. The
+bond energy is 444 kJ/mol.
+
+    8.3     Decide, based on a calculation, if absorption of one such photon is sufficient to break a
+            Si-O bond.
+
+The absorbance of a PDMS layer of some micrometer thickness for VUV light has been investigated. A
+1 μm thick layer of PDMS has an absorbance of 3.5 for VUV light with a wavelength of 172 nm.
+
+    8.4     Compute the material depth at which 99% of the incoming VUV light has been absorbed
+            using 𝐴 = ln(𝐼0 /𝐼𝑠 ) to calculate the absorbance.

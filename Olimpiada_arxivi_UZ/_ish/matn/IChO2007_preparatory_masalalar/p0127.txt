@@ -1,0 +1,54 @@
+Problem 17. CHAMELEONIC COBALT
+
+1.      CoCl2·6H2O(cr) ↔ CoCl2·4H2O(cr) + 2H2O(g)
+      o = 2·(–241.8) – 1538.6 – (– 2113) = 90.8 kJ
+D r H 298
+      o = 2·188.7 + 211.4 – 346 = 242.8 J K–1
+D r S 298
+     o = 90800 – 298·242.8 = 18.45 kJ
+D r G298
+
+- RT ln K p = D r GTo
+
+- RT ln pH2 2O = D rGTo
+                       o
+                 D r G298               18450
+lg pH2O = -                   = -                      = - 1.62
+            2 × 2.3 × 298 × R     2.3 × 2 × 298 × 8.31
+pH2O = 0.024 atm
+
+
+At 298 K, the pressure of saturated water vapor can be estimated from the equilibrium
+                                           H2O(lq)  H2O(g)
+
+      o = –241.8 – (– 285.8) = 44.0 kJ
+D r H 298
+      o = 188.7 – 70.1 = 118.6 J K–1
+D r S 298
+     o = 44000 – 298·118.6 = 8.66 kJ
+D r G298
+
+- RT ln pH0 2O = D rGTo
+                        o
+                  D r G298              8660
+lg p 0
+            = -               = -                  = - 1.52
+                2.3 × 298 × R     2.3 × 298 × 8.31
+     H 2O
+
+
+pH0 2O = 0.030 atm
+
+
+The threshold of relative humidity of air specific to the hygrometer response is
+                               pH2O
+                                        = 0.024 / 0.030 = 0.80 or 80%
+                               pH0 2O
+
+
+2. In a weak Crystal Filed (ligands are water molecules)
+
+
+
+
+                                                 127

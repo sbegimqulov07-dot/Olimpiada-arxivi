@@ -1,0 +1,47 @@
+                            Name: ______________________
+        4      2
+                            Student code:                   ___________                              4       2
+
+
+
+4.2 Atomic mass of Y and empirical formula of Argyrodite:                                       (9 points)
+
+                    AgaYbS0.5·a + 2·b + b H2    → 0.5a Ag2S + b YS + b H2S
+
+
+
+I)        10 g      = n(AgaYbS0.5·a + 2·b) · [a·107.87 g mol-1 + b·M(Y) + (0.5·a + 2·b)·32.07 g mol-1]           (3)
+
+                    p ⋅V( H2 )                                   100kPa ⋅ 0.295 ⋅ 10 −3 m 3
+II)       n(H2) =                                      n(H2) =
+                       RT                                        8.314JK − 1mol −1 ⋅ 400K
+          n(H2) = 8.871·10-3 mol                       n(AgaYbS0.5·a + 2·b) = b-1 · 8.871·10-3 mol               (1)
+
+                    a ⋅ 107.87gmol −1
+III)      11.88 =                                      a·107.87 gmol-1 = 11.88·b·M(Y)                            (1)
+                         b ⋅ M (Y )
+
+II,I) →II’)         b·10 g·(8.871·10-3 mol)-1 = a ·107.87 g mol-1 + b·M(Y) + (0.5·a + 2b)·32.07 g mol-1
+
+                            b·1127 g mol-1 = a ·107.87 g mol-1 + b·M(Y) + (0.5·a + 2b)·32.07 g mol-1
+
+III,II’)→IV)        b·1127 g mol-1 = 11.88·b·M(Y) + b·M(Y) + (0.5·a + 2b)·32.07 g mol-1
+                                                                        11.88 ⋅ b ⋅ M (Y )
+                    b·1127 g mol-1 = 11.88·b·M(Y) + b·M(Y) + (0.5·                         + 2b)·32.07 g mol-1
+                                                                         107.87gmol −1
+                    M(Y) = 72.57 g mol-1                                                                         (2)
+
+
+
+
+atomic mass         M(Y) = 72,57 g mol-1                                                                         (1)
+
+
+
+
+M(Y) = 72.57 g mol-1 → III                     a:b = 8:1                                                         (1)
+
+chemical symbol of Y: Ge                               empirical formula of Argyrodite:              Ag8GeS6
+
+
+Final                                                                                                                  9

@@ -1,0 +1,56 @@
+                                        TH
+                               THE 27        INTERNATIONAL CHEMISTRY OLYMPIAD, 1995
+
+
+
+
+THE TWENTY-SEVENTH
+INTERNATIONAL CHEMISTRY OLYMPIAD
+13--20 JULY 1995, BEIJING, CHINA
+
+
+
+
+                               THEORETICAL PROBLEMS
+
+PROBLEM 1
+1.1 Excavated Chinese ancient bronze musical instrument, carillon, was covered entirely
+     by rust. Chemical analysis showed that the rust contains CuCl, Cu2O and
+     Cu2(OH)3Cl.          Simulation experiments showed that CuCl was formed first under the
+     action of both air and Cl containing aqueous solution and then Cu2(OH)3Cl produced
+     through the following two different ways:
+                                                                  Cu2O
+                                                    (a)                            (b)
+                                                                   (c)
+                                   Cu                CuCl                      Cu2(OH)3Cl
+                               (BRONZE)
+
+
+     Using the molar standard formation Gibbs free energies of the species concerned
+     answer the following questions:
+
+
+      Species            Cu2O(s) CuO(s) CuCl(s) Cu2(OH)3CI(s)                        Cl(aq)     OH(aq)   H2O(l)
+      ∆fG (298 K)
+            0
+              -1
+                           -146              -130         -120           -1338           -131    -157    -237
+      ( kJ mol )
+
+
+
+     i)         Write balanced equations for reactions (a), (b) and (c).
+                Calculate the molar standard Gibbs free energy ∆fG (298 K) for reactions (a),
+                                                                                         0
+     ii)
+                (b) and (c).
+     iii)       Decide the spontaneous direction of reaction (a) in air through calculation,
+                when T = 298K, c(HCI) = 1.0×10 mol dm .
+                                                             -4           -3
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                                570
+Edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

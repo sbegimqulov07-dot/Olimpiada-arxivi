@@ -1,0 +1,50 @@
+Theory-Marking Scheme
+
+
+                                                                                  M5-4  English (Official)
+
+
+
+ 5.8 (6.0 pt)
+ The given mechanism involves a pre-equilibrium:
+                                                                       0.5
+ 𝑟S+1 = 𝑟S−1 , 𝑘S+1 [O2 ] 𝜃𝑣2 = 𝑘S−1 𝜃O
+                                      2
+                                        , 𝜃O /𝜃𝑣 = (𝑘S+1 [O2 ] /𝑘S−1 )
+ 𝑟S+2 = 𝑟S−2 , 𝑘S+2 [NO]𝜃𝑣 = 𝑘S−2 𝜃NO , 𝜃NO /𝜃𝑣 = 𝑘S+2 [NO]/𝑘S−2
+ 𝑟S+4 = 𝑟S−4 , 𝑘S+4 𝜃NO2 = 𝑘S−4 [NO2 ] 𝜃𝑣 , 𝜃NO2 /𝜃𝑣 = 𝑘S−4 [NO2 ] /𝑘S+4
+ Because 𝜃𝑣 + 𝜃NO + 𝜃NO2 + 𝜃O = 1, using the ratios among these coverages,
+                                      1
+ 𝜃𝑣 =                        0.5
+                                                                         is obtained.
+      1 + (𝑘S+1 [O2 ] /𝑘S−1 ) + 𝑘S+2 [NO]/𝑘S−2 + 𝑘S−4 [NO2 ] /𝑘S+4
+
+ 6 points in total
+ 1 point for the correct expression of 𝜃0 /𝜃𝑣
+ 1 point for the correct expression of 𝜃NO /𝜃𝑣
+ 1 point for the correct expression of 𝜃NO2 /𝜃𝑣
+ 1 point for the utilization of the normalized condition
+ 2 points for the correct expression of 𝜃𝑣
+ If no derivation is provided, 6 points for the correct expression of 𝜃𝑣
+ One of the numerator and the four parts of the denominator of this expression is wrong, 4 points;
+ two of them are wrong, 2 points; three or more are wrong, 0 point.
+
+
+ 5.9 (4.0 pt)
+
+   (B)
+
+
+   4 points for choosing (B)
+   2 points for choosing (A)
+   0 points for other choices
+
+
+
+ 5.10 (6.0 pt)
+
+   (B)
+
+
+   6 points for choosing (B)
+   0 points for other choices

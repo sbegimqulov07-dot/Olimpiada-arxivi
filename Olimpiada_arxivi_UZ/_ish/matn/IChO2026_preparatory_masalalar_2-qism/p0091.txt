@@ -1,0 +1,43 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+In fact, only the first two statements are correct for X1–X8.
+4.   State whether it is now possible to determine unambiguously the nature of biopolymers A and
+     B.
+Any of the fragments (from A or B) can be divided into three pairs of smaller fragments containing
+at least two monomers linked together. The molecular mass of any of these resulting fragments
+(after rounding) belongs to the set: 217, 218, 275, 642 and 700. In A and B, monomers with
+identical molecular masses do not form covalent bonds with each other, and M(X6) > M(X2).
+5.   Determine unambiguously the molecular formulae of as many monomers as possible. If you
+     fail doing so, determine the molecular masses of the monomers without assigning them to
+     specific Xi.
+The sums of the molecular masses of all fragments formed from A and B, rounded to the nearest
+integer, are the same, 2270 g/mol.
+6.   Explain why these sums are equal. Choose the correct statement(s):
+     a) occasionally;
+     b) because the fragments from A and B are isomers;
+     c) due to evolution reasons (only polymers with such molecular masses are functional).
+7.   Determine the molecular formulae of the yet unknown monomers.
+Monomer X1 is synthesised from the product of photosynthesis, substance D, via the following
+biochemical pathway:
+
+
+
+
+where CoA is coenzyme A, UDP is uridine diphosphate, UTP is uridine triphosphate, and PPi is
+pyrophosphate.
+It is known that:
+      • F reacts with the Tollens reagent;
+      • X1 molecule is formed by atoms of four elements (C, H, N, and O);
+      • X1 contains 8 carbon atoms;
+      • Only two carbon atoms are involved in transformations;
+      • Three pairs can be arranged from compounds D, E, F, X7, and X7’. The molecular masses
+        of these pairs differ by 1.
+
+8.   Draw the structures of D–H and Х1. Explain how you decided which isomer is encoded by
+     D and which by E.
+
+
+
+
+                                                102

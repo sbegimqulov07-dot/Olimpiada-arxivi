@@ -1,0 +1,57 @@
+              v      0.35nm 3                          v
+31.6 a)         =                                         = 0.37
+              al 0.57nm 2 ⋅ 1.67nm                     al
+        v    1
+           > cylindrical micelles form (note: slightly elongated micelles, “short cylinders”)
+        al 3
+                1 v       1
+       for         <    < , cylindrical micelles form.
+                3 al 2
+       The value calculated for the spherical geometry is an upper value. Concerning larger
+       values of the packing parameter, the volume of the hydrophobic part of the molecule is
+       too large to fit into a sphere. Cylinders (or slightly elongated micelles) can form,
+       although the geometric conditions are not ideal. (Note also that the surfactant length
+       given refers to the maximum extension of the hydrocarbon chain: conformations with
+       shorter extensions may form, but there is no conformation with longer lengths.)
+       b)        Spherical micelles. Note: After the addition of a base, protolysis increases, the
+       charges on the head groups (on average) increase and thus the effective head group
+       area increases (electrostatic repulsion). Hence, the value of the packing parameter
+       v·(al)-1= 0.37 calculated in a) decreases. Since 0.37 is not much higher than the limit for
+       spherical micelles, the regime of spherical aggregates can be reached.
+
+
+
+
+Solution Problem 32: Self-Assembly of Amph. Block Copolymers
+
+32.1
+                                      in water                        in toluene
+                    I             spherical micelles               phase separation
+                    II            phase separation                 spherical micelles
+
+
+32.2 M(PVP-monomer) = 105.15 g mol-1                   M(PS-monomer) = 104.16 g mol-1
+     M(A) = 15125.97 g mol-1                           M(B) = 17439.27 g mol-1
+
+       The molar mass of the micelles M(micelle) can be obtained from the osmosis
+       experiment. Notice that the molar concentration cmo (molL-1) refers to the mass
+       concentration cma (gL-1):
+                c ma                     n
+       cmo =                   and cmo =   ,   n = cmo · V
+             M (micelle)                 V
+       ΠV = nRT                         ΠV = cmo · V RT
+                      c ma RT
+       M(micelle) =           M (micelle)
+                         Π
+       The osmotic pressure is counterbalanced by the pressure of the solvent column above
+       the solution, thus Π = ρgh.
+                     c RT
+       M(micelle) = ma
+                       ρgh
+       micelle A:        h = 11.02 mm Π = 93.62 Pa           M(micelle A) = 211820 g mol-1
+       micelle B:        h = 2.48 mm Π = 21.07 Pa            M(micelle B) = 941231 g mol-1
+
+       Note: In a real experiment, ideal behaviour can not be assumed. Instead, the osmotic
+       pressures of solutions of different concentrations are measured. By extrapolation of
+
+                                                                                               97

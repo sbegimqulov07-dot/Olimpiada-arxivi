@@ -1,0 +1,56 @@
+                                         SOLUTION 1 (continued)
+
+
+During methylation, only hydroxyl groups not involved in acetal/ketal formation (either intra- or
+intermolecular) will be etherified. From the methylation data, only E has two free hydroxyl groups
+with which to link to the other carbohydrates. Thus A must be the central carbohydrate.
+
+
+
+These results indicate that the sequence of monosaccharides in X is C-A-B (or B-A-C).
+
+
+         If:     A5 represents the furanose (5-membered ring) form of carbohydrate A.
+                 A6 represents the pyranose (6-membered ring) form of carbohydrate A.
+                 B5 represents the furanose (5-membered ring) form of carbohydrate B, etc.
+
+
+
+         then the trisaccharide X would be represented as: C6-A6-B5
+
+
+         One of the 4 possible variations in the structure of X is given below.
+
+
+
+                                     CH2 OH
+                               HO             O H
+                                     H
+                                     OH       H
+                                 H                O      CH2
+                                          C
+                                     H         OH                  O H
+                                                    H
+                                                        H
+                                                        OH         H
+                            Trisaccharide X
+                                                    OH                  O
+                                                              A
+                                                        H          OH
+                                              HOH2 C           O
+                                                         H        HO
+                                                    H
+                                                                        CH2 OH
+                                                               B
+                                                         OH        H
+
+
+
+Note: The nature of the anomeric linkages was not specified in the problem. The linkage arrangement
+of A to B and C may also be reversed (i.e. a 1,1' linkage between C and A and a 1,6 linkage betwen A
+and B.
+
+
+
+
+                                                    -4-

@@ -1,0 +1,44 @@
+Back to 1990: Aqueous solutions of copper salts
+    This problem derives from the 22nd IChO that took place in Paris in 1990. It is not a preparatory
+problem, but it is reported here as a reminiscence of the last IChO organized in France.
+
+About the acidity of the hydrated Cu2+ ion and the precipitation of the hydroxide
+
+Consider a 1.00·10−2 mol L‒1 solution of copper (II) nitrate. The pH of the solution is 4.65.
+1. Give the equation for the formation of the conjugate base of the hydrated Cu2+ ion.
+2. Calculate the pKa of the corresponding acid-base pair.
+3. The solubility product of copper (II) hydroxide is Ksp = 1·10‒20. Calculate the pH of
+   precipitation of Cu(OH)2 in the solution under consideration. Justify your calculation,
+   showing that the conjugate base of this hydrated Cu2+ ion is present in negligible quantity.
+
+Disproportionation of copper (I) ions
+
+The Cu+ ion is involved in two redox couples:
+   - couple (1): Cu+(aq) + e− = Cu(s)                  standard potential E1° = 0.52 V
+   - couple (2): Cu2+(aq) + e− = Cu+(aq)               standard potential E2° = 0.16 V
+4. Write down the equation for the disproportionation of copper (I) ions and calculate the
+   corresponding equilibrium constant.
+5. Calculate the composition in mol L‒1 of the solution obtained on dissolving 1.00·10−2 mol
+   of copper (I) in 1.0 L of water.
+6. Name two chemical species other than Cu+ which disproportionate in aqueous solution;
+   write down the equations of the reactions involved and describe the experimental
+   conditions under which disproportionation is observed.
+
+We now examine the stability of copper (I) oxide Cu2O in contact with a 1.00·10‒2 mol L‒1
+solution of Cu2+ ions. The solubility product of copper (I) oxide is: Ksp = [Cu+][OH‒] = 10‒15
+7. Calculate the pH at which Cu2O becomes stable.
+8. Quote a simple experiment allowing the observation of Cu2O precipitation.
+
+Complex formation involving Cu+ and Cu2+ ions
+9. The dissociation constant of the complex ion [Cu(NH3)2]+ is KD1 = 1·10‒11. Calculate the
+   standard electrode potential E3° of the couple: [Cu(NH3)2]+(aq) + e− = Cu(s) + 2 NH3(aq)
+10. The standard electrode potential of the couple [Cu(NH3)4]2+(aq) + 2 e− = Cu(s) + 4 NH3(aq)
+    is E4° = ‒0.02 V. Calculate the dissociation constant KD2 of the complex ion [Cu(NH3)4]2+.
+11. Deduce the standard electrode potential E5° of the couple:
+                   [Cu(NH3)4]2+(aq) + e− = [Cu(NH3)2]+ (aq) + 2 NH3(aq)
+12. Does the disproportionation of the cation [Cu(NH3)2]+ take place? (Yes/No)
+
+
+
+
+51st IChO – Preparatory problems                                                                  73

@@ -1,0 +1,50 @@
+                                                       k (3a )[ A][ In ]
+                                     k (3c )[ Ac] ×
+    r (3с) k (3с )[ R ][ Ac]                       k (3c )[ Ac] + k (3b)       k (3c )[ Ac ]
+           =                  =                                          =
+    r (3a ) k (3a )[ A][ In ]                  k (3a )[ A][ In ]           k (3c )[ Ac ] + k (3b)
+
+
+   in steady-state approximation for [R]. We see that the ratio of two rates does not depend on the
+   initial concentration [In]0 and I will also not depend on it. This gives the straight line parallel to
+   the [In]0 axis on the graph.
+
+   Graph
+
+
+
+
+                                                                                  0
+                                                                               [Ac] = const
+                      I =∆nAc/∆nIn
+
+
+
+
+                                                                         [In]0
+
+
+6 points (2 points for the graph + 4 points for the steady-state equations)
+
+
+What if Shilov’s mechanism is not valid and In is a conventional catalyst of the reaction (2)?
+Simultaneously In reacts with А and its concentration decreases. The reaction scheme in this case is
+
+       (a )    αA + βIn 
+                         → P2
+                                                                         (4)
+                       In, catalysis
+       (b)     A + Ас → P1
+
+
+1.3. What is the limiting value of I for the reaction scheme (4) at [Ac]0 → ∞, [In]0 = const?
+
+
+Brief explanation
+   In this case I will permanently increase with the increase of [Ac]0 → ∞ at [In]0 = const. The rate
+   of the reaction (4b) may be so high that conversion of In in reaction (4а) will be negligible.
+   Hence I → ∞ if [Ac]0 → ∞ at [In]0 = const.
+
+       I∞ = ∞ (infinity)                        4 points (2 points if only I∞ = ∞ (infinity) is given).
+
+                                                             13

@@ -1,0 +1,37 @@
+                                                                           Q13-1
+Preparatory Problems (Theory)
+
+
+
+                                                                                              English (Official)
+
+Sweet Michaelis-Menten Kinetics
+A set of reactions at equilibrium can be characterized by detailed balance, in which the flow of the forward
+and reverse reactions of the system are equivalent. Let us start with a simple reaction scheme as follows:
+
+
+
+
+     13.1    Give the relationship between all the forward (𝑘𝑖 ) and reverse (𝑘–𝑖 ) rate constants.
+
+An enzymatically catalyzed reaction can be written down in the following format, where E represents the
+enzyme:
+
+
+
+
+The ratio between the free product P and free substrate S concentrations (not in equilibrium) is [𝑃 ]
+                                                                                                 [𝑆] = 10.
+
+     13.2    Choose the direction of the reaction flow.
+               □S→P
+               □P→S
+               □ no net flow
+
+The concept of flows can be used to derive the rate for enzymatic reactions. The absolute flow 𝐽𝑖 is
+defined for each step as the difference between forward and reverse reaction rates, i.e. 𝐽𝑖 = 𝑣𝑖 − 𝑣−𝑖 .
+The relative flow 𝑗 for the enzymatic reaction is the reaction rate divided by [𝐸]0 , i.e. 𝑗 = [𝐸]
+                                                                                                𝑣
+                                                                                                     . Let us now
+                                                                                                   0
+consider an enzyme E that catalyzes the reaction S → P at a steady state according to the scheme:

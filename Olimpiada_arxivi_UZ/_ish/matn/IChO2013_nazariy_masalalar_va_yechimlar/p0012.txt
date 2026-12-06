@@ -1,0 +1,50 @@
+              Problem 3. Meerwein-Schmidt-Ponndorf-Verley reaction (8 points)
+
+                                                      Question 1a               1b       2         3   4             Total
+                                                        Marks 7                  3      8.5        6   8             32.5
+
+       Meerwein-Schmidt-Ponndorf-Verley (MSPV) reaction is a useful tool for
+reduction of carbonyl compounds to alcohols. The reaction is the reduction of carbonyl
+compounds by low molecular weight alcohols in the presence of alkoxides of aluminium
+or other metals:
+                    R1         R2                     Al(OiPr)3            R1           R2
+
+                           O             OH                                     OH                 O
+                                                                                    (1)
+       The mechanism of the reaction includes coordination of carbonyl compound by
+aluminium alkoxide, hydride transfer in the inner sphere of the complex and subsequent
+transalkoxylation. It can be schematically represented as follows (transalkoxylation is
+shown as a one-step process for brevity):
+                                    R1       R2              R1       R2
+                                                                      H
+                                         O        H               O
+R1       R2       O Al O                                                                     O Al O        R1        R2
+                                                                                iPrOH
+                    O               O Al O                   O Al      O                       O
+     O                                   O                        O                                             OH        O
+
+
+
+                                                                                   (2)
+       The reaction is reversible and shifting the equilibrium to the desired product
+requires some excess of the reductant. In some cases (e.g. in the case of reduction of
+aromatic aldehydes and ketones) the equilibrium constant is so large that the reverse
+reaction can be neglected.
+
+The table below contains standard entropies and standard enthalpies of formation of
+liquid substances at 298 K. The boiling points of the substances at 1 bar are also given.
+        Substance             ΔfHo298, kJ/mol         So298, J/(mol∙K)    tvap, оС
+        Acetone                       –248.4                 200.4             56
+        Isopropanol                   –318.1                 180.6             82
+        Cyclohexanone                 –271.2                 229.0            156
+        Cyclohexanol                  –348.2                 203.4            161
+
+1a. Calculate the minimum isopropanol:cyclohexanone mass ratio which is required to
+reach a 99% yield of reaction at 298 K. Assume that a) the reaction mixture eventually
+gets at equilibrium and b) no products are initially present.
+
+The reaction enthalpy is:
+ΔrHo298 = ΔfHo298(C3H6O) + ΔfHo298(C6H12O) – ΔfHo298(C3H8O) –ΔfHo298(C6H10O)
+= (–248.4) + (–348.2) – (–318.1) – (–271.2) = – 7.3 kJ/mol,
+
+                                                        12

@@ -1,0 +1,53 @@
+3. Compound 2:
+
+
+
+
+4. Correct statement: base.
+
+5. Correct statement: nucleophilic substitution.
+
+6. Compound 3:
+
+
+
+
+7. Half-reaction between 4 and 5:
+
+
+
+
+8. Mode of action for the mimic 7:
+
+
+
+
+9. The first equilibrium is fast, then:
+   d[ES]
+         = 𝑘+ [E][S] − 𝑘− [ES] − 𝑘cat [ES] = 0 and r = kcat[ES]
+     d𝑡
+   Conservation of matter:
+   [E]tot = [E] + [ES] thus [E] = [E]tot − [ES]
+   If we replace [E] in the first expression, we get:
+   k+([E]tot − [ES])[S] − k−[ES] − kcat[ES] = 0
+   so [ES](k+[S] + k− + kcat) = k+[S][E]tot
+                 𝑘+ [E]tot [S]
+   [ES] = 𝑘 [S]+
+                +     𝑘 +𝑘
+                      −   cat
+    As r = kcat[ES] we deduce the expression:
+                                             𝑘cat [E]tot [S]
+                                      𝑟=           𝑘 +𝑘
+                                           [S] + − cat
+                                                     𝑘 +
+
+
+10. 1st case: [S] >> Km: 𝑟 = 𝑅max = 𝑘cat [E]tot
+                              𝑅  [S]
+    2nd case: [S] << Km: 𝑟 = max
+                                𝐾m
+
+
+
+
+51st IChO – Preparatory problems – Solutions                      34

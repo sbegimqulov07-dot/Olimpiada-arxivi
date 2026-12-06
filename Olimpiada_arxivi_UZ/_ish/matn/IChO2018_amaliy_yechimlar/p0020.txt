@@ -1,0 +1,52 @@
+                                                                            XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+P2.4   Assuming the rate equation can be expressed as
+                                                 v = k [H2 O2 ]p
+       use your experimental data to calculate the partial reaction order p with respect to H2O2. Write
+       down your answer with 2 decimal places and show your calculation.
+
+        Answer:                p = 0.42
+        Calculation:
+                                                                                     p
+                               2.902 mmol dm–3 min–1 = k (14.0 mmol dm–3 )
+                                                                                     p
+                               2.296 mmol dm–3 min–1 = k (8.00 mmol dm–3 )
+
+                               2.902    14.0 p
+                                     = (    )
+                               2.296    8.00
+                                     log 1.264
+                               p=
+                                      log 1.75
+
+       An expression of the rate law of cysteine consumption that is closer to reality is more
+       complicated and takes the following form:
+                                       v = k1 [H2 O2 ][Cu] + k2 [Cu]
+
+P2.5   Using the data from P2.3, evaluate the dependence of v on [H2O2] as a linear function to find
+       the slope and the intercept. Write down both answers with 4 significant figures. If you cannot
+       find constants a and b, use the value 11.50 for both a and b in further calculations.
+
+        Answers (do not include the calculation, but include units):
+
+           v = a[H2 O2 ] + b            a = 0.1010 min−1                  b = 1.488 mmol dm−3 min−1
+
+
+
+P2.6   Use the numeric values from P2.5 to evaluate the rate constants k1 and k2. Write down their
+       values with 3 significant figures.
+
+        Answers (including units):
+                  k1 = 1.01 min−1 mmol−1 dm3                       k2 = 14.9 min−1
+
+        Calculations:
+                  k1 [Cu] = a  k1 = a / [Cu] = 0.1010 min−1 / (0.100 mmol dm−3)
+                  k2 [Cu] = b  k2 = b / [Cu] = 1.488 mmol dm−3 min−1 / (0.100 mmol dm−3)
+
+
+
+
+PRACTICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                          19

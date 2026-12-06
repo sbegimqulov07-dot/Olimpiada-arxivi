@@ -1,0 +1,68 @@
+                                                                             Q15-2
+Preparatory Problems (Theory)
+
+
+
+                                                                                             English (Official)
+
+
+
+
+     15.3    Calculate the change in standard Gibbs free energy at 298 K (Δ𝑟 𝐺0298𝐾 ) and the thermo-
+             dynamic equilibrium constant for the reaction of homogeneous isotope exchange in the
+             gas phase described above. Select how the thermodynamic equilibrium constant of this
+             reaction depends on temperature.
+             □ The constant increases with increasing temperature.
+             □ The constant decreases with increasing temperature.
+             □ Temperature has no effect on the constant.
+
+
+     15.4    For the closed system initially containing 0.5 mol of 16 O2 and 0.5 mol of 18 O2 , calculate
+             the equilibrium fractions of all isotopologues and parameter 𝛼.
+
+The time evolution of f34 in closed system is described by the following equation:
+
+                                                 𝑒𝑞     𝑒𝑞
+                                      𝑓34 (𝑡) = 𝑓34 − (𝑓34 − 𝑓34 (0))𝑒−𝑘⋅𝑡
+
+     15.5    Sketch how the parameter α and fractions of all isotopologues change with time in the
+             system described above during its way towards equilibrium isotopic distribution. If you
+             were unable to calculate the equilibrium distribution, assume that at 𝑓36
+                                                                                    𝑒𝑞    𝑒𝑞
+                                                                                       = 𝑓34    𝑒𝑞
+                                                                                             = 𝑓32 = 13 .
+
+
+Another form of oxygen in the gas phase is ozone O3 with possible isotopologues 16 O3 , 18 O16 O2 , 16 O18 O2 ,
+18
+   O3 . For some of the ozone isotopologues there are isomers having the same number of each isotopic
+atom but differing in their positions in the molecule. Such isomers are called isotopomers.
+
+     15.6    Select the number of isotopomers for each isotopologue of ozone. The ozone molecule
+             has bent (V-shape) geometry.
+
+                                                             number of isotopomers
+                  isotopologue          1                       2                   3
+                  16
+                       O3
+                  18
+                       O16 O2
+                  16
+                       O18 O2
+                  18
+                       O3
+
+
+
+
+     15.7    Calculate the number of possible microstates W for all ozone isotopologues.
+
+
+     15.8    For the following isotope exchange reaction between ozone molecules in gas phase,
+
+                                            16                  16           18
+                                                 O3 + 18 O3 ⇌ 18 O O2 + 16 O O2
+             Calculate the change in standard entropy (Δ𝑟 𝑆 0 ), the change in the standard Gibbs free
+             energy at 298 K (Δ𝑟 𝐺0298𝐾 ) and the thermodynamic equilibrium constant. If you were un-
+             able to calculate the number of possible microstates of the ozone isotopologues, assume
+             that W = 1 for 16 O3 and 18 O3 and W = 4 for other isotopologues.

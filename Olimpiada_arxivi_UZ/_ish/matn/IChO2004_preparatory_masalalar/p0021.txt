@@ -1,0 +1,52 @@
+Problem 12: Metal Nanoclusters
+
+Nanometer-sized metal clusters have different properties than the bulk materials. To
+investigate the electrochemical behaviour of silver nanoclusters, the following
+electrochemical cells are considered:
+(on the right-hand side: half-cell with the higher potential)
+(I)    Ag(s)/ AgCl (saturated) // Ag+ (aq, c = 0.01 mol L-1)/ Ag(s)       U1 = 0.170 V
+(II)   Pt/ Agn(s, nanoclusters), Ag+ (aq, c = 0.01 mol L-1) // AgCl (saturated)/ Ag(s)
+        a) U2 = 0.430 V for Ag10 nanoclusters
+        b) U3 = 1.030 V for Ag5 nanoclusters
+12.1 Calculate the solubility product of AgCl.
+
+Ag5- and Ag10-nanoclusters consist of metallic silver but nevertheless have standard
+potentials different from the potential of metallic bulk silver.
+12.2 Calculate the standard potentials of the Ag5 and Ag10 nanoclusters.
+12.3 Explain the change in standard potential of silver nanoclusters with particle sizes
+     ranging from very small clusters to bulk silver.
+12.4 What happens if you put
+      a) the Ag10 clusters and – in a second experiment – the Ag5 clusters , into an
+          aqueous solution of pH = 13 ?
+      b) the Ag10 clusters and – in a second experiment – the Ag5 into an aqueous
+          solution of pH = 5
+      c) both clusters together into an aqueous solution having a pH of 7 with
+          c(Cu2+) = 0.001 mol L-1 and c(Ag+) = 1·10-10 mol L-1 ? Calculate.
+         What happens if the reaction proceeds (qualitatively)?
+
+E0(Ag /Ag+) = 0.800 V
+E0(Cu/ Cu2+) = 0.345 V
+T= 298.15 K
+
+
+
+
+Problem 13: Absorption of Light by Molecules
+
+Absorption of light by molecules is the first step of all photochemical reactions. The Beer -
+Lambert law relates the absorbance A of a solution containing an absorbing species of molar
+concentration c with the optical path length d:
+          P0
+A = log      = εcd     ε is the molar absorptivity (also called extinction coefficient).
+          P
+                                                                                       c
+Light can be considered as a stream of photons, each carrying an energy of E = h ;
+                                                                                       λ
+h is Planck’s constant, λ is the wavelength and c the speed of light .
+
+A solution with a dye concentration of c = 4 · 10-6 mol L-1 has a molar absorptivity of
+ε = 1.5 · 105 mol-1 L cm-1. It is illuminated with green laser light at a wavelength of 514.5 nm
+and with a power of P0 = 10 nW.
+
+
+                                                                                             19

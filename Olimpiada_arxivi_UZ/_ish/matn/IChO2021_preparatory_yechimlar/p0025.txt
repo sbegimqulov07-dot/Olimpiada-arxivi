@@ -1,0 +1,51 @@
+    From these results, the absorbance at 500 nm originating from MR can be calculated to be 0.460
+    – 0.011 – 0.093 = 0.356.
+    By considering the concentration of the protonated form of MR, [HA−]MR, and that of the
+    deprotonated form, [A2−]MR, which is 1.547 × 10−5 mol L−1 – [A2−]MR, the following equation is
+    obtained:
+                      35000 [HA−]MR + 4000 (1.547 × 10−5 – [HA−]MR) = 0.356
+    By solving the above equation, the values [HA−]MR = 9.49 × 10−6 mol L−1 and [A2−]MR = 5.98 ×
+    10−6 mol L−1 are obtained.
+    By substituting these results into the definition of the acid dissociation constant of MR:
+              10−5.1 = [H+] [A2−]MR / [HA−]MR → [H+] = 1.26 × 10−5 mol L−1, pH = 4.9
+
+(2) The pH of the solution is estimated to be 6–8 because the color of the solution is green. In this pH
+    region, it is reasonable to assume that all the PP exists as HA−. However, it is difficult to estimate
+    the ratios of the protonated forms of the other indicators in this pH region. From Table 4, we can
+    see that the absorbance at 650 nm is governed by the deprotonated form of BTB. Although the
+    A2− form of TB also contributes to the absorption, this contribution will be negligible because the
+    concentration of TB is one order of magnitude smaller than that of BTB.
+    The following equation is then obtained for the concentration of the deprotonated form of BTB,
+    [A2−]BTB:
+                                         10000 [A2−]BTB = 0.089
+    By solving the above equation, the values [A2−]BTB = 8.9 × 10−6 mol L−1 and [HA−]BTB = 2.669 ×
+    10−5 mol L−1 – [A2−]BTB = 1.78 × 10−5 mol L−1 are obtained.
+    By substituting these results into the definition of the acid dissociation constant of BTB:
+               10−7.1 = [H+] [A2−]BTB / [HA−]BTB → [H+] = 1.59 × 10−7 mol L−1, pH = 6.8
+    From this pH, the ratio of TB that exists in the form of A2− can be calculated to be 0.8%. This
+    confirms that the absorption of the A2− form of TB at 650 nm is negligible.
+
+(3) The pH of the solution is estimated to be 8–11 because the color of the solution is blue.
+    Additionally, based on the significant increase of the absorbance at 500 nm originating from the
+    A2− form of PP, the pH of the solution is estimated to be 10–11. In this pH region, it is reasonable
+    to assume that all TB, MR, and BTB exist as A2−. Therefore, it is only necessary to focus on the
+    HA−/A2− ratio of PP. Similar to the case of Q2-1, let us use the absorbance at 500 nm so that we
+    can ignore the HA−/A2− ratio of BTB. The contributions to the absorbance of the solution at 500
+    nm from TB, MR, and BTB are as follows:
+       TB: ε (A2−, 500 nm) = 3500, concentration: 3.572 × 10−6 mol L−1 → Absorbance: 0.013
+       MR: ε (A2−, 500 nm) = 4000, concentration: 1.547 × 10−5 mol L−1 → Absorbance: 0.062
+         BTB: ε (500 nm) = 3500, concentration: 2.669 × 10−5 mol L−1 → Absorbance: 0.093
+    From these results, the absorbance at 500 nm originating from PP can be calculated to be 0.645 –
+    0.013 – 0.062 – 0.093 = 0.477.
+    The following equation is then obtained for the concentration of the deprotonated form of PP,
+    [A2−]PP:
+                                          6000 [A2−]PP = 0.477
+    By solving the above equation, the values [A2−]PP = 7.95 × 10−5 mol L−1 and [HA−]PP = 1.047 ×
+    10−4 mol L−1 – [A2−]PP = 2.52 × 10−5 mol L−1 are obtained.
+    By substituting these results into the definition of the acid dissociation constant of PP:
+                10−9.7 = [H+] [A2−] / [HA−] → [H+] = 6.32 × 10−11 mol L−1, pH = 10.2
+
+
+
+
+                                                   23

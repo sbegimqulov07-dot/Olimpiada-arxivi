@@ -1,0 +1,55 @@
+              N        N
+
+          F                F
+
+
+
+d)   Since SbF5 is a strong Lewis-acid, the formula of the anion of B is SbF6–. Since it
+     contains one anion, B contains only one Sb atom. Hence the molar mass of the
+     compound is M(Sb)/0.4306 = 282.75 g/mol. The nitrogen content is 282.75 g·0.0991
+     = 28 g, the rest (133 g) is fluorine. From these data, the empirical formula is SbN2F7.
+
+e)   The anion of B is SbF6–, so the molecular formula of B is [N2F+][SbF6–]. The
+     resonance structures of the cation are:
+
+                                    +
+          N       N+                N        N
+                           F                             F
+
+
+
+     The bond angle would be 180° in the first and less than 120° in the second individual
+     contributing structure.
+
+f)   If the formula of the nitrogenous oxide is NaOb, the following equation can be written:
+         aM (N)
+                     = 0.6365
+     aM (N) + bM (O)
+     From here a = 2b, so the molecular formula of the nitrogenous oxide is N2O.
+          –                                          –
+      N       +
+              N        O        N       N+       O
+
+
+g)   The amount of N2O formed is 1.14 mmol. The amount of B is 0.3223 g / 282.75 g
+     mol–1 = 1.14 mmol. The oxygen atom comes from the water molecule; this leaves two
+     hydrogen atoms which can form HF with fluoride ions:
+     [N2F+][SbF6–] + H2O → N2O + 2 HF + SbF5
+     SbF5 undergoes hydrolysis in dilute aqueous solution, but the reaction can lead to
+     various products: e.g., SbF5 + H2O → SbOF3 + 2HF
+
+h)   The anion of C is SbF6–. If C contains n anions per cation and the cation contains x N
+     atoms, then the nitrogen and antimony content is:
+           xM (N)
+                         = 0.2290
+     xM (N) + nM (SbF6 )
+          nM (Sb)
+                         = 0.3982
+     xM (N) + nM (SbF6 )
+     Dividing the first equation by the second, we obtain n = 5x. From this the formula of C
+     is [N5+][SbF6–].
+
+
+
+
+56

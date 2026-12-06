@@ -1,0 +1,71 @@
+                                                                                             Q3-7
+Theory
+
+
+
+                                                                                                           English (Official)
+
+
+  3.7    Derive a rate equation of the enzyme inactivation process consistent with all                             6.0 pt
+         the experimental observations.
+         SOLUTION:
+         It is seen that the first half-lives are inversely proportional to the catechol con-
+         centration:
+                   [E]0         1
+         𝑡1/2 = √ 2𝑘    = 𝑘 [catechol]
+                       obs            cat   0
+
+                                                                       −1       3       −1
+         From this equation, kcat is calculated as 7.1 mol dm min . The change in
+         enzyme concentration is given as a function of time:
+         [E](𝑡) = [E]0 − [E]20 (𝑘cat [catechol]0 )2 𝑡2
+
+         The rate of enzyme inactivation is:
+         𝑟inact (𝑡) = −[E]0 (𝑘cat [catechol]0 )2 𝑡
+         One way to calculate this is based on the definition of reaction rate, i.e. change
+         in concentration divided by change in time:
+                                                [E]𝑡 −[E]𝑡                                         2   2
+         𝑟inact ( 𝑡1 +𝑡
+                     2 )
+                       2
+                                      =     −      2
+                                                  𝑡2 −𝑡1
+                                                           1
+                                                               =   − [E]20 (𝑘cat [catechol]0 )2 𝑡𝑡1 −𝑡
+                                                                                                    −𝑡
+                                                                                                       2
+                                                                                                             =
+                                                                                                   2   1
+         [E]0                  2
+          2 (𝑘cat [catechol]0 ) (𝑡1 + 𝑡2 )
+         Re-labeling with 𝘵 = 𝘵𝟣 +𝘵𝟤 gives as a function of t.
+                                     𝟤
+
+
+
+
+         This cannot be a rate equation, as it contains time explicitly. However, from the
+         independent experiments, it is known that the catechol reacts with the oxygen
+         present to give o-quinone. As the initial enzyme concentration is much smaller
+         than the catechol concentration, the latter can be considered constant within
+         the time frame of the experiment ([catechol]− −[catechol]0 at any time instant). If
+         this is true, the time dependence of the o-quinone formation can be described
+         with a linear function:
+         [𝑜-quinone] = 𝑘catechol [catechol]0 𝑡
+
+         As the first half-lives are inversely proportional to the catechol concentration the
+         rate law can be written containing both the catechol and the o-quinone concen-
+         tration without the appearance of time:
+                               𝟤
+         𝘳inact = [E]𝟢 𝘬(𝘬cat ) [catechol][𝘰-quinone] = 𝘬2nd [catechol][𝘰-quinone]
+                           catechol
+
+
+         Important elements in marking:
+         Connection between catechol concentration and kobs (1 point)
+         Calculating the rate from the parabolic concentration-time kinetic curve (1
+         point)
+         Recognizing that [catechol]2 is not a good option because it would imply deac-
+         tivation without the presence of oxygen. (1 point)
+         Recognizing the role of o-quinone. (1 point)
+         Maximum points if the correct rate law is given without any derivation shown.

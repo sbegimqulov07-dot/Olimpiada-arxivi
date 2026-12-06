@@ -1,0 +1,48 @@
+2. Apply the solution of unknown protein. After the peak is registered, stop the peristaltic
+pump, close column outlet and turn off the UV-cord.
+
+
+Questions
+
+
+1. Correlate chromatographic peaks with substances you applied to the column. Complete
+the table:
+
+Standard solution                     Number of peak (in the order of appearance)
+number                            1                          2                      3
+          1
+          2
+
+2. What is the void volume of your column? Explain.
+
+
+3. Calculate the volume of the chromatographic column.
+
+
+4. Calculate the availability coefficient Kav for all proteins using formula
+                                                   Vr - V0
+                                          K av =
+                                                   Vc - V0
+Vr is elution volume for sample molecule, Vo is the void volume, Vc is the column volume.
+
+
+5. Plot the calibration curve as the dependence of Kav on log(MW) using the data obtained
+for four standard proteins.
+
+
+6. Determine MW for the unknown protein.
+
+
+7. Another important characteristic of a column is the exclusion limit, Mr, which is defined
+as the molecular mass of the smallest molecule excluded from the pores. Calculate this
+parameter by finding the intercept of the extrapolated linear part of the calibration curve
+with the log(MW) axis.
+
+
+8. Estimate the elution volume for low molecular weight substances if applied to the col-
+umn under consideration. Provide an explanation.
+
+
+
+
+                                               83

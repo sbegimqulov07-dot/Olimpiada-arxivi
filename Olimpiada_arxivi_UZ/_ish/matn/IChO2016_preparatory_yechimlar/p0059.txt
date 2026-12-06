@@ -1,0 +1,50 @@
+40th International Chemistry Olympiad                                    Preparatory Problems
+
+     Material balance: [H2SO4]total = [HSO4−] + [SO42−], and [NaOH]total = [Na+]
+     Charge balance: [H3O+] + [Na+] = [HSO4−] + 2[SO42−] + [OH−]
+     Kw = [H3O+]·[OH−] = 10−14
+            [H3 O + ] ⋅ [SO 24− ]
+     K 2a =
+                [HSO −4 ]
+     [H3O+] = 2.76·10−7 mol/dm3                              pH = 6.56
+
+h)   In the mixture [H3A]total = 4.145·10−5 mol/dm3 and [NaOH]total = 5.00·10−5 mol/dm3, so
+     this solution contains: [NaH2A]total = 3.29·10−5 mol/dm3 and [Na2HA]total =
+     8.55·10−6 mol/dm3
+            [H3O+ ] ⋅ [HA 2− ] [H3O+ ] ⋅ ([Na2HA]total + [H3O+ ])
+     K 2a =                   =
+               [H2 A − ]           [NaH2 A]total − [H3O+ ]
+     [H3O+] = 2.00·10−5 mol/dm3                              pH = 4.70
+
+i)   In the mixture [HAc]total = 3.375·10−4 mol/dm3 and [HCl]total = 5.00·10−5 mol/dm3,
+     Material balance: [HAc]total = [Ac−] + [HAc] and [HCl]total = [Cl−]
+     Charge balance: [H3O+] = [Ac−] + [Cl−]
+            [H3 O + ] ⋅ [ Ac − ]
+     Ka =
+                [HAc ]
+     [H3O+] = 9.99·10−5 mol/dm3                              pH = 4.00
+
+j)   In mixture [H2SO4]total =2.512·10−5 mol/dm3 and [HCl]total = 5.00·10−5 mol/dm3
+     Material balance: [H2SO4]total = [HSO4−] + [SO42−] and [HCl]total = [Cl−]
+     Charge balance: [H3O+] = [HSO4−] + 2[SO42−] + [Cl−]
+              [H3 O + ] ⋅ [SO 24− ]
+     K 2a =
+                  [HSO −4 ]
+     [H3O+] = 1.00·10−4 mol/dm3                              pH = 4.00
+
+
+Problem 8
+
+a)   From the ionic product: [HF2–] = [H2F+] =         8.0·10 −12 = 2.8·10–6 mol/dm3
+     [HF] = ρ / M(HF) = 50.1 mol/dm3.
+     The autodissociation causes a negligible change in [HF], hence the requested
+     fraction is [H2F+]/[HF] = 5.65·10–8.
+
+b)   2 HF + H2O = H3O+ + HF2–
+     SiO2 + 6 HF = SiF6– + 2 H3O+
+     CH3COCH3 + 2 HF = [CH3–COH–CH3]+ + HF2–
+
+c)   The equations describing the system are:
+     [HF]total = [HF] + [F–] + 2·[HF2–] (fluorine balance)
+
+Budapest, Hungary, 12-21 July 2008                                                        59

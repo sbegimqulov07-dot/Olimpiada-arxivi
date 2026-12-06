@@ -1,0 +1,62 @@
+Problem 15. Sulfur in hot springs and volcanoes
+
+1.   Molecular weight of CdS = 144.482
+     CdS 9.50 [mg] = (9.50 / 144.482) = 6.58×10–5 [mol] → number of moles of H2S
+     According to the reaction equation: I2 + 2 S2O32– → 2 I– + S4O62–, the number of moles of S2O32–
+     is:
+     2.50×10–2 × (7.30×10–3) × 2 = 3.65×10–4 [mol]
+     The mass of sulfur is: (6.58×10–5 + 3.65×10–4 × 2) × 32.068 = 255.2 × 10–4 [g] = 25.5 [mg]
+     Accordingly, the mass of sulfur in 1 kg of hot spring water is 255 [mg kg–1]
+     Answer: 255 mg kg–1
+
+2.   H2S ⇄ H+ + HS–: K1 = 9.50×10–8
+           [H A ][HS – ]
+     𝐾$ =
+             [H( S]
+     HS ⇄ H+ + S2– : K2 = 1.30×10–14
+        –
+
+           [H A ][S (– ]
+     𝐾( =
+             [HS – ]
+     pH = 8.00 corresponds to [H+] = 1.00×10–8 [mol L–1]
+
+     Accordingly,
+                 [07 ][y.– ]       $.!! × $!–D × $.!! × $!–D
+     [HS – ] =                 =                               = 7.692 × 10–* [mol L–1], and
+                    J.                   $.* × $!–,1
+                 [07 ][0y– ]       [0 ] [y.– ]
+                                     7 .          ($.!! × $!–D ). × $.!! × $!–D
+     [H( S] =
+                     J,
+                               =     J, J.
+                                               =     C.+ × $!–D × $.* × $!–,1
+                                                                                  = 8.097 × 10–& [mol L–1]
+     Thus, [S2–] + [HS–] + [H2S] = 1.00×10–8 + 7.692×10–3 + 8.097×10–4 = 8.502×10–3 [mol L–1]
+     The amount of S atoms derived from S2–, HS–, and H2S is:
+     8.502 × 10–3 × 32.068 = 2.7274 × 10–1 [g] = 272.74 [mg].
+     The hot spring water contains 5.90 mg of S2O32–, and the mass of the S atoms from S2O32– is:
+     5.90 × (64.136 / 112.1342) = 3.375 [mg]
+     Finally, the total amount of sulfur is 272.74 + 3.375 = 276.12 [mg]
+     Answer: 276 mg kg–1
+
+3.   When the volcanic gas is absorbed by the aqueous solution of I2/KI, both the following reactions
+     occur:
+     H2S + I2 + 2 OH–→ S + 2 H2O +2 I–
+     SO2 + I2 + 4 OH– → SO42– + 2 I– + 2 H2O
+     Thus, both H2S and SO2 should react with I2 in a 1:1 ratio.
+     In the titration test in beaker B, the residual I2 should react with sodium thiosulfate as follows:
+     I2 + 2 S2O32– → 2 I– + S4O62–
+     The number of moles of sodium thiosulfate consumed is 2.00 ×10–2 × (73.0×10–3) = 1.46 × 10–3
+     [mol]. Accordingly, the residual amount of I2 in beaker B is 1.46 × 10–3 / 2 = 7.30 × 10–4 [mol].
+     Based on these calculated values, the amount of residual I2 in the initial absorption solution (1.00
+     L) is 7.30 × 10–3 [mol].
+     Because the absorption solution contains 2.00 × 10–2 [mol L–1] × 500 [mL] = 1.00 × 10–2 [mol] of
+     I2 before the absorption, 1.00 × 10–2 [mol] – 7.30 × 10–3 [mol] = 2.70 × 10–3 [mol] of I2 was
+     consumed through the gas absorption.
+     Additionally, 41.5 mg of BaSO4 (molecular weight: 233.3926), i.e., (41.5 × 10–3) / 233 = 1.778 ×
+     10–4 [mol] of BaSO4, was obtained from the reaction in beaker A, meaning that 1.778 × 10–4 × 10
+     = 1.778 × 10–3 mol of SO2 reacted in the absorption solution. Accordingly, when the volcano gas
+     was absorbed into the solution, 1.778 × 10–3 mol of I2 was consumed in the absorption solution.
+
+                                                                 32

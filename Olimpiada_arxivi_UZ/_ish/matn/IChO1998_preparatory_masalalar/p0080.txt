@@ -1,0 +1,52 @@
+30th International Chemistry Olympiad Preparatory Problems
+i).   Dodecahedrane features 11 rings. This yields the correct chemical formula of
+      C20H20 upon implementation of m = 2(n + 1 – r – d).
+                               H                             H
+                               C                             C
+                                             H
+                                             C
+                                   CH                  CH
+
+                                             CH
+                             HC                               CH
+                                       CH           CH
+
+
+                             CH                               CH
+                                        CH        CH
+                     HC                                             CH
+                                   C                     C
+                                   H                     H
+                                             CH
+
+
+
+                                             C
+                                             H
+
+
+j).   Sixty C atoms, each with 3 nearest neighbours, yields 90 C-C bonds (60 × 3 yields
+      double the number – this effectively counts each bond twice). Each C atom has a
+      valence requirement for 4 bonds – so one bond to each C must be double.
+      Therefore d = 30 (again, each bond has two ends!). From the formula, we know
+      that n = 60 (C atoms) and m = 0 (H atoms), so r (rings) must be 31.
+      If 12 rings are pentagons, then 19 rings must be hexagons. However, by analogy
+      with the other cage structures (cubane and dodecahedrane), or by inspection of a
+      soccerball, it can be seen that C60 possesses 32 faces (in a geometric sense), and
+      that 20 of these faces are hexagons. One of the faces on the C60 surface does not
+      correspond to a 'true ring', but any assignment of either a pentagon or a hexagon
+      as the 'illusory' ring is quite arbitrary. We can't state unambiguously how many
+      pentagonal or hexagonal rings are present!
+
+PROBLEM 15.
+a).           CO2 (g)                            CO2 (aq)                    (1)
+              CO2 (aq) + H2O                     HCO3– (aq) + H+ (aq)        (2)
+              HCO3– (aq)                         CO32– (aq) + H+ (aq)        (3)
+
+      Note that an additional equilibrium
+              CO2 (aq) + H2O                     H2CO3 (aq)
+      can be introduced to account for the separate existence of dissolved CO2 and
+      aqueous carbonic acid, but such an equilibrium is not strictly necessary to explain
+      the reaction chemistry of carbonate in water.
+
+66                                                           Melbourne, Australia, July 1998

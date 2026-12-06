@@ -1,0 +1,44 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem 11. Weak and strong cation exchange resin
+11.1 At the beginning, all cation exchange sites are occupied with Na+ ions. Weak acetic acid
+     exchanges all the weakly bound Na+ ions (weak cation exchange sites) and some of the
+     strongly bound Na+ ions (strong cation exchange sites). The amount of Na+ in solution A is
+     n1. When the resin is rinsed with a neutral solution of Mg2+ ions, all ions at the strong cation
+     exchange sites are exchanged for Mg2+. Thus, solution B contains n2 moles of Na+ and n3
+     moles of H+.
+      The electrode potential is linearly proportional to the logarithm of concentration; i.e. for
+      sodium ion selective electrode E = k + S log10[Na+]. Based on a two-point calibration, we
+      get the following equations
+      −0.2283 = k + S log(0.0100)       and      −0.3466 = k + S log(0.00010)
+      Solving the system of equations, we get k = −0.1100 V and S = 0.05915 V.
+      The amounts of Na+ ions in solutions A (VA = 1 000 cm3) and B (VB = 500 cm3) are
+                           𝐸1 −𝑘          −0.2313−(−0.1100)
+      𝑛1 = 𝑉A 𝑐Na,A = 𝑉A 10 𝑆 = 1 × 10         0.05915        = 8.90 mmol
+                           𝐸4 −𝑘              −0.2534−(−0.1100)
+      𝑛2 = 𝑉B 𝑐Na,B = 𝑉B 10 𝑆 = 0.5 × 10           0.05915        = 1.88 mmol
+      The alkalimetric titration is based on 1:1 stoichiometry of the reaction of OH− (titration agent)
+      and H+ (titrant). Then amount of H+ ions in solution B (Va is an aliquot of 100 cm3) is
+                               𝑉                              0.500
+      𝑛3 = 𝑉NaOH × 𝑐NaOH × 𝑉B = 0.0125 × 0.1000 × 0.100 = 6.25 mmol
+                                a
+
+      Ion exchange capacities of the strong and weak ion exchange resins (V0 = 4 cm3)
+                              𝑛2 + 𝑛3   1.88 + 6.25
+      𝑄V,SO3H = 𝑄V,strong =     𝑉0
+                                      =      4
+                                                    = 2.033 mmol cm−3
+                              𝑛1 − 𝑛3   8.90 − 6.25
+      𝑄V,COOH = 𝑄V,weak =             =             = 0.662 mmol cm−3
+                                𝑉0           4
+
+11.2 The total ion exchange capacity is
+      𝑄V,total = 𝑄V,SO3H + 𝑄V,COOH = 2.033 + 0.662 = 2.695 mmol cm−3
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                          www.50icho.eu       21

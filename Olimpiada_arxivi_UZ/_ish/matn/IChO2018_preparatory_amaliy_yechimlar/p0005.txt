@@ -1,0 +1,43 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Problem P2. Determination of a carbonate rock composition
+Provide a powdered sample prepared by mixing carbonates, so that the sample composition
+corresponds to the typical values for a dolomite rock. The typical values are (in %, w/w): dolomite
+65–75%, calcite 6–10%, ankerite 5–8%, other compounds 10–20% (use sodium bicarbonate).
+P2.1 The following calculation is performed for a pure dolomite sample weighing m0 = 0.7654 g.
+     Dolomite (abbreviation “dol”), CaMg(CO3)2
+      n0 = m0 / M(dol) = 0.7654 g / 184.41 g mol−1 = 4.151 × 10−3 mol
+                     CaMg(CO3)2 + 4 HCl → CaCl2 + MgCl2 + 2 H2O +2 CO2
+      n(HCl) = 4 × n0 = 1.660 × 10−2 mol
+      V(HCl) = n(HCl) / c(HCl) = 0.01660 mol / 3 mol dm−3 = 5.53 × 10−3 dm3
+      10% excess of the calculated volume of the HCl solution used for the quantitative
+      decomposition of the sample: 1.1 × 5.53 × 10−3 dm3 = 6.08 × 10−3 dm3
+P2.2 The pH will be estimated from the content of a strong acid. The rest of the compounds are
+     weak acids, the influence of which is suppressed by the presence of the strong acid. The
+     excess volume of 3 M HCl is (6.08 – 5.53) cm3 = 0.55 cm3, which is diluted to 250 cm3:
+      [H+] = c(HCl) × V(HCl) / V0 = 3 mol dm-3 × 0.55 cm3 / 250 cm3 = 0.007 mol dm−3
+      pH = −log[H+] = 2.2
+P2.3 Boiling the reaction mixture in step 1 removes dissolved carbon dioxide.
+P2.4 In step 2, iron is oxidized to Fe3+ and the excess of peroxide is removed as it would oxidize
+     the indicators.
+P2.5 Iron oxidized to Fe3+ is separated by precipitation as a hydroxide.
+P2.6 The reaction of EDTA with metal ions has the stoichiometry 1 : 1 in each case.
+     (Abbreviations: “ank” = ankerite; “dol” = dolomite; “cal” = calcite, “admix” = inert impurities)
+      Content of ankerite in % (w/w), from step 3
+      n(Fe) / n(EDTA) = 1/1
+      Ankerite is the only source of iron and contains one iron atom per molecule.
+      n(ank) = n(Fe) = V2 × c(EDTA) × V0 / V1
+      m(ank) = n(ank) × M(ank); M(ank) = 215.95 g mol−1
+      w(ank) = m(ank) / m0
+      Content of dolomite in % (w/w), from steps 5 and 6
+      n(Me2+) / n(EDTA) = 1/1
+      n(Ca+Mg) is determined in step 5, n(Ca) is determined in step 6
+      n(Mg) is determined as the difference from steps 5 and step 6
+      Dolomite is the only source of magnesium and contains one magnesium atom per molecule.
+      n(dol) = n(Mg) = n(Ca+Mg) − n(Ca)
+
+
+SOLUTIONS TO THE PREPARATORY PROBLEMS: PRACTICAL                     www.50icho.eu           4

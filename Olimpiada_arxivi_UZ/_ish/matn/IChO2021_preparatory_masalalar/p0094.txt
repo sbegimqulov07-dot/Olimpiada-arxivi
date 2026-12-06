@@ -1,0 +1,35 @@
+Problem 28. Onion-like complexes
+
+As shown below, cyclic molecules composed of alternating benzene and alkyne moieties can form an
+onion-like concentric complex if a suitable pair of ring-sizes is chosen.
+
+
+
+
+1.   For n = 6, calculate the length of the outer perimeter of the ring-shaped molecule. A list of relevant
+     bond-length values is shown below. Consider the benzene ring as a regular hexagon. In addition,
+     calculate the diameter under the assumption that the ring is a true circle.
+
+
+
+
+2.   For n = 9, calculate the length of the outer perimeter and the diameter under the same assumptions
+     as in Q1.
+
+3.   Ring 1 (n = 6) and ring 2 (n = 9) can form a concentric complex in chloroform. Calculate the
+     width of the interspace between the two rings (ignore the volume of the atoms).
+
+4.   From A-C shown below, choose all the possible configurations of the benzene rings in the
+     complex of 1 and 2 when viewed vertically relative to the ring plane. Here, a benzene ring is
+     regarded as a circle with a diameter of 0.74 nm.
+
+
+
+
+5.   Similar to the case of the encapsulation of 1 by 2, C60 can be encapsulated by ring 1. Estimate the
+     diameter of C60 under the same assumptions for 1 and 2 regarding the interspace.
+
+
+
+
+                                                    91

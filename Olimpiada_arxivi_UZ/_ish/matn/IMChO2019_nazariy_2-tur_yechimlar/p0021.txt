@@ -1,0 +1,42 @@
+53rd International Mendeleev Olympiad, 2019                                                  Saint Petersburg
+2nd theoretical tour                                                                                Solutions
+      According to the data on symmetry and general reasoning of steric hindrances, phenyl
+residues with Se atoms cannot be in the same plane. So, in order to fulfill the symmetry conditions,
+only one confirmation is possible in which, the Ph-substituents at Se(1), Se(2) and Se(3) are on one
+side of the σ-ring plane, and the rest – on the other (see scheme 2).
+                                                  Literature.
+1. McCall, B. J.; et al. Dissociative Recombination of Rotationally Cold H3+. Physical Review A.
+2004, 70, 052716. doi:10.1103/PhysRevA.70.052716
+2. Li, X.; et al. Observation of All-Metal Aromatic Molecules. Science 2001, 291, 859. doi:
+10.1126/science.291.5505.859.
+3. Kuhn, A.; et al. Li NMR Spectroscopy on Crystalline Li12Si7: Experimental Evidence for the
+Aromaticity of the Planar Cyclopentadienyl‐Analogous Si56− Rings. Angew. Chem. Int. Ed., 2011,
+50, 12099. doi:10.1002/anie.201105081.
+4. Kuznetsov, A. E.; et al. Aromatic Mercury Clusters in Ancient Amalgams. Angew. Chem. Int.
+Ed., 2001, 40, 3369. doi:10.1002/1521-3773(20010917)40:18<3369::AID-ANIE3369>3.0.CO;2-Z.
+5. Zhang, X.; et al. PtZnH5−, A σ‑Aromatic Cluster. J. Phys. Chem. Lett. 2014, 5, 1596. doi:
+10.1021/jz500322n.
+6. Sagl, D. G.; et al. The Stable Singlet Ground State Dication of Hexaiodobenzene: Possibly a σ-
+Delocalized Dication. J. Am. Chem. Soc., 1988, 110, 5827. doi: 10.1021/ja00225a038.
+7. Martin, J. C.; et al. Sigma-delocalized aromatic species formed from cyclic arrays of hypervalent main-
+group element species. Pure and Applied Chemistry, 1990, 62, 547. doi:10.1351/pac199062030547.
+8. Lahiri, N.; et al. Hexaaminobenzene as a building block for a Family of 2D Coordination
+Polymers. J. Am. Chem. Soc., 2017, 139, 19. doi: 10.1021/jacs.6b09889.
+9. Breslow, R.; et al. Synthesis of the hexaaminobenzene derivative hexaazaoctadecahydrocoronene
+(HOC) and related cations. J. Am. Chem. Soc., 1984, 106, 6453. doi:10.1021/ja00333a076
+10. Miller, J. S.; et al. Crystal Structure of Hexaazaoctadecahydrocoronene Dication [HAOC]2+, a
+Singlet Benzene Dication. Science 1988, 240, 1185. doi: 10.1126/science.240.4856.1185
+11. Furukawa, S.; et al. Double aromaticity arising from σ- and π-rings. Communications Chemistry
+2018, 1, Article number: 60. doi: 10.1038/s42004-018-0057-4.
+
+
+Problem 2 (author Kandaskalov D.V.)
+1.    Grandisol has 2 chiral carbon atoms and realizes all 4 possible stereoisomers (0.25 points for
+each right structure and stereochemistry index, 1 point in total):
+             HO                    HO                       HO             HO
+
+                     1     2
+
+                      1S, 2R                  1R, 2R             1S, 2S             1R, 2S
+
+                                                       - 21 -

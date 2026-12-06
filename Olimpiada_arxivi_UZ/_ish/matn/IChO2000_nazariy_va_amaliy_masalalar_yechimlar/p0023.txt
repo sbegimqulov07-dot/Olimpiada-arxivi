@@ -1,0 +1,52 @@
+32nd IChO • Problem 5                                                                            Student Code
+
+This DNA fragment can be isolated and cloned by using the PCR method (polymerase
+chain reaction), in which a heat stable DNA polymerase enzyme multiplies the number of
+molecules of a specific piece of DNA in a cyclic process. Under optimal conditions the
+number of double-stranded DNA copies doubles in each cycle.
+
+Using the PCR method you perform 30 cycles starting from a single double stranded
+DNA molecule.
+
+2-10 Calculate the approximate mass of the DNA you obtain from this experiment.
+
+
+
+
+The bacteria-virus T4 enzyme - polynucleotide kinase (PNK) catalyzes the transfer of the
+terminal phosphate of ATP (-orthophosphate) to the 5'-hydroxyl termini of ribo- and
+deoxyribonucleotides:
+
+                                                        NH2
+     O      O      O                               N        N
+–    P O   P O                      O            N                                     O
+ O                 P    OCH2                           N           + HOCH 2                         Base
+     O–     O–     O–            H             H                                 H               H
+                             H                   H                           H                       H
+                                 OH            OH                                O               H
+                   ATP                                                               DNA
+
+                                                                                 NH2
+                             O            O                              N           N                      O
+                        –O   P O         P       OCH2         O        N       N           +       HO     P    OCH2      O        Base
+
+                             O–           O–            H           H                                       O–        H         H
+                                                    H                    H                                        H                 H
+                                                        OH          OH                                                O         H
+
+                                      ADP                                                                       5'-P-DNA
+
+
+PNK is commonly used to label DNA at the 5’-end with the radioactive phosphorus
+isotope 32P using ATP in which the -P (the outermost of the phosphorus atoms) is
+replaced with 32P. The amount of 32P and thus the amount of labelled DNA can be
+measured.
+
+A 10 µL solution containing double stranded DNA is labelled 100% with [-32P]ATP by
+PNK. 37 days ago, the specific activity of [-32P]ATP was 10 Ci/mmol or 370 ·109
+Bq/mmol. 32P has a half-life of 14.2 days, and during the decay a -particle is emitted.
+Now the labelled DNA emits 40000 -particles/s.
+
+
+
+Final version 17/09/09-13:21                                                                                                   23 of 56

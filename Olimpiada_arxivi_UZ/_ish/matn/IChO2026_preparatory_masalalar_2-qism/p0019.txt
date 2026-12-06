@@ -1,0 +1,48 @@
+                    The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 8. Step-by-step
+
+Uzbekistan's polymer industry is a growing sector, driven by domestic demand in construction,
+packaging, and agriculture. Polycondensation, also known as condensation polymerisation, leads
+to multiple important polymeric products and is known to proceed by a stepwise mechanism.
+
+Let’s consider a polymer produced by polycondensation of HO–A–OH and HOOC–B–COOH
+monomers. Such polymers, obtained via esterification reactions, are called polyesters. It is
+generally assumed that the reactivity of functional groups is independent of the length of the
+corresponding molecular chain.
+
+                                            Cat
+        nHO–A–OH + nHOOC–B–COOH → H[O–A–O–CO–B–CO]nOH + (2n − 1)H2O
+
+                               𝑑[OH]     𝑑[COOH]
+                           −         = −         = 𝑘[OH]𝑥 [COOH] 𝑦
+                                 𝑑𝑡         𝑑𝑡
+The Initial Rate Method was used to determine the kinetic order of the reaction.
+
+        Initial Rate / M·s−1                 [OH]0 / M                     [COOH]0 / M
+             2.70 × 10−4                       0.100                          0.100
+             1.08 × 10−3                       0.200                          0.200
+             1.62 × 10−3                       0.300                          0.200
+
+1.   Using the information above, calculate the values of k, x and y.
+It is reasonable to consider that the concentrations of the functional groups are equal, that is
+[OH] = [COOH] = C. Thus, the kinetic equation can be further simplified as:
+
+                                                𝑑𝐶
+                                            −      = 𝑘𝐶 𝑧
+                                                𝑑𝑡
+2.   Give the value of z in this case. Write the integrated kinetic equation.
+The Carothers equation relates the average degree of polymerisation (DP) of polymers with the
+degree of conversion, p, where C is the concentration of functional groups at a particular time and
+C0 is the initial concentration of those groups in monomers.
+
+                                                       𝐶0
+                                                𝐷𝑃 =
+                                                       𝐶
+3. Derive the Carothers equation DP = f(p).
+4. Find the dependence of DP on time, DP = f(t).
+5. Using the functions DP = f(t) and DP = f(p), present the relationship between p and t in a
+   linear form.
+
+                                                  30

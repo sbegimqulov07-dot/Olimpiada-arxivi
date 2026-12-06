@@ -1,0 +1,41 @@
+                      Solution - The Chemistry of Scent and Fragrance
+
+26.1
+
+The signs indicate in which direction the enantiomer rotates the plane of polarized light in a
+polarimetry experiment. By convention, the (+) sign is dextrorotatory (clockwise), the (–) sign
+is for compounds that have levorotatory (counter-clockwise) optical rotation.
+
+26.2
+
+
+
+
+26.3
+               a)   (R)-isomer is always (–)
+               b)   (S)-isomer is always (–)
+               c)   (R)-isomer is always (+)
+               d)   There is no relationship between the stereodescriptors.
+
+The (R) and (S) designation describes the absolute configuration of a specific stereocenter in
+the molecule, whereas the (+) and (–) prefixes describe a property of the molecule as a whole.
+There is no relationship between the R/S designation and the sign of its specific rotation, (+)
+or (–). We have to experimentally measure the optical rotation by polarimetry.
+
+26.4
+
+The measured optical rotation is –23°, which means it is levorotary. The major enantiomer in
+the mixture therefore has to be the (–)-carvone (the R-enantiomer).
+
+   𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑚𝑖𝑥) = [𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑆) × 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑆)] + [𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑅) × 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑅)]
+
+If we set 𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑆) = 𝑥, then 𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛(𝑅) = 1 – 𝑥 and
+
+               𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑚𝑖𝑥) = [𝑥 × 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑆)] + [(1– 𝑥) × 𝑅𝑜𝑡𝑎𝑡𝑖𝑜𝑛(𝑅)]
+
+We obtain:
+                             – 23 = [𝑥 × (+61)] + [(1– 𝑥) × (– 61) ]
+
+Solve for 𝑥:
+
+                                             𝑥 = 0.3114

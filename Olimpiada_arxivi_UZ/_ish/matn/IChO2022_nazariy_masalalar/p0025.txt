@@ -1,0 +1,72 @@
+                                                                                  Q5-2
+Theory
+
+
+                                               NLD-1 T-5 Q-2
+                                                                                           English (Official)
+
+
+The apparent rate constant (𝑘+ ) of the overall reaction is 6.63 × 105 L2 mol−2 min−1 at 600 K, and its ap-
+parent activation energy is 1.20 kJ mol−1 .
+
+    5.3     Calculate the rate constant (in L2 mol−2 min−1 ) of this reaction at 700 K.            2.0 pt
+
+
+
+The standard enthalpies of formation (Δf H−
+                                          m ) and standard entropies (Sm ) at 298.15 K are as follows:
+                                          ⊖−                           −
+                                                                       ⊖−
+
+
+
+
+                                                       NO(g)   O2 (g)   NO2 (g)
+                               Δ f 𝐻m−⊖−
+                                         (kJ mol−1 )   91.3              33.1
+                                −
+                               𝑆m⊖−
+                                    (J K−1 mol−1 )     210.8   205.2    240.1
+
+
+
+The standard reaction enthalpy and entropy changes of 2NO + O2 ⟶ 2NO2 can be regarded as temper-
+ature independent. All the gases are taken to be ideal for the following questions.
+
+    5.4     Calculate the thermodynamic equilibrium constant (𝐾𝑝−⊖− ) of this reaction at          4.0 pt
+            600 K.
+
+
+    5.5     Calculate the standard internal energy change Δr 𝑈m
+                                                              −
+                                                              ⊖−
+                                                                 (in kJ mol−1 ) of this reac-      3.0 pt
+            tion at 600 K.
+
+
+
+Experimental observation shows that the rate of the reaction of 2NO2 ⟶ 2NO + O2 is independent on
+the concentration of NO and O2 .
+
+    5.6     Deduce the expression of the rate for this reaction (the apparent rate constant        8.0 pt
+            could be directly used as 𝑘− ) and calculate the value of 𝑘− apparent at 600 K.
+            (If you failed to find the 𝐾𝑝−⊖− (600 K) in question 5.4, use 𝐾𝑝−⊖− (600 K) = 350.0)
+
+
+
+NO2 gas is introduced to a container with a fixed volume which is held at 600 K and allowed to reach
+equilibrium. 20 percent of the reactant is converted to NO and O2 . All the gases are taken to be ideal.
+
+    5.7     Calculate the total pressure of this reaction system at equilibrium. (If you failed    4.0 pt
+            to find the 𝐾𝑝−⊖− (600 K) in question 5.4, use 𝐾𝑝−⊖− (600 K) = 350.0)
+
+
+
+Part B
+
+Industrial exhaust is a main source of NOx . One of the approaches to reduce the emission of NOx is
+through the oxidation of NO to NO2 and the subsequent absorption of the formed NO2 by absorbents.
+However, because of the low concentration of NO in exhaust, its spontaneous oxidation in the atmo-
+sphere is too slow to meet the demand of industry. Generally, solid catalysts are used to accelerate this
+reaction. The NO oxidation proceeds on the surface of a specific catalyst (CatX) through the following
+mechanism (adsorption site is denoted as Site):

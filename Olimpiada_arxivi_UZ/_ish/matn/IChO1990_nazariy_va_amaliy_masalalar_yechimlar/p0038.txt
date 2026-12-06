@@ -1,0 +1,80 @@
+                                            ND
+                                   THE 22        INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+3.4 Derive an expression that relates the dissolved oxygen concentration in water
+                                            -3                      3
+      (expressed as mol dm ) to the volume in cm of thiosulphate added at the endpoint.
+      Determine that concentration for the water tested.
+
+                                                        3                   o
+Deduce the volume of oxygen (in cm ), determined at 0 C and at a pressure of 101,325
+Pa, contained in a litre of water (measured at ambient temperature). Give the
+temperature of the water.
+_______________
+
+
+SOLUTION
+       0                           0
+3.1 E (O2/H2O) > E (Mn(III)/Mn(II) at pH = 14
+
+
+3.2 O2 + 4 e + 2 H2O → 4 OH
+                     –                              –
+
+
+      Mn(OH)2 + HO → Mn(OH)3 + e
+                               –                            –
+
+
+      O2 + 4 Mn(OH)2 + 2 H2O → 4 Mn(OH)3
+
+
+      2 I → I2 + 2 e
+           –                   –
+
+
+                + e → Mn
+           3+        –                 2+
+      Mn
+                              → I2 + 2 Mn
+           –             3+                       2+
+      2 I + 2 Mn
+
+
+      I2 + 2 e → 2 I
+                 –             –
+
+
+
+           3 → S 4 O6 + 2 e
+                                             –
+      2 S2O2-       2-
+
+
+
+
+                3 → 2 I + S 4 O6
+                                        –
+      I2 + 2 S2O2-             2-
+
+
+
+
+3.4 1 mol O2 ≙ 4 mol Mn(II) ≙ 4 mol Mn(III)
+                                            –
+      4 mol Mn(III) ≙ 4 mol I ≙ 2 mol I2
+      2 mol I2 ≙ 4 mol S2O2-
+                          3
+
+
+            3 ) × V( S2O3 ) = 4 × c(O2) × 50
+      c( S2O2-          2-
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2             467
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,61 @@
+                                                   33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+      Using Arrhenius relation for temperature dependence of rate constant :
+                                   E
+                                  − a
+      k      =      A e            RT                                                             (10)
+
+      where Ea is the molar activation energy.
+
+                                  Ea  1   1 
+                              −         −    
+       k(T1 )                     R  T1 T2 
+                  =       e
+       k(T2 )
+
+
+                                               k(T2 )
+                                              ln
+                                               k(T1 )
+      i.e.           Ea           =     R                                                         (11)
+                                          1 1
+                                           − 
+                                            T1 T2 
+                        k 2 (310)
+      Now                                     =      2.0 ,           R = 8.31 J K−1 mol−1
+                        k1(285)
+
+      ∴                       Ea = 20.4 kJ mol−1
+
+c.    i.         The fraction of the enzyme that binds with the substrate is, from eq.
+                 (6):
+                 [ES]                    [S]                                                      (12)
+                              =
+                 [E]0                 K m + [S]
+                 where [S] is nearly equal to [S]0 in the initial stage of the reaction.
+
+                                                   3.0 x 10 −6 mol
+                 Now              [S]0 =                               =   3.0 x 10 − 3 M
+                                                     1 x 10− 3 L
+                 and          Km = 5.0 x 10−5 M
+
+
+                          [ES]                             3.0 x 10−3 M
+                 ∴                        =                                         =   0.98
+                          [E]0                     (5.0 x 10 −5 + 3.0 x 10 − 3 )M
+
+
+                 Nearly the whole of the enzyme is bound with the substrate.
+
+      ii.        From eq. (7),
+                 Integrating the equation gives,
+
+                 d[S]                   k 2 [E]0 [S]
+                              = −
+                  dt                    K m + [S]
+
+
+
+
+ Mumbai, India, July 2001                                                                                 61
+                                                                                                           61

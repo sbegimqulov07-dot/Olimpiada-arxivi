@@ -1,0 +1,34 @@
+                                                                                         Candidate: AAA-1
+
+
+and the π electron density for a system with N π electrons is:
+                                                     𝑁/2
+
+                                            𝜌(𝑥) = 2 ∑|𝜓𝑖 (𝑥)|2
+                                                     𝑖=1
+The four π wavefunctions, which correspond to the molecular orbitals of the π system, are depicted
+below (arbitrary order).
+
+
+
+
+6.   Sort the energies of the four π wavefunctions (EA, EB, EC and ED).
+
+
+                                        <            <            <
+
+
+7.   Give the labels (A, B, C or D) of the orbitals that are filled with electrons in butadiene.
+
+
+
+
+8.   Within model 3, give the values of the π wavefunctions 𝜓n for occupied levels at positions 0, L/4
+     and L/2, for n = 1 and n = 2, as a function of L.
+
+𝜓1 (0) =
+
+
+
+
+51st IChO – Theoretical Exam                                                                          10

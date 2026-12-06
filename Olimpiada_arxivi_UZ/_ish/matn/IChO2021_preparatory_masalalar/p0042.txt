@@ -1,0 +1,39 @@
+2-1. Consider the case where the initial concentration of HB solution is [HB]0 (= 0.35 mol L−1), the
+     concentration of C solution is [C]0 (= 3.2 mol L−1), the concentration of CH+ originating from the
+     solvent is [CH+]sol, and the volume of HB solution before the titration is V0 (= 7.3 mL). Write an
+     expression for CH and Cim in terms of V0, Vi, [HB]0, [C]0, and [CH+]sol. Assume that [CH+]sol does
+     not change during the titration.
+
+2-2. When 0.50 mL of the C solution was added, Ei was 0.796 V. Calculate the value of E°. Note that
+     the concentration of HB can be approximated as [HB] = CH − Cim.
+
+To analyze the obtained result, Figure 2 is replotted with (V0+Vi)exp(±EiF/RT) as the vertical axis
+(Figure 3).
+
+
+
+
+                               Figure 3. Replotted graphs of Figure 2.
+          (Left) Before the point of neutralization. (Right) After the point of neutralization.
+
+3.   When the C solution is added beyond the point of neutralization, there is an excess of C. In this
+     case, almost all the protons bind to C, and there are few protons that exist in the form of HB.
+
+3-1. Write an expression for [HB] beyond the point of neutralization in terms of CH, Cim, and Ks.
+     Assume that CH = [HB] + [CH+] ≃ [CH+], which holds when there is an excess of C.
+
+3-2. The slope of (V0+Vi)exp(−EiF/RT) as a function of Vi is 0.0271 beyond the point of neutralization.
+     Calculate Ks.
+
+Let us consider how to control the reaction rate of the following chemical reaction.
+
+
+
+                                                                                                  (S1)
+
+
+
+An amide bond is produced by the reaction between the amine and the active ester. In the following
+problems, assume that all of the produced N-hydroxysuccinimide (pKa = 6.0 in water) exists in the
+
+                                                   39

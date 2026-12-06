@@ -1,0 +1,36 @@
+     The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+5. So a trajectory that should be depicted needs to fit such criteria as starting from (0.5;0.5)
+   point and ending in (1;0) and (0;1) points:
+
+
+
+
+            [L ]−[D ]             [L ]−[D ]
+6. 𝑒𝑒1 = [L1 ]+[D1 ] , 𝑒𝑒2 = [L2 ]+[D2 ]
+                1   1              2     2
+
+
+    The total concentration of initial AA is defined as:
+                                                                                    1 + 𝑒𝑒1
+                [1] = [L1 ] + [D1 ], [2] = [L2 ] + [D2 ] ⇒ for instance [L1 ] =             [1]
+                                                                                       2
+                                              [LL] − [DD] [L1 ][L2 ] − [D1 ][D2 ]
+                              𝑒𝑒homo =                   =
+                                              [LL] + [DD] [L1 ][L2 ] + [D1 ][D2 ]
+                          1 + 𝑒𝑒1 1 + 𝑒𝑒2            1 − 𝑒𝑒1 1 − 𝑒𝑒2
+                                 ×        × [1][2] −        ×        × [1][2]
+                        =    2       2                  2       2
+                          1 + 𝑒𝑒1 1 + 𝑒𝑒2            1 − 𝑒𝑒1 1 − 𝑒𝑒2
+                                 ×        × [1][2] +        ×        × [1][2]
+                             2       2                  2       2
+       (1+𝑒𝑒 )(1+𝑒𝑒 )−(1−𝑒𝑒 )(1−𝑒𝑒 )           𝑒𝑒 +𝑒𝑒
+    = (1+𝑒𝑒1 )(1+𝑒𝑒2)+(1−𝑒𝑒1 )(1−𝑒𝑒2 ) = 1+𝑒𝑒
+                                           1   2
+            1           2     1         2     𝑒𝑒   1    2
+
+
+
+
+                                                       36

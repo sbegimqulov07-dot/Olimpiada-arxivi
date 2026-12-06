@@ -1,0 +1,31 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+27.8 Calculate the theoretical tritium (kH / kT) kinetic isotope effect for the oxidation of
+     zoniporide by aldehyde oxidase at 37 °C. The deuterium kinetic isotope effect for the
+     same reaction is 5.8. Consider the following approximations:
+       The harmonic oscillator approximation
+       Isotope exchange does not alter the rate determining step transition state structure
+       The KIE is solely affected by the 12C−H/D/T stretching vibration mode
+       The KIE is solely determined by zero-point vibrational energies (the role of higher
+        vibrational levels is negligible)
+m(1H) = 1.0078 amu; m(2H) = 2.0141 amu; m(3H) = 3.0160 amu; m(12C) = 12.0000 amu
+Hint: You need to calculate 1) the relevant reduced masses; and 2) the force constant for the
+C–H/D bond before you get to the final KIE calculation.
+
+Unfortunately, the kH/kD kinetic isotope effect of 5.8 for the oxidation of zoniporide by aldehyde
+oxidase does not translate into a more complex system. The degradation rate of 2H-zoniporide
+in human liver cells is only 1.9× lower than that of 1H-zoniporide. This is because aldehyde
+oxidase is not the only enzyme involved in zoniporide catabolism. Nonspecific cellular
+hydrolases, as well as cytochrome P450 enzymes compete with aldehyde oxidase for the
+degradation of zoniporide.
+27.9 Draw the two products of zoniporide hydrolysis by nonspecific cellular hydrolases.
+     Hint: Non-enzymatic aqueous alkaline hydrolysis under mild conditions would result in the
+     same products.
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu        59

@@ -1,0 +1,47 @@
+                   29th International Chemistry Olympiad Preparatory Problems
+
+          Note: There are two sources of chromate ions in solution.
+          Therefore, some of the lead chromate will precipitate from solution.
+
+                                       k spPbCrO4                    1.77 x 10-14
+   c)     SPbCrO4 = CrO42- =                               =
+                                3.00 x 10-7 + [CrO4 2- ]       3.00 x 10-7 + [CrO4 2- ]
+                               = 0.505 x 10-7 mol/L
+
+
+SOLUTION 42
+  Balance the reaction:
+
+          Fe +2 → Fe +3                                    MnO4- → Mn2+.
+          Fe +2 → Fe +3 + 1e-                              MnO4- → Mn2+ + 4H2O
+                                                           MnO4- + 8H+ → Mn2+ + 4H2O
+                                                           MnO4- + 8H+ + 5e- → Mn2+ + 4H2O
+
+
+          5 (Fe +2 → Fe +3 + 1e-)
+          1 (MnO4- + 8H+ + 5e- → Mn2+ + 4H2O)
+
+
+          Overall
+          5 Fe +2 + MnO4- + 8H+ → 5Fe +3 + Mn2+ + 4H2O
+
+
+
+   Calculate moles of Fe from the titration:
+
+
+          moles of Fe in sample 1:
+                         = (0.00749 L KMnO4) (0.0592 M KMnO4) (5 mol Fe / 1 mol KMnO4)
+                          = 2.217 x 10-3 mol Fe
+
+   Calculate weight percent Fe2O3 contained in the ore:
+
+          wt Fe2O3 sample 1 = (2.217 x 10-3 mol Fe) (1 mol Fe2O3 / 2 mol Fe) ( 2(55.847))
+                               + 3(15.9994) g Fe2O3 / mol Fe2O3) = 0.1770 g Fe2O3
+
+          wt % Fe2O3 sample 1 = 100 (0.1770 g Fe2O3 / 0.500 g ore) = 35.4 % Fe2O3
+
+
+
+
+   Montréal Canada, July 1997                                                                93

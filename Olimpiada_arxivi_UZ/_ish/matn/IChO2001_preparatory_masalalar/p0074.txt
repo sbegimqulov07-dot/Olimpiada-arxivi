@@ -1,0 +1,54 @@
+ 33rd International Chemistry Olympiad ∗ Preparatory Problems
+
+            28.5g
+                     −1
+                        x 76.1 J K −1 mol −1 x 12.0 K = 1445 J
+        18.015 g mol
+
+
+       2.       liquid at 0°C to ice at 0°C
+
+       q2 = 28.5 g x (−333.5) J g−1 = − 9505 J
+
+       3.        Ice at 0°C to ice at −12.0°C
+
+       q3 = number of moles x Cp (liquid water) x change of temp.
+
+                        28.5
+                =                −1
+                                    x 37.15 J K −1 mol −1 x (− 12.0 K )
+                    18.015 g mol
+
+                =    − 705.3 J
+
+                ∴          q     = q1 + q2 + q3 = − 8765 J
+
+       Since all the steps are at the constant pressure of 1.00 bar,
+        q   =    ∆H
+       But ∆H is independent of the path, i.e., it depends only on the end points.
+       Thus for the irreversible condensation of supercooled liquid to ice
+
+       q    =       ∆H = −8765 J
+
+c.     The actual irreversible path between the two end states of the system is
+       replaced by the sequence of three reversible steps, as above. For each
+       reversible step, ∆S can be calculated.
+
+                      T2
+                        Cp                       T2
+        ∆S1     = n∫       dT     =   n Cp ln
+                      T1 T                       T1
+
+
+                     28.5 g                              273.15
+       ∆S1 =                  −1
+                                 76.1 J K −1 mol −1 x ln
+                 18.015 g mol                            261.15
+
+
+                = 5.41 J K−1
+
+
+
+
+5454                                                                 Mumbai, India, July 2001

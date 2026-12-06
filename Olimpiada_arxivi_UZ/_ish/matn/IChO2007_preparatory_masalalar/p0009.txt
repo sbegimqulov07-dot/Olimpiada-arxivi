@@ -1,0 +1,44 @@
+2. Write the balanced equations of the nuclear reactions of: i) the synthesis and ii) the a-
+decay of the 118th element.
+
+
+3. To which group of the Periodic system does the 118th element belong? Give its electron
+configuration using a noble gas with the spdf notation.
+
+
+4. Based on the properties of the same-group analogs of the 118th element and using ex-
+trapolation predict the following properties of the 118th element: i) melting point; ii) boiling
+point, iii) atomic radius, iv) first ionization energy, v) the formula of the oxide of the 118th
+element in its highest oxidation state.
+
+
+
+
+Problem 2. SCHRÖDINGER CAT AND CHEMISTRY
+
+
+Many chemical phenomena can be explained by physical theories. The main theory for
+chemistry is quantum mechanics, which gives the solid foundation for the observed chemi-
+cal periodicity. One of the cornerstones of quantum mechanics is the superposition princi-
+ple that says:
+
+
+“If a quantum system can be found in the states 1 and 2 described by wavefunctions Y1
+and Y2, it can also be found in a mixed state with the wavefunction
+                                       Y = c1Y1 + c2Y2,
+where factors c1 and c2 characterize the contributions of the pure states 1 and 2 to the
+mixed state”.
+
+
+The sum or difference of some wave functions taken with certain factors is called a super-
+position (a linear combination) of these functions.
+
+
+In a mixed state the quantum system exists in both pure states simultaneously. When you
+perform some measurement on the system being in the mixed state, this measurement
+transfers the system to one of the pure states. We can never predict the specific final
+state; it is determined by the probability laws. The probability of any of the final states after
+measurement is proportional to the square of the modulus of the corresponding factor:
+                                     p1 ~ |c1|2, p2 ~ |c2|2.
+
+                                               9

@@ -1,0 +1,49 @@
+                                                                                    COOH
+                         HOOC (R)                 (S)         (R)
+                                                                            (R,S)
+
+
+
+
+Problem 23. UNUSUAL PATHWAYS OF FATTY ACID OXIDATION: PEROXIDATION
+
+
+1.
+                                                          COOH + 5O3 + 5 H3C              CH3
+                                                                                      S
+
+                              O           O                   O         O                       H3C       CH3
+                          4                   +                     +                COOH + 5         S
+                                  H   H                   H                 H                         O
+
+
+
+2. Since X is formed as a result of reductive ozonolysis of PUFA, it contains atoms of only
+three elements: carbon, hydrogen and oxygen. Hence, all four nitrogen atoms found in the
+linker originate from side groups of two amino acids (note that there is no way to insert
+peptide bond -NH-CO- into the linker).
+
+
+There exist six canonical amino acids containing nitrogen in the side group: asparagine,
+glutamine, lysine, histidine, arginine and tryptophan.
+
+
+Tryptophan can not be inserted into the linker. Glutamine and asparagine should be re-
+jected for the same reason as peptide bonds: the linker does not contain CO-groups con-
+nected with nitrogen atoms and R1 and R2 residues (amide reduction to amine as a result
+of non-enzymatic reaction with aldehyde is impossible).
+
+
+There are two reasons allowing discrimination of histidine, though imidazole fragment can
+be easily seen in the linker. First, there is no space left for substance X which contains
+three or five carbon atoms. And second, origin of the rest two nitrogen atoms separated by
+imidazole group is absolutely unclear.
+
+
+Lysine and arginine are only amino acids left for consideration. These amino acids provide
+for two combinations: Arg-Arg and Arg-Lys (Lys-Lys can be omitted since it would grant
+only two nitrogen atoms to the linker). Thus, arginine is definitely one of canonical amino
+acids. Guanidine group of arginine is found in the linker according to the following picture:
+
+
+                                                        148

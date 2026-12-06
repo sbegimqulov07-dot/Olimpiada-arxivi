@@ -1,0 +1,59 @@
+                             THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                           Torun 1978, Poland
+
+
+SOLUTION
+
+1.   MgCO3 + 2 HCl → MgCl2 + CO2 + H2O
+     MgCO3 + 2 H → Mg
+                      +          2+
+                                       + CO2 + H2O
+     CaSiO3 + 2 HCl → CaCl2 + SiO2 + H2O
+     CaSiO3 + 2 H → Ca
+                       +         2+
+                                       + SiO2 + H2O
+
+
+2.   The total amount of iron is in the form of Fe(CrO2)2:
+     Since:
+
+                      Fe2O3         2 Fe(CrO2)2
+
+
+     Mr(Fe2O3) = 159.70
+     Mr(Fe(CrO2)2) = 223.87                % Fe2O3 = 7.98
+                           2 × 223.87
+      % Fe(CrO 2 ) 2 =                × 7.98 = 22.37
+                             159.70
+     The difference between the total amount of Cr2O3 and that being contained in
+     Fe(CrO2)2 corresponds to the amount of Cr2O3, having been in the form of Mg(CrO2)2.
+
+
+
+
+     % Cr2O3 in Fe(CrO2)2:
+
+                           Fe(CrO2)2      Cr2O3
+              Mr:           223.87        152.02
+                     152.02
+      % Cr2 O 3 =           × 22.37 = 15.19
+                     223.87
+
+     % Cr2O3 in Mg(CrO2)2 : 45.5 − 15.19 = 30.41
+      Content of Mg(CrO2)2:
+
+                           O32O3
+                           Cr           Mg(CrO2)2
+               Mr:         152.02       192.34
+                            192.34
+      % Mg(CrO 2 ) 2 =             × 30.41 = 38.47
+                            152.02
+     The difference between the total amount of MgO in the ore and that corresponding to
+     Mg(CrO2)2, is contained in MgCO3. % MgO and % MgCO3 can be calculated
+     analogously as it is given above.
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         146
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

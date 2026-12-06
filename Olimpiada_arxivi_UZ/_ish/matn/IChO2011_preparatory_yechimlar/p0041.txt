@@ -1,0 +1,53 @@
+                                                                            Preparatory Problems, Theoretical
+
+Problem 16             Kinetics in gas phase
+The gas phase reaction
+A2(g) + 2 B(g) → 2 AB(g)
+
+is accelerated by catalyst C. The overall rate constant is found to increase linearly with the
+catalyst concentration. Following measurements are done at 400 K with [C] = 0.050 mol·L-1:
+
+   Experiment No               [A2] (mol·L-1)                            [B] (mol·L-1)      Initial rate ( mol·L-1·s-1)
+           1                       0.010                                     0.10                 1.600×10-10
+           2                       0.010                                     0.20                 3.200×10-10
+           3                       0.100                                     0.20                 1.012×10-9
+a) What is the rate law of this reaction?
+
+                                          [       ] [       ]
+From exp 1 and 2: (               )       [       ] [       ]
+                                                                         Thus; y = 1
+
+                                          [       ] [       ]
+From exp 3 and 2: (               )                                      Thus;      = 0.5
+                                          [           ] [       ]
+
+Therefore, rate of reaction=k [A2]1/2 [B2] [C]                              [A2]1/2[B2]
+
+
+b) Calculate the numerical value of koverall at 400 K.
+
+               [ ]
+                                                  ⁄
+Rate =                                                
+                       8   ⁄          ⁄
+                                              s
+
+
+c) For this hypothetical reaction following mechanism was proposed.
+               k1
+   A2(g)             2 A(g)               fast equilibrium
+               k-1
+
+   A(g) + B(g) +C(g) →          ABC(g) slow step
+
+   ABC(g) →          AB(g) + C(g)
+
+   Check that the suggested mechanism gives the equation for the overall reaction.
+
+After multiplying second and third reaction equations by two and adding the three steps, overall
+reaction equation is found; A2(g) +2 B(g) →                          B(g)
+
+
+
+
+                                                                    41

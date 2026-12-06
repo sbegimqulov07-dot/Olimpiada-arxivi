@@ -1,0 +1,47 @@
+51th International Mendeleev Olympiad, 2017                                                     Astana
+2nd theoretical tour                                                                          Problems
+      It is necessary to improve the calculation, because due to a thermal motion the dipole
+moments of gas molecules in the electric field are oriented according to Boltzmann distribution.
+Then the dipole moment of gas P = VcE (5) depends on E and temperature. Here c(T) - dielectric
+receptivity of matter (dimensionless value in SGS system), V - substance volume. Theory gives the
+following formula (in SGS system):
+
+                                            nd 02
+                                              c=            (6)
+                                           3k BT
+where n – number of molecules in a volume unit.
+3.    With the help of formula (2) deduce an expression (including only d0, E and T as variables)
+for the Gibbs energy of 1 mol of gas in electric field at standard pressure p° = 101325 Pa.
+      Influence of magnetic field on equilibrium constant of a reaction is described by an
+expression, analogous to (3). It is enough to do replacement P ® M, E ® B, where B – magnetic
+induction, M - complete magnetic moment of matter:
+                                              æ B × Dr M ö
+                                  K = K 0 expç           ÷      (7)
+                                              è 2RT ø
+      Correlations, analogous to (5) и (6) also take place: M = VæB (8), æ = nm 0 / 3k БT (9), where
+                                                                                2
+
+
+
+æ(T) – magnetic receptivity of matter (dimensionless value in SGS system), m0 – intrinsic dipole
+moment of molecule.
+4.    Calculate, in how many times will change the equilibrium constant of reaction (4) in the field
+30 kV/cm at 300 K. Instruction: Calculate K/K0 - 1.
+      Molecule O2 is one of the few diatomic molecules, having a different from zero spin in the
+ground state (triplet state), therefore oxygen is paramagnetic.
+5.    Specify the value of quantum number (S) for total spin of oxygen molecule and find the value
+of intrinsic magnetic moment of O2 molecule in Bohr magnetons (mB) according to formula
+
+m 0 = 2m B S ( S + 1) .
+
+6.    Calculate magnetic receptivity of gaseous oxygen at pressure p° and 300 K.
+      Magnetic resonance tomography (MRT), in which an organism is exposed to a strong
+magnetic field, is widely used in modern medicine. In high resolution devices magnetic induction
+may be as much as B = 10000 gausse (Gs). It is generally possible that the magnetic field influences
+on the chemical processes in a living being.
+7.    Verify this statement by calculating the change in equilibrium constant of reaction (4) at
+300 K in a magnetic field with B = 10000 Gs? Instructions: 1) Use SGS units (cm, g, s, dyne, Gs);
+1 N = 105 dyne, 1 J = 107 erg; 2) Calculate K/K0 - 1.
+Constants: R = 8.314 J/mol∙K, kB = 1.38∙10-16 erg/K, NA = 6.02×1023 mol-1, mB = 0.927∙10-20 erg/Gs.
+
+                                                   - 20 -

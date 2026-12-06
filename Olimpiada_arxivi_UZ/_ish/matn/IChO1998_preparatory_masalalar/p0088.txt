@@ -1,0 +1,41 @@
+30th International Chemistry Olympiad Preparatory Problems
+                                        4 quarter C atoms (white)
+                                        i.e., 4 complete C atoms in total.
+            Therefore there is one complete C atom per 2.62 × 10-20 m2; and, since there
+            are 5 × 109 C atoms, the total surface area of the fullerene is
+                                       A = 1.31 × 10-10 m2.
+
+            The area of a sphere is A = 4 π r2, so the fullerene has a radius of 3.23 ×
+            10-6 m.
+            The volume of a sphere is V = (4/3) π r3, so V = 1.409 × 10-16 m3.
+      ii). The fullerene's carbon shell has a density ρC = mass / V:
+
+            mass = 5.0 × 109 atoms × 12.011 g mol-1 / (6.02205 × 1023 atom mol-1)
+            mass = 9.97 × 10-14 g;
+            so ρC = 708 g m-3.
+
+            The fullerene's inner helium 'atmosphere' has a density:
+            ρHe = (PHe / Patm) × (Mr(He) / Vmol),
+            where Vmol is the molar volume at STP (i.e. 2.2414 × 10-2 m3),
+            so ρHe = 214 g m-3.
+            The total density of the fullerene is ρtot = ρC + ρHe = 922 g m-3.
+
+      iii). The density of air is
+            ρair = Mr(air) / Vmol = 1294 g m-3.
+
+      iv). The helium-filled fullerene is less dense than air: a lighter-than-air solid!
+           [Or, if you wish, a molecular helium balloon.]
+
+PROBLEM 18.
+a).   If we denote the initial activity as I0 (i.e. 7.0 × 107 Bq mL-1 in each case), and It as
+      the activity after a time t has elapsed, then It is defined as It = I0 e–(t / t1/2).
+      It will be helpful to convert all t1/2 values into minutes:
+            t1/2(67Ga) = 78.25 hr × 60 min hr-1 = 4.695 × 103 min
+            t1/2(68Ge) = 287 days × 24 hr day-1 × 60 min hr-1 = 4.133 × 105 min.
+      We can now determine i) It, and ii) It after dilution [the latter quantity is (1 / 2500)
+      of the former]:
+
+                                    nuclide               It            It after dilution
+
+
+74                                                         Melbourne, Australia, July 1998

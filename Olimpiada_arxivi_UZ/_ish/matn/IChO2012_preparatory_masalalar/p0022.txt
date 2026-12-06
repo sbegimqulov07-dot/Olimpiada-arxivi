@@ -1,0 +1,42 @@
+                                     Preparatory Problems IChO 2012
+      iii. For cobalt(II) phthalocyanine reduction with dithionite to Co(I) phthalocyanine, yet
+       another kinetic equation could be obtained:
+       S2O42– + PcCoII  PcCoI + sulfur containing products; the reaction is slow.
+       rate3 = k3 [S2O42–]
+   Propose mechanisms for the reactions above that would allow you to account for the
+   difference in the observed kinetic orders.
+
+
+Problem 15. Isotope Effects in Azo Coupling Reactions
+
+
+Because chemical reactions depend principally on electrostatics, different isotopes of the same
+element generally have almost indistinguishable chemical properties. However, when the
+fractional difference in mass is large, the slight dependence of chemical properties on nuclear
+mass can result in perceptibly different reactivities. This is most commonly observed with
+isotopes of hydrogen, with compounds of protium ( 1H) often displaying quantitatively distinct
+reaction rates compared with those of deuterium ( 2H, abbreviated D) or tritium (3H,
+abbreviated T). In particular, the reduced masses of bonds to hydrogen, and thus the quantum
+                                                                             1
+mechanical zero-point energies of vibrations involving these bonds, E0 =       h, where
+                                                                             2
+                                                                                        m1m 2
+=    √ with k being the force constant of the bond to H and  = reduced mass =
+                                                                                       m1  m 2
+                                                            
+with m1 and m2 the masses of the two bonded atoms, depend significantly on the mass of the
+hydrogen isotope. Heavier isotopes have larger reduced masses and lower zero-point energies.
+                                                                         
+If a bond to hydrogen is broken during an elementary reaction, the vibrational frequency of the
+bond in the transition state, and hence its zero-point energy, is very low. Since compounds of
+all hydrogen isotopes therefore have similar or identical energies in the transition state, but
+heavier isotopes have lower energies in the reactants, compounds of protium will have a
+smaller activation energy and, therefore, react faster than those of deuterium or tritium. The
+ratio (kH/kD), called a primary kinetic isotope effect when a bond to hydrogen is broken, is
+often in the range of 5–8 at ambient temperatures. Secondary kinetic isotope effects, where a
+bond remote to the site of isotopic substitution is broken, are typically much smaller, usually
+with kH/kD < 1.4.
+   Kinetic isotope effects have proven invaluable in the study of reaction mechanisms because
+of their ability to shed light on the details of processes that make or break bonds to hydrogen.
+A classic example is the study of the reaction between 2-naphthol-6,8-disulfonate and
+                                                22

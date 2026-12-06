@@ -1,0 +1,41 @@
+                            30th International Chemistry Olympiad Preparatory Problems
+      This is equal to moles (Hg2+ + Ca2+) in 10 mL; so moles (Hg2+ + Ca2+) in 500 mL
+      = 3.503 × 10-2 moles, and therefore moles (Ca2+) in 500 mL = 2.425 × 10-2 moles.
+      This corresponds to 0.972 g of calcium within the sample.
+      By subtraction, the mass of sodium in the sample (assuming no other
+      contamination) is 2.083 g. Thus the sample's content is: Hg (41.45%), Na
+      (39.92%), Ca (18.63%).
+
+PROBLEM 22.
+a).   Greenhouse gases warm the lower atmosphere, because some IR photons
+      (originating from Earth's surface) which would otherwise escape from the
+      atmosphere are absorbed and re-emitted; the re-emission is as likely to be back
+      towards the surface as away from it, and so a warming of the lower atmosphere
+      results.
+b).   Greenhouse gases cool the upper atmosphere: because fewer IR photons manage
+      to reach this altitude from the surface, less IR absorption occurs at 15 km than
+      would otherwise be the case. Less absorption implies lower temperatures.
+c).   The equilibria in question are
+             CO2 (aq)             CO2 (g)
+      and H2O (l)                  H2O (g).
+
+      Both of these equilibria will move to the right as the temperature increases: thus
+      the concentration of water vapour, and of CO2, will increase with T. Since both
+      of these species are greenhouse gases, there is a degree of positive feedback
+      involved.
+d).   In a pure oxygen atmosphere, photochemical production of ozone must involve
+      oxygen photolysis:
+             O2 + hν      →     O + O                   (i)
+
+      then
+             O + O2       →     O3                      (ii).
+
+      Photolysis also destroys ozone:
+             O3 + hν      →     O2 + O                  (iii).
+
+      [Another possible process for ozone destruction is
+             O3 + O       →     O2 + O2                 (iv).]
+e).   From the quoted enthalpies of formation (and that for O2, which is zero by
+      definition), we obtain enthalpies of reaction for (i) and (iii):
+
+Melbourne, Australia, July 1998                                                      83

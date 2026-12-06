@@ -1,0 +1,58 @@
+The half life (t1/2) of C-14 is 5730 years which is defined as the time required for 50% of the
+number of the radioisotope C-14 atoms in a sample to undergo decay, that is N = 1/2 No. It is
+well known that activity (Ao) of C-14 in a living animal or plant is kept to be around 16.5 cpm/g of
+carbon. After the death of the animal or plant, the activity (cpm/g of carbon) of C-14 in the body
+of the living animal or plant is decreased by the time passed.
+
+2-2-1       Give the equation showing the relation between the original activity (Ao) and final activity
+            (A) as function of time for a living animal or plant.
+
+2-2-2       The activity of C-14 in an ancient wood boat is found to be 10.2 cpm/g of carbon.
+            Calculate the age of the ancient boat.
+
+2-3     The radioisotope P-32 is a very important leveling reagent for biological research and can
+        be produced by the bombardment of P-31 by a neutron in a nuclear reactor. The
+        production rate (Rp) of P-32 can be estimated as :
+
+                     Rp = N δ                     (3)
+                                                                                                     -24
+Where N and δ are the number of atoms and neutron capture cross section (≈ 0.9 x 10
+   2                                                                           2
+cm /atom) of P-31, respectively, and         is the neutron flux (neutron / (cm sec)) of the nuclear
+reactor. If the detection efficient (ε) of the detector for P-32 is 1.0, the decay rate (Rd) and the
+activity (A) of P-32 in the nuclear reactor can be approximately estimated as a function of the
+number (N*) of P-32 atoms as follows:
+                                   -λt
+                     Rd = N    δ(e       )        (4)
+
+      and            A = λ N* = Rp – Rd           (5)
+
+Where λ is the decay constant of P-32, t is the neutron irradiation time in the nuclear reactor and
+the half life (t1/2) of P-32 is 14.3 days.
+
+                                                                                                      13
+2-3-1       A 10 mg sample of pure H3PO4 is irradiated by neutrons with a neutron flux of 1.00 x 10
+                -2    -1
+            n cm sec for one hour in a nuclear reactor. Calculate the activity of the sample in cps
+                                                                  10
+            (counts / second) and Ci. (Ci = Curie, 1 Ci ≈ 3.7 x 10 cps, atomic weight: H=1, P=31,
+            O=16)
+
+2-3-2       The radioisotope P-32 can be used to measure the volume of water in a pool or the blood
+            volume of an animal. A 2.0 mL solution of 1.0 Ci/mL P-32 was injected into a pool.
+            After mixing well, the activity of 1.0 mL of water in the pool was found to be 12.4 cps
+            (counts / second). Calculate the volume of water (L) in the pool. (Ci = Curie, 1 Ci ≈ 3.7
+                10
+            x 10 cps)
+
+
+
+
+Problem 3: Ion Exchangers
+
+Ion exchangers can be employed to adsorb and separate cations and anions. They can be
+prepared from organic or inorganic materials. An organic, cationic ion exchanger can be
+synthesized by the polymerization of styrene / divinyl benzene followed by sulfonation with H2SO4,
+
+
+                                                     3

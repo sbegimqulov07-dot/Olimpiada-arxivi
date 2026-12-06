@@ -1,0 +1,42 @@
+                    29th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 31
+  a)  State the First Law of Thermodynamics in terms of changes of the internal energy E, and
+          the heat q and the work w.
+
+   b)     Define thermodynamically the entropy S and state what kind of process is necessary to
+          calculate it.
+
+                               3
+   c)     For a perfect gas, E= (nRT) and PV=nRT. Use this information to calculate the change
+                               2
+          in the thermodynamic functions, E, S, G for a reversible isothermal expansion from an
+          initial volume V to a final volume 2•V at a temperature T.
+
+   d)     Calculate the thermodynamic functions E, S, G for an irreversible, sudden isothermal
+          expansion from V to 2•V.
+
+   e)     From the above results, define spontaneity or irreversibility in terms of the sign of ∆S
+          and ∆G.
+
+
+   f)     What is the change of entropy of the surroundings in the reversible expansion mentioned
+          above?
+
+
+   g)     Another definition of S is statistical (Boltzmann):
+
+                                               S = klnW
+
+          where k=R/No, W is the number of configurations or states available for the molecular
+          system, No is Avogadro’s number, R is the gas constant.
+
+
+          Calculate ∆S from this statistical definition by assuming that when a molecule is in the
+          initial volume V, this corresponds to one state, whereas when the volume is expanded to
+          2•V, there are now two states available, i.e., each of volume V.
+
+
+
+
+   Montréal Canada, July 1997                                                                        21

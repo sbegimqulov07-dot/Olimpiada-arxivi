@@ -1,0 +1,42 @@
+                                  THE TENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                Torun 1978, Poland
+
+
+     In this case the reaction rate versus the concentration of S 2 O 82 − anions is plotted (at
+                                               -
+     a constant concentration of I anions) to give also a straight line crossing the
+     beginning of the coordinate system.
+7.    The rate of the reaction:
+
+           v = k [ S 2 O 82 − ] [I−]
+                                       2
+
+
+
+     a)    [I−] = const ⇒ v = k’ [ S 2 O 82 − ]
+
+                    k'
+            k=
+                  [I- ] 2
+           k’ is the slope of the straight line.
+
+           [ S 2 O 82 − ] = const          v = k” [I−]
+                                                         2
+     b)
+
+           k” = k [ S 2 O 82 − ]
+
+                         k"
+            k =
+                  [S 2 O 82 - ]
+
+           k” is the slope of the straight line.
+     The values of the rate constants obtained from the procedures a) and b) should be
+     theoretically equal. If they partly differ, calculate the mean value of the rate constant.
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                171
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

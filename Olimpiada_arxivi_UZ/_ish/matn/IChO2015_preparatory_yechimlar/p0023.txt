@@ -1,0 +1,40 @@
+IChO-2015                                                      Solutions to Preparatory Problems
+
+          ARa = RaNRa = 2.66361021  1.363510–11 = 36 GBq.
+
+
+b) The same calculations for cesium-137 and strontium-90 give:
+          ACs = 1.5126·1018·7.3265·10–10 = 1.108 GBq
+          ASr = 2.8131·1018·7.5792·10–10 = 2.132 GBq
+Total radioactivity is the sum of both values:
+          Atot = 3 GBq.
+
+
+3.3. The daughter radionuclide of 226Ra is 222Rn – noble gas that is radioactive and can easily penetrate
+different obstacles.
+
+
+3.4. a) This process can be described as two competitive reactions of the first order. Then:
+
+
+
+
+b) The integrated equation of decay is as follows: A(t) = A0e–t. Taking into account that radioactivity
+decreased ten times, time is calculated as follows:
+          0.1 = e–t,
+          ln 0.1 = –t,
+          t = ln 10 /  = 12.7  ln 10 / ln 2 = 42.2 h.
+
+
+
+
+Problem 16. Determination of water in oil
+
+
+1.1. Reductant – sulfur dioxide, oxidizer – iodine.
+
+
+1.2. С)
+
+
+                                                          23

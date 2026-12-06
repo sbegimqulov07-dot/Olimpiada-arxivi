@@ -1,0 +1,50 @@
+                                                                         XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+Physical constants and equations
+ Avogadro's constant:                         NA = 6.022 × 1023 mol−1
+ Universal gas constant:                      R = 8.314 J K−1 mol−1
+ Speed of light:                              c = 2.998 × 108 m s−1
+ Planck's constant:                           h = 6.626 × 10−34 J s
+ Faraday constant:                            F = 9.6485 × 104 C mol−1
+ Standard pressure:                           p = 1 bar = 105 Pa
+ Normal (atmospheric) pressure:               patm = 1.01325 × 105 Pa
+ Zero of the Celsius scale:                   273.15 K
+ Mass of electron:                            me = 9.109 × 10−31 kg
+ Unified atomic mass unit:                    u = 1.6605 × 10−27 kg
+ Ångström:                                    1 Å = 10−10 m
+ Electronvolt:                                1 eV = 1.602 × 10−19 J
+ Watt:                                        1 W = 1 J s−1
+
+
+ Ideal gas equation:                          pV = nRT
+ The first law of thermodynamics:             ΔU = q + W
+
+ Power input for electrical device:           P =UI
+                                              where U is voltage and I electric current
+ Enthalpy:                                    H = U + pV
+ Gibbs free energy:                           G = H – TS
+                                              ΔGo = – RT lnK = – zFEocell
+
+                                              ΔG = ΔGo + RT lnQ
+
+ Reaction quotient Q                                 [C]c [D]d
+ for a reaction a A + b B ⇌ c C + d D:        Q=
+                                                     [A]a [B]b
+
+
+                                                   qrev
+ Entropy change:                              ΔS =
+                                                    T
+                                              where qrev is heat for the reversible process
+
+ Heat change                                  Δq = ncm ΔT
+ for temperature-independent cm :             where cm is molar heat capacity
+
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                3

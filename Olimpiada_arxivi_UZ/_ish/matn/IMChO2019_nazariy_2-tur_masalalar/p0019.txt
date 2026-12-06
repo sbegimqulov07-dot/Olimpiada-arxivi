@@ -1,0 +1,44 @@
+53rd International Mendeleev Olympiad, 2019                                              Saint Petersburg
+2nd theoretical tour                                                                            Problems
+      To determine the mass loss during heating, a portion of salt P (1.000 g) was kept for three
+hours at 105°C. The losses amounted to 5.085% by weight.
+7.    Calculate the amount of the component that evaporates while heating salt Р.
+8.    Based on the data obtained, derive the formula for salt P, if its molecular weight does not
+exceed 600 g/mol.
+9.    Propose the reaction equation of the salt P decomposition by alkali with a release of gas and
+precipitate formation (reaction 4).
+      For the synthesis of salt P, ammonium thiocyanate is fused under constant stirring and a
+mixture of ammonium dichromate and thiocyanate is added. After a while, a violent reaction 5
+begins, accompanied by the release of ammonia. The reaction mixture is cooled, the product is
+triturated and treated with cold water. The undissolved precipitate is separated from the mother
+liquor under vacuum and introduced into water heated to 70°C. The solution is filtered and placed
+overnight in a refrigerator, where crystals of salt P are precipitated from it.
+10.   Propose the reaction equation of salt Р synthesis in the melt in molecular form (reaction 5b).
+Consider that the main products of thiocyanate oxidation are sulfate and cyanate ions. To simplify
+the arrangement of the coefficients, write down the reaction in the melt in ionic form (reaction 5а)
+with the reduction of dichromate to Cr3+ ion.
+
+
+
+Problem 2
+       High-performance liquid chromatography (HPLC) is a powerful technique for separation,
+quantitative and qualitative analysis of complex mixtures of compounds. By means of this tool
+some other analytical tasks can be solved, for example, it can be used to determine the dissociation
+constants of acids in aqueous–organic solvent systems. In this problem
+you are offered to estimate the pKa value of ferulic acid (trans-4-hydroxy-
+3-methoxycinnamic acid, HA) in the mixture of 30% CH3CN – 70%                       Cinnamic acid
+formate buffer (pKa, HCOOH = 3.75).
+1.    Draw the structural formula of ferulic acid and encircle the functional group which is
+ionizable in formate buffer solutions.
+      The method is based on the dependence of retention factor k, which is calculated using
+retention times of the retained (tr) and unretained (tm) components, on the pH ( pH = − lg aH + ). The
+
+retention factor k for a weak acid is, in its turn, connected with mole fractions of protonated ( χ HA )
+
+and deprotonated        ( χ A− ) forms and corresponding retention factors ( k HA           and     k A− ):
+
+    t −t
+k = r m = χ HA k HA + χ A− k A− .
+      tm
+
+                                                  - 19 -

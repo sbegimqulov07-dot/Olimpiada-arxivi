@@ -1,0 +1,49 @@
+                                                                 Preparatory Problems
+
+
+     d[NH 3 ]            +   −    k1k5 [ N + ][H 2 ]
+b)            = k5 [ NH 4 ][e ] =                    = k 2nd [ N + ][H 2 ]
+       dt                            k5 + k6
+
+     where k2nd = k1k5/(k5+k6)
+
+c)    Chemical reactions involve the making and breaking of bonds. The
+      activation energy is related to the energy required to break the initial bond or
+      provide a sufficient rearrangement of the reactant geometries to initiate
+      reaction.
+
+d)    The temperature dependence of a rate constant k is described by the
+      Arrhenius equation.
+
+                           k (T ) = A exp( − E a / RT )
+
+      Where A is the pre-exponential factor, Ea is the activation energy, R is the
+      gas constant, and T the temperature. Virtually no temperature dependence
+      therefore indicates that the activation energy is very close to zero.
+
+e)    Temperatures in the interstellar medium are extremely low. Only reactions
+      with very low activation energies can occur.
+
+
+Problem 8         Simple collision theory
+a)    Assuming the reaction has an Arrhenius temperature dependence, a plot of
+      ln k vs 1/T should be linear, with slope –Ea / R and intercept ln A.
+
+     Plotting these data gives a straight line with a slope of –1042.9 K and an
+     intercept of –23.991. We therefore have:
+
+     Ea = −(R)(slope) = −8.314 x −1042.9 = 8663.118 J mol-1 = 8.66 kJ mol-1.
+
+     ln A = intercept = -23.991
+
+            so A = exp(-23.991) = 3.81 x 10-11 cm3 molecule-1 s-1.
+
+c)    i) Explanation for the simple collision theory expression for the rate constant:
+                                          1/ 2
+                                ⎛ 8kT ⎞
+                             k= ⎜     ⎟          σ exp(-E0/RT)
+                                ⎝ πμ  ⎠
+
+      The rate of a chemical reaction must obviously be proportional to the number
+
+                                                 6

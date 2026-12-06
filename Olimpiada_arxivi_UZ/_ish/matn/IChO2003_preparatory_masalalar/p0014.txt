@@ -1,0 +1,59 @@
+Problem 26: Chemical Structure and Absolute Stereochemistry of Coniine
+Coniine is a toxic compound found in the plant hemlock (conium maculatum), with which the
+ancient Greek philosopher Socrates was poisoned. Coniine is a nitrogenous compound
+belonging to the alkaloid family.
+Find the chemical structure and absolute stereochemistry of coniine by completing the
+following series of reactions. Also, draw the structures of the intermediates A, B, and C.
+            1. CH3I ( Hofmann exhaustive methylation)
+                                                                                A (C10H21N)
+ Coniine
+            2. Ag2O ,H2O, ∆                                                     optically active
+
+      1. CH3I ( Hofmann exhaustive methylation)
+  A                                                                    1, 4 -octadiene + 1, 5-octadiene
+      2. Ag2O ,H2O, ∆
+
+           C6H5CH2OCOCl                       KMnO4                         H2 /Pd/C
+Coniine                             B                              C                       (S) -5-aminooctanoic acid
+                    0
+            NaOH, 0 C                              ∆
+
+
+
+
+Problem 27: The Chemistry and Identification of Flavonoids
+Cistus L is an aromatic, erect branched shrub and is a significant element of Greek flora. It
+can be found in stony slopes and hills and it can also be found in pinewoods. In folk medicine
+the flower branches of cistus monospeliensis have been used for asthma, while the leaves
+may replace tea. Flavonoids are widely distributed in plants as glycosides or as free aglycons.
+They are known to exhibit a broad spectrum of pharmacological properties including
+antimicrobial, antitumor, antiviral, as well as enzyme inhibition and central vascular system
+activity.
+Apigenin is a very widely distributed flavonoid. Its structure is shown below:
+                                                             OH
+                                                      1
+                                              8               1'
+                               HO                 3'' O
+                                                                       6'
+
+                                          5       4''     4
+
+                                          OH O
+
+                                          Apigenin
+1. In the following reactions draw the structures of products B and C.
+                                              1. NaH/DMF
+                                              2. excess MeI
+                               Apigenin                                     B
+
+                                              acetic anhydride(excess)
+                               Apigenin                                                C
+                                                        pyridine
+2. Apigenin can form a hydrogen bond between the phenolic hydroxyl group attached to C-5
+and the carbonyl group at C-4. The 1H-NMR resonance of the phenolic proton at C-5 will be
+shifted relative to the phenolic protons at C-7 and C-4':
+        a) down field, b) up field, c) not shifted
+3. When treated with 2 M aqueous NaOH, apigenin gives among others products D and E
+
+
+                                                        20

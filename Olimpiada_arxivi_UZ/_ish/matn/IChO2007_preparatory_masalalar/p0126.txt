@@ -1,0 +1,40 @@
+l = d min sin 30o = 734.85 × » 367.42 nm.
+                            1
+                            2
+
+Appendix
+How to achieve ventilation of partially filled b.c.c. and f.c.c. packings
+
+
+b.c.c. Filling the void at the center of a face in b.c.c., one should consider (from a view-
+point of symmetry) that the opposite face of the b.c.c. cell is occupied either. Filling any
+remaining void in the cell immediately leads to joining of octahedra by edges. Apparently,
+such a cell cannot be stacked with the other ones through a face but can be stacked via
+edges. Thus, filled cells are arranged within 0xy (and similar) plane in checkerboard order.
+Moving from plane to plane along coordinate axis, filled and empty cells arise alternately
+(like Na and Cl in rock salt structure) or they form columns. In each case above, water-
+melon/peach ratio will be the same, since the ratio (filled cells)/(empty cells) = 1:1 remains
+the same. Then, 1cell·1/2·2 = 1 peach is accounting for 2cell·2 = 4 watermelon, i.e. the opti-
+mal ratio peach/watermelon = 1/4. If all watermelons have 2 peach-neighbors in octahe-
+dral voids, then the ratio peach/watermelon = (the number of neighbors for a water-
+melon)/(the number of neighbors for a peach) = 2/6 = 1/3. However, this is impossible
+within the frame of b.c.c. type of packing.
+
+
+Another glance on the transformation of c.p.s. layers during the filling of voids can be de-
+scribed as follows. Filling of octahedral voids immediately leads to the framework of octa-
+hedra joined by apexes like in ABX3 perovskite structure. Here watermelons play roles of
+both A-cation and X-anion. From this consideration it is quite clear that further compaction
+of fruit-vegetable mixture is impossible without smashing. This means that we have
+reached the ultimate value of peach/watermelon ratio.
+
+
+f.c.c. Placing a peach at the origin of f.c.c. cell, one can find out that it is impossible to fill
+more voids. Then, the ratio peach/watermelon is equal to 1/Zf.c.c. = 1/4. Moving the origin of
+f.c.c. cell into the filled void, it is easy to show up the ABX3 perovskite structure again with
+the same consequences related to further compaction of fruit-vegetable mixture.
+
+
+
+
+                                               126

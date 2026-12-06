@@ -1,0 +1,47 @@
+                                                              Preparatory Problems
+
+     The distance the ions fly is d = 0.4m, so the flight time is t = d / v = 3.11 μs.
+
+b)    The atoms travel a radial distance of 6.34 mm in 3.11 μs, so their velocity is
+      vCl = 2038 m s–1.
+
+c)    Conservation of energy requires that hν – D0 = 2 (½ mCl vCl2).
+
+      From the data given, D0 = 4.035x10–19 J (2.519 eV), mCl = 5.812x10–26 kg,
+
+      vCl = 2038 m s–1.
+      The photon energy is therefore hν = 6.449 x 10–19 J (4.026 eV),
+      corresponding to a wavelength λ = hc / E of 308 nm.
+
+
+Problem 16        Laser Cooling
+a)   E = 32 kT = 1.81×10−20 J
+
+     p = 2mE = 4.90 ×10 −23 kg m s −1
+
+     v = p / m = 738 m s −1
+
+b)   v = c / λ = 7.5522 × 1014 Hz
+
+     E = hv = 5.0042 × 10−19 J
+
+     p = h / λ = 1.6692 ×10−27 kg m s −1
+
+c)    At each cycle the mean momentum of the ion is reduced by the momentum
+      of the photon it has absorbed. The re-emission is isotropic and has no effect
+      on the mean momentum.
+
+     Δpatom = −1.6692 × 10−27 kg m s −1
+
+     Δvatom = Δpatom / m = −2.5156 ×10 −2 m s −1
+
+     To slow the ion to rest therefore takes approximately 2.93×104 photons.
+
+d)   Ca+: 1s2 2s2 2p6 3s2 3p6 4s1.
+
+     l = 0, hence h l (l + 1) = 0
+
+
+
+
+                                             16

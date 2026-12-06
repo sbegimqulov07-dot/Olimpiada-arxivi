@@ -1,0 +1,54 @@
+                               38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 22: Oxidation and reduction in organic synthesis
+
+In the manipulation of organic compounds, oxidation reaction and reduction reaction
+are the most important reactions. Especially, a chemo-selective, region-selective or
+stereo-selective reduction/oxidation is very important in designing an efficient organic
+synthesis of a target molecule. While nature achieves such selectivity through specific
+design of active sites of enzymes, chemical transformation mostly relies on subtle
+difference in reactivity by changing the nature of reagents.
+    The following scheme is a good example of chemo-selective reduction and
+oxidation reactions starting from ethyl cyanoacetate.
+
+
+                         NaBH4 - FeCl3                    PhCOCl
+                                         A (C5H11NO2)                   B (C12H15NO3)
+   EtOOC         CN        EtOH                           K2CO3, H2O
+
+
+                                   O
+
+                                    O
+                                   I OAc
+                               AcO OAc
+                                (DMP)
+       B (C12H15NO3)                             C (C12H13NO3)
+
+
+
+
+22-1. When ethyl cyanoacetate was treated with a reducing agent NaBH4 in presence
+    of FeCl3, a selective reduction of a functional group was observed. When the
+    product A was reacted with benzoyl chloride, 1 equivalent of benzoyl chloride was
+    consumed to form B. What are the structures of A and B?
+
+
+22-2. Dess-Martin Periodinane (DMP) is a strong but mild oxidizing agent, and can
+    oxidize various functional groups in a selective manner. When B was oxidized with
+    DMP a clean oxidation occurred to form C. 1H-NMR, 13C-NMR, IR and mass
+    spectra were obtained. These spectra showed that a clean transformation
+    occurred to form a single product. In the 1H-NMR a doublet between 5~6 ppm
+    shows the coupling constant J=8.8 Hz. Draw the structure of C.
+
+
+22-3. In the 1H-NMR, the chemical shift of one peak showed up near δ = 11.5 ppm.
+    Assign the proton in the structure C for this chemical shift. What is the reason for
+    the chemical shift for the assigned proton that does not appear in the region (δ = ~
+    8 ppm) for ordinary protons of that functional group?
+
+
+
+                                            40

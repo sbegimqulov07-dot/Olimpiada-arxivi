@@ -1,0 +1,62 @@
+     Note that for m/z=39 only one fragment that has the molecular formula C3H3+ will be
+     chemically meaningful, if the molecule only contains C, H, and O. The same is true for
+     m/z=65 and C5H5+ and if it has to contain C3H3+.
+     Both fragments are typical of benzenes. Other (non-cyclic) structures of those
+     fragments should also be considered as correct solutions, if they are chemically
+     meaningful.
+16.4 O–H, C–H       for the signals around 3200 cm-1 ,
+     C=O, benzene for the signals around 1700 cm-1,
+     the O–H group is involved in a (intra-molecular) hydrogen bond.
+         (Since it is impossible to distinguish between the signals within these two groups
+         without additional information, the following is not thought to be part of the solution:
+         Broad peak at 3200 cm-1: C–H             Sharp peak at 2900 cm-1        : O–H
+         Broad peak at 1700 cm-1: C=O             Sharp peaks around 1600 cm-1: benzene )
+
+16.5 4.0 ppm: OCH3,                    6.5 – 8.0 ppm: C6H4,        10.8 ppm: OH
+16.6 52 ppm: CH3,            170 ppm: C=O,                110 – 165 ppm: C6H4
+     This information can directly be obtained from the chemical shift tables.
+16.7 Methylsalicylate.
+
+                         H
+                                                                       +                            +
+                 O            O                        O                              O
+                                                                   O
+     6.9ppm       161ppm               52ppm
+     H                                 CH3      H              C              H
+
+          δ− 6 1              7   O    8
+                     2
+              5      3
+     H      δ+ 4         δ+   7.8ppm
+                              H
+                                                H              H              H               H
+
+7.5ppm             δ−
+                                                       H                              H
+                 H
+                 6.8ppm
+                                                     m/z=120                        m/z=92
+
+
+         The intra-molecular hydrogen bond in the figure explains the low wavelength of the O–
+         H band. It defines the ortho-position of the substitution as well as the fine splitting of the
+         1
+          H signals of the aromatic system. The relative large chemical shifts of the carbon
+         atoms C-8 and C-1 at 52 ppm and 161 ppm are explained by a –I effect of the oxygen
+         they are bond to. The assignment of the hydrogen chemical shifts in the aromatic ring
+         is done in the following way: ±M effects define an alternating scheme of positive and
+         negative partial charges at the aromatic ring. H-6 and H-4 have lower chemical shifts
+         than H-5 and H-3. H-4 and H-5 have two neighbouring hydrogen atoms. Their signals
+         are triplets that are shown in the figure. H-3 and H-6 have only one neighbouring
+         hydrogen atom each. Their signals are doublets. All four signals are uniquely assigned
+         by this information. The signals at m/z=120 and m/z=92 are caused by loss of CH3-OH
+         (Methanol) or rather CH3-COOH (acetic acid).
+
+16.8 Acetylsalicylic acid (Aspirin)
+
+
+
+
+78
+
+                                                                   O

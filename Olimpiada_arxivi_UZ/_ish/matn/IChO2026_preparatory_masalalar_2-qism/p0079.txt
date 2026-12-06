@@ -1,0 +1,41 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Problem 25. The equilibria in DNA
+
+A single-stranded DNA (ss-DNA) molecule can dimerise into a double-stranded one (ds-DNA) in
+the case that the ss-DNA is complementary to itself. Complementarity arises due to the ability of
+nitrogenous bases to form hydrogen bonds with each other. As shown below, guanine (G) forms
+three hydrogen bonds with cytosine (C), whereas adenine (A) forms two hydrogen bonds with
+thymine (T):
+
+
+
+
+Tetranucleotide 5’-CCGG-3’ can dimerise as follows:
+
+                                 5’-CCGG-3’   5’-CCGG-3’
+                                      +     ⇌    ││││
+                                 3’-GGCC-5’   3’-GGCC-5’
+
+1.   Deduce how many tetranucleotides exist that are capable of dimerisation with pairing of all 4
+     nucleotides in the strands.
+Dimerisation of tetranucleotide 5’-CCGG-3’ was studied at different temperatures by measuring
+the absorbance, A, of solutions at 280 nm, with total initial concentration of single strands
+[ss-DNA]0 = 10 μM. The results of the experiments were as follows: A = 0.89 at 10 ℃ and
+A = 1.17 at 30 ℃.
+
+2.   Calculate ΔrH° and ΔrS° values for the dimerisation reaction of tetranucleotide
+     5’-CCGG-3’, if they are independent of temperature and εss-DNA = 2.44 × 104 cm−1·M−1,
+     εds-DNA = 2.93 × 104 cm−1·M−1 at 280 nm for tetranucleotide 5’-CCGG-3’, l = 5 cm.
+The melting temperature of ds-DNA, Tm, is the temperature at which half of ds-DNA dissociates
+into ss-DNA.
+
+3.   Calculate Tm for the double strand of tetranucleotide 5’-CCGG-3’ when the total
+     concentration of single strands, [ss-DNA]0 = 10 μM.
+Another driving force for ds-DNA formation is the π-π-stacking between the nitrogenous bases in
+addition to hydrogen bonds. To estimate the contribution of the π-π-stacking to the stabilisation
+energy     of    ds-DNA,      the   dimerisation     of     oligonucleotides     5’-ACCGG-3’,
+5’-CCGGT-3’, and 5’-ACCGGT-3’ was investigated.
+
+                                                90

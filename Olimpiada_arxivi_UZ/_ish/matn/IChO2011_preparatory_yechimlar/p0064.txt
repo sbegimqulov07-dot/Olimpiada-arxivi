@@ -1,0 +1,58 @@
+                                                                             Preparatory Problems, Theoretical
+
+a) Equal volumes of 100 μM solutions of ligand L and protein P are mixed in a buffer
+    solution of pH 9.50. The formation constant is Kf(P-L) = 2.22×104. Calculate molar
+    concentration for all the species present in this solution. What percentage of the protein P
+    is complexed with the ligand L?
+
+       P              +        L                       PL      Kf(P-L)
+
+ (5.0x10-5- ) (5.0x10-5- )
+
+
+(                         )
+
+[P ]                                           [P]                            ,[ ]                 ,
+
+[H ]                                         , [OH ]
+
+[(2.0 x 10-5) / (5.0 x 10-5)] x 100 = 40 % of protein is bound to the ligand L.
+
+
+
+b) Ligand M has a free amine group and only its protonated form, i.e. MH+, can bind to
+    protein P. What percentage of the ligand M is protonated at pH 9.50? pKa(MH+) = 10.00.
+
+pKa (MH+) =10.0                      Ka=1.0
+
+MH+ + H2O                         M + H3O+           Ka=1.0
+             [ H ]                   [ ] [H O ]                [ H ]
+MH+       [ H ] [ ]
+                               Ka=     [ H ]
+                                                      [M]= [H O ]
+
+              [ H ]
+MH+                      * H +
+                                                      = 0.76
+         [ H ]                           ⁄[H O ]
+                      *H O +
+
+
+76% of M is protanated at pH
+
+
+
+c) Equal volumes of 100 μM solutions of ligand M and protein P are mixed in a buffer
+    solution of pH 9.50. Calculate molar concentration for all the species present in this
+    solution. What percentage of the protein P is complexed with the ligand MH+?
+    Kf(P-MH+) = 5.26×105.
+
+       P          +           MH+                        P-MH+         Kf (P-MH+) = .   ×   5
+
+
+ ( . ×      -5-   )        ( . ×       -5-   )0.76
+
+
+
+
+                                                                    64

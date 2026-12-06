@@ -1,0 +1,43 @@
+IChO-2015
+
+
+       a) Calculate the average half-life of 64Cu.
+       b) How much time is required for radioactivity of a 64Cu sample to decrease by 10 times?
+
+
+
+
+Problem 16. Determination of water in oil
+
+
+Oil is the most important mineral for Azerbaijan. From chemist’s point of view it is a mixture of a
+great number of substances of different nature – both organic and inorganic. At all stages of
+petroleum refining, it is important to control the content of inorganic impurities, including water, in
+oil. One of the popular chemical methods for the determination of water in various organic matrices
+is named Karl Fischer titration. The method is based on the reaction described by R. Bunsen:
+                                      I2 + SO2 + H2O  HI + H2SO4
+
+
+1.1. Indicate the oxidant and reductant in the reaction.
+1.2. Put the coefficients in this reaction. Sum of the least integer coefficients is
+            A) 14              B) 9            C) 7            D) 10
+
+
+Reagent which was proposed by the German chemist Karl Fischer is a mixture of pyridine, sulfur
+dioxide, iodine, and methanol. In this case, the following reactions occur during titration:
+                             SO2 + CH3OH + H2O + I2  2HI + CH3OSO3H
+                                           Py + HI  PyH+I–
+                                 Py + CH3OSO3H  PyH+ CH3OSO3–
+2.1. What is the role of pyridine in the composition of Fisher reagent?
+2.2. What substance(s) could be used instead of pyridine?
+              A) Imidazole             B) Pyrrol               C) Hydrazine            D) Butylamine
+2.3. However, the above composition of titrant may lead to various side reactions. Write the
+possible reactions taking place between the components of the Fisher reagent and the following
+substances:
+       a) Aldehydes, RC(O)H
+       b) Ketones, RC(O)R
+       c) Mercaptans, RSH
+       d) Organic peroxides, ROOH
+Indicate if an overestimation or underestimation of the water content is observed in each case.
+
+                                                      23

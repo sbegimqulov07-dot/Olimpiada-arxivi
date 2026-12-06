@@ -1,0 +1,47 @@
+           47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.     ABC-1
+
+
+
+Calculations:
+
+
+
+       T0 =
+
+
+
+
+       ∆V =
+
+
+
+
+       Q=
+
+
+
+Then the refrigerant is reversibly and adiabatically compressed. It heats up to the temperature T2 =
+393 К (line 1-2).
+
+
+4.2. Find the work W required for compression and the COP of the system. If you were not able to
+find Q in 4.1, use Q = 20.15 kJ.
+
+
+Calculations:
+
+
+
+       W=
+
+
+
+       COP =
+
+
+
+At the next step corresponding to the line 2-3 in diagram, the compressed refrigerant is cooled in a
+condenser at constant pressure. Then it returns to the initial state through adiabatic expansion with
+zero work (line 3-0).
+
+                                                 10

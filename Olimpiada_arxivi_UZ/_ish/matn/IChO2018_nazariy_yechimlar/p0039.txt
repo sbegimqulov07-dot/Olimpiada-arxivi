@@ -1,0 +1,56 @@
+                                                                              XXX-X
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+                                        4
+       22 000 cm−1 = P − Δtet = P − 9 Δoct
+
+       By solving the system of these equations we get:
+       P = 30 800 cm−1
+       Δoct = 19 800 cm−1
+       Δtet = 8 800 cm−1
+
+
+       Alternative solution comes from the assumption (independent of the result of 5.10) of the
+       low-spin arrangement in octahedral field and high-spin arrangement in tetrahedral field:
+       11 000 cm –1 = Δoct – P
+                                        4
+       22 000 cm−1 = P − Δtet = P − 9 Δoct
+
+       By solving the system of these equations we get:
+       P = 48 400 cm−1
+       Δoct = 59 400 cm−1
+       Δtet = 26 400 cm−1
+
+
+       7 points in total
+       formulation of equations 2 + 2 points, correct energy values (i.e. correct numerical calculation
+       starting from correct assumption) 1 + 1 + 1 points
+
+
+
+Synthetic garnet YAG (Yttrium Aluminium Garnet), used in optoelectronics, has the composition
+of Y3Al5O12. Its structure is derived from the general garnet structure A3B2(SiO4)3 by placing the ions
+YIII and AlIII to the A, B and Si positions.
+5.12 Based on your knowledge of the relative ion radii, determine which cation occupies which
+     position.
+
+       A: YIII      B: AllII      Si: AlIII
+       3 points in total, each correct assignment 1 point
+
+
+
+5.13 For the use in LED technology, YAG is doped with CeIII. Determine the values of x and y in the
+     formula of YAG in which 5% of yttrium atoms are substituted with cerium.
+
+       YxCeyAl5O12               x = 2.85           y = 0.15
+       2 points in total, each value 1 point
+
+
+
+      If you don’t get result, use x = 2.25 and y = 0.75.
+
+
+
+THEORETICAL PROBLEMS, OFFICIAL ENGLISH VERSION                                                     38

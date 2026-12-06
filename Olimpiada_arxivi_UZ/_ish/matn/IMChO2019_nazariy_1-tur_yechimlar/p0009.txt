@@ -1,0 +1,52 @@
+53rd International Mendeleev Olympiad, 2019                                                                      Saint Petersburg
+1st theoretical tour                                                                                                    Solutions
+molecule of water (dehydration occurred). Since K does not have C=C bonds (does not decolorize
+bromine water), dehydration has occurred intramolecularly forming the lactone cycle (structures of
+F – K – 0.5 points each, 3 points in total):
+                    O       HBr        Br            O   BuLi     Br            O       BuLi       Li                 O
+
+                   OH                           G OH                       H OLi                        I        OLi
+           F
+                                                                                                                       O
+                                                    OH                                         OLi
+               O        O                                     OH            H2O/H+                              OLi
+
+                                  (- H2O)                 O                                    J            O
+                            K
+4.    Ia is the isomer of I (tautomer according to the condition). Then the molecular formula
+Li2C3H4O2 with all four identical H atoms (one singlet in the 1H NMR spectrum) can correspond
+
+only to the structure (1 point):
+5.    According to the condition the final product K was formed from O by transesterification.
+Since K is a lactone, the transesterification proceeded intramolecularly. This conversion was
+accompanied by the loss of 2 C atoms (as ethanol). This allows us to establish the structure of O -
+ethyl 4-hydroxyhexanoate:
+
+
+
+
+      Now in the structure of O it is easy to find out a fragment of propanal from the condition
+(electrophile) and nucleophilic synthon S:
+                                  OH                                   O                     O
+                                                O                           +
+                                                                                    S    O
+                                  O         O
+      The molecular formula of this found specific S differs from that of N by the TiCl3. Since N is
+an analog of the homo-enolate form I and the QN of Ti in it is equal to 5, the structure of N:
+
+
+
+
+      Similarly, the molecular formula of the found S differs from the that of L by one Cl atom.
+This allows us to establish the structure of L:
+                                                    Cl            O
+
+                                                              O        L
+      Analysis of molecular formulas shows that the transformation of L to M was accompanied by
+the replacement of Cl with C3H9Si – this is a group Me3Si. However, in the condition it is said that
+M is not an analog of the non-linear homonenolate I, but its cyclopropane tautomer Ia:
+
+
+
+
+                                                          -9-

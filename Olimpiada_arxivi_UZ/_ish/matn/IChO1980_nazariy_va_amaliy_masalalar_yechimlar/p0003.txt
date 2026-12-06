@@ -1,0 +1,47 @@
+                              THE TWELFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                             Linz 1980, Austria
+
+
+
+
+2.   Short-wave light is effective, as its photons have a greater energy than required
+     whereas the photons of longer-wavelength light are too poor in energy to affect the
+     dissociation.
+
+
+                     hc       6.6 ×10 −34 × 3 . 108
+3.    E1 = h ν 1 =        =                         = 4.03 . 10−19 J
+                     λ1            4.91 . 10 −7
+
+
+
+
+                                     the number of HCl molecules formed
+4.   The quantum yield Ø =
+                                       the number of absorbed photons
+
+
+
+           n(HCl) × N A 6.5 ×10 −2 × 6.02 ×10 23
+     Ø=                =                         = 6.1×10 4
+              E tot             0 .2 × 2 .5
+              hc         6.6 ×10 − 34 × 3 ×10 8
+               λ2             2.536 ×10 − 7
+
+     The energy input = 10 × 0.02 = 0.2 W
+
+
+5.   The observed quantum yield is based on a chain mechanism.
+     The start of reaction chain: Cl2 + hν → 2 Cl•
+     The propagation of the chain: 2 Cl• + H2 → HCl + 2 H•
+                                             H• + Cl2 → HCl + Cl•
+     The chain termination mainly by: 2 H• → H2
+                                                2 Cl• → Cl2
+                                                H• + Cl• → HCl
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,         193
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

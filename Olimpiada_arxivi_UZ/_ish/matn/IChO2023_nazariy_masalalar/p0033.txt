@@ -1,0 +1,46 @@
+                                                                                Q7-2
+Theory
+
+
+                                                                                            English (Official)
+
+
+Enzymatic System I
+
+Enzyme E converts substrates A and B to products PA and PB . At rapid pre-equilibrium between the free
+enzyme and all enzyme-substrate complexes, the following 𝑣0 equation applies:
+
+
+
+                                                     𝑘[E]0 [A]0 [B]0
+                                           𝑣0 =                                                            (3)
+                                                  (𝐾 + [A]0 )(𝐾 + [B]0 )
+
+
+𝑘 is the rate constant of one of the reactions. The same equilibrium constant 𝐾 characterizes the disso-
+ciation of either substrate from the corresponding active site of E.
+
+     7.3     Show that equation (3) takes the MM form (1) if the concentration of substrate         2pt
+             B is maintained at a constant value 𝑐0 . Give the expression for 𝑣max in this case.
+
+
+     7.4     Propose a kinetic scheme for the Enzymatic System I consistent with equation           8pt
+             (3), showing all the intermediates and products. Indicate the reaction with a
+             rate constant 𝑘.
+
+
+
+
+Enzymatic System II
+
+Enzyme E has five active sites, each of which is specific to one of the substrates SA , SB , or SC that are
+selectively transformed to products PA , PB , or PC , respectively. There is at least one active site for each
+substrate. Each active site is independent of the others.
+
+
+
+
+For E, it is known that:
+
+
+1. The affinity for SC is higher than for SB .

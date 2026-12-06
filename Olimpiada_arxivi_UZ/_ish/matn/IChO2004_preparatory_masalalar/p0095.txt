@@ -1,0 +1,47 @@
+Solution Problem 26: Chiral Compounds
+There are five molecules with asymmetric C atoms – three of them have one chiral centre
+and two of them have two chiral centres. One of the latter is symmetric so that there is a
+meso- compound.
+
+                    26.1                             26.2                    26.3
+
+                            H                               OH
+                                ∗
+     H2 C       C           C         CH3                         H
+                H                           H2C      C
+                            OH                       H       CH3
+
+
+                                CH3                         CH3
+                    ∗
+            O                                  O
+
+
+
+
+      HO                            CH3     HO                   CH3
+                *           *
+
+
+
+
+     H3C                            CH3     H3 C                 CH3   H3C           CH3
+                    *       *
+
+                        O                             O                       O
+
+
+                            CH2CH3                        CH2CH3
+                *
+
+            O                                    O
+
+
+Solution Problem 27: Monosaccharides
+
+27.1 & 27.2.
+
+
+
+
+92

@@ -1,0 +1,62 @@
+                               30th International Chemistry Olympiad Preparatory Problems
+      At 7.1 mL (the first half-equivalence point), pH = pKa(CO2 (aq)) = 6.35
+
+      At 21.2 mL (the half-equivalence point for the second deprotonation),
+      pH = pKa(HCO3–) = 10.33.
+
+
+
+                        pH
+
+
+
+                       10.33
+
+
+
+
+                        6.35
+
+                        5.64
+
+
+
+
+                                       7.09                      21.26
+                                                  titre volume
+
+
+
+
+PROBLEM 16.
+a).   There are four different structural isomers:
+                                                                                     CH3
+            CH3CH2CH2CH2           C   OH                           CH3CH2           C* C         OH
+                                   O                                                 H       O
+                    pentanoic acid                                2-methylbutanoic acid
+
+
+                        CH3
+                                                                                 CH3
+                 CH3    C CH2 C        OH
+                                                                         CH3     C       C       OH
+                         H         O
+                                                                               H3C       O
+
+                 3-methylbutanoic acid                           2,2-dimethylpropanoic acid
+
+      2-methylbutanoic acid will be optically active.
+b).   Acidity involves dissociation to form a carboxylate anion:
+                                   O          H                                          O
+
+                        R      C                                         R       C           – + H+
+
+                                   O                                                     O
+
+      The position of the equilibrium thus depends on the stability of the anion RCOO–.
+      Since alkyl groups are inductive donors of electron density, the more branched
+      structures will have the lower Ka values. Expected order of Ka (highest to
+      lowest):
+
+
+Melbourne, Australia, July 1998                                                                        69

@@ -1,0 +1,44 @@
+         42nd International Chemistry Olympiad
+                Tokyo, July 19-28, 2010
+
+
+
+
+Problem 9                                             7% of the total
+     9a 9b 9c 9d 9e 9f Task 9
+      4 2 8 4 8 8        34
+
+
+α-Cyclodextrin (αCyD), which is a cyclic oligosaccharide of six α(1 → 4) linked α-D-
+glucopyranoside units, can be topologically represented as toroids (Figure 1). α-D-
+glucopyranoside units in αCyD are usually in the most stable chair conformation.
+
+
+
+
+     α            αCyD
+                                             Figure 1. Space filling model of αCyD. Left:
+                                                       view through the hole. Right: side
+             αCyD
+                                                       view.
+
+
+a)   Give the absolute configuration (R or S) at stereogenic carbons C-2 and C-5 of D-
+     glucose. Also, draw a stereostructure of the open chain form of D-glucose.
+
+ Absolute configuration at C-2:             Chain form:
+                                                                                            O    H
+     R                   1 pt
+                                                                                            H    OH
+                                                                                           HO    H
+                                                          OH        OH        O             H    OH
+ Absolute configuration at C-5:
+                                                 HO                                         H    OH
+     R                   1 pt                                                     H
+                                                               OH        OH           or         OH
+                                                      2 pts (carbon skeleton: 1 pt; others: 1 pt)
+
+
+
+
+Theoretical Problems                                                                            28/32

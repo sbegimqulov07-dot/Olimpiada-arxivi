@@ -1,0 +1,46 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+
+26.5 How would you synthesize precursor C starting from butane-1,4-diol                          and
+     bromoacetaldehyde dimethyl acetal (D)? Write the synthetic scheme.
+
+
+
+
+26.6 Imagine dioxepane C was prepared from a 14C-labeled compound D (the labelled carbon
+     is marked with an asterisk) and subjected to the radical polymerization reaction. Write the
+     structure of poly(ε-caprolactone) and mark the radiolabelled carbon(s) with an asterisk.
+Proteins are natural polyamides based on α-amino acids. In living organisms, they are
+synthesized by translation based on genetic information, but they can also be prepared
+synthetically by a nucleophile-initiated ring opening polymerization. In this case, the activated
+cyclic monomers, N-carboxyanhydrides E (also called Leuchs' anhydrides) are used. They can
+be prepared by the reaction of an α-amino acid with phosgene:
+
+
+
+
+26.7 Draw the structure of the activated monomer E formed from α-alanine (2-aminopropanoic
+     acid).
+During polymerization, a gas is evolved and a polypeptide is formed.
+26.8 Write the formula of the gas and the structure of the polymer formed from monomer E with
+     butane-1-amine as initiator.
+Natural proteins are formed exclusively from homochiral amino acids, i.e., only one enantiomer
+is present in the protein. This is vital for its 3D structure and function. Theoretically, if only a
+single amino acid in an enzyme is exchanged for its enantiomer, the chain changes its
+conformation, resulting in compromised catalytic efficiency.
+Let us investigate lysozyme, a bacterial cell wall-lysing enzyme present in egg whites and tears.
+It contains 129 amino acid residues, 12 of which are glycines.
+26.9 What would be the % yield of functional lysozyme if the proteosynthetic apparatus of the
+     cell did not distinguish between enantiomers of the amino acids and had both enantiomers
+     of amino acids available in equal quantities? Consider only the chirality on the α-carbon of
+     all amino acids as the configuration on other chiral centres (in threonine and isoleucine)
+     has only marginal effect on overall protein 3D structure. Note that only the enzyme
+     digesting bacterial cell walls is claimed as functional.
+26.10 In one egg there is ca 120 mg of lysozyme. How much protein (in kg) would you have to
+    synthesize under the conditions described in 26.9 to produce enough functional lysozyme
+                                                                                  24
+    for one egg? Compare your result with the mass of the planet Earth (5.972 × 10 kg).
+
+PREPARATORY PROBLEMS: THEORETICAL                                    www.50icho.eu          55

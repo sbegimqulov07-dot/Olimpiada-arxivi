@@ -1,0 +1,49 @@
+                                                                        A            B    Total
+ Problem 3                                             Problem 3
+                                                                     A1 A2 A3
+ 6% of the total                                             Total    7  3  8        6     24
+                                                             Score
+
+Problem 3: Thermodynamics of chemical reactions
+
+Part A.
+        Methanol is produced commercially by using a mixture of carbon monoxide and
+hydrogen over zinc oxide/copper oxide catalyst:
+               CO(g) + 2H2(g)  CH3OH(g).
+The standard enthalpy of formation (Hfo) and the absolute entropy (So) for each of the three
+gases at room temperature (298 K) and at a standard pressure of 1 bar are given as follows.
+
+             Gas        Hfo (kJ mol-1)   So (J K-1 mol-1)
+           CO(g)             -111              198
+            H2(g)              0               131
+          CH3OH(g)           -201              240
+
+3-A1) Calculate Ho, So, Go, and Kp for the reaction at 298 K.
+
+   Calculation:
+
+
+
+
+       Ho            = ………..………                                     kJ
+
+
+
+       So            = ………….……..                                    J K-1
+
+
+
+       Go            = ………..……….                                    kJ
+
+
+
+
+               Kp     = ….…………….
+
+
+
+If you are unable to calculate Kp at 298 K in problem 3-A1), use Kp = 9 × 105 later on.
+
+
+
+Theoretical problems (official English version), 49th IChO 2017, Thailand                 15

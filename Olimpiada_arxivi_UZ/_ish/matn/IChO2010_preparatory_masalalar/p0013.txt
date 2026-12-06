@@ -1,0 +1,48 @@
+42nd International Chemistry Olympiad 2010, Japan
+Chemistry: the key to our future
+
+Problem 6: Internuclear distance of a
+                                          hetero-nuclear diatomic molecule
+       Structure of simple molecules has been determined by spectroscopy, where the
+interaction between the radiation and the molecules is observed as a function of
+wavelength. The rotational spectrum of molecules appears in the far infrared or microwave
+region. Since microwave frequencies can be measured very precisely, internuclear
+distance of a diatomic molecule with a permanent dipole moment can be determined with
+high accuracy. A spectrum for the H35Cl molecule is shown in Fig. 1. The rotational lines
+are separated by ν = 6.26 × 1011 s-1.
+       According to the simple model of a rotating diatomic molecule, the rotational energy,
+EJ, is discrete, which can be written as
+                       h2
+           EJ =                 2
+                                    J (J + 1) J = 0,1, 2, ...
+                    8π 2 μR e
+where μ and Re are reduced mass1 and internuclear distance, respectively. The
+rotational energy depends on the quantum number J. Under irradiation of microwave,
+transitions between rotational levels from the rotational state J” to the rotational state J’ are
+allowed, if
+           J '−J " = ±1 .
+
+
+Calculate internuclear distance, Re, of H35Cl.
+
+                            J’← J”:                             3← 2
+                                                                        4← 3
+                                                   2← 1
+                                                                                    5← 4
+                                         1← 0
+
+
+                                         6.26     12.52         18.78       25.04   31.30
+                                                           νx10-11 (s-1 )
+                                                            Fig. 1
+Note
+1.
+       Reduced mass, μ, is the effective inertial mass appearing in the two-body problem. For two
+     bodies, one with mass, m1, and the other with mass m2, it is given by
+           1       1   1
+               =     +   .
+          μ        m1 m2
+
+
+
+Preparatory Problems                                                                          12

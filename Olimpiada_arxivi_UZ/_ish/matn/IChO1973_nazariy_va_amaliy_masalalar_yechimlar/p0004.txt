@@ -1,0 +1,57 @@
+                              THE FIFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                          Sofia 1973, Bulgaria
+
+
+
+
+PROBLEM 2
+                                                                                        3
+     A mixture of a gaseous hydrocarbon and oxygen is in a vessel of a volume of 1 dm at
+a temperature of 406.5 K and a pressure of 101 325 Pa. There is twice as much oxygen in
+the mixture as is needed for the reaction with the hydrocarbon. After combustion of the
+hydrocarbon the pressure in the vessel (at the same temperature) is increased by 5 %.
+
+
+Problem:
+1. What hydrocarbon was in the mixture when the mass of water formed by the
+    combustion was 0.162 g.
+
+
+
+
+SOLUTION
+
+Amounts of substances of reactants and reaction products:
+                                  y               y
+Equation:          CxHy + (x +      )O2 = x CO2 +   H2O
+                                  4               2
+                       m(H2 O)     0.162 g
+      n(H2 O) =                 =             = 0.009 mol
+                       M (H2 O)   18 g mol −1
+                       0.009 mol   0.018
+      n (C x H y ) =             =       mol                                  (1)
+                           y          y
+                           2
+                                                  y
+                                            x+
+                         y    0.009 mol           4 × 0.018 mol
+      n( O 2 ) = ( x +     )×           =                                     (2)
+                         4        y           y
+                                  2
+                         0.009 mol   x
+      n(CO 2 ) = x                 =   × 0.018 mol                            (3)
+                             y       y
+                             2
+
+
+Before reaction:
+                         pV      101.325 kPa × 1 dm 3
+      n(mixture) =          =                               = 0.03 mol
+                         RT   8.314 J mol −1 K −1 × 406.5 K
+
+
+     n(CxHy) + 2 n(O2) = 0.03 mol                                              (4)
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,             51
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

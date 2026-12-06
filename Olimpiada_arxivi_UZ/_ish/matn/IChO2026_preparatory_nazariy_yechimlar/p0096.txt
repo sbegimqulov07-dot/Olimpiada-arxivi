@@ -1,0 +1,51 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+
+Problem 28. Non-Archea-typal form of life
+1. Since cuts occur along the strands and not on the nodes, A can be represented as a dimer (A')2.
+In other words, the axis of symmetry in A passes through the middle of the central bond, not
+through any specific atom. This, in turn, means that the molecular formula of A' is Cx/2Hy/2Oz/2,
+and due to the integer nature of the indices, the values of x, y, and z must be divisible by two
+without a remainder.
+
+Since each cut breaks exactly one bond, the total number of bonds in molecule A is equal to the
+total number of cuts (123). Note that carbon in organic compounds is tetravalent, while the
+valences of hydrogen and oxygen, in turn, are 1 and 2, respectively. Considering that two atoms
+are involved in the formation of each covalent bond, we can write the following equation:
+
+                                       𝟒𝒙 + 𝒚 + 𝟐𝒛 = 𝟐𝟒𝟔
+
+To estimate the upper limit on the number of carbon atoms, we minimise the number of
+hydrogen and oxygen atoms to two each (remember the parity!), then x equals 60. Theoretically,
+symmetrical structures corresponding to the formula C60H2O2 might be:
+
+                    O C C C C C C C C O                 H         O O         H
+                            H H                                 15          15
+                               14           14
+
+
+2. a) Let's try to prove the impossibility of such a molecule in general. It is clear that the number
+of multiple bonds in such molecule is odd (1, 3, 5, etc.). In fact, it does not matter how many of
+them are triple or double; the important thing is that they occur in pairs, and the only double
+bond without repetition is located in the centre of the molecule. Then we can re-write the
+expression as follows (4k is the number of hydrogens lost with the appearance of each pair of
+double bonds):
+
+                          𝟒𝒙 + 𝟐𝒙 − 𝟒𝒌 + 𝟐𝒛 = 𝟐𝟒𝟔, 𝒘𝒉𝒆𝒓𝒆 𝒌 ∈ ℤ≥𝟎
+
+Rearranging, we obtain:
+
+                                       𝟑(𝒙 − 𝟒𝟏) = 𝟐𝒌 − 𝒛
+
+According to the fundamental theorem of arithmetic, with the even number of oxygen atoms z,
+the left-hand side of the equation must be a multiple of two. However, for 𝒙 ⋮ 𝟐, both factors (3
+and x – 41) are odd. Therefore, with an even number of carbon atoms, the equation has no
+integer solution.
+
+This statement can be also proven by understanding that the removal of the two central bonds
+would lead to the identical fragments having 121 bonds in total, which is impossible due to the
+odd number.
+
+
+
+                                                 96

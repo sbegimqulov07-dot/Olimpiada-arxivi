@@ -1,0 +1,50 @@
+4.1. Calculate the initial temperature of refrigerant T0, its volume change ∆V and the amount of heat
+Q absorbed by refrigeration unit during this step. Take into account that the dependence of ∆Hvap
+from the temperature cannot be neglected.
+
+
+Calculations:
+T0 = 10.4 + 1114 / (4.87 – log p1) = 264 K                                                   2p
+T0 = 264 K
+
+
+∆V = (νRT1 / p1) – (xνRT0 / p1) = 6.7 L                                                      3p
+
+∆V = 6.7 L
+
+
+Q = ∆H = ∆U+ p1∆V=∆U(liquid fraction)+ ∆U(gas fraction) + p1∆V =
+= ∆U(vaporization of liquid fraction at T0) +∆U(heating evaporated liquid fraction up to T1) +
++ ∆U(gas fraction) + p1∆V =
+=ν (1–x)(∆Hvap – RTvap + (CV(gas)–CV(liq))(T0–Tvap)) + νCV(gas) (T1–T0) + p1∆V = 19.8 kJ
+or
+Q = ν (1–x)(∆Hvap + (CV(gas)+R–CV(liq))(T0–Tvap)) + ν(CV(gas)+R)(T1–T0) = 19.8 kJ
+                                               5p
+              (3p for a correct equation for calculation and 2p for correct value)
+
+Q = 19.8 kJ
+
+
+Then the refrigerant is reversibly and adiabatically compressed. It heats up to the temperature T2 =
+393 К (line 1-2).
+
+
+4.2. Find the work W required for compression and the COP of the system. If you were not able to
+find Q in 4.1, use Q = 20.15 kJ.
+
+
+Calculations:
+W = νCV(gas) (T2– T1) = 3.15 kJ                                                              1p
+
+
+W = 3.15 kJ
+
+COP = Q/W = 6.3                                                                              1p
+
+
+COP = 6.3
+
+
+
+
+                                                  9

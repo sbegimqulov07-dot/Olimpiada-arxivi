@@ -1,0 +1,60 @@
+                          CONSTANTS AND USEFUL FORMULAS
+Gas constant                R = 8.314 J×K–1×mol–1
+Faraday constant            F = 96485 C×mol–1
+Avogadro constant           NA = 6.022·1023 mol–1
+Planck constant             h = 6.626·10–34 J×s
+Speed of light              c = 3.00·108 m×s–1
+
+
+Superposition principle                               Y = c1Y1 + c2Y2, p1 ~ |c1|2, p2 ~ |c2|2
+                                                                  h
+Uncertainty relation                                  Dx × Dp ³
+                                                                  2
+                                                          hcN A
+Energy of light                                       E=
+                                                            l
+                                                           h 2n2
+Energy of a particle in a box                         En =
+                                                           8ml 2
+Gibbs energy of a gas at pressure p                   G = G°vap + RT ln p
+Excess pressure caused by surface tension             DPin = 2σ / r
+Temperature dependence of saturated vapor                             DH vap
+pressure                                              ln p (T ) = -            + const
+                                                                       RT
+                                                      RT ln K = -D r G o
+Relation between equilibrium constant and
+Gibbs energy
+Gibbs energy at constant temperature                  DG = DH - T DS
+                                                      DG = DG° + RT·ln Q
+Isotherm of a chemical reaction                                product of c (products)
+                                                      with Q =
+                                                               product of c(reactants)
+                                                      æ     a ö
+Van-der-Waals equation of state                       ç p +    ÷ (V - b ) = RT
+                                                      è     V2 ø
+                                                                æ E ö
+Arrhenius equation                                    k = A exp ç - A ÷
+                                                                è RT ø
+                                                                        ln 2
+Radioactive decay law                                 a = a0e -lt , l =
+                                                                         t1/ 2
+
+                                                      E = Eo +
+                                                                 RT cox
+Nernst equation                                                      ln
+                                                                 nF cred
+Bragg’s law                                           λ = 2d sin θ
+Osmotic pressure of a solution                        p =c RT
+Distance between atomic planes d with h, k, l                 a
+                                                      d=
+Miller indices in a cubic lattice with parameter a         h + k 2 + l2
+                                                             2
+
+
+Beer-Lambert law                                      A = log(P0/P)= e·lc
+
+                                                                 4 3
+       V(cylinder) = pr2h   S(sphere) = 4pr2       V(sphere) =     pr
+                                                                 3
+
+                                               5

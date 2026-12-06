@@ -1,0 +1,33 @@
+associated with the standard e.m.f. according to the equation DrG0 = -nFE0, where F –
+Faraday constant, hence K = exp(nFE0 / RT) = 6.96∙1025 (1 point, 2.5 points in total).
+4.   a)    HCOOH(liq) + 0.5O2(g) = CO2(g) + H2O(liq) (0.5 points)
+     b)    For calculation of the energy of O–O bond from catalytic reaction one must find
+the enthalpy of formation of atomic oxygen O(g). Let us denote it by x. Given the standard
+enthalpy of formation of O2(g) is zero, from the combustion reaction of HCOOH(liq) we
+first obtain the heat of formation of formic acid (y):
+                   0                0                      0
+                DfH298(CO2, g) + DfH298(H2O, liq) - y = DсH298(HCOOH, liq),
+            0
+     y = DfH298(HCOOH, liq) = 254.58 - 393.51 - 285.83 = -424.76 kJ∙mol–1 (1 point).
+     After that we have:
+          0                     0                0
+      3DfH298(CH2O2, liq) + 4DfH298(CO2, g) - DfH298(C7H6O3, liq) - 11x = -4994.69,
+            11x = -3 ∙ 424.76 - 4 ∙ 393.51 + 594.5 + 4994.69 = 2740.87 kJ∙mol–1,
+                  0
+from where x = DfH298                   0
+                     (O, g) = 249.17, DH298(O–O) = 2x = 498.34 kJ∙mol–1 (1 point).
+     c)    As for the gas reaction O2(g) = 2O(g), expressing the breaking of the bond O–O,
+                                                            0             0
+DU = DH - D(PV) = DH - RT,              we obtain:       DU 298 (O–O) = DH298 (O–O) - RT =
+= 498.34 – 8.314 ∙ 0.298 = 495.86 kJ∙mol–1 (1 point).
+     d)    Since by the definition bond energy corresponds to the enthalpy of formation at
+absolute zero, it is necessary to use the Kirchhoff¢s formula. As Cp,m(O2, g) = 7R / 2,
+Cp,m(O, g) = 5R / 2, for the reaction O2(g) = 2O(g) we have (2 points, 5.5 points in total):
+                                                               0
+       DrCp,m = 2 ∙ 5R / 2 - 7R / 2, and thus DfH00(O, g) = DfH298(O, g) - 3R / 2 ∙ 298 =
+                       = 498.34 - 1.5 ∙ 8.314 ∙ 0.298 = 494.62 kJ∙mol–1
+
+
+
+
+                                              -5-

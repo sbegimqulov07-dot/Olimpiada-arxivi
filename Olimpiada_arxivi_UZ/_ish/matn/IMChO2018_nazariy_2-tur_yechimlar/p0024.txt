@@ -1,0 +1,40 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+2nd theoretical tour                                                                          Solutions
+
+
+                      SECTION IV. PHYSICAL CHEMISTRY
+Problem 1 (authors Rozantsev G.M., Shved E.N.)
+1.    From NH3(g) + H+(g) = NH4+(g) (Ap.); 0.5N2(g) + 2H2(g) - e- = NH4+(g) (ΔH°NH4+); 0.5H2(g)
+= H(g) (ΔH°H); H(g) - e- = H+(g) (ΔH°H+); 0.5N2(g) + 1.5H2(g) = NH3(g) (ΔH°NH3) and Hess law,
+we can find the affinity for the proton: Ap = ΔH°NH4+ – ΔH°NH3 – ΔH°H+ – ΔH°H = 664 + 46.0 –
+13.6·96.485 – 218 = -820 kJ/mol (2 points).
+Based on N(g) + 3H(g) + H+(g) = NH4+(g) (ΔH°); 0.5N2(g) = N(g) (ΔH°N), and using ΔH°H and
+ΔH°H+, we can find the average N–H bond energy in NH4+ Еav= ΔH°/4 = -(ΔH°NH4+ – ΔH°N –
+4ΔH°H – ΔH°H+)/4 = -(664 – 473 – 4·218 – 13.6·96.458)/4 = 498 kJ/mol (2 points, 4 points in total).
+2.    In carbonyl Me(CO)a: WС = 12а·100/(AMe + 28a) = 30.6; AMe = 39.2а – 28а =11.2 а ; when а
+= 5 AMe = 56 g/mol. Therefore Me–Fe; carbonyl – Fe(CO)5           (2 points)
+
+
+
+
+                                exciting           hybridization bond formation
+3.    From C(s) + 0.5O2(g) = CO(g) (ΔH°CO);         Fe(s) = Fe(g) (ΔH°Fe)
+Fe(s) + 5C(s) + 2.5O2(g) = Fe(CO)5(g)               (ΔH°Fe(CO)5), we can calculate the enthalpy
+Fe(g) + 5CO(g) = Fe(CO)5(g), ΔH°х= ΔH°Fe(CO)5 – 5ΔH°CO – ΔH°CO= -732 + 5·110 – 424 =
+-606 kJ/mol (1 point) and the average bond energy Еav = -ΔH°х/5 = 606/5 = 121 kJ/mol (1 point).
+The calculation did not take into account the excitation of the iron atom (3d64s2p0) into (3d84s0p0)
+(ΔH°)* = 251·5 – 606 = 900 kJ/mol (1 point, 3 points in total)
+4.    The potential energy U = Ukd + Ukid + Udd + Uva = -1395 – 897 + 513 + 407 = -1372 kJ/mol
+(0.5 points). The average bond energy Еav = -U/6 = 1372/6= 229 kJ/mol (0.5 points, 1 point in total)
+5.    The distance between the cations r = 2(rFe+2 + DH2O) = 2(0.83 + 2.76) = 7.18 Å or
+7.18·10-10 m. k = NAe2/(4πε0) = 6.02·1023(1.602·10-19)2/(4·3.14·8.854·10-12) = 1.389·10-4 (0.5
+points). Knowing r and k, it is possible to calculate the thermodynamic functions: ΔH°B =
+-1.389·104·22·(1 – 1/78 + 0.356·298/782)/7.18·10-10 = -777389 J/mol or -777.4 kJ/mol (0.5 points).
+ΔS°B = -1.389·10-4·22·0.356/(782 7.18·10-10) = -45.3 J/mol∙K (0.5 points). ΔG°B = ΔH°B – TΔS°B =
+-777.4 + 45.3 298·10-3 = -763.9 kJ/mol (0.5 points, 2 points in total)
+6.    Starting from H2O(l) = H2O(g) (ΔH°i), Fe(H2O)62+(g) = Fe(H2O)62+(aq) (ΔH°B) и Fe+2(g) +
+6H2O(l) = Fe(H2O)62+(aq) (ΔH°g), we can find the enthalpy for Fe2+(g) + 6H2O(g) = Fe(H2O)62+(g),
+ΔH°х = ΔH°g – 6ΔH°I – ΔH°B. ΔH°х = -1958.1 – 6 44 + 777.4 = -1444.7 kJ/mol (1 point) and the
+average bond energy Еav = -ΔH°х/6 = 1444.7/6 = 241 kJ/mol (0.5 points, 1.5 points in total)
+
+                                                - 24 -

@@ -1,0 +1,48 @@
+            3 1                       1
+   n  N A    6.022  1023  0.5   2.51  1022                               1 pt
+            6 12                     12
+   The area per gram is
+                                    20                          m2
+   Stotal  S  n  2  5.16  10          2.51  10  2  2590
+                                                  22
+                                                                                  1 pt
+                                                                 g
+   In case of two-dimensional material both sides of the layer are open for adsorption
+   and have to be taken into consideration. The total area of hexagons should be
+   multiplied by two!
+   But! NO penalty – for missing the coefficient 2.
+                                                                               Total: 2 pts
+
+The single layer of nitrogen molecules adsorbed on the outer surface of graphite is shown
+in Fig. 2. Assume that the same arrangement of nitrogen molecules is formed on a
+graphene surface.
+
+
+
+
+       Fig. 2. Nitrogen molecules N2 (grey circles) on the outer surface of graphite
+
+        1b. How many grams of nitrogen can be adsorbed on 1 gram of graphene
+assuming that the graphene layer is placed onto the surface of a solid support? Estimate
+the volume occupied by these nitrogen molecules after the complete desorption from 1 g
+of graphene (pressure 1 bar, temperature 298 K).
+    Graphene is on the solid support and only one side of the plane works. One molecule
+    of nitrogen falls on 6 atoms of carbon (three hexagons) (see fig.2).          0.5 pt
+    Mass of nitrogen adsorbed per gram of graphene:
+            mN2 1  28
+                          0.39; mN2  0.39g                                       1 pt
+            mC 6  12
+   The volume of nitrogen is
+
+   VN2 
+          m / M  RT   0.39 / 28  8.314  298  0.34 dm3
+                                                              .                          1 pt
+               p                   100
+                                                                             Total: 2.5 pts
+
+Let us consider adsorption as a common chemical equilibrium
+                   
+              Agas  Aads ,
+                                                                                  (1)
+(Agas are molecules A in the gaseous state, Aads are the same molecules on the surface)
+                                                          21

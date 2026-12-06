@@ -1,0 +1,44 @@
+ 52nd International Chemistry Olympiad, Istanbul, TURKEY                               Problems & Solutions
+
+
+
+6.3. Calculate the amount of work produced by a heat engine (w) in terms of J and the amount
+of heat released to the cold sink (qC) in terms of J.
+
+ Calculation:
+
+ |𝑞𝐻 |   𝑇𝐻   250 𝐽    1000 𝐾
+       =    →        =          → |𝑞𝐶 | = 75 𝐽
+ |𝑞𝐶 |   𝑇𝐶     𝑞𝐶      300 𝐾
+ |𝑤| = 𝑞𝐻 − |𝑞𝐶 | = 250 𝐽 − 75 𝐽 = 175 𝐽
+
+ For w= 3 points, for 3 qc=3 points, in total 6 points.
+ If qc is incorrect due to miscalculation, 1 point will be deducted.
+ If w is incorrect due to miscalculation, 1 point will be deducted.
+ If w is incorrect due to incorrect qc calculated in this section, zero point will be deducted.
+ If w is incorrect due to incorrect qc calculated in this section and there are miscalculations, 1 point
+ will be deducted.
+ If any other unit than asked unit is used in the answer, 0.5 points will be deducted.
+
+
+
+
+6.4. Calculate the efficiency of the heat engine described above.
+
+ Calculation:
+
+                     |𝑤|    175 𝐽
+ 𝒆𝒇𝒇𝒊𝒄𝒊𝒆𝒏𝒄𝒚 =             =       = 𝟎. 𝟕𝟎
+                    |𝑞𝐻 |   250 𝐽
+
+ 3 points.
+ If efficiency is in correct due to miscalculation, 1 point will be deducted.
+ If efficiency is incorrect due to incorrect w obtained in 6.3, zero point will be deducted.
+ If efficiency is incorrect due to incorrect w obtained in 6.3 and there are miscalculations, 1
+ point will be deducted.
+ If any unit is used in the answer, 0.5 points will be deducted.
+
+
+
+
+                                                                                                           56

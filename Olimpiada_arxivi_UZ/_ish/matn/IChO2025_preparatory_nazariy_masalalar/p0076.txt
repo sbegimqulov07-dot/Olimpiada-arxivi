@@ -1,0 +1,51 @@
+                 (c) Show mathematically that fullerenes have 12 pentagonal faces, and derive an
+
+                 expression for the number of hexagonal faces, h, in a fullerene, in terms of n.
+
+
+
+                 Long    before     the    discovery      of   fullerenes,     in   1937   the   mathematician         Michael
+
+                 Goldberg     considered        a   series     of   polyhedra       constructed     from   pentagons        and
+
+                 hexagons. These shapes are now known as Goldberg polyhedra. There are many
+
+                 possible structures for fullerenes, but the most symmetrical fullerene structures,
+
+                 including C   60, are Goldberg polyhedra.
+
+
+
+
+                                               The introduction to Goldberg’s 1937 paper.
+
+
+
+                 The method         to   generate the series          of   structures   can   be seen      in   the following
+
+                   gures    from     Goldberg’s         paper.      Goldberg    imagined      the   surface      net   of   the
+
+                 polyhedron being laid out onto a hexagonal lattice. The relative position of the
+
+                 nearest pentagons on the surface was then determined by two integers: a and b.
+
+                 On the left of the        gure on the next page, to get from one pentagon to the nearest
+
+                 pentagon requires a move of seven faces in the a direction and a move of zero
+
+                 faces in the b direction. The polyhedron that would give this net would be denoted
+
+                 (7,0). On the right of the         gure, it shows the total number of faces of the resulting
+
+                 polyhedra     of    various    (a,b)    values.     All   these    polyhedra    are   potential    fullerene
+
+                 structures.
+
+
+
+
+               57th IChO 2025, UAE                                                                                Page 76 of 119
+               Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+fi
+     fi
+          fi

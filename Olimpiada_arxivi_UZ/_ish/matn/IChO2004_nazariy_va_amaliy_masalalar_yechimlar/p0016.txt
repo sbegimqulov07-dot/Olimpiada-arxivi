@@ -1,0 +1,56 @@
+Problem 8: Colloids                                                                (22 points)
+
+The combination of an inorganic and an organic component on a nanometer scale yields
+materials with excellent properties. Thus the synthesis of hybrid nanoparticles is of interest.
+
+(T = 298.15 K throughout whole problem)
+
+
+
+Solution A is an aqueous solution of CaCl2 with a concentration of 1.780 g L-1.
+Solution B is an aqueous solution of Na2CO3 with a concentration of 1.700 g L-1.
+pKa1(H2CO3) = 6.37                              pKa2(HCO3-) = 10.33
+
+
+8.1     Calculate the pH of solution B using reasonable assumptions.
+
+
+
+100 mL of solution A and 100 mL of solution B are mixed to form solution C. Solution C is
+adjusted to pH 10. A precipitate forms.
+Ksp(Ca(OH)2) = 6.46·10-6 mol3 L-3               Ksp(CaCO3) = 3.31·10-9 mol2 L-2
+
+
+8.2     Show by calculation for each of the compounds Ca(OH)2 and CaCO3 whether it
+        can be found in the precipitate or not.
+
+
+
+In a similar experiment 100 mL of solution A additionally contain 2 g of a copolymer
+consisting of two water soluble blocks: a poly(ethylene oxide) block and a poly(acrylic acid)
+block:
+
+                        H
+                             H
+                                                                   COOH
+                         C                  O
+                                                                   C
+                  H                 C
+                             H                  68         C       H
+                                        H                                 8 H
+                                                       H       H
+
+
+The polymer does not undergo any chemical reaction (except protolysis of the acid) and yet
+has a strong effect: after mixing of the two solutions (A+B) no precipitate can be observed.
+Small calcium carbonate particles with the polymer chains attached to their surface form. The
+attached polymers prevent further crystal growth and the hybrid particles remain in solution.
+
+
+8.3. Circle the block of the polymer (on the answer sheet) that attaches to the surface
+     of the growing calcium carbonate crystal.
+
+
+
+
+final                                                                                        16

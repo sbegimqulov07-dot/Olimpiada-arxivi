@@ -1,0 +1,26 @@
+                                       Preparatory Problems IChO 2012
+
+
+The Figure below shows a schematic of a peptide substrate bound in the active site of subtilisin
+(the gray surface represents the enzyme itself). Ser221 and His64 are two amino acid residues in
+the active site that are essential for catalysis of peptide bond hydrolysis.
+
+
+
+
+        Subtilisin has an extensive substrate binding site in which are bound four amino acid
+residues on the N-terminal side of the peptide bond that is hydrolyzed. The side chains of these
+four residues are bound in four “subsites” in the enzyme, called S1–S4. Amino acid residues of
+subtilisin whose side chains project into the sub-sites are indicated in the Figure above: Gly166 in
+subsite S1, Asn62 in subsite S2, and Tyr104 in subsite S4. The chemical and structural properties of
+these residues from the enzyme determine which peptide substrates are bound and hydrolyzed by
+the subtilisin.
+        The peptide-p-nitroanilide substrate with the sequence: Ala-Ala-Pro-Phe-p-nitroanilide
+is hydrolyzed rapidly by subtilisin because the four amino acid residues in the substrate fit well
+into the binding sub-sites (the Ala-Ala-Pro-Phe residues are bound in subsites S4–S1,
+respectively).
+   Site-directed mutagenesis can be used to change residues in the binding subsites of subtilisin
+to alter the substrate specificity of the enzyme. In one experiment, Gly166 was changed to Ile
+(Gly166Ile mutant) and the catalytic activity of the mutant enzyme was tested with the following
+peptide substrates:
+                                                  35

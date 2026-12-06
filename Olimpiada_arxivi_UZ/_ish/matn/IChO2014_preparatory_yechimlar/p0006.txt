@@ -1,0 +1,42 @@
+         46th International Chemistry Olympiad            Preparatory Problem
+              Hanoi, Vietnam – 2014                       Solutions
+
+                  Z + Z − ∑ ν  0.345 
+3. U0 = - 287.2               1 −      
+                     r+ + r −   r+ + r− 
+
+For LiCl crystal, we have:
+                 1 × 1× 2      0.345 
+U o = −287.2               1 −           = −201.43 kcal/mol
+               0.62 + 1.83  0.62 + 1.83 
+To conveniently compare the results, we convert the obtained result to SI units:
+U o = – 201.43 × 4.184 = – 842.78 kJ/mol
+
+4.
+According to the Born-Haber cycle and Kapustinskii empirical formula for
+                                                                                    X
+lithium chloride crystal structure, both methods are close to the experimental
+value.
+
+
+5.
+5.1 The geometry diagram for octahedral holes is shown below.
+
+
+                                       RCl-
+                                      rLi+
+
+
+where, R and r are the radii of Cl- and Li+ ions, respectively.
+Based on the diagram, we have:
+              2R     R
+cos 45o =          =
+            2R + 2r R + r
+           R
+0.707 =       →     R = 0.707(R + r) → r = 0.414 R
+          R+r
+- The body edge length of the unit cell LiCl = 2R + 2r = 5.14 Å
+            2R + 2(0.414 R) = 5.14 Å → R = 1.82 Å (radius of Cl-)
+
+
+46th IChO Preparatory Problem Solutions, Hanoi, Vietnam, July 2014                 97

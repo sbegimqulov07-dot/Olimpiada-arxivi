@@ -1,0 +1,64 @@
+IChO-2015                                                                                   Solutions to Preparatory Problems
+
+
+                                                                18
+  H3C      18            +             H3C        18                         H3C                            O                        H3C
+            OH H                                       OH 2 -H2O                                                                             O          R
+                                                                                       +         +
+ H3C                                  H3C                                H3C                           ..           R            H3C
+           CH3                                  CH3                                        CH3        HO                                    CH3 O
+
+In the other case it is the acid molecule which is protonated first at the oxygen atom. Then one of
+the C-O bonds is cleaved giving the carbocation, which further attacks the alcohol molecule
+followed by the proton elimination. Thus, the isotopic label remains in the ester molecule:
+
+                                      +                                                                                 OH
+            O        +                    OH      18                 OH                ..
+                                                                                      18                                                         -H2O
+                 H                              C2H5OH
+                                                                                                                         18 +         CH3
+                                                                                      HO                            R        O
+       R                          R                         R                +
+            OH                            OH
+                                                                + OH                             CH3                    OH       H
+
+
+                              OH
+                                                       +                     O
+                 R            +                  -H
+                             18
+                              O                                                  18
+                                                                     R            O         CH3
+                                          CH3
+
+
+
+
+Problem 33. Kinetic studies of Norfloxacin oxidation with permanganate in
+alkaline medium
+
+
+1a.
+                                                                                                 O              O
+                                                                         F
+                                                A=                                                                  OH
+
+                                                                         N                        N             OH
+                                                           HN
+
+
+
+1b.
+                                                                                 Ha         O          O
+                                                                F
+                                                                                                                OH
+
+                                                                N                           N          Hc
+                                                  HN                             Hb
+
+6.88 (d; 4JH-F = 6.9 Hz; 1H; Hb); 7.79 (d; 3JH-F = 13.6 Hz; 1H; Ha); 8.37 (s; 1H; Hc)
+
+
+
+
+                                                                                  61

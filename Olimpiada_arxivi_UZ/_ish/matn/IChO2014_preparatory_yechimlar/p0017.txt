@@ -1,0 +1,47 @@
+             46th International Chemistry Olympiad           Preparatory Problem
+                  Hanoi, Vietnam – 2014                      Solutions
+                             0.693
+                                     ×6.78×108
+            U) = 0.721 × e 7.038×10
+      235                          8
+m0(                                            = 1.406 g
+                              0.693
+                                      ×6.78×108
+            U) = 99.275 × e 4.47×10
+      238                           8
+m0(                                             = 110.28 g
+m0(235U)/ m0(238U) = 1.406/110.28 = 0.0127
+
+
+3. After 99% of Fe3+ precipitated, the concentration of the remaining Fe3+ in the
+solution is:
+[Fe3+] = 2 × 0.05×10−2 = 1×10−3 M
+The concentration of hydroxide ions necessary to maintain a Fe3+ concentration of
+10−3 M in the solution is:
+                       1             1
+
+      −  TFe ( OH )3  3  3.8 ×10−38  3     1
+                                                   −12
+[OH ] =         3+ 
+                         =      −3     = (38) ×10 M
+                                               3
+
+         Fe   10                    
+
+Thus, the pH value of the solution can be calculated as follows:
+pH = - log{10-14/[(38)1/3×10−12]} = 2 + (1/3)log38 = 2.53
+At this pH, the reaction quotient of the dissociation of UO2(OH)2 in 0.01 M of
+solution is:
+[UO22+][OH−]2 = 0.01×[(38)1/3×10−12]2 = 1.13×10−25 < 10−22
+Since the ionic product is much smaller than the solubility product of UO2(OH)2,
+we can conclude that uranium cannot precipitate under these conditions.
+
+
+4. Volume ratio of the two phases: Vaq/Vorg = 1000 : 500 = 2
+Let x represent the equilibrium concentration of UO2(NO3)2 in the aqueous phase.
+Let Co represent the initial concentration of UO2(NO3)2 in the organic phase.
+
+
+
+
+Chemistry: The flavor of life                                                   108

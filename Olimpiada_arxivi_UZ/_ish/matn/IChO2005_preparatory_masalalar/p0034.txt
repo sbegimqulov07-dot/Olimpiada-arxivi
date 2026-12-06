@@ -1,0 +1,54 @@
+represent the bonds that are directed away from the observer into the plane of the page.
+                                                               into plane
+                                       A              A
+                               D           B     D         B        out of plane
+                                       C              C
+
+15-1    ChiraPhos was developed by Prof. Kagan and has found useful applications in
+        asymmetric synthesis. Using the Fischer projection shown below, assign the absolute
+        configuration of the chiral centers of ChiraPhos in terms of the R/S notation according to
+        the Cahn-Ingold-Prelog sequence rule.
+
+                                                    CH3
+                                                  H 2 PPh2
+                                               Ph2P 3 H
+                                                    CH3
+                                                  ChiraPhos
+
+15-2    One of the stereoisomers of ChiraPhos is a meso compound.                         What are the identities of
+        X and Y in the Fischer projection shown below?
+                                                      H
+                                                  X   2  Y
+                                                H3C    3 PPh2
+                                                      H
+                                               meso-ChiraPhos
+
+It is very useful and common to use Fischer projections for the stereo representation of
+carbohydrates.     For example, the following Fischer projection represents the structure of
+D-glucose.   It is interesting to note that the open-chain glucose can be interconverted with cyclic
+structures through the hemiacetal formation between the C5-OH and the C1-aldehyde group.
+
+                          O                                H                         OH
+                         CH                       HO C                          H C
+                       H 2 OH                       H   OH                       H   OH
+                      HO 3 H                       HO   H                  or   HO   H
+                       H 4 OH                       H   OH                       H   OH
+                       H 5 OH                       H   O                        H   O
+                         CH2OH                        CH2OH                        CH2OH
+                         D-glucose                    α-anomer                   β-anomer
+                        (open chain)                           (cyclic structures)
+
+
+The hemiacetal formation generates two stereoisomers, which are called “anomers”.                         The pure
+                                                                       o
+α-anomer of D-glucose has a specific rotation of +112.2 , whereas the pure β-anomer has a
+                          o
+specific rotation of +18.7 . In water, either one of the two anomers gives an equilibrium mixture
+                                   o
+with a specific rotation of +52.6 .
+
+
+15-3    Calculate percentage of α-anomer in the equilibrium mixture of D-glucose in water.
+
+
+                                                      22

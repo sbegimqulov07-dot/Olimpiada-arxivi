@@ -1,0 +1,47 @@
+IR Absorption Frequencies Table
+               Characteristic IR Absorption Frequencies of Organic Functional Groups
+Functional                          Characteristic Absorptions
+                Type of Vibration                                             Intensity
+ Group                                         (cm-1)
+  Alcohol
+    O-H         (stretch, H-bonded)              3200-3600                           strong, broad
+    O-H            (stretch, free)               3500-3700                            strong, sharp
+    C-O              (stretch)                   1050-1150                               strong
+  Alkane
+    C-H               stretch                    2850-3000                               strong
+   -C-H               bending                    1350-1480                              variable
+  Alkene
+   =C-H               stretch                    3010-3100                              medium
+   =C-H               bending                    675-1000                                strong
+   C=C                stretch                    1620-1680                              variable
+Alkyl Halide
+    C-F               stretch                    1000-1400                               strong
+   C-Cl               stretch                     600-800                                strong
+   C-Br               stretch                     500-600                                strong
+    C-I               stretch                       500                                  strong
+  Alkyne
+    C-H               stretch                      3300                               strong, sharp
+                                                                          variable, not present in symmetrical
+                      stretch                    2100-2260
+                                                                                         alkynes
+  Amine
+                                                                       medium (primary amines have two bands;
+    N-H               stretch                    3300-3500               secondary have one band, often very
+                                                                                       weak)
+    C-N               stretch                    1080-1360                           medium-weak
+    N-H               bending                      1600                                 medium
+ Aromatic
+    C-H               stretch                    3000-3100                              medium
+   C=C                stretch                    1400-1600                   medium-weak, multiple bands
+               Analysis of C-H out-of-plane bending can often distinguish substitution patterns
+ Carbonyl
+   C=O                stretch                    1670-1820                               strong
+                           (conjugation moves absorptions to lower wave numbers)
+   Ether
+    C-O               stretch             1000-1300 (1070-1150)                          strong
+  Nitrile
+    CN                Stretch                    2210-2260                              medium
+
+
+
+Information Booklet, 49th IChO 2017, Thailand                                                          5

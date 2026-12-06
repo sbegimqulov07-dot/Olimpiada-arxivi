@@ -1,0 +1,52 @@
+Problem 1                                                                            20 points
+The following 8 steps describe the procedure for analysing a sample of an alloy that
+contains tin and lead.
+1.   A 0.4062 g sample of alloy was dissolved by heating it in a small beaker with a
+     mixture of 11 M hydrochloric and 16 M nitric acid. The beaker was heated until all
+     the alloy dissolved. In this procedure, lead is oxidised to Pb(II) and tin becomes
+     Sn(IV)
+2.   After 5 minutes of heating to expel oxides of nitrogen and chlorine, some acid
+     remained. The solution was cooled then a precipitate of some tin compounds and a
+     lead compound appeared.
+3.   A 25.00 mL aliquot of 0.2000 M Na2H2EDTA solution was added. The precipitate
+     dissolved and a clear, colourless solution was obtained.
+4.   This solution was quantitatively transferred to a 250.0 mL volumetric flask and
+     made up to the mark with distilled water.
+5.   A 25.00 mL aliquot of this solution was treated with 15 mL of a 30 % w/v solution
+     of hexamine (hexamethylenetetramine), 130 mL of water and two drops of Xylenol
+     Orange solution. The pH of the solution was 6.
+6.   The clear, yellow solution from Step 5 was titrated with standard 0.009970 M lead
+     nitrate solution until the colour just changed from yellow to red. The titre at this
+     endpoint was 24.05 mL.
+7.   2.0 g of solid NaF was added to the titration flask. The solution immediately
+     turned back to yellow.
+8.   The solution was titrated with more standard 0.009970 M lead nitrate solution until
+     the colour changed to red again. The titre at this endpoint was 15.00 mL.
+
+Hexamine and Xylenol Orange have the structures shown below. The pKb of hexamine
+is 9.5. Xylenol Orange is red below pH 4, yellow above pH 5.
+
+
+                                                       O
+                               O        OH             S               HO        O
+                   N                               O
+
+
+              N        N                N                               N
+               N
+                               O                                                 O
+                                            HO                     OH
+
+                                   OH                                       OH
+
+              Hexamine                           Xylenol Orange (XO)
+
+
+
+K‟MY is the conditional formation constant =  KMY .
+
+K‟MY for the formation of the EDTA complexes of Pb(II) and Sn(IV), in the presence
+and absence of fluoride, are shown in the following Figure.
+
+
+Official Version                                                                        2 of 19

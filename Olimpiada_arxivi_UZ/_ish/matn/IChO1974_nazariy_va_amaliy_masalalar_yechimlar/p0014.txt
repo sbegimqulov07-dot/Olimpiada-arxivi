@@ -1,0 +1,58 @@
+                                    THE SIXTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                                Bucuresti 1974, Romania
+
+
+
+
+PROBLEM 5
+      A mixture of two metals found in Mendelejev's periodical table in different groups,
+                     3
+reacted with 56 cm of hydrogen on heating (measured at STP conditions) to produce two
+ionic compounds. These compounds were allowed to react with 270 mg of water but only
+one third of water reacted. A basic solution was formed in which the content of hydroxides
+was 30 % by mass and at the same time deposited a precipitate with a mass that
+represented 59.05 % of a total mass of the products formed by the reaction. After filtration
+the precipitate was heated and its mass decreased by 27 mg.
+      When a stoichiometric amount of ammonium carbonate was added to the basic
+solution, a slightly soluble precipitate was obtained, at the same time ammonia was liberated
+and the content of hydroxides in the solution decreased to 16.81 %.
+
+
+Problem:
+1. Determine the metals in the starting mixture and their masses.
+
+
+
+
+SOLUTION
+      Ionic hydrides are formed by combining of alkali metals or alkaline earth metals with
+                                                                                     I
+hydrogen. In relation to the conditions in the task, there will be an alkali metal (M ) as well
+                                          II
+as an alkaline earth metal (M ) in the mixture.
+Equations:
+      M + 1/2 H2 → M H
+        I                       I
+(1)
+      M + H2 → M H2
+        II            II
+(2)
+      M H + H2O → M OH + H2
+        I                       I
+(3)
+      M H2 + 2 H2O → M (OH)2 + 2 H2
+        II                           II
+(4)
+      reacted:    0.09 g H2O, i. e. 0.005 mol
+      unreacted: 0.18 g H2O, i. e. 0.01 mol
+      Since all hydroxides of alkali metals are readily soluble in water, the undissolved
+                           II
+      precipitate is M (OH)2, however, it is slightly soluble in water, too.
+      Thus, the mass of hydroxides dissolved in the solution:
+             I           II
+(5)   m'(M OH + M (OH)2) = Z
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,                  75
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

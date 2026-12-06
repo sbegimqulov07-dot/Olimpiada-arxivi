@@ -1,0 +1,72 @@
+       w = − P2 (V2 − V1 )                              (8)
+
+       and
+
+        3                    nRT2 nR × 273.2
+       − nR (T2 − 273.2) = (     −           )          (9)
+        2                     1       10
+
+       It follows that
+
+       T2 = 174.8o K                                    (10)
+
+       and
+
+                 3
+       ∆E = w =    nR (174.8 − 273.2)
+                 2                                      (11)
+       = −5474 joules
+
+
+
+Answer 20: Kinetics — Atmosphere Chemistry
+
+20-1
+
+       dPNO 2
+                = − kPNO
+                      2
+
+         dt             2
+
+
+        1     1
+            = 0 + kt
+       PNO2 PNO2
+
+                   0
+       where PNO2 devotes the initial pressure of NO2
+
+                                   1
+20-2   At    t = t 1 / 2 , PNO = PNO
+                                  0
+                               2
+                                   2    2
+
+
+
+
+               1
+       k=     0
+             P t
+              NO 2 1 / 2
+
+       or
+
+                1
+       k=           = 0.422 l / atm · min
+                600
+             3×
+                760
+
+
+
+
+Answer 21: Kinetics and Thermodynamics
+
+21-1   In the beginning 4 min of the reaction,
+
+
+
+
+                                                 102

@@ -1,0 +1,56 @@
+15-4   Which is the more stable anomer in water? (α or β)
+
+
+15-5   Draw the chair conformation of the β-anomer.
+
+
+15-6   What is the common intermediate for the interconvertion between the α- and β-anomers?
+
+
+The addition reaction of HCN to an aldehyde generates a cyanohydrin, which can be further
+reduced to form an α-hydroxyaldehyde.
+
+                              O                        OH                      OH
+                                          HCN                  reduction
+                                                                                    H
+                         R        H                R     CN                R
+                                                                                O
+                                                 cyanohydrin
+
+High homologs of carbohydrates, such as D-talose, can be synthesized from D-glyceraldehyde by
+repeating the same reaction conditions three times as shown below.
+
+                                                                                    CHO
+                                                          CHO                  HO     H
+                    CHO           1. HCN               HO   H                  HO     H
+                H     OH                                H   OH                 HO     H
+                    CH2OH         2. reduction
+                                                          CH2OH                 H     OH
+                                                                                    CH2OH
+              D-glyceraldehyde                         stereoisomer
+                                                                                D-talose
+                                                                                + stereoisomers
+
+15-7   How many pairs of enantiomers will appear in the final product mixture?
+
+Enzymes are remarkable biological catalysts that control the pattern of chemical transformations
+in living organisms. Because of their striking catalytic power and specificity, applying enzymes in
+organic synthesis has become one of the fastest growing areas for the development of new
+synthetic methodology.        Following are the data for the yeast-mediated kinetic resolution of
+racemic 2-substituted cyclohexanone via Baeyer Villiger reactions (Table 1).
+
+Table 1. Yeast-mediated kinetic resolution of racemic 2-substituted cyclohexanone via Baeyer
+         Villiger reactions
+
+                            O                                  O                    O
+                                      R                                                 R
+                                           yeast                   O
+                                                                           +
+                                                                       R
+
+                    racemic mixture
+
+
+
+
+                                                         23

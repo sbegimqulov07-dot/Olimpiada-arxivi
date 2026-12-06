@@ -1,0 +1,56 @@
+Problem 3 (authors Yu.S. Golovko, B.N. Garifullin)
+1.    CO2 + 4H2 = CH4 + 2H2O (1 point).                             O
+                                                                                    CO2
+                                                                                                   O
+                                                                                                                 O
+2.    Analysis of the upper part of the cycle                  R              NH2            R S1           HN
+                                                                                                                 OH
+suggests that the carbamic acid derivative is               Y2N-CHO                 O S2
+                                                              S3   Y2NH                           O H2O 2[H]
+formed at the first stage. It is further reduced to the                                   HN
+                                                                              R
+formamide derivative, which is followed by the transamination step. It is not necessary to
+disclose the structures of all intermediates to answer the next question. All of the stages
+S4 → S5, S5 → S6 and Z–SCH3 → Z–SH are two-electron reductions. Thus, the oxidation
+states of the carbon atom originating from СО2 are: +2 in S3 and S4, 0 in S5, and –2 in S6
+(0.5 points for each structure, 0.5 points for each oxidation state, 3 points in total).
+3.    Release of a water molecule at the stage S3 → S4 suggests condensation of amino-
+and carboxylic groups. Only the secondary amino group linked to R1 can be involved in
+such reaction due to the steric reasons. Then (1.5 point for S4):
+                        O                             R1                                 R1
+              O
+                                  H+ H2O     O       N QH Q, H+               O         N
+                    N            R1                      2
+                                                                                                  QH2
+         HN                 N                    N                                  N
+                            H           HN                               HN                             Q
+                            S3                            S4                              S5
+      H2N     N     N                                                                                     R1
+                    H                 H2N    N   N                 H2N        N     N                   HN
+                                                 H                                  H        O
+                                                                        Y2NH                        N
+                                                               Z-SCH3                   HN
+                                                                                                            S6
+                                                       H2
+                                                                                    H2N       N     N
+                                                                          Z-SH                      H
+                                                                   CH4
+      600 ∙ 1012      13
+4.      16.0 = 3.75∙10 moles of methane replenish the atmosphere annually. It occupies
+                  3.75∙1013 ∙ 8.314 ∙ (273 – 20)
+the volume of                0.50∙105            = 1.6∙1012 m3 under the given conditions. The height
+
+of the atmosphere is negligible if compared to the Earth radius, thus one can accept
+dV = 4πR2dR for a tiny spherical layer of methane. The annual increase in the shell
+                              1.6∙1012
+thickness is as low as 4 ∙ 3.14 ∙ (6370∙103)2 = 3.1∙10–3 m (about 3 mm) (2.5 points).
+
+5.    Carbon(IV) oxide is excluded from consideration due to the restriction on the density
+of the obtained gas. Only the equimolar mixture of H2 and CO meets all the requirements.
+Then X is water (as vapor), whereas the equations are: 2H2 + O2 → 2H2O (1) and
+С + H2O → CO + H2 (2) (1 point for X, 0.5 point for each equation, 2 points in total).
+
+
+
+
+                                                 -3-

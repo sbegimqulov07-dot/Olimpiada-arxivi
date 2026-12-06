@@ -1,0 +1,77 @@
+                            The Deal-Grove equation has two limits: when the oxide thickness is high and when the
+
+                            oxide thickness is low.
+
+
+
+                            (i) Write the limit equations for both cases and indicate which is which.
+
+
+
+                            ( j) Verify this limit for the following experimental data which were obtained at 1200
+                                                                                                                            oC.
+
+
+
+                                   t, min                0                        5                     8                 12
+
+
+
+
+                                    l ox              1000                      1012.6                1019.9            1030.0
+
+
+
+
+                            In practice, the silicon substrate used in thermal oxidation is usually pre-doped to improve
+
+                            its electrical properties.
+
+
+
+                            (k) For each of the dopants: B, P, As, and Ge, indicate which type of dopant they are:
+
+
+
+                            A) n
+
+                            B) p
+
+                            C) n+p,
+
+                            D) neither n nor p
+
+
+
+                            It is assumed that the dopant is uniformly spread throughout the substrate. The dopants
+
+                            have di     erent solubility in Si and its oxide, which is given by the segregation coe       cient, K:
+
+
+
+                                                K = solubility of dopant in Si / solubility of dopant in SiO    2
+
+                            The concentration pro        le of the dopants across the substrate depends on the value of K
+
+                            as well as dopant di     usion in Si and SiO   2.
+
+                            Boron atoms are more soluble in the oxide (K           B<1) and they di   use very fast inside it. On
+
+
+                                                                                                            P
+                            the other hand, phosphorus atoms are less soluble in the oxide (K >1) and they di               use
+
+
+                            very slowly inside it.
+
+
+
+
+                          57th IChO 2025, UAE                                                                          Page 98 of 119
+ff
+                    ffi
+                          Theory Preparatory Problems (V3 – June 10, 2025), English (Official)
+          fi
+     ff
+               ff
+                      ff

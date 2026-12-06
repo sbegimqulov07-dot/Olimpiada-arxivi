@@ -1,0 +1,57 @@
+31st International Chemistry Olympiad Preparatory Problems
+        (ii)   MnO −4 (aq) + 8H+(aq)+ 5e-           Mn2+ (aq)+ 4H2O(l)
+               Eo = +1.51 V
+               The Nernst equation is
+                                       [Mn 2 + ]
+                      E = E -oRT ln
+                              5F    [MnO − ].[H + ]8
+                                                4
+               or
+
+
+                                                    [Mn 2 + ]
+                                 (257x10 −3 )
+                      E = 1.51 -              ln
+                                     5           [MnO − ].[H + ]8
+                                                         4
+               or
+                                 (59.2x10 −3 )        [Mn 2 + ]
+                      E = 1.51 -               log
+                                      5            [MnO − ].[H + ]8
+                                                             4
+
+
+       (iii)   One mole of electron is required for one mole of the gaseous product.
+               Half reaction is C2O 24 − (aq)                2CO2(g) + 2e-
+       (iv)    Ten moles of electron is involved in overall reaction.
+       (v)     The overall or net reaction of compound A and potassium permanganate.
+
+         2MnO −4 (aq) + 5C2O 24 − (aq) + 16H+(aq)   2Mn2+(aq)+ 10CO2(aq) + 8H2O(aq)
+
+       (vi)    Na+ [1s2 2s2 2p6]
+                                         mol KMnO 4          2
+       (vii)   Stoichiometric ratio   =                  =
+                                        mol Na 2 C 2 O 4     5
+              Therefore, the molarity of the potassium permanganate solution is
+              0       .        0       0        1        4        6                 M     .
+       (viii) No, since Eo (M+, M) = +1.69 V is higher than the standard potential of
+              potassium permanganate.
+       (ix)   The biological standard potential (at pH 7) of the half reaction is 1.69 V.
+
+
+Problem 19
+a)
+       (i)     From
+                                            +        -
+                                                                            [H + ] aq [A - ] aq
+               HA(aq)                     H (aq) + A (aq)            Ka =
+                                                                                [HA]aq
+
+
+                                                                            [HA]org
+               HA(aq)                     HA(org)                    Kd =
+                                                                            [HA]aq
+       Distribution ratio (D) can be estimated as
+
+
+48                                                               Bangkok, Thailand, July 1999

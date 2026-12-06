@@ -1,0 +1,55 @@
+        The 58th IChO 2026, Uzbekistan, Solutions to Preparatory Problems (May 31, 2026)
+
+                                                                     3200
+                   (180600 + 1.3(3200 − 298)) − 3200 (24.8 + 1.3 ln ( 298 )]
+    𝐾2 = exp {−                                                                       } = 0.028
+                                                  R × 3200
+
+If 1 mol of hydrogen is used for combustion, n(O2)initial = 0.5 mol and n(N2)initial = 2 mol
+
+                          H2(g)          +          0.5O2(g)      →         H2O(g)
+                           1                          0.5                     -
+Initially
+                          −x                         −0.5x−y                  x
+Reacted
+                          1−x                       0.5−0.5x−y                x
+Equilibrium
+
+
+
+                          N2(g)            +          O2(g)       →         2NO(g)
+                           2                          0.5                     -
+Initially
+                          −y                         −0.5x−y                  2y
+Reacted
+                          2−y                       0.5−0.5x−y                2y
+Equilibrium
+It can be seen that K1 ≫ K2, so it can be assumed that most of the oxygen is lost as a result of
+reaction 1.
+
+                          H2(g)          +          0.5O2(g)      →         H2O(g)
+                           1                          0.5                     -
+Initially
+                          −x                         −0.5x                    x
+Reacted
+                          1−x                       0.5−0.5x                  x
+Equilibrium
+
+                                ∑ 𝑛 = 1 + 0.5 + 2 − 0.5𝑥 = 3.5 − 0.5𝑥
+
+                  𝑃H2 O                𝑥        𝑃
+                                             × 𝑃°
+       𝐾𝑝 =        𝑃° =           3.5 − 0.5𝑥               ;                 𝑃 = 𝑃° = 1 bar
+            𝑃H2   𝑃O2     1 −  𝑥      𝑃     0.5 − 0.5𝑥   𝑃
+                √                  × ×√                ×
+            𝑃° × 𝑃°     3.5 − 0.5𝑥 𝑃°       3.5 − 0.5𝑥 𝑃°
+                                             𝑥 × √3.5 − 0.5𝑥
+                                  𝐾𝑝 =                           = 14.12
+                                         (1 − 𝑥) × √0.5 − 0.5𝑥
+                                               𝑥 = 0.742 mol
+(without K1 ≫ K2 assumption, x = 0.719 mol)
+
+
+
+
+                                                    22

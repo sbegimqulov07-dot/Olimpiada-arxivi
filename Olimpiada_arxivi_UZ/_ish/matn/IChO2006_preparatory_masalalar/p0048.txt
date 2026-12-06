@@ -1,0 +1,51 @@
+                                 38th International Chemistry Olympiad * Preparatory Problems
+
+
+
+Problem 27: Post-translational modification
+
+Nature uses 20 amino acids to make diverse proteins. However, since the diversity
+from 20 amino acids sometimes is not enough, chemical modifications are carried out
+mostly at the side chains of amino acids to generate more diverse functional groups by
+many natural enzymes. Many types of these post-translational modifications are
+important in recognition of protein-protein, protein-DNA, protein-RNA molecules. These
+modifications are used as turn-on (off) switches, transferring messages, known as
+signal transduction in living cells.
+
+
+Recently, methylation was found to be as important as other known post-translational
+modifications, such as phosphorylation and glycosylation. Like other modifications,
+there is a reverse reaction, demethylation. The two processes work oppositely, turning
+signals on and off (off and on), like phosphorylation and glycosylation. However,
+processes of methylation and demethylation in nature are quite different. In other words,
+the mechanisms of the two facilitating enzymes are not the reverse of each other.
+
+
+27-1. Considering the functional groups of side chains existing in 20 amino acids, what
+    kind of functionality is suitable for generating more diversity owing to methylation
+    and demethylation? Name two amino acids.
+
+
+27-2. In methylation of an amino acid side chain, S-adenosylmethionine (SAM) is used
+    as a cofactor. SAM is made from methionine and ATP. Deduce the structure of
+    SAM.
+
+
+                    O                                                     NH2
+              H2N CHC OH                                             N        N
+                  CH2
+                                          O   O   O                  N    N
+                  CH2
+                  S                    HO P O P O P O           O
+                  CH3                     O   O   O
+                                                             OH OH
+              Methionine (Met)               Adenosine triphosphate (ATP)
+
+
+
+27-3. Propose a mechanism of amino acid methylation with SAM.
+
+
+
+
+                                             48

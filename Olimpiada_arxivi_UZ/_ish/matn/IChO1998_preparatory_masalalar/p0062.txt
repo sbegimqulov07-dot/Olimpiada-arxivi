@@ -1,0 +1,63 @@
+30th International Chemistry Olympiad Preparatory Problems
+
+
+                                                σ∗
+                                                     π∗
+
+                                                          π
+                       2px , 2py , 2pz                          2px , 2py , 2pz
+                                                σ
+                                                σ∗
+
+                               2s               σ                     2s
+
+
+
+                                                σ∗
+
+                                                σ                    1s
+                              1s
+
+
+                              N                                       O
+
+
+      These diagrams ignore differences in energy levels between different nuclei, but
+      give the correct qualitative trends for determination of bond orders.
+      Molecular orbitals arising from the 1s and 2s atomic orbitals are filled in all cases,
+      and give rise to no net bonding character. Bond order is found from the
+      difference in occupancy of bonding and antibonding orbitals arising from the 2p
+      atomic orbitals. CN has 5 electrons in the σ and π bonding orbitals derived from
+      the 2p orbitals, and none in the corresponding antibonding orbitals, and therefore
+      has a bond order of 2.5. N2 has an excess of six electrons in bonding orbitals, so
+      bond order = 3. NO has five more electrons in bonding orbitals than in
+      antibonding orbitals, so its bond order is 2.5.
+b).   Here we need to consider the electronic configuration arising from electron loss.
+      For CN+, the new electron configuration will be
+                                                σ∗
+                                                     π∗
+
+                                                          π
+                       2px , 2py , 2pz                          2px , 2py , 2pz
+                                                σ
+                                                σ∗
+
+                               2s               σ                     2s
+
+
+
+                                                σ∗
+
+                              1s                σ                    1s
+
+
+                              C                                       N
+
+      For N2+, an electron is removed from one of the π bonding orbitals of N2, while
+      for NO+ the electron in the π* antibonding orbital of NO is removed. Removal of
+      an antibonding electron will convey some stabilization on NO+: electrons
+      removed for the other species are from bonding orbitals, so NO will have the
+      lowest ionization energy. Ionization of each of CN and N2 requires removal of
+
+
+48                                                            Melbourne, Australia, July 1998

@@ -1,0 +1,27 @@
+         (f) Draw all possible arrangements of camels when two chiral camels are tied side
+        by side, indicating which arrangements are achiral and which arrangements are
+
+        chiral. Assume camels were picked randomly from a herd containing both        R and S
+        camels and then were parked randomly with no attention paid to which way around
+
+        they were parked.
+
+
+
+
+        Fortunately, the UAE have just opened a Care Centre for Chiral Camels. To maximise
+
+        e   ciency, Carol the surgeon operates on two camels at once. The camels are lying
+
+        down during their operation and there are three possible operation layouts: (i) feet-
+
+        to-feet, (ii) hump-to-hump, and (iii) feet-to-hump. Note in the cartoon below only the
+
+        top leg is visible.
+
+
+
+
+      57th IChO 2025, UAE                                                         Page 16 of 119
+ffi
+      Theory Preparatory Problems (V3 – June 10, 2025), English (Official)

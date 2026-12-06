@@ -1,0 +1,33 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+4.   Deduce what dimers do oligonucleotides 5’-ACCGG-3’, 5’-CCGGT-3’, 5’-ACCGGT-3’
+     form. Draw them schematically.
+The Tm of these oligonucleotides has the following dependence on the total concentration of single
+strands:
+                                  1
+                                    = 𝑘 × ln[𝑠𝑠 − DNA]0 + 𝑏
+                                 𝑇m
+
+The following table shows k and b parameters for some oligonucleotides:
+
+             Oligonucleotide                k / K−1                     b / K−1
+              5’-ACCGG-3’                 −5.15 × 10−5                2.76 × 10−3
+              5’-CCGGT-3’                 −4.80 × 10−5                2.78 × 10−3
+
+5.   Calculate the ΔrH° values for the dimerisation reactions of oligonucleotides
+     5’-ACCGG-3’ and 5’-CCGGT-3’, assuming they are independent of temperature.
+6.   Determine the π-π-stacking energies for A-CG and T-GC stackings (see figure below).
+     Assume that there is no π-π stacking in ss-DNA.
+
+
+
+
+               A-CG π-π stacking                                T-GC π-π stacking
+7.   Predict the ΔrH° value for the dimerisation reaction of oligonucleotide 5’-ACCGGT-3’, if the
+     total hydrogen bond energy in an A=T pair is 28842.0 J·mol−1.
+
+
+
+
+                                               91

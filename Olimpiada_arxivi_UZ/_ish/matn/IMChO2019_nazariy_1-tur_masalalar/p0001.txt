@@ -1,0 +1,46 @@
+53rd International Mendeleev Olympiad, 2019                                             Saint Petersburg
+1st theoretical tour                                                                           Problems
+Problem 1
+      2019 is the year of the 150th anniversary of the discovery the Periodic Law by the great
+Russian scientist D.I. Mendeleev. Dmitri Menedeleev’s genius consists not only in the
+systematization of all the elements known by that time, but also in the prediction of new elements
+and their properties. Thus, in 1879, the Swedish chemist Lars Nilson discover a new element X,
+which is a light silver metal with a characteristic yellowish tinge and related to rare and trace
+elements. The discovery of X along with other new elements described by Mendeleev became the
+triumph of the Periodic Law, showed its predictive power and led to the worldwide recognition of
+this fundamental law of the universe.
+      Obtaining of X is a very difficult task, as it requires enrichment and purification through
+multiple procedures of extraction and precipitation. In the end, sodium oxalate is added to the
+enriched solution of X chloride, resulting in the formation of an insoluble substance A. During the
+thermal decomposition of A under the temperature less than 100ºC on air with formation of B the mass
+loss is ~ 20%. Upon further heating above 400ºC, a white water-insoluble substance C is formed.
+The reaction of product C with sodium fluoride in concentrated hydrochloric acid solution resulting
+in precipitation of D, that produces chemically pure metal X under the calcium thermic reaction.
+Worth noting that complex compound E is formed due to an excess of sodium fluoride that used for
+precipitation of D in industry. Molecular weight of E 2.235 times higher than that of D.
+1.    Determine all unknown compound and write the equations of the reactions according to the
+scheme:
+                                                       12 eq. NaF         E
+                            o
+                     T < 100 C                o
+                                      T > 400 C                     HCl
+                A                 B               C
+                                                             6 eq. NaF
+                                                                              Ca
+                                                            HCl           D         X
+
+      Metal X can form clusters in subhalogenide phases, especially with chlorine, which have
+become known due to work under supervision of the eminent American scientist J. Corbett. In the
+F, G, H, I range of subchlorides, the mass fraction of X increases. F was synthesized by fusing
+higher X metal chloride with powdered X in a molar ratio of 4:3, respectively, in tantalum crucibles
+placed in evacuated and sealed quartz ampoules. Prolonged heating of F leads to its decomposition
+and the formation of I, the mass loss in this process is 23.95%. The fusion of F and H is a reaction
+of coproportionation with the formation of G, during this reaction the oxidation state of X changes
+                    20
+from F to G by 3 % and changes from H to G by 12%. The number of metal atoms in the formula
+
+unit of F and H is the same.
+2.    Calculate the composition of all subchlorides F – I and write the mentioned chemical reaction
+equations.
+
+                                                      -1-

@@ -1,0 +1,38 @@
+                                                                                               46
+hydrochloric acid with respect to the precipitate amount (Note that by contrast to the rest of the
+task, there is no indication of an excess or deficiency in the case of hydrochloric acid!).
+Since the available data is insufficient to decide on the sequence of amino acid residues, both
+Cys-Sec and Sec-Cys are accepted as correct answers for X.
+                                                  SeH                           SH
+                                        O                             O
+                                  (R)       (R)                 (R)       (R)
+                          HS                N     COOH   HSe              N     COOH
+                                            H                             H
+                                  NH2                            NH2
+                                        (1)                               (2)
+
+
+4.     The –SeH group is a much stronger reducing agent than the –SH group. Thus, Sec is very
+readily oxidized, which makes its presence as free selenocysteine inside a cell impossible.
+
+5.     Searching for a correlation between the given images and sequences is much easier than
+can be expected. There could be many ways to reach the correct answer. A sample strategy is
+given below. First, one should decide which of the fragments refers to human RNA. Genomes of
+the viruses belonging to the same family should be phylogenetically close, with a slight
+divergence form the common ancestor. Indeed, sequences 1 and 3 reveal high similarity, both
+dramatically differing from sequence 2, the latter thus being attributed to human cell. Next step
+is the search for nucleotides corresponding to the black boxes in the image of human RNA. Note
+that there are colorless and grey boxes to the ends from black ones. These include 9 nucleotides
+at the 5’- and 11 nucleotides at the 3’-end. These forbidden areas are highlighted red in the
+hereunder sequence. Nucleotides corresponding to the black boxes are located between the red
+fragments, and should be twice two consecutive purine nucleotides AG, AA or GG (all options
+highlighted yellow). Furthermore, there should be exactly 30 nucleotides between the yellow
+fragments, which allows the final assignment (highlighted yellow and underlined).
+
+
+      AGGCACUCAUGACGGCCUGCCUGCAAACCUGCUGGUGGGGCAGACCCGAAAAUCCCAC
+
+Thus, the encircled codon is UGA, which can be also found in fragments 1 and 3. Using the
+above strategy, one can fill in the rest two images and find the correlation between the images
+and fragments (fragments 1, 2, and 3 refer to the images of the fowlpox virus, homo sapiens, and
+canarypox virus, respectively).

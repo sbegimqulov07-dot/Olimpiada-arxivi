@@ -1,0 +1,38 @@
+                    29th International Chemistry Olympiad Preparatory Problems
+
+PROBLEM 38
+  The concentration of dissolved O2 is essential to the survival of aquatic animals. For instance,
+   most fish species require 5-6 ppm of dissolved O2. Thermal pollution and the presence of
+   oxidizable substances in water are, in part, responsible for O2 depletion. The concentration of
+   dissolved O2 is normally measured with an “oxygen meter.” Assume that no such instrument is
+   available and that you are required to determine the dissolved O2 in an important salmon stream
+   using the modified Winkler method and chemicals available in your laboratory. With this
+   method, Mn2+(aq) is stoichiometrically oxidized to MnO2(s) by dissolved O2 and the MnO2 is
+   then titrated iodometrically.
+
+   According to this method, 1 mL MnSO4•H2O solution is added to a water sample (250 mL) in
+   an Erlenmeyer flask. This is followed by 2 mL of a sodium hydroxide-sodium iodide-sodium
+   azide solution. The flask is capped tightly and the solutions thoroughly mixed by inverting the
+   flask repeatedly. The solution is allowed to stand until the precipitate has settled. Then 1 mL of
+   concentrated H2SO4 is added and the solution titrated with 9.75 x 10-3 mol/L sodium thiosulfate
+   until a pale yellow colour is reached. Starch indicator (10-15 drops) is added and titration
+   continued until the blue-black colour just disappears: 27.53 mL of this solution is used.
+
+
+   a)      Give the chemical equations for the reaction involved in this determination.
+
+   b)      Determine the amount of dissolved oxygen and report your results in ppm.
+
+
+
+PROBLEM 39
+  For any analysis to achieve the desired level of accuracy, a calibration curve is usually prepared
+   using concentrations of the standard which covers a reasonable range of analyte concentrations
+   in a solution whose overall composition approximates that of the test solution. In real life, this is
+   very near impossible and most analysts tend to rely on a procedure called “standard addition” in
+   which a known quantity of the analyte is added to an aliquot of the sample.
+
+
+
+
+   Montréal Canada, July 1997                                                                              27

@@ -1,0 +1,34 @@
+Problem 7. Lavoisier’s experiment
+    In 1775, the French chemist A L de Lavoisier, father of modern chemistry, showed by an
+experiment that oxygen is one of the constituents of air.
+
+
+
+
+        Lavoisier’s experiment (Bussard and Dubois, Leçons élémentaires de chimie, 1897)
+
+The experiment he performed can be summarized as follows:
+    he first introduced 122 g of mercury into a retort, the end of which was inside a cloche
+       (see illustration above) containing 0.80 L of air and placed upside down on a tank
+       containing mercury,
+    he then heated the retort in such a way as to keep the mercury boiling for several days,
+    after two days, the surface of the mercury began to get covered with red particles,
+    after twelve days, the calcination of mercury seemed to have finished because the
+       thickness of the particle layer was no longer increasing, he then stopped heating,
+    after cooling, he observed the following:
+            only 0.66 L of “air” subsisted under the cloche,
+            this remaining “air” could extinguish a candle or kill a mouse,
+            2.3 g of red particles had been formed. He called them “rust of mercury”.
+The table below shows thermodynamic data at 298 K of some mercury-based compounds and
+dioxygen.
+                        Compound          ΔfH° (kJ mol‒1)      Sm° (J K‒1 mol‒1)
+                      HgO(s) (red)              ‒90                   70
+                    HgO(s) (yellow)             ‒87                   70
+                        Hg2O(s)                 ‒90
+                          Hg(l)                                       75
+                         Hg(g)                   60                   175
+                          O2(g)                                       200
+
+
+
+51st IChO – Preparatory problems                                                           25

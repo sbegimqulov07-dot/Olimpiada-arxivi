@@ -1,0 +1,48 @@
+       5.2) Now assume that a large surface of catalyst is initially available to reacting molecules,
+and the rate of reaction is measured immediately at the onset of the reaction. Below are the initial
+rates measured at different initial pressures of CO and H2O.
+                                                  PH 2O , atm     dPH 2
+                   Trial       PCO , atm                                   , atm s-1
+                                                                        dt
+                         1         0.10            0.90             4.0 × 10-4
+
+                         2         0.15            0.85             5.6 × 10-4
+
+                         3         0.25            0.75             8.2 × 10-4
+
+                         4         0.28            0.72                 X
+
+
+        What is X?
+
+                                                                                             dPH 2
+        5.3) In another condition where the pressure of hydrogen is found to be 0.50 atm,
+                                                                                                  dt
+           -7       -1
+= 3.0 × 10 atm s . According to the information given in questions 5.1, 5.2, and this question,
+estimate the rate of hydrogen production when the pressures in the reactor of CO, H 2O, CO2, and
+H2 are 0.14, 0.14, 0.36, and 0.36 atm, respectively. (Give your answer to three significant figures.)
+
+
+        5.4) Calculate the Gibbs free energy change for the conditions described in question 5.3.
+
+
+        5.5) Surface coverage, θ, is an important kinetics parameter, especially for reactions on
+solid surfaces. It can be defined as the number of adsorbed molecules on a surface divided by the
+total number of adsorbing sites on that surface. For WGS, after the adsorption of CO and H2O on
+the catalyst’s surface, a carbonyl intermediate can be formed, which then dissociates to give
+surface-bound CO2 and H atom. If the carbon dioxide is produced at a rate of
+1.0 × 1011 molecules s-1 cm-2 with associated rate constant of 2.0 × 1012 molecules s-1 cm-2,
+what is the value of θ for this intermediate?
+
+
+Task 6. Camphor in Benzene
+       The vapor pressure of pure benzene (C6H6) is 100 torr at 26.1 oC. Calculate the vapor
+pressure and the freezing point of a solution containing 24.6 g of camphor (C10H16O) dissolved in
+100 cm3 of benzene. The density of benzene is 0.877 g cm-3. The freezing point and the cryoscopic
+constant (Kf) of pure benzene are 5.50 oC and 5.12 oC kg mol-1, respectively.
+
+
+
+
+Preparatory problems: 49th IChO, Thailand, 2017                                                       15

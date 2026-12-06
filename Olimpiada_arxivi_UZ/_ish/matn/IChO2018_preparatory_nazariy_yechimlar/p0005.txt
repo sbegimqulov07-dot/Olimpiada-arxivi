@@ -1,0 +1,44 @@
+INTERNATIONAL CHEMISTRY OLYMPIAD / SLOVAKIA & CZECH REPUBLIC, 2018
+
+
+
+2.3   Calculation of the standard molar reaction enthalpies, related to one mole of hydrazine
+      derivatives:
+      ΔreH°0M = ΔreH0M − 2 ΔvapHH2O = −620.28 kJ mol−1
+      ΔreH°1M = ΔreH1M − 3 ΔvapHH2O = −1 306.59 kJ mol−1
+      ΔreH°2M = ΔreH2M − 4 ΔvapHH2O = −1 982.96 kJ mol−1
+      Calculation of the standard molar reaction entropies, related to one mole of hydrazine
+      derivatives:
+      ΔreS°0M = (2 SH2O,l + 3/2 SN2 − 1/2 SN2O4 − S0M) = 200.67 J K−1 mol−1
+      ΔreS°1M = (SCO2 + 3 SH2O,l + 9/4 SN2 − 5/4 SN2O4 − S1M) = 426.59 J K−1 mol−1
+      ΔreS°2M = (2 SCO2 + 4 SH2O,l + 3 SN2 − 2 SN2O4 − S2M) = 663.69 J K−1 mol−1
+      Calculation of standard molar reaction Gibbs energies:
+      ΔreG°0M = ΔreH°0M − T° × ΔreS°0M = −680.11 kJ mol−1
+      ΔreG°1M = ΔreH°1M − T° × ΔreS°1M = −1 433.77 kJ mol−1
+      ΔreG°2M = ΔreH°2M − T° × ΔreS°2M = −2 180.84 kJ mol−1
+      Estimation of the equilibrium constants for combustion reactions:
+      Ki = exp(−ΔreG°i / (RT°))
+      K0M = e274.37 ≈ 1 × 10119
+      K1M = e578.41 ≈ 1 × 10251
+      K2M = e879.79 ≈ 1 × 10382
+      Equilibrium constants are practically equal to infinity; the equilibrium mixture of the outlet
+      gases contains reaction products only.
+2.4   All reactions increase the number of the moles of gaseous species, so increasing the
+      pressure will suppress the extent of the reaction (though negligibly for such values of K). All
+      reactions are strongly exothermic, so increasing the temperature will affect the equilibrium
+      in the same direction as pressure.
+2.5   Summarizing the chemical equation representing the fuel mixture combustion:
+      N2H4 (l) + N2H3CH3 (l) + N2H2(CH3)2 (l) + 3.75 N2O4 (l) → 6.75 N2 (g) + 9 H2O (g) + 3 CO2 (g)
+      – (Δre 𝐻0M + Δre 𝐻1M + Δre 𝐻2M ) = (6.75 𝐶𝑝(N2 ) + 9 𝐶𝑝(H2 O) + 3 𝐶𝑝(CO2 ) )(𝑇f − 𝑇0 ), solve for Tf
+
+      Tf = 4 288.65 K
+2.6   Burning of 1,1-dimethylhydrazine with oxygen can be expressed as:
+      N2H2(CH3)2 (l) + 4 O2 (g) → N2 (g) + 2 CO2 (g) + 4 H2O (g)
+      – Δcomb 𝐻2M = (𝐶𝑝(N2 ) + 4 𝐶𝑝(H2 O) + 2 𝐶𝑝(CO2 ) )(𝑇x − 𝑇0 ) , solve for Tx
+
+      Tx = 5 248.16 K
+
+
+
+
+PREPARATORY PROBLEMS: THEORETICAL                                      www.50icho.eu               4

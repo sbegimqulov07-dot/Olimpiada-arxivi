@@ -1,0 +1,39 @@
+                                                                           Q3-10
+Theory
+
+
+
+                                                                                                English (Official)
+
+reached. The final concentration of UO2+
+                                      2
+                                         was 9.225 mg dm−3 .
+
+
+
+
+    3.7     Calculate the equilibrium absorption capacity at a given temperature (𝑞𝑒 ) in               5.0 pt
+            mg g−1 of COF-9. Indicate the number of UO2+   2
+                                                               ions absorbed per pore.
+            Assume that all uranium exists as UO2+
+                                                2
+                                                   ions.
+            SOLUTION:
+                                                        𝐶0 − 𝐶 𝑒
+                                                 𝑞𝑒 =
+                                                         𝑚⋅𝐿
+
+                        19.90 mg dm−3 − 9.225 mg dm−3
+                 𝑞𝑒 =                                       ⋅ 200.0 ⋅ 10−3 dm3 = 427.0 mg g−1
+                                5.000 ⋅ 10−3 g
+            Since one repeating unit (C36 H27 N9 O3 ) represents one pore, the molar ratio of
+            the COF-9 pore to UO22+ :
+
+                                      1.000𝑔    427.0 ⋅ 10−3 𝑔
+                                              ∶                =1∶1
+                                      633.67𝑔     270.03𝑔
+            COF-9 pore : UO2+ 2
+                                 = 1:1
+            2 pt for 𝑞𝑒 .
+            3 pt for correct molar ratio between pore and uranium.
+            1 pt if only correct molar mass of repeating unit is given.

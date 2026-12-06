@@ -1,0 +1,50 @@
+50th International Mendeleev Olympiad, 2016                                                                     Moscow
+2nd theoretical tour                                                                                           Problems
+4.    Determine ∆rH0348, ∆rH0298, ∆rH0170 (kJ/mol), using three-dimensional Born - Haber cycle and
+the data from paragraph 1
+                                                               Q 348
+                               A (s) + 2HCl (g)                                           ACl2 (s) + H2 (g)
+                                a                                                   c
+
+                                                           b
+               A (s) + H2 (g) + Cl2 (g)                                   A2+ + H2 (g) + 2Cl-
+                                          d                                                    g
+                                                                               f
+                           e                                   Q 298
+                               A (s) + 2HCl (g)                                           ACl2 (s) + H2 (g)
+                                h                                                     j
+
+                                                       i
+               A (s) + H2 (g) + Cl2 (g)                                   A2+ + H2 (g) + 2Cl-
+                                          k                                                    n
+                                                                               m
+                           l                                   Q 170                    ACl2 (s) + H2 (g)
+                               A (s) + 2HCl (l)
+                                o                                                     q
+
+                                                           p
+               A (s) + H2 (g) + Cl2 (l)                                   A2+ + H2 (g) + 2Cl-
+          Compound              HCl(g)         HCl(l)            Cl2(l)      Cl2(g)           H2(g)       АCl2(s)
+          Ср, J/mol∙K           29.16          152.6             67.03       33.84            28.83        54.42
+      Physical       constants:       gas         constant        R = 8.314 J/mol∙K,            Avogadro's     number
+NA = 6.02∙1023 mol–1.
+
+
+Problem 3
+                                                     In the physical chemistry no way exist for prediction of
+                                              activity of catalyst in certain reaction based on its physico-
+                                              chemical properties meaning that there is no “general theory
+                                              of catalysis”. For the prediction understanding of mechanism
+                                              of catalytic reaction is required. To determine the mechanism
+                                              one often carry out kinetic investigation of the reaction and
+                                              establish the kinetic scheme approximately. The scheme
+                                              consist of sequence of intermediate compounds and by-
+                                              products obtaining in the course of reaction.
+                                                     A schematic diagram of reactor used in heterogeneous
+                                              catalytic reactions, widespread in the industry, is illustrated in
+                                              the Figure. For quantitative determination of activity of catalyst
+converion C of the raw (mole fraction of reacted raw with respect to raw fed), selectivity S(X) on
+target product X (mole fraction of X with respect to all products) and yield Y(X) of product X are in
+common use.
+
+                                                        - 11 -

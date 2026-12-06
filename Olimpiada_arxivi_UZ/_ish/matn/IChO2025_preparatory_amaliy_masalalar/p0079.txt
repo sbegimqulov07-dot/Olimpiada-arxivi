@@ -1,0 +1,60 @@
+           3. As one can see from the TLC, a new spot appeared below the one that
+
+             corresponds to the SM. Potentially, this is the reaction product.
+
+           4. We notice that the spot of the SM has not disappeared yet. Therefore, we can
+
+             assume that this reaction has started, but it also needs some additional time
+
+             to be complete.
+
+           5. In some tasks you will be required to measure the retention factor (Rf) for the
+
+
+             spots on the TLC plate. To do so, you need to perform the following steps. We
+
+             will consider the only spot on the lane "SM". All the other spots should be
+
+             treated similarly.
+
+           6. Measure the distance between the starting line and solvent front line (10 cm
+
+             in the picture below). This is the distance that the solvent travelled.
+
+           7. Measure the distance between the starting line and the middle of a certain
+
+             spot (e.g., 5 cm for the spot on the right lane "SM"). This is the distance that
+
+             the compound travelled.
+
+
+
+
+           8. The retention factor for the spot SM can be calculated according to the
+
+             equation below. This will give the relative Rf value which will be approximately
+
+
+             the same for TLCs run with plates of di         erent length, but with the same eluent
+
+             and stationary phase.
+
+             Rf = (distance travelled by the compound) / (distance travelled by the solvent)
+
+
+           9. For the spot on the right lane: Rf = 5 / 10 = 0.5.
+
+
+         10. In general, the Rf value depends on the stationary and mobile phases used.
+
+
+         11. If a compound prefers to interact with the stationary phase rather than with
+
+             the mobile phase, its Rf value will be small (usually, Rf < 0.5). For most TLC
+
+
+
+
+     57th IChO 2025, UAE                                                                  Page 79 of 82
+     Experiment Preparatory Problems (V3 – June 10, 2025), English (Official)
+ff

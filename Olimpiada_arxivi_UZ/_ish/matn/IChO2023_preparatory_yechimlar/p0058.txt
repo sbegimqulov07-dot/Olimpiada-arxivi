@@ -1,0 +1,41 @@
+20.4.      As the five possible fragments are H • , CH3• , C2 H5•, 1-C3 H7•, and 2-C3 H7•, 10 new
+    molecules can be produced by recombination in the propane radiolysis. Propane can also be
+    reformed.
+
+    Fragments:
+
+
+
+
+    Products:
+
+
+
+
+20.5.       It can be deduced that the least likely product must result from the symmetric
+    combination of one of the least likely radicals. This leaves only C2H6, C4H10, and (CH3)2CHCH(CH3)2
+    as candidates. Since C2H6 and C4H10 can also be obtained by other pathways, the most branched
+    product (CH3)2CHCH(CH3)2 is the least likely product.
+
+    It can be concluded that the reformation of propane gives the most likely product. The same
+    conclusions can be reached by explicit calculation (see below).
+
+20.6.      As propane contains 6 Cprim–H bonds, 2 Csec–H bonds, and 2 C–C bonds, their ruptures
+    produced 20 fragments (assuming equal probability):
+
+                                              Number of … radicals formed
+        Rupture
+                            H•             CH3•         C2 H5•       1-C3 H7•          2-C3 H7•
+     6 Cprim–H        6               0             0                6                 0
+     2 Csec–H         2               0             0                0                 2
+     2 C–C            0               2             2                0                 0
+
+
+    For a large number 𝑛 of molecules, the number of radicals and their probability can be calculated:
+
+     Species                          Number                           Probability
+     H•                               8𝑛/10                            (8𝑛/10)/2𝑛 = 4/10
+     CH3•                             2𝑛/10                            (2𝑛/10)/2𝑛 = 1/10
+     C2 H5•                           2𝑛/10                            (2𝑛/10)/2𝑛 = 1/10
+     1-C3 H7•                         6𝑛/10                            (6𝑛/10)/2𝑛 = 3/10
+     2-C3 H7•                         2𝑛/10                            (2𝑛/10)/2𝑛 = 1/10

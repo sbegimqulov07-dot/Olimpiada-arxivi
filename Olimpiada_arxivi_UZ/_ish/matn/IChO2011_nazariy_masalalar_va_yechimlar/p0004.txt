@@ -1,0 +1,52 @@
+Name:                                                                  Code:
+
+Problem 1                                                     7.0 % of the total
+                                                                d                  Problem 1    x%
+                                        a     b    c                        e
+                                                         i      ii   iii
+                                        3     2    6     6     1.5    1    2.5        22        7.0
+
+
+
+
+Nitrogen oxides, common pollutants in the ambient air, are primarily nitric oxide, NO, and nitrogen
+dioxide, NO2. Atmospheric nitric oxide is produced mainly during thunderstorms and in the internal
+combustion engines. At high temperatures NO reacts with H2 to produce nitrous oxide, N2O, a
+greenhouse gas.
+                                2 NO(g) + H2(g)  N2O(g) + H2O(g)
+
+To study the kinetics of this reaction at 820 °C, initial rates for the formation of N2O were measured
+using various initial partial pressures of NO and H2.
+
+                     Initial pressure, torr   Initial rate of production of N2O,
+         Exp.
+                         PNO                                 torr·s-1
+          1          120.0          60.0                 8.66×10-2
+          2              60.0       60.0                 2.17×10-2
+          3              60.0       180.0                6.62×10-2
+
+Throughout this problem do not use concentrations. Use units of pressure in torr and time
+in seconds.
+a. Determine the experimental rate law and calculate the rate constant.
+
+ Rate = R = k(PNO)a(        )b
+
+
+
+    =                = 3.99 =                             2a = 3 99 ⇒ a =2
+
+
+
+    =              = 3.05 =                                  3b = 3 05 ⇒ b=1
+
+
+ Rate= k(PNO)2       )
+
+
+
+ k=                = 1.00 10-7 torr -2·s-1                                           (2.5 + 0.5 pt)
+
+
+
+
+43rd IChO Theoretical Problems, Official English version                                              1

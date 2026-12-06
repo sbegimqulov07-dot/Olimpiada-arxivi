@@ -1,0 +1,56 @@
+51th International Mendeleev Olympiad, 2017                                                                                    Astana
+1st theoretical tour                                                                                                         Solutions
+                                            O                                                        O               O
+                                                          OH                                                          S
+                            OH                    N                              OH                      N              OH
+                                                  H                                                      H           O
+                                      H               O                                        H
+                            H                                                    H
+
+                        H     H                                              H            H
+       HO                     OH                               HO                        OH
+                    H        H - glycocholic acid                                        I - taurocholic acid
+
+
+
+
+Problem 3 (author Bahtin S.G.)
+1.    Accounting for elements of symmetry, compound Ia is cis-diol and compound Ib is its trans-
+isomer. Compound A is, evidently, cyclohexene oxide (three structural formulae, 0.5 points for
+each, 1.5 points in total)
+                                                           O
+              OH                                      R       H                                                              OH
+                        KMnO4, H2O                         O O                           O    NaOH/H2O
+
+            Ia OH               0°C                                                  A                          Ib           OH
+2.    Acetoxy group cannot be a hydrogen bond donor. So, this donor is OH-group. Therefore,
+cyclohexenol oxidation should proceed via approach of oxidant from the side occupied by
+hydroxyl-group (syn addition). Oppositely, oxidation of its acetate is controlled by steric factors,
+therefore, oxidant approaches to C–C double bond from the opposite side (anti against bulky
+acetoxy-group) (three structural formulae, 1 point for each, 3 points in total).
+                                                                                 O                                   O
+
+             OH                   O            OH                            O                 O                O
+                            R        H                                                    R       H
+                                  O O                 CH3COCl                                  O O
+                    O                                                                                                    O
+                    B                                     Py                         C                                   D
+3.    In the Fischer projection the carbon skeleton of the main chain is arranged in a vertical
+direction. Vertical substituents are located below plane of paper, horizontal substituents are located
+above this plane. Knowledge of these rules allows one to present (-)-DET in the Fischer projection
+(fischer projection for (–)-DET – 0.5 point, the identification of molecule as derivative of L-aldaric
+acid – 0.5 point, 1 point in total).
+                                          CO2Et                      CO2Et                       CO2Et
+                            EtO2C                 H                               H                  OH
+                                                               HO      H
+                                                                         CO2Et = HO                  H
+                                                                                                 CO2Et
+                                 H              OH                     H     OH
+                                                                                                 R, R
+                                          OH                                                    L-acid
+4.    From question 1 we can conclude that the consecutive treatment of alkenes with peracid and
+aqueous alkali solution affords trans-dihydroxylation products. So, we can re-write structure of
+
+
+
+                                                               -5-

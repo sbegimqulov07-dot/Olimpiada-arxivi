@@ -1,0 +1,39 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+The first synthesis of MOF-5 was carried out by mixing Zn(NO3)2, H2BDC (benzene-1,4-
+dicarboxylic acid), and triethylamine in a N,N-dimethylformamide/chlorobenzene mixture. Small
+amounts of water were added to initiate oxo-anion formation. The crystals formed were filtered
+and activated (dried) in a vacuum oven.
+
+2.   Write down the chemical equation of MOF-5 formation.
+
+Elemental analysis of the crystals before activation showed elemental content (by mass):
+C – 44.21%, H – 5.02%, N – 7.64%. In mass spectra of crystals during heating up to 350 ℃, four
+m/z signals were detected: 73, 77, 112, and 114. The relative intensity of the latter two signals was
+3:1.
+
+3.   Write down the empirical formula of the crystals before activation.
+
+MOF-5 has a high surface area of 2900 m2·g−1. The distance between oxygen atoms in the cluster
+centres was found to be 12.94 Å.
+
+4.   Find the free volume (which is not occupied by framework atoms) and experimental surface
+     area (m2) of one cubic cell. Account only for Van der Waals radii of atoms (r), which are as
+     follows:
+                   Element         Zn           H           C            O
+                     r/Å           1.5         1.2         1.7          1.5
+
+5.   To be correct, there are two pores with diameters of 11.0 Å and 15.1 Å. Find the elementary
+     unit cell parameter a.
+6.   MOF-5 has been tested for hydrogen uptake. It was found that 10 g of the material can take
+     up to 1 wt% of H2 at 20 bar, 298 K. Assuming all the material is an ideal crystal, calculate
+     excessive hydrogen uptake (how much excess hydrogen can be stored compared to pure
+     hydrogen of the same volume without MOF-5 under the given conditions).
+7.   Suggest the ligands which might change the cubic cell volume down to 69.3%. The distance
+     between the 1- and 4-carbons of a benzene ring is 2.69 Å.
+
+
+
+
+                                                 57

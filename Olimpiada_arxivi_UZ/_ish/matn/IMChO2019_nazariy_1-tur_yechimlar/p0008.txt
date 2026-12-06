@@ -1,0 +1,46 @@
+53rd International Mendeleev Olympiad, 2019                                                         Saint Petersburg
+1st theoretical tour                                                                                       Solutions
+Problem 6 (author Bakhtin S.G.)
+1.    The molecular formula of А corresponds to isomeric chloropropenes and chlorocyclopropane.
+The product В is the result of the nucleophilic substitution of Cl in А. Then 1-chloropropene and 2-
+chloropropene are not suitable in a view of the impossibility of SN2 reaction at the vinyl C atom
+under the action of C2H5O–. С is formed from В by deprotonation with a strong base. Taking into
+account the existence of С as two resonance structures, the presence of C=C bond in D (there is
+C(sp2) atom), only allyl chloride is a suitable compound, and since a carbanion formed exists as two
+resonant structures C1 and C2, deprotonation of B should occur in allyl position. Accordingly, the
+major alkylation product of C can be represented by two isomeric structures:
+                                                                   sec-BuLi
+                          C2H5ONa + Cl                  O
+                                          A              B                            CnH2n+1
+
+                                                             CnH2n+1I             O
+                 Li           O                   O
+                              C1                  C2
+                                                                                  O             CnH2n+1
+                                                               3              2
+      If D is formed through the first path, then nH[С(sp )]/nH[C(sp )] = (5+1+2n+1)/3 = 10.0, n =
+11.5 – impossible, if the second one proceeds, then (5+2+2n+1)/2 = 10.0, n = 6, C6H13I. The
+transformation of D into E involves hydrolysis with further isomerization of enol into nonanal:
+                                         H2O/H+
+                O             n-C6H13             HO         n-C6H13              O             n-C6H13
+                      D                  - EtOH                                           E
+(structural formulas of A – E and RI – 0.5 points, 3.5 points in total).
+2.    The analysis of the scheme in first question indicates that the use of the nucleophile C results
+in the introduction of a fragment containing three carbon atoms, one of which becomes carbonyl
+group. Then, from the variants proposed in the answer sheet, only one structure is suitable for the
+synton S (the so-called homoenolate (0.25 points)), where X = H (0.25 points):
+
+
+
+3.    According to the scheme, F is able to attach HBr (there is a C=C bond); according to the IR
+spectrum it contains an OH group (ν = 3300–2500 cm–1) and a С=О group(ν = 1710 cm–1). These
+three fragments could be uniquely linked to form acrylic acid. If we add HBr to it in the usual way
+according to the Markovnikov’s rule, the 2-bromopropanoic acid formed will be optically active,
+which contradicts the condition. Hence for this compound Markovnikov’s rule doesn’t hold (this is
+characteristic of all α,β-unsaturated carbonyl compounds and is associated with electronic effects).
+When the first equivalent of BuLi acts on G, the carboxyl group is deprotonated, the second mole of
+the base leads to the substitution of Br for Li, which can be guessed from the molecular formula of
+I. Further, the usual nucleophilic addition of carbanion I to the carbonyl group of propanal occurs to
+form J, the hydrolysis of which initially should give 4-hydroxyhexanoic acid. However, the
+molecular formula of the final product K differs from that for the acid mentioned above by one
+                                                       -8-

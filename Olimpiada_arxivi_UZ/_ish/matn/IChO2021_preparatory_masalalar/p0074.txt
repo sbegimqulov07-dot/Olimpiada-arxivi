@@ -1,0 +1,59 @@
+Problem 21. Carbenes and non-benzenoid aromatic compounds
+
+The following problems describe the highly unusual and interesting reactivity of carbenes.
+
+
+                                          Si CF2Br
+
+                                   n-Bu4N Br (cat.)
+                                                                           A                  +        Si Br
+                                   toluene, 110 °C
+                   1
+
+
+                                                          1H NMR 7.23 ppm      10H , 2.95 ppm (2H)
+                                                          19F NMR –134.5 ppm (triplet, J = 8.5 Hz)
+
+
+
+Under the conditions described above, olefin 1 is converted into A, which does not contain a double
+bond.
+
+1.   Draw the structure of A.
+
+Under similar reaction conditions, tautomer of ketone 2 is converted into B, which is subsequently
+transformed into C in the presence of a fluoride ion.
+
+
+                          Si CF2Br
+          O
+                       n-Bu4N Br (cat.)                               n-Bu4N F (cat.)
+                                                      B
+                                                                                                       C
+                                                 C13H16F2OSi
+      2
+
+
+2.   Draw the structure of B.
+
+3.   Choose all possible structures for C.
+
+                              F                             F                            OH
+                                   OH                                                             F
+               a                                b                              c
+
+
+                                                           OH
+
+                              OH                            F                            F
+                                     F                           OH                               F
+               d                                e                              f
+                                     F                           F                                OH
+
+Silicon exhibits an extremely high affinity toward oxygen and especially fluorine. An application that
+capitalizes on this reactivity is the formation of benzyne species.
+
+
+
+
+                                                          71

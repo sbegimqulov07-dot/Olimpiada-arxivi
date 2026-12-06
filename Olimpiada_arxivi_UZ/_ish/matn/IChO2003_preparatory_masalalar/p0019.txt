@@ -1,0 +1,42 @@
+Problem 32: Lipases
+Lipases are enzymes that hydrolyze the ester bonds of triacylglycerols, while proteases
+hydrolyze the amide bonds in proteins and peptides. Compounds that inhibit the hydrolysis of
+triacylglycerols and peptides may be useful for the treatment of various diseases.
+The mechanism of action of the above enzymes starts with the attack of the hydroxyl group
+of serine to the ester or amide bond.
+One approach for the development of serine protease inhibitors involves the replacement of
+the scissile amide bond by an activated carbonyl group. Thus, the hydroxyl of the active site
+serine reacts with the activated carbonyl forming a stable acyl enzyme adduct, which is not
+further hydrolyzed.
+1. Rank the following carbonyl groups in order of decreasing reactivity against the hydroxyl
+group of serine:
+      O               O            O               O                 O             O
+
+      C CH3           CH           C CH2Cl         C CCl3            C CF3         C CF2CF3
+
+2. Tetrahydrolipstatin is a potent inhibitor of digestive lipases (in clinical use for the
+treatment of obesity). Indicate with an arrow the carbonyl group of tetrahydrolipstatin that is
+attacked by the active site serine of lipases.
+                                                   O
+
+
+
+                                             HN         H
+
+
+                                                                 O
+
+                                       O       O        O
+
+
+
+
+3. Esters and amides can be hydrolyzed under acidic or basic conditions. Rank the following
+compounds in order of decreasing reactivity towards aqueous hydroxide anion.
+
+    CH3CO2CH3        CH3CO2CH2CH3          CH3CO2CH2                         CH3CO2C(CH3)3
+
+
+
+
+                                              25

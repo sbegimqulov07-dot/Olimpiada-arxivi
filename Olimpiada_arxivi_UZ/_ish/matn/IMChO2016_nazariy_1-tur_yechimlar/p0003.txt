@@ -1,0 +1,44 @@
+50th International Mendeleev Olympiad, 2016                                                     Moscow
+1st theoretical tour                                                                           Solutions
+At last, D is trans-isomer. Taking all these data together, we can write down structural formulae of
+D and Е (1 point for each structural formula, 2 points in total).
+                                          OH                      OSO2Me
+
+
+                                      D       SiMe2Bu         E    SiMe2Bu
+3.    To achieve the required concentration of 1-MCP, it is needed:
+υ(1-MCP) = 5∙10–9 ∙ (12.0 ∙ 2.3 ∙ 2.4∙103) / 22.4 = 14.79∙10–6 mol. To prepare this amount of 1-
+MCP, the minimum amount of Е should be: υ(1-MCP) ∙ M(E) = 14.79∙10–6 ∙ 264.46 = 3.91∙10–3 g
+Е. Analogously we can calculate the volume of Bu4NF solution in DMF. This is 14.79∙10–6 / 2.3 =
+= 6.43∙10–6 L (or 6.43∙10–3 mL) (2 calculations, 1 point for each, 2 points in total).
+
+
+
+
+Problem 3 (author M.S. Likhanov)
+1.    Unknown metal A is bismuth. This easily can be determined by performing the calculation of
+weight loss upon the metal hydroxide’s heating to its oxide:
+                                          aA(OH)x = bAyOz + cH2O,
+Examining the oxidation degrees of the metal, we can find that if the oxidation state is +3:
+                                          2A(OH)3 = A2O3 + 3H2O
+                       3M ( H 2 O )      3 ×18
+The weight loss =                   =               = 0.104 , hence x = 208.6, A – bismuth.
+                     2 M (A(OH)3 ) 2 × ( x + 3 ×17)
+      Thus B – Bi2O3.
+      The obtaining of bismuth from sulfide:
+                                       2Bi2S3 + 9O2 = 2Bi2O3 + 6SO2
+                                           Bi2O3 + 3C = 2Bi + 3CO
+      Bismuth dissolution in nitric acid:
+                          Bi + 4HNO3 = Bi(NO3)3 + NO + 2H2O; C – Bi(NO3)3
+      Example of bismuth salts hydrolysis reaction:
+                      6Bi(NO3)3 + 12H2O = [Bi6O4(OH)4](NO3)6·4H2O + 12HNO3
+      The obtaining of bismuth hydroxide:
+                        Bi(NO3)3 + 3NaOH = Bi(OH)3 + 3NaNO3; D – Bi(OH)3
+      Oxidation of bismuth hydroxide by potassium persulfate in an alkaline medium leads to the
+formation of potassium bismuthate:
+                  Bi(OH)3 +K2S2O8 + 3KOH = KBiO3 + 2K2SO4 + 3H2O; E – KBiO3
+      It is widely known that potassium bismuthate able to oxidize manganese’s salt to
+permanganate, which has a deep crimson color that corresponds to the absorption band in the green
+region.
+
+                                                        -3-

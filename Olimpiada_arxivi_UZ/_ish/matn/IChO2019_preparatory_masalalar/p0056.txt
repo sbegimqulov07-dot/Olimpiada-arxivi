@@ -1,0 +1,50 @@
+9. Demonstrate that the reaction rate r is:
+                     𝑅max [S]               𝑘 +𝑘
+               𝑟 = [S]+𝐾       with 𝐾m = − 𝑘 cat and 𝑅max = 𝑘cat [E]tot
+                                m                     +
+                and [E]tot the total concentration of enzyme introduced in the solution
+10. We consider the two cases where [S] >> Km and [S] << Km. In both cases, determine the
+    reaction rate r and draw the shape of the evolution of r as a function of [S].
+
+kcat is the rate constant of the transformation reaction of the enzyme-substrate complex into the
+product. Km is called the Michaelis constant.
+11. In the case of k– >> kcat, write the expression of Km.
+12. Tick the right boxes to indicate the link between Km and the affinity of the enzyme for the
+    substrate:
+                                                    Km low   Km high
+                                    High affinity
+                                    Low affinity
+
+In the presence of a competitive inhibitor, the inhibition constant Ki is the constant of the
+equilibrium:
+                                        EI = E + I
+where I is the inhibitor.
+
+The concentration of inhibition ci, a typical concentration for which half of the enzymatic sites
+are occupied, can be measured. The following ci values were obtained for the different mimics
+studied on Bacteroides thetaiotaomicron β-mannosidase:
+
+ Mimic                   7            10a           10b          10c            11             12
+ ci (mol L‒1)           400           57             72          401           1000           975
+
+13. Write the relation between ci and Ki. Choose the best mimic, i.e. the mimic that exhibits
+    the highest affinity with the enzyme.
+
+
+
+Problem 20. Fluoro-deoxyglucose and PET imaging
+     Positron Emission Tomography (PET) is a nuclear imaging method allowing in vivo investigations
+of the distribution of an isotope emitting positrons (+) upon radioactive decay. Among the + emitters,
+18
+   F has found numerous applications due to its particular properties: (t½ = 109.74 min; decay by +
+emission; specific activity of 18F = 6.336·1019 Bq mol‒1). 18F can be introduced via a nucleophilic
+process using 18F– obtained in water, after desolvation of the fluoride.
+     N.B.: Bq stands for the Becquerel unit. It is a unit of radioactivity corresponding to one
+disintegration per second.
+     Among the very few radiolabelled molecules commercialized worldwide for PET imaging, 2-
+deoxy-2-[18F]fluoro-glucose ([18F]-FDG) is the most widely used. This problem examines the formation
+of [18F]-FDG from organic compounds and 18F–.
+
+
+
+51st IChO – Preparatory problems                                                                     56

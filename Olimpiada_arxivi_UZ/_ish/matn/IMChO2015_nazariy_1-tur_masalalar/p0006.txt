@@ -1,0 +1,39 @@
+Problem 7
+     Radical reactions are not very often using in the preparative organic chemistry. The
+main reason is the low selectivity of the most radical reactions. The synthetic potential of
+radical reactions is extended by use of special reagents and reaction conditions. For example,
+transformations of alkyl halides RX under the treatment with azobis(isobutyronitrile) –
+Bu3SnH pair (system I) includes steps of initiation (1), Bu3Sn∙ radical generation (2) and
+chain growth (3, 4):
+                       NC(Me)2C–N=N–C(Me)2CN → N2 + 2 ∙CMe2CN                  (1)
+                        ∙CMe2CN + Bu3SnH → Bu3Sn∙ + Me2CHCN                    (2)
+                               Bu3Sn∙ + RX → Bu3SnX + R∙                       (3)
+                               R∙ + Bu3SnH → Bu3Sn∙ + RH                       (4)
+1.   Write down product of the reaction of 1-bromohexane with the system I.
+     When 6-bromohex-1-ene was treated with system I, the cyclization of R∙ into two
+isomeric radicals R1∙ and R2∙ has priority of the step (4). The following reactions of
+radicals R1∙ and R2∙ by the step (4) lead to formation of products P1 and P2, respectively.
+2.   Write down structural formulae of R1∙, R2∙, P1 and P2.
+3.   Calculate the composition of the obtained mixture (in molar %), if, according to 1H
+NMR spectrum, the ration of methylene and methyl protons in this mixture is 2.8 : 1. Point
+out, kinetic or thermodynamic control determines this composition.
+     The reaction of I with non-branched acyclic bromodiene X generates radical R∙, which
+is transformed into 2-methylbicycloalkyl Y as a result of two consecutive intramolecular
+cyclizations.
+4.   Write down structural formulae of X and Y accounting for fact that size of rings in Y
+is the same as that for the major isomer in the mixture of P1 and P2.
+     The treatment of iodide A with the system I induces tandem radical cyclization
+resulting in natural bioactive compound hirsutene (B) which belongs to the class of
+triquinanes (compounds containing three size-defined rings). In the scheme below atom С(1)
+in А has (S)-configuration, atom С(2) has (R)-configuration.
+                                                      I
+                                            A                    B
+                                  1     2
+                          I                                    C15H24
+
+5.   Write down structural formulae of A and B accounting for absolute configuration of
+the chiral centers.
+
+
+
+                                            -6-

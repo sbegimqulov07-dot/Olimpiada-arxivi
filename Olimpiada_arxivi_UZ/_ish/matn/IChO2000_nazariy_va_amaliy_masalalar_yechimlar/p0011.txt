@@ -1,0 +1,36 @@
+32nd IChO • Problem 3                                                  Student Code
+3-3   How many 5d electrons does the platinum(II) ion have?
+
+
+
+
+The valence d-orbital energy splitting diagram for a square planar complex can be regarded as
+being derived from that for an octahedral complex in which the metal-ligand interactions due to
+the two ligands coordinated along the z axis vanish, while the bonds to the four remaining ligands
+(coordinated along the x and y axes) become stronger.
+
+3-4   Which of the five 5d orbitals attain the highest energy (i.e. is the least likely to be occupied
+      by electrons) in the general case of a square-planar Pt(II) complex?
+
+
+
+
+Serum transferrin (abbreviated: Tf) is a monomeric protein whose main function in the human
+body is the transport of iron(III). Each transferrin molecule can bind up to two iron(III) ions with
+stepwise overall binding constants K1 and K2 at biological conditions (but at 25 °C)
+corresponding to the overall reactions:
+
+      FeIII + Tf     (FeIII)Tf                             K1 = 4.7 1020 M1
+
+      FeIII + (FeIII)Tf    (FeIII)2Tf                      K2 = 2.4 1019 M1
+
+
+In the diferric protein, (FeIII)2Tf, the two iron(III) ions are bound at two similar, but non-identical
+sites, and the two possible monoferric protein products, (FeIII)Tf, can be denoted {FeIII.Tf} and
+{Tf.FeIII}. Their relative abundance at equilibrium is given by the constant K =
+[{Tf.FeIII}][{FeIII.Tf}]1 = 5.9.
+
+
+
+
+17/09/09-13:21                                                                               11 of 56

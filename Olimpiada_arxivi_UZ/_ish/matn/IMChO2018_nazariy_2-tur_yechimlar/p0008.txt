@@ -1,0 +1,55 @@
+52nd International Mendeleev Olympiad, 2018                                                                       Minsk
+2nd theoretical tour                                                                                           Solutions
+
+
+                            SECTION II. ORGANIC CHEMISTRY
+Problem 1 (author Shved A.M.)
+1.        For determination of the unknown metal the equation based on reaction MCln + mCpNa =
+MCpmCln-m can be composed: w(M) = 0.1923 = A(M) / [A(M) + 35.5(n – m) + 65m].
+                                  0.1923 А(М) + 6.827 (n - m) + 12.45 m = А(М)
+A(M) = 8.452 (n – m) + 15.41 m = 47.72 when n = 4 and m = 2, what exactly corresponds to
+titanium (Ti, 1 point). Then the scheme of transformations can be presented as (the correctness of
+reasoning can be additionally confirmed by the verification of mass fractions of titanium in unknow
+compounds, 1 point for each compound, 8 points in total):
+                                                                                                 Py,
+                                               TiCl4                                         - Me2AlCl•Py
+                                                          A
+                          CO                2CpNa THF                                 CH2    Me
+                     Ti                                                          Ti       Al
+                          CO        Mg                         2Me3Al                  Cl    Me
+                                  CO                              PhMe
+                            II    THF                                                 V
+                                                        Cl    -Me2AlCl, -CH4                          Ti CH2
+                                                     Ti
+                                                        Cl
+                                      Zn                            2MeLi
+                                                          I                                                Z
+                    Cl                THF                      Et2O                 Me
+                 Ti    Ti                                                        Ti
+                    Cl                                                              Me
+
+                    III                                                               IV    60 0C, - CH4
+The formal oxidation states in titanium derivatives are the following: I – +4; II – +2; III – +3; IV –
++4; V – +4; A – +4; Z – +4 (0.25 points for each, 1.75 points in total).
+2.        The unknown compounds can be easily determined based on their chemical formulae. While
+choosing between cis/trans isomers of В, with the help of information about the thermodynamic
+stability, the trans-isomer is determined. Analogously, in accordance with chirality of С, it can be
+concluded, that it is dl-diastereomer, as the meso-isomer is achiral (0.5 point for each, 1.5 points in
+total).
+
+                                                                            IV
+                                                     II                THF, 60°C
+                                 B C14H12
+                                             THF, rt                   O
+                                 OH            III                                           D C8H8
+
+                                               THF, rt                      V
+                                   OH C C  H  O
+                                         14 14 2                     THF, Py, -78°C
+          Based on the solved scheme, it is not complicated to answer the question about the role of
+reagents in organic synthesis: olefinating reagent – IV, V; deoxygenative reagent – II; one-electron
+reductant – III (0.25 each = 0.75). In reality, all these reagents are extensively used in organic
+synthesis, and olefinating are even named: IV is a Petasis reagent and V is Tebbe’s reagent. This
+information is also extremely useful for compound Z determination from the first part of the
+
+                                                              -8-

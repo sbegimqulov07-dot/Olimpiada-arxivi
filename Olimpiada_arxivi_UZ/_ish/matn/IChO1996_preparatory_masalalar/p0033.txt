@@ -1,0 +1,55 @@
+28a. Olimpiada Internacional de Química - Problemas preparatorios                           www.haibinh.tk
+
+
+
+
+         PROBLEMA 46.
+
+         En los años sesentas el químico americano M. L. Poutsma descubrió la adición espontánea de halógenos a
+las olefinas por radicales libres sin requerir la iniciación por oxígeno, peróxidos, o radiación. Después estos
+procesos fueron cuidadosamente estudiados en la sección de Cinética Química del Departamento de Química de la
+Universidad Estatal de Moscú. Se demostró que los radicales libres se forman en la descomposición de complejos
+moleculares de halógeno-olefina.
+         Uno de los trabajos de esta serie fue dedicado a la bromación del ciclohexeno por bromo en disolventes no
+polares con la olefina tomada en exceso y bajo condiciones estrictamente anaeróbicas. La velocidad de reacción fue
+de segundo orden para la olefina y de primero para el bromo. Entre otros productos, se encontró un 0.5% de
+3-bromociclohexeno.
+         La cinética de reacción fue seguida por monitoreo espectrofotométrico de la absorbancia del bromo (A) en
+el máximo de la banda a 420 nm (absorbancia molar a λmax es ε = 200 L⋅mol-1cm-1). En uno de los experimentos en
+una celda de cuarzo (l = 1.00 cm), se colocaron 3.00 mL de una solución que contenía 4.00⋅10-3 mol/L de Br2 y
+0.150 mol/L de C6H10. Después del primer minuto el valor de A decreció por 0.0370.
+
+
+1.- Evalúe la conversión después del primer minuto.
+
+
+2.- Entre el décimo y undécimo minutos la disminución de A sería también de 0.0370. ¿Es esta frase verdadera o
+         falsa?
+            Verdadera;         Falsa;
+  La información no es suficiente para juzgarlo con certeza.
+
+
+3.- Evalúe la constante de velocidad de pseudoprimer orden, la constante de velocidad de tercer orden, y la vida
+         media del bromo.
+
+
+4. Evalúe la variación de A entre los minutos quince y veinte.
+
+
+         Para estimar la longitud de la cadena se introdujo un inhibidor de radicales. Para la concentración inicial
+del inhibidor de 4.00⋅10-6 mol/L, la reacción comenzó después de 8 min de mezclar los reactivos, con la misma
+velocidad que en las corridas no inhibidas.
+
+
+5.- Estime la longitud media de la cadena para la reacción del bromo con ciclohexeno considerando que la
+         velocidad de consumo del inhibidor es constante y cada molécula de inhibidor reacciona con uno y sólo
+         un átomo de bromo.
+
+
+6.- Durante la medición de la velocidad de reacción en la obscuridad por monitoreo de absorbancia en un
+         compartimiento de celda espectrofotométrica, el sistema reaccionante obviamente es expuesto a la
+         radiación del instrumento. Estime si es correcto despreciar la estimulación fotoquímica bajo tales
+
+
+
+                                                 Page 33 of 37

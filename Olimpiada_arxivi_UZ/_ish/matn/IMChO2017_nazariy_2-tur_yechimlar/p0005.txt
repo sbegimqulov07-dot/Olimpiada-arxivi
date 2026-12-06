@@ -1,0 +1,40 @@
+51th International Mendeleev Olympiad, 2017                                                    Astana
+2nd theoretical tour                                                                         Solutions
+      Thus, the molar weight of В is 32 g/mol or its multiple. Supposing that the molar weight is
+32 g/mol, we find only one correct compound: N2H4 (hydrazine), no one option with bore. Then К
+– N2H4СО (urea) and А – NH3 (ammonia):
+                                    (NH2)2СО + НОН → СО2 + 2NH3
+      Then Н – N3H5 and taking into account that N3H5·HCl is obtained as a unique product from
+hydrazine and J, the last compound is NH2Cl. The structure of Н we can write unequivocally as
+H2N–NH–NH2 (triazan) and we see it’s structurally similar to urea: H2N–СО–NH2, which confirm
+our solution.
+      From the next reaction we deduce G as diazen: N2H2 (HN=NH):
+                                      N3H5∙HCl → N2H2 + NH3 + HCl
+      Thus, we finished left side of the scheme.
+      Continue with the right side of the scheme. Let’s analyze the sequence of reactions B→C→E,
+where the liquid C is formed from the hydrazine (80% yield) and then the hydrazine takes a part
+also in the second reaction: the formation of E with 95% yield. Let’s suppose that we have 1 mol of
+B. In this case we obtain 0.8 mol of C, and we need 0.8 mol of hyfrazine for the second reaction. As
+a result we obtain 0.76 mol of the salt E (95% yield). Thus, we obtain 0.76 mol of E from 1.8 mol
+of hydrazine. Now we can calculate the molar mass of E. The quantity of hydrazine is
+n=0.864/32=0.027 mol, which gives us 0.0114 mol of the salt Е, thus МЕ=0.855/0.0114=75 g/mol.
+This molecular weight is corresponding to N5H5, which we can write as N2H4·HN3 (N2H5N3). Thus
+C – is hydronitric acid HN3 and the salt D is its ammonium salt: NH4N3
+      The salt D is obtained by isomerization of covalent compound I, thereby I is also N4H4. As it
+is similar to N2H2 and form N2H4 and N2 it structure is H2N-N=N-NH2 (tetrazan).
+      Finally, the salt М – [H2N3+][SbF6-] which could be seen from the reaction:
+                                    HN3 + SbF5 + HF → [H2N3+][SbF6-]
+      Instable compound F – NH (monohydryde of nitrogen). Its formula is confirmed by the
+dimerization to N2H2 and the synthesis from HN3. NH reacts with oxygen and the product is HNO2
+(L), which is confirming also by the reaction: N2H4 + HNO2 → HN3 + 2HOH
+      And this reactions: HN3 + HNO2 → N2O + N2 + HOH, permits us to find Z – N2O.
+      Thus 17 unknown compounds are (0.5 points for each compound, 8.5 points in total):
+А – NH3, B – N2H4, C – HN3, D – NH4N3, E – N2H5N3, F – NH, G – N2H2, H – N3H5, I – N4H4,
+J – NH2Cl, K – CO(NH2)2, L – HNO2, M – [H2N3+][SbF6-], W – CO2, X – H2, Y – N2, Z – N2O
+2.    We have 16 equation of chemical reactions (0.25 points for each, 4 points in total):
+CO(NH2)2 + HOH → CO2 + 2NH3                         N2H4 + NH2Cl → N3H5·HCl
+CO(NH2)2 + NaOCl → N2H4 + NaCl + CO2                N3H5·HCl → N2H2 + NH3 + HCl
+
+
+
+                                                   -5-

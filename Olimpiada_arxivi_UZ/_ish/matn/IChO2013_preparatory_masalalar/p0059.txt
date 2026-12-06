@@ -1,0 +1,41 @@
+IChO-2013                                                               Preparatory Problems
+
+
+Questions and Data Analysis
+
+1. Give balanced chemical equations for the reactions that take place when:
+      brass dissolves in nitric acid;
+      copper and zinc ions are titrated by Na2H2EDTA;
+2. Explain how Na2S2O3 masks the Cu2+ ion, giving the appropriate chemical equation.
+3. Why should the pH value of the titrated solution be kept within 5–6?
+4. Calculate the molar fraction of H2EDTA2– at pH 6. EDTA is a weak acid with the following
+acidity constants: K1 = 1.0·10–2, K2 = 2.1·10–3, K3 = 6.9·10–7, K4 = 5.5·10–11.
+5. Derive the formulae for calculation of Cu2+ and Zn2+ concentrations in the test solution.
+Calculate the mass ratio of Cu and Zn in the alloy.
+
+
+
+
+Problem 29. Conductometric determination of ammonium nitrate and nitric
+acid
+
+
+Conductometric titration is a type of titration in which the electrical conductivity of the reaction
+mixture is continuously monitored as one reactant is added. The equivalence point in such
+titration is determined by the change in electrical conductivity of the solution. Marked jumps of
+conductance are primarily associated with changes of concentrations of the two most highly
+conducting species, hydrogen and hydroxyl ions. The method can be used for titrating colored
+solutions or suspensions, the latter being impossible with color indicators. Electrical conductivity
+measurement is used as a tool to locate the endpoint.
+
+Industrial production of ammonium nitrate involves the acid-base reaction of ammonia with
+nitric acid. Conductometric titration can be used to control the residual concentration of nitric
+acid in the solution after the reaction with ammonia.
+
+In this work you will perform a conductometric titration of a mixture of nitric acid and
+ammonium nitrate.
+
+
+
+
+                                                59

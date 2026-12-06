@@ -1,0 +1,54 @@
+Problem 18: Crown Ether and Molecular Recognition
+
+The discovery of crown ethers was made by Charles Pederson in 1967.            He was rewarded with
+a share of the 1987 Nobel Prize for chemistry with Jean-Marie Lehn and Donald Cram for their
+contributions to supramolecular chemistry.
+
+
+The following schematic diagram shows a synthetic route to the linear diol A.       However, because
+of the presence of catechol in the starting material, the resulting product was a mixture of A and
+the minor product B.
+
+                                                                     OH        HO
+                    OH
+                                   Cl        Cl
+                               +                  1) NaOH
+                                        O                            O          O
+                    O    O                        2) H3O+                 O
+             Contaminated
+             with catechol                                                 A
+             shown below
+                                                                           +
+                         OH
+                                                                           B
+                        OH
+                  Catechol
+
+
+The molecular weight of B was found to be 360.1 and it had an elemental composition of C:H:O =
+66.5:6.7:26.6.   The 1H NMR spectrum of B showed four sets of proton signals.           Two of which
+were observed at δ 7.0-7.5 and the other two at δ 3.7-4.2.      The integration ratio of the four sets
+of signals was 1:1:2:2. Compound B strongly binds with the potassium ion. A striking example
+is the use of B to assist the dissolution of KMnO4 in benzene to give a purple coloration.
+
+
+18-1    What is the chemical structure of B?
+
+
+18-2    What is the major function of H3O+ in the above reaction?
+
+        (a) To activate ClCH2CH2OCH2CH2Cl.
+
+        (b) To neutralize NaOH.
+
+        (c) To remove the tetrahydropyran group.
+
+        (d) To act as a buffer to control the pH of the solution.
+
+
+The following is the synthetic route to [2.2.2]cryptand:
+
+
+
+
+                                                  30

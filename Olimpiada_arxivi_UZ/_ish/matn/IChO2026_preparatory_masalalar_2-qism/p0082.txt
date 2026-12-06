@@ -1,0 +1,56 @@
+                                     The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+Although biological fluids contain different types of aldehydes and ketones, AAP-1 reacts only
+with AA.
+
+2.    Give the reason why formaldehyde (methanal) and methylglyoxal (2-oxopropanal) do not
+      react with AAP-1.
+
+Aldehydes and ketones on relatively large molecules also do not react with APP-1 due to the steric
+effects during transformation of enamine A to [4+2] cycloaddition product B. The following table
+shows the [4+2] cycloaddition reaction participants’ Gibbs energies relative to reagents for AA
+(A, transition state #1 and B) and hexanal (A’, transition state #2 and B’):
+
+             Species                             ΔG / kJ·mol−1                Species            ΔG / kJ·mol−1
+            enamine A                                −8.36                  enamine A’              −12.96
+        transition state #1                          63.95               transition state #2         68.13
+     cycloaddition product B                        −21.74            cycloaddition product B’      −19.23
+
+3.    Calculate the Gibbs energy changes (kJ·mol−1) for processes A→B and A’→B’. Conclude
+      whether these reactions are spontaneous.
+4.    Calculate the ratio of the rate constants corresponding to the A→B and A’→B’
+      transformations at 310 K. Assume that in both reactions pre-exponential constant is the same,
+      and that activation energy is equal to activation Gibbs energy.
+
+The excitation and emission spectra of product P are shown below:
+
+                                    250
+
+
+                                    200
+               Intensity (arb.u.)
+
+
+
+
+                                    150
+
+                                                                                                   X
+                                    100
+                                                                                                   Y
+
+                                    50
+
+
+                                      0
+                                          350   400       450         500       550       600
+                                                         Wavelength (nm)
+
+
+5.    Match the spectral lines X and Y with excitation and emission processes.
+
+
+
+
+                                                                 93

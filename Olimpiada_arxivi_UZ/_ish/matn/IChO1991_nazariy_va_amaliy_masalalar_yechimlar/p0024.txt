@@ -1,0 +1,42 @@
+                                 RD
+                        THE 23        INTERNATIONAL CHEMISTRY OLYMPIAD, 1991
+
+
+
+      Then the Nernst equation has the form:
+
+                       RT [Cu(NH3 )4 ] × fCu(NH3 )2+4
+                                    2+
+
+      E = E (Cu /Cu) =
+        '      0   2+
+                          ln
+        1
+                       2F      β 4 × [NH3 ]4
+
+                                                 RT      [Cu(NH3 )2+   4 ] × fCu(NH3 )2+
+      EB = E '1 − E2 = E (Cu /Cu) − E (Zn /Zn) +
+                         0    2+             0   2+
+                                                    ln                                4
+
+                                                 2F    [Zn2+ ] × fZn2 + × β 4 × [NH3 ]4
+
+      From the above equation β4 or lnβ4 can be calculated since EB can be measured,
+      and all other data required are given in the text of the problem or in the answer
+      sheet.
+
+
+2.5 and 2.6
+      The procedure in the calculation of β4 or lnβ4 for complex Zn(NH3 )2+
+                                                                         4 is analogical
+
+
+      as that shown in parts (2.3) and (2.4) for complex Cu(NH3 )2+
+                                                                 4 .
+
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2              494
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

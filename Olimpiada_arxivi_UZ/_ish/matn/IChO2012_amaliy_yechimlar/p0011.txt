@@ -1,0 +1,21 @@
+f. Calculate the rate constant kD for the reaction of acetone-d6, (CD3)2CO, and calculate the value of
+kH/kD (the isotope effect of the reaction).
+
+
+
+
+                               kD = 4.3 ± 0.6  10-6 M-1s-1 (n = 15)
+                                                                                (22 oC)
+
+
+                               kH/kD = 6.5 ± 0.4
+               Points = min(12, 20*(k/ktrue)2, 20*(ktrue/k)2)
+
+               Value of k will be calculated based on data in (b) using the
+               correct rate law, and taking the runs selected for analysis
+               by the student in (c).
+
+
+
+
+                                                                                                    10

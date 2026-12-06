@@ -1,0 +1,34 @@
+     47th International Chemistry Olympiad. Baku, Azerbaijan, July 20-29, 2015.     ABC-1
+
+               Master Value (M.V.)
+
+
+
+
+                                                           Max grade
+ y                  A               B                     z
+
+If A< Value < B, then Grade = Maxgrade
+If Value < y, then Grade = 0, If Value > z, then Grade = 0
+                                                     −y
+                                  Maxgrade   ∗ Value
+                                                 A− y
+If y < Value < A, then Grade =
+
+                                  Maxgrade   ∗ z −zValue
+                                                   −B
+If B < Value < z, then Grade =
+For Parts B and C (max marks 32 for each titration)
+
+
+                Parameter             Part B               Part C
+                     A             M.V.-2.5%          M.V.-3.5%
+                     B             M.V.+2.5%          M.V.+3.5%
+                     y             M.V.-7.5%          M.V.-10%
+                     z             M.V.+7.5%          M.V.+10%
+
+
+
+
+                                             19
+                                                   Practical examination. Official English version.

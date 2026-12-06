@@ -1,0 +1,57 @@
+                                 ND
+                        THE 22           INTERNATIONAL CHEMISTRY OLYMPIAD, 1990
+
+
+
+ PROBLEM 3                 (Practical)
+Titration of Oxygen Dissolved in Water
+(Winkler's method)
+      In aqueous alkaline solution, dissolved oxygen oxidizes manganese(II) hydroxide to
+hydrated manganese(III) oxide (written as Mn(OH)3 for simplification). In acidic solution,
+manganese(III) ions oxidize iodide ions to iodine. The iodine formed is titrated with a
+sodium thiosulphate solution.
+Data:
+
+                       Redox couple                    Electrode potentials (in V)
+
+
+                                                       at pH = 0       at pH = 14
+
+
+                            3+            2+
+                        Mn / Mn                            1.51
+
+
+                    Mn(OH)3 / Mn(OH)2                                     0.13
+
+
+                          O2 / H2O                         1.23           0.39
+
+                                     -
+                            I2 / I                         0.62           0.62
+
+                            2-                 2-
+                       S4O6 / S2O3                         0.09           0.09
+
+
+                                                     -13
+Solubility products:   Ksp(Mn(OH)2) = 1×10
+                                                     -36
+                       Ksp(Mn(OH)3) = 1×10
+                                 -1         -1
+Gas constant: R = 8.315 J K mol
+
+
+Procedure:
+Preliminary remarks: To reduce volume variations, the reagents are added either as solids
+(sodium hydroxide pellets ...), or as concentrated solutions (sulphuric acid).
+1.    The water to be tested is stored in a large container located on the general-use
+                                                              3
+      bench. Place two glass beads into a 250 cm ground top Erlenmeyer (conical) flask.
+      Fill it to the rim with the water to be tested. At this stage of the manipulation the
+
+
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS, Volume 2                 465
+Edited by Anton Sirota
+ICHO International Information Centre, Bratislava, Slovakia

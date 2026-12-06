@@ -1,0 +1,45 @@
+                                                                                                           15
+                                O
+                                                                                     O       O
+
+                                    OR2
+                                                                            R1                   OR2
+
+                    N                         +   R1CHO
+                                                                                     N
+          N
+                                                                        N
+
+                                                                                R1           O
+
+                O           O                                                            O       O
+                                                                                             H
+          R1                    OR2                                             R1                   OR2
+                                          +       R1CHO
+                N                                                                        N
+      N                                                                     N
+
+The rate-determining step is an intramolecular proton transfer followed by the elimination of
+DABCO:
+
+           R1           O
+
+                O           O                             R1       OH
+                        H
+                                                               O    O                                N
+           R1                       OR2
+                                                                                         +
+
+                N                                         R1            OR2                          N
+       N
+
+After that, the product rapidly eliminates one molecule of aldehyde. Applying quasi-equilibrium
+conditions to the first three steps, we get:
+           r = kRDSK1K2K3[aldehyde]2[ester][DABCO] = keff[aldehyde]2[ester][DABCO]
+It is worth mentioning that in protic solvents the rate-determining step is the solvent-assisted
+proton transfer in DABCO-ester-aldehyde adduct, hence the reaction order is one with respect to
+either aldehyde, or ester or base.
+
+
+6. The first step of the reaction is the reversible addition of peroxyacid anion to the carboxylic
+group of peroxyacid:

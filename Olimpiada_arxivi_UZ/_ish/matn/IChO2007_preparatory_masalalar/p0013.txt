@@ -1,0 +1,46 @@
+                                   Ecis ( x) = 1.79 × (1 - cos( x) ) ,
+                               Etrans ( x ) = 1.94 + 0.54 × cos( x) .
+Energies are in eV (1 eV = 1.60×10–19 J = 96500 J/mol), x = 0 corresponds to the reactant,
+x = p – to the product. Draw the energy diagram for this reaction. Determine the energy
+change for the reaction and its activation energy in kJ/mol.
+
+
+3. What is the largest wavelength of light that can be absorbed by cis-retinal?
+
+
+Let us apply the “particle-in-a-box” model to the electrons present in the conjugated sys-
+tem of cis-retinal. Energy levels of a particle of the mass m locked in an one-dimensional
+box of the width l are given by:
+
+                                            h 2n2
+                                     En =         , n = 1, 2, …
+                                            8ml 2
+4. What is the number of electrons in the conjugated system of cis-retinal?
+
+
+5. Based on your answers on questions (3)-(4) and using the formula above calculate l.
+How does this value compare with the structure of retinal molecule?
+
+
+
+
+Problem 5. NANOPARTICLES AND NANOPHASES
+
+
+Nanochemistry has sparked much excitement in the recent years and a large amount of
+research has been dedicated to understanding of nanomaterials. Single-walled carbon
+nanotubes (SWNTs) are a universally known example of such materials. SWNT can be
+thought of as a sheet of graphite rolled into a seamless cylinder (d ≈ 1.5 nm). These
+cylindrical carbon “molecules” might provide components for molecular electronic devices
+of the future.
+
+
+The properties of nanometer-scale materials are size- and shape-dependent.
+
+
+Saturated vapor pressure of a small spherical particle (crystalline or liquid) is higher than
+that of the bulk phase of the same material. At equilibrium the molar Gibbs functions (G) of
+
+
+
+                                                  13

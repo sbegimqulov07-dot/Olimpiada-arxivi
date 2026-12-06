@@ -1,0 +1,51 @@
+Problem 6. The path of chemical reactions
+
+The structure of a molecule and its changes can be understood in terms of the potential energy.
+Consider the motion of the two atoms that make up a diatomic molecule AB. The velocity of the atoms
+A and B, whose masses are mA and mB, are denoted as vA and vB. The kinetic energy of the system is
+given by
+                                         1          1
+                                     𝑇 = 𝑚< 𝑣</ + 𝑚= 𝑣=/                                           (1)
+                                         2          2
+Each atom, A and B, has three degrees of freedom, and there are six degrees of freedom in total.
+Because the motion of the molecule AB consists of the part of the translation and rotation of the whole
+molecule and that of the relative motion of the two atoms, the above equation can be rewritten as
+                                      1          1
+                                  𝑇 = 𝑀4 𝑣4/ + 𝜇(𝑣< − 𝑣= )/                                        (2)
+                                      2          2
+where µ is the effective mass defined as
+                                              1     1 .4
+                                       𝜇=Q       +     R                                           (3)
+                                             𝑚< 𝑚=
+
+1.   Calculate 𝑀4 and 𝑣4 in Equation (2). 𝑀4 and 𝑣4 are quantities with dimensions of mass and
+     velocity, respectively.
+
+The geometry of a diatomic molecule is determined only by the relative position (coordinates) of the
+two atoms, i.e., the distance between them, R, which corresponds to the vibrational motion of the
+molecule. The potential energy E as a function of R near the equilibrium structure can be approximated
+by
+                                                 1
+                                  𝐸(𝑅) − 𝐸( = 𝑘(𝑅 − 𝑅( )/                                          (4)
+                                                 2
+where E0 is the reference energy and R0 is the equilibrium internuclear distance. Under normal
+conditions, the molecule adopts a stable structure with the lowest energy. In this equation, k is a
+physical quantity corresponding to the spring constant that increases with increasingly stronger bonds.
+This quadratic representation is called the harmonic oscillator approximation, and k is linked to the
+frequency 𝜈 via the effective mass.
+                                                 1 𝑘
+                                           𝜈=     “                                               (5)
+                                                2𝜋 𝜇
+
+2.   Suppose that diatomic molecule XY forms either single or double bonds. What relationship can
+     be expected for each k (kS and kD) and their corresponding equilibrium internuclear distances (RS0
+     and RD0 )? Choose only one answer.
+
+ □ kS > kD and RS0 > RD0           □ kS > kD and RS0 = RD0           □ kS > kD and RS0 < RD0
+ □ kS = kD and RS0 > RD0           □ kS = kD and RS0 = RD0           □ kS = kD and RS0 < RD0
+ □ kS < kD and RS0 > RD0           □ kS < kD and RS0 = RD0           □ kS < kD and RS0 < RD0
+
+
+
+
+                                                  27

@@ -1,0 +1,38 @@
+52nd International Mendeleev Olympiad, 2018                                                      Minsk
+1st theoretical tour                                                                          Solutions
+structure of I in the task and from the type of stereoisomerism. In the chain of transformation in,out-
+isomer of bicyclo[4.4.4]tetradecane is represented. Then the structures of Ia and Ib are following
+(0.75 points each structure, 1.5 points in total):
+
+
+                                       H                   H             H
+                                           H
+                                               Ia                   Ib
+
+3.    The reaction of the initial hydroxy ketone with benzyl alcohol is accompanied by the
+elimination of water – benzyl protection of the OH group. M(RMgCl) = 24.30/0.1079 = 223.0;
+n(C) = 223.0∙0.5924/12.01 = 11; according to 1H NMR, RMgCl contains the number of H atoms,
+which is a multiple of 2+2+2+2+2+5 = 15; if n(H) = 15, ΔM = 223.0 – 24.30 – 11∙12.01 – 35.45 –
+15∙1.008 = 16, that corresponds to the presence of one oxygen atom in RMgCl; if n(H) = 30, ΔM =
+223.0 – 24.30 – 11∙12.01 – 35.45 – 30∙1.008 ≈ 1, that is impossible on the basis of 1H NMR. Hence,
+the molecular formula of RMgCl is C11H15OMgCl. According to the spectrum, its structure
+corresponds to C6H5–CH2–O–CH2CH2CH2CH2–MgCl. After the addition of the Grignard reagent to
+the C=O group of A followed by acid treatment, not only did the decomposition of the magnesium
+alcoholate occur, but also further dehydration of alcohol took place, that can be detected from the
+molecular formula of B, as well as from the possibility of Z/E-stereoisomerism for it (B is an E-
+isomer, otherwise the Z-diastereomer will have a significant steric strain). Stage B → C is
+accompanied by the loss of 14 C atoms, which can be due to only the double removal of benzyl
+protection. Analysis of the molecular formula of C also indicates that in addition to removal of Bn,
+hydrogenation of the C=C bond has occurred. The reaction C → D is the oxidation of the OH group
+to the carbonyl one. Further, the McMurry reaction proceeds. Since the number of C atoms did not
+change under the transformation C → D → II → I, the McMurry reaction was intramolecular. Then
+D must contain two carbonyl groups (the oxidation of both OH in C). Consequently, the step II → I
+is the hydrogenation of the bicyclic alkene II (H2, Pd/C). Since upon the catalytic hydrogenation of
+II it is unlikely that the internal hydrogen atom in the head of the bridge is formed during this
+reaction (due to steric hindrances), this H atom must be formed at the stage of synthesis of II (in-
+isomer) (0.5 points for each A – D, II, 1 point for RMgCl, 4.5 points in total).
+
+
+
+
+                                                     -9-

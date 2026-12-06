@@ -1,0 +1,35 @@
+                          30th International Chemistry Olympiad Preparatory Problems
+
+
+
+
+      Draw a flat version of this molecule, by analogy with cubane in f). How many
+      rings does this 12-faceted molecule possess? Is this number in agreement with the
+      formula from b)?
+j).   Finally we consider buckminsterfullerene, C60:
+
+
+
+
+      For this, you need not attempt a flat drawing [sighs of relief all round], but some
+      calculation is required. Each C atom in C60 has three nearest neighbours. How
+      many carbon-carbon bonds are present? [If you have trouble here, refer back to
+      cubane where each C atom also has three nearest neighbour carbons.] How many
+      of these bonds must be double bonds, in order to satisfy valence requirements?
+      From the formula found in b), how many rings does C60 possess? A geometrical
+      proof, derived by Euler, indicates that a closed network comprised only of
+      pentagons and hexagons must contain exactly twelve pentagons regardless of the
+      number of hexagons. Can you state unambiguously how many of C60's rings are
+      pentagons, and how many are hexagons?
+
+PROBLEM 15.
+      The acidity of a water sample is influenced by gas absorption.          The most
+      important gas, in this respect, is generally carbon dioxide.
+a).   Give a set of three reaction equations which demonstrate the effect of atmospheric
+      CO2 upon water acidity.
+b).   Arrange the following gas mixtures in order of their tendency for CO2 (g) to
+      dissolve in aqueous solution (percentages given are mole %):
+      i).      90% Ar, 10% CO2
+
+
+Melbourne, Australia, July 1998                                                       17

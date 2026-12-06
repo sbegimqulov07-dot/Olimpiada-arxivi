@@ -1,0 +1,57 @@
+Problem 36: Solid phase peptide synthesis
+A. INTRODUCTION
+Solid phase peptide synthesis (SPPS) was introduced by R. B. Merrifield of Rockefeller
+University (Nobel Prize 1984). This method is based on sequential addition of α-amino and
+side-chain protected amino acid residues to an insoluble polymeric support. 2-Chlorotrityl
+chloride resin (Figure 1), whose use has been pioneered by K. Barlos, is an acid labile resin.
+The steric bulk and the mild acidic conditions required for cleavage make this resin useful in
+many applications. The base-labile Fmoc-group is used for N-α-protection of amino acids.
+After removal of this protecting group, the next protected amino-acid is added using either a
+coupling reagent or pre-activated protected amino-acid derivative. The resulting peptide is
+attached to the resin through its C-terminus and may be cleaved to yield a peptide acid or
+amide (depending on the linker used). Side-chain protecting groups are often chosen so as to
+be cleaved simultaneously with detachment of the peptide from the resin.
+
+
+                             Cl                                   Abbreviation
+                             Cl
+
+
+                                                                                     Cl
+                                                     2-chlorotrityl                 Cl    active
+                                                    chloride group
+
+
+
+
+                                                                            Resin
+                  Cl                   Cl
+                  Cl                    Cl
+
+
+Figure 1: 2-Chlorotrityl chloride group attached to a polymeric support of 1% divinylbenzene
+cross-linked polystyrene.
+
+B. SYNTHESIS OF THE DIPEPTIDE H2N-SER-ALA-OH
+The synthesis of the above dipeptide is accomplished by the Fmoc-strategy using 2-
+chlorotrityl chloride resin as the solid support. The reactions that take place are illustrated in
+Figure 2.
+
+                  O                   Cl                                            Cl
+                                 OH    Cl                              Fmoc           O
+              O        N              +        N,N-diisopropylethylamine    N
+                       H                                                    H
+                            O                    in dichloromethane              O
+
+
+
+ Fmoc-protecting           Ala
+    group
+
+
+Figure 2a: Synthesis of H2N-Ser-Ala-OH using the Fmoc strategy on 2-chlorotrityl chloride
+resin (Step 1).
+
+
+
+                                               33

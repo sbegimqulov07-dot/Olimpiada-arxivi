@@ -1,0 +1,45 @@
+            46th International Chemistry Olympiad                                      Preparatory Problem
+                 Hanoi, Vietnam – 2014                                                 Solutions
+6.
+                                     2E 0PbO2 /PbSO4               2(1.455)
+6.1 According to (*): 10                0.0592         = K1    = 10 0.0592 10−2 107.66
+ → E 0PbO 2 /PbSO4 = 1.62 (V)
+
+According to (**):
+     −2E 0PbSO 4 /Pb              −2( −0.126)
+10      0.0592         = K2   = 10 0.0592 10-2 107.66              → E 0PbSO 4 /Pb = - 0.29 (V)
+
+6.2 According to (***):
+                                                                  0.0592
+V = E(c) – E(a) = E 0PbO 2 /PbSO4 - E 0PbSO 4 /Pb +                                      - 2   + 2
+                                                                                log[HSO 4 ] [H ]
+                                                                       2
+
+In which [HSO-4 ], [H + ] are calculated as follows:
+                                 -                                     2-
+                          HSO 4                    H+      +     SO4               Ka = 10−2
+                  []      1.8 – x               1.8 + x            x
+
+         4 ] = x = 9.89×10 (M) → [H ] = 1.81 (M); [ HSO4 ] = 1.79 (M)
+     [ SO2-               -3       +                   -
+
+
+                                                  0.0592                    2      2
+                        V = 1.62 + 0.29 +                  log(1.79) (1.81) = 1.94 (V)
+                                                       2
+
+
+
+
+Problem 10. Applied Electrochemistry
+1.
+1.1
+              0                  +7                                    +2              +4
+                                   
+                                    → K2SO4 + MnSO4 + CO2 + H2O
+           C6H12O6 + KMnO4 + H2SO4 ←
+                                    
+
+
+
+Chemistry: The flavor of life                                                                           118

@@ -1,0 +1,50 @@
+2. The formula of metaphosphoric acid can be written as (HPO3)n. This acid is composed
+of the phosphorus-oxygen tetrahedra either. Suggest the structure of this compound as-
+suming the minimal number of phosphorus atoms in its molecule.
+
+
+3.   a) To estimate the relative charge of atoms in PnOk(2k–5n)– anion, let us define a spe-
+     cial secondary parameter Ai of an atom i as the oxidation number of this atom, Zi, di-
+     vided by its coordination number, CNi,:
+                                                 Zi
+                                         Ai =        .
+                                                CN i
+
+
+The sum of the oxidation number (ZN) of an atom N (for instance, phosphorus atom) and Ai
+values for the atoms forming the coordination environment (for instance, oxygen atoms) of
+the atom N gives the relative charge Q(N) of the atom N:
+                                                    k
+                                                          Zi
+                                  Q( N ) = Z N + å            .
+                                                    i =1 CN i
+
+
+
+
+Calculate Qm(P) for the PO4 tetrahedron considering m = 1, 2, 3 and 4 of its oxygen atoms
+being shared with neighboring PO4-tetrahedra.
+
+
+     b) Perform similar calculations for TO4-tetrahedra linked through the common verti-
+     ces, where
+             1) T = Si,
+             2) T = S.
+
+
+4. Let us suppose that a tetrahedron with the minimal absolute value of Qm(P) is the most
+stable towards hydrolysis.
+
+
+     a) Which value of m corresponds to the phosphorus-oxygen tetrahedron the most
+     stable towards hydrolysis?
+
+
+     b) Which value of m corresponds to the TO4 tetrahedron (T = Si, S) the most stable
+     towards hydrolysis?
+
+
+5. Isolated phosphorus-oxygen tetrahedra (without P-O-P bonding) can be found in crys-
+talline substances. Mixed phosphates (V) MaPOb are known to be composed of PO4- and
+
+                                               29

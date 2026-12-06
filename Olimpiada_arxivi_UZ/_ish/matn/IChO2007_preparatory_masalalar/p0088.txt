@@ -1,0 +1,54 @@
+                6.3.3.1. Solubility constant (product) definition (Ksp)          2
+                6.3.3.2. Calculation of solubility in water from Ksp             2
+       6.3.4.   Compleximetric
+                6.3.4.1. Complex formation constant (definition)                 3
+                6.3.4.2. Problems involving compleximetric equilibria            3
+                6.3.4.3. Lewis acids and bases                                   3
+                6.3.4.4. Hard and soft Lewis acids and bases                     3
+       6.3.5.   Phase
+                6.3.5.1. Temperature dependence of vapour pressure               3
+                6.3.5.2. Clausius-Clapeyron equation                             3
+                6.3.5.3. Single component phase diagrams
+                           a. triple point                                       3
+                           b. critical point                                     3
+                6.3.5.4. liquid-vapour system
+                           a. ideal and nonideal systems                         3
+                           b. diagram                                            3
+                           c. use in fractional distillation                     3
+                6.3.5.5. Henry’s Law                                             3
+                6.3.5.6. Raoult’s Law                                            3
+                6.3.5.7. Deviation from Raoult’s Law                             3
+                6.3.5.8. Boiling point elevation                                 3
+                6.3.5.9. Freezing point depression                               3
+                6.3.5.10. Osmotic pressure                                       3
+                6.3.5.11. Partition coefficient                                  3
+                6.3.5.12. Solvent extraction                                     3
+       6.3.6.   Multiple
+                6.3.6.1. Calculation of pH for multiprotic acids                 3
+                6.3.6.2. Calculation of pH for weak acid mixtures                3
+6.4.   Electrochemistry
+       6.4.1.   Electromotive force (definition)                                 1
+       6.4.2.   First kind electrodes                                            1
+       6.4.3.   Standard electrode potential                                     1
+       6.4.4.   Nernst equation                                                  3
+       6.4.5.   Second kind electrodes                                           3
+       6.4.6.   Relationship between DG and electromotive force                  3
+
+                       7. Chemical kinetics (Homogeneous reactions)
+7.1.   Introduction
+       7.1.1.    Factors affecting reaction rate                                 1
+       7.1.2.    Reaction coordinates and the basic idea of a transition state   1
+7.2.   Rate law
+       7.2.1.    Differential rate law                                           2
+       7.2.2.    Concept of reaction order                                       2
+       7.2.3.    Rate constant definition                                        2
+       7.2.4.    First order reactions
+                 7.2.4.1. Dependence of concentration on time                    3
+                 7.2.4.2. Concept of half life                                   3
+                 7.2.4.3. Relationship between half life and rate constant       3
+                 7.2.4.4. Calculation of first order rate constant from
+                            a. differential rate law                             3
+                            b. integrated rate law                               3
+                 7.2.4.5. Rate constant for second and third order reactions     3
+
+                                             88

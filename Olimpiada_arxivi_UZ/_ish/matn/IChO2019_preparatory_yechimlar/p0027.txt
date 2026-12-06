@@ -1,0 +1,42 @@
+    The monomer used is styrene.
+
+
+
+
+2. The half-life is the time required to consume 50% of the reactants.
+
+       [A2]·103 mol L‒1
+
+
+
+
+               [A2]/2
+
+
+
+
+                           t1/2
+
+
+                                                     t (h)
+
+    We can graphically determine t½ as roughly 1 h.
+
+3. A2 is a unimolecular initiator, and its decomposition follows a first order kinetic.
+   In this case the half-life is:
+                                                 ln2
+                                            𝑘d =
+                                                  𝑡½
+   Given the half-life estimate from question 2: kd = 1.9·10‒4 s‒1
+
+4. Self-combination
+
+
+
+
+5. ALK1:
+
+
+
+
+51st IChO – Preparatory problems – Solutions                                              27

@@ -1,0 +1,32 @@
+2. Carbonate hardness (CH) includes all Ca2+ and Mg2+ balanced by HCO3– and CO32– in solution. As
+    established in task 1, the presence of CO32– can be neglected:
+                             1                       1
+    ([Ca2+ ] + [Mg 2+ ])CH =   ∗ [HCO–3 ] + [CO2−            –
+                                                3 ] ≅ ∗ [HCO3 ]
+                             2                       2
+                  𝑉1                         6.85 mL
+    [HCO–3 ] =           ∗ [HCl]𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑 =           ∗ 10.0 mM = 1.37 mM
+               𝑉𝑠𝑎𝑚𝑝𝑙𝑒,1                    50.00 mL
+                                  1
+    ([Ca2+ ] + [Mg 2+ ])CH =        ∗ 1.37 mM = 0.69 mM
+                                  2
+3. Total hardness (TH) can be calculated directly from the co-titration of both alkaline earth metals:
+                                     𝑉2                            7.47 mL
+    ([Ca2+ ] + [Mg 2+ ])TH =                  ∗ [EDTA]𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑 =            ∗ 10.0 mM = 1.49 mM
+                                  𝑉𝑠𝑎𝑚𝑝𝑙𝑒,2                        50.00 mL
+4. The ratio can be calculated from the titration of Ca2+ and the previous result:
+                   𝑉3                              6.12 mL
+    [Ca2+ ] =               ∗ [EDTA]𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑 =              ∗ 10.0 mM = 1.22 mM
+                𝑉𝑠𝑎𝑚𝑝𝑙𝑒,3                          50.00 mL
+    [Ca2+ ]         [Ca2+ ]              1.22 mM
+       2+
+            = 2+      2+         2+
+                                    =                 = 4.51
+    [Mg ] ([Ca ] + [Mg ])TH − [Ca ] 1.49 mM − 1.22 mM
+5. The correct answers are:
+        o   Addition         of     Ca(OH)2:       Lime     softening,     i.e.    Ca2+   removal      by
+            Ca2+ + 2 HCO3– + Ca(OH)2 → 2 CaCO3 ↓ + 2 H2O
+        o   Pass through ion exchange resin (NaCl-regenerated): Ca2+ and Mg2+ removal by
+            2 (R-SO3)Na + M2+ → 2 (R-SO3)2M + 2 Na+ using R-SO32– to abbreviated the resin
+        o   Boiling:    Removal       of      carbonate   hardness    by   HCO3–    auto-protonation   by
+            M2+ + 2 HCO3–→ MCaCO3 ↓ + CO2 ↑ + H2O

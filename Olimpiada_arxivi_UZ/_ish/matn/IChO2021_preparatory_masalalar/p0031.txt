@@ -1,0 +1,102 @@
+                          Q2. Suppose that atoms X and Y form either single or double bonds. What rela-
+                          tionship can be expected for each k (k S and k D ) and their corresponding equilibrium
+                          inter-nuclear distances (R0S and R0D )? Choose one that is correct.
+                       For diatomic molecules in reality, bonds break when R becomes sufficiently large; then atoms no
+                                S
+                                  > k D and R0S > R0D     k S > k D and R0S = R0D     k S > k D and R0S < R0D
+                       longerk interact     with each other       and the energy remains          unchanged. The following equation, the so-
+                                S
+                                  = k D and
+                       called kMorse        R0S > R0D approximation,
+                                         potential        k S = k D and R20Sis R0D
+                                                                             = often  k S = instead
+                                                                                     used   k D and R0Sof
+                                                                                                        <R  D
+                                                                                                          the
+                                                                                                            0  quadratic equation described above
+                       to better describe the potential energy of a molecule.
+                                S     D       S     D       S     D        S     D      S     D       S     D
+                              k   < k   and R 0 > R 0     k   < k   and R 0  = R 0    k   < k   and R 0 < R 0
+                                                                                                             /
+                                                                𝐸(𝑅) − 𝐸( = 𝐷" ”1 − 𝑒 .&(E.E") •                                             (6)
+                 For a diatomic molecule in reality, when R be-
+                       where De, a, and R0 are constants.
+                 comes large enough, the bond breaks and the
+        atoms no longer interact with each other, making
+
+
+
+
+                                                                              E(R) − E0
+and Y form either single or double bonds. What rela-
+        the energy unchanged. The following equation
+each k (k S and k D ) and their corresponding equilibrium
+        is often used instead of the quadratic equation
+nd R0D )? Choose one that is correct.
+        described above to better describe the potential
+         k Senergy
+             > k D and   S    D
+                   of aRmolecule   kS >
+                         0 = R0 (Morse  k D and R
+                                       potential  S    D
+                                                 approxima-
+                                                  0 < R0
+
+         k Stion).
+              = k D and R0S = R0D               k S = k D and R0S < R0D                                                 R
+         k S < k D and R0S = R0D                 S        D
+                                        !k < k and R0"2< R0
+                                                                 S   D
+
+                          E(R) − E0 = De 1 − e−a(R−R0 ) ,   (4)                           Figure 1.Figure
+                                                                                                     Morse1 potential
+
+y, when R be-
+              3.e , a Draw
+        where D       and R0 D    and R0 in the figure below.
+                             aree constants.
+reaks and the
+other, makingQ3. Show De and R0 in the figure below.
+                           E(R) − E0
+
+
+
+
+wing equation
+ratic equation
+                                                     E(R) − E0
+
+
+
+
+ the potential
+ial approxima-
+                                                                          R
+        "2
+−R0 )
+             ,      (4)                       Figure 1
+                          4.           Choose all correct explanations for the harmonic and Morse potential approximation energy
+                                       curves.                                    R
+
+ figure below. Q4. Choose all correct explanations for the harmonic and Morse potential ap-
+                            □ For the harmonic oscillator approximation (Eq. 4) and the Morse potential
+                          proximation energy curves.
+                              approximation (Eq. 6), the equilibrium internuclear distance is the same.
+                            □ In the region where R is long, the Morse potential approximation is lower in energy
+                              than the harmonic oscillator approximation.
+                            □ In the region where R is short, the Morse potential approximation and the harmonic
+                              oscillator approximation coincide.
+                            □ As a increases in the Morse potential approximation, the width of the well becomes
+                              narrower.
+                              R
+             For diatomic molecules,     the energy E is represented as a one-dimensional curve that depends only on
+             R  (Figure 1),  while for general   polyatomic molecules, it is a multi-dimensional surface, i.e., a point on
+xplanations for the harmonic and Morse potential ap-
+             such an energy surface corresponds to the structure of the molecule. Figure 2 shows a bird's-eye view
+             of the energy surface, wherein the direction of the x-axis is the Morse oscillator and the direction of y-
+             axis is the harmonic oscillator.
+
+
+
+
+                                                                                                      28

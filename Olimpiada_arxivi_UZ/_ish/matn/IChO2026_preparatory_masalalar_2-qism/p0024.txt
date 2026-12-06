@@ -1,0 +1,37 @@
+                   The 58th IChO 2026, Uzbekistan, Preparatory Problems (V1 – February 1, 2026)
+
+
+3.   Determine the approximate values of pKa, pKa’ and KTRH⁺.
+
+Tropicamide is an anticholinergic drug commonly used as eye drops for mydriatic effect (pupil
+dilation) in preparation for ophthalmological examinations and surgical procedures. The drug is
+available as an aqueous solution with рН = 4.0. Since this value is significantly lower than the
+physiological pH of the eye (pH = 7.0), topical application of the drug causes significant, albeit
+temporary, discomfort in patients. Using tropicamide with the CB8 complex allows the drug to be
+used at physiological pH.
+
+4.   Indicate whether TR or TRH+ is the biologically active form of tropicamide.
+5.   Calculate how many times the molar fraction of the biologically active form of tropicamide
+     increases at pH = 7.0 if its complex with the CB8 is used.
+
+Cucurbiturils are also used as supramolecular catalysts. For example, cucurbit[7]uril (CB7)
+catalyses the dimerisation reaction of cyclopentadiene (CPD) to dicyclopentadiene (DCPD):
+
+
+
+
+The plot of 1/[CPD] (M−1) versus reaction time (s), monitored in the presence of CB7, is as follows:
+
+
+
+
+6.   Determine the reaction order for CPD and the observed rate constant.
+
+The following equations describe the kinetics based on the binding equilibria:
+
+                                CPD + CB7 ⇌ CPD·CB7,            K1
+
+                            CPD + CPD·CB7 ⇌ (CPD)2·CB7,                K2
+
+                               (CPD)2·CB7 → DCPD·CB7,              k
+                                                35

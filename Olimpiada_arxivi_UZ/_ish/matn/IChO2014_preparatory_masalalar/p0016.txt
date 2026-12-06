@@ -1,0 +1,37 @@
+          46th International Chemistry Olympiad                 Preparatory Problems
+              Hanoi, Vietnam - 2014
+
+Problem 5. Tug of war
+   “Tug of war is a sport that directly pits two teams against each other in a test of strength.
+This is also a traditional game of Vietnamese people”
+
+
+ The following table gives the standard molar Gibbs energy at different
+temperatures for the reaction (1) below:
+
+                         SO3(g)           SO2 (g) + ½ O2 (g)      (1)
+
+   T/oC                           527          552        627           680        727
+   ∆rGo /kJ·mol–1                21.704      20.626     14.210       9.294        4.854
+
+
+1. Use the Van Hoff’s equation to estimate the lnKp1 at each temperature.
+
+2. Plot lnKp1 against 1/T to determine the value of ∆rHo in kJ·mol–1 assuming that
+∆rnxHo does not vary significantly over the given temperature range.
+
+3. Using the best-fit line to plot a lnKp1 versus 1/T, determine the Kp2 for the
+following reaction (2) at 651.33 oC:
+                   2SO3(g)         2SO2 (g) + O2 (g)                      (2)
+
+
+4. An amount of 15.19 g of iron (II) sulfate was heated in an evacuated 1.00 L
+container to 651.33 oC, in which the following reactions take place:
+       FeSO4 (s)             Fe2O3 (s) + SO3 (g) + SO2 (g)        (3)
+       2SO3(g)               2SO2 (g) + O2 (g)                          (4)
+When the system has reached equilibrium, the partial pressure of oxygen is of
+21.28 mmHg. Calculate the equilibrium pressure of the gases and the value of Kp3
+for the reaction (3) at equilibrium.
+5. Calculate the percentage of FeSO4 decomposed?
+
+ Chemistry: The flavor of life                                                               16

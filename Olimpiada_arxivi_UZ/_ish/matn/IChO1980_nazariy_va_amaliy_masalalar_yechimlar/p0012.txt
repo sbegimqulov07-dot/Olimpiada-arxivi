@@ -1,0 +1,49 @@
+                         THE TWELFTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                                        Linz 1980, Austria
+
+
+
+
+PROBLEM 5
+(Inorganic chemistry)
+                                                                              3
+      From 20 mg of partially methylated disilane, Si2H6-x(CH3)x, 27.8 cm of hydrogen are
+evolved during alkaline hydrolysis at 294 K and 97400 Pa.
+a) Why the Si-Si bond of the disilane reacts during hydrolysis?
+b) Why the Si-H bonds of the disilane react during hydrolysis?
+c) Calculate the degree of substitution x of the methylated disilane.
+d) Write the complete reaction equation for the hydrolysis.
+e) How many isomers can form the calculated compound? Give the structural formula for
+     each isomer.
+
+
+
+SOLUTION
+a)    The Si-Si bond is coordination unsaturated and thus, has a tendency to react with
+      nucleophilic reagents with the bond breakage.
+b)    Similar to all compounds with negatively polarised hydrogen, this bond also reacts
+      with protons from water with formation of elemental hydrogen.
+c)    (CH3)xSi2H6-x
+      Molecular mass:        2 Si         2 × 28.086
+                             (6-x) H      (6-x) × 1.008
+                             x CH3        x × 15.035
+                             56.172 + 1.008 (6 – x) + 15.035 x = 62.22 + 14.027 x
+                                              20
+      Sample mass: 20 mg ⇒                             mmol
+                                       62.22 +14.027 x
+
+                                    pV
+      Hydrogen evolved:       n=       mmol H2 (V in cm3 )
+                                    RT
+                                      0.974 × 27.8
+                                n=                 mmol
+                                     0.08314 × 294
+      (SiH) (SiSi)
+                             20          0.974 × 27.8
+      (6 – x + 1) ×                   =
+                      62.22 +14.027 x   0.08314 × 294
+      x = 1.9999
+
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,          202
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

@@ -1,0 +1,34 @@
+Problem 1
+                                                        Any new stuff is elegantly clothed old one
+                                                                                        Proverb
+     The complex metallic alloys – special type of compounds which are characterized by a
+large elementary cell which generally includes more than 100 atoms. Сrystals of these
+compounds consist of atomic clusters which stabilize the structure. The atoms of the crystal
+which are not included in the cluster are labeled as “glue” atoms.
+     Compound      Х13Y4    has   orthorhombic
+lattice (α = β = γ = 90°) with the cell
+parameters: а = 8.16 Å, b = 12.34 Å,
+c = 14.45 Å. Alloy density 4018 kg/m3. The
+crystals of this compound consist of 3-layer
+atomic clusters А (see figure, layers k, m, n)
+and “glue” atoms. One elementary cell
+contains 2 atomic clusters A and the number of           side view                  top view
+“glue” atoms doesn’t exceed 30.
+1.   How many linear Y-X-Y bonds are there in a single cluster А?
+2.   Find the number of atoms in the elementary cell of Х13Y4.
+3.   Decipher Х13Y4, taking into account, that the mass of “glue” atoms comprises 12.27%
+of the total mass of the compound.
+     Compound Х13Y4 is an efficient catalyst for hydrogenation of unsaturated
+hydrocarbons. The key process of the mentioned reaction is dissociation of hydrogen
+molecules on the metal surface. The dissociation activation energy on the compound surface
+at 300 K is 45% smaller than on the surface of pure metal Х. The pre-exponential factor А is
+the same for both dissociations and besides that k(Х13Y4) / k(X) = 5∙107.
+4.   Calculate the activation energies for hydrogen dissociation on Х13Y4 and Х surfaces.
+5.   Calculate the hydrogen dissociation rate constant for Х13Y4 at 350 K, if
+А = 105 mol/L∙s.
+     Physical constants: R = 8.314 J/mol∙K, NA = 6.02∙1023 mol–1.
+
+
+
+
+                                              -1-

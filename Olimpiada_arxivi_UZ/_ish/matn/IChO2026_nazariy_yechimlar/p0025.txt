@@ -1,0 +1,50 @@
+                                                                                 Q3-9
+Theory
+
+
+
+                                                                                           English (Official)
+
+
+    3.6     Calculate the π-π stacking energy between two layers of one repeat unit of               12.0 pt
+            COF-8, for the AA, AB and AB' arrangements. Assume π-π stacking happens
+            only between aromatic units.
+            SOLUTION:
+            COF-8 represents hexagonal 2 topology. Each repeat unit contain 4 benzene
+            and 1 triazine rings. For AA and AA’ stacking modes there will be 4 b-b and 1
+            t-t interactions. For AB each repeat unit will have 1 b-t interactions as shown
+            below for AB’ arrangement (hexagons is redrawn to show all interactions).
+
+
+
+
+            Thus, calculations will be as follows:
+
+
+
+                           Interaction number           Interaction energy, kJ mol−1
+                                                                                        Total energy, kJ mol−1
+                      b-b         b-t           t-t        b-b        b-t        t-t
+             AA        4           0             1        −7.9       −49.8      −6.7         −38.3
+             AA'       4           0             1        −12.6      −55.6      −16.7        –67.1
+             AB        0           1             0        −7.9       −49.8      −6.7         −49.8
+             AB'       0           1             0        −12.6      −55.6      −16.7        –55.6
+
+
+                                𝐴𝐴 ∶ 4 ⋅ (−7.9) + 1 ⋅ (−6.7) = −38.3 kJ mol−1
+
+
+                                       𝐴𝐵 ∶ 1 ⋅ (−49.8) = −49.8 kJ mol−1
+
+
+                                       𝐴𝐵 ′ ∶ 1 ⋅ (−55.6) = −55.6 kJ mol−1
+            (AB') interlayer stacking mode energy matches slipped benzene-triazine π-π
+            stacking.
+            4 pt for each correct total energy in AA, AB, AB'
+
+COF-9, obtained from COF-8, absorbs UO2+
+                                      2
+                                         ions and loses its fluorescence. In an experiment, a suspen-
+sion of 5.000 mg COF-9 in 19.90 mg dm−3 UO2+
+                                          2
+                                             solution (200.0 mL) was filtered after equilibrium was

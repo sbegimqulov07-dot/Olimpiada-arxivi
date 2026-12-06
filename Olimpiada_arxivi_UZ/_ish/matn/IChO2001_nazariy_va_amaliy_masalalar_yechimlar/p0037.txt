@@ -1,0 +1,50 @@
+33rd IChO  Problem 7                                   Student code:
+
+7.6    Estimate the minimal molecular mass of this –lactamase.
+
+
+        105 x 100       =     30000 Da
+         0.35
+
+                                                                          1 mark
+
+
+7.7    The approximate number of amino acid residues present in a protein of this
+       size is :
+
+       (a)      100
+
+       (b)      150
+
+       (c)      275
+
+       (d)      375
+
+       [Mark X in the correct box.]                                       1 mark
+
+7.8    To map its active site, the –lactamase was hydrolysed using trypsin, a
+       specific enzyme.
+
+       This resulted in a hexapeptide P1 containing the active site serine. Amino acid
+       analysis revealed the following in equimolar proportion : Glu, Leu, Lys, Met,
+       Phe and Ser.
+
+       Treatment of P1 with Edman‟s reagent (phenyl isothiocyanate) yielded phenyl
+       thiohydantoin (PTH) derivative of phenyalanine and a peptide P2.
+
+       Treatment of P1 with cyanogen bromide (CNBr) gave an acidic tetrapeptide P3
+       and a dipeptide P4.
+
+       Treatment of P2 with 1–fluoro–2,4–dinitrobenzene, followed by complete
+       hydrolysis, yielded N–2,4–dinitrophenyl–Glu.
+
+       P1, P2, and P3 contain the active site serine.
+
+       From the above information, deduce the amino acid sequence of P1, P2, P3
+       and P4.
+
+         P1 :      Phe – Glu – Ser – Met – Leu – Lys
+         P2 :      Glu – Ser – Met – Leu – Lys
+         P3 :      Phe – Glu – Ser – Hms/Met
+         P4 :      Leu – Lys                            Hms = 1; Met = 0.5
+Official version                                                       Page 37 of 58

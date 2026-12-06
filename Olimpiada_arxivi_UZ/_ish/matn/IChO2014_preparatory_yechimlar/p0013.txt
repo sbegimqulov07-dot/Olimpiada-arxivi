@@ -1,0 +1,51 @@
+        46th International Chemistry Olympiad                                           Preparatory Problem
+             Hanoi, Vietnam – 2014                                                      Solutions
+Problem 5. Tug of war
+
+
+                         o                  PSO2 PO12/ 2
+1. ∆rnx G = ∆rnx G + RTln
+                                               PSO3
+
+                                                                     P 2 PO12/ 2
+   At equilibrium: ∆rnx G = ∆rnx Go + RTln SO                                          =0
+                                                                           PSO3
+
+                             P 2 PO12/ 2
+   ∆rGo = - RTln SO                        = - RTlnKp1
+                               PSO3
+
+   T /K = T/oC + 273;
+
+
+T/ K                                  800                  825              900             953       100
+lnKp1                            -3.263                -3.007          - 1.899          -1.173     -0.591
+
+
+
+
+2. Plot lnKp against 1/T:
+
+                          0
+                        -0.5
+                         -1                                                 y = -10851x + 10.216
+                                                                                   2
+                                                                                  R = 0.9967
+                        -1.5
+                lnKp1
+
+
+
+
+                         -2
+                        -2.5
+                         -3
+                        -3.5
+                         -4
+                          9.0E-04 9.5E-04 1.0E-03 1.1E-03 1.1E-03 1.2E-03 1.2E-03 1.3E-03 1.3E-03
+                                                                 1/T (K)
+
+
+
+
+Chemistry: The flavor of life                                                                               104

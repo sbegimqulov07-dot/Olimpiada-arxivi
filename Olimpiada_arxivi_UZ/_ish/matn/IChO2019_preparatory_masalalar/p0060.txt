@@ -1,0 +1,49 @@
+15. Why is the use of crypt-222 a way to increase fluoride nucleophilicity? Choose the correct
+    answer:
+               Crypt-222 provides a chelation of potassium ion enhancing the fluoride
+                    nucleophilicity.
+               Crypt-222 provides a chelation of fluoride ion enhancing its
+                    nucleophilicity.
+               Crypt-222 selectively traps 18F– and enhances the radiofluorination yield.
+               Crypt-222 chelates E, promoting the substitution by a fluoride.
+
+C18 solid phase extraction is a purification process that allows for the separation of polar
+compounds and non-polar compounds, the latter being first retained on a cartridge when carried
+out with water. The non-polar compounds are then eluted with an organic solvent.
+16. In the process of [18F]-FDG production, the first wash (or elution) is carried out with a
+    slightly acidic aqueous phase (pH around 3) followed by the second wash with acetonitrile.
+    Choose the correct statement among the following (a list of pKa values is given at the end
+    of the problem):
+                 Crypt-222 is eluted in first place, then [18F]-FDG.
+                 [18F]-FDG is eluted in first place, then Crypt-222.
+                 Crypt-222 is retained in the C18 column, meanwhile glucose derivatives
+                      can be eluted.
+17. Considering that 18F– is the limiting reagent, both [18F]-FDG and a monosaccharide are
+    obtained after acid hydrolysis. Draw the structure of this monosaccharide. Why is there no
+    need to separate this monosaccharide from [18F]-FDG before injection for in vivo imaging?
+
+The whole process from the selected form of E to J takes 30 minutes and presents a 75%
+chemical yield.
+18. Calculate the minimal molar amount of 18F– required at the beginning of the process to
+    allow one injection to human for imaging purposes.
+
+Data at 298 K:
+                                                              pKa values
+                 AcOH/AcO–                                       4.8
+                  ROH/RO–                                     15.5 – 17
+
+
+                                                                 5.23
+             pyridinium/pyridine
+
+
+                                                                 7.43
+       2,4,6-collidinium/2,4,6-collidine
+
+
+                                                                  8.5
+
+    monoprotonated Crypt-222/Crypt-222
+
+
+51st IChO – Preparatory problems                                                           60

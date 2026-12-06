@@ -1,0 +1,46 @@
+Name:                                                                           Student Code:
+
+Problem II-3 Aramids, High-Performance Polymeric Materials
+                                                     Score: 6 points
+                                                                                                                1   2   3    4
+                                                                                                    Marks       20 30 25 25
+
+Aromatic polyamides (aramids) are high strength, high performance polymer fibers that find use in
+composite materials, bullet-proof vests, high quality skis, safety helmets, etc. Aramid PPTA is
+marketed under the names Kevlar® (DuPont) and Twaron® (Teijin), and amongst others
+manufactured in the north of The Netherlands. The PPTA chains are neatly packed into fibers with a
+sheet type structure.
+
+
+                                                            O
+                              H
+                              N                             N                               O
+                                                                H
+
+                                                                                                n
+                                                            PPTA
+
+II-3-1 Draw the structure of these sheets (three chains suffice).
+
+                                                                    O
+                                    H
+                  O                     N                           N                           O
+                                                                        H
+                                        O
+                                                                            O
+                                            H
+                      O                         N                           N                        O
+                                                                                H
+                                                O
+                                                                                    O
+                                                    H
+                          O                             N                           N                       O
+                                                                                        H
+                                                        O
+
+2 strings -10, only one H-bridge -10, H-bridge to nitrogen half of the points
+
+
+
+
+Unofficial Version - Answers and grading                                                                                    13

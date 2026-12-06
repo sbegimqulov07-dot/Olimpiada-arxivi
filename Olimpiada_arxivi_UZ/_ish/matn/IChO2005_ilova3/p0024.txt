@@ -1,0 +1,40 @@
+Code:                                           Name:
+
+
+   8-6      Ans:    K = kf /kb
+
+
+
+   8-7      Ans: dCu/dt = -(kf + kb) [Cu - (Cu)eq]
+
+   Show your work here
+
+   dCU/dt      = kfCN – kbCU
+
+               = kf(C - CU) – kbCU =        kfC - kfCU – kbCU = kfC – (kf + kb)CU   (1)
+
+   K = kf/kb = (CU)eq/(CN)eq
+
+   1/K = kb/kf = (CN)eq/(CU)eq
+   ≣      kb/kf + 1 = (CN)eq/(CU)eq + 1
+   ≣      (kb + kf)/kf = [(CN)eq + (CU)eq ]/(CU)eq
+   ≣      (kb + kf)/kf = C/(CU)eq
+     C = [(kb + kf) (CU)eq ]/ kf                                                    (2)
+
+ Now substitute C obtained from eq2 to eq1.
+
+ We get         kf{[(kb + kf) (CU)eq ]/ kf} – (kf + kb)CU
+
+ ≣          [(kb + kf) (CU)eq ] – (kf + kb)CU
+ ≣          - (kf + kb) [CU - (CU)eq]
+
+
+So we get
+
+
+dCU/dt = – (kf + kb) [CU - (CU)eq]
+
+
+
+
+                                                   24

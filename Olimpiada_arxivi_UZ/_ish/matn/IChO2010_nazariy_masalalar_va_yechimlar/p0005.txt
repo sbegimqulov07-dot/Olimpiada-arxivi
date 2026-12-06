@@ -1,0 +1,56 @@
+           42nd International Chemistry Olympiad
+                  Tokyo, July 19-28, 2010
+
+
+
+
+Problem 1                                          8% of the total
+      1a 1b 1c 1d 1e 1f 1g 1h 1i Task 1
+       2 4 2 1 1 1 3 2 1           17
+
+
+In 1894, Lord Rayleigh reported that the mass of chemically prepared nitrogen was
+different from that of nitrogen extracted from the atmosphere, as shown in Tables 1 and 2.
+Later, this difference was attributed to the presence of argon in atmospheric nitrogen. The
+masses of gases were measured by using a glass vessel with a known volume under
+atmospheric pressure (1.013 × 105 Pa).
+
+                    Table 1. Mass of Chemical Nitrogen in the Vessel
+     From nitric oxide                                                 2.3001 g
+     From nitrous oxide                                                2.2990 g
+     From ammonium nitrite purified at a red heat                      2.2987 g
+     From urea                                                         2.2985 g
+     From ammonium nitrite purified in the cold                        2.2987 g
+      Mean                                                             2.2990 g
+
+       Table 2. Mass of Atmospheric Nitrogen in the Vessel
+     O2 was removed by hot copper (1892)                  2.3103 g
+     O2 was removed by hot iron (1893)                    2.3100 g
+     O2 was removed by ferrous hydrate (1894)             2.3102 g
+      Mean                                                2.3102 g
+
+
+a)    Calculate the volume V [m3] of the vessel used by Rayleigh from the mean mass of
+      chemical nitrogen, which must have been pure nitrogen.          Assume that the
+      measurements were carried out at a temperature of 15.0 °C.
+
+
+     The amount n of the pure nitrogen (chemical nitrogen), M = 28.02 g mol–1, is
+          m 2.2990
+      n=     =         = 8.205 × 10–2 mol.                     [or equivalent] (1 pt)
+          M    28.02
+                                       nRT
+     Then, from the ideal gas law, V =
+                                        p
+          8.205 ⋅ 10−2 × 8.314 × 288.15
+      =                         5
+                                          = 1.940 × 10–3 m3.                      (1 pt)
+                   1.013 ⋅ 10
+
+
+                                                     V=                                m3
+
+
+
+
+Theoretical Problems                                                              4/32

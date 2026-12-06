@@ -1,0 +1,65 @@
+Theory
+
+
+                                                                                          G0-4  English (Official)
+
+Equations
+
+
+
+ Ideal gas law                                          𝑃 𝑉 = 𝑛𝑅𝑇
+ Dalton law                                             𝑃𝑖 = 𝑥 𝑖 𝑃
+                                                                      𝐼
+ Beer–Lambert law                                       𝐴 = log10 𝐼0 = 𝜀𝑐𝑙
+ Energy of a photon                                     𝐸 = ℎ𝜈 = ℎ𝑐
+                                                                 𝜆
+ Heat and temperature change                            𝑄 = 𝑛𝐶𝑚 ∆𝑇
+ Gibbs energy definition                                𝐺 = 𝐻 − 𝑇𝑆
+ Gibbs energy and equilibrium constant                  ∆𝑟 𝐺° = −𝑅𝑇 𝑙𝑛𝐾
+ Enthalpy change dependence on temperature (at
+                                                        ∆𝑟 𝐻𝑇2 = ∆𝑟 𝐻𝑇1 + ∆𝑟 𝐶𝑝 (𝑇2 − 𝑇1 )
+ ∆𝑟 𝐶𝑝 = 𝑐𝑜𝑛𝑠𝑡)
+ Entropy change dependence on temperature (at                                               𝑇
+                                                        ∆𝑟 𝑆𝑇2 = ∆𝑟 𝑆𝑇1 + ∆𝑟 𝐶𝑝 𝑙𝑛 𝑇2
+ ∆𝑟 𝐶𝑝 = 𝑐𝑜𝑛𝑠𝑡)                                                                             1
+                                                                         [A ]         −
+ Henderson–Hasselbalch equation                         𝑝𝐻 = 𝑝𝐾𝑎 + 𝑙𝑜𝑔10 [HA]
+ Average reaction rate                                  𝑟 = ∆𝑐
+                                                            ∆𝑡
+ The rate law                                           𝑟 = 𝑘[𝐴]𝑥 [𝐵]𝑦
+                                                                           𝐸
+ Arrhenius law                                          𝑘 = 𝐴𝑒𝑥𝑝(− 𝑅𝑇𝑎 )
+                                                        𝑐 = 𝑐0 𝑒−𝑘𝑡
+ Integrated rate law for a 1st order reaction                   𝑐
+                                                        𝑘𝑡 = 𝑙𝑛 𝑐0
+ Lifetime of a reagent in a 1st order reaction          𝜏 = 𝑘1
+                                                              1
+ Integrated rate law for n-th order reaction (𝑛 ≠ 1)    𝑘𝑡 = 𝑛−1 (𝑐 1−𝑛 − 𝑐01−𝑛 ) for 𝑛 ≠ 1
+ Concentration of an intermediate in a consecutive               𝑘 [A]
+              𝑘1    𝑘2                                  [B] = 𝑘1 −𝑘 0 (𝑒−𝑘1 𝑡 − 𝑒−𝑘2 𝑡 )
+ reaction: 𝐴 −−→ 𝐵 −−→ 𝐷                                          2    1
+
+ The ratio of products in the competitive reactions:          𝑘
+                                                        [B]
+    𝑘1        𝑘2                                        [C]
+                                                            = 𝑘1
+ 𝐴 −−→ 𝐵, 𝐴 −−→ 𝐶                                              2
+                                                                           [S]
+ Michaelis–Menten equation                                           0
+                                                        𝑟0 = 𝑟𝑚𝑎𝑥 𝐾 +[S]
+                                                                   𝑀     0
+ Specific surface area                                  𝑠= 𝑆𝑚
+                                                        𝑎𝑛 = 𝑎1 + 𝑑 (𝑛 − 1)
+ Progressions: arithmetic geometric
+                                                        𝑎𝑛 = 𝑎1 𝑞 𝑛−1
+ Sum of geometric progression                                                    𝑞 𝑛+1 −1
+                                                        ∑𝑛𝑘=0 𝑎1 𝑞 𝑘 = 𝑎1 𝑞−1
+ Volume of a sphere with radius 𝑟                       𝑉 = 43 𝜋𝑟3
+ Surface area of sphere with radius r                   𝑆 = 4𝜋𝑟2
+ Volume of a cone with base radius 𝑟 and height ℎ       𝑉 = 31 𝜋𝑟2 ℎ
+ Volume of a cylinder with base radius 𝑟 and height ℎ   𝑉 = 𝜋𝑟2 ℎ
+
+
+Consider all gases ideal.
+In equilibrium constant calculations, all concentrations are referenced to the concentration of
+1 mol dm−3

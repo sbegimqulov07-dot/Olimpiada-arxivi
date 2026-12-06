@@ -1,0 +1,41 @@
+                                 32nd International Chemistry Olympiad  Preparatory Problems
+
+
+
+
+Theoretical Problems
+Problem 1 Acid Rain
+The pH value for pure water is 7.0, whereas natural
+rainwater is weakly acidic. This is caused by dissolution
+of atmospheric carbon dioxide. In many areas, however,          1908            1966
+                                                              The effect of acid rain
+rainwater is more acidic. This has several causes, some
+of which are natural and some of which derive from human activity. In the atmosphere,
+sulphur dioxide and nitrogen monoxide are oxidized to sulphur trioxide and nitrogen
+dioxide, respectively, which react with water to give sulphuric acid and nitric acid.
+The resulting so-called acid rain has an average pH value of 4.5. Values as low as 1.7
+have, however, been measured.
+Sulphur dioxide, SO2, is a diprotic acid in aqueous solution. At 25 °C the acidity con-
+stants are:
+     SO2(aq) + H2O(l) = HSO3(aq) + H+(aq)                   Ka1 = 101.92 M
+     HSO3(aq) = SO32(aq) + H+(aq)                          Ka2 = 107.18 M
+
+
+All the following questions refer to 25 °C.
+a.   The solubility of sulphur dioxide gas is 33.9 litre in 1 litre of water at a sulphur
+     dioxide partial pressure of 1 bar.
+     i.     Calculate the total concentration of sulphur dioxide in water saturated with
+            sulphur dioxide gas (the change of volume caused by dissolution of SO2
+            may be ignored).
+     ii.    Calculate the percentage of hydrogen sulphite ions.
+     iii.   Calculate pH in the solution.
+b.   Calculate the concentration of hydrogen ions in a 0.0100 M aqueous solution of
+     sodium sulphite.
+c.   The dominant equilibrium in an aqueous solution of sodium hydrogen sulphite is:
+     2 HSO3(aq) = SO2(aq) + SO32(aq) + H2O(l)
+     i.     Calculate the equilibrium constant for this equilibrium.
+
+
+
+
+Copenhagen, Denmark, July 2000                                                              1

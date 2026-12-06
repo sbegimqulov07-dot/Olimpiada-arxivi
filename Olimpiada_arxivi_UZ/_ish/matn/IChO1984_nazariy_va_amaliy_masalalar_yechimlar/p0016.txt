@@ -1,0 +1,45 @@
+                        THE SIXTEENTH INTERNATIONAL CHEMISTRY OLYMPIAD
+                           Frankfurt am Main 1984, German Federal Republic
+
+
+
+
+PROBLEM 8
+      The sequence of the amino acids in a peptide can be determined by a combination of
+chemical and enzymatic methods. The peptide in question functions in the human body
+as a pain reliever.
+                                                     o
+1. Hydrolysis of the peptide in 6 M HCl at 110 C followed by an analysis of the liberated
+     amino acids, resulted in a molar ratio of Gly, Leu, and aromatic amino acids Phe, Tyr
+     2 : 1 : 1 : 1.
+2. Reacting the peptide with 2,4-dinitrofluorobenzene (DNFB), followed by hydrolysis and
+     chromatographic analysis, yielded the tyrosine derivative.
+3. Partial hydrolysis with chymotrypsin yielded Leu, Tyr and a smaller peptide. After
+     hydrolysis of this peptide Gly and Phe were identified in a ratio 2 : 1. Chymotrypsin is
+     a protease which cleaves a peptide bond following an aromatic amino acid.
+
+
+Problems:
+a) Determine the amino acid sequence from the given information.
+b) Write the structural formula of the DNFB- and the dansyl derivative of tyrosine. What
+     is the advantage of the dansylation in comparison to the DNFB-modification?
+     Dansyl means 5-N,N-dimethylaminonaphtalene-4-sulphonyl.
+c) In a similar peptide which shows the same biological activity, leucine is replaced by
+     methionine. Explain from the chemical structure of both amino acids why the
+     replacement is possible without loss of biological activity.
+
+
+
+
+SOLUTION
+a)    It can be derived from data in part 1 that the net composition of the peptide is 2 Gly,
+      1 Leu, 1 Phe and 1 Tyr.
+      From part 2 one can conclude that the N-terminal amino acid has to be Tyr since
+      DNFB is specific for the N-terminus.
+      Part 3 shows that the internal peptide has to be Gly-Gly-Phe.
+      The sequence is Tyr-Gly-Gly-Phe-Leu.
+b)    The trivial name of the peptide is Leu-Enkephaline. It acts as a pain killer in the
+      human body.
+THE COMPETITION PROBLEMS FROM THE INTERNATIONAL CHEMISTRY OLYMPIADS Part I,              310
+edited by Anton Sirota,
+ICHO International Information Centre, Bratislava, Slovakia

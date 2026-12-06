@@ -1,0 +1,45 @@
+     For (2R,5R)-isomer one alkyl group has axial disposition, another one is in equatorial
+position in every conformation. For (2S,5R)-isomer there is the most stable conformation
+wherein both alkyl groups are located in equatorial positions. We can conclude that this
+compound is thermodynamically more stable. Compound predominates in the equilibrium
+mixture. So, (2S,5R)-isomer is (–)-I. Therefore, (2R,5R)-isomer is (+)-isoI (two structural
+formulae, 1 point for each; 2 points in total).
+
+
+
+Problem 7 (author D.V. Kandaskalov)
+           147     143      4
+1.   a)     62 Sm → 60 Nd + 2He        (0.5 points);
+                  ln 2    ln 2
+     b)    k = τ½ = 1.06∙1011 = 6.52∙10–12 years–1 (1.5 points, 2 points in total).
+
+2.   The total quantity of 143Nd is the sum of initial quantity n0(143Nd) and the quantity
+nt(143Nd), which is formed during 147Sm decay:
+                                  n(143Nd) = n0(143Nd) + nt(143Nd).
+     We can find nt(143Nd) from decay equation (1st order reaction):
+            n0(147Sm)     nt(147Sm) + nt(143Nd)
+          ln nt( Sm) = ln
+                147
+                                 nt(147Sm)      = kt    ⇒    nt(143Nd) = nt(147Sm) ∙ (ekt – 1)
+
+Thereby, we obtain
+                             n(143Nd) = n0(143Nd) + nt(147Sm) ∙ (ekt – 1)
+Let us divide now this equation by the quantity of 144Nd:
+                         n(143Nd) n0(143Nd) nt(147Sm) kt
+                         n(144Nd) = n(144Nd) + n(144Nd) (e – 1) ≡ y = b + ax
+
+     Tht equation describes a line. From x and y values for two points, we can find a and b.
+Coefficient b is right the ratio n0(143Nd) / n0(144Nd):
+                                 ì0.510 = b + a × 0.111 ìa = 0.0297
+                                 í                           =í
+                                 î 0 . 515 = b + a × 0 . 280  î b = 0.5061
+     Thereby, n0(143Nd) / n0(144Nd) = 0.5061 (4 points).
+3.   In the previous item we found that а = 0.0297. Now we can determine the meteorite
+age (2 points):
+                                                       ln(a + 1) ln(1.0297)
+           a = ekt – 1 ⇒ ekt = a + 1 ⇒ t =                 k    = 6.52∙10–12 = 4.49∙109 years
+
+4.   As the samarium-147 half-life time is about one hundred billion years, it is not
+possible to determine precisely an age of a rock with the age 10000 years: the number of
+decayed atoms is negligibly small.
+                                                   -8-
