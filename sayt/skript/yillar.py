@@ -23,3 +23,13 @@ def _tuz22(M, Y):
 YIL['22n'] = dict(mas='IChO2022_nazariy_masalalar_UZ.md', yec='IChO2022_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
     tuzat=_tuz22, qisqa=True, kes=True, mp=r'^\*\*(\d+\.\d+)\*\*\s*', yp=r'^\*\*(\d+\.\d+)\*\*\s*', shart=_ball24, javobjoy=True,
     malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 9, 2: 11, 3: 14, 4: 16, 5: 15, 6: 7, 7: 9, 8: 10, 9: 9})
+
+_N21 = {'Ruxning oksidlanish-qaytarilish kimyosi': 4, 'Sirli kremniy': 5, "O'tish metallarining qattiq jismlar kimyosi": 6, 'Q7. Benzoid bo\'lmagan aromatiklik bilan o\'yin': 7, 'Q8. Dinamik organik molekulalar va ularning xiralligi': 8}
+def _tuz21(M, Y):
+    for nom, n in _N21.items(): Y = Y.replace(f'\n## {nom}\n', f'\n## {n}-masala. {nom}\n')
+    M = M.replace('## 5-masala. Sirli kremniy (davomi)', '### (davomi)')
+    return M, Y
+YIL['21n'] = dict(mas='IChO2021_nazariy_masalalar_UZ.md', yec='IChO2021_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
+    tuzat=_tuz21, qisqa=True, kes=True, mp=r'^(?:\*\*([ABC]\.\d+)\*\*|### ([ABC]\.\d+)\.?)\s*(?=\(|\*|[A-Z0-9$*]|$)', yp=r'^(?:\*\*([ABC]\.\d+)\*\*|### ([ABC]\.\d+)\.?)\s*',
+    mtol=lambda n, x, t: f'{n}.{x.group(1) or x.group(2)}', ytol=lambda n, x, t: f'{n}.{x.group(1) or x.group(2)}', shart=_ball24, javobjoy=True,
+    malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 9, 2: 12, 3: 10, 4: 12, 5: 12, 6: 13, 7: 10, 8: 12, 9: 10})

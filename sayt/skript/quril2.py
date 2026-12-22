@@ -35,7 +35,7 @@ KESH = {}
 def html(md):
     if not md or not md.strip(): return ''
     if md in KESH: return KESH[md]
-    x = re.sub(r'<!--.*?-->', '', md, flags=re.S)
+    x = re.sub(r'<!--.*?-->|\[\[RASM:[^\]]*\]\]|^>\s?', '', md, flags=re.S | re.M)
     x = re.sub(r'!\[([^\]]*)\]\(((?!img/)[^)]+)\)', rasm, x)
     x = re.sub(r'\{\{smi:(.*?)\}\}', smi, x)
     x = re.sub(r'([^\n|])\n(\|)', r'\1\n\n\2', x)
@@ -50,6 +50,10 @@ def ichki(md):
     md = re.sub(r'^(\d+)([.)])', r'\1\\\2', md); md = re.sub(r'^\((\w+)\)', r'\\(\1\\)', md); md = re.sub(r'^(\w)\)', r'\1\\)', md)
     return re.sub(r'^<p>|</p>$', '', html(md))
 PAST = str.maketrans('0123456789+-−', '₀₁₂₃₄₅₆₇₈₉₊₋₋'); UST = str.maketrans('0123456789+-−', '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻')
+def birlik_uz(x):
+    x = re.sub(r'\^(-?\d+)\^?', lambda q: q.group(1).translate(UST), x)
+    x = re.sub(r'~([^~]+)~', lambda q: q.group(1).translate(PAST), x)
+    return x.replace('*', '')
 def oddiy(x):
     x = re.sub(r'~([^~]+)~', lambda q: q.group(1).translate(PAST), x); x = re.sub(r'\^([^^]+)\^', lambda q: q.group(1).translate(UST), x)
     return re.sub(r'[*$]', '', x)
@@ -78,6 +82,7 @@ for m in asos['masalalar']:
             if f['tur'] == 'tanlov':
                 f['variantlar_html'] = [ichki(v) for v in f['variantlar']]
                 f['variantlar'] = [oddiy(v) for v in f['variantlar']]; f['togri'] = [oddiy(v) for v in f['togri']]
+            if f.get('birlik'): f['birlik'] = birlik_uz(f['birlik'])
             f['nomi_html'] = ichki(f['nomi']); f['nomi'] = oddiy(f['nomi'])
             may.append(f)
         rub = a.get('rubrika') or [{'ball': f['ball'], 'matn': f['nomi']} for f in a['maydonlar']]
