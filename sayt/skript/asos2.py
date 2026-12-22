@@ -13,6 +13,8 @@ def bet(t, pos):
 def tozala(x):
     x = re.sub(r'^\|\s*\*{0,2}\d+%?\s*\*{0,2}\|.*ball.*\n(\|.*\n)*', '', x, flags=re.M | re.I)
     x = re.sub(r'\[Javob uchun joy\]', '', x)
+    x = re.sub(r'^\s*\*?[^\n]{0,40}[Jj]avob varaqasi[^\n]{0,12}\*?\s*$', '', x, flags=re.M)
+    x = re.sub(r'(\s*(?:<!--[^>]*-->|^#+ [^\n]*$))+\s*\Z', '', x, flags=re.M)
     x = re.sub(r'^\s*(-{3,}|\*{3,})\s*$', '', x, flags=re.M)
     return re.sub(r'\n{3,}', '\n\n', x).strip()
 def bolak(t, rx, stop=None):
@@ -33,6 +35,37 @@ def punktlar(t, rx, n, tol):
         raq = tol(n, x, t) if tol else x.group(1)
         if raq: r.append((x.start(), x.end(), raq))
     return r
+def soz(x):
+    x = re.sub(r'<!--.*?-->|!\[[^\]]*\]\([^)]*\)|[*_~^$\\{}|]', ' ', x, flags=re.S)
+    return set(w.lower()[:6] for w in re.findall(r"[A-Za-z'‘’ʻ]{4,}|\d+(?:[.,]\d+)?", x))
+RX_YECH = re.compile(r'^\s*(?:\*\*|#+ |\*)?\s*(?:YECHIM|Yechim|yechim|JAVOB|Yechimi)\s*:?\s*(?:\*\*|\*)?\s*:?\s*\\?', re.M)
+def yech_tozala(y, shart, keyingi, kon=''):
+    # 1) takrorlangan savolni tashlash: YECHIM belgisidan keyingi qism; 2) keyingi punkt kontekstidan boshlab kesish
+    ms = list(RX_YECH.finditer(y))
+    if ms:
+        old = y[:ms[0].start()]; y = y[ms[0].end():]; y = RX_YECH.sub('', y)
+        if 'rasmlar/' in old and 'rasmlar/' not in shart and 'rasmlar/' not in kon:
+            y = '\n\n'.join(q for q in re.split(r'\n\s*\n', old) if re.match(r'\s*(!\[|\*Rasm)', q)) + '\n\n' + y
+    qs = re.split(r'(\n\s*\n)', y.lstrip('\n')); a = soz(re.split(r'\n\s*\n', shart)[0]); w = soz(qs[0])
+    if len(qs) > 2 and len(a) >= 4 and len(w) >= 4 and len(a & w) >= 0.55 * min(len(a), len(w)) and len(w) < 2.5 * len(a): y = ''.join(qs[2:])
+    if keyingi:
+        ks = [soz(q) for q in re.split(r'\n\s*\n', keyingi) if not re.match(r'\s*(\*Rasm|!\[|\*?\[?Tarjimon)', q)]; ks = [q for q in ks if len(q) >= 5]
+        qs = re.split(r'(\n\s*\n)', y); u = 0
+        for i in range(0, len(qs), 2):
+            w = soz(qs[i])
+            if i and len(w) >= 5 and not re.match(r'\s*(\*Rasm|!\[|\*?Baholash)', qs[i]) and any(len(w & k) >= 0.5 * min(len(w), len(k)) and len(w & k) >= 0.3 * max(len(w), len(k)) for k in ks): return y[:u]
+            u += len(qs[i]) + (len(qs[i + 1]) if i + 1 < len(qs) else 0)
+    return y
+RX_ILOVA = re.compile(r'^\s*(?:[-*•□☐] |\*?\(?(?:[a-zA-Z]|[ivx]+|\d+)[).]\s|\*\*\(?[a-zA-Z0-9]{1,3}[).:]\*\*|\*\*[a-zA-Z0-9]{1,3}\*\*\s*[:=—–-]|\||\*?\*?(?:Agar|Ko.rsatma|Eslatma|Maslahat|Izoh|Hint)|\$\$|□|☐|\[Javob)')
+def shart_ajrat(sh):
+    # savol = birinchi xatboshi + variantlar/izohlar; qolgani keyingi punkt konteksti
+    sh = re.sub(r'^\s*\*?\((?:\d+(?:[.,]\d+)?) ball\)\.?\*?\s*', '', sh)
+    qs = re.split(r'(\n\s*\n)', sh.lstrip('\n')); u = len(qs[0]); i = 2
+    while i < len(qs):
+        q = re.sub(r'<!--.*?-->', '', qs[i], flags=re.S).strip()
+        if q and not RX_ILOVA.match(q): break
+        u += len(qs[i - 1]) + len(qs[i]); i += 2
+    z = sh.lstrip('\n'); return z[:u], z[u:]
 def yasa(kod):
     c = YIL[kod]; yil = 2000 + int(kod[:2]) if int(kod[:2]) < 60 else 1900 + int(kod[:2])
     M = open(f"{U}/{yil}/{c['mas']}", encoding='utf-8').read()
@@ -63,13 +96,19 @@ def yasa(kod):
                 qe = tana.find('\n', j); qe = len(tana) if qe < 0 else qe
                 sh, keyin = tana[:qe], tana[qe:]
             else: sh, keyin = tana, ''
+            if c.get('qisqa'): sh, keyin = shart_ajrat(sh)
             if c.get('ajrat'): sh, keyin = c['ajrat'](raq, sh, keyin)
             sh = c['shart'](sh) if c.get('shart') else sh
             ybt = yp.get(raq, ('', None))
             pp.append({'kod': kod + raq, 'raqam': raq, 'ball': 0, 'kontekst_md': tozala(kon), 'shart_md': tozala(sh),
                        'yechim_md': tozala(ybt[0]), 'asl_bet': {'masala': bet(M[:mpos] + mt[:a], 10**9), 'yechim': ybt[1]}})
             kon = keyin
-        if tozala(kon) and pp: pp[-1]['shart_md'] += '\n\n' + tozala(kon)
+        if tozala(kon) and pp and not c.get('qisqa'): pp[-1]['shart_md'] += '\n\n' + tozala(kon)
+        if tozala(kon) and c.get('qisqa'): print('  OXIRGI QOLDIQ', kod, n, repr(tozala(kon)[:160]))
+        if c.get('kes'):
+            for i, p in enumerate(pp):
+                k = pp[i + 1]['kontekst_md'] if i + 1 < len(pp) else ''
+                p['yechim_md'] = tozala(yech_tozala(p['yechim_md'], p['shart_md'], k, p['kontekst_md']))
         out.append({'n': n, 'kod': f'{kod}{n}', 'nom': c.get('nom', {}).get(n) or re.sub(r'\s*\(.*?ball.*?\)\s*$', '', nom).strip(' .—-:'),
                     'jami_ball': 0, 'ulush': c['ulush'].get(n), 'kirish_md': tozala(kir), 'punktlar': pp})
     mal = ''

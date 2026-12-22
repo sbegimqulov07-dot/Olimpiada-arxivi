@@ -1,3 +1,17 @@
 YIL['25n'] = dict(mas='IChO2025_nazariy_masalalar_UZ.md', yec=None, mm=r'^## (\d+)\. (.+)$', mp=r'^\*\*(\d+\.\d+[a-d]?)\*\*\s*',
     javobjoy=True, malumot=(r'^### Fizik doimiylar va formulalar', r'^## 1\. '),
     ulush={1: 6, 2: 6.5, 3: 7.5, 4: 6, 5: 6.5, 6: 6, 7: 7, 8: 7.5, 9: 7}, nom={1: 'Izokariofillen, kloven va gumulen'})
+
+def _ball24(x):
+    x = re.sub(r'^\s*\((?:\d+(?:\.\d+)?) ball\)\.?\s*', '', x); return re.sub(r'\*\(\d+(?:\.\d+)? ball\)\*', '', x)
+YIL['24n'] = dict(mas='IChO2024_nazariy_masalalar_UZ.md', yec='IChO2024_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (?!.*[Jj]avob varaqasi)(.+)$', mstop=r'^###? .*[Jj]avob varaqasi', qisqa=True,
+    ym=r'^## (\d+)-masala\. (?!.*[Jj]avob varaqasi)(.+)$', ystop=r'^(?:### Javob varaqasi|###? \d-masala\..*[Jj]avob varaqasi)', mp=r'^\*\*(\d\.\d+)\.?\*\*\s*', yp=r'^(?:### (\d\.\d+)\.?|\*\*(\d\.\d+)\*\*|\|\s*\*\*(\d\.\d+)\*\*)',
+    ytol=lambda n, x, t: x.group(1) or x.group(2) or x.group(3), shart=_ball24, kes=True, malumot=(r'^## Doimiylar va formulalar', r'^## Masalalar va baholash'),
+    ulush={1: 7.5, 2: 6, 3: 7.5, 4: 6, 5: 6, 6: 6, 7: 7.5, 8: 6, 9: 7.5})
+
+def _tuz23(M, Y):
+    Y = Y.replace('## Organik sintezda elektroliz — Yechimlar', '## 9-masala. Organik sintezda elektroliz').replace('## Shveytsariya — farmatsevtika mamlakati — Yechimlar', '## 10-masala. Shveytsariya — farmatsevtika mamlakati')
+    return re.sub(r'\n## Javob varaqasi.*', '', M, flags=re.S), Y
+YIL['23n'] = dict(mas='IChO2023_nazariy_masalalar_UZ.md', yec='IChO2023_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$', tuzat=_tuz23, qisqa=True, kes=True,
+    mp=r'^(?:### (\d+\.\d+)|\*\*(10\.\d)\*\*)\s*', mtol=lambda n, x, t: x.group(1) or x.group(2), yp=r'^(?:### (\d+\.\d+)|\*\*(\d+\.\d+)\*\*)', ytol=lambda n, x, t: x.group(1) or x.group(2), shart=_ball24, malumot=(r'^## Fizik doimiylar', r'^### Aminokislotalar|^## 1-masala'),
+    ulush={1: 5, 2: 5, 3: 6, 4: 6, 5: 7, 6: 7, 7: 7, 8: 5, 9: 6, 10: 6})

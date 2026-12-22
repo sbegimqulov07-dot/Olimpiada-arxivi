@@ -11,7 +11,7 @@ MANBA = KG.get('MANBA', '')
 ROOT = f'/root/olimpiada/Olimpiada_arxivi_UZ/IChO/{yil}'
 img_dir = f'{chiqish}/img/{kod}'; shutil.rmtree(img_dir, ignore_errors=True); os.makedirs(img_dir)
 muammo = []
-EXT = 'markdown+tex_math_dollars+subscript+superscript+pipe_tables+hard_line_breaks-yaml_metadata_block-smart-implicit_figures'
+EXT = 'markdown-footnotes-inline_notes+tex_math_dollars+subscript+superscript+pipe_tables+hard_line_breaks-yaml_metadata_block-smart-implicit_figures'
 def rasm(x):
     alt, yol = x.group(1), x.group(2)
     f = f'{ROOT}/{yol}'
@@ -61,6 +61,7 @@ for m in asos['masalalar']:
         a = K.get(p['raqam'])
         if not a: muammo.append(p['kod'] + ': kalit yo\'q'); continue
         ishlatildi.add(p['raqam'])
+        if a.get('shart_q'): p['shart_md'] += '\n\n' + a['shart_q'].replace('RASM(', f'![Javob varaqasidan](').strip()
         ball = a.get('ball') or round(sum(f['ball'] for f in a['maydonlar']), 2)
         yech = a.get('yechim') or p['yechim_md']; kes = a.get('yechim_kesish')
         if kes:
@@ -74,6 +75,9 @@ for m in asos['masalalar']:
         for f in a['maydonlar']:
             f = dict(f)
             if f['tur'] == 'matn': f['kutilgan'] = html(f.pop('kutilgan_md'))
+            if f['tur'] == 'tanlov':
+                f['variantlar_html'] = [ichki(v) for v in f['variantlar']]
+                f['variantlar'] = [oddiy(v) for v in f['variantlar']]; f['togri'] = [oddiy(v) for v in f['togri']]
             f['nomi_html'] = ichki(f['nomi']); f['nomi'] = oddiy(f['nomi'])
             may.append(f)
         rub = a.get('rubrika') or [{'ball': f['ball'], 'matn': f['nomi']} for f in a['maydonlar']]
