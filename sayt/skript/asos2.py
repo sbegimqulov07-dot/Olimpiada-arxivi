@@ -41,6 +41,7 @@ def soz(x):
 RX_YECH = re.compile(r'^\s*(?:\*\*|#+ |\*)?\s*(?:YECHIM|Yechim|yechim|JAVOB|Yechimi)\s*:?\s*(?:\*\*|\*)?\s*:?\s*\\?', re.M)
 def yech_tozala(y, shart, keyingi, kon=''):
     # 1) takrorlangan savolni tashlash: YECHIM belgisidan keyingi qism; 2) keyingi punkt kontekstidan boshlab kesish
+    y = re.sub(r'^\s*\*?\(\d+(?:\.\d+)? ball\)\*?\s*', '', y)
     ms = list(RX_YECH.finditer(y))
     if ms:
         old = y[:ms[0].start()]; y = y[ms[0].end():]; y = RX_YECH.sub('', y)

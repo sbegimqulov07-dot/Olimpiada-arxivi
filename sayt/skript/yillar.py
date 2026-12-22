@@ -15,3 +15,11 @@ def _tuz23(M, Y):
 YIL['23n'] = dict(mas='IChO2023_nazariy_masalalar_UZ.md', yec='IChO2023_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$', tuzat=_tuz23, qisqa=True, kes=True,
     mp=r'^(?:### (\d+\.\d+)|\*\*(10\.\d)\*\*)\s*', mtol=lambda n, x, t: x.group(1) or x.group(2), yp=r'^(?:### (\d+\.\d+)|\*\*(\d+\.\d+)\*\*)', ytol=lambda n, x, t: x.group(1) or x.group(2), shart=_ball24, malumot=(r'^## Fizik doimiylar', r'^### Aminokislotalar|^## 1-masala'),
     ulush={1: 5, 2: 5, 3: 6, 4: 6, 5: 7, 6: 7, 7: 7, 8: 5, 9: 6, 10: 6})
+
+def _tuz22(M, Y):
+    Y = re.sub(r'^## \[Baholash mezoni\] (\d+)-masala\.', r'## \1-masala.', Y, flags=re.M)
+    Y = re.sub(r'^## (\d+)-masala\. (.*?)\s*—\s*baholash mezoni\s*$', r'## \1-masala. \2', Y, flags=re.M)
+    return M, Y
+YIL['22n'] = dict(mas='IChO2022_nazariy_masalalar_UZ.md', yec='IChO2022_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
+    tuzat=_tuz22, qisqa=True, kes=True, mp=r'^\*\*(\d+\.\d+)\*\*\s*', yp=r'^\*\*(\d+\.\d+)\*\*\s*', shart=_ball24, javobjoy=True,
+    malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 9, 2: 11, 3: 14, 4: 16, 5: 15, 6: 7, 7: 9, 8: 10, 9: 9})
