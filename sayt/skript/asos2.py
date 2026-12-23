@@ -19,15 +19,16 @@ def tozala(x):
     x = re.sub(r'(\s*(?:<!--[^>]*-->|^#+ [^\n]*$))+\s*\Z', '', x, flags=re.M)
     x = re.sub(r'^\s*(-{3,}|\*{3,})\s*$', '', x, flags=re.M)
     return re.sub(r'\n{3,}', '\n\n', x).strip()
-def bolak(t, rx, stop=None):
+def bolak(t, rx, stop=None, c_nom=()):
     ms = list(re.finditer(rx, t, re.M)); out = {}
     for i, x in enumerate(ms):
         e = ms[i + 1].start() if i + 1 < len(ms) else len(t)
         if stop:
             z = re.compile(stop, re.M).search(t, x.end(), e)
             if z: e = z.start()
-        n = int(x.group(1))
-        nom = (x.group(2) or '').strip() if x.lastindex and x.lastindex > 1 else ''
+        n = int(x.group(1) or (x.group(2) if x.lastindex and x.lastindex > 1 else 0))
+        gn = c_nom[0] if c_nom else 2
+        nom = (x.group(gn) or '').strip() if x.lastindex and x.lastindex >= gn else ''
         a = out.get(n)
         out[n] = (a[0] if a else nom, (a[1] if a else '') + t[x.end():e], a[2] if a else x.start())
     return out
@@ -74,7 +75,7 @@ def yasa(kod):
     M = open(f"{U}/{yil}/{c['mas']}", encoding='utf-8').read()
     Y = open(f"{U}/{yil}/{c['yec']}", encoding='utf-8').read() if c.get('yec') else None
     if c.get('tuzat'): M, Y = c['tuzat'](M, Y)
-    mas = bolak(M, c['mm'], c.get('mstop')); yec = bolak(Y, c['ym'], c.get('ystop')) if Y else {}
+    mas = bolak(M, c['mm'], c.get('mstop'), (c['bolaknom'],) if c.get('bolaknom') else ()); yec = bolak(Y, c['ym'], c.get('ystop'), (c['bolaknom'],) if c.get('bolaknom') else ()) if Y else {}
     out = []
     for n, (nom, mt, mpos) in sorted(mas.items()):
         if c.get('msil'): mt = c['msil'](n, mt)

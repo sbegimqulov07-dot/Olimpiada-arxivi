@@ -41,3 +41,11 @@ def _tuz20(M, Y):
 YIL['20n'] = dict(tuzat=_tuz20, mas='IChO2020_nazariy_masalalar_UZ.md', yec='IChO2020_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
     qisqa=True, kes=True, mp=r'^\*\*(\d+\.\d+)\.?\*\*\s*', yp=r'^\*\*(\d+\.\d+)\.?\*\*\s*', shart=_ball24, javobjoy=True,
     malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 11, 2: 12, 3: 10, 4: 11, 5: 11, 6: 15, 7: 10, 8: 10, 9: 10})
+
+_RX19 = r'^## (?:Masala T(\d+)|T(\d+) masala)\. (.+)$'
+def _n19(x): return int(x.group(1) or x.group(2))
+YIL['19n'] = dict(mas='IChO2019_nazariy_masalalar_UZ.md', yec='IChO2019_nazariy_yechimlar_UZ.md', mm=_RX19, ym=_RX19, bolaknom=3,
+    qisqa=True, kes=True, mp=r'^(?:\*\*(\d+)\.\*\*|(\d{1,2})\.(?= \S))\s*', yp=r'^(?:\*\*(\d+)\.\*\*|(\d{1,2})\.(?= \S))\s*',
+    mtol=lambda n, x, t: f"{n}.{x.group(1) or x.group(2)}", ytol=lambda n, x, t: f"{n}.{x.group(1) or x.group(2)}",
+    shart=_ball24, javobjoy=True, malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## Davriy jadval'),
+    ulush={1: 9, 2: 11, 3: 9, 4: 12, 5: 12, 6: 12, 7: 11, 8: 12, 9: 12})
