@@ -100,10 +100,14 @@ def yasa(kod):
                 qe = tana.find('\n', j); qe = len(tana) if qe < 0 else qe
                 sh, keyin = tana[:qe], tana[qe:]
             else: sh, keyin = tana, ''
-            if c.get('qisqa'): sh, keyin = shart_ajrat(sh)
+            yech1 = None
+            if c.get('bir'):
+                sh, yech1, keyin2 = c['bir'](raq, tana)
+                if keyin2: keyin = (keyin2 + '\n\n' + keyin).strip()
+            if c.get('qisqa') and not c.get('bir'): sh, keyin = shart_ajrat(sh)
             if c.get('ajrat'): sh, keyin = c['ajrat'](raq, sh, keyin)
             sh = c['shart'](sh) if c.get('shart') else sh
-            ybt = yp.get(raq, ('', None))
+            ybt = (yech1, bet(M[:mpos] + mt[:a], 10**9)) if yech1 is not None else yp.get(raq, ('', None))
             pp.append({'kod': kod + raq, 'raqam': raq, 'ball': 0, 'kontekst_md': tozala(kon), 'shart_md': tozala(sh),
                        'yechim_md': tozala(ybt[0]), 'asl_bet': {'masala': bet(M[:mpos] + mt[:a], 10**9), 'yechim': ybt[1]}})
             kon = keyin
@@ -112,7 +116,7 @@ def yasa(kod):
         if c.get('tashla'):
             res = []; buf = ''
             for p in pp:
-                if c['tashla'](p['raqam']):
+                if c['tashla'](p['raqam'], [q['raqam'] for q in pp]):
                     buf = (buf + '\n\n' + p['kontekst_md'] + '\n\n' + p['shart_md']).strip(); continue
                 if buf: p['kontekst_md'] = (buf + '\n\n' + p['kontekst_md']).strip(); buf = ''
                 res.append(p)

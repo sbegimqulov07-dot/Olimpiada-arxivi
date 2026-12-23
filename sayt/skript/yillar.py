@@ -67,5 +67,62 @@ def _tol14(n, x, t):
 YIL['14n'] = dict(mas='IChO2014_nazariy_masalalar_UZ.md', yec='IChO2014_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
     qisqa=True, kes=True, mp=r'^(?:\*\*(\d+(?:\.\d+)?[a-z]?)\.?\*\*|(\d+(?:\.\d+)?[a-z]?)\.(?= \S))\s*', yp=r'^(?:\*\*(\d+(?:\.\d+)?[a-z]?)\.?\*\*|(\d+(?:\.\d+)?[a-z]?)\.(?= \S))\s*',
     mtol=_tol14, ytol=_tol14, shart=_ball24, javobjoy=True,
-    tashla=lambda raq: raq in ('1.5', '3.1', '3.2', '3.4', '4.1', '4.2', '4.3'),
+    tashla=lambda raq, h: raq in ('1.5', '3.1', '3.2', '3.4', '4.1', '4.2', '4.3'),
     malumot=(r'^## Fizik doimiylar', r'^## 1-masala'), ulush={1: 11, 2: 11, 3: 11, 4: 11, 5: 11, 6: 11, 7: 11, 8: 11, 9: 12})
+
+def _bir13(raq, tana):
+    ps = re.split(r'\n\s*\n', tana.strip('\n'))
+    if not ps: return '', '', ''
+    q, rest = ps[0], ps[1:]
+    last = -1
+    for i, p in enumerate(rest):
+        if re.search(r'\d\s*ball', p): last = i
+    if last < 0: return q, '\n\n'.join(rest), ''
+    return q, '\n\n'.join(rest[:last + 1]), '\n\n'.join(rest[last + 1:])
+
+YIL['13n'] = dict(mas='IChO2013_nazariy_masalalar_va_yechimlar_UZ.md', yec=None, mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
+    bir=_bir13, kes=False, mp=r'^(?:\*\*(\d+[a-z]?)\.\*\*|(\d+[a-z]?)\.(?= \S))\s*', mtol=lambda n, x, t: f'{n}.{x.group(1) or x.group(2)}', shart=_ball24,
+    malumot=(r'^## Fizik doimiylar', r'^## 1-masala'), ulush={1: 8, 2: 7, 3: 8, 4: 6, 5: 7, 6: 7, 7: 8, 8: 9})
+
+_S12 = {}
+def _tol12(n, x, t):
+    k = (n, id(t))
+    if x.re.groups > 2 and x.group(1) and len(x.group(1)) == 1 and x.group(0).startswith('###'):
+        _S12[k] = x.group(1); return f'{n}.{x.group(1)}'
+    g = next((v for v in x.groups() if v), '')
+    if re.fullmatch(r'[a-h]', g):
+        _S12[k] = g; return f'{n}.{g}'
+    sec = _S12.get(k)
+    return f'{n}{sec}.{g}' if sec else f'{n}.{g}'
+
+YIL['12n'] = dict(mas='IChO2012_nazariy_masalalar_UZ.md', yec='IChO2012_nazariy_yechimlar_UZ.md',
+    mm=r'^## (\d+)-[mM][aA][sS][aA][lL][aA].*$', ym=r'^## (\d+)-[mM][aA][sS][aA][lL][aA].*$', bolaknom=None,
+    qisqa=False, kes=True, mp=r'^(?:### ([a-z])\.\s|\*\*([a-z]+)\.\*\*|([ivx]+)\.(?= \S))', mtol=_tol12, ytol=_tol12, shart=_ball24, javobjoy=True,
+    tashla=lambda raq, h: bool(re.fullmatch(r'\d+\.[a-z]', raq)) and any(r.startswith(raq.replace('.', '') + '.') for r in h),
+    nom={1: 'Bor birikmalari', 2: 'Platina(II) birikmalari va trans-effekt', 3: 'Tiomolibdat muvozanatlari',
+         4: "YBCO — yuqori haroratli o'tkazgich", 5: "DNK ni alkillovchi agentlar", 6: "Vareniklin sintezi",
+         7: "Sun'iy fermentlar va Diels-Alder reaksiyasi", 8: 'Qutidagi elektronlar: benzoldan grafengacha'},
+    malumot=(r'^## Fizik doimiylar', r'^## Davriy jadval'), ulush={1: 7.5, 2: 7.8, 3: 7.5, 4: 7.8, 5: 7.0, 6: 6.6, 7: 7.5, 8: 8.3})
+
+_RX11a = re.compile(r"(chizing|yozing|aniqlang|ko'rsating|tushuntiring|hisoblang|taklif qiling)\.")
+_RX11 = re.compile(r"(chizing|yozing|aniqlang|ko'rsating|tushuntiring|hisoblang|taklif qiling|tanlang|belgilang)\.\s*$")
+
+def _tuz11(M, Y):
+    qat, n, harf = [], 0, 0
+    for q in M.split('\n'):
+        g = re.match(r'^## (\d+)-masala', q)
+        if g: n, harf = int(g.group(1)), 0
+        if n >= 7 and (_RX11.search(q) or (q.startswith('**') and _RX11a.search(q))) and not re.match(r'^\*\*[a-z]+\.\*\*', q):
+            q = f"**{chr(97 + harf)}.** " + q; harf += 1
+        qat.append(q)
+    return '\n'.join(qat), Y
+
+YIL['11n'] = dict(tuzat=_tuz11, mas='IChO2011_nazariy_masalalar_va_yechimlar_UZ.md', yec=None,
+    mm=r'^## (\d+)-masala.*$', ym=r'^## (\d+)-masala.*$', bolaknom=None, bir=_bir13, kes=False,
+    mp=r'^(?:\*\*([a-z]+)\.\*\*|([ivx]+)\.(?= \S))', mtol=_tol12, shart=_ball24,
+    tashla=lambda raq, h: bool(re.fullmatch(r'\d+\.[a-z]', raq)) and any(r.startswith(raq.replace('.', '') + '.') for r in h),
+    nom={1: "Azot oksidlari kinetikasi", 2: "Suvsiz ammiak — muqobil yoqilg'i", 3: "Ikki atomli molekulaning energiyasi",
+         4: "Vodorod energiya tashuvchi sifatida", 5: "Politazot birikmalar", 6: "Oltinni sianidsiz ajratib olish",
+         7: "Karbashakar sintezi", 8: "Klik-kimyo"},
+    malumot=(r'^### Doimiylar va formulalar', r'^## 1-masala'),
+    ulush={1: 7.0, 2: 7.0, 3: 8.0, 4: 9.0, 5: 7.0, 6: 7.0, 7: 8.5, 8: 8.0})

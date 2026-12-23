@@ -1,0 +1,3 @@
+### IChO2003_preparatory_masalalar, 29-40-betlar: manbadagi xatolar
+**Muammo:** 36-masalada [α] ishorasi (−31.8) va α=+1.91° mos emas; 38-masala javoblarida tenglashtirilmagan tenglamalar (OCl^-, 3I2+6OH^-), ns2np5 (anion uchun np6), "oksidlanishi" (qaytarilishi); 1-masalada ν = 2.2652 s^-1 (10^18 yo'q); 5-masalada 10^8 s (aslida 10^6 s); 6-masalada ΔH1>0 va qiymat manfiy. 29-bet oxiri va "Yechimlar" bo'limi sarlavhasiz boshlanadi.
+**Yechim:** asl holicha qoldirildi, tarjimon izohi qo'shildi. RASM oraliqlari 70-100 dpi tasvirdan taxminiy; 40-betdagi oxirgi (200) tekisliklar rasmi bet oxirida kesilgan, tekshirilmagan.
