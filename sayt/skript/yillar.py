@@ -233,3 +233,16 @@ YIL['01n'] = dict(tuzat=_tuz01, mas='IChO2001_nazariy_va_amaliy_masalalar_yechim
     nom={4: "Keraladagi plyaj qumi minerali"},
     malumot=(r"^## Ba'zi foydali ma'lumotlar", r'^## 1-masala'),
     ulush={1: 7, 2: 7, 3: 8, 4: 9, 5: 11, 6: 10, 7: 9})
+
+def _tuz05(M, Y):
+    Y = re.sub(r'^\*\*(8)-(\d+)\*\*', lambda x: f'### {x.group(1)}-{x.group(2)}', Y, flags=re.M)
+    Y = re.sub(r'^### (\d+)([A-Z]?)-1\b', lambda x: (f'## {x.group(1)}-masala\n\n' if (x.group(2) in ('', 'A')) else '') + f'### {x.group(1)}{x.group(2)}-1', Y, flags=re.M)
+    return M, Y
+
+YIL['05n'] = dict(tuzat=_tuz05, mas='IChO2005_ilova1_UZ.md', yec='IChO2005_ilova3_UZ.md',
+    mm=r'^## (\d+)-masala[:.] (.+)$', ym=r'^## (\d+)-masala$', bolaknom=None, qisqa=True, kes=True,
+    mp=r'^\*\*(\d+)([A-Z]?)-(\d+)\.?\*\*\s*', yp=r'^### (\d+)([A-Z]?)-(\d+)\b',
+    mtol=lambda n, x, t: f'{x.group(1)}{x.group(2)}.{x.group(3)}', ytol=lambda n, x, t: f'{x.group(1)}{x.group(2)}.{x.group(3)}',
+    shart=_ball24, javobjoy=True,
+    malumot=(r"^## Fundamental doimiylar", r'^## 1-masala'),
+    ulush={1: 38, 2: 48, 3: 40, 4: 40, 5: 25, 6: 40, 7: 40, 8: 40})
