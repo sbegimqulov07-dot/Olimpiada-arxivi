@@ -1,3 +1,4 @@
+import re
 YIL['25n'] = dict(mas='IChO2025_nazariy_masalalar_UZ.md', yec=None, mm=r'^## (\d+)\. (.+)$', mp=r'^\*\*(\d+\.\d+[a-d]?)\*\*\s*',
     javobjoy=True, malumot=(r'^### Fizik doimiylar va formulalar', r'^## 1\. '),
     ulush={1: 6, 2: 6.5, 3: 7.5, 4: 6, 5: 6.5, 6: 6, 7: 7, 8: 7.5, 9: 7}, nom={1: 'Izokariofillen, kloven va gumulen'})
@@ -49,3 +50,22 @@ YIL['19n'] = dict(mas='IChO2019_nazariy_masalalar_UZ.md', yec='IChO2019_nazariy_
     mtol=lambda n, x, t: f"{n}.{x.group(1) or x.group(2)}", ytol=lambda n, x, t: f"{n}.{x.group(1) or x.group(2)}",
     shart=_ball24, javobjoy=True, malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## Davriy jadval'),
     ulush={1: 9, 2: 11, 3: 9, 4: 12, 5: 12, 6: 12, 7: 11, 8: 12, 9: 12})
+
+YIL['18n'] = dict(mas='IChO2018_nazariy_masalalar_UZ.md', yec='IChO2018_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
+    qisqa=True, kes=True, mp=r'^\*\*(\d+\.\d+)\*\*\s*', yp=r'^\*\*(\d+\.\d+)\*\*\s*', shart=_ball24, javobjoy=True,
+    malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 13, 2: 12, 3: 12, 4: 12, 5: 13, 6: 12, 7: 13, 8: 13})
+
+YIL['15n'] = dict(mas='IChO2015_nazariy_masalalar_UZ.md', yec='IChO2015_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
+    qisqa=True, kes=True, mp=r'^(?:\*\*(\d+(?:\.\d+)?)\.?\*\*|(\d+(?:\.\d+)?)\.(?= \S))\s*', yp=r'^(?:\*\*(\d+(?:\.\d+)?)\.?\*\*|(\d+(?:\.\d+)?)\.(?= \S))\s*',
+    mtol=lambda n, x, t: f"{n}.{x.group(1) or x.group(2)}", ytol=lambda n, x, t: f"{n}.{x.group(1) or x.group(2)}", shart=_ball24, javobjoy=True,
+    malumot=(r'^## Fizik doimiylar', r'^## 1-masala'), ulush={1: 12, 2: 13, 3: 12, 4: 12, 5: 13, 6: 12, 7: 13, 8: 13})
+
+def _tol14(n, x, t):
+    raw = x.group(1) or x.group(2)
+    return raw if re.fullmatch(rf'{n}[a-z]', raw) else f'{n}.{raw}'
+
+YIL['14n'] = dict(mas='IChO2014_nazariy_masalalar_UZ.md', yec='IChO2014_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
+    qisqa=True, kes=True, mp=r'^(?:\*\*(\d+(?:\.\d+)?[a-z]?)\.?\*\*|(\d+(?:\.\d+)?[a-z]?)\.(?= \S))\s*', yp=r'^(?:\*\*(\d+(?:\.\d+)?[a-z]?)\.?\*\*|(\d+(?:\.\d+)?[a-z]?)\.(?= \S))\s*',
+    mtol=_tol14, ytol=_tol14, shart=_ball24, javobjoy=True,
+    tashla=lambda raq: raq in ('1.5', '3.1', '3.2', '3.4', '4.1', '4.2', '4.3'),
+    malumot=(r'^## Fizik doimiylar', r'^## 1-masala'), ulush={1: 11, 2: 11, 3: 11, 4: 11, 5: 11, 6: 11, 7: 11, 8: 11, 9: 12})

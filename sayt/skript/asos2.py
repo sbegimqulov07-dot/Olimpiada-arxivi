@@ -109,6 +109,15 @@ def yasa(kod):
             kon = keyin
         if tozala(kon) and pp and not c.get('qisqa'): pp[-1]['shart_md'] += '\n\n' + tozala(kon)
         if tozala(kon) and c.get('qisqa'): print('  OXIRGI QOLDIQ', kod, n, repr(tozala(kon)[:160]))
+        if c.get('tashla'):
+            res = []; buf = ''
+            for p in pp:
+                if c['tashla'](p['raqam']):
+                    buf = (buf + '\n\n' + p['kontekst_md'] + '\n\n' + p['shart_md']).strip(); continue
+                if buf: p['kontekst_md'] = (buf + '\n\n' + p['kontekst_md']).strip(); buf = ''
+                res.append(p)
+            if buf and res: res[-1]['kontekst_md'] = (res[-1]['kontekst_md'] + '\n\n' + buf).strip()
+            pp = res
         if c.get('kes'):
             for i, p in enumerate(pp):
                 k = pp[i + 1]['kontekst_md'] if i + 1 < len(pp) else ''
