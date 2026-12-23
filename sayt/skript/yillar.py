@@ -126,3 +126,110 @@ YIL['11n'] = dict(tuzat=_tuz11, mas='IChO2011_nazariy_masalalar_va_yechimlar_UZ.
          7: "Karbashakar sintezi", 8: "Klik-kimyo"},
     malumot=(r'^### Doimiylar va formulalar', r'^## 1-masala'),
     ulush={1: 7.0, 2: 7.0, 3: 8.0, 4: 9.0, 5: 7.0, 6: 7.0, 7: 8.5, 8: 8.0})
+
+YIL['10n'] = dict(mas='IChO2010_nazariy_masalalar_va_yechimlar_UZ.md', yec=None,
+    mm=r'^## (\d+)-masala.*$', ym=r'^## (\d+)-masala.*$', bolaknom=None, bir=_bir13, kes=False,
+    mp=r'^\*\*([a-z])\)\*\*\s*', mtol=lambda n, x, t: f'{n}.{x.group(1)}', shart=_ball24,
+    nom={1: "Rayleigh va argonning kashf etilishi", 2: "Ishqoriy metall galogenidlari va Solvay jarayoni",
+         3: "Kimyoviy kislorod sarfi (KKS)", 4: "Litiy-ionli akkumulyator", 5: "Fotoelektron spektroskopiya",
+         6: "Izomer organik birikmalar", 7: "Tetrodotoksin — fugu zahari", 8: "Eterifikatsiya va makrotsikllar",
+         9: "α-Siklodekstrin"},
+    malumot=(r'^### Doimiylar va formulalar', r'^## 1-masala'),
+    ulush={1: 8, 2: 6, 3: 7, 4: 6, 5: 7, 6: 6, 7: 8, 8: 7, 9: 8})
+
+def _bir08(raq, tana):
+    m = re.search(r'^\*(Baholash mezoni|Yechim)', tana, re.M)
+    if m: return tana[:m.start()].rstrip(), tana[m.start():].strip(), ''
+    return _bir13(raq, tana)
+
+def _tuz08(M, Y):
+    M = M.replace('Quyidagi reaksiya sxemasida berilgan', 'a) Quyidagi reaksiya sxemasida berilgan')
+    return M, Y
+
+YIL['08n'] = dict(tuzat=_tuz08, mas='IChO2008_nazariy_va_amaliy_masalalar_yechimlar_UZ.md', yec=None,
+    mm=r'^## (\d+)-masala.*$', ym=r'^## (\d+)-masala.*$', bolaknom=None, bir=_bir08, kes=False,
+    mstop=r'^# 40-Xalqaro kimyo olimpiadasi', mp=r'^([a-z])\)\s+', mtol=lambda n, x, t: f'{n}.{x.group(1)}', shart=_ball24,
+    nom={1: "Noma'lum kislotani aniqlash", 2: "Naftalindan azulengacha: A–H", 3: "Vinpocetin va uning metabolitlari",
+         4: "Epoksidlarning ochilishi", 5: "Bariy birikmalari A–F", 6: "Gaz gidratlari (klatratlar)",
+         7: "Ditionat ioni kimyosi", 8: "Ce(III) eritmasining fotokimyosi", 9: "Talliy va yod birikmalari"},
+    malumot=(r'^## Doimiylar va formulalar', r'^## 1-masala'),
+    ulush={1: 6, 2: 7, 3: 6, 4: 6, 5: 7, 6: 7, 7: 8, 8: 7, 9: 6})
+
+def _tuz07(M, Y):
+    g = re.search(r'^# NAZARIY TUR$', M, re.M)
+    i = g.start()
+    return M[:i], (Y or M)[i:]
+
+YIL['07n'] = dict(tuzat=_tuz07, mas='IChO2007_nazariy_va_amaliy_masalalar_yechimlar_UZ.md',
+    yec='IChO2007_nazariy_va_amaliy_masalalar_yechimlar_UZ.md',
+    mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$', qisqa=True, kes=True,
+    mstop=r'^# NAZARIY TUR$', ystop=r'^# AMALIY TUR$',
+    mp=r'^\*\*(\d+\.\d+(?:\.\d+)?)\.?\*\*\s*', yp=r'^### (\d+\.\d+(?:\.\d+)?)\.?\s*', shart=_ball24, javobjoy=True,
+    malumot=(r'^## Doimiylar va foydali formulalar', r'^## 1-masala'),
+    ulush={1: 12, 2: 12, 3: 12, 4: 12, 5: 13, 6: 13, 7: 13, 8: 13})
+
+_BIR04 = ('1.2', '3.4', '5.4', '5.5')
+def _tuz04(M, Y):
+    g = re.search(r'^## 1-masala\. Yechimlar', M, re.M)
+    q, y = M[:g.start()], (Y or M)[g.start():]
+    def f(x):
+        n, h, qol = x.group(1), x.group(2), x.group(3)
+        if n not in _BIR04: return x.group(0)
+        return f'### {n} {qol}' if h == 'a' else f'**{h}) {qol}**'
+    y = re.sub(r'^### (\d+\.\d+) ([a-z])\)\s*(.*)$', f, y, flags=re.M)
+    return q, y
+
+YIL['04n'] = dict(tuzat=_tuz04, mas='IChO2004_nazariy_va_amaliy_masalalar_yechimlar_UZ.md',
+    yec='IChO2004_nazariy_va_amaliy_masalalar_yechimlar_UZ.md',
+    mm=r'^## (\d+)-masala: (.+)$', ym=r'^## (\d+)-masala\. (?:Yechimlar|Javob varaqasi)', qisqa=True, kes=True,
+    ystop=r'^# 36-Xalqaro kimyo olimpiadasi \(IChO\): amaliy',
+    mp=r'^### (\d+\.\d+(?:\s*[a-z]\))?)', yp=r'^### (\d+\.\d+(?:\s*[a-z]\))?)',
+    mtol=lambda n, x, t: re.sub(r'\s*([a-z])\)', r'\1', x.group(1)), ytol=lambda n, x, t: re.sub(r'\s*([a-z])\)', r'\1', x.group(1)),
+    shart=_ball24, javobjoy=True,
+    ym2=r'^## (\d+)-masala\. Javob varaqasi',
+    malumot=(r'^## Doimiylar va foydali formulalar', r'^## 1-masala'),
+    ulush={1: 24, 2: 23, 3: 20, 4: 20, 5: 18, 6: 20, 7: 21, 8: 22})
+
+_N02 = {('I', 1): 1, ('I', 2): 2, ('II', 1): 3, ('II', 2): 4, ('II', 3): 5,
+        ('III', 1): 6, ('III', 2): 7, ('IV', 1): 8, ('IV', 2): 9, ('IV', 3): 10}
+_NOM02 = {1: 'Hayotingizdagi kislorod', 2: 'Tabiatda azotning aylanishi', 3: 'Inulin', 4: 'Metanol ishlab chiqarish',
+          5: 'Aramidlar', 6: 'Membranalardagi fosfolipidlar', 7: 'Glutation', 8: 'Yoritish lampalari',
+          9: 'Qizil yoqut', 10: 'Tortuv akkumulyatorlari'}
+
+def _tuz02(M, Y):
+    g = list(re.finditer(r'^## I mavzu', M, re.M))
+    i = g[1].start()
+    q, y = M[:i], (Y or M)[i:]
+    def f(x):
+        k = _N02.get((x.group(1), int(x.group(2))))
+        return f'## {k}-masala. {_NOM02[k]}' if k else x.group(0)
+    rx = r'^## (?:Masala )?([IVX]+)-(\d+)[ -]masala?\.?.*$|^## Masala ([IVX]+)-(\d+)\..*$'
+    def f2(x):
+        a = x.group(1) or x.group(3); b = x.group(2) or x.group(4)
+        k = _N02.get((a, int(b)))
+        return f'## {k}-masala. {_NOM02[k]}' if k else x.group(0)
+    q = re.sub(rx, f2, q, flags=re.M); y = re.sub(rx, f2, y, flags=re.M)
+    return q, y
+
+YIL['02n'] = dict(tuzat=_tuz02, mas='IChO2002_nazariy_va_amaliy_masalalar_yechimlar_UZ.md',
+    yec='IChO2002_nazariy_va_amaliy_masalalar_yechimlar_UZ.md',
+    mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$', qisqa=True, kes=True,
+    ystop=r'^## 34-Xalqaro kimyo olimpiadasi laboratoriya|^## AMALIY TUR',
+    mp=r'^(?:### [IVX]+-\d+-(\d+)\s*$|\*\*[IVX]+-\d+-(\d+)(?:\s*\([a-z]\))?\*\*)', yp=r'^(?:### [IVX]+-\d+-(\d+)\s*$|\*\*[IVX]+-\d+-(\d+)(?:\s*\([a-z]\))?\*\*)',
+    mtol=lambda n, x, t: f'{n}.{x.group(1) or x.group(2)}', ytol=lambda n, x, t: f'{n}.{x.group(1) or x.group(2)}',
+    shart=_ball24, javobjoy=True,
+    ulush={k: 6 for k in range(1, 11)})
+
+def _tuz01(M, Y):
+    g = list(re.finditer(r'^\*\*1\.4\*\*', M, re.M))
+    if len(g) > 1:
+        i = g[1].start(); M = M[:i] + '**1.5**' + M[i + 7:]
+    return M, Y
+
+YIL['01n'] = dict(tuzat=_tuz01, mas='IChO2001_nazariy_va_amaliy_masalalar_yechimlar_UZ.md', yec=None,
+    mm=r'^## (?:33-IChO, )?(\d+)-masala\.?\s*(.*)$', ym=r'^## (?:33-IChO, )?(\d+)-masala\.?\s*(.*)$',
+    bir=_bir13, kes=False, mstop=r'^## 33-Xalqaro kimyo olimpiadasi — Amaliy tur',
+    mp=r'^\*\*(\d+\.\d+)\*\*\s*', mtol=lambda n, x, t: x.group(1), shart=_ball24,
+    nom={4: "Keraladagi plyaj qumi minerali"},
+    malumot=(r"^## Ba'zi foydali ma'lumotlar", r'^## 1-masala'),
+    ulush={1: 7, 2: 7, 3: 8, 4: 9, 5: 11, 6: 10, 7: 9})
