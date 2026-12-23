@@ -33,3 +33,11 @@ YIL['21n'] = dict(mas='IChO2021_nazariy_masalalar_UZ.md', yec='IChO2021_nazariy_
     tuzat=_tuz21, qisqa=True, kes=True, mp=r'^(?:\*\*([ABC]\.\d+)\*\*|### ([ABC]\.\d+)\.?)\s*(?=\(|\*|[A-Z0-9$*]|$)', yp=r'^(?:\*\*([ABC]\.\d+)\*\*|### ([ABC]\.\d+)\.?)\s*',
     mtol=lambda n, x, t: f'{n}.{x.group(1) or x.group(2)}', ytol=lambda n, x, t: f'{n}.{x.group(1) or x.group(2)}', shart=_ball24, javobjoy=True,
     malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 9, 2: 12, 3: 10, 4: 12, 5: 12, 6: 13, 7: 10, 8: 12, 9: 10})
+
+def _tuz20(M, Y):
+    M = re.sub(r'^\|\s*\*\*(\d+\.\d+)\*\*\s*\|\s*(.*?)\s*\|\s*([\d.]+ ball)?\s*\|\s*$', lambda x: f"**{x.group(1)}** ({x.group(3) or ''}) {x.group(2)}", M, flags=re.M)
+    M = re.sub(r'^\|\s*\|\s*\|\s*\|?\s*$|^\|[-: |]+\|\s*$', '', M, flags=re.M)
+    return M, Y
+YIL['20n'] = dict(tuzat=_tuz20, mas='IChO2020_nazariy_masalalar_UZ.md', yec='IChO2020_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',
+    qisqa=True, kes=True, mp=r'^\*\*(\d+\.\d+)\.?\*\*\s*', yp=r'^\*\*(\d+\.\d+)\.?\*\*\s*', shart=_ball24, javobjoy=True,
+    malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 11, 2: 12, 3: 10, 4: 11, 5: 11, 6: 15, 7: 10, 8: 10, 9: 10})

@@ -14,6 +14,8 @@ def tozala(x):
     x = re.sub(r'^\|\s*\*{0,2}\d+%?\s*\*{0,2}\|.*ball.*\n(\|.*\n)*', '', x, flags=re.M | re.I)
     x = re.sub(r'\[Javob uchun joy\]', '', x)
     x = re.sub(r'^\s*\*?[^\n]{0,40}[Jj]avob varaqasi[^\n]{0,12}\*?\s*$', '', x, flags=re.M)
+    x = re.sub(r'(?:^\|[^\n]*\|\s*$\n?)*^\|[^\n]*\|\s*\*{0,2}(?:Savol|Ball)\*{0,2}\s*\|[^\n]*$(?:\n\|[^\n]*\|?\s*)*', '', x, flags=re.M)
+    x = re.sub(r'^[^\n]{0,60}[Uu]mumiy ballning \d+% i[^\n]*$', '', x, flags=re.M)
     x = re.sub(r'(\s*(?:<!--[^>]*-->|^#+ [^\n]*$))+\s*\Z', '', x, flags=re.M)
     x = re.sub(r'^\s*(-{3,}|\*{3,})\s*$', '', x, flags=re.M)
     return re.sub(r'\n{3,}', '\n\n', x).strip()
@@ -48,7 +50,7 @@ def yech_tozala(y, shart, keyingi, kon=''):
         if 'rasmlar/' in old and 'rasmlar/' not in shart and 'rasmlar/' not in kon:
             y = '\n\n'.join(q for q in re.split(r'\n\s*\n', old) if re.match(r'\s*(!\[|\*Rasm)', q)) + '\n\n' + y
     qs = re.split(r'(\n\s*\n)', y.lstrip('\n')); a = soz(re.split(r'\n\s*\n', shart)[0]); w = soz(qs[0])
-    if len(qs) > 2 and len(a) >= 4 and len(w) >= 4 and len(a & w) >= 0.55 * min(len(a), len(w)) and len(w) < 2.5 * len(a): y = ''.join(qs[2:])
+    if len(qs) > 2 and len(a) >= 4 and len(w) >= 4 and len(a & w) >= 0.45 * min(len(a), len(w)) and len(w) < 3 * len(a): y = ''.join(qs[2:])
     if keyingi:
         ks = [soz(q) for q in re.split(r'\n\s*\n', keyingi) if not re.match(r'\s*(\*Rasm|!\[|\*?\[?Tarjimon)', q)]; ks = [q for q in ks if len(q) >= 5]
         qs = re.split(r'(\n\s*\n)', y); u = 0
