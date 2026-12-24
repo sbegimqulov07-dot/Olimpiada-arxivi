@@ -8,17 +8,15 @@ RX_BET = re.compile(r'<!--\s*sahifa\s+(\d+)\s*-->')
 H = r'^## '
 YIL = {}
 exec(open('/home/claude/icho/skript/yillar.py', encoding='utf-8').read())
+_kod = sys.argv[1] if len(sys.argv) > 1 else ''
+_yf = f'/home/claude/icho/skript/yil/{_kod}.py'   # yangi yillar: har yil sozlamasi alohida faylda
+if os.path.exists(_yf): exec(open(_yf, encoding='utf-8').read())
+sys.path.insert(0, '/home/claude/icho/skript')
+import tozalash
+from tuzat import tuzat_qol
 def bet(t, pos):
     b = RX_BET.findall(t[:pos]); return int(b[-1]) if b else None
-def tozala(x):
-    x = re.sub(r'^\|\s*\*{0,2}\d+%?\s*\*{0,2}\|.*ball.*\n(\|.*\n)*', '', x, flags=re.M | re.I)
-    x = re.sub(r'\[Javob uchun joy\]', '', x)
-    x = re.sub(r'^\s*\*?[^\n]{0,40}[Jj]avob varaqasi[^\n]{0,12}\*?\s*$', '', x, flags=re.M)
-    x = re.sub(r'(?:^\|[^\n]*\|\s*$\n?)*^\|[^\n]*\|\s*\*{0,2}(?:Savol|Ball)\*{0,2}\s*\|[^\n]*$(?:\n\|[^\n]*\|?\s*)*', '', x, flags=re.M)
-    x = re.sub(r'^[^\n]{0,60}[Uu]mumiy ballning \d+% i[^\n]*$', '', x, flags=re.M)
-    x = re.sub(r'(\s*(?:<!--[^>]*-->|^#+ [^\n]*$))+\s*\Z', '', x, flags=re.M)
-    x = re.sub(r'^\s*(-{3,}|\*{3,})\s*$', '', x, flags=re.M)
-    return re.sub(r'\n{3,}', '\n\n', x).strip()
+def tozala(x, qism=''): return tozalash.tozala(x, qism)
 def bolak(t, rx, stop=None, c_nom=()):
     ms = list(re.finditer(rx, t, re.M)); out = {}
     for i, x in enumerate(ms):
@@ -106,9 +104,12 @@ def yasa(kod):
                 if keyin2: keyin = (keyin2 + '\n\n' + keyin).strip()
             if c.get('qisqa') and not c.get('bir'): sh, keyin = shart_ajrat(sh)
             if c.get('ajrat'): sh, keyin = c['ajrat'](raq, sh, keyin)
+            varaqa = bool(re.search(r"javob(?:lar)? varaqa|javob(?:lar)? varag'", sh, re.I))
+            asl = re.findall(r'(\d+(?:[.,]\d+)?)\s*ball', sh)
             sh = c['shart'](sh) if c.get('shart') else sh
+            sh = re.sub(r'[ \t]*\*{0,2}\(\d+(?:[.,]\d+)? ball\)\*{0,2}\.?(?=\s|$)', '', sh)
             ybt = (yech1, bet(M[:mpos] + mt[:a], 10**9)) if yech1 is not None else yp.get(raq, ('', None))
-            pp.append({'kod': kod + raq, 'raqam': raq, 'ball': 0, 'kontekst_md': tozala(kon), 'shart_md': tozala(sh),
+            pp.append({'kod': kod + raq, 'raqam': raq, 'ball': 0, 'asl_ball': asl[:6], 'kontekst_md': tozala(kon, 'kontekst'), 'shart_md': tozalash.varaqasiz(tozala(sh, 'shart'))[0], **({'varaqa': True} if varaqa else {}),
                        'yechim_md': tozala(ybt[0]), 'asl_bet': {'masala': bet(M[:mpos] + mt[:a], 10**9), 'yechim': ybt[1]}})
             kon = keyin
         if tozala(kon) and pp and not c.get('qisqa'): pp[-1]['shart_md'] += '\n\n' + tozala(kon)
@@ -126,13 +127,15 @@ def yasa(kod):
             for i, p in enumerate(pp):
                 k = pp[i + 1]['kontekst_md'] if i + 1 < len(pp) else ''
                 p['yechim_md'] = tozala(yech_tozala(p['yechim_md'], p['shart_md'], k, p['kontekst_md']))
-        out.append({'n': n, 'kod': f'{kod}{n}', 'nom': c.get('nom', {}).get(n) or re.sub(r'\s*\(.*?ball.*?\)\s*$', '', nom).strip(' .—-:'),
-                    'jami_ball': 0, 'ulush': c['ulush'].get(n), 'kirish_md': tozala(kir), 'punktlar': pp})
+        bj = [b.strip() for t in (mt, yec[n][1] if n in yec else '') for b in tozalash.bloklar(t) if tozalash.ball_jadvali(tozalash.RX_IZOH.sub('', b).strip())]
+        out.append({'ball_jadvallari': list(dict.fromkeys(bj))[:4], 'n': n, 'kod': f'{kod}{n}', 'nom': c.get('nom', {}).get(n) or re.sub(r'\s*\(.*?ball.*?\)\s*$', '', nom).strip(' .—-:'),
+                    'jami_ball': 0, 'ulush': (c.get('ulush') or {}).get(n), 'kirish_md': tozala(kir, 'kirish'), 'punktlar': pp})
     mal = ''
     if c.get('malumot'):
         a, b = c['malumot']; i0 = re.search(a, M, re.M); i1 = re.compile(b, re.M).search(M, i0.end()) if i0 else None
         if i0 and i1: mal = re.sub(r'^#+ ', '### ', M[i0.start():i1.start()], flags=re.M)
-    json.dump({'yil': yil, 'tur': 'nazariy', 'kod': kod, 'malumot_md': tozala(mal), 'masalalar': out},
+    tuzat_qol(kod, out, c['mas'], c.get('yecf') or c.get('yec') or c['mas'], f'{U}/{yil}')
+    json.dump({'yil': yil, 'tur': 'nazariy', 'kod': kod, 'mas': c['mas'], 'yec': c.get('yecf') or c.get('yec') or c['mas'], 'manba': c.get('manba', ''), 'malumot_md': tozala(mal), 'masalalar': out},
               open(f'/home/claude/icho/out/asos_{kod}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     for m in out:
         print(m['kod'], '|', m['nom'][:44], '|', len(m['punktlar']), ' '.join(p['raqam'] for p in m['punktlar']),

@@ -1,5 +1,5 @@
 import re
-YIL['25n'] = dict(mas='IChO2025_nazariy_masalalar_UZ.md', yec=None, mm=r'^## (\d+)\. (.+)$', mp=r'^\*\*(\d+\.\d+[a-d]?)\*\*\s*',
+YIL['25n'] = dict(mas='IChO2025_nazariy_masalalar_UZ.md', yec=None, yecf='IChO2025_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)\. (.+)$', mp=r'^\*\*(\d+\.\d+[a-d]?)\*\*\s*',
     javobjoy=True, malumot=(r'^### Fizik doimiylar va formulalar', r'^## 1\. '),
     ulush={1: 6, 2: 6.5, 3: 7.5, 4: 6, 5: 6.5, 6: 6, 7: 7, 8: 7.5, 9: 7}, nom={1: 'Izokariofillen, kloven va gumulen'})
 
@@ -36,7 +36,7 @@ YIL['21n'] = dict(mas='IChO2021_nazariy_masalalar_UZ.md', yec='IChO2021_nazariy_
     malumot=(r'^## Fizik doimiylar va tenglamalar', r'^## 1-masala'), ulush={1: 9, 2: 12, 3: 10, 4: 12, 5: 12, 6: 13, 7: 10, 8: 12, 9: 10})
 
 def _tuz20(M, Y):
-    M = re.sub(r'^\|\s*\*\*(\d+\.\d+)\*\*\s*\|\s*(.*?)\s*\|\s*([\d.]+ ball)?\s*\|\s*$', lambda x: f"**{x.group(1)}** ({x.group(3) or ''}) {x.group(2)}", M, flags=re.M)
+    M = re.sub(r'^\|\s*\*\*(\d+\.\d+)\*\*\s*\|\s*(.*?)\s*\|\s*([\d.]+ ball)?\s*\|\s*$', lambda x: f"**{x.group(1)}** ({x.group(3) or ''}) {x.group(2)}\n", M, flags=re.M)
     M = re.sub(r'^\|\s*\|\s*\|\s*\|?\s*$|^\|[-: |]+\|\s*$', '', M, flags=re.M)
     return M, Y
 YIL['20n'] = dict(tuzat=_tuz20, mas='IChO2020_nazariy_masalalar_UZ.md', yec='IChO2020_nazariy_yechimlar_UZ.md', mm=r'^## (\d+)-masala\. (.+)$', ym=r'^## (\d+)-masala\. (.+)$',

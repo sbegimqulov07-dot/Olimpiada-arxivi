@@ -7,15 +7,13 @@ only=set(sys.argv[1:])
 by={}
 for cid,stem,src,a,b,_ in q: by.setdefault(stem,[]).append((cid,a,b,src))
 RX=re.compile(r'^\s*\[\[RASM:(\d+)(?::(\d+)\s*-\s*(\d+))?\]\]\s*$')
-def crop(src,page,y0,y1,out):
-    tmp=out[:-4]
-    subprocess.run(['pdftoppm','-r','130','-png','-singlefile','-f',str(page),'-l',str(page),src,tmp],check=True)
-    from PIL import Image
-    im=Image.open(tmp+'.png'); w,h=im.size
-    a=max(0,int(h*(y0-8)/100)); b=min(h,int(h*(y1+8)/100))
-    if b-a<20: a,b=0,h
-    im.crop((0,a,w,b)).convert('L').save(out,optimize=True)
-    if tmp+'.png'!=out: os.remove(tmp+'.png')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kesim  # rasmlar asl PDF dan aniq chegarasi bo'yicha kesiladi (kesim.py)
+KBY=kesim.navbat()
+def rasmlar_tayyor(stem):
+    """Hamma rasm shu havolalar bo'yicha allaqachon kesilgan bo'lsa True (qayta kesilmaydi)."""
+    s=kesim.soz_yukla(stem)
+    return all(str(n) in s and s[str(n)].get('hint')==[bet,y0,y1] and os.path.exists(kesim.nomi(stem,n,bet)) for n,bet,y0,y1,_ in kesim.havolalar(stem,KBY))
 done=[]
 for stem,parts in by.items():
     if only and stem not in only: continue
@@ -23,6 +21,8 @@ for stem,parts in by.items():
     f=files[stem]; org,year=f['rel'].split('/')[:2]
     outdir=f'{U}/{org}/{year}'; os.makedirs(outdir,exist_ok=True)
     imgdir=f'{outdir}/{stem}_UZ_rasmlar'; os.makedirs(imgdir,exist_ok=True)
+    if not rasmlar_tayyor(stem): print(stem, 'rasmlar kesildi:', *kesim.buyruq_avto(stem, KBY))
+    kerak=set()
     lines=[]; n=0
     for c,a,b,src in parts:
         for ln in open(f'{U}/_ish/qismlar/{c}.md',encoding='utf-8').read().splitlines():
@@ -30,15 +30,13 @@ for stem,parts in by.items():
             if m:
                 p=int(m.group(1)); y0=int(m.group(2) or 0); y1=int(m.group(3) or 100)
                 n+=1; name=f'r{n:03d}_b{p}.png'
-                try:
-                    crop(src,p,y0,y1,f'{imgdir}/{name}')
-                    lines.append(f'![Asl manba, {p}-bet]({stem}_UZ_rasmlar/{name})')
-                except Exception as e:
-                    lines.append(f'*[Rasm: asl manbaning {p}-beti]*')
+                kerak.add(name)
+                lines.append(f'![Asl manba, {p}-bet]({stem}_UZ_rasmlar/{name})' if os.path.exists(f'{imgdir}/{name}') else f'*[Rasm: asl manbaning {p}-beti]*')
             else: lines.append(ln)
     md='\n'.join(lines)+'\n'
     mdp=f'{outdir}/{stem}_UZ.md'; open(mdp,'w',encoding='utf-8').write(md)
     if n==0: shutil.rmtree(imgdir,ignore_errors=True)
+    else: [os.remove(f'{imgdir}/{x}') for x in os.listdir(imgdir) if x not in kerak]
     r=subprocess.run(['pandoc',mdp,'-f','markdown+tex_math_dollars+subscript+superscript+pipe_tables-yaml_metadata_block-smart-implicit_figures','-o',f'{outdir}/{stem}_UZ.docx','--resource-path',outdir],capture_output=True,text=True)
     done.append((stem, r.returncode, r.stderr.strip()[:300]))
 for d in done: print(*d)

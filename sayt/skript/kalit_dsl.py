@@ -5,12 +5,13 @@ def s(nomi, ball, qiymat, birlik='', foiz=None):
     f = {'nomi': nomi, 'tur': 'son', 'ball': ball, 'qiymat': qiymat, 'birlik': birlik}
     if foiz: f['chegara_foiz'] = foiz
     return f
-def t(nomi, ball, variantlar, togri, kop=False):
+def t(nomi, ball, variantlar, togri, kop=False, oz=False):
+    # oz=True — asl savol ochiq bo'lib, variantlarni sayt tuzgan (saytda shunday deb yoziladi)
     if isinstance(variantlar, str): variantlar = variantlar.split('|')
     if isinstance(togri, str): togri = togri.split('|')
     y = [x for x in togri if x not in variantlar]
     assert not y, (nomi, y)
-    return {'nomi': nomi, 'tur': 'tanlov', 'ball': ball, 'variantlar': variantlar, 'togri': togri, 'kop': kop or len(togri) > 1}
+    return {'nomi': nomi, 'tur': 'tanlov', 'ball': ball, 'variantlar': variantlar, 'togri': togri, 'kop': kop or len(togri) > 1, **({'oz': True} if oz else {})}
 def m(nomi, ball, kutilgan): return {'nomi': nomi, 'tur': 'matn', 'ball': ball, 'kutilgan_md': kutilgan}
 def P(raqam, maydonlar, i1, i2, kalit=None, teg='', javob=None, tipik=(), rub=None, yechim=None, ball=None, kesish=None, taklif=None, shart_q=None):
     if isinstance(maydonlar, dict): maydonlar = [maydonlar]

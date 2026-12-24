@@ -1,9 +1,10 @@
 # asos + kalit → sayt ma'lumoti. Foydalanish: python3 quril2.py 25n /home/claude/kimyo-mock/icho
-import json, os, re, shutil, subprocess, sys, hashlib, runpy, html as H
+import glob, json, os, re, shutil, subprocess, sys, hashlib, html as H
 kod, chiqish = sys.argv[1], sys.argv[2]
 B = '/home/claude/icho'
 sys.path.insert(0, B + '/skript')
 from kalit_dsl import javob_yasa
+from bezak import bezak, teg_uz, variantsiz
 asos = json.load(open(f'{B}/out/asos_{kod}.json', encoding='utf-8')); yil = asos['yil']; tur = asos['tur']
 kf = f'{B}/kalit/{kod}.py'
 KG = {}; exec(compile(open(B + '/skript/kalit_dsl.py').read() + '\n' + open(kf, encoding='utf-8').read(), kf, 'exec'), KG); K = KG['K']
@@ -12,14 +13,20 @@ ROOT = f'/root/olimpiada/Olimpiada_arxivi_UZ/IChO/{yil}'
 img_dir = f'{chiqish}/img/{kod}'; shutil.rmtree(img_dir, ignore_errors=True); os.makedirs(img_dir)
 muammo = []
 EXT = 'markdown-footnotes-inline_notes+tex_math_dollars+subscript+superscript+pipe_tables+hard_line_breaks-yaml_metadata_block-smart-implicit_figures'
+MASP = asos.get('mas', '').replace('.md', '_rasmlar'); YECP = asos.get('yec', '').replace('.md', '_rasmlar')
 def rasm(x):
     alt, yol = x.group(1), x.group(2)
     f = f'{ROOT}/{yol}'
     if not os.path.exists(f): muammo.append('rasm yo\'q: ' + yol); return f'*[Rasm: {alt}]*'
-    pre = 'y_' if 'yechim' in yol and 'masalalar_va' not in yol else 'm_'
+    pre = 'y_' if yol.split('/')[0] == YECP and YECP != MASP else 'm_'
     nom = pre + os.path.basename(yol)
-    if not os.path.exists(f'{img_dir}/{nom}'): shutil.copy(f, f'{img_dir}/{nom}')
+    if not os.path.exists(f'{img_dir}/{nom}'): shutil.copy(f, f'{img_dir}/{nom}'); os.utime(f'{img_dir}/{nom}')
     return f'![{alt}](img/{kod}/{nom})'
+def rasm_raqam(x):
+    """{{rasm:y23}} — yechimlar faylidagi 23-rasm, {{rasm:m5}} — masalalar faylidagi 5-rasm; {{rasm:y23|izoh}}"""
+    pap = YECP if x.group(1) == 'y' else MASP; g = glob.glob(f'{ROOT}/{pap}/r{int(x.group(2)):03d}_b*.png')
+    if not g: muammo.append('rasm raqami topilmadi: ' + x.group(0)); return ''
+    return f'\n\n![{(x.group(3) or "Rasm").strip("|")}]({pap}/{os.path.basename(g[0])})\n\n'
 def smi(x):
     from rdkit import Chem
     from rdkit.Chem.Draw import rdMolDraw2D
@@ -32,18 +39,31 @@ def smi(x):
     open(f'{img_dir}/{nom}', 'w').write(d.GetDrawingText())
     return f'\n\n![{lab or "Tuzilish"}](img/{kod}/{nom})\n\n'
 KESH = {}
+# pandoc natijalari diskda saqlanadi — qayta qurish tez bo'lishi uchun
+KF = f'/home/claude/icho/kesh/{kod}.json'; os.makedirs(os.path.dirname(KF), exist_ok=True)
+try: PK = json.load(open(KF, encoding='utf-8'))
+except Exception: PK = {}
+PY = {}
+def pandoc(x):
+    k = hashlib.md5((EXT + x).encode()).hexdigest()
+    if k not in PK:
+        r = subprocess.run(['pandoc', '-f', EXT, '-t', 'html5', '--mathml', '--wrap=none'], input=x, capture_output=True, text=True, check=True)
+        if r.stderr.strip(): muammo.append('pandoc: ' + r.stderr.strip()[:160])
+        PK[k] = r.stdout.strip()
+    PY[k] = PK[k]; return PK[k]
 def html(md):
     if not md or not md.strip(): return ''
     if md in KESH: return KESH[md]
     x = re.sub(r'<!--.*?-->|\[\[RASM:[^\]]*\]\]|^>\s?', '', md, flags=re.S | re.M)
+    x = re.sub(r'‹([my])(\d+)(?: b\d+)?›', r'{{rasm:\1\2}}', x)
+    x = re.sub(r'\{\{rasm:([my])(\d+)(\|[^}]*)?\}\}', rasm_raqam, x)
     x = re.sub(r'!\[([^\]]*)\]\(((?!img/)[^)]+)\)', rasm, x)
     x = re.sub(r'\{\{smi:(.*?)\}\}', smi, x)
     x = re.sub(r'([^\n|])\n(\|)', r'\1\n\n\2', x)
-    r = subprocess.run(['pandoc', '-f', EXT, '-t', 'html5', '--mathml', '--wrap=none'], input=x, capture_output=True, text=True, check=True)
-    if r.stderr.strip(): muammo.append('pandoc: ' + r.stderr.strip()[:160])
-    h = r.stdout.strip().replace('<img ', '<img loading="lazy" ')
+    x = re.sub(r'^(\s*[-*•]\s+)(\(?(?:[a-zA-Z]|[ivx]{1,4}|\d{1,2}))([.)])(?=\s)', r'\1\2\\\3', x, flags=re.M)
+    h = pandoc(x).replace('<img ', '<img loading="lazy" ')
     h = h.replace('<table', '<div class="jadval"><table').replace('</table>', '</table></div>')
-    h = re.sub(r'<(h\d) id="[^"]*"', r'<\1', h)
+    h = bezak(re.sub(r'<(h\d) id="[^"]*"', r'<\1', h), chiqish)
     KESH[md] = h
     return h
 def ichki(md):
@@ -66,6 +86,7 @@ for m in asos['masalalar']:
         if not a: muammo.append(p['kod'] + ': kalit yo\'q'); continue
         ishlatildi.add(p['raqam'])
         if a.get('shart_q'): p['shart_md'] += '\n\n' + a['shart_q'].replace('RASM(', f'![Javob varaqasidan](').strip()
+        p['shart_md'] = variantsiz(p['shart_md'], a['maydonlar'])
         ball = a.get('ball') or round(sum(f['ball'] for f in a['maydonlar']), 2)
         yech = a.get('yechim') or p['yechim_md']; kes = a.get('yechim_kesish')
         if kes:
@@ -82,6 +103,7 @@ for m in asos['masalalar']:
             if f['tur'] == 'tanlov':
                 f['variantlar_html'] = [ichki(v) for v in f['variantlar']]
                 f['variantlar'] = [oddiy(v) for v in f['variantlar']]; f['togri'] = [oddiy(v) for v in f['togri']]
+                if max(len(re.sub(r'<annotation.*?</annotation>|<[^>]+>', '', v)) for v in f['variantlar_html']) > 26: f['uzun'] = True
             if f.get('birlik'): f['birlik'] = birlik_uz(f['birlik'])
             f['nomi_html'] = ichki(f['nomi']); f['nomi'] = oddiy(f['nomi'])
             may.append(f)
@@ -98,18 +120,18 @@ for m in asos['masalalar']:
             'rubrika': [{'ball': r['ball'], 'matn': html(r['matn'])} for r in rub], 'rubrika_taklif': bool(a['rubrika_taklif']),
             'ishora': [html(a[x]) for x in ('ishora_1', 'ishora_2') if a.get(x)],
             'tipik': [{'maydon': t['maydon'], 'qiymat': t['qiymat'], 'izoh': html(t['izoh'])} for t in a['tipik_xatolar']],
-            'kalit_qadam': kq, 'teglar': a['teglar'], 'shart_md': re.sub(r'!\[[^\]]*\]\([^)]*\)|<!--.*?-->', '', p['shart_md'])[:2500],
+            'kalit_qadam': kq, 'teglar': teg_uz(a['teglar']), 'shart_md': re.sub(r'!\[[^\]]*\]\([^)]*\)|<!--.*?-->', '', p['shart_md'])[:2500],
             'javob_md': re.sub(r'\{\{smi:([^|}]*)\|?([^}]*)\}\}', r'\2 \1', jav)[:1500]})
     chiqdi['masalalar'].append({'n': m['n'], 'kod': m['kod'], 'nom': oddiy(m['nom']), 'jami_ball': round(sum(p['ball'] for p in pp), 2),
-        'ulush': m['ulush'] or 0, 'kirish': html(m['kirish_md']), 'punktlar': pp})
+        'ulush': m['ulush'] or None, 'kirish': html(m['kirish_md']), 'punktlar': pp})
 for r in K: 
     if r not in ishlatildi: muammo.append('ortiqcha kalit: ' + r)
-if MANBA: chiqdi['manba'] = html(MANBA)
-json.dump(chiqdi, open(f'{chiqish}/data/{kod}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-ff = f'{chiqish}/data/index.json'; ind = json.load(open(ff)) if os.path.exists(ff) else []
-ind = [x for x in ind if x['kod'] != kod] + [{'kod': kod, 'yil': yil, 'tur': tur, 'masala': len(chiqdi['masalalar']),
-    'punkt': sum(len(m['punktlar']) for m in chiqdi['masalalar']), 'ulush': round(sum(m['ulush'] for m in chiqdi['masalalar']), 1),
-    'punktlar': [[p['kod'], p['teglar']] for m in chiqdi['masalalar'] for p in m['punktlar']]}]
-json.dump(sorted(ind, key=lambda x: (-x['yil'], x['tur'])), open(ff, 'w'), ensure_ascii=False, separators=(',', ':'))
-print('tayyor:', kod, ind[-1]['masala'], 'masala', ind[-1]['punkt'], 'punkt', os.path.getsize(f'{chiqish}/data/{kod}.json') // 1024, 'KB,', len(os.listdir(img_dir)), 'rasm')
+if MANBA or asos.get('manba'): chiqdi['manba'] = html(MANBA or asos['manba'])
+if KG.get('BALL_RASMIY', True) is False: chiqdi['ball_norasmiy'] = True
+yangi = json.dumps(chiqdi, ensure_ascii=False, separators=(',', ':')); open(f'{chiqish}/data/{kod}.json', 'w', encoding='utf-8').write(yangi)
+json.dump(PY, open(KF, 'w', encoding='utf-8'), ensure_ascii=False)
+np = sum(len(m['punktlar']) for m in chiqdi['masalalar'])
+from indeks import indeks_yoz
+indeks_yoz(chiqish, chiqdi)
+print('tayyor:', kod, len(chiqdi['masalalar']), 'masala', np, 'punkt', len(yangi) // 1024, 'KB,', len(os.listdir(img_dir)), 'rasm')
 print('muammolar:', len(muammo)); [print(' -', x) for x in muammo[:40]]
