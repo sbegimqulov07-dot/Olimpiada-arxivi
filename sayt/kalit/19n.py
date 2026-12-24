@@ -201,3 +201,108 @@ P('9.12', m('Levobupivakain', 3, "Levobupivakain — (S)-1-butil-N-(2,6-dimetilf
  "Oxirgi bosqich — N-butillash.", "Stereokimyo L-lizindan meros bo'lib qoladi.", ("Levobupivakain qaysi enantiomer?", ["(S)", "(R)", "Rasemat"]), 'organik sintez, stereokimyo', taklif=False)
 P('9.13', m('Xulosa', 2, "Sintez enantiospetsifik: boshlang'ich L-lizinning stereomarkazi butun sintez davomida saqlanib, (S)-levobupivakainni beradi."),
  "Stereomarkaz hech qaysi bosqichda buzilmaydi.", "Shuning uchun mahsulot enantiomer jihatdan toza.", ("Xiral boshlang'ich moddadan toza enantiomer olish qanday ataladi?", ["Xiral manbadan sintez (enantiospetsifik)", "Rasemik sintez", "Ajratish"]), 'stereokimyo', taklif=False)
+
+# ===== 25-dekabr: rasmiy yechim (PDF) bilan qayta solishtirilgan tuzatmalar =====
+TUZ('1.1', m("Energiya sathlari", 6, "‹y4›\n\n1-model: ikkita alohida o'ra, har birining kengligi d. 2-model: bitta o'ra, kengligi 3d. $E_n = \\dfrac{n^2h^2}{8m_eL^2}$, shuning uchun 2-modelda sathlar 9 marta zichroq."),
+    i1="Qutidagi zarracha energiyasi quti uzunligiga qanday bog'liq?", i2="$E_n = \\dfrac{n^2h^2}{8m_eL^2}$: ikki model uchun L ni alohida qo'ying va $E_2/E_1$, $E_3/E_1$ nisbatlarini solishtiring.")
+TUZ('1.5', m("Uchta rezonans struktura", 3, "‹y5›"))
+OZ('1.6', '1.11')
+TUZ('1.8', m("ψ~1~ va ψ~2~ qiymatlari", 4.5, "ψ~1~(0) = 0; $\\psi_1(L/4) = \\sqrt{1/L}$; $\\psi_1(L/2) = \\sqrt{2/L}$\n\nψ~2~(0) = 0; $\\psi_2(L/4) = \\sqrt{2/L}$; ψ~2~(L/2) = 0"))
+TUZ('1.10', m("Zichlik grafigi", 3, "‹y7›\n\nGrafik L/2 ga nisbatan simmetrik; 0 va L da nol, L/4 atrofida 6/L, markazda 4/L."))
+TUZ('2.5', [m("η~elec~ ifodasi", 1, "$\\eta_{elec} = \\dfrac{P_{eff}}{P_{applied}} = \\dfrac{E_{th}}{E_{min}}$"), s("Pt va Fe~2~O~3~ uchun η~elec~", 1, 65, "%", 4), m("Eng samarali anod", 1, "IrO~x~ (E~min~ eng kichik)")],
+    i1="Quvvat P = E·I. Tok kuchi bir xil bo'lsa, u qisqaradi.", i2="Surat va maxrajga qaysi kuchlanishlar tushishini aniqlang, so'ng jadvaldagi E~min~ ni qo'ying.", kalit=("Tok kuchi bir xil bo'lsa, η~elec~ nimaga teng?", ["$E_{th}/E_{min}$", "$E_{min}/E_{th}$", "$E_{min} - E_{th}$"]))
+TUZ('2.6', [s("λ (TiO~2~)", 1, 413, "nm", 2), s("λ (CdS)", 1, 517, "nm", 2), s("λ (Si)", 1, 1127, "nm", 2), s("TiO~2~ ni faollashtiradigan ulush", 1, 1, "%", 150), s("CdS ni faollashtiradigan ulush", 1, 15, "%", 35), s("Si ni faollashtiradigan ulush", 1, 65, "%", 10)],
+    i1="Foton energiyasi taqiqlangan zonadan katta bo'lishi kerak.", i2="$\\lambda(\\mathrm{nm}) = \\dfrac{1240}{E(\\mathrm{eV})}$; ulushni 3-rasmdagi shtrixli (kumulyativ) chiziqdan o'qing.")
+TUZ('2.7', t("Ham anod, ham katod bo'la oladiganlar", 4, "ZrO~2~|ZnO|TiO~2~|WO~3~|CdS|Fe~2~O~3~|CdSe|Si", "ZrO~2~|ZnO|TiO~2~|CdS"),
+    i1="Yarimo'tkazgich zonalari suvning ikkala potensialini ham qamrab olishi kerak.", i2="2-rasmda yuqori uchi H^+^/H~2~ chizig'idan yuqorida, pastki uchi O~2~/H~2~O chizig'idan pastda bo'lganlarni ajrating.")
+OZ('2.8')
+TUZ('3.1', m("Tenglama", 1, "Ag^+^(aq) + Cl^−^(aq) → AgCl(s)\n\nKuzatuvchi ionlar (NO~3~^−^, H~3~O^+^) bilan yozilgan tenglashtirilgan tenglama ham qabul qilinadi."),
+    i1="Iqtibosda qaysi ikki eritma aralashtirilgani aytilgan?", i2="Cho'kmaga tushadigan ionlarnigina qoldirib, qisqa ionli tenglama yozing.", kalit=("AgCl cho'kishida qaysi ionlar ishtirok etadi?", ["Ag⁺ va Cl⁻", "Ag⁺ va NO₃⁻", "H⁺ va Cl⁻"]))
+TUZ('3.2', s("s", 3, 1.41e-5, "mol L^−1^", 30), i1="AgCl eriganda har bir moldan nechta Ag^+^ va Cl^−^ hosil bo'ladi?", i2="K~s1~ ni s orqali yozing; pK~s1~ jadvalda berilgan.", kalit=("AgCl uchun K~s~ va s orasidagi bog'lanish?", ["$K_s = s^2$", "$K_s = 4s^3$", "$K_s = 2s$"]))
+TUZ('3.3', [t("Chapdagi soha (pCl eng kichik)", 1, "[AgCl~2~]^−^(aq)|AgCl(s)|Ag^+^(aq)", "[AgCl~2~]^−^(aq)", oz=True), t("O'rtadagi soha", 1, "[AgCl~2~]^−^(aq)|AgCl(s)|Ag^+^(aq)", "AgCl(s)", oz=True), t("O'ngdagi soha (pCl eng katta)", 1, "[AgCl~2~]^−^(aq)|AgCl(s)|Ag^+^(aq)", "Ag^+^(aq)", oz=True)],
+    i1="pCl kichik degani xlorid konsentratsiyasi katta degani.", i2="Xlorid eng ko'p bo'lgan joyda kumush nechta xloridni biriktiradi, eng kam bo'lgan joyda-chi?", kalit=("pCl ortsa, [Cl⁻] qanday o'zgaradi?", ["Kamayadi", "Ortadi", "O'zgarmaydi"]))
+TUZ('3.4', [m("Tenglama", 1, "AgCl(s) + n NH~3~(aq) ⇌ [Ag(NH~3~)~n~]^+^(aq) + Cl^−^(aq)"), s("K", 2, 3.16e-3, "", 10)],
+    i1="Bu reaksiya ikki muvozanat yig'indisi: AgCl ning erishi va kompleks hosil bo'lishi.", i2="Reaksiyalar qo'shilsa, konstantalar ko'paytiriladi: $K = K_{s1}\\cdot\\beta_n$.", kalit=("Ikki reaksiya qo'shilganda konstantalar bilan nima qilinadi?", ["Ko'paytiriladi", "Qo'shiladi", "Bo'linadi"]))
+TUZ('3.5', s("n", 4, 2, ""), i1="Oxirgi qattiq zarracha yo'qolgan paytda muvozanat hali ham bajariladi.", i2="$K = \\dfrac{[\\mathrm{Ag(NH_3)}_n^+][\\mathrm{Cl^-}]}{[\\mathrm{NH_3}]^n}$ ni logarifmlab, n ni toping.")
+TUZ('3.6', m("Tenglama", 2, "[Ag(NH~3~)~2~]^+^(aq) + 2 H^+^(aq) + Cl^−^(aq) → AgCl(s) + 2 NH~4~^+^(aq)"),
+    i1="Kislota qo'shilganda ammiakka nima bo'ladi?", i2="NH~3~ protonlanib bog'lanadi, kompleks parchalanadi va eritmadagi xlorid bilan qayta cho'kma beradi.", kalit=("Kislotali muhitda NH₃ nimaga aylanadi?", ["NH₄⁺", "N₂", "NO₃⁻"]))
+TUZ('3.7', [m("Tenglama", 3, "4 Ag(s) + 4 Cl^−^(aq) + O~2~(aq) + 2 H~2~O(l) → 4 AgCl(s) + 4 OH^−^(aq)"), s("K", 4, 2.93e35, "", 15)],
+    i1="Ikki yarim reaksiya: O~2~ ning OH^−^ gacha qaytarilishi va Ag ning Cl^−^ ishtirokida oksidlanishi.", i2="$E^\\circ(\\mathrm{AgCl/Ag}) = E^\\circ(\\mathrm{Ag^+/Ag}) + 0.06\\log K_{s1}$; so'ng $K = 10^{4\\Delta E/0.06}$.", kalit=("Bu reaksiyada nechta elektron almashinadi (O₂ koeffitsienti 1)?", ["4", "2", "1"]), teg="elektrokimyo, muvozanat")
+TUZ('3.8', [m("Ikkita tenglama", 1, "Ag^+^(aq) + Cl^−^(aq) → AgCl(s)\n\n2 Ag^+^(aq) + CrO~4~^2−^(aq) → Ag~2~CrO~4~(s)"), s("K~1~ (AgCl cho'kishi)", 0.5, 5.0e9, "", 5), s("K~2~ (Ag~2~CrO~4~ cho'kishi)", 0.5, 1.0e12, "", 3)],
+    i1="Ag^+^ eritmadagi ikki xil anion bilan cho'kma beradi.", i2="Cho'kish konstantasi eruvchanlik ko'paytmasiga teskari: $K = 1/K_s$.", kalit=("Cho'kish reaksiyasining konstantasi nimaga teng?", ["$1/K_s$", "$K_s$", "$K_s^2$"]))
+TUZ('3.9', [t("A qattiq modda", 1, "AgCl|Ag~2~CrO~4~|Ag~2~O|AgNO~3~", "AgCl", oz=True), t("B qattiq modda (qizil)", 1, "AgCl|Ag~2~CrO~4~|Ag~2~O|AgNO~3~", "Ag~2~CrO~4~", oz=True)],
+    i1="Darhol hosil bo'ladigan cho'kma qaysi tuz bo'lishi mumkin?", i2="Rangiga qarang: ulardan biri oq, ikkinchisi qizil.", kalit=("Qaysi kumush tuzi g'isht-qizil rangli?", ["Kumush xromat", "Kumush xlorid", "Kumush nitrat"]))
+TUZ('3.10', s("C~Cl~", 3, 0.011, "mol L^−1^", 4), i1="Qizil cho'kma paydo bo'lganda xloridning hammasi titrlangan deb hisoblanadi.", i2="$C_{Cl}\\cdot V_0 = C_{Ag}\\cdot V_{Ag}$", kalit=("Ekvivalentlik nuqtasida qaysi tenglik bajariladi?", ["n(Ag⁺) = n(Cl⁻)", "n(Ag⁺) = 2n(Cl⁻)", "[Ag⁺] = 0"]))
+TUZ('3.11', s("V~Ag(min)~", 4, 7.4e-6, "mL", 15), i1="Cho'kma ionlar ko'paytmasi K~s1~ ga yetganda paydo bo'ladi.", i2="Hajm juda kichik, shuning uchun [Cl^−^] ≈ C~Cl~; umumiy hajm ≈ 20.5 mL.", kalit=("Cho'kish qachon boshlanadi?", ["$[\\mathrm{Ag^+}][\\mathrm{Cl^-}] = K_{s1}$ bo'lganda", "[Ag⁺] = [Cl⁻] bo'lganda", "Birinchi tomchidan oldin"]))
+TUZ('3.12', [s("[Cl^−^]~res~", 5, 2.49e-6, "mol L^−1^", 6), m("Nega yaxshi indikator", 1, "[Cl^−^]~res~ ≪ C~Cl~: Ag~2~CrO~4~ cho'ka boshlaganda xloridning deyarli hammasi cho'kib bo'lgan.")],
+    i1="Avval Ag~2~CrO~4~ cho'ka boshlaydigan [Ag^+^] ni toping.", i2="$[\\mathrm{Ag^+}] = \\sqrt{K_{s2}/[\\mathrm{CrO_4^{2-}}]}$ (xromatning suyulishini hisobga oling), so'ng $[\\mathrm{Cl^-}] = K_{s1}/[\\mathrm{Ag^+}]$.", kalit=("Ikkala cho'kma birga bo'lganda [Cl⁻] nimadan topiladi?", ["$K_{s1}/[\\mathrm{Ag^+}]$", "$\\sqrt{K_{s1}}$", "$K_{s2}/[\\mathrm{Ag^+}]$"]))
+TUZ('4.1', [t("A", 3, "KNO~3~|NaNO~3~|Ca(NO~3~)~2~|LiNO~3~|Mg(NO~3~)~2~", "KNO~3~", oz=True), t("B", 3, "KNO~3~|NaNO~3~|Ca(NO~3~)~2~|LiNO~3~|Mg(NO~3~)~2~", "Ca(NO~3~)~2~", oz=True)],
+    i1="Toza nitrat uchun metallning molyar massasini uning massa ulushidan ifodalang.", i2="$M(\\mathrm{M}) = \\dfrac{62m\\,w}{1-w}$ (m — metall valentligi). Qo'shimcha miqdorini ikkala nitrat uchun ham sinab ko'ring.")
+TUZ('4.2', [s("A ning massa ulushi", 4.5, 74.5, "%", 2), s("B ning massa ulushi", 4.5, 25.5, "%", 5)],
+    i1="E aralashma massasini massaning saqlanish qonunidan toping.", i2="Ikkala nitrat ham qizdirilganda nitrit va O~2~ beradi: n(O~2~) uchun x noma'lumli tenglama tuzing.", kalit=("2 mol KNO₃ qizdirilganda necha mol O₂ ajraladi?", ["1", "2", "0.5"]))
+TUZ('4.3', [t("C", 1, "K~2~CO~3~|KCl|K~2~SO~4~|KOH|K~3~PO~4~", "K~2~CO~3~", oz=True), t("D", 1, "CaCO~3~|CaSO~4~|Ca(OH)~2~|CaCl~2~|Ca~3~(PO~4~)~2~", "CaCO~3~", oz=True), m("Tenglama", 2, "Ca(NO~3~)~2~ + K~2~CO~3~ → 2 KNO~3~ + CaCO~3~↓"), m("Hisob: D ning molyar massasi", 4, "n(KNO~3~) = 383.8/101 = 3.8 mol → n(D) = 1.9 mol → M(D) = 190/1.9 = 100 g mol^−1^ → anion 60 g mol^−1^: CO~3~^2−^")],
+    i1="D tarkibida kalsiy bor. Uning molini hosil bo'lgan KNO~3~ molidan toping.", i2="M(D) dan kalsiyning molyar massasini ayiring: qolgan massa qaysi anionga mos?")
+TUZ('4.4', [m("1-reaksiya", 1, "2 HI + H~2~SO~4~ → I~2~ + SO~2~ + 2 H~2~O"), m("2-reaksiya", 1, "2 Cu + I~2~ → 2 CuI"), m("3-reaksiya", 1, "2 I^−^ + Cl~2~ → 2 Cl^−^ + I~2~"), m("4-reaksiya", 1, "2 NO~3~^−^ + 6 I^−^ + 8 H^+^ → 3 I~2~ + 2 NO + 4 H~2~O\n\nyoki 2 NO~3~^−^ + 2 I^−^ + 4 H^+^ → I~2~ + 2 NO~2~ + 2 H~2~O"), m("5-reaksiya", 1, "IO~3~^−^ + 5 I^−^ + 6 H^+^ → 3 I~2~ + 3 H~2~O")],
+    i1="Har reaksiyada yod qaysi oksidlanish darajasidan qaysi biriga o'tyapti?", i2="Oksidlovchilarni matndan toping: H~2~SO~4~, I~2~ (mis uchun), Cl~2~, NO~3~^−^, IO~3~^−^.")
+TUZ('4.8', s("K°", 12, 695, "", 6), i1="Organik fazadagi yoddan ekstraksiya konstantasi orqali suvdagi erkin I~2~ ni toping.", i2="Suvli fazani titrlash I~2~ + I~3~^−^ yig'indisini beradi; I^−^ ni esa KI ning umumiy molidan I~3~^−^ ni ayirib topasiz.")
+TUZ('5.1', [m("Stereoizomerlar va masofalar", 2, "‹y13›"), t("Taqqoslash", 1, "d~trans~ > d~cis~|d~trans~ = d~cis~|d~trans~ < d~cis~", "d~trans~ > d~cis~", oz=True)])
+TUZ('5.5', m("Isbot va β", 5, "$K_t = \\dfrac{[\\mathrm{CM_{trans}}]}{[\\mathrm{C}][\\mathrm{M_{trans}}]}$ va $[\\mathrm{M_{trans}}]_0 = [\\mathrm{CM_{trans}}] + [\\mathrm{M_{trans}}]$ dan $[\\mathrm{CM_{trans}}] = [\\mathrm{M_{trans}}]_0\\dfrac{K_t[\\mathrm{C}]_0}{1+K_t[\\mathrm{C}]_0}$, demak **β = K~t~·[M~trans~]~0~**"))
+TUZ('5.6', s("K~t~", 5, 191, "", 20), i1="5.5 dagi ifodaning teskarisini oling: 1/ΔA nimaga chiziqli bog'liq?", i2="$\\dfrac{1}{\\Delta A} = \\dfrac{1}{\\alpha\\beta}\\left(\\dfrac{1}{[\\mathrm{C}]_0} + K_t\\right)$; demak K~t~ = kesma / qiyalik. Grafikdagi Y va Z nuqtalardan foydalaning.", kalit=("1/ΔA – 1/[C]₀ grafigida K~t~ nimaga teng?", ["kesma / qiyalik", "qiyalik / kesma", "qiyalik"]), teg="muvozanat, spektroskopiya")
+TUZ('5.8', [t("Zarur shart", 2, "M~cis~ ning siklodekstrin ichida juda sekin izomerlanishi|Erkin M~cis~ ning juda sekin izomerlanishi|CM~cis~ ning juda barqarorligi|CM~trans~ ning juda barqarorligi", "M~cis~ ning siklodekstrin ichida juda sekin izomerlanishi"), m("Asoslash", 1, "$k_{obs} \\simeq \\dfrac{\\gamma}{1+K_c[\\mathrm{C}]}$ bo'lishi uchun γ ≫ δ·k~2~[C]~0~, ya'ni k~2~ ≈ 0. Shunda $t_{1/2} = \\dfrac{\\ln2}{k_{obs}} = \\dfrac{\\ln 2}{\\gamma}(1+K_c[\\mathrm{C}]_0)$.")],
+    i1="$t_{1/2} = \\ln2/k_{obs}$. Berilgan ifodada qaysi had yo'qolgan?", i2="5.7 dagi suratda k~2~ bilan boradigan had juda kichik bo'lishi kerak. k~2~ qaysi jarayonning konstantasi?")
+TUZ('5.9', [m("Regressiya tenglamasi", 2, "$t_{1/2} = 3.1 + 936[\\mathrm{C}]_0$ (kesma va qiyalik ±20 %)"), s("K~c~", 3, 302, "", 15)],
+    i1="5.8 dagi ifoda [C]~0~ ga nisbatan to'g'ri chiziq beradi.", i2="Kesma = ln2/γ, qiyalik = (ln2/γ)·K~c~. K~c~ ni ulardan toping.")
+TUZ('6.1', m("Protonlarni belgilash", 4, "‹y20›\n\na — NH~2~; b — OCH~3~; c — NH~2~ ga yaqin ikki CH~2~ (NCH~2~CH~2~); d — polimer zanjiridagi OCH~2~CH~2~."))
+TUZ('6.2', [m("n ifodasi", 3, "$n = \\dfrac{A_{OC_2H_4}/4}{A_{OCH_3}/3}$, bunda $A_{OC_2H_4} = A_d - 0.6$"), s("n", 1, 111, "", 2)])
+TUZ('6.3', [m("Oraliq mahsulot", 4, "‹y22›\n\nyoki ikkinchi karbonilga hujum qilgan shakl:\n\n‹y23›"), t("G gazi", 1, "CO~2~|CO|N~2~|H~2~|NH~3~", "CO~2~", oz=True)])
+TUZ('6.4', [t("Yuqoridagi spektr", 1, "1|2|3", "2"), t("O'rtadagi spektr", 1, "1|2|3", "3"), t("Pastdagi spektr", 1, "1|2|3", "1")],
+    i1="Karbonil sohasini (1650–1850 cm^−1^) solishtiring.", i2="1 birikmada C=O umuman yo'q; angidrid va amid karbonillari turli joyda yutadi.")
+TUZ('6.5', [m("Tanlangan signallar", 3, "‹y25›\n\nε (4H, OC~2~H~4~) va α, β, γ, δ dan kamida bittasi."), m("Hisob", 5, "χ = 622/(4·111) = 1.4; m = A~β~/(5χ) = 119/(5·1.4) = 17"), s("M~n~", 2, 9.41, "kg mol^−1^", 1.5)],
+    i1="Avval YaMR yuzasi bilan protonlar soni orasidagi o'tish koeffitsientini n dan toping.", i2="ε signali bitta OC~2~H~4~ bo'g'inida 4 protonga mos. Oxirgi guruhlar massasini ham qo'shing.")
+TUZ('6.6', [t("3a", 0.7, "X|Y|Z", "Z"), t("3b", 0.7, "X|Y|Z", "Y"), t("3c", 0.6, "X|Y|Z", "X")],
+    i1="Reaksiya qancha uzoq davom etsa, zanjir shuncha uzun.", i2="SEC da katta molekulalar kolonkadan ertaroq chiqadi (V~e~ kichik).")
+TUZ('6.7', [s("V~e~(X)", 1, 6.18, "mL", 0.3), m("Kalibrlash tenglamasi", 4, "‹y28›\n\nlog M = 9.05 − 1.26·V~e~"), s("M~n~(X)", 1, 18.3, "kg mol^−1^", 8), s("m", 3, 51, "", 8)],
+    i1="3-rasmdagi standartlar bo'yicha log M – V~e~ chizig'ini tuzing.", i2="X cho'qqisining M~n~ qiymatidan 1 blokning massasini (44n + 75) ayiring va takrorlanuvchi bo'g'in massasiga (262) bo'ling.")
+TUZ('6.8', [m("5", 2, "‹y30›\n\n(yuqoridagi tuzilish — ε-kaprolakton; pastdagisi — 7)"), m("7", 2, "Oxirida –NH~2~ guruhi bo'lgan A–B blok-sopolimer: H~3~C–(OC~2~H~4~)~n~–O–[CO(CH~2~)~5~O]~p−1~–CO(CH~2~)~5~–NH~2~"), m("8", 2, "‹y31›")])
+TUZ('6.9', [t("A blok", 1, "gidrofob|gidrofil", "gidrofil"), t("B blok", 1, "gidrofob|gidrofil", "gidrofob"), t("C blok", 1, "gidrofob|gidrofil", "gidrofil"), m("Mitsella", 2, "‹y33›\n\nGidrofob B bloklari yadroda, gidrofil A va C tashqarida.")])
+TUZ('7.1', m("B", 4, "‹y201›\n\nA (5,5′′-dimetilterpiridin) LDA bilan ikki CH~3~ guruhidan deprotonlanadi: B — dilitiy tuzi, Li–CH~2~–terpiridin–CH~2~–Li."),
+    i1="LDA kuchli asos: A dagi eng kislotali C–H bog'lari qaysilar?", i2="LDA dan 2 ekvivalent olingan, demak molekulaning ikki uchida bir xil o'zgarish boradi.", kalit=("LDA (2 ekv.) A bilan nima qiladi?", ["Ikkala CH₃ ni deprotonlaydi", "Piridin azotini metillaydi", "Halqani qaytaradi"]))
+TUZ('7.2', [m("E", 4, "‹y36›\n\nTHP himoyasi olib tashlangan diol."), m("F", 4, "‹y37›\n\nDimezilat."), m("G", 4, "‹y38›\n\nDibromid.")])
+SV('7.4', 1, nomi="MsCl nima hosil qiladi")
+TUZ('7.6', m("O'tish holati", 5, "‹y39›\n\nBr va OMs uglerodning qarama-qarshi tomonlarida (180°), ikkala bog' uzuq chiziq bilan; umumiy zaryad −1."))
+TUZ('7.7', [m("Cu(0) konfiguratsiyasi", 2, "[Ar]4s^1^3d^10^"), t("J dagi Cu ning oksidlanish darajasi", 1, "0|+1|+2|+3", "+1", oz=True), m("J dagi Cu ning konfiguratsiyasi", 2, "[Ar]3d^10^")])
+TUZ('7.8', [t("L dagi Cu geometriyasi", 2, "oktaedr|tetraedr|kvadrat-tekis|trigonal bipiramida", "tetraedr"), m("d-sathlar va ularning to'ldirilishi", 4, "‹y42›\n\nTetraedrik maydon: pastda 2 ta, yuqorida 3 ta sath; 10 ta elektron hammasini juftlab to'ldiradi."), s("S", 2, 0, "")],
+    i1="Cu ning oksidlanish darajasi 7.7 da topilgan: d-elektronlar nechta?", i2="Tetraedrik maydonda d-sathlar 2 (past) va 3 (yuqori) ga ajraladi. Juftlashmagan elektron qoladimi?", kalit=("d¹⁰ ionda nechta juftlashmagan elektron bor?", ["0", "1", "2"]))
+TUZ('7.10', [s("Cu^I^N~4~ dagi elektronlar", 2, 18, ""), s("Cu^I^N~5~ dagi elektronlar", 2, 20, ""), t("Cu^I^N~4~ kompleksi Cu^I^N~5~ ga qaraganda", 1, "barqarorroq|kamroq barqaror", "barqarorroq")],
+    i1="Har bir N donor atomi metallga 2 ta elektron beradi.", i2="Cu^+^ ning d-elektronlariga ligandlar bergan elektronlarni qo'shing va nodir gaz konfiguratsiyasi bilan solishtiring.")
+TUZ('7.11', m("Sxema", 5, "‹y45›"))
+TUZ('8.1', m("Inozitol", 2, "‹y47›"))
+TUZ('8.2', m("Optik faol stereoizomerlar", 6, "‹y48›"))
+OZ('8.3')
+TUZ('8.5', m("Eng barqaror konformatsiya va protonlar", 11, "‹y50›\n\nBeshta OH ekvatorial, bittasi aksial."))
+TUZ('8.7', m("4", 4, "‹y54›\n\nAsetonid: ikki qo'shni sis-OH atseton bilan himoyalangan."))
+TUZ('8.8', m("Qo'sh bog' va elektron effektlar", 3, "Elektron zichligi eng yuqori qo'sh bog' — bromdan uzoqdagisi. Br: −I effekt (strelka Br tomonga) va +M effekt (juft elektronlar halqaga)."),
+    i1="Brom bir vaqtda ikki xil elektron ta'sir ko'rsatadi: qaysilar?", i2="−I ta'sir masofaga qarab tez so'nadi. Qaysi qo'sh bog' bromga yaqinroq?")
+TUZ('8.9', m("5", 4, "‹y203›"))
+TUZ('8.10', s("5 ning stereoizomerlari soni", 2, 2, ""), i1="4 ning mavjud stereomarkazlari o'zgarmaydi.", i2="Epoksid halqa tekislikning nechta tomonidan hosil bo'lishi mumkin?")
+TUZ('8.11', [m("6", 3, "‹y204›"), m("6′", 3, "‹y205›")])
+TUZ('8.12', [m("8", 4, "‹y206›"), m("9", 4, "‹y207›")])
+TUZ('8.13', t("A sharoitlari", 2, "H~2~, Pd/C|K~2~CO~3~, HF|HCOOH, H~2~O|BF~3~·OEt~2~", "H~2~, Pd/C"), i1="9 da faqat bitta himoya guruhi qolgan. Qaysi biri?", i2="Benzil efirlari qanday uziladi?", kalit=("Benzil efiri (OBn) odatda qanday olib tashlanadi?", ["Gidrogenoliz bilan", "Ishqoriy gidroliz bilan", "Ftorid bilan"]))
+TUZ('8.14', [m("Qo'shimcha stereoizomer", 4, "‹y55›"), t("2 bilan munosabati", 2, "enantiomerlar|epimerlar|diastereoizomerlar|atropoizomerlar", "enantiomerlar")],
+    i1="Brom bo'lmasa, dien simmetrik bo'lib qoladi: epoksidlanish qaysi qo'sh bog'larda borishi mumkin?", i2="Hosil bo'lgan tuzilishning har bir stereomarkazini 2 niki bilan solishtiring.")
+SV('9.2', 2)
+TUZ('9.3', m("Kompleks", 4, "‹y58›"))
+TUZ('9.4', m("A", 3, "‹y60›\n\nε-NH~2~ benzaldegid bilan imin hosil qilgan."))
+TUZ('9.6', [m("B va C", 7, "‹y61›"), m("D va E", 6, "‹y62›"), m("F", 4, "‹y63›")])
+SV('9.7', 3)
+SV('9.8', 3)
+SV('9.9', [3, 6])
+TUZ('9.9', i1="F dan G ga o'tishda halqa yopiladi: amin tozilat guruhini siqib chiqaradi.", i2="Bu bosqichda reagentning vazifasi — ajralgan kislotani bog'lash. Qaysi reagentlar asos?", kalit=("F → G halqalanishida H reagenti nima vazifani bajaradi?", ["Asos", "Qaytaruvchi", "Oksidlovchi"]))
+TUZ('9.10', m("Levobupivakain", 4, "‹y64›\n\n(S)-1-butil-N-(2,6-dimetilfenil)piperidin-2-karboksamid"), i1="G dagi ikkilamchi amin oxirgi bosqichda nima bilan reaksiyaga kirishadi?", i2="1-brombutan aminni alkillaydi; stereomarkazga tegilmaydi.", kalit=("G ning qaysi atomi butillanadi?", ["Piperidin azoti", "Amid azoti", "Karbonil kislorodi"]))
+TUZ('9.11', m("Amid", 2, "‹y65›"), i1="Faqat α-NH~2~ hosilaga aylanadi, ε-NH~2~ erkin qoladi.", i2="Ikkala stereomarkazni ham ko'rsating: lizinniki (S) va Mosher kislotasiniki (S).", kalit=("Mosher kislotasi lizin bilan qanday bog' hosil qiladi?", ["Amid", "Murakkab efir", "Imin"]))
+TUZ('9.12', t("Mahsulotlar", 2, "Ikkita diastereoizomer|To'rtta diastereoizomer|Ikki enantiomerdan iborat rasemik aralashma|To'rtta birikma: ikkita enantiomer va ikkita diastereoizomer", "Ikkita diastereoizomer"),
+    i1="Rasemik lizinda nechta enantiomer bor, kislotada-chi?", i2="(R)-Lys–(S) va (S)-Lys–(S) mahsulotlari bir-birining ko'zgu aksimi?", kalit=("Xiral kislota faqat (S) shaklda bo'lsa, rasemat bilan nechta mahsulot beradi?", ["2", "4", "1"]))
+TUZ('9.13', t("Yaroqli usullar", 2, "YaMR spektroskopiyasi|Suyuqlik xromatografiyasi|Mass-spektrometriya|UB-ko'rinadigan spektroskopiya", "YaMR spektroskopiyasi|Suyuqlik xromatografiyasi"),
+    i1="Mahsulotlar diastereomerlar: ularning qaysi xossalari farq qiladi?", i2="Massalari bir xil, xromofori ham bir xil. Unda qaysi usullar ularni ajrata oladi?", kalit=("Diastereomerlarning massasi haqida qaysi gap to'g'ri?", ["Bir xil", "Har xil", "Biri ikki barobar katta"]))
+TUZ('7.4', i1="Keyingi bosqichda bromid ioni shu uglerodga hujum qiladi. OH guruhi bunga tayyormi?", i2="OH o'rnidan yomon ketadi. Mezil guruhi OH ga ulangach, uning ketishi osonlashadimi yoki qiyinlashadimi?", kalit=("OH guruhi S~N~2 da nega yomon ketadi?", ["OH⁻ kuchli asos", "OH⁻ juda katta", "OH⁻ oksidlovchi"]))
+TUZ('7.10', kalit=("Cu⁺ ning nechta d-elektroni bor?", ["10", "9", "8"]))

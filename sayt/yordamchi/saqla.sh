@@ -8,4 +8,4 @@ cp /home/claude/tarjimon_vazifa.md /home/claude/yechim_vazifa.md /home/claude/ic
 U=Olimpiada_arxivi_UZ/_ish; git add sayt $U/skript $U/kesim $U/navbat.json $U/fayllar.json Olimpiada_arxivi/IChO
 for f in $U/holat/*.done; do i=$(basename $f .done); for x in $f $U/qismlar/$i.md $U/atamalar/$i.md $U/muammolar/$i.md; do [ -e $x ] && git add $x; done; done
 for x in "$@"; do git add "$x"; done
-git diff --cached --quiet || git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "$IZ$T"; git pull -q --rebase --autostash origin main 2>/dev/null || true; git push -q origin HEAD:main; git log --oneline -1; ls $U/holat | grep -c done
+git diff --cached --quiet || git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "$IZ$T"; git push -q origin HEAD:main; git log --oneline -1; ls $U/holat | grep -c done

@@ -52,5 +52,5 @@ def tuzat_qol(kod, out, mas, yec, ild):
     def nom(n, x): MS[n]['nom'] = x
     def ulush(u):
         for m in out: m['ulush'] = (u or {}).get(m['n'])
-    exec(compile(open(f, encoding='utf-8').read(), f, 'exec'), dict(shart=toliq('shart'), kontekst=toliq('kontekst'), yechim=toliq('yechim'), kirish=lambda n, x: toliq('kirish')(n, x), almash=almash, ochir=ochir, kes=kes, qosh=qosh, kochir=kochir, nom=nom, ulush=ulush))
+    exec(compile(open(f, encoding='utf-8').read(), f, 'exec'), dict(shart=toliq('shart'), kontekst=toliq('kontekst'), yechim=toliq('yechim'), kirish=lambda n, x: toliq('kirish')(n, x), almash=almash, ochir=ochir, kes=kes, qosh=qosh, kochir=kochir, nom=nom, ulush=ulush, PT=PT, MS=MS, re=re))
     for x in xato: print('  TUZATMA XATO:', x)

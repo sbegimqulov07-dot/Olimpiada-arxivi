@@ -90,3 +90,57 @@ P('8.b', m('F, G, H, I', 4, "**F** va **G** — azid-alkin «klik» reaksiyasini
  "Klik-kimyoning asosi — azid va alkinning 1,3-dipolyar sikloqo'shilishi.", "Cu(I) kataliz 1,4-regioizomerni beradi.", ("Azid + alkin «klik» reaksiyasida qanday halqa hosil bo'ladi?", ["1,2,3-triazol", "Tetrazol", "Pirazol"]), 'organik sintez', taklif=False)
 P('8.c', m('J, K, L, M', 6, "**J** va **K** — keyingi klik-reaksiya mahsulotlari (har biri 1.5 ball); **L** va **M** — CO~2~CH~3~ guruhli triazol-oksazin tipidagi bitsiklik mahsulotlar (fenil guruh bilan, har biri 1.5 ball). Tuzilishlar rasmiy yechim rasmida."),
  "Ichki molekulyar klik-reaksiya bitsiklik tizim beradi.", "Stereokimyoni boshlang'ich epoksiddan kuzatib boring.", None, 'organik sintez, stereokimyo', taklif=False)
+
+# --- audit tuzatmalari ---
+TUZ('1.a', [m('Tezlik qonuni', 2.5, r"$$\text{Tezlik} = k\,(P_{\mathrm{NO}})^2 P_{\mathrm{H_2}}$$"), s('k', 0.5, 1.00e-7, 'torr^−2^ s^−1^', 3)])
+TUZ('1.b', [s("NO ning yo'qolish tezligi", 2, 0.80, 'torr s^−1^', 3)])
+TUZ('1d.ii', [t('Shart', 1.5, [r"$k_{-1} \ll k_2P_{H_2}$ bo'lsa", r"$k_{-1} \gg k_2P_{H_2}$ bo'lsa", r"$k_{-1} > k_2$ bo'lsa", r"$k_1 > k_{-1}$ bo'lsa"], [r"$k_{-1} \gg k_2P_{H_2}$ bo'lsa"])])
+TUZ('1.e', [t('Diagramma', 2.5, "a)|b)|c)|d)|e)|f)", "d)")], i1="Mexanizmda nechta bosqich (demak, nechta to'siq) bor?", i2="Tezlik qonunidan qaysi bosqich sekin ekanini aniqlang.")
+TUZ('2b.i', i2=r"Qolgan NH~3~ ning konsentratsiyasini teskari titrlashdan toping, so'ng $K_b$ ifodasini yeching.")
+TUZ('2b.ii', [m('SO~4~^2−^ muvozanati', 1.5, r"$\mathrm{SO_4^{2-} + H_2O \rightleftharpoons HSO_4^- + OH^-}$"), s('$K_b(\\mathrm{SO_4^{2-}})$', 1.5, 9.1e-13, '', 2),
+              m('NH~4~^+^ muvozanati', 1.5, r"$\mathrm{NH_4^+ + H_2O \rightleftharpoons NH_3 + H_3O^+}$"), s('$K_a(\\mathrm{NH_4^+})$', 1.5, 5.6e-10, '', 2)])
+TUZ('2b.iii', [t('Ekvivalentlik nuqtasida', 2, ['pH > 7.0', 'pH = 7.0', 'pH < 7.0'], ['pH < 7.0'])])
+TUZ('3.a', [s('ΔH', 7, 0.6544, 'kJ mol^−1^', 1)])
+TUZ('3.b', [s('ν', 4, 1.1428e14, 's^−1^', 1)], i1=r"$v=0 \to v=1$ o'tish energiyasi nimaga teng?", i2=r"$\nu = \Delta E/h$.")
+TUZ('3c.ii', [t('Mumkin bo\'lgan holatlar (n~1~, n~2~)', 1, ["(1,1)", "(1,1), (1,2), (2,1)", "(1,1), (1,2), (2,1), (2,2)", "(1,2), (2,1), (2,2)"], ["(1,1), (1,2), (2,1)"], oz=True),
+               s('Kinetik energiya, n = 1 va 1', 2, 11.6, 'eV', 2), s('Kinetik energiya, n = 1 va 2', 2, 1.4, 'eV', 4)],
+    i1="Avval foton energiyasini eV da hisoblang.", i2=r"Har bir $(n_1, n_2)$ uchun kerakli dissotsilanish energiyasini foton energiyasidan ayiring; manfiy chiqsa, holat mumkin emas.")
+TUZ('3.d', [s('$EA(\\mathrm{H_2^+})$', 5, -15.426, 'eV', 1)], i2=r"$H_2^+ + e^- \to H_2$ ni uchta ma'lum jarayondan yig'ing.")
+TUZ('4.f', i2=r"$\Delta H^\circ = \Delta G^\circ + T\Delta S^\circ$; $\Delta S^\circ$ ni jadvaldan, $\Delta G^\circ$ ni $\Delta_fG^\circ(\mathrm{H_2O})$ dan toping.")
+TUZ('4.g', [s('$T_H$', 4, 1800, 'K', 3)], i2=r"$T_C$ ni kelvinga o'tkazib, f qismdagi $\eta$ ni qo'ying.")
+TUZ('5.a', [m('(i) N~5~^+^: rezonans shakllar va geometriya', 5, "Uchta rezonans shakl; molekula V-simon (egilgan).\n\n‹m5›"),
+             m('(ii) siklik N~5~^−^: rezonans shakllar va geometriya', 3, "Beshta rezonans shakl; tekis beshburchak.\n\n‹m6›")],
+    i1="Har bir azotda oktet bajarilsin, formal zaryadlar imkon qadar kam va ajralgan bo'lsin.", i2="Kationda markaziy azotning taqsimlanmagan juftlariga, anionda elektronlarning delokallanishiga e'tibor bering.",
+    kalit=("N₅⁺ da nechta valent elektron bor?", ["24", "25", "26"]))
+TUZ('5.d', [m('Lyuis tuzilishlari va geometriya', 3, "‹m8›"), t('N~2~F~2~ dagi N gibridlanishi', 1, "sp|sp^2^|sp^3^", "sp^2^", oz=True), t('N~2~F^+^ dagi N gibridlanishi', 1, "sp|sp^2^|sp^3^", "sp", oz=True)],
+    kalit=("Gibridlanishni aniqlash uchun nimani sanash kerak?", ["σ-bog'lar va taqsimlanmagan juftlar sonini", "Faqat π-bog'lar sonini", "Faqat formal zaryadni"]))
+TUZ('5.f', [m('[N~5~]~2~[SnF~6~] olish tenglamasi', 0.75, "2 [N~5~^+^][SbF~6~^−^] + [Cs^+^]~2~[SnF~6~^2−^] → [N~5~^+^]~2~[SnF~6~^2−^] + 2 [Cs^+^][SbF~6~^−^]"),
+             t('1-reaksiya erituvchisi', 0.25, "suv|suvsiz HF|SO~2~", "suvsiz HF", oz=True),
+             m('[N~5~][B(CF~3~)~4~] olish tenglamasi', 0.75, "[N~5~^+^][SbF~6~^−^] + [K^+^][B(CF~3~)~4~^−^] → [N~5~^+^][B(CF~3~)~4~^−^] + [K^+^][SbF~6~^−^]"),
+             t('2-reaksiya erituvchisi', 0.25, "suv|suvsiz HF|SO~2~", "SO~2~", oz=True)])
+TUZ('5.g', [m('Dimer Sn~2~F~10~^2−^', 3, "Ikki SnF~6~ oktaedri qirra orqali (ikkita ko'prik F) birikkan.\n\n‹m9›"),
+             m('Tetramer Sn~4~F~20~^4−^', 3, "To'rtta oktaedr halqa hosil qiladi: har bir qo'shni juft bitta ko'prik F (uch) orqali bog'langan.")],
+    i2="Har bir Sn atrofida 6 ta F bo'lishi uchun nechta F umumiy bo'lishi kerakligini hisoblang.",
+    kalit=("Sn₂F₁₀²⁻ da koordinatsion soni 6 bo'lishi uchun nechta F ko'prik bo'ladi?", ["2", "1", "0"]))
+TUZ('6.d', [m('[Au(NH~3~)~2~]^+^', 1, "Chiziqli: [H~3~N–Au–NH~3~]^+^ (N atomlari orqali)."), m('[Au(S~2~O~3~)~2~]^3−^', 1, "Chiziqli: [O~3~S–S–Au–S–SO~3~]^3−^ (chetki S atomlari orqali).")],
+    i2="Au(I) ning elektron konfiguratsiyasi va ligandlar sonini hisobga oling.", kalit=("Au(I) ning d-elektronlari nechta?", ["10", "8", "9"]))
+TUZ('7.a', [m('A', 2, "1,4-siklogeksadien (Birch qaytarilishi).\n\n‹m12›"), m('S', 2, "Dixlorketen Cl~2~C=C=O."),
+             m('B', 2, "A ning bir qo'sh bog'iga [2+2] birikkan dixlorsiklobutanonli bitsiklik keton."), m('C', 2, "B dan ikkala Cl olib tashlangan bitsiklik siklobutanon."), m('D', 2, "Bayer–Villiger mahsuloti: siklogeksen bilan birikkan besh a'zoli lakton.")])
+TUZ('7.b', [m('E', 1.5, "sis-Diol: halqada OH va CH~2~CH~2~OH; (R,R) yoki ko'zgu aksida (S,S).\n\n‹m14›"),
+             t("E dagi konfiguratsiya (chizilgan enantiomerga mos)", 0.5, ["(R,R) yoki uning ko'zgu aksi (S,S)", "(R,S)", "(S,R)"], ["(R,R) yoki uning ko'zgu aksi (S,S)"], oz=True),
+             m('F', 1, "E ning diatsetati (ikkala OH → OCOCH~3~).")], yechim=None)
+TUZ('7.c', [m('G~1~', 1, "Dibromdiatsetat: trans-joylashgan ikki Br (birinchi diastereomer).\n\n‹m14›"), m('G~2~', 1, "Ikkinchi trans-dibromid diastereomeri (Br lar qarama-qarshi tomondan birikkan).")], yechim=None)
+TUZ('7.d', [m('H', 2, "Siklogeksa-1,3-dien hosilasi: diatsetat, atsetoksi va yon zanjir sis-holatda.\n\n‹m14›")])
+TUZ('7.e', [m('I', 2, "Endoperoksid diatsetat.\n\n‹m16›"), m('J', 2, "Tetraol C~8~H~14~O~4~ (siklogeksen halqali)."), m('K', 1, "J ning tetraatsetati."),
+             m('L va M', 2, "Qo'sh bog'ning sis-digidroksillanishidan hosil bo'lgan ikki diastereomer diol-tetraatsetat."), m('1a va 1b', 2, "Atsetatlar olib tashlangan ikki izomer geksaol.")],
+    kalit=("Singlet kislorod dien bilan qanday turdagi reaksiyaga kirishadi?", ["[4+2] sikloqo'shilish", "Radikal o'rin olish", "Elektrofil o'rin olish"]))
+TUZ('8.a', [m('B', 2, "Birlamchi OH tosillangan: Ph–CH(OH)–CH~2~OTs, (R).\n\n‹m19›"), m('C', 2, "(R)-stirol oksidi."),
+             m('D', 2, "2-azido-2-feniletanol (S).\n\n‹m21›"), m('E', 2, "2-azido-1-feniletanol (R).")], ball=8,
+    i1="TsCl (1 ekv.) qaysi gidroksil guruh bilan oson reaksiyaga kirishadi?", i2="Epoksidda azid ikki ugleroddan biriga hujum qiladi; fenil yonidagi markazda konfiguratsiya o'zgaradi.")
+TUZ('8.b', [m('F', 1, "D ning propargil efiri (azid saqlanadi).\n\n‹m23›"), m('G', 1, "E ning propargil efiri."),
+             m('H', 1, "F ning ichki molekulyar azid–alkin sikloqo'shilish mahsuloti (fenil N yonidagi uglerodda).\n\n‹m24›"), m('I', 1, "G dan hosil bo'lgan bitsiklik triazol (fenil O yonidagi uglerodda).")],
+    i2="Qizdirilganda bitta molekuladagi ikki funksional guruh o'zaro reaksiyaga kirishadi.",
+    kalit=("NaH + propargil bromid spirtni nimaga aylantiradi?", ["Propargil efirga", "Ketonga", "Alkil bromidga"]))
+TUZ('8.c', [m('J', 1.5, "D + DMAD dan triazol-dikarboksilat.\n\n‹m26›"), m('K', 1.5, "E + DMAD dan triazol-dikarboksilat."),
+             m('L', 1.5, "J ning ichki molekulyar lakton hosil qilish mahsuloti."), m('M', 1.5, "K ning ichki molekulyar lakton hosil qilish mahsuloti.")],
+    i1="Azid DMAD bilan sikloqo'shilib triazol hosil qiladi.", i2="NaH alkoksid beradi; u yaqindagi efir guruhiga hujum qiladi.")

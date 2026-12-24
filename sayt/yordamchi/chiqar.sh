@@ -4,6 +4,8 @@ set -e
 IZ="$1"; shift
 W=/home/claude/kimyo-mock/icho; N=/home/claude/nashr/icho
 for f in app.js app.css index.html tokens.css; do cp $W/$f $N/$f; done; mkdir -p $N/fonts $N/img $N/data; cp $W/fonts/* $N/fonts/
+# brauzer eski kodni ushlab qolmasligi uchun versiya belgisi
+v=$(cat $N/app.js $N/app.css $N/tokens.css | md5sum | cut -c1-8); sed -i -E "s#(app\.js|app\.css|tokens\.css)(\?v=[0-9a-f]+)?\"#\1?v=$v\"#g" $N/index.html
 for k in "$@"; do python3 -c "import json;json.load(open('$W/data/$k.json'))"; cp $W/data/$k.json $N/data/$k.json; rm -rf $N/img/$k; cp -r $W/img/$k $N/img/$k; done
 python3 - <<'P'
 import glob, json, os, sys

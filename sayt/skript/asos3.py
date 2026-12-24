@@ -11,7 +11,7 @@ def yasa(kod):
     def ol(x, tur=''):
         r = []; b = None
         for q in x.split(','):
-            g = re.fullmatch(r'\s*([my]):(\d+)(?:-(\d+))?\s*', q)
+            g = re.fullmatch(r'\s*([a-z]):(\d+)(?:-(\d+))?\s*', q)
             if not g: xato.append('tushunarsiz oraliq: ' + q); continue
             L = F[g[1]]; i, j = int(g[2]), int(g[3] or g[2])
             if j > len(L) or i > j: xato.append(f'oraliq xato: {q} (fayl {len(L)} qator)'); continue
@@ -45,6 +45,7 @@ def yasa(kod):
             y = re.sub(r'^\s*(?:<!--.*?-->\s*)*(?:#{2,4}\s*)?(?:\*\*)?\(?' + r'(?:\d+(?:[.-]\d+)*[a-z]?|[a-zA-Z]|[ivx]+)' + r'(?:\*\*)?[).:](?:\*\*)?\s+', '', p['yechim_md'], count=1); p['yechim_md'] = tozalash.tozala(re.sub(r'^\s*\**\s*(?:YECHIM|Yechim)\s*:?\s*\**\s*$', '', y, flags=re.M))
     # hech qaysi bo'limga kirmagan matnli qatorlar
     for k, L in F.items():
+        if k not in 'my': continue
         bosh = min([i for f, i in ish if f == k] or [1]); ox = max([i for f, i in ish if f == k] or [0]); qol = [i for i in range(bosh, ox + 1) if (k, i) not in ish and L[i - 1].strip() and not re.fullmatch(r'\s*(?:<!--.*?-->|#+ .*|-{3,}|\**YECHIM\**:?)\s*', L[i - 1])]
         if qol:
             g = []; 

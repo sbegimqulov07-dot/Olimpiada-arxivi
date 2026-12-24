@@ -392,8 +392,8 @@ Ogohlantirish: xato belgilangan katakchalar jarima ballariga olib keladi.
 
 | Modda | Ishlatilishi mumkin | Modda | Ishlatilishi mumkin |
 |---|---|---|---|
-| [[RASM:15:70-82]] | ☑ | [[RASM:15:70-82]] | |
-| [[RASM:15:86-100]] | | [[RASM:15:86-100]] | |
+| ![Asl manba, 15-bet](IChO2013_nazariy_masalalar_va_yechimlar_UZ_rasmlar/r201_b15.png) | ☑ | ![Asl manba, 15-bet](IChO2013_nazariy_masalalar_va_yechimlar_UZ_rasmlar/r202_b15.png) | |
+| ![Asl manba, 15-bet](IChO2013_nazariy_masalalar_va_yechimlar_UZ_rasmlar/r203_b15.png) | | ![Asl manba, 15-bet](IChO2013_nazariy_masalalar_va_yechimlar_UZ_rasmlar/r204_b15.png) | |
 
 <!-- sahifa 16 -->
 

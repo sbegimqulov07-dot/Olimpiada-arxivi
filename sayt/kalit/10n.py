@@ -81,3 +81,53 @@ P('9.e', s('K', 8, 4.4e2, 'L mol^-1', 10),
  "Kimyoviy siljishdan kompleksdagi ulushni (f = 0.625) toping.", "$K = \\dfrac{[\\mathrm{HTAB}]_0f}{([\\mathrm{HTAB}]_0(1-f))^2}$.", None, 'muvozanat, YaMR', taklif=False)
 P('9.f', [s('ΔS°', 4, -7.5, 'J K^-1 mol^-1', 10), s('ΔH°', 4, -17, 'kJ mol^-1', 10)],
  "Ikki haroratdagi K dan $\\Delta G^\\circ$ larni hisoblang.", "$\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$ sistemasini yeching.", None, 'termodinamika')
+
+# --- audit tuzatmalari ---
+TUZ('1.b', [s("Argonning mol ulushi x", 4, 1.14, '%', 2)])
+TUZ('1.d', i2="Diagrammada har bir o'tishning boshlang'ich va oxirgi sathi energiyasini o'qib, farqini oling.")
+TUZ('1.e', i2="Reaksiya kleveit tarkibidagi elementda, tabiiy sharoitda bora oladimi va geliy beradimi — tekshiring.")
+TUZ('1.f', i2="Barqaror birikmasi yo'q gaz faqat uzoq yashovchi tabiiy radioizotopdan to'planadi; massa soni saqlanishini ham tekshiring.")
+TUZ('1.e', [t('Tenglama', 1, ['[A] ^238^U → ^234^Th + α', '[B] UHe~2~ → U + 2He', '[C] ^240^U → ^240^Np + β^−^', '[D] ^235^U + n → ^95^Y + ^139^I + 2n'], ['[A] ^238^U → ^234^Th + α'])])
+TUZ('1.f', [t('Tenglama', 1, ['[A] ArF~2~ → Ar + F~2~', '[B] ArXe → Ar + Xe', '[C] ^40^K → ^40^Ar + ε/β^+^ (elektron qamrab olish / pozitron chiqarish)', '[D] ^126^I → ^126^Ar + β^−^'], ['[C] ^40^K → ^40^Ar + ε/β^+^ (elektron qamrab olish / pozitron chiqarish)'])])
+TUZ('2.a', [s('Yacheykadagi Na^+^ soni', 1, 4, ''), s('Yacheykadagi Cl^−^ soni', 1, 4, ''), s("Na^+^ ning koordinatsion soni", 1, 6, ''), s("Cl^−^ ning koordinatsion soni", 1, 6, '')],
+    i2="Koordinatsion son — ionga eng yaqin turgan qarama-qarshi ishorali ionlar soni.")
+TUZ('2.b', [s('Zichlik', 4, 2.14e3, 'kg m^-3', 2)])
+TUZ('2.c', [m('A bosqich tenglamasi', 2, "Na(q) + ½Cl~2~(g) → NaCl(q)"), m('F bosqich tenglamasi', 2, "NaCl(q) → Na^+^(g) + Cl^−^(g)")])
+TUZ('2.e', [m('A', 1, "CaO"), m('B', 1, "CO~2~"), m('C', 1, "NaHCO~3~"), m('D', 1, "NH~4~Cl"), m('E', 1, "Ca(OH)~2~")])
+_A = '[A] Xlorid ionlarining bir qismi kaliy permanganat bilan reaksiyaga kirishib, KKS da xatolikka olib keladi.'
+TUZ('3.c', [t('Sabab', 1, [_A, '[B] Xlorid ionlarining bir qismi dinatriy oksalat bilan reaksiyaga kirishib, KKS da xatolikka olib keladi.', '[C] Xlorid ionlarining bir qismi namunaviy eritmadagi organik birikmalar bilan reaksiyaga kirishib, KKS da xatolikka olib keladi.', "[D] Titrlash vaqtida rang paydo bo'lib, KKS da xatolikka olib keladi."], [_A])])
+TUZ('4.b', [s("To'liq zaryadlangan anod massasi", 2, 10.71, 'g', 1), s('Razryadlangan anod massasi', 1, 10.00, 'g', 1)])
+TUZ('4.d', [m('Gaz formulasi', 1, "H~2~ (yoki H~2~ va O~2~)")])
+P('5.a', [s('ΔE~A1~', 1, 15.4, 'eV', 1), s('ΔE~A2~', 1, 0.8, 'eV', 15)],
+ "Eng katta kinetik energiyali fotoelektron qaysi tebranish holatiga mos kelishini o'ylang.", "$h\\nu = IE + E_\\mathrm{kin}$; spektrdagi qo'shni cho'qqilar ketma-ket tebranish sathlariga mos.", None, 'spektroskopiya')
+TUZ('5.d', i2="H~2~ dan H + H^+^ + e^−^ ga ikki yo'l bilan boring va energiyalarni tenglang.")
+TUZ('5.e', i2="Avval bog'ni uzing, so'ng bitta atomni ionlang, ikkinchisini qo'zg'ating.")
+TUZ('6.a', [m('Izomerlar', 5, "Benzil metil efir, etil fenil efir, 2-metilanizol, 3-metilanizol, 4-metilanizol (har biri 1 ball; noto'g'ri izomer uchun −1 ball).\n\n‹m8 b21›")])
+TUZ('6.b', [m('Izomerlar', 4, "2-feniletanol, (R)-1-feniletanol, (S)-1-feniletanol, benzil metil efir (har biri 1 ball; noto'g'ri izomer uchun −1 ball).\n\n‹m9 b22›")],
+    i1="KMnO~4~ halqaga bog'langan qaysi yon zanjirlarni –COOH gacha oksidlaydi?", i2="Halqada bitta yon zanjirli izomerlarni ko'rib chiqing; stereoizomerlarni unutmang.")
+TUZ('6.c', [m('Izomerlar', 6, "2-metilbenzil spirt, 3-metilbenzil spirt, 2-etilfenol, 3-etilfenol, 2-metilanizol, 3-metilanizol (har biri 1 ball).\n\n‹m10 b22›")])
+TUZ('6.d', [m('A', 1, "Benzil metil efir: {{smi:COCc1ccccc1|benzil metil efir}}"),
+    m('B (barcha izomerlar)', 2, "2-metilanizol va 3-metilanizol: {{smi:COc1ccccc1C|2-metilanizol}} {{smi:COc1cccc(C)c1|3-metilanizol}}"),
+    m('C (barcha izomerlar)', 4, "2-feniletanol va 4-metilbenzil spirt: {{smi:OCCc1ccccc1|2-feniletanol}} {{smi:Cc1ccc(CO)cc1|4-metilbenzil spirt}}"),
+    m('D (barcha izomerlar)', 4, "2,6-dimetilfenol va 3,5-dimetilfenol: {{smi:Cc1cccc(C)c1O|2,6-dimetilfenol}} {{smi:Cc1cc(C)cc(O)c1|3,5-dimetilfenol}}")],
+    i1="Natriy va FeCl~3~ sinamalari yordamida efir, spirt va fenolni ajrating.", i2="Monoxlor hosilalari soni halqadagi o'rinbosarlarning joylashuvini beradi.")
+TUZ('7.a', [m('B tuzilish', 2, "Musbat zaryad NHR^1^ azotida (C=N^+^HR^1^), H~2~N va NHR^2^ oddiy bog' bilan.\n\n‹m13 b23›"), m('C tuzilish', 2, "Musbat zaryad NHR^2^ azotida (C=N^+^HR^2^), H~2~N va NHR^1^ oddiy bog' bilan.")])
+TUZ('7.b', [m('D', 3, "3 dan ramkadagi OH chiqib ketib hosil bo'lgan keton (yon zanjirda –CH(OH)–COO^−^ saqlanadi):\n\n‹m108 b24›"),
+    m('E', 3, "D ning retro-aldol parchalanishidan qolgan siklik keton:\n\n‹m109 b24›"), m('F', 3, "Glioksilat, OHC–COO^−^:\n\n‹m110 b24›")],
+    i1="Eliminirlanishdan hosil bo'lgan enol ketonga tautomerlanadi.", i2="Retro-aldolda karbonilga nisbatan α va β uglerodlar orasidagi bog' uziladi.")
+TUZ('7.c', [m('L-arginindan kelgan uglerodlar', 6, "6 ta uglerod: guanidin uglerodi; ortoefir (O^−^ tutgan) uglerod; unga bog'langan CH(OH); azot bilan bog'langan to'rtlamchi C; unga qo'shni CH; azot va OH tutgan CH.\n\n‹m16 b24›")],
+    i2="Izopentenil difosfat 5 uglerodli bo'lak beradi; guanidinli uglerod zanjirini toping.", kalit=("Tetrodotoksinning qaysi qismi argininda tayyor holda bor?", ["Guanidin guruhi", "Gidroksimetil guruhi", "Ortoefir kislorodlari"]))
+TUZ('7.d', [m('G (stereokimyosi bilan)', 5, "‹m18 b25›")])
+TUZ('8.a', [m('a-1: nylon-6,6 tuzilishi', 2, "HO–[CO(CH~2~)~4~CO–NH(CH~2~)~6~NH]~n~–H"), s('a-2: X', 4, 48.50, '', 0.2), s('a-3: p', 3, 0.97938, '', 0.005)],
+    i1="Zveno massasini va oxirgi guruhlar (suv) massasini hisobga oling.", i2="Ekvimolyar aralashmada r = 1; Carothers tenglamasini qo'llang.")
+TUZ('8.b', [m('b-1: oligoefir tuzilishi', 4, "HO(CH~2~)~4~O–[CO(CH~2~)~4~CO–O(CH~2~)~4~O]~5.00~–H"), s('b-2: W', 7, 27.0, 'g', 1)])
+TUZ('9.a', [t('C-2 konfiguratsiyasi', 1, 'R|S', 'R'), t('C-5 konfiguratsiyasi', 1, 'R|S', 'R'), m('Ochiq zanjirli shakl', 2, "‹m21 b29›")])
+TUZ('9.b', [m('Konformatsiya va to\'liq formula', 2, "^4^C~1~ kreslo; C-1 dagi OH aksial (α), qolgan OH guruhlari va CH~2~OH ekvatorial.\n\n‹m107 b30›")],
+    i2="α-anomerda C-1 dagi OH va C-5 dagi CH~2~OH halqaning qarama-qarshi tomonlarida turadi.")
+SV('9.d', 1)
+TUZ('9.e', i1="Kuzatilgan siljish erkin va bog'langan holatlarning o'rtacha tortilgan qiymati.")
+# birliklar ko'rinishi
+import re
+for _o in K.values():
+    for _f in _o['maydonlar']:
+        if _f['tur'] == 'son': _f['birlik'] = re.sub(r'\^(−|-)?(\d)\b', lambda z: '^' + ('−' if z[1] else '') + z[2] + '^', _f['birlik'].replace('^−1^', '^-1'))

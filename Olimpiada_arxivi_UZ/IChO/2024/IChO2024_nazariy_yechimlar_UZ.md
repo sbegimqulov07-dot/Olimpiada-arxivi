@@ -1348,7 +1348,7 @@ Odatiy oligomerlash reaksiyasida toluol erituvchisida etenni oligomerlashning mu
 
 ![Asl manba, 57-bet](IChO2024_nazariy_yechimlar_UZ_rasmlar/r020_b57.png)
 
-*Q: 1-metil-4-propilbenzol (p-propiltoluol).*
+*Q: 1-butil-4-metilbenzol (p-butiltoluol).*
 
 −1 ball, agar multipletlik noto'g'ri BO'LSA YOKI alkil zanjir uzunligi noto'g'ri bo'lsa\
 −1 ball, agar halqadagi o'rinbosarlar holati noto'g'ri bo'lsa

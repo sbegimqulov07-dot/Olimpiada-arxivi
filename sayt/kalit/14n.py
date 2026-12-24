@@ -106,3 +106,77 @@ P('9e', m('G ning tuzilishi', 2, "G = R–C~6~H~4~–NH–C(=S)–NH–CH~2~CH~2
  "Etanolamin izotiosianat bilan qo'shilish reaksiyasiga kirishadi.", "Amin guruhi hujum qiladi, gidroksil guruh saqlanib qoladi.", None, 'organik sintez', taklif=False)
 P('9f', m("Besh a'zoli mahsulotlar", 9, "G ni p-toluolsulfokislota ishtirokida qizdirish bir nechta besh a'zoli geterotsikllarni beradi: tiazolidin-2-imin, 2-aminotiazolin va oksazolidin-2-tion tipidagi halqalar. Rasmiy yechimda H1–H7 sifatida belgilangan:\n\ni) turli molekulyar formulali ikkita tuzilish (masalan H1 va H3);\n\nii) konstitutsion izomerlar (H1 va H5);\n\niii) stereoizomerlar (H5 va H7)."),
  "Gidroksil ham, tiokarbonil oltingugurti ham halqa yopishi mumkin.", "Suv ajralishi bilan boradigan halqalanishni ko'rib chiqing.", None, 'geterotsikllar, stereokimyo', taklif=False)
+
+# ---- Tekshiruv tuzatmalari (rasmiy inglizcha yechim PDF bo'yicha) ----
+TUZ('1.5.1', yechim=None)
+TUZ('1.5.2', [m('Sathlar chizmasi va aynish darajalari', 4, "E~111~ (1 ta holat), E~112~ (3 ta), E~122~ (3 ta), E~222~ (1 ta) — pastdan yuqoriga:\n\n‹y1›")],
+    i1="n~x~, n~y~, n~z~ ning har biri 1 yoki 2 bo'lgan barcha kombinatsiyalarni sanang.", i2="Jami 2³ ta holat bo'ladi; ularni energiyasi bo'yicha guruhlang.", yechim=None)
+TUZ('2.1a', [s('x (dissotsilangan N~2~O~4~)', 4, 0.174, 'mol', 1), s('ΔG°(298 K)', 4, 4.72, 'kJ mol^−1^', 2),
+             s("ΔG°(348 K) — rasmiy sxemada shu punktga kiradi", 4, -4.07, 'kJ mol^−1^', 2)], yechim=None)
+TUZ('2.3', [s('K(440 K)', 3, 255.2, '', 2), s('x (440 K da)', 3, 0.92, 'mol', 1), s('$w(\\mathrm{N_2O_4})/w(\\mathrm{havo})$', 4, 1.92, '', 1)])
+
+TUZ('3.2a', [s('$U_{lat}$(Ag^I^Ag^III^O~2~)', 3, 9409.9, 'kJ mol^−1^', 0.3), s('$U_{lat}$(Cu^II^O)', 3, 4157.5, 'kJ mol^−1^', 0.3)],
+    i1="Born–Haber sikli: gaz fazasidagi ionlar hosil bo'lish entalpiyasidan birikmaning hosil bo'lish entalpiyasini ayiring.",
+    i2=r"Avval $\Delta H_{lat}$ ni toping, keyin $U_{lat} = \Delta H_{lat} - nRT$.")
+TUZ('3.2b', i1="Cu^II^O va Ag^II^O bir xil panjara turiga ega, demak C bir xil.", i2="Ikki oksid uchun $U_{lat} = C\\,V_m^{-1/3}$ nisbatini yozing.")
+TUZ('3.4b', [s('Juftlashmagan elektronlar soni', 1, 1, ''), m('Z ning molekulyar formulasi', 2, "**[Ag^II^(Py)~4~](S~2~O~8~)**")])
+TUZ('3.4c', [m('Z ning hosil bo\'lishi', 2, "2Ag^+^ + 8Py + 3S~2~O~8~^2−^ → 2[Ag(Py)~4~](S~2~O~8~)↓ + 2SO~4~^2−^"),
+             m('Z ning NH~3~ bilan buzilishi', 2, "[Ag(Py)~4~](S~2~O~8~) + 6NH~3~ → [Ag(NH~3~)~2~]^+^ + ½N~2~ + 2SO~4~^2−^ + 3NH~4~^+^ + 4Py"),
+             m("D hosil bo'lishi", 1, "[Ag(NH~3~)~2~]^+^ + 2H^+^ + Cl^−^ → AgCl↓ + 2NH~4~^+^"),
+             m("E hosil bo'lishi", 1, "Ba^2+^ + SO~4~^2−^ → BaSO~4~↓")])
+
+TUZ('4.1a', [m('Tenglamalar (barcha uch usul)', 4, "PtCl~4~ + 2C~2~H~5~OH → H[PtCl~3~C~2~H~4~] + CH~3~CHO + HCl + H~2~O\n\nH[PtCl~3~C~2~H~4~] + KCl → K[PtCl~3~C~2~H~4~] + HCl\n\nK~2~[PtCl~6~] + 2C~2~H~5~OH → K[PtCl~3~C~2~H~4~] + CH~3~CHO + KCl + 2HCl + H~2~O\n\nK~2~[PtCl~4~] + C~2~H~4~ → K[PtCl~3~C~2~H~4~] + KCl")])
+TUZ('4.1b', [s('Massa soni', 1, 328, '')], i1="Har bir element uchun eng ko'p tarqalgan izotopni tanlang.", i2="Anion tarkibi: 1 ta Pt, 3 ta Cl, 2 ta C, 4 ta H.",
+    kalit=('Pt uchun qaysi izotop olinadi?', ['¹⁹⁵Pt', '¹⁹⁸Pt', '¹⁹²Pt']))
+TUZ('4.2a', [s(f'{z}: {a} muhitlari soni', 1, v, '') for z, h, c in (('Z1', 2, 2), ('Z2', 2, 2), ('Z3', 2, 2), ('Z4', 1, 1), ('Z5', 2, 1)) for a, v in (('H', h), ('C', c))])
+TUZ('4.3a', [m('A ning tuzilishi', 2, "Ikki xlorid ko'prikli trans-dimer:\n\n‹y201›")])
+TUZ('4.3b', [m('B–G', 6, "‹y5›")])
+_kuch = ['i) gaz hosil bo\'lishi', 'ii) suyuqlik hosil bo\'lishi', 'iii) trans-ta\'sir', 'iv) xelat effekti']
+TUZ('4.3c', [t('D uchun', 2, _kuch, [_kuch[0]], kop=True), t('F uchun', 2, _kuch, _kuch[2:])],
+    i1="Har bir reaksiyada mahsulot hosil bo'lishini nima qulaylashtirishini o'ylang.", i2="Kiruvchi va chiquvchi zarrachalarning tabiatiga hamda ligandning dentantligiga qarang.")
+
+TUZ('5.1', [s('[HA]', 3, 0.053, 'M', 3), s('[HB]', 3, 0.167, 'M', 3)])
+TUZ('5.2', [s('pH', 4, 9.90, '', 1)])
+TUZ('5.3', [s('HA dissotsilanish foizi', 2, 63.5, '%', 1), s('HB dissotsilanish foizi', 2, 57.3, '%', 1)],
+    yechim=None)
+TUZ('5.4', [s("M(OH)~2~ ning eruvchanligi", 6, 5.10e-2, 'M', 3)])
+
+TUZ('6a', [s("[ArCl] bo'yicha tartib", 2, 1, ''), s("[NiLL'] bo'yicha tartib", 2, 1, ''), s("[L'] bo'yicha tartib", 2, -1, '')])
+TUZ('6b', [m('Tezlik tenglamasi', 8, r"$$\text{tezlik} = \dfrac{k_1k_2[\mathrm{NiLL'}][\mathrm{ArCl}]}{k_{-1}[\mathrm{L'}]+k_2[\mathrm{ArCl}]}$$")],
+    i1="NiL oraliq zarracha — unga statsionar holat shartini qo'llang.", i2="d[NiL]/dt = 0 dan [NiL] ni toping va 2-bosqich tezligiga qo'ying.",
+    kalit=('Qaysi zarrachaga statsionarlik sharti qo\'llanadi?', ['NiL', 'ArCl', "L'"]), rub=[(4, "[NiL] ifodasi"), (4, "Yakuniy tezlik tenglamasi")])
+TUZ('6c', [s("[NaO^t^Bu] bo'yicha tartib", 2, 0, ''), s("[RNH~2~] bo'yicha tartib", 2, 0, '')],
+    i1="Konsentratsiya o'zgarganda tezlik qanday o'zgarishiga qarang.", i2="Har bir jadvalda eng kichik va eng katta konsentratsiyadagi tezliklarni solishtiring.",
+    kalit=("Konsentratsiya ortsa-yu tezlik o'zgarmasa, tartib qanday?", ['0', '1', '−1']))
+_o = K['6d']['maydonlar'][0]['kutilgan_md']
+TUZ('6d', [m('Tezlik qonuni', 12, _o)], rub=[(1, "NiL uchun statsionarlik tenglamasi"), (1, "[NiL(Ar)Cl] ifodasi"), (1, "[NiL(Ar)NHR] ifodasi"), (2, "Katalizator bo'yicha moddiy balans"), (3, "[NiLL']~0~ ni [NiL] orqali ifodalash"), (4, "Yakuniy tezlik qonuni")])
+
+TUZ('7a', [m('A, B, C', 12, "‹y202›")], rub=[(4, 'A (stereokimyo noto\'g\'ri bo\'lsa 2)'), (4, 'B'), (4, 'C')])
+TUZ('7b', [m('D va E', 8, "C~3~ bo'yicha epimerlar:\n\n‹y203›")], rub=[(4, 'D'), (4, 'E')])
+TUZ('7c', [m('X va H', 8, "X — metilvinilketon; H — D ning qaytarilgan (yodsiz) mahsuloti:\n\n‹y204›")], rub=[(2, 'X'), (6, 'H')],
+    i1="F tuzilishida D dan kelmagan uglerod bo'lagini ajrating.", i2="H — D dagi C–I bog'i C–H ga almashgan mahsulot.")
+TUZ('7d', [m('I va J', 12, "‹y205›")], rub=[(6, 'I'), (6, 'J')])
+TUZ('7e', [m('K va L', 12, "‹y206›")], rub=[(6, 'K'), (6, 'L')])
+TUZ('7f', [m('M va N', 12, "‹y207›")], rub=[(6, 'M'), (6, 'N')])
+
+TUZ('8a', [m('Y1, Y2, Y3', 4, "‹y209›\n\nY~3~ = CH~3~OH"),
+           m('A, B, C, D', 11, "A: {{smi:OC(=O)C1=CC(O)C(O)C(O)C1|A — C7H10O5}}\n\nB (ikki shakli ham qabul qilinadi):\n\n‹y210›\n\nC (chapda) va D (o\'ngda):\n\n‹y18›")],
+    i1="Yakuniy bo'laklardan orqaga qarab boring: HIO~4~ qaysi bog'ni uzgan?", i2="D dagi asetalni gidrolizlash CH~3~OH ni bo'shatadi; A da karboksil guruhi va bitta halqa ichidagi C=C bor.", kalit=None)
+_v = ["i) E tarkibida cis-C=C etilen bog'i bor, anetolda esa trans", "ii) E tarkibida aromatik bo'lmagan C=C bog' bo'lishi mumkin emas", "iii) E — anetol va N~2~O~2~ ning birikish mahsuloti", "iv) E — anetol va N~2~O~3~ ning birikish mahsuloti", "v) E da anetoldagidek ikkita trans etilen protoni yo'q"]
+TUZ('8b', [t("¹H YaMR ma'lumotlaridan kelib chiqadigan bitta tasdiq", 2, _v, [_v[4]])],
+    i1="Faqat ¹H YaMR dan bevosita ko'rinadigan narsani tanlang.", i2="Signallarning integrallarini anetol protonlari bilan solishtiring.")
+TUZ('8c', [m('E, F, G', 12, "E va F — furazan N-oksidining ikki izomeri, G — furazan:\n\n‹y211›")], rub=[(4, 'E'), (4, 'F'), (4, 'G')])
+TUZ('8d', [m('H, I, J, K', 10, "‹y212›")], rub=[(2, 'H'), (2, 'I'), (3, 'J'), (3, 'K')])
+
+TUZ('9a', [m('A, B, C', 8, "‹y214›\n\n*[Izoh: rasmdagi B uchun «CO~2~NHNH~2~» yozuvi bosmaxato — to'g'risi CONHNH~2~.]*")], rub=[(2, 'A'), (2, 'B'), (4, 'C')])
+TUZ('9b', [m("B'' tuzilishi va mexanizm", 4, "‹y26›")], i1="B' dagi amid guruhi enol shakliga o'tishi mumkin.", i2="Kislorod izotiosianat uglerodiga hujum qiladi.")
+TUZ('9c', [m('E va F', 6, "‹y215›")], rub=[(2, 'E'), (4, 'F')])
+TUZ('9d', [m("D' ning tuzilishi", 4, "‹y28›")])
+TUZ('9e', [m('G ning tuzilishi', 2, "‹y216›")])
+TUZ('9f', [m('i) Turli molekulyar formulali 2 tuzilish', 3, "Masalan H~1~ va H~3~ (quyidagi rasmda):\n\n‹y29›"),
+           m('ii) Konstitutsion izomerlar (2 ta)', 3, "Masalan H~1~ va H~5~"),
+           m('iii) Stereoizomerlar (2 ta)', 3, "Masalan H~5~ va H~7~")])
+TUZ('1.1', rub=[(3, "λ = 260.0 nm")])
+TUZ('1.2', rub=[(5, "Ifodani keltirib chiqarish"), (2, "B ning son qiymati")])
+TUZ('1.3', rub=[(4, "k ni topish"), (2, "Polien tuzilishi")])
+TUZ('1.4', [s('ΔE', 4, 199, 'kJ mol^−1^', 2)], rub=[(4, "ΔE ni hisoblash")])

@@ -7,7 +7,7 @@ from kalit_dsl import javob_yasa
 from bezak import bezak, teg_uz, variantsiz
 asos = json.load(open(f'{B}/out/asos_{kod}.json', encoding='utf-8')); yil = asos['yil']; tur = asos['tur']
 kf = f'{B}/kalit/{kod}.py'
-KG = {}; exec(compile(open(B + '/skript/kalit_dsl.py').read() + '\n' + open(kf, encoding='utf-8').read(), kf, 'exec'), KG); K = KG['K']
+KG = {'KOD': kod}; exec(compile(open(B + '/skript/kalit_dsl.py').read() + '\n' + open(kf, encoding='utf-8').read(), kf, 'exec'), KG); K = KG['K']
 MANBA = KG.get('MANBA', '')
 ROOT = f'/root/olimpiada/Olimpiada_arxivi_UZ/IChO/{yil}'
 img_dir = f'{chiqish}/img/{kod}'; shutil.rmtree(img_dir, ignore_errors=True); os.makedirs(img_dir)
@@ -18,7 +18,7 @@ def rasm(x):
     alt, yol = x.group(1), x.group(2)
     f = f'{ROOT}/{yol}'
     if not os.path.exists(f): muammo.append('rasm yo\'q: ' + yol); return f'*[Rasm: {alt}]*'
-    pre = 'y_' if yol.split('/')[0] == YECP and YECP != MASP else 'm_'
+    pap = yol.split('/')[0]; pre = 'y_' if pap == YECP and YECP != MASP else 'm_' if pap == MASP else 'd_'
     nom = pre + os.path.basename(yol)
     if not os.path.exists(f'{img_dir}/{nom}'): shutil.copy(f, f'{img_dir}/{nom}'); os.utime(f'{img_dir}/{nom}')
     return f'![{alt}](img/{kod}/{nom})'
@@ -77,6 +77,10 @@ def birlik_uz(x):
 def oddiy(x):
     x = re.sub(r'~([^~]+)~', lambda q: q.group(1).translate(PAST), x); x = re.sub(r'\^([^^]+)\^', lambda q: q.group(1).translate(UST), x)
     return re.sub(r'[*$]', '', x)
+def takrormi(y, j):
+    """To'liq yechim rasmiy javobning o'zidan iboratmi (rasmlari bir xil, matni qisqa)?"""
+    ry = set(re.findall(r'src="([^"]+)"', y)); my = re.sub(r'\s+', ' ', re.sub(r'<annotation.*?</annotation>|<[^>]+>', ' ', y)).strip()
+    return ry <= set(re.findall(r'src="([^"]+)"', j)) and len(my) < (170 if ry else 60)
 chiqdi = {'yil': yil, 'tur': tur, 'kod': kod, 'malumot': html(asos.get('malumot_md', '')), 'masalalar': []}
 ishlatildi = set()
 for m in asos['masalalar']:
@@ -87,6 +91,8 @@ for m in asos['masalalar']:
         ishlatildi.add(p['raqam'])
         if a.get('shart_q'): p['shart_md'] += '\n\n' + a['shart_q'].replace('RASM(', f'![Javob varaqasidan](').strip()
         p['shart_md'] = variantsiz(p['shart_md'], a['maydonlar'])
+        p['shart_md'] = re.sub(r'\s*\*{0,2}Javob varaqasidagi variantlar:?\*{0,2}:?\s*$', '', p['shart_md'])   # ro'yxat tugmalarga ko'chgan
+        p['shart_md'] = re.sub(r'Javob varaqasidagi variantlar(:?)', r'Variantlar\1', p['shart_md'])
         ball = a.get('ball') or round(sum(f['ball'] for f in a['maydonlar']), 2)
         yech = a.get('yechim') or p['yechim_md']; kes = a.get('yechim_kesish')
         if kes:
@@ -102,7 +108,8 @@ for m in asos['masalalar']:
             if f['tur'] == 'matn': f['kutilgan'] = html(f.pop('kutilgan_md'))
             if f['tur'] == 'tanlov':
                 f['variantlar_html'] = [ichki(v) for v in f['variantlar']]
-                f['variantlar'] = [oddiy(v) for v in f['variantlar']]; f['togri'] = [oddiy(v) for v in f['togri']]
+                xom = f['variantlar']; V = [oddiy(v) for v in xom]; V = V if len(set(V)) == len(V) else xom   # faqat belgisi bilan farqlansa («3» va «3*») asl yozuvi qoladi
+                f['togri'] = [V[xom.index(v)] for v in f['togri']]; f['variantlar'] = V
                 if max(len(re.sub(r'<annotation.*?</annotation>|<[^>]+>', '', v)) for v in f['variantlar_html']) > 26: f['uzun'] = True
             if f.get('birlik'): f['birlik'] = birlik_uz(f['birlik'])
             f['nomi_html'] = ichki(f['nomi']); f['nomi'] = oddiy(f['nomi'])
@@ -120,13 +127,14 @@ for m in asos['masalalar']:
             'rubrika': [{'ball': r['ball'], 'matn': html(r['matn'])} for r in rub], 'rubrika_taklif': bool(a['rubrika_taklif']),
             'ishora': [html(a[x]) for x in ('ishora_1', 'ishora_2') if a.get(x)],
             'tipik': [{'maydon': t['maydon'], 'qiymat': t['qiymat'], 'izoh': html(t['izoh'])} for t in a['tipik_xatolar']],
-            'kalit_qadam': kq, 'teglar': teg_uz(a['teglar']), 'shart_md': re.sub(r'!\[[^\]]*\]\([^)]*\)|<!--.*?-->', '', p['shart_md'])[:2500],
+            **({'yechim_takror': True} if takrormi(html(yech), html(jav_h) + ' '.join(f.get('kutilgan', '') for f in may)) else {}), 'kalit_qadam': kq, 'teglar': teg_uz(a['teglar']), 'shart_md': re.sub(r'!\[[^\]]*\]\([^)]*\)|<!--.*?-->', '', p['shart_md'])[:2500],
             'javob_md': re.sub(r'\{\{smi:([^|}]*)\|?([^}]*)\}\}', r'\2 \1', jav)[:1500]})
     chiqdi['masalalar'].append({'n': m['n'], 'kod': m['kod'], 'nom': oddiy(m['nom']), 'jami_ball': round(sum(p['ball'] for p in pp), 2),
         'ulush': m['ulush'] or None, 'kirish': html(m['kirish_md']), 'punktlar': pp})
 for r in K: 
     if r not in ishlatildi: muammo.append('ortiqcha kalit: ' + r)
 if MANBA or asos.get('manba'): chiqdi['manba'] = html(MANBA or asos['manba'])
+if kod not in open(B + '/tekshirilgan.txt').read().split(): chiqdi['tekshirilmoqda'] = True   # kalit rasmiy yechim bilan hali qayta solishtirilmagan
 if KG.get('BALL_RASMIY', True) is False: chiqdi['ball_norasmiy'] = True
 yangi = json.dumps(chiqdi, ensure_ascii=False, separators=(',', ':')); open(f'{chiqish}/data/{kod}.json', 'w', encoding='utf-8').write(yangi)
 json.dump(PY, open(KF, 'w', encoding='utf-8'), ensure_ascii=False)

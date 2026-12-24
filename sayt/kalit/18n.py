@@ -130,3 +130,89 @@ P('8.7', m('O, Pa, Qa', 9, "**O** — protonlangan oraliq mahsulot; **Pa** — b
  "Karbokation qayta guruhlanib barqarorroq shaklga o'tadi.", "Halqaning C–C bog'i siljiydi.", ("Karbokation nega qayta guruhlanadi?", ["Barqarorroq kation hosil bo'lishi uchun", "Halqa kichrayishi uchun", "Zaryadni yo'qotish uchun"]), 'mexanizm, organik sintez', taklif=False)
 P('8.8', m('Na + Nb', 7, "**Na** va **Nb** — **Pa**/**Pb** kationlarining gidratlanishidan hosil bo'lgan diastereomer spirtlar (suv to'g'ri karbokation oraliq mahsulotiga to'g'ri regio-yo'nalishda hujum qiladi)."),
  "Suv kationga hujum qiladi.", "Qaysi kationga va qaysi tomondan hujum qilishi mahsulotni belgilaydi.", None, 'mexanizm, stereokimyo', taklif=False)
+
+# ---- 18n audit tuzatmalari ----
+TUZ('1.3', [s('Ehtimollik', 4, 0.333, '', 3)], i2="Drew–Dickerson dodekanukleotidida 12 ta juftdan nechtasi A–T?")
+TUZ('1.4', [s('$K_{np}$', 6, 2e6, '', 5), s('$K_{p}$', 6, 5e5, '', 5)])
+TUZ('1.5', [s('Eng qisqa oligonukleotidda asoslar juftlari soni', 10, 6, ''), t('Eng qisqa oligonukleotid turi', 2, 'x|y', 'x')],
+    i1="T~m~ = 330 K da ΔG° = −RT ln K ni palindrom va nopalindrom uchun alohida hisoblang.",
+    i2="Eng qisqa zanjir faqat C–G juftlaridan iborat bo'ladi: ΔG° ni bitta C–G juftining hissasiga bo'ling va butun songacha yaxlitlang.",
+    kalit=("Asoslar juftlari sonini qanday topamiz?", ["Umumiy ΔG° ni bitta C–G hissasiga bo'lamiz va yuqoriga yaxlitlaymiz", "ΔG° ni bitta A–T hissasiga bo'lamiz", "K ni 12 ga bo'lamiz"]))
+SV('1.5', 1, maydon='b', nomi='Eng qisqa oligonukleotid turi')
+TUZ('1.6', [s('ΔH°', 12, -416, 'kJ mol^−1^', 3), s('ΔS°', 12, -1.18, 'kJ mol^−1^ K^−1^', 3)])
+TUZ('2.1', [t("To'g'ri fikr", 1, 'x|y', 'x')]); SV('2.1', 4)
+TUZ('2.2', [t('A', 1, 'x|y', 'x'), t('B', 1, 'x|y', 'x'), t('C', 1, 'x|y', 'x'), t('D', 1, 'x|y', 'x')])
+SV('2.2', 3, maydon='a', nomi='A tuzilishi'); SV('2.2', 4, maydon='b', nomi='B tuzilishi'); SV('2.2', 1, maydon='c', nomi='C tuzilishi'); SV('2.2', 2, maydon='d', nomi='D tuzilishi')
+TUZ('2.3', [s('A', 1, 0, 'kJ mol^−1^'), s('B', 1, 0, 'kJ mol^−1^'), s('C', 1, -1.00, 'kJ mol^−1^', 3), s('D', 1, -1.00, 'kJ mol^−1^', 3)])
+TUZ('2.5', [s('a) de qaynatishdan oldin', 2, 100, '%'), s('b) de qaynatishdan keyin', 4, 67.8, '%', 1)])
+TUZ('2.6', [s('t', 10, 9610, 'yil', 8.8)])
+TUZ('2.7', [s('a) $[\\mathrm{L}]_{eq}$', 7, 0.420, 'mol dm^−3^', 1), s('b) de qaynatishdan keyin', 10, 69.8, '%', 1)],
+    i1="Muvozanatda K~ep~ = k~1~/k~2~ = [D]~eq~/[L]~eq~, massa balansi esa [L]~0~ = [L]~eq~ + [D]~eq~.",
+    i2="de ni muvozanat qiymatlari va x orqali yozing: x = [D]~eq~·e^−(k₁+k₂)t^.", kalit=None)
+TUZ('2.8', [s('Qaynatish vaqti', 14, 6.11, 'h', 2)])
+TUZ('3.2', [s('H~2~ uchun solishtirma yonish entalpiyasi', 3, -141.5, 'MJ kg^−1^', 1), s("Izooktan uchun solishtirma yonish entalpiyasi", 3, -44.34, 'MJ kg^−1^', 1)])
+TUZ('3.5', [s('Elektroliz unumi', 7, 72.3, '%', 2)])
+TUZ('3.8', [m('Parchalanish tenglamalari', 4, "(i) 3 N~2~H~4~(aq) → 4 NH~3~(aq) + N~2~(g)\n\n(ii) N~2~H~4~(aq) → N~2~(g) + 2 H~2~(g)"),
+            s('K (i), 298.15 K', 3, 1.6e85, '', 5), s('K (ii), 298.15 K', 3, 2.1e22, '', 5)],
+    i2="K = exp(|z|FE°/RT); har ikkala jarayonda z = 4.")
+TUZ('3.11', [s('Solishtirma zaryad sig\'imi', 3, 157.7, 'mAh g^−1^', 1), s('Energiya zichligi', 3, 0.511, 'kWh kg^−1^', 1)])
+TUZ('4.2', [m('Zarrachalar zaryadlari', 1, "Cu^2+^, [CuCl]^+^, [CuCl~2~]^0^, [CuCl~3~]^−^, [CuCl~4~]^2−^"), s('Manfiy zaryadli mis zarrachalarining mol ulushi', 4, 0.63, '', 2)])
+TUZ('4.3', [t("Harorat o'zgarishi", 1, 'x|y', 'x')]); SV('4.3', 3)
+TUZ('4.4', [s('V~R~(mis zarrachalari)', 1, 69.7, 'cm^3^', 1), s('V~R~(rux zarrachalari)', 1, 297, 'cm^3^', 1)])
+TUZ('4.5', [s('V~0.001~(Zn zarrachalari)', 2, 233, 'cm^3^', 2), s('V~0.001~(Cu zarrachalari)', 2, 54.8, 'cm^3^', 2), s('V~0.999~(Cu zarrachalari)', 1, 84.6, 'cm^3^', 2),
+            t('Mis zarrachalarini rux zarrachalaridan ajratish mumkin', 2, "To'g'ri|Noto'g'ri", "To'g'ri")],
+    i2="A uchun rux zarrachalari, B uchun mis zarrachalari olinadi.")
+TUZ('5.1', [s('Zichlik', 3, 4.35, 'g cm^−3^', 2)])
+TUZ('5.2', [m('Diagramma', 3, "d^3^ konfiguratsiya: t~2g~ sathida uchta elektron Xund qoidasiga ko'ra yakka-yakka (parallel spinlar), e~g~ sathi bo'sh. ‹y8›")])
+TUZ('5.4', [m('Konfiguratsiyalar', 5, "d^6^: yuqori spinli — to'rtta juftlashmagan elektron; past spinli — barcha elektronlar juftlashgan (diamagnit). ‹y9›")])
+TUZ('5.6', [t('Kation', 2, 'Cr|Mn|Fe|Co|Ni', 'Cr|Ni')], i1="P > E~3~ sharti bilan 5.4 dagi ikkala joylashuvni d^n^ ning turli n larida solishtiring.", i2="Past spinli joylashuv diamagnit bo'lishi uchun barcha elektronlar juftlashishi kerak.", kalit=None)
+OZ('5.6')
+TUZ('5.8', [t("Ko'rinishi", 1, 'x|y', 'x')]); SV('5.8', 4)
+TUZ('5.10', [m('Diagrammalar', 5, "[Fe^III^O~6~]~okt~: d^5^ yuqori spinli — t~2g~^3^e~g~^2^ (beshta juftlashmagan elektron). [Fe^III^O~4~]~tet~: d^5^ yuqori spinli — e^2^t~2~^3^. ‹y11›")])
+TUZ('5.11', [s('P', 3, 30800, 'cm^−1^', 1), s('Δ~oct~', 2, 19800, 'cm^−1^', 1), s('Δ~tet~', 2, 8800, 'cm^−1^', 1)],
+    i1="Yuqori spinli holatda o'tish energiyasi P − Δ ga teng.", i2="Ikkita tenglama tuzing: 11 000 = P − Δ~oct~ va 22 000 = P − Δ~tet~, bunda Δ~tet~ = 4/9 Δ~oct~.")
+TUZ('5.13', i2="Y~x~Ce~y~Al~5~O~12~ da x + y = 3.")
+TUZ('5.14', [m('Tenglama', 6, "57 Y~2~O~3~ + 6 CeO~2~ + 100 Al~2~O~3~ + 3 H~2~ → 40 Y~2.85~Ce~0.15~Al~5~O~12~ + 3 H~2~O")], i2="Ce(IV) → Ce(III) qaytarilishi uchun H~2~ sarflanadi va H~2~O hosil bo'ladi; koeffitsientlarni Y, Ce, Al, O bo'yicha tenglashtiring.")
+TUZ('5.15', i1="Ko'k nurning to'lqin uzunligi taxminan 450–490 nm.", i2="Sxemadagi to'lqin sonlarini λ = 1/ν̃ orqali to'lqin uzunligiga aylantiring.", kalit=None)
+SV('5.15', 1)
+TUZ('5.16', i2="Sxemadagi to'lqin sonini m^−1^ ga o'tkazing.")
+TUZ('5.17', i1="Faqat fotolyuminessensiya hisobga olinadi.", i2="Xromoforlar yutgan nurdan keyin qaysi sohada nur chiqarishini 5.7 dagi spektr bilan taqqoslang.")
+SV('5.17', 6)
+TUZ('6.1', [m('A–E', 18, "A — 1-etoksi-1-(trimetilsiloksi)siklopropan; B — 1-etoksisiklopropanol; C — 1-aminosiklopropanol; D — N-(1-gidroksisiklopropil) amid, NHBoc va COO^t^Bu himoyalari bilan; E — koprin (Boc va ^t^Bu himoyasi olingan). ‹y13›")])
+TUZ('6.2', [m('F', 4, "F — ferment faol markazidagi sistein S atomi 1-gidroksisiklopropil guruhi bilan bog'langan (ferment–S–C~3~H~4~–OH). ‹y15›")])
+TUZ('6.3', [m('G', 4, "G — uglerod sulfidi CS~2~"), m('H', 4, "H — natriy dietilditiokarbamat Et~2~N–C(=S)–S^−^ Na^+^")])
+TUZ('6.4', [t('I uchun reagentlar', 3, 'x|y', 'x')], i2="Tiollardan disulfid hosil qilish uchun yumshoq oksidlovchi kerak; qaysi reagentlar oksidlovchi?")
+SV('6.4', [1, 2, 5])
+TUZ('6.5', [m('J', 4, "J — ferment–S–S–C(=S)–N(C~2~H~5~)~2~ (tiol-disulfid almashinuvi, uchta S atomi). ‹y19›")])
+TUZ('6.6', [m('K', 4, "K — chumoli-sirka aralash angidridi H–C(=O)–O–C(=O)–CH~3~ (yoki formilxlorid). ‹y20›"),
+            m('L', 4, "L — H–C(=O)–N(CH~3~)–NH~2~ (N-formil-N-metilgidrazin)."),
+            m('M', 4, "M — giromitrin: H–C(=O)–N(CH~3~)–N=CH–CH~3~ (atsetaldegid gidrazoni).")])
+TUZ('6.7', [s('Kinetik izotop effekti (KIE)', 16, 1.1166, '', 0.5)])
+TUZ('6.8', [t('Tezlikni belgilovchi bosqich', 3, 'x|y', 'x')]); SV('6.8', 1)
+TUZ('7.1', [m('A', 3, "A — L-mannitolning diatsetonidi C~12~H~22~O~6~ (1,2:5,6-di-O-izopropiliden-mannitol): ikkita birlamchi diol himoyalangan, ikkita o'rtadagi OH erkin. ‹y22›"),
+            m('B', 3, "B — A ning NaIO~4~ bilan parchalanishidan hosil bo'lgan 2,3-O-izopropiliden-gliseraldegid (ikki molekula)."),
+            m('C', 2, "C — aldegidning NaBH~4~ bilan qaytarilishidan hosil bo'lgan izopropiliden-gliserin (birlamchi spirt)."),
+            m('D', 2, "D — C ning NaH/PhCH~2~Br bilan benzillangan efiri (OBn).")])
+TUZ('7.2', [m('3 ning muqobil stereoizomerlari', 6, "Ikkita muqobil geksitol: (2S,3R,4R,5S) va (2S,3R,4S,5S) konfiguratsiyali stereoizomerlar. ‹y23›")], i2="Bir xil diol 2 ni beradigan boshqa stereoizomerlarni toping: A ning parchalanishida bir xil B hosil bo'lishi kerak.", kalit=None)
+TUZ('7.3', [m('E', 3, "E — diol 2 ning birlamchi OH guruhi MMT bilan himoyalangan efiri (C~30~H~30~O~4~), ikkilamchi OH erkin. ‹y25›"),
+            m('F', 3, "F — ikkilamchi OH ning natriyli alkogolyati (O^−^Na^+^), MMT va benzil saqlangan. ‹y14›"),
+            m('G', 3, "G — alkogolyatning TsO–CH~2~–P(O)(OEt)~2~ bilan alkillanishidan hosil bo'lgan efir: O–CH~2~–P(O)(OEt)~2~."),
+            m('H', 3, "H — MMT himoyasi CH~3~COOH/H~2~O bilan olingan: birlamchi OH erkin."),
+            m('I', 3, "I — birlamchi spirtning mezilati (OSO~2~CH~3~), C~16~H~27~O~8~PS.")], kalit=None)
+TUZ('7.4', [m('J', 3, "J — fosfit: P(OR)~3~ (yoki Na^+^ ^−^P(O)(OR)~2~ tuzi)."), m('K', 3, "K — AcO–CH~2~–P(O)(OR)~2~ (Mixaelis–Arbuzov mahsuloti)."), m('L', 3, "L — HO–CH~2~–P(O)(OEt)~2~ (atsetil guruhi EtONa bilan olingan). ‹y27›")])
+TUZ('7.5', [m('M', 3, "M — sitozinning N1 atomi orqali alkillangan, benzil himoyali nukleotid analogi (75%). ‹y29›"), m('N', 3, "N — izomer: sitozinning boshqa nukleofil markazi (kislorod atomi) orqali alkillangan (25%)."),
+            m('O', 3, "O — M dan benzil himoyasi olingan (erkin birlamchi OH). ‹y30›"), m('P', 2, "P — sitozinning aromatik tautomeri: 4-aminopirimidin-2-ol.")])
+TUZ('7.6', [m('Q', 3, "Q — benzol (siklogeksadiendan). ‹y31›"), m('R', 3, "R — toluol (benzil himoyasidan).")])
+TUZ('8.1', [m('A', 4, "A — C~10~H~14~O dienon (C2–C3 qo'sh bog' (E)). ‹y33›"), m('B', 4, "B — 2 ning tozilati (ikkilamchi... spirt tozillangan)."), m('C', 4, "C — asosli sharoitda siklizatsiya mahsuloti: to'rt a'zoli halqali keton."), m('D', 2, "D — Vittig ilidi Ph~3~P=CH~2~.")])
+TUZ('8.2', [m('E', 2, "E — epoksidlovchi reagent: m-xlorperbenzoy kislota (mCPBA). ‹y35›"), m('F', 4, "F — trans-2-(difenilfosfino)siklooktanolyat (OLi)."),
+            t('F: stereokimyoviy natija', 2, "axiral|yagona enantiomer|rasemik aralashma|diastereomerlar aralashmasi", 'rasemik aralashma'),
+            m('G', 4, "G — trans-2-(difenilfosforil)siklooktanol (fosfin oksidi, OH)."), t('G: stereokimyoviy natija', 2, "axiral|yagona enantiomer|rasemik aralashma|diastereomerlar aralashmasi", 'rasemik aralashma')])
+TUZ('8.3', [m('4 ning enantiomeri', 2, "trans-Siklooktenning ko'zgudagi aksi (planar xirallik). ‹y36›")])
+TUZ('8.4', [m('Ha + Hb', 6, "Ha, Hb — endotsiklik qo'sh bog'ning epoksidlanishidan (CH~3~COOOH) hosil bo'lgan ikkita diastereomer epoksid. ‹y38›"),
+            m('I', 4, "I — endotsiklik qo'sh bog' ozonolizi (1 ekv. O~3~, so'ng Me~2~S): metilketon va aldegid, ekzotsiklik =CH~2~ saqlanadi. ‹y16›"),
+            m('Ja + Jb', 6, "Ja, Jb — endotsiklik qo'sh bog'ning gidroborlash–oksidlanishidan hosil bo'lgan ikkita diastereomer spirt, ekzotsiklik =CH~2~ saqlanadi. ‹y18›")], i1="Peroksikislota alkenga qaysi birikma hosil qilib qo'shiladi?", i2="Ha, Hb va Ja, Jb — diastereomer juftlar; endotsiklik bog' faolroq.", kalit=None)
+TUZ('8.5', [m('Ka + Kb', 6, "Ka, Kb — izokariofillenning ekzotsiklik =CH~2~ bog'i bo'yicha gidroborlash–oksidlanishidan hosil bo'lgan birlamchi spirtlar (diastereomerlar). ‹y39›")])
+TUZ('8.6', [m('L', 4, "L — 6 ketonning Ph~3~P^+^–CD~2~^−^ bilan Vittig reaksiyasidan hosil bo'lgan =CD~2~ analog. ‹y41›"), m('M', 4, "M — 6 ketonning karbonil guruhiga qo'shni CH~2~ da ikkita D bilan almashgan analogi (C~14~H~20~D~2~O).")])
+TUZ('8.7', [m('O', 3, "O — H~2~SO~4~ bilan faolroq (endotsiklik) qo'sh bog'ning protonlanishidan hosil bo'lgan kation. ‹y43›"), m('Pa', 3, "Pa — O kationning C–C bog'i uzilmasdan siklizatsiyasidan hosil bo'lgan uch halqali kation."), m('Qa', 3, "Qa — Pa ning C–C bog'i uzilishi bilan qayta guruhlangan kation (7a ga deprotonlanadi).")], kalit=None)
+TUZ('8.8', [m('Na + Nb', 6, "Na, Nb — Pa va Pb kationlariga suv hujumidan hosil bo'lgan uch halqali spirtlar C~15~H~26~O (diastereomerlar). ‹y44›")])
+SV('3.1', [2, 4])

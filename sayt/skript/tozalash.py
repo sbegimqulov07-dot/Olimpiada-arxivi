@@ -10,6 +10,8 @@ KOLON = re.compile(r"^(?:\*|_|#|\s)*(?:"
     r"|(?:IChO|ICHO)[- ]?\d{0,4}[^\n]{0,60}(?:rasmiy|versiya)[^\n]{0,40}"
     r"|Rasmiy (?:variant|inglizcha versiya)[^\n]{0,30}"
     r"|[QA]\d+-\d+"
+    r"|XALQARO KIMYO OLIMPIADASI[^\n]{0,60}|SLOVAKIYA va CHEXIYA,? ?\d{0,4}"
+    r"|Xalqaro kimyo olimpiadasi ?/ ?[^\n]{0,80}\d{4}[^\n]{0,20}"
     r"|Kolontitul[^\n]*"
     r"|\(?Betning (?:pastki|yuqori) qismi[^\n]*"
     r"|\d+ ?[-/] ?\d+-bet|\d+-bet|Bet \d+(?: / \d+)?"
@@ -20,7 +22,7 @@ SARL = r"(?:Batafsil |Sizning |Qisqa )?(?:Hisob(?:-kitob)?(?:lash)?(?:lar)?(?:i|
 YORLIQ = re.compile(rf"^(?:\*|_|-|•|\s)*(?:{SARL})(?:\*|_|\s)*[:.]?(?:\*|_|\s)*$", re.I)
 def joy_qatori(q):
     """Javob yoziladigan bo'sh qator: «Platina massasi:», «K = ____», «A:   B:», «i.»"""
-    s = sof(q).strip('-•| ')
+    s = re.sub(r"\s*\((?:javob|natija)\w*[^()]{0,90}(?:yozing|bering|yaxlitlang)[^()]{0,20}\)", '', sof(q), flags=re.I).strip('-•| ')
     if not s: return True
     if '?' in s or len(s) > 90: return False
     if re.search(r"quyidag|yuqoridag|tanlang|chiqay|saqlaydi|holatlar|berilgan|ma'lum|ko'ra\b|bo'lsin|faraz|hisoblang|aniqlang|yozing|chizing", s, re.I): return False
@@ -40,13 +42,15 @@ def ball_jadvali(b):
     if len(katak(b)) == 2 and len(r0) >= 4 and re.search(r'masala|jami|%', sof(r0[-1]) + sof(r0[-2]), re.I) and sum(v is not None for v in rr[0]) >= len(r0) - 1: return True
     bs = sum(1 for c in to if BALLSOZ.match(c)); oz = sum(1 for c in to if BALLSOZ.match(c) or re.fullmatch(r"[\dA-Za-z]{0,3}[.\-]?[\da-z]{0,3}(?:[.\-][\da-z]{1,3})?\)?|\d+(?:[.,]\d+)?(?: ?%| ball)?|\d+-masala|[ivx]+", c))
     return bs >= 1 and oz >= 0.93 * len(to) and (bs >= 2 or len(to) <= 12)
+BIRLIK = re.compile(r"(?:(?:[kmμnpcdG]?(?:J|g|L|m|s|mol|V|A|K|Pa|W|C|eV|M|bar|atm|min|h|yil)(?:[−\-⁻]?\d)?|%|°C)[·/× ]*)+")
+def bosh_katak(c): return not sof(c) or bool(BIRLIK.fullmatch(sof(c)))
 def bosh_jadval(b):
     """Faqat sarlavhasi (va qisqa tartib belgisi) bor, qolgan kataklari bo'sh jadval."""
     if not jadval(b): return False
     k = katak(b)
     if not k: return True
     ich = [c for r in k[1:] for c in r[1:]] or [c for r in k for c in r[1:]]
-    return len(ich) > 0 and not any(sof(c) for c in ich) and all(len(sof(r[0])) <= 4 for r in k[1:]) and (len(k) > 1 or not any(sof(c) for c in k[0][1:]))
+    return len(ich) > 0 and all(bosh_katak(c) for c in ich) and all(len(sof(r[0])) <= 4 for r in k[1:]) and (len(k) > 1 or not any(sof(c) for c in k[0][1:]))
 shaffof = lambda b: bool(re.match(r'\s*(?:!\[|\*?\[?Tarjimon izohi|\*Rasm)', RX_IZOH.sub('', b)))
 def oxir_tozala(bs):
     """Savol oxiridagi javob varaqasi qoldig'ini oladi (birinchi blok — savolning o'zi — saqlanadi)."""
@@ -78,6 +82,7 @@ def umumiy(x):
         b = '\n'.join(qs)
         if not b.strip(): continue
         if re.match(r"^[^\n]{0,60}[Uu]mumiy ballning \d+(?:[.,]\d+)? ?% ?i[^\n]*$", s): continue
+        if re.fullmatch(r"\**\s*(?:Umumiy|Jami|Nazariy tur) ball(?:dan|ning|i)?\s*:?\s*\d+(?:[.,]\d+)? ?%(?: ?i)?\.?\s*\**", s): continue
         out.append(b)
     return yig(out)
 def tozala(x, qism=''):

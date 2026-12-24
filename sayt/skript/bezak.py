@@ -34,11 +34,21 @@ def _qatorla(x):
 IZOH = r"(?:Rasm(?:dagi|ning)? (?:yozuv|izoh|belgi)[^:<]{0,40}|Sxemadagi yozuvlar[^:<]{0,20}|Rasmda|Grafikdagi yozuvlar|Chizmadagi yozuvlar|Diagrammadagi yozuvlar)"
 def _izoh(x):
     ich = x.group(1); uz = len(re.sub(r'<[^>]+>', '', ich))
-    ich = re.sub(r'^\s*<em>|</em>\s*$', '', ich)
+    ich = re.sub(r'^\s*<em>|</em>\s*$', '', ich); ich = re.sub(r'</em>(.*?)<em>', r'<em>\1</em>', ich, flags=re.S)
+    if ich.count('<em>') != ich.count('</em>'): ich = re.sub(r'</?em>', '', ich)
     if uz > 230:
         ich = re.sub(rf'^{IZOH}:\s*', '', ich)
         return f'<details class="rasm-izoh"><summary>Rasmdagi yozuvlar tarjimasi</summary>{ich}</details>'
     return f'<p class="rasm-izoh">{ich}</p>'
+def _aralash(x):
+    """Matn orasidagi rasm: xatboshi ichidan chiqarib, alohida rasm blokiga aylantiradi (teglar buzilmasa)."""
+    q = re.split(r'(<img [^>]*>)', x.group(1)); o = []
+    for i, z in enumerate(q):
+        if i % 2: o.append(f'<figure class="rasm">{z}</figure>'); continue
+        z = re.sub(r'^(?:\s*<br\s*/?>)+|(?:<br\s*/?>\s*)+$', '', z.strip())
+        if any(len(re.findall(f'<{t}[ >]', z)) != z.count(f'</{t}>') for t in ('em', 'strong', 'sub', 'sup', 'span', 'math', 'a', 'del')): return x.group(0)
+        if z.strip(): o.append(f'<p>{z}</p>')
+    return ''.join(o)
 def bezak(h, ildiz):
     if not h: return h
     h = re.sub(r'<figure class="rasm">(<img[^>]*>)</figure>', r'<p>\1</p>', h)
@@ -48,6 +58,7 @@ def bezak(h, ildiz):
     h = re.sub(r'(<div class="jadval">)?(<table.*?</table>)', lambda x: x.group(0) if x.group(1) else '<div class="jadval">' + x.group(2) + '</div>', h, flags=re.S)
     h = re.sub(r'(?<!<span class="tenglama">)(<math display="block".*?</math>)', r'<span class="tenglama">\1</span>', h, flags=re.S)
     h = re.sub(r'<p>\s*((?:<img [^>]*>\s*(?:<br\s*/?>\s*)?)+)</p>', lambda x: ''.join(f'<figure class="rasm">{i}</figure>' for i in re.findall(r'<img [^>]*>', x.group(1))), h)
+    h = re.sub(r'<p>((?:(?!</?p>).)*?<img (?:(?!</?p>).)*?)</p>', _aralash, h, flags=re.S)
     h = re.sub(rf'<p>(\s*<em>\s*(?:{IZOH}|Rasm osti yozuv)(?:(?!</p>).)*?)</p>', _izoh, h, flags=re.S)
     h = re.sub(r'(?<=</figure>)(\s*)<p>(\s*<em>(?:(?!</p>|</em>).)*?(?:(?:<em>|</em>)(?!</p>)(?:(?!</p>).)*?)?</em>)\s*</p>', lambda x: x.group(1) + _izoh(re.match(r'(.*)', x.group(2), re.S)), h, flags=re.S)
     h = re.sub(r'<p>(?:<em>)?\s*\[?(?:<em>)?(Tarjimon izohi:.*?)\]?(?:</em>)?\s*\]?(?:</em>)?</p>', r'<p class="tarjimon">\1</p>', h, flags=re.S)

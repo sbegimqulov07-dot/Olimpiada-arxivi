@@ -584,7 +584,7 @@ Zeyze tuzi va [Pt~2~Cl~4~(C~2~H~4~)~2~] kompleksining ayrim reaksiyalari quyida 
 
 | A ning tuzilishi | 2 ball |
 |---|---|
-| [[RASM:23:55-76]] | |
+| ![Asl manba, 23-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r201_b23.png) | |
 
 <!-- sahifa 24 -->
 
@@ -924,7 +924,7 @@ Avval (+)-2-karenning pirolizi siklopropan halqasini ochib, boshqa mahsulotlar q
 
 | A | B | C |
 |---|---|---|
-| [[RASM:37:79-97]] | | |
+| ![Asl manba, 37-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r202_b37.png) | | |
 
 <!-- sahifa 38 -->
 
@@ -942,7 +942,7 @@ Avval (+)-2-karenning pirolizi siklopropan halqasini ochib, boshqa mahsulotlar q
 
 | D | E |
 |---|---|
-| [[RASM:38:32-55]] | |
+| ![Asl manba, 38-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r203_b38.png) | |
 
 *D uchun 4 ball; E uchun 4 ball.*
 
@@ -960,7 +960,7 @@ Alkillangan **F** lakton ma'lum bo'lgani uchun **X** reagentni metilvinilketon d
 
 | X | H |
 |---|---|
-| [[RASM:39:10-42]] | |
+| ![Asl manba, 39-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r204_b39.png) | |
 
 *X: metilvinilketon. X uchun 2 ball; H uchun 6 ball.*
 
@@ -978,7 +978,7 @@ Alkillangan **F** lakton ma'lum bo'lgani uchun **X** reagentni metilvinilketon d
 
 | I | J |
 |---|---|
-| [[RASM:40:10-42]] | |
+| ![Asl manba, 40-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r205_b40.png) | |
 
 *I uchun 6 ball (I va J almashtirilgan bo'lsa 3 ball); J uchun 6 ball (I va J almashtirilgan bo'lsa 3 ball).*
 
@@ -998,7 +998,7 @@ Alkillangan **F** lakton ma'lum bo'lgani uchun **X** reagentni metilvinilketon d
 
 | K | L |
 |---|---|
-| [[RASM:41:12-40]] | |
+| ![Asl manba, 41-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r206_b41.png) | |
 
 *K uchun 6 ball; L uchun 6 ball.*
 
@@ -1016,7 +1016,7 @@ Alkillangan **F** lakton ma'lum bo'lgani uchun **X** reagentni metilvinilketon d
 
 | M | N |
 |---|---|
-| [[RASM:42:10-40]] | |
+| ![Asl manba, 42-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r207_b42.png) | |
 
 *M uchun 6 ball; N uchun 6 ball.*
 
@@ -1044,13 +1044,13 @@ Yulduzli anis mevasidan **A** kislota ajratib olinadi. **A** ning tuzilish formu
 
 | Y~1~ | Y~2~ | Y~3~ |
 |---|---|---|
-| [[RASM:43:58-70]] | | CH~3~OH |
+| ![Asl manba, 43-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r208_b43.png) | | CH~3~OH |
 
 *Y~1~ uchun 1 ball; Y~2~ uchun 1 ball; Y~3~ uchun 2 ball.*
 
 | A | B |
 |---|---|
-| [[RASM:43:73-100]] | |
+| ![Asl manba, 43-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r209_b43.png) | |
 
 <!-- sahifa 44 -->
 
@@ -1058,7 +1058,7 @@ Yulduzli anis mevasidan **A** kislota ajratib olinadi. **A** ning tuzilish formu
 
 | C | D |
 |---|---|
-| [[RASM:44:60-72]] | |
+| ![Asl manba, 44-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r210_b44.png) | |
 
 *C uchun 3 ball; D uchun 4 ball.*
 
@@ -1106,7 +1106,7 @@ E, F va G dagi metil protonlarining kimyoviy siljishlari quyida keltirilgan.
 
 | E | F | G |
 |---|---|---|
-| [[RASM:45:63-82]] | | |
+| ![Asl manba, 45-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r211_b45.png) | | |
 | 4 ball | 4 ball | 4 ball |
 
 *Rasmdagi yozuvlar: E, F — 4-(4-metoksifenil)-3-metil-1,2,5-oksadiazol (furazan) N-oksidlarining ikkita izomeri (N-oksid kislorodi turli azot atomida); G — 3-(4-metoksifenil)-4-metil-1,2,5-oksadiazol (furazan), N-oksidsiz.*
@@ -1127,12 +1127,12 @@ H hosil qiladi. H ni 0–5 °C da natriy nitrit va xlorid kislota bilan ishlash 
 
 | H | I |
 |---|---|
-| [[RASM:47:18-30]] | |
+| ![Asl manba, 47-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r212_b47.png) | |
 | 2 ball | 2 ball |
 
 | J | K |
 |---|---|
-| [[RASM:47:32-47]] | |
+| ![Asl manba, 47-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r213_b47.png) | |
 | 3 ball | 3 ball |
 
 *Rasmdagi yozuvlar: H — 2-metoksi-5-R-anilin (NH~2~ guruhi metoksi guruhiga qo'shni, R ularga nisbatan para-holatda); I — mos fenilgidrazin (NHNH~2~); J — 3-aril-2-feniltiazolidin-4-on (aril: 2-metoksi-5-R-fenil); K — 4-R-7-metoksi-2-fenil-1H-indol.*
@@ -1173,7 +1173,7 @@ B dan C hosil bo'lishi davomida B' oraliq mahsuloti kuzatildi. Bu oraliq mahsulo
 
 | A | B | C |
 |---|---|---|
-| [[RASM:49:62-82]] | | |
+| ![Asl manba, 49-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r214_b49.png) | | |
 | 2 ball | 2 ball | 4 ball |
 
 *Rasmdagi yozuvlar: A — metil 4-aminobenzoat (CO~2~Me, NH~2~); B — 4-aminobenzogidrazid (C(=O)NHNH~2~; rasmda "CO~2~NHNH~2~" deb yozilgan); C — 5-[4-(3,3-dimetiltioureido)fenil]-1,3,4-oksadiazol-2-tiol (C~11~H~12~N~4~OS~2~).*
@@ -1202,7 +1202,7 @@ C birikma keyin F ga quyidagi yo'l bilan aylantirildi:
 
 | E | F |
 |---|---|
-| [[RASM:50:60-76]] | |
+| ![Asl manba, 50-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r215_b50.png) | |
 | 2 ball | 4 ball |
 
 *Rasmdagi yozuvlar: E — 4-R-fenil tiosemikarbazid (R–C~6~H~4~–NH–C(=S)–NHNH~2~); F — 5-(4-R-fenilamino)-1,3,4-tiadiazol-2-tiol.*
@@ -1225,7 +1225,7 @@ D ni dioksanda etanolamin (HOCH~2~CH~2~NH~2~) bilan 2 soat davomida salgina qizd
 
 | G |
 |---|
-| [[RASM:51:42-54]] |
+| ![Asl manba, 51-bet](IChO2014_nazariy_yechimlar_UZ_rasmlar/r216_b51.png) |
 | 2 ball |
 
 *Rasmdagi yozuvlar: G — N-(4-R-fenil)-N'-(2-gidroksietil)tiomochevina (R–C~6~H~4~–NH–C(=S)–NH–CH~2~CH~2~–OH).*

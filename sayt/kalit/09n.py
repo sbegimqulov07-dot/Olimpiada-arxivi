@@ -27,7 +27,7 @@ P('1.j', m('Gradiyent ifodasi', 3, r"gradiyent $= -\dfrac{m^* N_\mathrm{A}\,g}{R
   "Potensial energiya balandlikka chiziqli bog'liq; effektiv massani ishlating.", r"Bir mol zarracha uchun $E_h - E_{h_0}$ ni $m^*$, $N_\mathrm{A}$, $g$ va balandliklar farqi orqali yozing.",
   ("Bir mol zarrachaning energiya farqi qaysi?", [r"$N_\mathrm{A} m^* g (h-h_0)$", r"$m^* g (h-h_0)$", r"$N_\mathrm{A} m g h_0$"]), 'termodinamika')
 P('1.k', s(r'$N_\mathrm{A}$', 3, 6.9e23, 'mol^−1^', 12),
-  "Grafik qiyaligini oldingi punktdagi ifodaga tenglashtiring.", "Qiyalikni grafikdan o'qing va µm^−1^ dan m^−1^ ga o'tkazing; T kelvinda.", ("Birinchi qadam qaysi?", ["Grafik qiyaligini aniqlash", "Grafikning kesishish nuqtasini aniqlash", "Har bir nuqta uchun N~A~ ni eksponentadan alohida topmasdan jadval sonlarini o'rtachalash"]), 'termodinamika')
+  "Grafik qiyaligini oldingi punktdagi ifodaga tenglashtiring.", "Qiyalikni grafikdan o'qing va µm^−1^ dan m^−1^ ga o'tkazing; T kelvinda.", ("Birinchi qadam qaysi?", ["Grafik qiyaligini aniqlash", "Grafikning kesishish nuqtasini aniqlash", "Jadvaldagi zarrachalar sonlarining o'rtachasini olish"]), 'termodinamika')
 
 # 2-masala
 P('2.a', s('Adsorbsiyalanish tezligi', 2, 1.4e-4, 's^−1^'),
@@ -122,18 +122,18 @@ P('5.k', m('O ning takrorlanuvchi bo\'g\'ini', 3, "M ning ikkala epoksid halqasi
   "Amin epoksid halqasini nukleofil sifatida ochadi.", "Bitta M va bitta diamin bo'g'inini kam to'silgan uglerod orqali ulang.", ("Ochilishda qanday guruh hosil bo'ladi?", ["Ikkilamchi spirt va amin", "Efir va amid", "Keton va amin"]), 'polimerlar, organik sintez')
 
 # 6-masala
-VI = ['1', '2', '3', '4', '1*', '2*', '3*', '4*']
+VI = ['1', '2', '3', '4', '1 (bitta ∗)', '2 (bitta ∗)', '3 (bitta ∗)', '4 (bitta ∗)']
 JAD = {'MA~5~B': ('1', '1', '1'), 'MA~4~B~2~': ('3', '3*', '2'), 'MA~3~B~3~': ('3', '3*', '2'), 'MA~4~(C—C)': ('1', '2', '1'), 'MA~2~(C—C)~2~': ('2', '4*', '2*'), 'M(C—C)~3~': ('1', '2', '1*')}
-P('6.a', [t(f'{k}: {g}', 1, VI, v, oz=True) for k, vs in JAD.items() for g, v in zip(('X', 'Y', 'Z'), vs)],
+P('6.a', [t(f'{k}: {g}', 1, VI, v.replace('*', ' (bitta ∗)'), oz=True) for k, vs in JAD.items() for g, v in zip(('X', 'Y', 'Z'), vs)],
   "Simmetriya amallari bilan ustma-ust tushadigan joylashuvlarni bitta deb sanang.", "Avval B ligandlar (yoki bidentat ko'priklar) juftining barcha turlicha joylashuvlarini yozing, so'ng har birining ko'zgu aksini tekshiring.",
   ("Qachon yulduzcha qo'yiladi?", ["Izomer ko'zgu aksi bilan ustma-ust tushmasa", "Izomerda bidentat ligand bo'lsa", "Ikki B ligand qarama-qarshi tursa"]), 'koordinatsion kimyo, stereokimyo')
 P('6.b', [m('Oktaedrik maydon', 2.5, "Yuqorida d~x²−y²~, d~z²~; pastda d~xy~, d~xz~, d~yz~. Ikkala sxema: ‹y16›"), m('Trigonal prizmatik maydon', 2.5, "Yuqoridan pastga: d~xz~, d~yz~; d~z²~; d~x²−y²~, d~xy~")],
   "Orbitallar ligandlarga qanchalik yaqin yo'nalgan bo'lsa, energiyasi shuncha yuqori.", "Rasmdagi koordinata o'qlariga nisbatan ligandlar joylashuvini va guruhdagi orbitallar sonini solishtiring.", ("Oktaedrda qaysi orbitallar ligandlarga qaragan?", ["d~x²−y²~ va d~z²~", "d~xy~ va d~xz~", "d~yz~ va d~xy~"]), 'koordinatsion kimyo')
 P('6.c', [m('[Mn(H~2~O)~6~]^2+^', 2, "Yuqori spinli: pastki uchta orbitalda 3 ta va yuqorigi ikkitasida 2 ta juftlashmagan elektron. Ikkala diagramma: ‹y17›"), m('[Mn(CN)~6~]^2−^', 2, "Pastki uchta orbitalda 3 ta juftlashmagan elektron")],
   "Metallning oksidlanish darajasi va d elektronlar sonini toping; magnit momenti toq elektronlar sonini beradi.", r"$\mu = \sqrt{n(n+2)}$ formulasidan har bir moment uchun n ni toping.", ("Birinchi qadam qaysi?", ["Har bir kompleksda Mn ning d elektronlari sonini topish", "Ligandlar massasini hisoblash", "ΔE ni nanometrda hisoblash"]), 'koordinatsion kimyo')
-P('6.d', [m('A', 2, "Trigonal prizmatik: pastki sathda bitta elektron jufti va bitta toq elektron. Ikkala diagramma: ‹y18›"), m('B', 2, "Oktaedrik: pastki sathda bitta elektron jufti va ikkita toq elektron")],
+P('6.d', [m('A', 3, "Trigonal prizmatik: pastki sathda bitta elektron jufti va bitta toq elektron. Ikkala diagramma: ‹y18›"), m('B', 3, "Oktaedrik: pastki sathda bitta elektron jufti va ikkita toq elektron")],
   "Ligandlarning zaryadidan Re ning oksidlanish darajasini, ligandlar geometriyasidan maydon turini aniqlang.", "Har bir kompleksdagi d elektronlar sonini sanab, mos ajralish sxemasiga joylashtiring.", ("Nimadan boshlanadi?", ["Re ning oksidlanish darajasi va geometriyani aniqlashdan", "Fenil guruhlarini sanashdan", "Kompleksning rangini aniqlashdan"]), 'koordinatsion kimyo')
-P('6.e', [m('C', 0.8, "[Co(NH~3~)~6~]Cl~3~. C va D: ‹y19›"), m('D', 0.8, "[Co(NH~3~)~5~Cl]Cl~2~"), m('E', 0.8, "*sis*-[Co(NH~3~)~4~Cl~2~]Cl (E va F o'rni almashishi mumkin): ‹y20›"), m('F', 0.8, "*trans*-[Co(NH~3~)~4~Cl~2~]Cl"), m('G', 0.8, "[Co(NH~3~)~3~Cl~3~] (*mer*- yoki *fas*-izomer): ‹y21›")],
+P('6.e', [m('C', 1, "[Co(NH~3~)~6~]Cl~3~. C va D: ‹y19›"), m('D', 1, "[Co(NH~3~)~5~Cl]Cl~2~"), m('E', 1, "*sis*-[Co(NH~3~)~4~Cl~2~]Cl (E va F o'rni almashishi mumkin): ‹y20›"), m('F', 1, "*trans*-[Co(NH~3~)~4~Cl~2~]Cl"), m('G', 1, "[Co(NH~3~)~3~Cl~3~] (*mer*- yoki *fas*-izomer): ‹y21›")],
   "O'tkazuvchanlik eritmadagi ionlar soniga, AgNO~3~ bilan cho'kma esa tashqi sferadagi xloridga bog'liq.", "G elektr o'tkazmaydi — shundan boshlab, har bir keyingi birikmada tashqi sferadagi Cl^−^ sonini aniqlang.", ("AgNO~3~ qaysi xlorni cho'ktiradi?", ["Tashqi sferadagi Cl^−^ ionlarini", "Kobaltga bog'langan Cl ni", "Barcha Cl ni bir xil"]), 'koordinatsion kimyo, stereokimyo')
 P('6.f', s('Cl ning massa ulushi', 2, 28.1, '%', 1),
   "Argentometrik titrlashda Ag^+^ va Cl^−^ 1:1 reaksiyaga kirishadi.", "Sarflangan AgNO~3~ modda miqdorini hisoblang.", ("Birinchi qadam qaysi?", ["n(Ag^+^) = c·V ni topish", "H ning molyar massasini taxmin qilish", "AgCl ning eruvchanligini hisoblash"]), 'analitik kimyo, stexiometriya')

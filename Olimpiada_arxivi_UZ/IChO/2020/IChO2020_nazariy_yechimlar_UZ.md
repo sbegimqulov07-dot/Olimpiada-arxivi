@@ -314,24 +314,24 @@ Yuqoridagi sxemada enantiomer jihatdan toza nepetalakton **1** izomerlaridan bir
 
 | **A** | **B** |
 |---|---|
-| [[RASM:15:61-74]] | [[RASM:15:61-74]] |
+| ![Asl manba, 15-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r201_b15.png) | ![Asl manba, 15-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r202_b15.png) |
 | *To'g'ri javob uchun 2 ball. Propargillanish o'rni noto'g'ri bo'lsa, 1 ball. Allen tuzilishi uchun 0 ball, chunki u berilgan ko'rsatmalarga mos kelmaydi.* | *To'g'ri javob uchun 2 ball.* |
 
 <!-- sahifa 16 -->
 
 | **C** | **D** |
 |---|---|
-| [[RASM:16:10-19]] | [[RASM:16:10-19]] |
+| ![Asl manba, 16-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r203_b16.png) | ![Asl manba, 16-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r204_b16.png) |
 | *To'g'ri javob uchun 2 ball. Qo'shmalanmagan enon uchun 1 ball.* | *To'g'ri javob uchun 2 ball. E va Z izomerlarning ikkalasi ham to'liq ball oladi. Kondensatsiya o'rni noto'g'ri bo'lsa, 1 ball.* |
 
 | **E** | **F** |
 |---|---|
-| [[RASM:16:30-52]] | [[RASM:16:30-42]] |
+| ![Asl manba, 16-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r205_b16.png) | ![Asl manba, 16-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r206_b16.png) |
 | *To'g'ri javob uchun 2 ball. 1,4-qaytarilish orqali hosil bo'lgan mahsulot (rasmdagi ikkinchi tuzilish) uchun 1 ball.* | *To'g'ri javob uchun 2 ball.* |
 
 | **G** |
 |---|
-| [[RASM:16:57-68]] |
+| ![Asl manba, 16-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r207_b16.png) |
 | *To'g'ri javob uchun 2 ball. F ning enol shakli uchun 1 ball.* |
 
 <!-- sahifa 17 -->
@@ -355,7 +355,7 @@ Yuqoridagi sxemada enantiomer jihatdan toza nepetalakton **1** izomerlaridan bir
 
 | **H** | **I** |
 |---|---|
-| [[RASM:17:73-88]] | [[RASM:17:73-88]] |
+| ![Asl manba, 17-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r208_b17.png) | ![Asl manba, 17-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r209_b17.png) |
 | *To'g'ri javob uchun 2 ball.* | *To'g'ri javob uchun 2 ball.* |
 
 <!-- sahifa 18 -->
@@ -366,7 +366,7 @@ Yuqoridagi sxemada enantiomer jihatdan toza nepetalakton **1** izomerlaridan bir
 
 | **J** |
 |---|
-| [[RASM:18:28-42]] |
+| ![Asl manba, 18-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r210_b18.png) |
 | *To'g'ri javob uchun 2 ball. Stereokimyoviy tafsilotlarsiz bo'lsa, 1 ball.* |
 
 <!-- sahifa 19 -->
@@ -503,7 +503,7 @@ Diazapiron hosilasi **8** turli siklik skeletlarni qurish uchun foydali reagent 
 
 | | |
 |---|---|
-| **E**: [[RASM:24:45-53]] (metoksi o'rinbosarli 1,4-dihidro-1,4-epoksinaftalin — arin va furanning [4+2] siklobirikish mahsuloti). *4 ball. Arin va furan orasidagi [2+2] reaksiya mahsuloti yozilsa, 2 ball. Halqasi ochilgan naftol mahsuloti yozilsa, 0 ball.* | **F**: CsO~3~SCF~3~ yoki Cs^+^ CF~3~SO~3~^–^ yoki CsOTf. *2 ball.* |
+| **E**: ![Asl manba, 24-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r211_b24.png) (metoksi o'rinbosarli 1,4-dihidro-1,4-epoksinaftalin — arin va furanning [4+2] siklobirikish mahsuloti). *4 ball. Arin va furan orasidagi [2+2] reaksiya mahsuloti yozilsa, 2 ball. Halqasi ochilgan naftol mahsuloti yozilsa, 0 ball.* | **F**: CsO~3~SCF~3~ yoki Cs^+^ CF~3~SO~3~^–^ yoki CsOTf. *2 ball.* |
 | **G**: (CH~3~)~3~SiF yoki Me~3~SiF. *2 ball.* | |
 
 <!-- sahifa 25 -->
@@ -580,9 +580,9 @@ Diazapiron hosilasi **8** turli siklik skeletlarni qurish uchun foydali reagent 
 
 | | |
 |---|---|
-| **O** va **P**: [[RASM:28:10-24]] 3-(dietilamino)-4-metil- va 4-(dietilamino)-3-metil- o'rinbosarli 2,6-difenil-piran-2-on tipidagi ikki izomer (rasmga qarang). *6 ball (har bir izomer uchun 3 ball).* | **Q**: N~2~. *2 ball.* |
-| **R**: [[RASM:28:30-40]] benzoldiazoniy-2-karboksilat (ichki tuz). *3 ball. Quyidagi javoblar uchun ham 3 ball beriladi:* 2-karboksibenzoldiazoniy kationi *yoki* 2-karboksibenzoldiazoniy triftoratsetat (^−^O~2~CCF~3~) [[RASM:28:43-50]] | **S**: benzin (degidrobenzol). *3 ball.* |
-| **T**: CO~2~. *2 ball.* | **U**: 9,10-difenilantratsen [[RASM:28:52-63]]. *4 ball. Quyidagi javob uchun 2 ball:* 9,10-difenil-9,10-dihidroantratsen [[RASM:28:66-78]] |
+| **O** va **P**: ![Asl manba, 28-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r212_b28.png) 3-(dietilamino)-4-metil- va 4-(dietilamino)-3-metil- o'rinbosarli 2,6-difenil-piran-2-on tipidagi ikki izomer (rasmga qarang). *6 ball (har bir izomer uchun 3 ball).* | **Q**: N~2~. *2 ball.* |
+| **R**: ![Asl manba, 28-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r213_b28.png) benzoldiazoniy-2-karboksilat (ichki tuz). *3 ball. Quyidagi javoblar uchun ham 3 ball beriladi:* 2-karboksibenzoldiazoniy kationi *yoki* 2-karboksibenzoldiazoniy triftoratsetat (^−^O~2~CCF~3~) ![Asl manba, 28-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r214_b28.png) | **S**: benzin (degidrobenzol). *3 ball.* |
+| **T**: CO~2~. *2 ball.* | **U**: 9,10-difenilantratsen ![Asl manba, 28-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r215_b28.png). *4 ball. Quyidagi javob uchun 2 ball:* 9,10-difenil-9,10-dihidroantratsen ![Asl manba, 28-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r216_b28.png) |
 
 <!-- sahifa 29 -->
 
@@ -792,7 +792,7 @@ Adabiyotda norbornadienning (**N**) ko'plab galogenli hosilalari ma'lum. Tribrom
 
 | **6** | **7** | **8** |
 |---|---|---|
-| [[RASM:39:69-80]] [Javob uchun joy] | [Javob uchun joy] | [Javob uchun joy] |
+| ![Asl manba, 39-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r217_b39.png) [Javob uchun joy] | [Javob uchun joy] | [Javob uchun joy] |
 
 <!-- sahifa 40 -->
 
@@ -800,7 +800,7 @@ Adabiyotda norbornadienning (**N**) ko'plab galogenli hosilalari ma'lum. Tribrom
 
 | **C** | **D** | **E** |
 |---|---|---|
-| [[RASM:40:15-28]] | [Javob uchun joy] | [Javob uchun joy] |
+| ![Asl manba, 40-bet](IChO2020_nazariy_yechimlar_UZ_rasmlar/r218_b40.png) | [Javob uchun joy] | [Javob uchun joy] |
 
 **9** efirning YaMR spektri murakkab. Ikkita MeO– guruhi, shuningdek, halqalardagi barcha vodorod atomlari bir-biridan farq qiladi. Biroq **10** difenolning YaMR spektri juda oddiy bo'lib, unda faqat uch turdagi proton (a, b va c bilan belgilangan) mavjud. Barcha rezonans tuzilishlarga mos keladigan oqilona o'rtacha tuzilish va uning simmetriyasi **11** da ko'rsatilgan.
 

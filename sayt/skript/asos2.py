@@ -50,12 +50,20 @@ def yech_tozala(y, shart, keyingi, kon=''):
             y = '\n\n'.join(q for q in re.split(r'\n\s*\n', old) if re.match(r'\s*(!\[|\*Rasm)', q)) + '\n\n' + y
     qs = re.split(r'(\n\s*\n)', y.lstrip('\n')); a = soz(re.split(r'\n\s*\n', shart)[0]); w = soz(qs[0])
     if len(qs) > 2 and len(a) >= 4 and len(w) >= 4 and len(a & w) >= 0.45 * min(len(a), len(w)) and len(w) < 3 * len(a): y = ''.join(qs[2:])
+    qs = re.split(r'(\n\s*\n)', y); jadvalsiz = lambda x: re.sub(r'^\s*\|.*$', '', x, flags=re.M)
+    # 2) «Jami: N ball» bo'lsa: undan keyin faqat baholash izohlari (ichida «ball» bor) qoladi, qolgani — keyingi punkt konteksti
+    jam = [i for i in range(0, len(qs), 2) if re.search(r'\bJami\b[^\n]{0,25}\d(?:[.,]\d+)?\s*ball', re.sub(r'[*_]', '', jadvalsiz(qs[i])))]
+    if jam and _kod in ('19n', '18n', '15n'):
+        i = jam[-1] + 2
+        while i < len(qs) and re.search(r'\bball', jadvalsiz(qs[i])) and not re.match(r'\s*#', qs[i]): i += 2
+        return ''.join(qs[:i - 1])
+    # 3) aks holda keyingi punkt kontekstiga o'xshash xatboshidan kesish — lekin undan keyin baholash («N ball») qolsa, kesilmaydi
     if keyingi:
         ks = [soz(q) for q in re.split(r'\n\s*\n', keyingi) if not re.match(r'\s*(\*Rasm|!\[|\*?\[?Tarjimon)', q)]; ks = [q for q in ks if len(q) >= 5]
-        qs = re.split(r'(\n\s*\n)', y); u = 0
+        u = 0
         for i in range(0, len(qs), 2):
             w = soz(qs[i])
-            if i and len(w) >= 5 and not re.match(r'\s*(\*Rasm|!\[|\*?Baholash)', qs[i]) and any(len(w & k) >= 0.5 * min(len(w), len(k)) and len(w & k) >= 0.3 * max(len(w), len(k)) for k in ks): return y[:u]
+            if i and len(w) >= 5 and not re.match(r'\s*(\*Rasm|!\[|\*?Baholash)', qs[i]) and any(len(w & k) >= 0.5 * min(len(w), len(k)) and len(w & k) >= 0.3 * max(len(w), len(k)) for k in ks) and (_kod in ('24n', '22n', '21n') or not re.search(r'\d\s*ball\b', jadvalsiz(''.join(qs[i:])))): return y[:u]
             u += len(qs[i]) + (len(qs[i + 1]) if i + 1 < len(qs) else 0)
     return y
 RX_ILOVA = re.compile(r'^\s*(?:[-*•□☐] |\*?\(?(?:[a-zA-Z]|[ivx]+|\d+)[).]\s|\*\*\(?[a-zA-Z0-9]{1,3}[).:]\*\*|\*\*[a-zA-Z0-9]{1,3}\*\*\s*[:=—–-]|\||\*?\*?(?:Agar|Ko.rsatma|Eslatma|Maslahat|Izoh|Hint)|\$\$|□|☐|\[Javob)')
@@ -68,6 +76,21 @@ def shart_ajrat(sh):
         if q and not RX_ILOVA.match(q): break
         u += len(qs[i - 1]) + len(qs[i]); i += 2
     z = sh.lstrip('\n'); return z[:u], z[u:]
+def davom_kochir(pp):
+    """Kontekst boshidagi oldingi savolning davomini (gap qoldig'i, □ variantlar) o'z savoliga qaytaradi."""
+    for p, q in zip(pp, pp[1:]):
+        bl = tozalash.bloklar(q['kontekst_md']); oldin = p['shart_md']
+        while bl:
+            t = tozalash.RX_IZOH.sub('', bl[0]).strip(); qat = [z for z in t.split('\n') if z.strip()]
+            katak = qat and all(re.match(r'\s*(?:[-*]\s+)?[□☐☒]', z) for z in qat)
+            davom = re.match(r"(?:ekan|va |hamda |ko'rinish|bo'lsa\b|deb |orqali |yoki |ifoda)", t) or (t[:1].islower() and oldin.rstrip().endswith('$$'))
+            if not t: del bl[0]
+            elif katak and len(re.findall(r'[□☐]', oldin)) < 2: oldin += '\n\n' + bl.pop(0)
+            elif katak and len(qat) > 1: del bl[0]
+            elif davom and not katak: oldin += '\n\n' + bl.pop(0)
+            else: break
+        if oldin != p['shart_md'] or len(bl) != len(tozalash.bloklar(q['kontekst_md'])):
+            p['shart_md'] = oldin; q['kontekst_md'] = tozala('\n\n'.join(bl), 'kontekst')
 def yasa(kod):
     c = YIL[kod]; yil = 2000 + int(kod[:2]) if int(kod[:2]) < 60 else 1900 + int(kod[:2])
     M = open(f"{U}/{yil}/{c['mas']}", encoding='utf-8').read()
@@ -102,7 +125,8 @@ def yasa(kod):
             if c.get('bir'):
                 sh, yech1, keyin2 = c['bir'](raq, tana)
                 if keyin2: keyin = (keyin2 + '\n\n' + keyin).strip()
-            if c.get('qisqa') and not c.get('bir'): sh, keyin = shart_ajrat(sh)
+            if c.get('qisqa') and not c.get('bir'):
+                sh, k2 = shart_ajrat(sh); keyin = (k2 + '\n\n' + keyin).strip()   # javob joyidan keyingi matn yo'qolmasin
             if c.get('ajrat'): sh, keyin = c['ajrat'](raq, sh, keyin)
             varaqa = bool(re.search(r"javob(?:lar)? varaqa|javob(?:lar)? varag'", sh, re.I))
             asl = re.findall(r'(\d+(?:[.,]\d+)?)\s*ball', sh)
@@ -112,6 +136,7 @@ def yasa(kod):
             pp.append({'kod': kod + raq, 'raqam': raq, 'ball': 0, 'asl_ball': asl[:6], 'kontekst_md': tozala(kon, 'kontekst'), 'shart_md': tozalash.varaqasiz(tozala(sh, 'shart'))[0], **({'varaqa': True} if varaqa else {}),
                        'yechim_md': tozala(ybt[0]), 'asl_bet': {'masala': bet(M[:mpos] + mt[:a], 10**9), 'yechim': ybt[1]}})
             kon = keyin
+        if kod in ('19n', '18n', '15n', '14n', '13n', '12n', '11n', '10n', '08n', '07n', '05n', '04n', '02n', '01n'): davom_kochir(pp)
         if tozala(kon) and pp and not c.get('qisqa'): pp[-1]['shart_md'] += '\n\n' + tozala(kon)
         if tozala(kon) and c.get('qisqa'): print('  OXIRGI QOLDIQ', kod, n, repr(tozala(kon)[:160]))
         if c.get('tashla'):

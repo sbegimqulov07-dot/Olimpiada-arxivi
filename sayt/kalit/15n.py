@@ -87,3 +87,109 @@ P('8.3', m('P–P~3~', 10, "**P** — monotsiklik aromatik uglevodorod (toluol);
  "Yodoform sinamasi metil keton yoki CH~3~CH(OH)– fragmentini ko'rsatadi.", "Neytrallash ma'lumotidan ekvivalent massani hisoblang.", ("Yodoform sinamasi nimani ko'rsatadi?", ["Metil keton fragmentini", "Aldegidni", "Fenolni"]), 'organik sintez, analitik kimyo', taklif=False)
 P('8.4', m('Y~1~–Y~4~, T~1~, T~2~', 10, "**Y~1~**–**Y~4~** — jarayonda ishtirok etadigan oddiy moddalar/ionlar (**Y~4~** = O~2~); **T~1~** va **T~2~** — tuzilishlari rasmiy yechimda keltirilgan oraliq mahsulotlar (T~2~ ning eng barqaror tautomeri so'raladi)."),
  "Oksigenazalar molekulyar kislorodni ishlatadi.", "Tautomerlardan aromatik shakl barqarorroq.", ("Oksigenaza qaysi moddani ishlatadi?", ["O₂", "H₂O₂", "NAD⁺"]), 'biokimyo', taklif=False)
+
+# ---------- tekshiruvdagi tuzatmalar ----------
+SV('1.2.1', 3)
+SV('1.2.2', 4)
+SV('1.2.3', 1)
+TUZ('1.1.2', [t("O'zgarmas kattalik", 2, 'U|H|S|G|V', 'S')])
+TUZ('1.3', [s('CF~3~CH~2~F uchun COP', 1, 2.80, '', 3), t("CF~3~CH~2~F: samaradorlik yaxshilandimi?", 0.5, "Ha|Yo'q", "Yo'q"),
+            s('CF~3~CF=CH~2~ uchun COP', 1, 1.59, '', 3), t("CF~3~CF=CH~2~: samaradorlik yaxshilandimi?", 0.5, "Ha|Yo'q", "Yo'q")])
+TUZ('1.4.1', [s('T~0~', 2, 264, 'K', 1), s('ΔV', 3, 6.7, 'L', 3), s('Q', 5, 19.8, 'kJ', 2)],
+    rub=[(2, "T~0~ = 264 K (bug' bosimi tenglamasidan)"), (3, "ΔV = 6.7 L"), (5, "Q = 19.8 kJ (to'g'ri tenglama 3 ball, qiymat 2 ball)")])
+TUZ('1.4.3', [s('T~3~', 6, 298, 'K', 1)], rub=[(3, "To'g'ri tenglama: U(0) = U(3)"), (3, "T~3~ = 298 K")])
+TUZ('1.4.4', i2="Demak bug'lanadigan suyuqlik kamroq qoladi; bu Q ga qanday ta'sir qilishini o'ylang.")
+
+TUZ('2.1.1', [m('$I_\\infty$', 4, "$I_\\infty = \\dfrac{1}{\\beta}$: [Ac]~0~ → ∞ da R ning hammasi (3c) reaksiyaga kirishadi.")],
+    rub=[(4, "I~∞~ = 1/β tushuntirish bilan (faqat javobning o'zi — 2 ball)")])
+TUZ('2.1.2', [m('I uchun ifoda (kvazistatsionar yaqinlashuv)', 4, "$\\dfrac{r(3c)}{r(3a)} = \\dfrac{k(3c)[\\mathrm{Ac}]}{k(3c)[\\mathrm{Ac}] + k(3b)}$ (manbadagi nisbat); β hisobga olinsa $I = \\dfrac{k(3c)[\\mathrm{Ac}]}{\\beta(k(3c)[\\mathrm{Ac}] + k(3b))}$. I [In]~0~ ga bog'liq emas."),
+              m("I ning [In]~0~ ga bog'liqlik grafigi", 2, "[In]~0~ o'qiga parallel gorizontal chiziq.\n\n‹y5›")])
+TUZ('2.1.3', [m('Chegaraviy qiymat', 4, "I~∞~ → ∞: (4b) katalitik reaksiya juda tez bo'lishi mumkin, (4a) da esa In sarfi e'tiborsiz darajada kichik bo'ladi.")],
+    rub=[(4, "I → ∞ tushuntirish bilan (faqat javobning o'zi — 2 ball)")])
+TUZ('2.2.1', [s('$r_5/r_{-5}$', 3, 1.8e-6, '', 10)], rub=[(1, "K = exp(−ΔG°/RT) = k~5~/k~−5~ = 1.8·10^−6^"), (2, "r~5~/r~−5~ = 1.8·10^−6^")])
+TUZ('2.2.2', [s('ΔG~(5)~', 4, -12, 'kJ mol^−1^', 5), s('$r_5/r_{-5}$', 2, 11, '', 2)],
+    rub=[(2, "[H]/[Br] = 1.6·10^−7^"), (2, "ΔG~(5)~ = −12 kJ·mol^−1^"), (2, "r~5~/r~−5~ = 11")])
+
+TUZ('3.2.1', [s('[HG~a~]', 1.5, 0.1, 'M', 3), s('[HG~b~]', 1, 0.2, 'M', 3), s('[HG~2~]', 2.5, 0.6, 'M', 3), s('$K_a$', 1, 2, '', 3), s('β', 2, 3, '', 3)],
+    rub=[(1.5, "[HG~a~] = 0.1 M (moddiy balans bilan)"), (1, "[HG~b~] = 2[HG~a~] = 0.2 M"), (2.5, "[HG~2~] = 0.6 M (moddiy balans bilan)"), (1, "K~a~ = 2"), (2, "β = 3")])
+TUZ('3.2.2', i2="Ikki bir marta bog'langan kompleksdan qaysi biri barqarorroq ekanini K~a~ va K~b~ nisbatidan aniqlang.")
+TUZ('3.2.4', [s('β = 0: [H]', 1, 0.129, 'M', 3), s('β = 0: [G]', 1, 1.129, 'M', 2), s('β = 0: [HG~a~]', 0.5, 0.290, 'M', 3), s('β = 0: [HG~b~]', 0.5, 0.580, 'M', 3), s('β = 0: [HG~2~]', 1, 0, 'M'),
+              m('β → ∞ dagi tarkib', 2, "[HG~2~] = 1 M; [H] = [G] = [HG~a~] = [HG~b~] = 0.")],
+    rub=[(4, "β = 0: H, G, HG~a~, HG~2~ konsentratsiyalari (har biri 1 ball, HG~b~ alohida baholanmaydi)"), (2, "β → ∞ tarkibi")])
+
+OZ('4.1')
+TUZ('4.2', [t('Gaz', 1, 'NO~2~|NO|SO~2~|H~2~S', 'NO~2~', oz=True),
+            m('Tenglamalar', 7, "P~4~S~3~ + 38HNO~3~ = 4H~3~PO~4~ + 3H~2~SO~4~ + 38NO~2~ + 10H~2~O\n\nH~2~SO~4~ + BaCl~2~ = BaSO~4~↓ + 2HCl\n\nAg~2~SO~4~ + 2HCl = 2AgCl↓ + H~2~SO~4~\n\nBaCl~2~ + Ag~2~SO~4~ = BaSO~4~↓ + 2AgCl↓\n\nH~2~SO~4~ + 2NaOH = Na~2~SO~4~ + 2H~2~O\n\n2H~3~PO~4~ + 6NaOH + 3Ag~2~SO~4~ = 2Ag~3~PO~4~↓ + 3Na~2~SO~4~ + 6H~2~O")])
+TUZ('4.3', [m('X~1~ tuzilishi', 3, "P~4~S~3~ qafasi: uchta P atomi uchburchak hosil qiladi, to'rtinchi P ularning har biri bilan S ko'prigi orqali bog'langan.\n\n‹y7›")],
+    i2="Molekula qafas tuzilishida; uchinchi tartibli simmetriya o'qi bor deb o'ylab ko'ring.", kalit=("Qaysi elementning barcha atomlari ekvivalent?", ["Oltingugurtning", "Fosforning", "Hech birining"]))
+TUZ('4.4', [m('a) ortiqcha O~2~', 1, "P~4~S~3~ + 8O~2~ = 2P~2~O~5~ + 3SO~2~"),
+            m('b) issiq konsentrlangan H~2~SO~4~', 2, "P~4~S~3~ + 16H~2~SO~4~ = 4H~3~PO~4~ + 19SO~2~ + 10H~2~O (sulfidning S gacha oksidlanishi ham to'liq ball)"),
+            m('c) KClO~3~ bilan yanchish', 2, "3P~4~S~3~ + 16KClO~3~ = 16KCl + 6P~2~O~5~ + 9SO~2~")])
+
+TUZ('5.1.1', [m('Ionli tenglama', 2, "C~6~H~12~O~6~ + 2Cu^2+^ + 5OH^−^ = C~6~H~11~O~7~^−^ + Cu~2~O↓ + 3H~2~O")])
+TUZ('5.1.2', [m('Cu^2+^ ning yodid bilan reaksiyasi', 2, "2Cu^2+^ + 4I^−^ = 2CuI↓ + I~2~"), m('Yodni titrlash', 1, "2S~2~O~3~^2−^ + I~2~ = 2I^−^ + S~4~O~6~^2−^")])
+TUZ('5.1.3', [s('Shakarlarning massa konsentratsiyasi', 6, 12.6, 'g L^−1^', 2)])
+TUZ('5.1.4', [m('Yodat va yodid', 2, "IO~3~^−^ + 5I^−^ + 6H^+^ = 3I~2~ + 3H~2~O"), m('Ishqoriy muhitda glyukozaning oksidlanishi', 2, "C~6~H~12~O~6~ + I~2~ + 3OH^−^ = C~6~H~11~O~7~^−^ + 2I^−^ + 2H~2~O")])
+TUZ('5.1.5', [s('Glyukoza', 4, 5.82, 'g L^−1^', 2), s('Fruktoza', 2, 6.78, 'g L^−1^', 3)])
+TUZ('5.1.6', [s('Non birligi', 1, 0.2, 'NB', 50)], rub=[(1, "0.2 NB (umumiy shakarlar bo'yicha); 0.1 NB (faqat glyukoza bo'yicha) ham qabul qilingan")])
+TUZ('5.2.1', [t('a) hosil bo\'ladigan zarracha', 0.5, 'n|p|α|e^−^', 'n', oz=True), t('b) nishon yadro', 0.5, '^20^Ne|^16^O|^19^F|^18^O', '^20^Ne', oz=True),
+              t("c) hosil bo'ladigan zarracha", 0.5, '^1^~1~H|n|α|e^−^', '^1^~1~H', oz=True), t('d) bombardimon qiluvchi zarracha', 0.5, 'α|p|n|^2^~1~D', 'α', oz=True)])
+TUZ('5.2.2', [t('^11^C', 0.5, 'β^+^|β^−^', 'β^+^'), t('^20^F', 0.5, 'β^+^|β^−^', 'β^−^'), t('^17^F', 0.5, 'β^+^|β^−^', 'β^+^'), t('^14^C', 0.5, 'β^+^|β^−^', 'β^−^')],
+    kalit=None)
+
+TUZ('6.1', [m('A', 4, "2,3,4,5-tetragidropiridin (Δ^1^-piperidein): {{smi:C1=NCCCC1|A}}"),
+            m('B va C', 8, "A ning siklik trimerining ikki diastereomeri (B — 3-tartibli simmetriya o'qiga ega). Tuzilishlari:\n\n‹y10›"),
+            m('D', 4, "Piperidin-2-karbonitril: {{smi:N#CC1CCCCN1|D}}"), m('E', 4, "3,4,5,6-tetragidropiridin-2-karbonitril: {{smi:N#CC1=NCCCC1|E}}"),
+            m('X', 4, "2-atsetil-1,4,5,6-tetragidropiridin (enamin shakli): {{smi:CC(=O)C1=CCCCN1|X}}"), m('Y', 4, "2-atsetil-3,4,5,6-tetragidropiridin (imin shakli): {{smi:CC(=O)C1=NCCCC1|Y}}")],
+    kalit=("Piperidindan boshlangan sxemadagi A qanday turdagi birikma?", ["Siklik imin", "Siklik amid", "Ikkilamchi spirt"]),
+    i1="Birinchi bosqichda piperidinning N atomi xlorlanadi, keyin asos HCl ni ajratadi.", i2="A trimerlanadi; NaCN esa C=N bog'iga birikadi.")
+TUZ('6.2', [m('F', 2, "E dan α-proton uzilgan litiyli tuz (rezonans shakllari):\n\n‹y11›"), m('G', 2, "E ning enamin tautomeri: {{smi:N#CC1=CCCCN1|G}}")],
+    i1="CH~3~Li faqat nukleofil emas, kuchli asos ham.", i2="Sariq cho'kma — rezonans bilan barqarorlashgan anionning tuzi.", kalit=None)
+TUZ('6.3', [m('I', 4, "Efir karbonili =CH~2~ ga almashgan enol efiri: {{smi:CCOC(=C)C1CCCCN1C(=O)OC(C)(C)C|I}}"), m('J', 4, "2-atsetilpiperidin: {{smi:CC(=O)C1CCCCN1|J}}")],
+    i1="Cp~2~Ti(CH~3~)~2~ (Petasis reagenti) C=O ni C=CH~2~ ga aylantiradi.", i2="Kislotali muhitda enol efiri gidrolizlanadi va Boc guruhi ajraladi.",
+    kalit=("Petasis reagenti qaysi guruhni hosil qiladi?", ["C=CH~2~", "CH~3~–C–OH", "C≡C"]))
+
+TUZ('7.1', [m('XW', 4, "3-(piperidin-2-il)propanal: {{smi:O=CCCC1CCCCN1|XW}}"), m('XS', 4, "(S)-1-(piperidin-2-il)propan-2-on (stereokimyosiz — 2 ball):\n\n{{smi:CC(=O)C[C@@H]1CCCCN1|XS}}\n\n‹y14›")])
+TUZ('7.2', [m('B, C, D', 12, "B — N-Cbz-nortropanol; C — N-Cbz keton; D — Bayer–Villiger oksidlanishidan hosil bo'lgan lakton. Har biri 4 ball:\n\n‹y16›"),
+            m('E, F, G', 12, "E — (N-Cbz-piperidin-2-il)sirka kislota; F — uning Weinreb amidi; G — N-Cbz-pelletierin Har biri 4 ball, stereokimyosi bilan:\n\n‹y16›")],
+    i1="Cbz aminni himoyalaydi; Swern oksidlash spirtni ketonga aylantiradi.", i2="m-CPBA ketonni lakton qiladi; lakton C–O bog'i (C~2~H~5~)~3~SiH bilan qaytaruvchi uziladi.")
+TUZ('7.3', [s('Stereoizomerlar soni', 2, 4, '')], rub=[(2, "4 (8 javobi uchun 0.5 ball)")])
+TUZ('7.4', [m('I va J', 8, "I — tarkibida Br bo'lgan sulfinamid (gomoallil amin hosilasi); J — N-sulfinil-2-allilpiperidin. Har biri 4 ball:\n\n‹y18›"),
+            m('K va L', 8, "K — N-Boc-2-allilpiperidin; L — N-Boc-pelletierin enantiomeri (metil keton). Har biri 4 ball, stereokimyosi bilan:\n\n‹y18›")])
+
+P('8.1.1', t('Munosabat', 1, ["n(C) > n(O)", "n(C) < n(O)", "n(C) = n(O)", "Ma'lumot yetarli emas"], "n(C) > n(O)"),
+  "Uch element atomlari soni geometrik progressiya hosil qiladi va yig'indisi 25 dan oshmaydi.", "Uglerodning massa ulushini kislorod og'irligi bilan solishtiring.", None, 'stexiometriya')
+P('8.1.2', m('X~1~ ning eng oddiy formulasi', 4, "**C~2~H~4~O** (hisob bilan isbotlangan)."),
+  "Uchta mumkin bo'lgan tartib uchun formulani q orqali yozing.", "Har biri uchun uglerodning massa ulushi 0.5453 bo'lgan tenglamani yeching; q butun va musbat bo'lishi kerak.", None, 'stexiometriya',
+  rub=[(1, "Masalaning qo'yilishi"), (1, "Keltirib chiqarish"), (2, "Natija: C~2~H~4~O")])
+P('8.1.3', m('X ning molekulyar formulasi', 4, "**C~6~H~14~O~2~**"),
+  "X~1~ formulasi (C~2~H~4~O)~n~; (1) va (2) tenglamalardan X ni n orqali ifodalang.", "Vodorodning massa ulushi 11.94% bo'lishidan n ni toping.", None, 'stexiometriya', rub=[(2, "Keltirib chiqarish"), (2, "Natija")])
+P('8.1.4', [m('X~2~ ning molekulyar formulasi', 2, "n(C) : n(H) : n(O) = 1 : 3 : 1, demak **C~2~H~6~O~2~**."), m('X~2~ tuzilishi', 1, "Etilenglikol: {{smi:OCCO|X2}}")],
+  "Uglerod ulushini 100% dan ayirib toping.", "H atomlari soni juft bo'lishi kerak.", None, 'stexiometriya, organik sintez')
+P('8.1.5', [m('X', 4, "2-butoksietanol: {{smi:CCCCOCCO|X}}\n\n‹y19›"), m('X~1~', 4, "Butoksisirka kislota: {{smi:CCCCOCC(=O)O|X1}}"), m('X~3~', 4, "Butanal: {{smi:CCCC=O|X3}}")],
+  "X da faqat birlamchi va ikkilamchi C bor, X~1~ — kislota; X~0~ aldegid.", "Monooksigenaza efir bog'i yonidagi CH~2~ ni oksidlaydi: efir parchalanadi.", None, 'organik sintez, biokimyo')
+
+TUZ('8.2', i1="X doimiy konsentratsiyada bo'lsa, X~1~ hosil bo'lish tezligi ham doimiy.", i2="Siydik organizmdan uzluksiz emas, davriy chiqariladi; kun boshidagi qoldiq miqdorini ham o'ylang.")
+TUZ('8.3', [m('P', 1, "Toluol: {{smi:Cc1ccccc1|P}}"), m('P~1~', 3, "3-metilsikloheksa-3,5-dien-1,2-diol: {{smi:CC1=CC=CC(O)C1O|P1}}"),
+            m('P~2~', 3, "3-metilkatexol: {{smi:Cc1cccc(O)c1O|P2}}"), m('P~3~ (eng barqaror tautomeri)', 2, "2-gidroksi-6-oksogepta-2,4-dien kislota (rasmda):\n\n‹y23›"),
+            m('Hisob va mulohaza', 4, "C~7~H~8~ (toluol); M(P~3~) = 156 g/mol; C~7~H~8~O~4~ monokarbon kislota; CH~3~CO– guruhi bor.")],
+    rub=[(1, "P"), (3, "P~1~"), (3, "P~2~"), (2, "P~3~"), (4, "Hisob va mulohaza (har bosqich 1 ball)")])
+TUZ('8.4', [m('Y~1~', 1.5, "ClO~3~^−^"), m('Y~2~', 1.5, "ClO~2~^−^"), m('Y~3~', 1.5, "Cl^−^"), m('Y~4~', 1.5, "O~2~"),
+            m('T~1~', 2, "Fenol: {{smi:Oc1ccccc1|T1}}"), m('T~2~ (eng barqaror tautomeri)', 5, "Rasmiy tuzilish: {{smi:O=C(O)/C(O)=C/C=C\\C=O|T2}}\n\n‹y201›")],
+    i1="Y~1~ kislorod saqlovchi anion; Y~2~ parchalanganda oddiy modda gaz ajraladi.", i2="Y~3~ bitta elementdan iborat anion; T~2~ da aldegid va boshqa kislorodli guruhlar bor.",
+    kalit=("Y~2~ parchalanganda qaysi gaz ajraladi?", ["O~2~", "N~2~", "Cl~2~"]))
+
+# javobni ochib qo'yadigan ishora va tekshiruv savollari
+TUZ('1.1.2', i1="Jarayonning ikkita sharti bor: qaytar va adiabatik.", i2="Adiabatik qaytar jarayonda δQ = 0; qaysi holat funksiyasi δQ(qayt)/T orqali aniqlanadi?",
+    kalit=("Adiabatik jarayonda nima nolga teng?", ["Tashqi muhit bilan issiqlik almashinuvi", "Bajarilgan ish", "Ichki energiya o'zgarishi"]))
+TUZ('1.2.1', i2="Ammiakning odamga ta'siri va yonuvchanligini o'ylang.", kalit=("Javobni tanlashdan oldin nimani solishtirish kerak?", ["Ikkala moddaning inson uchun xossalari va samaradorligi", "Faqat molyar massalari", "Faqat narxlari"]))
+TUZ('1.2.2', i1="Stratosferada UB nurlanish ta'sirida molekuladagi eng zaif bog' uziladi.", i2="XFU dagi bog'larning energiyalarini solishtiring.",
+    kalit=("Stratosferada ozonni nima faol yemiradi?", ["Erkin radikallar", "Neytral molekulalar", "Inert gazlar"]))
+TUZ('1.3', kalit=("Samaradorlikni qaysi kattalik orqali solishtirasiz?", ["COP = Q/W", "Faqat Q", "Faqat C~V~"]))
+TUZ('2.2.1', i2="Barcha moddalar teng (standart) bosimda bo'lsa, tezliklar nisbatida konsentratsiyalar qisqaradi.",
+    kalit=("r = k·[...][...] nisbatida nima qisqaradi?", ["Bosimlar (konsentratsiyalar)", "Tezlik konstantalari", "Harorat"]))
+TUZ('3.1.1', kalit=("β nimani solishtiradi?", ["Ikkinchi bog'lanish konstantasini birinchi markaz bo'sh holdagisi bilan", "Ikki markazning molyar massasini", "Reaksiya tezliklarini"]))
+TUZ('4.1', i1="Har bir cho'kma qaysi anionga mos kelishini reaktivlardan toping.", i2="X~4~ dagi Ag ulushi va X~4~ : X~2~ massa nisbatidan anionlarning mol nisbatini toping.",
+    kalit=("Birinchi qadam qaysi?", ["Ag ulushi 77.31% bo'lgan sariq tuzni aniqlash", "Gaz hajmini o'lchash", "X~1~ ni suvda eritish"]))
+TUZ('4.2', kalit=("Gazni aniqlashda qaysi kattalik kerak?", ["Molyar massasi (havoga nisbatan zichlikdan)", "Rangi", "Qaynash harorati"]))
+TUZ('4.4', i1="X~1~ bu reaksiyalarda qaytaruvchi.", i2="Kuchli oksidlovchilar bilan ikkala element ham yuqori oksidlanish darajasiga o'tadi.")

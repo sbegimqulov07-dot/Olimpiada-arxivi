@@ -94,3 +94,80 @@ P('10.3', [s('Li ionlari soni', 10, 4, ''), s('Mn ionlari soni', 10, 6, '')],
  "Shpinel tuzilishida kationlar tetraedrik va oktaedrik bo'shliqlarni egallaydi.", "Elementar yacheykadagi tugunlarni sanang.", None, 'kristallokimyo')
 P('10.4', s("Qo'rg'oshin-kislotali akkumulyatorli avtomobilning qo'shimcha og'irligi", 20, 1063.2, 'kg', 2),
  "Benzinli avtomobil 500 km yurish uchun 50 kWh ekvivalent energiya sarflaydi.", "Shu energiyani beradigan akkumulyator massasini hisoblang va benzin baki massasini ayiring.", None, 'elektrokimyo, stexiometriya', taklif=False)
+
+# ---- tekshiruv tuzatmalari ----
+TUZ('1.1', [s('ΔG° farqi', 25, 23, 'kJ mol^−1^', 3)], rub=[(10, "K va ΔG° orasidagi bog'lanish ikkala reaksiya uchun yozilgan"), (10, "ΔG° farqi RT ln(K~1~/K~2~) ko'rinishida"), (5, "Son: 23 kJ mol^−1^")])
+TUZ('1.2', [s('Hb 1-turi', 15, 3.2, 'mol', 5), s('Hb 2-turi', 5, 1.6, 'mol', 5), s('Hb 3-turi', 5, 2.9, 'mol', 5)],
+    rub=[(10, "4 ko'paytuvchisi to'g'ri"), (5, "1-tur uchun to'g'ri ulush"), (5, "2-tur uchun to'g'ri ulush"), (5, "3-tur uchun to'g'ri ulush")])
+SV('1.3', 2)
+TUZ('1.3', i1="2-egri chiziqni mushakdagi kislorod bosimida (2 kPa) 1-egri chiziq bilan solishtiring.", i2="Gemoglobin kislorodni faqat olishi emas, to'qimada berishi ham kerak.")
+TUZ('1.4', [s("Qoladigan kislorod", 25, 2.72e-3, 'mol s^−1^', 2)], rub=[(25, "To'liq hisob; har bir tushirib qoldirilgan ko'paytuvchi uchun −10 ball")])
+
+SV('2.2', 3)
+TUZ('2.3', [s('A', 20, 0.50, '')], rub=[(5, "I~s~ = 0.05 I~0~"), (5, "A = log[I~0~/(I + I~s~)]"), (5, "I = 0.95 I~0~ · 10^−εcl^"), (5, "Yakuniy qiymat")])
+TUZ('2.4', [s('m (qiyalik)', 15, 0.176, 'ppm^−1^', 1), s('b (kesma)', 10, 0.003, '')],
+    i2="Avval ikkala standart qiymatidan nazorat eritma qiymatini ayiring, so'ng qiyalik ΔA/Δc ni toping.",
+    rub=[(5, "Qiyalik formulasi"), (5, "Tuzatilgan optik zichliklar to'g'ri"), (5, "m hisoblangan"), (10, "b hisoblangan")])
+TUZ('2.5', [s('Nitrit azoti, ppm', 20, 1.55, 'ppm', 1), s('Nitrit azoti, μg mL^−1^', 5, 1.55, 'μg mL^−1^', 1)],
+    rub=[(5, "2.000 cm li kyuvetadagi o'rtacha optik zichlik"), (5, "1.000 cm ga o'tkazilgan"), (10, "c (ppm) hisoblangan"), (5, "μg mL^−1^ dagi qiymat")])
+
+TUZ('3.1', [t("Eng ehtimolli uzilish", 15, "A|B|C|D", "B")], i1="Glikozid bog'ning qaysi C–O bog'i uzilsa, barqarorroq karbokation hosil bo'ladi?", i2="Anomer uglerodda hosil bo'ladigan musbat zaryadni halqadagi kislorod barqarorlashtiradi.",
+    kalit=("Qaysi karbokation barqarorroq?", ["Qo'shni kislorod rezonans bilan barqarorlashtiradigan", "Birlamchi CH~2~^+^", "Zaryadi hech narsa bilan barqarorlanmagan"]),
+    yechim="‹y32 b44›\n\n**To'g'ri javob: B** — **15 ball**")
+TUZ('3.3', [m("Fruktoza (F)", 10, "Fruktoza (chapdagi **F**): C2 da C=O; C3 — HO chapda; C4, C5 — OH o'ngda."),
+            m("Sorbit (S)", 10, "Sorbit (**S**): C2 — OH o'ngda, C3 — chapda, C4 va C5 — o'ngda."),
+            m("Mannit (M)", 10, "Mannit (**M**): C2 va C3 — OH chapda, C4 va C5 — o'ngda. Uchala proyeksiya (F → S + M):\n\n‹y33 b45›")])
+TUZ('3.4', [s('Mannit (M)', 5, 7.0, 'mol'), s('Sorbit (S)', 5, 4.0, 'mol')], i1="Inulindan necha mol fruktoza va necha mol glyukoza chiqishini sanang.", i2="Glyukoza ham gidrogenlanadi — uning mahsulotini hisobdan tashlab qo'ymang.")
+TUZ('3.5', i2="Gidrolizga sarflangan suvni 2.00 kg dan ayiring, so'ng eritmada qoladigan mannitni eruvchanlikdan toping.")
+
+TUZ('4.4', [s('p(CH~3~OH)', 15, 2.5, 'MPa', 1), s('p(CO)', 5, 1.25, 'MPa', 1), s('p(H~2~)', 5, 6.25, 'MPa', 1)])
+TUZ('4.5', [s('$K_p$', 15, 5.12e-4, '', 2), s('T', 10, 630, 'K', 1.6)])
+
+TUZ('5.1', [m('Varaqlar tuzilishi', 20, "Uchta parallel zanjir; qo'shni zanjirlar N–H···O=C vodorod bog'lari bilan bog'langan.\n\n‹y37 b50›")],
+    rub=[(20, "To'liq tuzilish; faqat 2 ta zanjir −10, faqat bitta vodorod bog' −10, vodorod bog' azotga chizilsa — ballning yarmi")])
+TUZ('5.3', [t('Amalga oshadigan reaksiyalar', 25, ["1-reaksiya (dikislota, 25 °C, dietil efir)", "2-reaksiya (dixlorangidrid, asos)", "3-reaksiya (dimetil efir, 120 °C)", "4-reaksiya (di-tert-butil efir, 30 °C)"],
+    ["2-reaksiya (dixlorangidrid, asos)", "3-reaksiya (dimetil efir, 120 °C)"])], rub=[(15, "2-reaksiya belgilangan"), (10, "3-reaksiya belgilangan")])
+TUZ('5.4', [m('(a) Aramid tuzilishi (n = 4)', 10, "‹y39 b52›"), s('(b) O\'rtacha zanjir uzunligi', 15, 25, '')], rub=[(10, "(a) tuzilish"), (10, "(b) K ifodasi to'g'ri"), (5, "(b) P~n~ to'g'ri")])
+
+TUZ('6.1', [s('(a) A uchun stereoizomerlar soni', 10, 2, ''), s('(b) B uchun stereoizomerlar soni', 10, 4, '')], i1="Har bir molekuladagi stereomarkazlarni sanang; fosfor atomiga ham e'tibor bering.", i2="B da fosfordagi to'rtta guruhni solishtiring.",
+    kalit=("To'rt xil guruhli fosfat fosfori stereomarkaz bo'la oladimi?", ["Ha", "Yo'q, faqat uglerod bo'la oladi", "Faqat zaryadlangan bo'lsa"]))
+TUZ('6.3', [s('$a_0$(min)', 20, 0.213, 'nm^2^', 2)], rub=[(10, "a~0~ = V/l~c~ va n → katta chegarasi"), (10, "Javob 0.213 nm^2^")])
+TUZ('6.4', [m('Grafik', 20, "k~1~ cvc gacha past qiymatda (suvdagidek) turadi, cvc dan c~1~ gacha ortadi, c~1~ dan yuqorida o'zgarmas (logarifmik shkala).\n\n‹y45 b55›")],
+    rub=[(20, "To'g'ri grafik; cvc ko'rsatilmasa −5, c~1~ dan yuqorida o'zgarmas bo'lmasa −15")])
+SV('6.5', 2, ball=20)
+TUZ('6.5', i1="Suvda yaxshi solvatlangan karboksilat bilan qutbsiz muhitga yaqin joydagi karboksilatni solishtiring.", i2="Boshlang'ich anionni nima barqarorlashtirishi va vezikulada bu barqarorlik nima bo'lishini o'ylang.")
+
+TUZ('7.1', [s('(a) Aminokislota qoldiqlari soni', 10, 3, ''), m('(b) Aminokislotalar tuzilishi', 24, "Glitsin, sistein va glutamin kislota; sistein va glutamin kislotaning α-uglerodi xiral (*).\n\n‹y47 b57›")],
+    kalit=("Glutationda glutamin kislota qaysi karboksil guruhi orqali bog'langan?", ["Yon zanjirdagi (γ) karboksil", "α-karboksil", "Bog'lanmagan, tuz hosil qilgan"]), i2="Amid bog'larini gidrolizlab, bo'laklarni alohida yozing.")
+TUZ('7.2', [m('(a) YaMR signallari', 18, "| Signal | 1 | 2 | 3 | 4/5 | 6 | 7 |\n|---|---|---|---|---|---|---|\n| Proton | OH | NH | CH | CH~2~ | CH~2~ | CH~3~ |"),
+            s('(b) Protonsiz uglerod atomlari soni', 8, 3, ''), m('(c) A ning tuzilishi', 25, "N-atsetil-S-(2-sianetil)sistein.\n\n‹y49 b58›")],
+    rub=[(18, "(a) har bir to'g'ri signal uchun 3 ball"), (8, "(b) 8 yoki 0"), (25, "(c) tuzilish; atsetil yoki –CH~2~CH~2~CN bo'lmasa jarima")])
+SV('7.3', 3)
+TUZ('7.3', yechim="‹y50 b59›\n\n**To'g'ri javob:** C vitamini oksidlovchilarni yo'qotadi va GSH ning nomaqbul darajada kamayib ketishining oldini oladi.\n\n**15 ball** [Tarjimon izohi: yechim betida \"20 yoki 0\" deb yozilgan, ball jadvalida esa 15 ball.]", i1="Vitamin C bu sxemada oksidlovchimi yoki qaytaruvchimi?", i2="Oksidlovchilar GSH bilan ham reaksiyaga kirishishini eslang.")
+
+TUZ('8.2', [s('$H_s$(CeBr~3~)', 25, 718, 'kJ mol^−1^', 1)], i1="Panjara energiyasini va gaz holatidagi molekula energiyasini Born–Landé formulasidan alohida hisoblang.", i2="Molekulada Ce–Br tortishishlari bilan birga uchta Br–Br itarilishi ham bor.",
+    rub=[(8, "H~l~"), (14, "H~e~"), (3, "H~s~; har bir xato uchun −3 ball")])
+TUZ('8.4', [s('$H_1$', 8, 358, 'kJ mol^−1^', 1), s('$H_2$', 12, 3543, 'kJ mol^−1^', 1), s('$H_3$', 5, -3092, 'kJ mol^−1^', 1), s('$H_4$', 5, -348, 'kJ mol^−1^', 1), s('$H_{jami}$', 5, 461, 'kJ mol^−1^', 1)],
+    i2="Tetraedrda markazdan uchgacha masofa Ce–Br radiuslari yig'indisiga teng; Br–Br qirrasini 1.633 nisbatdan toping.")
+SV('8.5', 3)
+TUZ('8.5', i1="Ikki modda uchun hisoblangan sublimatsiya entalpiyalarini solishtiring.", i2="Kichikroq sublimatsiya entalpiyasi bug' bosimiga qanday ta'sir qilishini kirish matnidan eslang.")
+
+TUZ('9.1', [t('Yoqut spektri', 20, ["(1)", "(2)", "(3)", "(4)"], "(4)")], yechim="‹y52 b64›\n\n**Javob: (4)** — **20 ball**")
+TUZ('9.3', [t("e~g~ guruhiga kiradigan orbitallar (qolganlari t~2g~)", 20, ["d~z²~", "d~xy~", "d~yz~", "d~x²−y²~", "d~xz~"], ["d~z²~", "d~x²−y²~"])],
+    kalit=("Oktaedrda ligandlar qayerda joylashadi?", ["Koordinata o'qlari bo'ylab", "O'qlar orasida", "Faqat xy tekisligida"]))
+TUZ('9.4', [m('Elektronlar taqsimoti', 20, "Uchala t~2g~ orbitalda bittadan elektron, spinlari parallel; e~g~ bo'sh.\n\n‹y54 b65›")], rub=[(10, "To'g'ri holat"), (10, "To'g'ri spin")])
+SV('9.5', 1)
+
+TUZ('10.1', [m('Manfiy elektrod', 10, "Pb(q) + HSO~4~^−^ → PbSO~4~(q) + H^+^ + 2e^−^"), m('Musbat elektrod', 15, "PbO~2~(q) + 3H^+^ + HSO~4~^−^ + 2e^−^ → PbSO~4~(q) + 2H~2~O")])
+TUZ('10.2', [m('Manfiy elektrod', 10, "Li(q) → Li^+^ + e^−^"), m('Musbat elektrod', 15, "Li^+^ + e^−^ + LiMn~2~O~4~(q) → Li~2~Mn~2~O~4~(q)")])
+TUZ('10.3', [s('Li^+^ ionlarining koordinatsion soni', 10, 4, ''), s('Mn ionlarining koordinatsion soni', 10, 6, '')])
+TUZ('10.4', [s("(a) Qo'rg'oshin-kislotali akkumulyator: qo'shimcha og'irlik", 20, 1063.2, 'kg', 2), s("(b) Litiyli akkumulyator: qo'shimcha og'irlik", 10, 322.2, 'kg', 2)],
+    i2="Akkumulyator massasini energiya zichligidan toping va bak bilan yoqilg'i massasini ayiring; litiyli akkumulyator uch marta yengil.")
+
+# teglar ruxsat etilgan ro'yxatdan
+for r, tg in {'8.1': 'termodinamika, kristallar va qattiq jism', '8.2': 'termodinamika, kristallar va qattiq jism', '8.3': 'termodinamika', '8.4': 'termodinamika, kristallar va qattiq jism', '8.5': 'termodinamika',
+              '9.1': 'spektroskopiya, koordinatsion kimyo', '9.3': 'koordinatsion kimyo', '9.4': 'koordinatsion kimyo', '9.5': 'koordinatsion kimyo', '10.3': 'kristallar va qattiq jism', '10.4': 'elektrokimyo, stexiometriya'}.items():
+    TUZ(r, teg=tg)
+
+TUZ('2.1', [s("NH~3~ da N ning oksidlanish darajasi", 5, -3, ''), s("NO~2~^−^ da N ning oksidlanish darajasi", 5, 3, ''), s("NO~3~^−^ da N ning oksidlanish darajasi", 5, 5, '')])
+TUZ('2.3', s('A', 20, 0.54, '', 10))

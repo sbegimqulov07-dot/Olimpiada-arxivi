@@ -1332,7 +1332,7 @@ La^3+^ va Cu^2+^ saqlovchi **A** aralash oksidi 1-rasmda ko'rsatilgan tetragonal
 
 > (i) d~*x*²−*y*²~, (ii) d~*z*²~
 >
-> [[RASM:47:40-51]]
+> ![Asl manba, 47-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r201_b47.png)
 >
 > *Rasmdagi yozuvlar: "Energy" — energiya; e~g~; (i) — yuqori orbital, bitta elektron; (ii) — pastki orbital, ikkita elektron.*
 >
@@ -1377,7 +1377,7 @@ Cu~2~(CH~3~CO~2~)~4~ ikkita Cu^2+^ ga koordinatsiyalangan to'rtta CH~3~CO~2~^−
 
 > *n* = *m* = 12
 >
-> [[RASM:49:24-48]]
+> ![Asl manba, 49-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r202_b49.png)
 >
 > *Rasmda: L2 (θ = 90°) va Cu~2~ "eshkak g'ildiragi" birliklaridan tuzilgan kubsimon qafas sxemasi.*
 >
@@ -1449,7 +1449,7 @@ Lineariifolianon — *Inula linariifolia* o'simligidan ajratib olingan noyob tuz
 
 <!-- sahifa 54 -->
 
-> [[RASM:54:23-38]]
+> ![Asl manba, 54-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r203_b54.png)
 >
 > *2 (2 ball) va 6 (3 ball) — metil keton hosilalari (izopropenil guruhi atsetil guruhiga aylangan).*
 >
@@ -1490,7 +1490,7 @@ So'ngra **4** keton **15** murakkab efirga aylantiriladi. **8** birikma (molekul
 
 <!-- sahifa 57 -->
 
-> [[RASM:57:23-95]]
+> ![Asl manba, 57-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r204_b57.png)
 >
 > *8 (3 ball): terminal alkin; 9 (2 ball) va 10 (2 ball): diastereomer epoksidlar; 11 (2 ball) va 12 (2 ball): difluorsiklopropen hosilalari; 13 (4 ball) va 14 (4 ball): ^18^O bilan nishonlangan diol va siklopropenon fragmentli lineariifolianonlar ("18" — ^18^O atomi).*
 
@@ -1530,7 +1530,7 @@ So'ngra **4** keton **15** murakkab efirga aylantiriladi. **8** birikma (molekul
 
 <!-- sahifa 60 -->
 
-> [[RASM:60:23-57]]
+> ![Asl manba, 60-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r205_b60.png)
 >
 > *17 (2 ball): 1,3-dibrom-1,3-difenilpropan-2-on yoki ("or") 1,1-dibrom-1,3-difenilpropan-2-on; 18 (2 ball): 2,3-difenilsiklopropenon; 19 (3 ball): 3,3-dixlor-1,2-difenilsiklopropen; 21 (3 ball): 2-feniletoksi-difenilsiklopropeniy xlorid (ion juft).*
 >
@@ -1579,7 +1579,7 @@ Fotoreaksiya quyidagi misolga o'xshash tarzda boradi.
 
 **A.1** **A**–**C** ning tuzilishlarini **chizing**. Stereoizomerlar farqlanishi kerak. (9 ball)
 
-> [[RASM:62:33-53]]
+> ![Asl manba, 62-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r206_b62.png)
 >
 > *A (3 ball): naftalin-2-karbaldegid; B (3 ball): (E)-2-stirilnaftalin; C (3 ball): (Z)-2-stirilnaftalin.*
 >
@@ -1592,7 +1592,7 @@ Fotoreaksiya quyidagi misolga o'xshash tarzda boradi.
 
 <!-- sahifa 63 -->
 
-> [[RASM:63:23-62]]
+> ![Asl manba, 63-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r207_b63.png)
 >
 > *D: benzo[ghi]perilen (C~22~H~12~); D' va D'' — strukturaviy izomerlar (ko'k rangda). Pastdagi sxema: stilben hosilasi →(hν, I~2~, (−2H)) [5]karbogelitsen (C~22~H~14~) →(hν, I~2~, (−2H)) D — benzo[ghi]perilen (C~22~H~12~).*
 >
@@ -1630,7 +1630,7 @@ Ko'p gelitsenlar — ikki yoki undan ortiq gelitsensimon tuzilmani saqlovchi mol
 
 <!-- sahifa 66 -->
 
-> [[RASM:66:23-58]]
+> ![Asl manba, 66-bet](IChO2021_nazariy_yechimlar_UZ_rasmlar/r208_b66.png)
 >
 > *Rasmdagi yozuvlar: (1, 2, 3, 4, 5, 6) — raqamlash; (P, P, P, P, P, P) — namuna izomer; "A representative example" — namunaviy misol; qolgan izomerlar: (P, P, P, M, P, P), (P, P, P, M, M, P), (P, P, P, M, M, M).*
 >

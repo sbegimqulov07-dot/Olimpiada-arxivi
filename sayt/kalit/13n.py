@@ -73,3 +73,65 @@ P('8.9a', s('Aminokislotalar soni', 3, 8, ''), "Fragment uzunligini uchga bo'lin
  yechim="Fragmentdagi nukleotidlar soni uchga bo'linadi: har uchta nukleotid bitta kodonni, ya'ni bitta aminokislotani kodlaydi.\n\nNatijada zanjirga **8 ta** aminokislota qoldig'i qo'shiladi (8.9b dagi ketma-ketlik ham shuni tasdiqlaydi).\n\n*[Bu punktning rasmiy javob matni manbada alohida keltirilmagan — son keyingi punktdagi ketma-ketlikdan olindi.]*")
 P('8.9b', m('Ketma-ketlik', 7, "| X | Asn | X | Arg | Asn | Arg | Gly | Sec |\n|---|---|---|---|---|---|---|---|\n\nFragmentda bir nechta X qoldig'i borligi UAG kodonining X (pirrolizin) ni kodlashini ko'rsatadi; UGA esa selenotsistein (Sec) ni kodlaydi (STOP deb yozilsa ham jarima yo'q)."),
  "Ikki marta uchraydigan kodon X ga to'g'ri keladi.", "Qolgan to'xtatuvchi kodon selenotsisteinni kodlaydi.", None, 'biokimyo', taklif=False)
+
+# --- 25-dekabr: rasmiy yechim va ball jadvallari bilan qayta tekshirildi ---
+TUZ('1.4', [t("Minimal harorat", 2, "272.9 K|273.15 K|273.4 K", "272.9 K"), s('h', 3, 250, 'm', 4)],
+    i1="Gidrat suyuq suv bilan birga mavjud bo'la oladigan eng past haroratni tanlang: bosim ortsa muzning suyuqlanish harorati qanday o'zgaradi?",
+    kalit=("Minimal chuqurlikda qaysi bosimlar yig'indisi dissotsiatsiya bosimiga teng?", ["Atmosfera va suv ustuni bosimlari", "Faqat suv ustuni bosimi", "Faqat atmosfera bosimi"]))
+TUZ('1.5', [s('ΔH (CH~4~·6H~2~O → CH~4~ + 6H~2~O(l))', 2, 53.53, 'kJ mol^−1^', 1), s('T', 4, 277.3, 'K', 0.3)])
+TUZ('2.3', [s('Fe/O~2~ mol nisbati (grafikdan)', 2, 4.4, '', 10),
+    m('Xill reaksiyasi tenglamasi', 2, "2H~2~O + 4[Fe(C~2~O~4~)~3~]^3−^ → O~2~ + 4[Fe(C~2~O~4~)~3~]^4−^ + 4H^+^"),
+    s("Standart EYuK, E°", 1, -1.18, 'V', 2), s('ΔG', 2, 257, 'kJ mol^−1^', 3),
+    t("Reaksiya o'z-o'zidan boradimi?", 0.5, "o'z-o'zidan boradi|o'z-o'zidan bormaydi", "o'z-o'zidan bormaydi", oz=True)],
+    i1="Grafikda yuqori egri chiziqning to'yinish qiymatini o'qing; har bir HbO~2~ bitta O~2~ ga mos.", i2="Jadvaldan temir oksalat komplekslari juftligining potensialini oling va standart bo'lmagan sharoit uchun tuzatma kiriting.")
+TUZ('2.4', [t('Past intensivlikda tartib', 0.5, "0|1|2", "1"), t('Yuqori intensivlikda tartib', 0.5, "0|1|2", "0"), s('n(Chl) / n(O~2~)', 2, 2200, '', 5)])
+TUZ('2.6', [t(f"{i}-tasdiq", 0.5, "Ha|Yo'q", v, oz=True) for i, v in enumerate(["Ha", "Yo'q", "Ha", "Yo'q", "Yo'q"], 1)],
+    i1="4 va 5-savollarda topilgan sonlarni eslang.", i2="Har bir tasdiqni alohida tajriba natijasi bilan solishtiring.")
+TUZ('3.1b', t('Unumni oshirish usullari', 3, ["Haroratni qaytar sovutgich yordamida 50 °C gacha oshirish", "Haroratni 60 °C gacha oshirib, asetonni haydab (bug'latib) chiqarish", "Reaksion aralashmaga bir oz etanol qo'shish", "Reaksion aralashmaga bir oz etanal qo'shish"],
+    ["Haroratni 60 °C gacha oshirib, asetonni haydab (bug'latib) chiqarish", "Reaksion aralashmaga bir oz etanol qo'shish"]),
+    i2="Har bir usul muvozanat ifodasidagi qaysi modda miqdorini o'zgartirishini o'ylang.", kalit=("Qaytar reaksiyada unumni nima oshiradi?", ["Muvozanatni mahsulot tomonga surish", "Katalizator miqdorini oshirish", "Aralashtirishni tezlatish"]))
+TUZ('3.2', [m("Tezlik ifodasi: cheklovchi bosqich — gidrid ko'chishi", 2.5, "$r = kK[\\mathrm{A}][\\mathrm{C}]$"),
+    m("Tartiblar (A, B, C): gidrid ko'chishi", 1.5, "A bo'yicha 1, B bo'yicha 0, C bo'yicha 1."),
+    m("Tezlik ifodasi: cheklovchi bosqich — alkogoliz", 3, "$r = kK_1K_2[\\mathrm{A}][\\mathrm{B}][\\mathrm{C}]$"),
+    m("Tartiblar (A, B, C): alkogoliz", 1.5, "A bo'yicha 1, B bo'yicha 1, C bo'yicha 1.")],
+    i1="Ikki holatni alohida ko'ring: cheklovchi bosqichdan oldingi bosqichlar muvozanatda.", i2="Cheklovchi bosqich tezligini yozib, oraliq mahsulot konsentratsiyasini muvozanat konstantalari orqali ifodalang.")
+TUZ('3.3', t('Barqaror enantiomerlar hosil qiladigan tuzilmalar', 6, "1|2|3|4|5|6", "1|3|4"))
+TUZ('3.4', [m('ee~mahsulot~ formulasi (keltirib chiqarish)', 4, "$ee_\\mathrm{mahsulot} = ee_\\mathrm{kat}\\cdot\\dfrac{k-k'}{k+k'}$ (to'liq kinetik hisob yoki unga teng kuchli usul bilan)."), s('ee~mahsulot~', 4, 41, '%', 3)])
+TUZ('4.1', [m('X va B', 3, "X — **Ag**, B — **Ag~2~O**."), m('A', 2, "A — **AgNO~3~** (M = 170 g/mol).")])
+TUZ('4.2', [m('C ning formulasi', 7, "**[Ag~8~S~3~]SO~4~** (Ag~8~S~3~SO~4~)."),
+    m('1-reaksiya (C hosil bo\'lishi)', 2, "16AgNO~3~ + 6Na~2~S~2~O~3~ + 6H~2~O → 2[Ag~8~S~3~]SO~4~ + 4Na~2~SO~4~ + 4NaNO~3~ + 12HNO~3~"),
+    m('2-reaksiya (havoda qizdirish)', 1, "[Ag~8~S~3~]SO~4~ + 2O~2~ → 8Ag + 4SO~2~"),
+    m('3-reaksiya (vakuumda qizdirish)', 1, "[Ag~8~S~3~]SO~4~ → 2Ag~2~S + 4Ag + 2SO~2~"),
+    m('4-reaksiya (gazni yutish)', 1, "SO~2~ + Ca(OH)~2~ → CaSO~3~ + H~2~O (yoki 2SO~2~ + Ca(OH)~2~ → Ca(HSO~3~)~2~)")])
+TUZ('4.3', [m('D ning formulasi', 5, "**[Ag~3~S]NO~3~** (M = 418)."), m("D hosil bo'lish tenglamasi", 2, "[Ag~8~S~3~]SO~4~ + AgNO~3~ + 2NaNO~3~ → 3[Ag~3~S]NO~3~ + Na~2~SO~4~")])
+TUZ('5.1a', s('Solishtirma sirt', 2, 2590, 'm^2^ g^−1^', 3))
+TUZ('5.1b', [s('$m(\\mathrm{N_2})$', 1.5, 0.39, 'g', 3), s('$V(\\mathrm{N_2})$', 1, 0.34, 'dm^3^', 3)])
+TUZ('5.2', s('n(CCl~4~), 1 g grafenda', 4, 9.3e-5, 'mol', 5))
+TUZ('7.3', [m('a) Umumiy ionli tenglama', 4, "C~4~H~5~O~2~^−^ + 10MnO~4~^−^ + 14OH^−^ + 12Ba^2+^ → 10BaMnO~4~ + CH~3~COO^−^ + 2BaCO~3~ + 8H~2~O"),
+    m('b) Dastlab hosil bo\'ladigan kompleks', 2, "[Ag(CN)~2~]^−^"), m("c) Hosil bo'ladigan cho'kma", 2, "AgCN yoki Ag[Ag(CN)~2~]"),
+    s('d) $m$(krotonat kislota)', 6, 3.00, 'mg', 3)], i2="Kumush ionining sianid bilan cho'kma hosil bo'lguncha qanday stexiometriyada bog'lanishiga e'tibor bering.")
+TUZ('7.5', [m("a) Cho'kish reaksiyasi", 7, "6MnO~4~^−^ + 13Sn(OH)~4~^2−^ + 16H~2~O → 2Mn~3~O~4~ + 13Sn(OH)~6~^2−^ + 6OH^−^"), s('b) $m$(Sn)', 2, 96.4, 'mg', 2)],
+    i1="Cho'kmaning ekvivalent molyar massasini tiosulfat sarfidan toping.", i2="Topilgan ekvivalent massani marganes oksidlarining har biri bilan solishtiring.")
+TUZ('8.5', [m('C, D, E', 3, "C — C~6~H~14~N~2~O~2~; D — C~12~H~26~N~4~O~3~; E — C~12~H~23~N~3~O~4~"),
+    t('E3 ferment reaksiyasi turi', 1, "Oksidlovchi dezaminlanish|Dekarboksillanish|Molekulalararo dezaminlanish|Gidroksillanish|Peptid bog'ining gidrolizi", "Oksidlovchi dezaminlanish")],
+    i1="C lizinning izomeri; har bir bosqichda ajraladigan suvni hisobga oling.")
+TUZ('8.6', [t("H atomining o'rni", 2, "3-uglerod|4-uglerod|5-uglerod", "3-uglerod", oz=True), t("Me guruhining o'rni", 1, "3-uglerod|4-uglerod|5-uglerod", "4-uglerod", oz=True), t("R o'rinbosarining o'rni", 1, "3-uglerod|4-uglerod|5-uglerod", "5-uglerod", oz=True)],
+    i1="Qaysi uglerodlar stereomarkaz ekanidan boshlang.", i2="Halqa azoti qaysi amino guruhdan kelganini halqa o'lchamidan aniqlang.")
+TUZ('8.7', [m('C ning tuzilishi', 2.5, "**(3R)-3-metil-D-ornitin**\n\n‹y306›"), m('X ning tuzilishi (R/S bilan)', 2.5, "**Pirrolizin**\n\n‹y18›")],
+    i1="8.6 dagi halqali fragmentdan orqaga qarab (X → D → C) boring.", i2="C lizinning izomeri; X α-aminokislota bo'lib qolishi uchun qaysi amino guruh peptid bog' hosil qilganini o'ylang.",
+    kalit=("X α-aminokislota bo'lib qolishi uchun D da lizinning qaysi amino guruhi amid bog' hosil qiladi?", ["ε-amino guruh", "α-amino guruh", "Hech qaysisi"]))
+TUZ('8.8', [t(f"{a} asoslari soni", 1, "1|2|3|0 yoki 1|1 yoki 2", v) for a, v in zip("ACGU", ["1", "0 yoki 1", "0 yoki 1", "1"])],
+    i2="Har bir asosdagi ekzotsiklik NH~2~ va O sonini sanab, yig'indini solishtiring.",
+    kalit=("Qaysi asosda ekzotsiklik amino guruh yo'q?", ["Uratsil", "Adenin", "Sitozin"]))
+TUZ('8.9a', s('Aminokislotalar soni', 3, 8, ''), yechim=None)
+TUZ('8.9b', m('Ketma-ketlik (N → C)', 4, "X – Asn – X – Arg – Asn – Arg – Gly – Sec"), yechim=None)
+
+# 6-masala: rasmiy rasmlar va ballar
+TUZ('6.1', m('C ning tuzilishi', 8, "Fridel–Krafts alkillanishi mahsuloti, Ar–CH(Ar′)–CH~2~–CH(CO~2~Me)~2~ (Ar = 4-MeOC~6~H~4~, Ar′ = 2,4-dimetoksifenil):\n\n‹y14›"))
+TUZ('6.2', [m('D (stereokimyosi bilan)', 14, "Dimetil cis-2,5-bis(4-metoksifenil)tetragidrofuran-3,3-dikarboksilat:\n\n‹y316›"), m('E (stereokimyosi bilan)', 8, "cis-2,5-bis(4-metoksifenil)tetragidrofuran:\n\n{{smi:COc1ccc(cc1)[C@H]1CC[C@H](O1)c1ccc(OC)cc1|E}}")])
+TUZ('6.3', [m('F', 8, "ArCH~2~CH=C(CO~2~Me)~2~ (Ar = 4-MeOC~6~H~4~):\n\n‹y310›"), m('G', 6, "(E)-ArCH=CHCH(CO~2~Me)~2~:\n\n‹y309›"), m('H', 12, "A1 ning cis-siklogeksan dimeri (C~2~ o'qi bor):\n\n‹y311›"),
+    m('I', 12, "Tetralin hosilasi:\n\n‹y313›"), m('J', 8, "Metil 1-gidroksi-7-metoksinaftalin-2-karboksilat:\n\n{{smi:COC(=O)c1ccc2ccc(OC)cc2c1O|J}}"),
+    m('K (asosiy izomer)', 12, "trans-9,10-digidroantratsen hosilasi:\n\n‹y314›"), m('L', 12, "Indan hosilasi:\n\n‹y315›")],
+    i2="Jadvaldagi proton guruhlari va simmetriyadan foydalanib, A1 qaysi ion (B1 yoki B2) kabi qatnashganini aniqlang.")
+TUZ('3.1a', [s('Δ~r~G°~298~', 2, -5.6, 'kJ mol^−1^', 3), s('K', 1, 9.6, '', 5), s('Izopropanol : siklogeksanon mol nisbati', 3, 11.2, '', 3), s('Massa nisbati', 1, 6.9, '', 3)],
+    i1="Avval jadvaldan reaksiyaning ΔH°, ΔS° va ΔG° qiymatlarini hisoblang.", i2="99 % unumda barcha moddalar miqdorini siklogeksanonning boshlang'ich miqdori orqali ifodalab, muvozanat konstantasiga qo'ying.")

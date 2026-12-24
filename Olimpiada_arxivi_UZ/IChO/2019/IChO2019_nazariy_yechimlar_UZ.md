@@ -1592,7 +1592,7 @@ Makrosiklning sintezi quyidagicha:
 
 **1.** B ning tuzilishini chizing.
 
-B: [[RASM:45:78-92]]
+B: ![Asl manba, 45-bet](IChO2019_nazariy_yechimlar_UZ_rasmlar/r201_b45.png)
 
 4 ball
 
@@ -1885,7 +1885,7 @@ Inozitol 2 ni 1 birikmadan 7 bosqichda olish mumkin.
 
 **7.** 4 ning 3D tuzilishini chizing.
 
-4: [[RASM:55:30-40]]
+4: ![Asl manba, 55-bet](IChO2019_nazariy_yechimlar_UZ_rasmlar/r202_b55.png)
 
 Jami: 4 ball
 
@@ -1907,7 +1907,7 @@ Jami: 3 ball
 <!-- sahifa 56 -->
 **9.** Asosiy diastereomer 5 ning 3D tuzilishini chizing.
 
-5: [[RASM:56:5-18]]
+5: ![Asl manba, 56-bet](IChO2019_nazariy_yechimlar_UZ_rasmlar/r203_b56.png)
 
 Jami: 4 ball
 
@@ -1924,13 +1924,13 @@ Jami: 2 ball
 
 **11.** 5 → 6 bosqichda bir xil molekulyar formulali boshqa mahsulot, 6' deb belgilangan, hosil bo'lishi mumkin. 6 va 6' ning 3D tuzilishlarini chizing.
 
-6: [[RASM:56:44-58]]  6': [[RASM:56:44-58]]
+6: ![Asl manba, 56-bet](IChO2019_nazariy_yechimlar_UZ_rasmlar/r204_b56.png)  6': ![Asl manba, 56-bet](IChO2019_nazariy_yechimlar_UZ_rasmlar/r205_b56.png)
 
 Ikkala molekula uchun jami 6 ball. Stereokimyosiz yoki noto'g'ri stereokimyo bilan to'g'ri chizilgan har bir tuzilish uchun 1 ball.
 
 **12.** Asosiy diastereomerlar 8 va 9 ning 3D tuzilishlarini chizing.
 
-8: [[RASM:56:72-88]]  9: [[RASM:56:72-88]]
+8: ![Asl manba, 56-bet](IChO2019_nazariy_yechimlar_UZ_rasmlar/r206_b56.png)  9: ![Asl manba, 56-bet](IChO2019_nazariy_yechimlar_UZ_rasmlar/r207_b56.png)
 
 Ikkala molekula uchun jami 8 ball.
 

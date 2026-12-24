@@ -4,7 +4,7 @@ import json, os, re, sys, html as H
 sys.path.insert(0, '/home/claude/icho/skript')
 from bezak import norm, _yalang, _elementlar
 kod = sys.argv[1]; fn = int(sys.argv[2]) if len(sys.argv) > 2 else None
-A = json.load(open(f'/home/claude/icho/out/asos_{kod}.json')); G = {}; kf = f'/home/claude/icho/kalit/{kod}.py'
+A = json.load(open(f'/home/claude/icho/out/asos_{kod}.json')); G = {'KOD': kod}; kf = f'/home/claude/icho/kalit/{kod}.py'
 exec(compile(open('/home/claude/icho/skript/kalit_dsl.py').read() + '\n' + open(kf, encoding='utf-8').read(), kf, 'exec'), G); K = G['K']
 S = json.load(open(f'/home/claude/kimyo-mock/icho/data/{kod}.json')) if os.path.exists(f'/home/claude/kimyo-mock/icho/data/{kod}.json') else {'masalalar': []}
 SP = {p['raqam']: p for m in S['masalalar'] for p in m['punktlar']}; SM = {m['n']: m for m in S['masalalar']}
@@ -29,7 +29,7 @@ def sonlar(t):
 def bormi(v, r): return any(abs(abs(v) - a) <= 0.006 * abs(v) + 1e-15 for a in r)
 UMUMIY = {norm(z) for z in "Ha|Yo'q|to'g'ri|noto'g'ri|ortadi|kamayadi|o'zgarmaydi|teng|katta|kichik|musbat|manfiy|nol|+|-|0|>|<|=|yuqori|past|oksidlanish|qaytarilish|hech biri".split('|')}
 INGL = re.compile(r"\b(?:the|and|with|from|which|are|is|was|calculate|draw|write|solution|answer|points?|marks?|page|student|code|following|structure|of the|in the)\b", re.I)
-QOLDIQ = re.compile(r"javob varaqa|\bKod:|\bIsm:|_{4,}|\.{6,}|…{2,}|Kolontitul|rasmiy inglizcha|\bIChO[- ]?\d{4}\b.*versiya|\[Javob uchun|\[Hisob|Ishingiz\b|\bXXX-", re.I)
+QOLDIQ = re.compile(r"javob varaqa|\bKod:|\bIsm:|_{4,}|\.{6,}|…{2,}|Kolontitul|rasmiy inglizcha|\bIChO[- ]?\d{4}\b.*versiya|\[Javob uchun|\[Hisob|(?<![a-z])Ishingiz\b|\bXXX-", re.I)
 for m in A['masalalar']:
     if fn and m['n'] != fn: continue
     for p in m['punktlar']:
@@ -75,8 +75,24 @@ for m in A['masalalar']:
                 if len(e) >= 3: x(r, 'INGLIZCHA', f"{nom}: tarjima qilinmagan matn bo'lishi mumkin: {e[:6]}")
         h = (k['ishora_1'] or '') + ' ' + (k['ishora_2'] or '')
         hs = sonlar(h)
+        hn = norm(re.sub(r'!\[[^\]]*\]\([^)]*\)', '', h))
+        for f in k['maydonlar']:
+            if f['tur'] == 'tanlov':
+                L = [v for v in f['togri'] if len(norm(_yalang(v))) > 6 and norm(_yalang(v)) in hn]; bosh_ = [v for v in f['variantlar'] if v not in f['togri'] and len(norm(_yalang(v))) > 6 and norm(_yalang(v)) in hn]
+                if L and not bosh_: x(r, 'ISHORA', f"ishorada to'g'ri variant matni bor: {L[:2]}")
         for f in k['maydonlar']:
             if f['tur'] == 'son' and abs(f['qiymat']) not in (0, 1, 2, 3, 4) and bormi(f['qiymat'], hs) and not bormi(f['qiymat'], sonlar(barcha)): x(r, 'ISHORA', f"ishorada yakuniy javob ({f['qiymat']}) bor")
+# keyingi punkt kontekstining boshida turgan ma'lumot aslida oldingi savolga tegishli bo'lishi mumkin
+for m in A['masalalar']:
+    if fn and m['n'] != fn: continue
+    for p, q in zip(m['punktlar'], m['punktlar'][1:]):
+        bl = [b for b in re.split(r'\n\s*\n', re.sub(r'<!--.*?-->', '', q['kontekst_md'])) if b.strip()]; bosh_ = []
+        for b in bl:
+            t = re.sub(r'[*$]', '', b).strip()
+            if re.search(r"hisoblay olma|topa olma|aniqlay olma|javob topma|qolgan qismi", t, re.I): break
+            if (len(t) < 170 and re.search(r'[=:≈]\s*[-−–+]?\s*\d', t)) or re.match(r"(?:Ko'rsatma|Maslahat|Berilgan|Eslatma|Hint|Quyidagi (?:qiymat|ma'lumot)|Agar siz|Zarur bo'lsa|Izoh)", t, re.I): bosh_.append(t)
+            else: break
+        if bosh_: x(p['raqam'], 'MALUMOT', f"{q['raqam']} konteksti boshidagi ma'lumot shu savolniki bo'lishi mumkin: {bosh_[0][:90]!r}")
 for m in A['masalalar']:
     for r in [r for r in K if r not in {p['raqam'] for q in A['masalalar'] for p in q['punktlar']}]: x(r, 'ORTIQCHA', 'bunday punkt yo\'q')
     break

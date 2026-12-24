@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 ILDIZ = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
 U = ILDIZ + '/Olimpiada_arxivi_UZ'; ISH = U + '/_ish'; KD = ISH + '/kesim'
 RX = re.compile(r'^\s*\[\[RASM:(\d+)(?::(\d+)\s*-\s*(\d+))?\]\]\s*$')
+RXI = re.compile(r'\[\[RASM:(\d+)(?::(\d+)\s*-\s*(\d+))?\]\]')
 KATTA = 1500  # chiqish rasmining eng katta eni (px)
 
 def yol(p): return p.replace('/mnt/project-files', ILDIZ)
@@ -28,14 +29,15 @@ def papka(stem):
     return f'{U}/{org}/{y}/{stem}_UZ_rasmlar'
 def havolalar(stem, by):
     """[(n, bet, y0, y1, src)] — yigish.py bilan bir xil tartib va raqamlash."""
-    out = []; n = 0
+    out = []; ichki = []; n = 0
     for c, a, b, src in by[stem]:
         f = f'{ISH}/qismlar/{c}.md'
         if not os.path.exists(f): continue
         for ln in open(f, encoding='utf-8').read().splitlines():
             m = RX.match(ln)
-            if m: n += 1; out.append((n, int(m[1]), float(m[2] or 0), float(m[3] or 100), src))
-    return out
+            if m: n += 1; out.append((n, int(m[1]), float(m[2] or 0), float(m[3] or 100), src)); continue
+            for m in RXI.finditer(ln): ichki.append((200 + len(ichki) + 1, int(m[1]), float(m[2] or 0), float(m[3] or 100), src))   # qator ichidagi havolalar: 201 dan
+    return out + ichki
 
 # ── sahifa tahlili ──
 SOZ = re.compile(r"^[(“\"'‘]*[A-Za-zА-Яа-яЁёÀ-ÿ][a-zа-яёà-ÿ'’-]{2,}[,.;:)?!”\"’]*$")
@@ -88,7 +90,26 @@ def tana_mi(t, r, W):
 
 class Hujjat:
     def __init__(self, src):
-        self.d = pymupdf.open(src); self.kesh = {}; self.kol = self._kolontitul()
+        self.d = pymupdf.open(src); self.kesh = {}; self._suv_belgisi(); self.kol = self._kolontitul()
+    def _suv_belgisi(self):
+        """Har betda takrorlanadigan kulrang diagonal yozuv (IChO 2019 "Official English version") — kolontitul artefakti ichidan olib tashlanadi."""
+        rx = re.compile(rb'/Artifact\s*<<[^>]*Pagination[^>]*>>\s*BDC')
+        def tekshir(c):
+            for m in rx.finditer(c):
+                ch = 1; i = m.end()
+                for z in re.finditer(rb'\b(BDC|BMC|EMC)\b', c[i:]):
+                    ch += -1 if z[1] == b'EMC' else 1
+                    if ch == 0:
+                        ich = c[i:i + z.start()]
+                        if len(re.findall(rb'\sc\s', ich)) > 150 and re.search(rb'\b0\.[5-9]\d* g\b', ich): return m.start(), i + z.end()
+                        break
+            return None
+        for pg in list(self.d)[4:7]:
+            if not tekshir(pg.read_contents()): return
+        for pg in self.d:
+            c = pg.read_contents(); g = tekshir(c)
+            if g:
+                x = self.d.get_new_xref(); self.d.update_object(x, '<<>>'); self.d.update_stream(x, c[:g[0]] + b'\n' + c[g[1]:]); pg.set_contents(x)
     def _kolontitul(self):
         """Ko'p betda takrorlanadigan qator va logotiplar."""
         from collections import Counter
@@ -128,6 +149,8 @@ class Hujjat:
             if r.is_empty and r.width <= 0 and r.height <= 0: continue
             w, h = r.width, r.height; ing = min(w, h) < 2.2
             if ing and max(w, h) > 14 and all(it[0] in ('re', 'l') for it in q['items']) and len(q['items']) <= 4: shub.append(r); continue
+            # Word jadvallari chegarasi mayda to'rtburchaklardan yig'iladi (burchak 0.5×0.5, qisqa bo'laklar) — ular ham chegara nomzodi
+            if min(w, h) < 0.85 and len(q['items']) == 1 and q['items'][0][0] == 're' and fill is not None: shub.append(r); continue
             if w > 0.5 * W and h > 12 and len(q['items']) <= 5 and all(it[0] in ('re', 'l', 'qu') for it in q['items']): ram.append(r); continue
             chiz.append(r)
         # ingichka chiziqlar: burchaklarda tutashib to'r hosil qilsa — jadval yoki javob katagi; yakka chiziq (strelka, o'q, sath) — chizma
@@ -147,6 +170,12 @@ class Hujjat:
             yot = sum(1 for x in v if x.width > x.height); tik_ = len(v) - yot
             grid = (yot >= 2 and tik_ >= 2 and bb.width > 0.3 * W and bb.height > 14) or (bb.width > 0.8 * W)
             soz = sum(1 for m, _ in mat + bel if bb.contains(m)) if grid else 0
+            # grafik ramkasi: ichida keng chizma bor, jumla yo'q — ramka emas
+            if grid and soz == 0 and bb.width < 0.72 * W:
+                ic = [c for c in chiz if bb.contains(c) and c.get_area() > 1]
+                if ic:
+                    b2 = pymupdf.Rect(ic[0]); [b2.include_rect(c) for c in ic[1:]]
+                    if b2.width > 0.5 * bb.width and b2.height > 0.35 * bb.height: grid = False
             # zich katakli grafik (millimetrli to'r) — chizma; ichida matn yoki keng kataklar bo'lsa — ramka
             if grid and yot >= 8 and tik_ >= 8 and soz == 0 and bb.width < 0.85 * W: grid = False
             (ram if grid else chiz).extend(v)
@@ -296,7 +325,7 @@ def bitta(h, stem, n, bet, y0, y1, s, boshqa=()):
 def buyruq_avto(stem, by):
     hv = havolalar(stem, by); s = soz_yukla(stem); hs = {}; bel = {}
     for n, bet, y0, y1, src in hv:
-        h = hs.setdefault(src, Hujjat(src)); H = h.d[bet - 1].rect.height
+        h = hs[src] if src in hs else hs.setdefault(src, Hujjat(src)); H = h.d[bet - 1].rect.height
         bosh = [(q[2] / 100 * H, q[3] / 100 * H) for q in hv if q[1] == bet and q[4] == src and q[0] != n and (q[2], q[3]) != (y0, y1)]
         v = bitta(h, stem, n, bet, y0, y1, s, bosh)
         if v.get('belgi'): bel[n] = v['belgi']

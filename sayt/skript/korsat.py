@@ -6,7 +6,7 @@ kod, n = sys.argv[1], int(sys.argv[2]); yb = 'yechimsiz' in sys.argv
 A = json.load(open(f'/home/claude/icho/out/asos_{kod}.json')); K = {}
 kf = f'/home/claude/icho/kalit/{kod}.py'
 if os.path.exists(kf):
-    G = {}; exec(compile(open('/home/claude/icho/skript/kalit_dsl.py').read() + '\n' + open(kf, encoding='utf-8').read(), kf, 'exec'), G); K = G['K']
+    G = {'KOD': kod}; exec(compile(open('/home/claude/icho/skript/kalit_dsl.py').read() + '\n' + open(kf, encoding='utf-8').read(), kf, 'exec'), G); K = G['K']
 YP = A['yec'].replace('.md', '_rasmlar'); MP = A['mas'].replace('.md', '_rasmlar')
 def q(x):
     x = re.sub(r'!\[[^\]]*\]\(([^/)]+)/r(\d+)_b(\d+)\.png\)', lambda g: f"‹{'y' if g[1] == YP and YP != MP else 'm'}{int(g[2])} b{g[3]}›", x)

@@ -1196,7 +1196,7 @@ bunda Y~3~ va Y~4~ ning har biri faqat bitta element atomlaridan tuzilgan. T~2~ 
 
 | Y~4~ | T~1~ | T~2~ |
 |---|---|---|
-| O~2~ — 1.5 ball | [[RASM:40:60-85]] | (rasmda) |
+| O~2~ — 1.5 ball | ![Asl manba, 40-bet](IChO2015_nazariy_yechimlar_UZ_rasmlar/r201_b40.png) | (rasmda) |
 
 *Baholash: T~1~ — 2 ball (noto'g'ri bo'lsa, lekin molekulyar formulasi to'g'ri bo'lsa — 1 ball; aldegid uchun 1 ball); T~2~ — 5 ball (noto'g'ri bo'lsa: ikkita bir xil kislorodli guruh bo'lmasa 0.5 ball; yarim atsetal uchun 5 ball, boshqa tautomerlar uchun 3 ball).*
 

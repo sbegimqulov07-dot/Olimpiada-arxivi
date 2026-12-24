@@ -1,121 +1,180 @@
-MANBA = "Masalalar — 37-IChO (Taypey) nazariy turi, yechimlar esa rasmiy javob varaqalaridan; ikkalasi ham o'zbekcha tarjimada."
-P('1.1', m('Suyuqlanish haroratlari', 4, "Vodorod bog'lari soniga qarab: **N,N-dimetilformamid (−61 °C) < N-metilatsetamid (28 °C) < propionamid (79 °C)**.\n\nN,N-dimetilformamidda N–H bog'i yo'q, shuning uchun u vodorod bog'i hosil qilmaydi."),
- "Amidlarda N–H guruhi bor-yo'qligiga qarang.", "N–H qancha ko'p bo'lsa, vodorod bog'lari ham shuncha ko'p.", ("N,N-dimetilformamidda N–H bog'i bormi?", ["Yo'q", "Bitta", "Ikkita"]), 'organik kimyo', taklif=False)
-P('1.2', t('Amid karbonilining yutilish chastotasi', 8, "(a) 1740 cm^−1^|(b) 1660 cm^−1^, chunki karbonil bog'i uzunroq|(c) 1800 cm^−1^|(d) 1550 cm^−1^", "(b) 1660 cm^−1^, chunki karbonil bog'i uzunroq"),
- "Amidda azotning elektron jufti karbonil bilan qo'shmalanadi.", "Qo'shmalanish C=O bog'ini uzaytiradi va chastotani pasaytiradi.", ("Amidda C=O chastotasi ketondagidan pastroqmi?", ["Ha, qo'shmalanish tufayli", "Yo'q", "Teng"]), 'spektroskopiya')
-P('1.3', m('Tripeptidlar', 6, "Uchta glitsindan hosil bo'ladigan tripeptid — **Gly-Gly-Gly** (H~2~N–CH~2~CO–NH–CH~2~CO–NH–CH~2~–COOH); neytral yoki svitter-ion shaklida chizish mumkin (rasmiy yechim rasmida)."),
- "Peptid bog'i amin va karboksil guruhlar orasida hosil bo'ladi.", "Uchta glitsin faqat bitta tripeptid beradi.", None, 'biokimyo', taklif=False)
-P('1.4', m('Optik izomerlar', 6, "α-Uglerod to'rtta turli o'rinbosarga ega bo'lgani uchun o'rinbosarli α-aminokislota optik izomerlar (L va D) beradi; glitsinda esa ikkita vodorod bor, shuning uchun u optik faol emas."),
- "Glitsinning α-uglerodida nechta vodorod bor?", "Ikkita bir xil o'rinbosar xirallikni yo'q qiladi.", ("Nega glitsin optik faol emas?", ["α-uglerodda ikkita H bor", "U kichik", "U qutbli"]), 'stereokimyo', taklif=False)
-P('1.5', m('Optik faol tripeptidlar', 6, "Optik faol **bo'lmagan** tripeptid: H~2~N-GGG-OH.\n\nOptik faol tripeptidlar: H~2~N-GG^L^A-OH, H~2~N-GG^D^A-OH, H~2~N-G^L^AG-OH, H~2~N-^L^AG^D^A-OH, H~2~N-^L^A^L^A^D^A-OH va hokazo."),
- "Kamida bitta alanin qoldig'i bo'lsa, molekula xiral bo'ladi.", "Faqat glitsindan iborat peptid optik faol emas.", None, 'stereokimyo, biokimyo', taklif=False)
-P('1.6', m('Fenollarning kislotaliligi', 8, "Kislotalilik tartibi: **4-nitrofenol > fenol > 4-metilfenol** — nitro guruh elektron tortib, fenolyat ionini barqarorlashtiradi, metil guruh esa aksincha."),
- "O'rinbosar fenolyat ionini barqarorlashtiradimi yoki beqarorlashtiradimi?", "Elektron tortuvchi guruh kislotalilikni oshiradi.", ("Nitro guruh kislotalilikni qanday o'zgartiradi?", ["Oshiradi", "Kamaytiradi", "O'zgartirmaydi"]), 'organik kimyo', taklif=False)
-P('1.7', m('Qizg\'ish-pushti rang', 6, "Ishqoriy muhitda fenolftalein ikki marta deprotonlanib, **kengaygan konyugatsiya tizimiga ega xinoid (dianion) shakl** hosil qiladi — shu shakl qizg'ish-pushti rangda bo'ladi. Rang o'zgarish sohasi pH 8.3–10.0."),
- "Rang uchun uzun konyugatsiya zanjiri kerak.", "Laktonli halqa ochilib, xinoid tuzilish hosil bo'ladi.", ("Fenolftalein qaysi pH da pushti bo'ladi?", ["8.3–10.0", "4–6", "1–3"]), 'organik kimyo, spektroskopiya', taklif=False)
-P('1.8', m('G birikma', 4, "**G** — **ftal angidridi** (fenol bilan kondensatsiyalanib fenolftalein beradi)."),
- "Fenolftalein ikki fenol va bitta ftal birligidan iborat.", "Sintez kislotali kataliz ostida boradi.", ("Fenolftalein sintezida fenol nima bilan kondensatsiyalanadi?", ["Ftal angidridi", "Benzoy kislota", "Atseton"]), 'organik sintez', taklif=False)
-P('2.1', m('A birikma', 4, "**A** — C~10~H~10~O~5~ tarkibli birikma; tuzilishi rasmiy yechim rasmida (J. Org. Chem. 1982, 47, 140)."),
- "Molekulyar formuladan to'yinmaganlik darajasini hisoblang.", "Spektral ma'lumotlardan funksional guruhlarni aniqlang.", None, 'organik sintez', taklif=False)
-P('2.2', m('To\'g\'ri/noto\'g\'ri', 8, "(a) A dan B hosil bo'lish reaksiyasida OsO~4~ oksidlovchi vazifasini bajaradi — **To'g'ri**.\n\n(Qolgan bandlar javoblari rasmiy varaqada.)"),
- "OsO~4~ alkenlarni *sin*-digidroksillaydi.", "Bu oksidlanish reaksiyasi.", ("OsO₄ alken bilan nima beradi?", ["sin-diol", "Epoksid", "Keton"]), 'organik mexanizm', taklif=False)
-P('2.3', m('Mahsulotlar nisbati', 6, "Qayta kristallashdan oldingi aralashmada nisbat **12.1 : 87.9** (yoki 12.2 : 87.8)."),
- "Diastereoselektivlikni hisobga oling.", "Asosiy mahsulot ustunlik qiladi.", None, 'stereokimyo', taklif=False)
-P('2.4', m('To\'g\'ri/noto\'g\'ri', 6, "(a) Reaksiyadan maqsad F birikmani oksidlash edi — **To'g'ri** (MCPBA — oksidlovchi, Bayer–Villiger yoki epoksidlash reaksiyasini beradi)."),
- "MCPBA — perkislota.", "U keton bilan Bayer–Villiger, alken bilan epoksidlanish beradi.", None, 'organik mexanizm', taklif=False)
-P('2.5', m('H ning konfiguratsion formulasi', 6, "**H** ning tuzilishi rasmiy yechim rasmida (^1^H YaMR ma'lumotlari bilan tasdiqlangan; J. Org. Chem. 1990, 55, 3853)."),
- "Oldingi bosqich mahsulotining stereokimyosini saqlang.", "Yangi stereomarkazlarni belgilang.", None, 'stereokimyo', taklif=False)
-P('2.6', m('R/S belgilari', 6, "C-1: **S**; C-2: **S**; C-3: **R**; C-4: **S**"),
- "Har bir stereomarkaz uchun CIP ustuvorligini aniqlang.", "I birikma — L-riboza.", ("I birikma qaysi qand?", ["L-riboza", "D-glyukoza", "D-riboza"]), 'stereokimyo', taklif=False)
-P('2.7', m('Fisher proyeksiyasi', 8, "L-ribozaning Fisher proyeksiyasida P, Q, R, S, T, U o'rinlariga OH va H atomlari navbatma-navbat joylashadi (hammasiga faqat OH yoki faqat H qo'yilsa, ball berilmaydi)."),
- "Fisher proyeksiyasida gorizontal bog'lar o'quvchiga qaragan.", "L-qatorga tegishlilik eng quyi stereomarkaz bilan belgilanadi.", None, 'stereokimyo', taklif=False)
-P('2.8', m('J pentasaxarid', 4, "Beshta D-glyukoza qoldig'idan iborat **J** pentasaxaridning tuzilishi rasmiy yechim rasmida."),
- "Glikozid bog'lanish turini aniqlang.", "Qaytaruvchi uchni belgilang.", None, 'biokimyo', taklif=False)
-P('3.1', m('C va D', 8, "**C** va **D** birikmalarning tuzilishlari rasmiy yechim rasmida (fotokimyoviy sintez oraliq mahsulotlari)."),
- "Fotokimyoviy sikloqo'shilishni ko'rib chiqing.", "Yorug'lik qo'sh bog'ni qo'zg'atadi.", None, 'fotokimyo, organik sintez', taklif=False)
-P('3.2', t('HCl qo\'shilganda kuchliroq fluoressensiya', 4, "(a) E|(b) F|(c) G|(d) ularning barchasi", "(d) ularning barchasi"),
- "Protonlanish amin guruhining elektron juftini bog'laydi.", "Shunda PET (fotoinduksiyalangan elektron ko'chish) so'nishi to'xtaydi.", ("Amin protonlanganda fluoressensiya qanday o'zgaradi?", ["Kuchayadi", "Kamayadi", "O'zgarmaydi"]), 'fotokimyo')
-P('3.3', t('Eng kuchli fluoressensiya', 4, "(a) E|(b) F|(c) G", "(a) E"),
- "Molekulada so'ndiruvchi guruh bor-yo'qligiga qarang.", "Qattiqroq (rigid) va so'ndiruvchisiz tuzilish kuchliroq nur chiqaradi.", None, 'fotokimyo')
-P('3.4', t('Bir ekvivalent reagent', 4, "(a) natriy atsetat|(b) natriy gidroksid|(c) xlorid kislota", "(a) natriy atsetat"),
- "Kuchsiz asos tanlanishi kerak.", "Kuchli asos boshqa guruhlarga ham ta'sir qiladi.", None, 'organik kimyo')
-P('3.5', m('H birikma', 4, "**H** birikmaning tuzilishi rasmiy yechim rasmida."),
- "Fotokimyoviy qayta guruhlanish mahsulotini ko'rib chiqing.", "Molekulyar formulani saqlang.", None, 'fotokimyo', taklif=False)
-P('3.6', t('Ikki H atomining nisbiy stereokimyosi', 4, "*cis*|*trans*", "*trans*"),
- "Sikloqo'shilish stereoselektiv boradi.", "Sterik to'siq *trans*-mahsulotni afzal qiladi.", None, 'stereokimyo')
-P('3.7', t("Uzunroq to'lqin uzunligini yutadigan birikma", 4, "(a) J|(b) K|(c) L", "(b) K"),
- "Konyugatsiya qanchalik uzun bo'lsa, yutilish shuncha uzun to'lqinda bo'ladi.", "HOMO–LUMO oralig'ini solishtiring.", None, 'spektroskopiya')
-P('3.8', m('CF~3~CO~2~H bilan reaksiya', 8, "**K** birikma bir ekvivalent trifloratsetat kislota bilan protonlanib, rangi va fluoressensiyasi o'zgaradi; mahsulot tuzilishi rasmiy yechim rasmida."),
- "Kislota eng asosli markazni protonlaydi.", "Protonlanish konyugatsiyani o'zgartiradi.", None, 'fotokimyo', taklif=False)
-P('4A.1', m("Au(CN)~2~^−^ tuzilishi", 4, "**Chiziqli**: [N≡C–Au–C≡N]^−^ (Au(I) — d^10^ ion)."),
- "Au(I) — d^10^ ion.", "d^10^ ionlar ikki koordinatali chiziqli komplekslar beradi.", ("Au(I) kompleksining geometriyasi?", ["Chiziqli", "Tetraedrik", "Kvadrat tekis"]), 'kompleks birikmalar')
-P('4A.2', s('KCN massasi', 6, 13.024, 'g', 1),
- "Reaksiya tenglamasidan Au : CN^−^ nisbatini oling.", "4Au + 8CN^−^ + O~2~ + 2H~2~O → 4[Au(CN)~2~]^−^ + 4OH^−^.", None, 'stexiometriya')
-P('4A.3', m('Yarim reaksiyalar', 6, "Oksidlanish: Au + 4Cl^−^ → AuCl~4~^−^ + 3e^−^\n\nQaytarilish: NO~3~^−^ + 2H^+^ + e^−^ → NO~2~ + H~2~O\n\nUmumiy: Au + 3NO~3~^−^ + 6H^+^ + 4Cl^−^ ⇌ AuCl~4~^−^ + 3NO~2~ + 3H~2~O"),
- "Zar suvida oltin nitrat kislota bilan oksidlanadi.", "Xlorid ioni kompleks hosil qilib, muvozanatni suradi.", ("Nega oltin faqat zar suvida eriydi?", ["Cl⁻ barqaror kompleks beradi", "HCl kuchli kislota", "NO₃⁻ zaif oksidlovchi"]), 'elektrokimyo', taklif=False)
-P('4A.4', m('Oksidlovchi va qaytaruvchi', 4, "Oksidlovchi: **HNO~3~** (nitrat kislota); qaytaruvchi: **Au**."),
- "Elektron beradigan modda qaytaruvchi.", "Oltin oksidlanadi.", None, 'elektrokimyo', taklif=False)
+MANBA = "Masalalar — 37-IChO (Taypey, 2005) nazariy turi; yechimlar va ballar rasmiy javob varaqalaridan, ikkalasi ham o'zbekcha tarjimada."
+
+# ---------- 1-masala ----------
+P('1.1', t("Suyuqlanish haroratlari tartibi (yuqoridan pastga)", 4, "C > B > A|A > B > C|B > C > A|C > A > B", "C > B > A", oz=True),
+ "Molekulalararo qanday ta'sir suyuqlanish haroratini belgilaydi?", "Har bir amiddagi N–H bog'lari sonini sanang.",
+ ("Vodorod bog'ida donor bo'lish uchun nima kerak?", ["N–H bog'i", "C=O guruhi", "N–CH₃ guruhi"]), 'tuzilish va bog\'lanish')
+P('1.2', t("Propionamiddagi C=O yutilishi", 4, "a|b", "a"),
+ "Rezonans tuzilishda C=O bog'ining tartibi qanday o'zgaradi?", "Bog' tartibi, bog' uzunligi va tebranish chastotasi o'zaro bog'liq.",
+ ("Bog' zaiflashsa, uning tebranish chastotasi qanday o'zgaradi?", ["Kamayadi", "Ortadi", "O'zgarmaydi"]), 'spektroskopiya')
+SV('1.2', 2)
+P('1.3', m("Gly-Gly-Gly tuzilishi", 4, "Ikkita peptid (amid) bog'li chiziqli tripeptid; neytral yoki svitter-ion shakli qabul qilinadi: ‹y1›"),
+ "Amid bog'i qaysi ikki guruhdan hosil bo'ladi?", "Zanjirning bir uchida erkin amino, ikkinchi uchida erkin karboksil guruh qoladi.", None, 'biokimyo, tuzilish va bog\'lanish')
+P('1.4', s("Chiziqli tripeptidlar soni", 4, 27, ''),
+ "Tripeptiddagi har bir o'rin mustaqil tanlanadi.", "Har bir o'ringa nechta xil aminokislota qo'yish mumkinligini ko'paytiring.", None, 'biokimyo, stereokimyo')
+P('1.5', s("Optik faol tripeptidlar soni", 6, 26, ''),
+ "Qaysi tripeptidda birorta ham stereomarkaz bo'lmaydi?", "Umumiy sondan optik nofaollarini ayiring; peptid uchlari har xil ekanini unutmang.", None, 'stereokimyo, biokimyo')
+P('1.6', t("Bog'lanish moyilligi tartibi (yuqoridan pastga)", 4, "F > D > E|E > D > F|F > E > D|D > F > E", "F > D > E", oz=True),
+ "Bog'lanish kuchi fenolning kislotaliligiga bog'liq.", "Har bir o'rinbosar fenolyat ionidagi manfiy zaryadga qanday ta'sir qilishini solishtiring.",
+ ("Elektron tortuvchi guruh kislotalilikni qanday o'zgartiradi?", ["Oshiradi", "Kamaytiradi", "O'zgartirmaydi"]), 'kislota-asos muvozanati')
+P('1.7', m("H ning tuzilishi", 8, "Lakton halqasi ochilgan, xinoid tuzilishli karboksilat anioni (mono- yoki dianion): ‹y2›"),
+ "Rangli shaklda konyugatsiya ikki va undan ortiq aromatik halqaga yoyiladi.", "Asos fenol protonini olgach, lakton halqasiga nima bo'lishini o'ylang.", None, 'tuzilish va bog\'lanish, kislota-asos muvozanati')
+P('1.8', t("Eng samarali reagent G", 4, "(a)|(b)|(c)|(d)|(e)", "(e)"),
+ "Fenolftaleindagi markaziy uglerod G ning qaysi uglerodidan kelganini toping.", "Mahsulotda lakton halqasi saqlanishi uchun G ning oksidlanish darajasi mos bo'lishi kerak.", None, 'organik sintez')
+
+# ---------- 2-masala ----------
+P('2.1', m("A ning tuzilishi", 4, "Furan va dimetil atsetilendikarboksilatning Dils–Alder mahsuloti: ‹y4›"),
+ "Furan — dien, ikkinchi reagent — dienofil.", "[4+2] birikishda kislorod ko'prigi bor bitsiklik tizim hosil bo'ladi.", None, 'organik sintez, mexanizm')
+P('2.2', [t("(a)", 2, "T|F", "T"), t("(b)", 2, "T|F", "T"), t("(c)", 2, "T|F", "T"), t("(d)", 2, "T|F", "T")],
+ "B dan C ga o'tish — diolni atsetonid ko'rinishida himoyalash.", "Atsetonid hosil bo'lishida reagentlarning har birining vazifasini alohida ko'rib chiqing.", None, 'organik sintez, mexanizm')
+P('2.3', [s("D ning mol ulushi", 3, 12.1, '%', 1), s("E ning mol ulushi", 3, 87.9, '%', 1)],
+ "D va E enantiomerlar: burishlari teng va qarama-qarshi ishorali.", "Aralashmaning burishi toza E burishiga nisbatan enantiomer ortiqlikni beradi.", None, 'stereokimyo',
+ rub=[(3, "D ulushi: 12.1% (12.2% ham qabul qilinadi)"), (3, "E ulushi: 87.9% (87.8% ham)")])
+P('2.4', [t("(a)", 2, "T|F", "T"), t("(b)", 2, "T|F", "T"), t("(c)", 2, "T|F", "F")],
+ "MCPBA ketonga kislorod kiritadi (Bayer–Villiger).", "R/S belgisi o'rinbosarlarning CIP ustuvorligiga bog'liq; C-1 dagi atomlarni qayta solishtiring.", None, 'mexanizm, stereokimyo')
+P('2.5', m("H ning konfiguratsion formulasi", 6, "Metil glikozid, atsetonid va birlamchi spirt: ‹y5›"),
+ "YaMR dagi 3H li singletlar nechta metil guruhini ko'rsatadi?", "Kislotali metanolda C-1 da glikozid hosil bo'ladi; LiAlH~4~ esa murakkab efirni qaytaradi. Halqa stereokimyosi saqlanadi.", None, 'organik sintez, spektroskopiya')
+P('2.6', [t("C-1", 2, "R|S", "S"), t("C-2", 2, "R|S", "S"), t("C-3", 2, "R|S", "R"), t("C-4", 2, "R|S", "S")],
+ "Har bir markaz uchun to'rtta o'rinbosarning CIP ustuvorligini yozing.", "Eng kichik o'rinbosar (H) kuzatuvchidan uzoqda turadigan qilib qarang.", None, 'stereokimyo')
+P('2.7', [t("P", 1, "OH|H", "OH", oz=True), t("Q", 1, "OH|H", "H", oz=True), t("R", 1, "OH|H", "OH", oz=True),
+          t("S", 1, "OH|H", "H", oz=True), t("T", 1, "OH|H", "OH", oz=True), t("U", 1, "OH|H", "H", oz=True)],
+ "Sxemadagi I ning halqali shaklidan ochiq zanjirli shaklga o'ting.", "L-qatorni CH~2~OH ga eng yaqin stereomarkaz belgilaydi.", None, 'stereokimyo, biokimyo',
+ rub=[(6, "P, R, T — OH; Q, S, U — H. Hammasiga OH yoki hammasiga H qo'yilsa, ball berilmaydi")])
+P('2.8', s("Diastereomerlar soni", 4, 32, ''),
+ "Rasmdagi to'lqinli bog'lar qaysi markazlarning konfiguratsiyasi aniqlanmaganini ko'rsatadi?", "Har bir bunday markaz ikki xil bo'lishi mumkin; ularning sonini sanang.", None, 'stereokimyo, biokimyo')
+
+# ---------- 3-masala ----------
+P('3.1', [m("C ning tuzilishi", 4, "9-(Xlormetil)antratsen (rasmda chapda): ‹y7›"),
+          m("D ning tuzilishi", 4, "1-Aza-18-kraun-6: {{smi:C1COCCOCCOCCOCCOCCN1|D}}")],
+ "Birinchi qatorda aldegid avval spirtga, keyin boshqa funksional guruhga aylanadi.", "Ikkinchi qatorda diol ditozilatga aylanib, dietanolamin bilan halqa yopadi.", None, 'organik sintez')
+P('3.2', t("HCl qo'shilganda fluoressensiyalanadigan birikma", 4, "a|b", "a"),
+ "So'nish azotning taqsimlanmagan juftidan elektron ko'chishi bilan bog'liq.", "Kislota azotning juftiga nima qiladi va bu uch birikmaning qaysilariga tegishli?", None, 'fotokimyo')
+SV('3.2', 4)
+P('3.3', t("Eng kuchli fluoressensiya", 4, "a|b", "a"),
+ "K^+^ ioni azot juftini band qilsa, so'nish kamayadi.", "Kirishdagi jadvalga qarab, qaysi halqa K^+^ ni eng mahkam bog'lashini aniqlang.", None, 'fotokimyo, koordinatsion kimyo')
+TUZ('3.3', [t("Eng kuchli fluoressensiya", 4, "(a) E|(b) F|(c) G", "(a) E")])
+P('3.4', t("F uchun metall atsetati", 4, "a|b", "a"),
+ "F dagi kraun-halqaning o'lchamini aniqlang.", "Kirishdagi jadvalda xuddi shunday halqali birikma qaysi kationni kuchliroq bog'laydi?", None, 'fotokimyo, koordinatsion kimyo')
+SV('3.4', 1)
+P('3.5', m("H ning tuzilishi", 4, "*sis*-Stilben: ‹y8›"),
+ "Yorug'lik qo'sh bog' atrofida qanday o'zgarishga olib keladi?", "Halqalanish uchun ikki benzol halqasi bir-biriga yaqin turishi kerak.", None, 'fotokimyo, stereokimyo')
+P('3.6', t("Ikki H atomining nisbiy stereokimyosi", 4, "sis|trans", "trans"),
+ "H → I — 6π-elektronli elektrotsiklik reaksiya.", "Fotokimyoviy sharoitda uchlar bir xil yo'nalishda (konrotator) yoki qarama-qarshi (disrotator) buriladimi — Vudvord–Xoffman qoidasi.", None, 'fotokimyo, stereokimyo')
+P('3.7', t("Uzunroq to'lqinni yutadigan birikma", 4, "a|b", "a"),
+ "J rangsiz ekanini eslang.", "Ikkala tuzilishda uzluksiz konyugatsiyalangan tizim uzunligini solishtiring.", None, 'spektroskopiya, fotokimyo')
+TUZ('3.7', [t("Uzunroq to'lqinni yutadigan birikma", 4, "(a) J|(b) K", "(b) K")])
+P('3.8', t("Protonlanadigan holat", 4, "a|b", "a"),
+ "Tuz aromatik bo'lishi kerak.", "Yetti a'zoli halqa qachon aromatik kationga aylanadi va anion qayerda barqarorlashadi?", None, 'mexanizm, kislota-asos muvozanati')
+SV('3.8', 2)
+
+# ---------- 4-masala ----------
+P('4A.1', m("Au(CN)~2~^−^ tuzilishi", 2, "Chiziqli: ‹y9›"),
+ "Au(I) ning d-elektron konfiguratsiyasi qanday?", "Ikkita ligand bir-biridan imkon qadar uzoqda joylashadi; CN^−^ qaysi atomi bilan bog'lanishini ham ko'rsating.", None, 'koordinatsion kimyo')
+P('4A.2', s("KCN massasi", 4, 13.024, 'g', 1),
+ "Reaksiya tenglamasidan Au : CN^−^ mol nisbatini oling.", "Oltinning mol miqdorini hisoblab, nisbatga ko'paytiring.", None, 'stexiometriya')
+P('4A.3', [m("Oksidlanish yarim reaksiyasi", 1, "Au(s) + 4 Cl^−^ → AuCl~4~^−^ + 3 e^−^"),
+           m("Qaytarilish yarim reaksiyasi", 1, "3 NO~3~^−^ + 6 H^+^ + 3 e^−^ → 3 NO~2~ + 3 H~2~O"),
+           m("Umumiy tenglama", 2, "Au(s) + 3 NO~3~^−^ + 6 H^+^ + 4 Cl^−^ ⇌ AuCl~4~^−^ + 3 NO~2~ + 3 H~2~O")],
+ "Oltin va azotning oksidlanish darajasi qanday o'zgarishini yozing.", "Kislorodni H~2~O, vodorodni H^+^ bilan tenglang, so'ng elektronlar sonini moslang.", None, 'elektrokimyo, stexiometriya')
+P('4A.4', [m("Oksidlovchi", 1, "HNO~3~ (NO~3~^−^)"), m("Qaytaruvchi", 1, "Au (oltin metali)")],
+ "Elektron qabul qiluvchi va beruvchini ajrating.", "4A-3 dagi ikki yarim reaksiyaga qarang.", None, 'elektrokimyo')
 P('4A.5', s("AuCl~4~^−^ ning hosil bo'lish konstantasi", 6, 2.6e25, '', 10),
- "$\\Delta G^\\circ = -RT\\ln K = -nFE^\\circ$.", "$0.50 = \\dfrac{0.059}{3}\\log K$.", None, 'elektrokimyo, muvozanat', taklif=False)
-P('4A.6', t("HCl ning vazifasi", 4, '(a)|(b)|(c)|(d)', '(c)'),
- "HCl xlorid ioni manbai.", "Xlorid kompleks hosil qilib, oltinning oksidlanishini osonlashtiradi.", None, 'kompleks birikmalar')
-P('4B.1', t("Tayyorlash uslubi", 4, "(a) yuqoridan pastga (top-down)|(b) pastdan yuqoriga (bottom-up)", "(b) pastdan yuqoriga (bottom-up)"),
- "Nanozarracha ionlardan o'sib chiqadimi yoki katta bo'lakdan maydalanadimi?", "Kimyoviy qaytarilish — pastdan yuqoriga usul.", None, 'nanokimyo')
-P('4B.2', t("Fazalararo ko'chiruvchi vazifasi", 4, '(a)|(b)|(c)|(d)', '(b)'),
- "To'rtlamchi ammoniy tuzi ionni organik fazaga o'tkazadi.", "U ikki faza orasida \"tashuvchi\" bo'ladi.", None, 'nanokimyo')
-P('4B.3', t("NaBH~4~ ning vazifasi", 4, '(a) qaytaruvchi|(b) oksidlovchi|(c) stabilizator', '(a) qaytaruvchi'),
- "Au(III) ni Au(0) ga aylantirish kerak.", "NaBH~4~ — kuchli qaytaruvchi.", ("NaBH₄ nima vazifasini bajaradi?", ["Qaytaruvchi", "Oksidlovchi", "Kataliizator"]), 'nanokimyo')
-P('4B.4', s('Nanozarrachadagi Au atomlari soni', 6, 1000, 'atom', 20),
- "Hajmlar nisbatidan foydalaning.", "$\\left(\\dfrac{r_{AuNP}}{r_{Au}}\\right)^3 = \\left(\\dfrac{15\\ \\text{Å}}{1.44\\ \\text{Å}}\\right)^3$.", None, 'nanokimyo')
-P('4B.5', m('Sirtdagi atomlar ulushi', 6, "Nanozarracha sirtida joylashgan Au atomlarining taxminiy soni va ulushi sirt yuzasi va atom kesimi nisbatidan hisoblanadi (rasmiy yechimda to'liq hisob keltirilgan) — 3 nm li zarrachada atomlarning sezilarli qismi sirtda bo'ladi."),
- "Sirt atomlari soni $r^2$ ga, umumiy son $r^3$ ga proporsional.", "Shuning uchun kichik zarrachada sirt ulushi katta.", ("Zarracha kichraysa, sirtdagi atomlar ulushi qanday o'zgaradi?", ["Ortadi", "Kamayadi", "O'zgarmaydi"]), 'nanokimyo', taklif=False)
-P('5.1', m('Lyuis tuzilishlari', 2, "Har bir molekula uchun oktet qoidasiga mos Lyuis tuzilishlari rasmiy yechim rasmida (bir nechta to'g'ri variant bor; noto'g'rilari ham ko'rsatilgan)."),
- "Valent elektronlarni sanang.", "Oktetni to'ldiring va formal zaryadlarni minimal qiling.", None, 'kimyoviy bog\'lanish', taklif=False)
-P('5.2', m('CO ning tuzilishi', 4, "Lyuis tuzilishi: :C≡O: (uchlamchi bog')\n\n**Formal zaryad:** C^−1^, O^+1^\n\n**Oksidlanish darajasi:** C^2+^, O^2−^"),
- "Formal zaryad bog' elektronlarini teng bo'lishdan kelib chiqadi.", "Oksidlanish darajasi esa elektronni elektromanfiyroq atomga beradi.", ("Formal zaryad va oksidlanish darajasi bir xilmi?", ["Yo'q, turlicha hisoblanadi", "Ha", "Faqat CO uchun"]), 'kimyoviy bog\'lanish', taklif=False)
-P('5.3', m('Formal zaryadsiz tuzilish', 4, "Barcha atomlarida formal zaryad nolga teng bo'lgan tuzilish rasmiy yechim rasmida; muqobil tuzilishda formal zaryad paydo bo'ladi va u noto'g'ri hisoblanadi."),
- "Markaziy atomning valent qavatini kengaytirish mumkinmi?", "3-davr elementlari oktetdan ortiq elektron qabul qila oladi.", None, 'kimyoviy bog\'lanish', taklif=False)
-P('5.4', m('VSEPR geometriyalari', 6, "S: **(b) tekis uchburchak**\n\nC: **(b) tekis uchburchak**\n\nN: **(a) trigonal piramidal**"),
- "Elektron domenlar sonini hisoblang.", "Taqsimlanmagan juft geometriyani buzadi.", ("Uchta bog' va bitta taqsimlanmagan juft qanday geometriya beradi?", ["Trigonal piramidal", "Tekis uchburchak", "T-simon"]), 'kimyoviy bog\'lanish', taklif=False)
-P('5.5', m('Mos Lyuis tuzilishi', 5, "Aniqlangan geometriyaga mos keladigan Lyuis tuzilishi rasmiy yechim rasmida."),
- "Geometriya elektron domenlar sonini belgilaydi.", "Tuzilishni shunga moslang.", None, 'kimyoviy bog\'lanish', taklif=False)
-P('6.1', [s('(a) nisbat', 2, 4.48e-4, '', 3), s('(b) nisbat', 2, 4.69e-4, '', 3)],
- "Berilgan pH da har bir zarrachaning ulushini hisoblang.", "Nisbat (a) : 1.00 : (b) ko'rinishida yoziladi.", None, 'kislota-asos muvozanati', taklif=False)
-P('6.2', s('$[\\mathrm{CO_{2(aq)}}]$', 4, 1.24e-5, 'mol L^-1', 3),
- "Genri qonunini qo'llang.", "Atmosferadagi CO~2~ parsial bosimidan foydalaning.", None, 'muvozanat')
-P('6.3', s("CO~2~ ning eruvchanligi", 6, 1.33e-5, 'mol L^-1', 3),
- "Erigan CO~2~ va undan hosil bo'lgan HCO~3~^−^ ni qo'shing.", "1.11×10^−5^ + 2.225×10^−6^ (manbada 1.34×10^−5^ deb yaxlitlangan).", None, 'muvozanat', taklif=False)
-P('6.4', m("NaOH dagi eruvchanlik", 6, "1.00×10^−3^ mol/L NaOH eritmasida CO~2~ ishqor bilan reaksiyaga kirishib HCO~3~^−^/CO~3~^2−^ ga aylangani uchun eruvchanlik **ancha yuqori** bo'ladi (hisob rasmiy yechimda)."),
- "Ishqor kislotali gazni bog'laydi.", "Le-Shatelye prinsipi bo'yicha eruvchanlik ortadi.", ("Ishqor qo'shilsa CO₂ eruvchanligi qanday o'zgaradi?", ["Ortadi", "Kamayadi", "O'zgarmaydi"]), 'muvozanat', taklif=False)
-P('6.5', s('$K_{eq}$', 4, 4.28e-5, '', 3),
- "Reaksiyani bosqichlarga ajrating va konstantalarni ko'paytiring.", "Natija 4.28×10^−5^ (keyingi bandlarda 5.00×10^−5^ deb olish mumkin).", None, 'muvozanat')
-P('6.6', s('$[\\mathrm{Ca^{2+}}]$', 6, 19.70, 'mg L^-1', 2),
- "CaCO~3~ ning eruvchanligi CO~2~ bilan muvozanatda ortadi.", "$K_{sp}$ va karbonat muvozanatlarini birgalikda yeching.", None, 'muvozanat', taklif=False)
-P('6.7', m('Ishqoriylik', 6, "Ishqoriylik = [HCO~3~^−^] + 2[CO~3~^2−^] + [OH^−^] − [H^+^]; hisoblangan [Ca^2+^] qiymatiga qarab 2.00×10^−3^ mol/L atrofida chiqadi (rasmiy yechimda bir necha variant qabul qilinadi)."),
- "Elektroneytrallik shartidan foydalaning.", "Ishqoriylik kalsiy konsentratsiyasi orqali ifodalanadi.", None, 'kislota-asos muvozanati', taklif=False)
-P('6.8', m('Yer osti ko\'lidagi CO~2~', 4, "CaCO~3~ bilan to'yingan yer osti ko'lida suvdagi CO~2~ miqdori yuqoriroq bo'ladi (hisob rasmiy yechimda keltirilgan)."),
- "Yopiq sistemada CO~2~ to'planadi.", "Karbonat muvozanatini qayta hisoblang.", None, 'muvozanat', taklif=False)
-P('7.1', m('Tezlik tenglamalari', 6, "$$-\\dfrac{d[\\mathrm{O_3}]}{dt} = k_1[\\mathrm{O_3}] - k_{-1}[\\mathrm{O}][\\mathrm{O_2}] + k_2[\\mathrm{O_3}][\\mathrm{O}]$$\n\n$$\\dfrac{d[\\mathrm{O}]}{dt} = k_1[\\mathrm{O_3}] - k_{-1}[\\mathrm{O}][\\mathrm{O_2}] - k_2[\\mathrm{O_3}][\\mathrm{O}]$$"),
- "Har bir bosqichning hissasini alohida yozing.", "2-bosqich qaytmas deb olinadi.", None, 'kinetika', taklif=False)
-P('7.2', m('Tezlik qonuni', 6, "Statsionar holat yaqinlashuvidan:\n\n$$-\\dfrac{d[\\mathrm{O_3}]}{dt} = \\dfrac{2k_1k_2[\\mathrm{O_3}]^2}{k_{-1}[\\mathrm{O_2}] + k_2[\\mathrm{O_3}]}$$\n\n*[Izoh: manbaning 7-2 bandida 2 koeffitsienti tushib qolgan; 7-3 da u to'g'ri yozilgan.]*"),
- "Kislorod atomi uchun statsionarlik shartini yozing.", "Har bir O~3~ parchalanishida ikkita O~3~ sarflanadi.", None, 'kinetika', taklif=False)
-P('7.3', m('Statsionar holat sharti', 6, "$$-\\dfrac{d[\\mathrm{O}]}{dt} = 0$$\n\nya'ni kislorod atomining konsentratsiyasi vaqt bo'yicha o'zgarmaydi."),
- "Juda faol oraliq zarracha tez hosil bo'lib, tez sarflanadi.", "Uning konsentratsiyasi doimiy va juda kichik bo'ladi.", ("Statsionar holat yaqinlashuvi nimani anglatadi?", ["d[oraliq]/dt = 0", "Muvozanat", "Tezlik nolga teng"]), 'kinetika', taklif=False)
-P('7.4', m('Katalitik sikl', 4, "Cl(g) + O~3~(g) → ClO(g) + O~2~(g)\n\n**ClO(g) + O~3~(g) → Cl(g) + 2O~2~(g)**\n\nUmumiy: 2O~3~ → 3O~2~ (Cl atomi sarflanmaydi)."),
- "Katalizator siklning oxirida qayta tiklanadi.", "Ikkinchi bosqichda Cl qaytib keladi.", ("Nega bitta Cl atomi minglab O₃ ni buzadi?", ["U katalizator — qayta tiklanadi", "U og'ir", "U barqaror"]), 'kinetika, kataliz', taklif=False)
-P('7.5', m('Katalizlangan parchalanish', 6, "Cl bilan katalizlanadigan parchalanishning tezlik qonuni statsionar holat yaqinlashuvi orqali keltirib chiqariladi (rasmiy yechimda to'liq).\n\n*[Izoh: asl jadvalda ustunlar 8-7 va 8-8 deb belgilangan, yechimlarda esa 8-6 va 8-7 deb raqamlangan.]*"),
- "ClO uchun statsionarlik shartini yozing.", "Umumiy tezlik Cl ning umumiy konsentratsiyasiga proporsional.", None, 'kinetika', taklif=False)
-P('8.1', s('Nativ va denaturatsiyalangan holatlar nisbati', 2, 1, '', 1),
- "T~½~ da ikkala holat teng miqdorda bo'ladi.", "Demak $K = 1$.", None, 'biokimyo, termodinamika')
-P('8.2', s('ΔG°', 4, 0, 'kJ mol^-1', 1),
- "$K = 1$ bo'lganda $\\Delta G^\\circ = -RT\\ln K$.", "$\\ln 1 = 0$.", None, 'termodinamika')
-P('8.3', m('Ulush ifodasi', 4, "$$f_U^{eq} = \\dfrac{C_U^{eq}/C_N^{eq}}{1 + C_U^{eq}/C_N^{eq}} = \\dfrac{K}{1+K}$$"),
- "Denaturatsiyalangan holatning umumiy miqdordagi ulushini yozing.", "Surat va maxrajni $C_N$ ga bo'ling.", None, 'biokimyo', taklif=False)
-P('8.4', t('ΔG° ning ishorasi', 4, "(a) ikkala holda ham musbat|(b) ikkala holda ham manfiy|(c) T~½~ dan past haroratda musbat, yuqorida manfiy|(d) aksincha", "(c) T~½~ dan past haroratda musbat, yuqorida manfiy"),
- "Past haroratda oqsil nativ holatda barqaror.", "Yuqori haroratda denaturatsiya qulay bo'lib qoladi.", None, 'termodinamika, biokimyo')
-P('8.5', t('Nativ holat ulushi', 4, "(a) ikkalasida ham ortadi|(b) ikkalasida ham kamayadi|(c) yuqorida ortadi|(d) T~½~ dan yuqorida kamayadi, pastda ortadi", "(d) T~½~ dan yuqorida kamayadi, pastda ortadi"),
- "Harorat ortganda muvozanat denaturatsiya tomonga suriladi.", "Pasayganda esa nativ holat ustun keladi.", None, 'termodinamika, biokimyo')
-P('8.6', m('K ning ifodasi', 4, "$$K = \\dfrac{k_f}{k_b}$$"),
- "Muvozanatda to'g'ri va teskari tezliklar teng.", "$k_f C_N = k_b C_U$.", ("Muvozanat konstantasi tezlik konstantalari bilan qanday bog'liq?", ["K = k(f)/k(b)", "K = k(f)·k(b)", "K = k(b)/k(f)"]), 'kinetika, termodinamika', taklif=False)
-P('8.7', m('Tezlik qonuni', 8, "$$\\dfrac{dC_U}{dt} = -(k_f + k_b)\\left[C_U - (C_U)_{eq}\\right]$$\n\nDemak muvozanatga yaqinlashish birinchi tartibli bo'lib, uning kuzatiladigan konstantasi $k_f + k_b$ ga teng."),
- "Qaytar birinchi tartibli reaksiyani ko'rib chiqing.", "Muvozanat qiymatidan chetlanish eksponensial kamayadi.", ("Qaytar birinchi tartibli reaksiyada kuzatiladigan konstanta nimaga teng?", ["k(f) + k(b)", "k(f)", "k(f) − k(b)"]), 'kinetika', taklif=False)
+ "Ikki yarim reaksiyani shunday birlashtiringki, natija kompleks hosil bo'lishi bo'lsin.", "Hosil bo'lgan element EYuK sini $\\log K$ bilan bog'lang: $E^\\circ = \\dfrac{0.059}{n}\\log K$.", None, 'elektrokimyo, muvozanat')
+P('4A.6', t("Cl^−^ ning vazifasi", 2, "a|b", "a"),
+ "Cl^−^ ning oksidlanish darajasi o'zgaradimi?", "Mahsulotda xlor qaysi zarracha tarkibida turganiga qarang.", None, 'koordinatsion kimyo')
+SV('4A.6', 3)
+P('4B.1', t("Tayyorlash uslubi", 2, "a|b", "a"),
+ "Zarracha nimadan yig'iladi?", "Boshlang'ich modda eritmadagi ionmi yoki yirik metall bo'lagimi?", None, 'yuza va nanokimyo')
+SV('4B.1', 2)
+P('4B.2', t("Fazalararo ko'chiruvchining xossasi", 2, "a|b", "a"),
+ "Reagent ikki aralashmaydigan suyuqlik chegarasida ishlaydi.", "Molekulaning zaryadli boshi va uzun uglevodorod dumi qaysi fazaga intiladi?", None, 'eritmalar, yuza va nanokimyo')
+SV('4B.2', 2)
+P('4B.3', t("NaBH~4~ ning vazifasi", 2, "a|b", "a"),
+ "Oltinning boshlang'ich va oxirgi oksidlanish darajasini solishtiring.", "NaBH~4~ tarkibidagi vodorod qanday zaryadlanganini eslang.", None, 'yuza va nanokimyo, elektrokimyo')
+SV('4B.3', 1)
+P('4B.4', [t("Har bir nanozarrachadagi Au atomlari soni", 4, "a|b", "a"),
+           m("Hisob", 4, "$N = \\left(\\dfrac{r_{AuNP}}{r_{Au}}\\right)^3 = \\left(\\dfrac{15\\ \\text{Å}}{1.44\\ \\text{Å}}\\right)^3 \\approx 1000$")],
+ "Zarracha va atomni shar deb oling.", "Atomlar sonini ikki sharning hajmlari nisbati sifatida baholang.", None, 'yuza va nanokimyo')
+SV('4B.4', 2)
+P('4B.5', [t("Sirtdagi atomlar foizi", 4, "a|b", "a"),
+           m("Hisob", 4, "1-usul: $N_S \\approx \\dfrac{4\\pi r_{AuNP}^2}{\\pi r_{Au}^2} = 4N^{2/3}$, $P \\approx 4/N^{1/3} \\approx 40\\%$. 2-usul: tashqi qatlam hajmi ulushi $\\dfrac{15^3 - 12.12^3}{15^3} \\approx 47\\%$.")],
+ "Sirt atomlari qalinligi bitta atom diametriga teng qatlamni tashkil qiladi.", "Shu qatlam hajmining butun shar hajmiga ulushini yoki sirt yuzasining atom kesimiga nisbatini baholang.", None, 'yuza va nanokimyo')
+SV('4B.5', 2)
+
+# ---------- 5-masala ----------
+P('5.1', [m("N~2~", 0.5, "Uchlamchi bog', har bir azotda bittadan juft: :N≡N: ‹y11›"),
+          m("NH~3~", 0.5, "Uchta N–H bog'i va azotda bitta taqsimlanmagan juft"),
+          m("O~3~", 0.5, "Kamida ikkita rezonans shakl: O=O–O ↔ O–O=O (yakka juftlari bilan)"),
+          m("SO~3~", 0.5, "S=O bog'li yoki S→O donor-akseptor bog'li tuzilishlar (kamida ikki shakl)")],
+ "Har bir molekulaning valent elektronlari sonini sanang.", "Avval skeletni chizing, keyin juftlarni oktet to'ladigan qilib tarqating.", None, 'tuzilish va bog\'lanish')
+P('5.2', [m("Lyuis tuzilishi", 2, "Uchlamchi bog'li, C va O da bittadan taqsimlanmagan juft: ‹y14›"),
+          s("C ning formal zaryadi", 0.5, -1, ''), s("O ning formal zaryadi", 0.5, 1, ''),
+          s("C ning oksidlanish darajasi", 0.5, 2, ''), s("O ning oksidlanish darajasi", 0.5, -2, '')],
+ "CO da jami 10 ta valent elektron bor; ikkala atomda oktet bo'lsin.", "Formal zaryadda bog' elektronlari teng bo'linadi, oksidlanish darajasida esa elektromanfiyroq atomga beriladi.", None, 'tuzilish va bog\'lanish')
+P('5.3', m("Formal zaryadsiz tuzilish", 4, "Oltingugurt kengaytirilgan valent qavatli: ikkita S=O va S=C qo'sh bog', har bir N da taqsimlanmagan juft: ‹y15›"),
+ "Oltingugurt oktetdan ortiq elektronga ega bo'lishi mumkin.", "Har bir atomning formal zaryadi nol bo'lishi uchun u nechta bog' hosil qilishi kerakligini aniqlang.", None, 'tuzilish va bog\'lanish')
+LUG = "(a) trigonal piramidal|(b) uchburchakli yassi|(c) T-shaklli"
+P('5.4', [t("S atrofidagi geometriya", 2, LUG, "(b) uchburchakli yassi"),
+          t("C atrofidagi geometriya", 2, LUG, "(b) uchburchakli yassi"),
+          t("N atrofidagi geometriya", 2, LUG, "(a) trigonal piramidal")],
+ "Har bir markaz atrofidagi elektron domenlarini sanang (qo'sh bog' — bitta domen).", "Taqsimlanmagan juft ham domen, lekin molekula shaklining nomiga kirmaydi.", None, 'tuzilish va bog\'lanish')
+P('5.5', [m("Geometriyaga mos Lyuis tuzilishi (S da manfiy, N da musbat zaryad, C=N)", 3, "‹y17›"),
+          m("C=N bog'ining delokallanishini ko'rsatuvchi rezonans shakl", 1, "Qo'sh bog' ikkinchi azotga ko'chgan shakl (uchta shakldan o'rtadagisi)"),
+          m("S→O donor-akseptor bog'lari", 1, "Ikkala S–O bog'i S dan O ga yo'nalgan donor-akseptor bog' sifatida ko'rsatilgan")],
+ "Tekis NH~2~ guruhlar va piramidal oltingugurt nimani anglatadi?", "Azot juftini uglerod tomonga siljiting va S da juft qoldiring.", None, 'tuzilish va bog\'lanish')
+
+# ---------- 6-masala ----------
+M_L = 'mol L^−1^'
+P('6.1', [s("(a) nisbat", 2, 4.48e-4, '', 3), s("(b) nisbat", 2, 4.69e-4, '', 3)],
+ "Har bir nisbat bitta dissotsilanish konstantasidan topiladi.", "$K_a$ ifodasini zarrachalar nisbati ko'rinishida yozing va $[\\mathrm{H^+}]$ ni qo'ying.", None, 'kislota-asos muvozanati')
+P('6.2', s("$[\\mathrm{CO_2(aq)}]$", 4, 1.24e-5, M_L, 3),
+ "Genri qonunini qo'llang.", "Avval CO~2~ ning parsial bosimini toping; konstanta standart bosimga nisbatan berilgan.", None, 'gazlar, muvozanat')
+P('6.3', s("CO~2~ ning sof suvdagi eruvchanligi", 6, 1.48e-5, M_L, 10),
+ "Eruvchanlikka asosan qaysi ikki zarracha hissa qo'shadi?", "Sof suvda $[\\mathrm{H^+}] = [\\mathrm{HCO_3^-}]$; ikkita muvozanatni birlashtiring.", None, 'muvozanat, eritmalar',
+ rub=[(3, "Eruvchanlik ≈ [CO~2~(aq)] + [HCO~3~^−^]"), (3, "1.48×10^−5^ mol L^−1^ (1.11×10^−5^ M bilan hisoblansa 1.34×10^−5^)")])
+P('6.4', s("CO~2~ ning NaOH eritmasidagi eruvchanligi", 6, 1.02e-3, M_L, 2),
+ "Ishqor deyarli to'liq qaysi zarrachaga aylanadi?", "Muvozanatlarni qo'shib katta $K$ li reaksiyani toping, so'ng barcha uglerodli zarrachalarni yig'ing.", None, 'muvozanat, kislota-asos muvozanati',
+ rub=[(4, "[HCO~3~^−^] ≈ 1.00×10^−3^ mol L^−1^"), (2, "Eruvchanlik = 1.02×10^−3^ mol L^−1^")])
+P('6.5', s("$K_{eq}$", 4, 4.28e-5, '', 3),
+ "Berilgan reaksiyani jadvaldagi muvozanatlar yig'indisi sifatida yozing.", "Reaksiyalar qo'shilsa konstantalar ko'paytiriladi, teskari yozilsa bo'linadi.", None, 'muvozanat')
+P('6.6', s("$[\\mathrm{Ca^{2+}}]$", 6, 20.5, 'mg L^−1^', 5.5),
+ "Ca^2+^ va HCO~3~^−^ qanday nisbatda hosil bo'ladi?", "Massa balansini $K_{eq}$ ifodasiga qo'yib, kub tenglamani yeching.", None, 'muvozanat, eritmalar',
+ rub=[(3, "Massa balansi: [HCO~3~^−^] = 2[Ca^2+^]"), (3, "20.5 mg/L (zaxira qiymatlar bilan 19.70; 20.75; 21.53 mg/L ham qabul qilinadi)")])
+P('6.7', s("Ishqoriylik", 6, 1.02e-3, M_L, 6),
+ "Bu eritmaning pH qiymatida qaysi asosli zarracha ustun?", "Kichik hadlarni tashlab yuboring va 6-6 dagi massa balansidan foydalaning.", None, 'kislota-asos muvozanati, eritmalar',
+ rub=[(3, "Ishqoriylik ≈ [HCO~3~^−^] = 2[Ca^2+^]"), (3, "Qiymat 6-6 dagi [Ca^2+^] ga mos: 0.98–1.07×10^−3^; 40.1 mg/L olinsa 2.00×10^−3^ mol L^−1^")])
+P('6.8', s("CO~2~ ning effektiv bosimi", 4, 4.28e3, 'Pa', 15),
+ "Ca^2+^ konsentratsiyasini mol/L ga o'tkazing.", "$K_{eq}$ dan $[\\mathrm{CO_2(aq)}]$ ni, so'ng Genri qonunidan bosimni toping.", None, 'muvozanat, gazlar',
+ rub=[(2, "[CO~2~(aq)] = 1.46×10^−3^ mol L^−1^"), (2, "P = 4.28×10^3^ Pa (K~eq~ = 5.00×10^−5^ olinsa 3.67×10^3^ Pa)")])
+
+# ---------- 7-masala ----------
+P('7.1', [m("O~3~ uchun tenglama", 2, "$-\\dfrac{d[\\mathrm{O_3}]}{dt} = k_1[\\mathrm{O_3}] - k_{-1}[\\mathrm{O}][\\mathrm{O_2}] + k_2[\\mathrm{O_3}][\\mathrm{O}]$"),
+          m("O~2~ uchun tenglama", 2, "$-\\dfrac{d[\\mathrm{O_2}]}{dt} = -k_1[\\mathrm{O_3}] + k_{-1}[\\mathrm{O}][\\mathrm{O_2}] - 2k_2[\\mathrm{O_3}][\\mathrm{O}]$"),
+          m("O uchun tenglama", 2, "$-\\dfrac{d[\\mathrm{O}]}{dt} = -k_1[\\mathrm{O_3}] + k_{-1}[\\mathrm{O}][\\mathrm{O_2}] + k_2[\\mathrm{O_3}][\\mathrm{O}]$")],
+ "Har bir elementar bosqich uchun tezlik ifodasini alohida yozing.", "Har bir zarracha uchun hosil bo'lish va sarflanish hadlarini stexiometrik koeffitsient bilan qo'shing.", None, 'kinetika')
+P('7.2', m("O~3~ sarflanishining tezlik tenglamasi", 6, "$-\\dfrac{d[\\mathrm{O_3}]}{dt} = \\dfrac{k_1k_2[\\mathrm{O_3}]^2}{k_{-1}[\\mathrm{O_2}]}$ (rasmiy javob; 2 koeffitsientli ifoda kimyoviy jihatdan to'g'riroq)"),
+ "Birinchi bosqich muvozanatda deb, $[\\mathrm{O}]$ ni toping.", "Topilgan $[\\mathrm{O}]$ ni sekin bosqich tezligiga qo'ying.", None, 'kinetika')
+P('7.3', m("Statsionar holat bilan keltirib chiqarish", 6, "$d[\\mathrm{O}]/dt = 0$ dan $[\\mathrm{O}] = \\dfrac{k_1[\\mathrm{O_3}]}{k_{-1}[\\mathrm{O_2}] + k_2[\\mathrm{O_3}]}$; $-\\dfrac{d[\\mathrm{O_3}]}{dt} = 2k_2[\\mathrm{O_3}][\\mathrm{O}] = \\dfrac{2k_1k_2[\\mathrm{O_3}]^2}{k_{-1}[\\mathrm{O_2}] + k_2[\\mathrm{O_3}]}$"),
+ "O atomi uchun 7-1 dagi tenglamani nolga tenglang.", "Statsionarlik shartidan foydalanib, $-d[\\mathrm{O_3}]/dt$ ifodasidagi $k_1$ va $k_{-1}$ hadlarini soddalashtiring.", None, 'kinetika')
+P('7.4', m("Mexanizmning ikkinchi bosqichi", 4, "ClO(g) + O~3~(g) → Cl(g) + 2 O~2~(g)"),
+ "Katalizator sikl oxirida qayta tiklanishi kerak.", "Ikki bosqich yig'indisi umumiy reaksiyani bersin.", None, 'kataliz, kinetika')
+P('7.5', s("$k_{kat}/k$ nisbati", 6, 122, '', 3),
+ "Arrenius tenglamasini ikkala reaksiya uchun yozing.", "Chastota koeffitsientlari qisqaradi; aktivlanish energiyalari farqini J/mol da qo'ying.", None, 'kinetika, kataliz')
+
+# ---------- 8-masala ----------
+P('8.1', s("Muvozanat konstantasi K", 2, 1, ''),
+ "K ni N va U konsentratsiyalari orqali yozing.", "Teng ulush shartini shu ifodaga qo'ying.", None, 'muvozanat, biokimyo')
+P('8.2', s("ΔG°", 2, 0, 'kJ mol^−1^'),
+ "ΔG° va K orasidagi bog'lanishni yozing.", "8-1 dagi K qiymatini qo'ying.", None, 'termodinamika')
+P('8.3', m("$f_U$ ning ifodasi", 6, "$f_U = \\dfrac{C_U^{eq}}{C_N^{eq} + C_U^{eq}} = \\dfrac{K}{1+K}$"),
+ "Umumiy konsentratsiyani ikki shakl yig'indisi sifatida yozing.", "Surat va maxrajni nativ shakl konsentratsiyasiga bo'ling.", None, 'muvozanat, biokimyo')
+P('8.4', t("ΔG° ning ishorasi", 4, "a|b", "a"),
+ "Grafikdan T~½~ ning ikki tomonida K birdan katta yoki kichikligini aniqlang.", "ΔG° ning ishorasi ln K orqali topiladi.", None, 'termodinamika, biokimyo')
+SV('8.4', 3)
+P('8.5', t("ΔG° ning o'zgarishi", 4, "a|b", "a"),
+ "Harorat ortganda K qanday o'zgarishini grafikdan ko'ring.", "8-4 dagi ishoralardan foydalanib ΔG°(T) ning borishini tasavvur qiling.", None, 'termodinamika, biokimyo')
+SV('8.5', 4)
+P('8.6', m("K va tezlik konstantalari bog'lanishi", 2, "$K = k_f/k_b$"),
+ "Muvozanatda ikki yo'nalish tezliklari qanday?", "Tengliklarni yozib, $C_U/C_N$ nisbatini ajrating.", None, 'kinetika, muvozanat')
+P('8.7', m("$dC_U/dt$ uchun tezlik qonuni", 6, "$\\dfrac{dC_U}{dt} = -(k_f + k_b)\\left[C_U - (C_U)_{eq}\\right]$"),
+ "$dC_U/dt$ ni hosil bo'lish va sarflanish hadlari bilan yozing.", "$C_N$ ni umumiy konsentratsiya orqali almashtiring, so'ng $C$ ni $(C_U)_{eq}$ orqali ifodalang.", None, 'kinetika')
