@@ -44,7 +44,18 @@ KF = f'/home/claude/icho/kesh/{kod}.json'; os.makedirs(os.path.dirname(KF), exis
 try: PK = json.load(open(KF, encoding='utf-8'))
 except Exception: PK = {}
 PY = {}
+def kodsiz(x):
+    """Tarjimada chekinish bilan yozilgan oddiy matn "kod" bo'lib qolmasin (ro'yxat ichidagi chekinishga tegilmaydi)."""
+    out = []; royxat = fens = False
+    for q in x.split('\n'):
+        if q.lstrip().startswith('```'): fens = not fens
+        elif not fens and q.strip() and not q[0].isspace(): royxat = bool(re.match(r'(?:[-*+]|\(?[0-9A-Za-z]{1,4}[.)])\s', q))
+        elif not fens and not royxat and re.match(r'(?: {4,}|\t)\S', q): q = q.lstrip()
+        out.append(q)
+    return '\n'.join(out)
 def pandoc(x):
+    x = kodsiz(x)
+    x = re.sub(r'^(\s*(?:[-*]\s+)?(?:\(?[A-Za-z0-9]{1,3}[).]\s+)?)\[([^\]\n]*)\]:', r'\1\\[\2\\]:', x, flags=re.M)   # «[H+]: …» havola ta'rifi emas
     k = hashlib.md5((EXT + x).encode()).hexdigest()
     if k not in PK:
         r = subprocess.run(['pandoc', '-f', EXT, '-t', 'html5', '--mathml', '--wrap=none'], input=x, capture_output=True, text=True, check=True)
@@ -91,6 +102,7 @@ for m in asos['masalalar']:
         ishlatildi.add(p['raqam'])
         if a.get('shart_q'): p['shart_md'] += '\n\n' + a['shart_q'].replace('RASM(', f'![Javob varaqasidan](').strip()
         p['shart_md'] = variantsiz(p['shart_md'], a['maydonlar'])
+        for _k in ('shart_md', 'yechim_md'): p[_k] = re.sub(r'^\s*\*\*\s*' + re.escape(p['raqam']) + r'\.?\s*\*\*\s*', '', p[_k])   # raqam kartochka boshida bor
         p['shart_md'] = re.sub(r'\s*\*{0,2}Javob varaqasidagi variantlar:?\*{0,2}:?\s*$', '', p['shart_md'])   # ro'yxat tugmalarga ko'chgan
         p['shart_md'] = re.sub(r'Javob varaqasidagi variantlar(:?)', r'Variantlar\1', p['shart_md'])
         ball = a.get('ball') or round(sum(f['ball'] for f in a['maydonlar']), 2)

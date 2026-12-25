@@ -152,7 +152,7 @@ P('7.1', [m("O~3~ uchun tenglama", 2, "$-\\dfrac{d[\\mathrm{O_3}]}{dt} = k_1[\\m
           m("O~2~ uchun tenglama", 2, "$-\\dfrac{d[\\mathrm{O_2}]}{dt} = -k_1[\\mathrm{O_3}] + k_{-1}[\\mathrm{O}][\\mathrm{O_2}] - 2k_2[\\mathrm{O_3}][\\mathrm{O}]$"),
           m("O uchun tenglama", 2, "$-\\dfrac{d[\\mathrm{O}]}{dt} = -k_1[\\mathrm{O_3}] + k_{-1}[\\mathrm{O}][\\mathrm{O_2}] + k_2[\\mathrm{O_3}][\\mathrm{O}]$")],
  "Har bir elementar bosqich uchun tezlik ifodasini alohida yozing.", "Har bir zarracha uchun hosil bo'lish va sarflanish hadlarini stexiometrik koeffitsient bilan qo'shing.", None, 'kinetika')
-P('7.2', m("O~3~ sarflanishining tezlik tenglamasi", 6, "$-\\dfrac{d[\\mathrm{O_3}]}{dt} = \\dfrac{k_1k_2[\\mathrm{O_3}]^2}{k_{-1}[\\mathrm{O_2}]}$ (rasmiy javob; 2 koeffitsientli ifoda kimyoviy jihatdan to'g'riroq)"),
+P('7.2', m("O~3~ sarflanishining tezlik tenglamasi", 6, "$-\\dfrac{d[\\mathrm{O_3}]}{dt} = \\dfrac{k_1k_2[\\mathrm{O_3}]^2}{k_{-1}[\\mathrm{O_2}]}$ (manbadagi javob; 2 koeffitsientli ifoda kimyoviy jihatdan to'g'riroq)"),
  "Birinchi bosqich muvozanatda deb, $[\\mathrm{O}]$ ni toping.", "Topilgan $[\\mathrm{O}]$ ni sekin bosqich tezligiga qo'ying.", None, 'kinetika')
 P('7.3', m("Statsionar holat bilan keltirib chiqarish", 6, "$d[\\mathrm{O}]/dt = 0$ dan $[\\mathrm{O}] = \\dfrac{k_1[\\mathrm{O_3}]}{k_{-1}[\\mathrm{O_2}] + k_2[\\mathrm{O_3}]}$; $-\\dfrac{d[\\mathrm{O_3}]}{dt} = 2k_2[\\mathrm{O_3}][\\mathrm{O}] = \\dfrac{2k_1k_2[\\mathrm{O_3}]^2}{k_{-1}[\\mathrm{O_2}] + k_2[\\mathrm{O_3}]}$"),
  "O atomi uchun 7-1 dagi tenglamani nolga tenglang.", "Statsionarlik shartidan foydalanib, $-d[\\mathrm{O_3}]/dt$ ifodasidagi $k_1$ va $k_{-1}$ hadlarini soddalashtiring.", None, 'kinetika')

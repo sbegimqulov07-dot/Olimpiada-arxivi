@@ -31,13 +31,19 @@ kontekst('4.c', """Turli g'ovak kislotali alyumosilikatlar yordamida ham alkilok
 ochir('4.d', 'shart', '‹m12 b14›')
 yechim('4.a', """‹m9›
 
+*Rasmdagi yozuvlar:* 2,2-dimethyloxirane — 2,2-dimetiloksiran.
+
 (i) Kislota katalizida metanol uchlamchi uglerodga hujum qiladi: 2-metoksi-2-metilpropan-1-ol.
 
 (ii) Asos katalizida metoksid kamroq to'silgan CH~2~ ga hujum qiladi: 1-metoksi-2-metilpropan-2-ol.""")
 yechim('4.c', """‹m11›
 
+*Rasmdagi yozuvlar:* (S)-2-methyloxirane — (*S*)-2-metiloksiran; product — mahsulot; or — yoki.
+
 (2*S*,5*S*)-2,5-dimetil-1,4-dioksan (rasmda ikki xil tasvir). Reaktiv — 2 ball, mahsulot — 2 ball, mahsulot stereokimyosi — 2 ball.""")
 yechim('4.d', """‹m13›
+
+*Rasmdagi yozuvlar:* or — yoki (bir birikmaning ikki tasviri).
 
 Reaktiv — (*R*)-2-etil-2-metiloksiran. Mahsulotlar: *R,R*; *S,S*; *R,S* (mezo). Har bir stereoizomer 2 ball; mezo-mahsulot uchun ikkita tuzilish berilsa: 1 ball.""")
 yechim('4.e', """‹m14›

@@ -1,0 +1,6 @@
+for p in PT.values(): p['yechim_md'] = re.sub(r'^\s*\d\\\.\s*', '', p['yechim_md'])
+kes('6.2', 'yechim', "![Asl manba, 13-bet]", "- HOOC–CH=CH–COOH (A) + 2")
+almash('6.2', 'yechim', " (rasmda \"heating\" — qizdirish)", "")
+kirish(5, MS[5]['kirish_md'].replace('5,207', '5.207'))
+for p in PT.values(): p['yechim_md'] = re.sub(r"\$\$\\text\{metallning ekvivalent massasi:\}\\quad\s*", "Metallning ekvivalent massasi:\n\n$$", p['yechim_md'])
+almash('1.1', 'yechim', r"\qquad w(\mathrm{Si})", "$$\n\n$$w(\\mathrm{Si})")

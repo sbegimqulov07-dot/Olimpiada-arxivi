@@ -62,3 +62,8 @@ for _p in PT.values():
         _p[_k] = re.sub(r"\n{3,}", "\n\n", _hisob.sub('', _p[_k])).strip()
 for _r in ('4.3', '5.8', '5.15', '5.17'):
     _p = PT[_r]; _p['shart_md'] = re.sub(r"\?\s*\n(?=☐)", "?\n\n", _p['shart_md'])
+almash('2.5', 'kontekst', "‹m3›", "‹y3›")
+almash('2.7', 'kontekst', "‹m4›", "‹y4›")
+almash('2.8', 'kontekst', "‹m5›", "‹y5›")
+ochir('6.6', 'kontekst', "‹m17›")
+ochir(7, 'kirish', "‹m21›")

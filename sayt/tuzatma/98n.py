@@ -133,3 +133,7 @@ shart('7.1', "A dan O gacha bo'lgan birikmalarning tuzilishlarini yozing (E tuzi
 shart('7.2', "B uchun ikkinchi mumkin bo'lgan tuzilishni keltiring.")
 yechim('7.1', "‹m39 b44›\n\n*Rasmdagi yozuvlar: \"Other structure for B\" — B uchun boshqa tuzilish.*\n\nHar bir to'g'ri tuzilish uchun 1.5 ball.")
 yechim('7.2', "B uchun ikkinchi tuzilish (rasmiy javob shablonidagi \"Other structure for B\"):\n\n{{smi:COc1cc2c(c(O)c1C)COC2=O|B ning ikkinchi tuzilishi}}\n\n1.5 ball")
+
+# tekshiruvdan keyingi tuzatishlar
+almash('2.3', 'kontekst', "| Cu-67 | 61.7 soat |\n\n<!-- sahifa 6 -->\n\n| Radionuklid | Yarim yemirilish davri |\n|---|---|\n| Zn-65", "| Cu-67 | 61.7 soat |\n| Zn-65")
+almash('6.4', 'yechim', "G tuzilishi:", "G tuzilishi (asl javob varaqasida alohida chizilgan; rasm o'rtasidagi qora chiziqlar asl faylning o'zida bor):")

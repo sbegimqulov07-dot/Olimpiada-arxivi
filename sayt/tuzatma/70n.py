@@ -1,0 +1,5 @@
+for p in PT.values(): p['yechim_md'] = re.sub(r'^\s*\d\\\.\s*', '', p['yechim_md'])
+almash('1.1', 'shart', "Topshiriq: ", "")
+kes('1.1', 'yechim', "![Asl manba, 3-bet]", "*C~2~H~6~O: C~2~H~5~OH")
+for p in PT.values(): p['yechim_md'] = re.sub(r"\\quad\s*\\text\{ya'ni ([^{}]*?)\s*\}\s*(\\mathrm\{[^$]*?\})?\$\$", lambda g: "$$\n\nya'ni " + g[1].replace('\\%', '%').strip() + ((' ' + '$' + g[2] + '$') if g[2] else ''), p['yechim_md'])
+almash('3.1', 'yechim', "m(CO) = 0,2 mol", "m(CO) = 0.2 mol")

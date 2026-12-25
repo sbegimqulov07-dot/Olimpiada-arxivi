@@ -283,7 +283,10 @@ def kengaytir(h, p, r, chegara=70, bosh=3):
 def chiqar(h, p, r, oq, out, chet=5, ramka=True):
     pg = h.d[p - 1]; R = pymupdf.Rect(r.x0 - chet, r.y0 - chet, r.x1 + chet, r.y1 + chet) & pg.rect
     z = min(4.0, max(2.0, KATTA / max(R.width, 1))); z = min(z, 2600 / max(R.height, 1))
+    y_ = re.search(r'IChO(19[89]\d)', h.d.name or '')
+    if y_ and 1986 <= int(y_[1]) <= 1993: pymupdf.TOOLS.set_graphics_min_line_width(0.62 * z)   # bu yillarda bog'lar 0 qalinlikda chizilgan — ko'rinmay qoladi
     px = pg.get_pixmap(matrix=pymupdf.Matrix(z, z), clip=R, alpha=False)
+    pymupdf.TOOLS.set_graphics_min_line_width(0)
     im = Image.frombytes('RGB', (px.width, px.height), px.samples); d = ImageDraw.Draw(im)
     for q in list(oq) + (ramka_chiziqlari(h.tahlil(p)) if ramka else []): 
         x = [(q.x0 - R.x0) * z, (q.y0 - R.y0) * z, (q.x1 - R.x0) * z, (q.y1 - R.y0) * z]
@@ -322,6 +325,13 @@ def bitta(h, stem, n, bet, y0, y1, s, boshqa=()):
     if p != bet: v['bet'] = p
     s[str(n)] = v; return v
 
+def buyruq_qayta(stem, ns, by):
+    """Saqlangan chegaralar bilan rasmlarni qayta chizadi (chegara o'zgarmaydi)."""
+    s = soz_yukla(stem); hs = {}
+    for n, bet, y0, y1, src in havolalar(stem, by):
+        if n in ns and str(n) in s:
+            k = s[str(n)]; h = hs.get(src) or hs.setdefault(src, Hujjat(src)); f = nomi(stem, n, bet); e = Image.open(f).size if os.path.exists(f) else None
+            print(n, e, chiqar(h, k.get('bet', bet), pymupdf.Rect(k['r']), [pymupdf.Rect(q) for q in k.get('oq', [])], f, k.get('chet', 5), not k.get('ramka')))
 def buyruq_avto(stem, by):
     hv = havolalar(stem, by); s = soz_yukla(stem); hs = {}; bel = {}
     for n, bet, y0, y1, src in hv:

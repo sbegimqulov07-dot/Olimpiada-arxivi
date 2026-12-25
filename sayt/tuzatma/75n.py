@@ -1,0 +1,1 @@
+almash('5.1', 'yechim', "manba yechimi har ikki aldegid uchun 2 mol Ag deb olgan.]", "manba yechimi har ikki aldegid uchun 2 mol Ag deb olgan. Shartdagi 4.35 g kumush aynan shu faraz bilan mos keladi: formaldegid 4 mol Ag bergan holda metanal + etanal aralashmasidan taxminan 7.1 g kumush cho'kishi kerak edi.]")

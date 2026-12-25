@@ -1,0 +1,5 @@
+ochir('1.Bb', 'yechim', "[Tarjimon izohi: a) savolga mazmunan to'g'ri javob — 2-variant.]")
+qosh('1.Ba', 'yechim', "\n\n[Tarjimon izohi: mazmunan to'g'ri javob — 2-variant.]")
+qosh('1.Bb', 'yechim', "\n\n[Tarjimon izohi: azeotrop toza modda emas; mazmunan to'g'ri javob — 1-variant.]")
+qosh('4.4', 'yechim', "\n\n[Tarjimon izohi: burish ishorasini faqat konfiguratsiya inversiyasidan keltirib chiqarib bo'lmaydi; u tajribadan ma'lum bo'ladi.]")
+yechim('7.1', "‹m9›")

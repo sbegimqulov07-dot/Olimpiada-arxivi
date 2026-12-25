@@ -92,7 +92,7 @@ P('4.4.3', s('x', 2.25, 9),
   "Titrant ko'rsatgan suv miqdori haqiqiysidan qancha farq qiladi?", "Umumiy tenglamadagi H~2~O : I~2~ nisbati x/(x − 1) tuzatmasini beradi.",
   ("1 mol gidratga necha mol I~2~ sarflanadi?", ["x − 1", "x", "x + 1"]), 'analitik kimyo, stexiometriya')
 # ---- 5-masala
-P('5.1.1', m('D ning tuzilishi', 5, "Etilatsetat (etiletanoat), CH~3~COOC~2~H~5~\n\n‹y24›"),
+P('5.1.1', m('D ning tuzilishi', 5, "Etilatsetat (etiletanoat), CH~3~COOC~2~H~5~\n\n{{smi:CCOC(C)=O|D — etilatsetat}}"),
   "Aralashmada gidrolizdan keyin qaysi ikki modda bor?", "Kislota katalizatori ishtirokida ular o'zaro nima beradi?", None, 'organik sintez')
 P('5.1.2', t('D ning sinfi', 5, "ketonlar|oddiy efirlar|atsetallar|murakkab efirlar|spirtlar|aldegidlar|glikollar", "murakkab efirlar"),
   "D dagi funksional guruhga qarang.", "Kislota va spirtdan suv ajralib hosil bo'ladigan birikmalar sinfini eslang.", None, 'organik sintez')

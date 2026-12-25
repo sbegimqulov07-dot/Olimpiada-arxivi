@@ -1,0 +1,6 @@
+ulush(None)
+qosh('2.5', 'yechim', "[Tarjimon izohi: yuqoridagi 2.5 da [Cu^2+^] = 1×10^6^ [Cu^+^] noto'g'ri yozilgan: K = [Cu^2+^]/[Cu^+^]^2^ dan [Cu^2+^] = 1×10^6^ [Cu^+^]^2^ bo'ladi (keyingi kvadrat tenglama shunga asoslangan va javoblar to'g'ri).]")
+qosh('2.7', 'yechim', "[Tarjimon izohi: [Cu^+^] = K~sp~/[OH^−^] ni qo'yib to'g'ri hisoblasak, E~1~ = 0.52 + 0.059 log[Cu^+^] = 0.46 − 0.059 pH va E~2~ = 0.16 + 0.059 log([Cu^2+^]/[Cu^+^]) = 0.10 + 0.059 pH; E~2~ > E~1~ shartidan pH > 3.05 chiqadi (manbadagi pH > 2.4 ifodalaridagi koeffitsientlar noto'g'ri). Shuning uchun bu maydon o'zingiz baholaydigan qilib qo'yilgan.]")
+qosh('2.8', 'yechim', "[Tarjimon izohi: E = 0.52 − 0.059·11 = −0.13 V; manbada 0.06 yaxlitlanishi tufayli −0.14 V yozilgan. Tekshiruv −0.126 … −0.154 V oralig'ini qabul qiladi.]")
+qosh('2.9', 'yechim', "[Tarjimon izohi: (0.52 + 0.16)/2 = 0.34 V bo'lishi kerak (manbada 0.5 va 0.33 yozilgan); shunda pK ≈ 12.2, ya'ni K~D~ ≈ 10^−12^. Javob 12 (K~D~ = 1×10^−12^) o'zgarmaydi.]")
+qosh('1.6', 'yechim', "[Tarjimon izohi: manbada 96 % natijasi 1.5 bandi ostida berilgan, lekin savol mazmuniga ko'ra (suv gipsni eritadi, haqiqiy unum) u 1.6 ga tegishli; 111 % — 1.5 ning javobi.]")

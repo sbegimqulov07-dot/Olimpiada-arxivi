@@ -1,0 +1,8 @@
+ochir('2.1', 'yechim', "‹m5 b6›")
+ochir('2.1', 'yechim', "*IV: CH~3~–CH(NH~2~)–COOH (C) —(HONO)→ CH~3~–CH(OH)–COOH (G).*")
+qosh('2.4', 'yechim', "Rasmdagi yozuvlar: \"position isomerism\" — holat izomeriyasi; \"structural isomerism\" — tuzilish izomeriyasi. Pastki qator — sut kislotaning optik izomerlari va rasemik aralashma.")
+qosh('3.4', 'yechim', "[Tarjimon izohi: shart A, B va C moddalarning o'zi haqida so'raydi, rasmiy yechim esa ularning tutash asoslarini solishtiradi va moddani aniq nomlamaydi. Moddalarning o'zi proton akseptori sifatida solishtirilsa, HSO~4~^−^ (tutash kislotasi H~2~SO~4~) CH~3~COOH ga qaraganda kuchliroq asosdir.]")
+qosh('3.5', 'yechim', "[Tarjimon izohi: muvozanat yo'nalishi uchun K~a~(HSO~4~^−^) ni K~a~(H~2~PO~4~^−^) bilan solishtirish kerak (jadvalda berilmagan); K~a~(HPO~4~^2−^) bilan solishtirish to'g'ri emas. Xulosa o'zgarmaydi.]")
+qosh('3.6', 'yechim', "[Tarjimon izohi: ikkala eritma 0.2 molyarli; 1 : 1 mol nisbatda asosiy mahsulotlar CH~3~COO^−^ va HCO~3~^−^ bo'ladi. H~2~CO~3~ (CO~2~) kislota ortiqcha olinganda hosil bo'ladi.]")
+almash('4.1', 'yechim', "M~r~(C) — M~r~(NaHSO~3~) = 104 — M~r~(C) + 104", "Molyar massalar: C — M~r~(C); NaHSO~3~ — 104; birikish mahsuloti — M~r~(C) + 104.")
+almash("3.4", "yechim", r"4\. Ionlanish konstantalarini solishtirib", "Ionlanish konstantalarini solishtirib")

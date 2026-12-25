@@ -39,7 +39,7 @@ def ball_jadvali(b):
     if not to: return True
     # oxirgi qatorda qo'shiluvchilar yig'indisi oxirgi katakka teng bo'lsa — ball jadvali
     r0 = [c for c in katak(b)[0]]; rr = [[float(sof(c).replace(',', '.')) if re.fullmatch(r'\d+(?:[.,]\d+)?', sof(c)) else None for c in r] for r in katak(b)[1:]]
-    if len(katak(b)) == 2 and len(r0) >= 4 and re.search(r'masala|jami|%', sof(r0[-1]) + sof(r0[-2]), re.I) and sum(v is not None for v in rr[0]) >= len(r0) - 1: return True
+    if len(katak(b)) == 2 and len(r0) >= 4 and re.search(r'masala|topshiriq|jami|%', sof(r0[-1]) + sof(r0[-2]), re.I) and sum(v is not None for v in rr[0]) >= len(r0) - 1: return True
     bs = sum(1 for c in to if BALLSOZ.match(c)); oz = sum(1 for c in to if BALLSOZ.match(c) or re.fullmatch(r"[\dA-Za-z]{0,3}[.\-]?[\da-z]{0,3}(?:[.\-][\da-z]{1,3})?\)?|\d+(?:[.,]\d+)?(?: ?%| ball)?|\d+-masala|[ivx]+", c))
     return bs >= 1 and oz >= 0.93 * len(to) and (bs >= 2 or len(to) <= 12)
 BIRLIK = re.compile(r"(?:(?:[kmμnpcdG]?(?:J|g|L|m|s|mol|V|A|K|Pa|W|C|eV|M|bar|atm|min|h|yil)(?:[−\-⁻]?\d)?|%|°C)[·/× ]*)+")

@@ -3,7 +3,7 @@ almash('1.1', 'yechim', "5 mol HI bilan reaksiyaga kirishib, 5 mol metan", "5 mo
 almash('1.1', 'yechim', "**B** esa 5 mol HI bilan reaksiyaga kirishib, 4 mol metan (chumoli) kislota, bir mol metanal (formaldegid) va bir mol CO~2~ beradi", "**B** esa 5 mol HIO~4~ bilan reaksiyaga kirishib, 3 mol metan (chumoli) kislota, 2 mol metanal (formaldegid) va bir mol CO~2~ beradi")
 kes('1.1', 'yechim', "<!-- sahifa 32 -->", "1-masala yechimi (davomi)")
 qosh('1.1', 'yechim', "**A**, **B**, **C**, **D** (chapdan o'ngga):\n\n‹m30›\n\n[Tarjimon izohi: batafsil yechimda reagent «HI» deb, **B** uchun esa «4 mol kislota va 1 mol formaldegid» deb yozilgan. Masala shartiga mos to'g'risi: HIO~4~; 3 mol metan kislota, 2 mol metanal va 1 mol CO~2~. Matn shunga moslab tuzatildi.]")
-qosh('1.2', 'shart', "To'ldiriladigan shablonlar (har biri uchun olti yoki besh a'zoli halqadan birini tanlang):\n\n‹m11›")
+qosh('1.2', 'shart', "To'ldiriladigan shablonlar (har biri uchun olti yoki besh a'zoli halqadan birini tanlang; rasmdagi «or» — «yoki»):\n\n‹m11›")
 almash('1.3', 'shart', "to'g'ri ifodasi tagiga chizing.", "to'g'ri ifodasini tanlang.")
 
 # 2-masala
@@ -30,8 +30,8 @@ qosh('4.3', 'yechim', "‹m35›")
 qosh('4.5', 'yechim', "[Tarjimon izohi: rasmiy javoblar 1.45 va 0.911 yaxlitlangan [HIn] = 1.58×10^−3^ M bilan hisoblangan; yaxlitlamasdan A~490~ = 1.456 va A~625~ = 0.913 chiqadi.]")
 
 # 5-masala
-kes('5.1', 'yechim', "<!-- sahifa 40 -->", "5-masala yechimi (davomi)")
-kes('5.1', 'yechim', "<!-- sahifa 41 -->", "5-masala yechimi (davomi)")
+kes('5.1', 'yechim', "<!-- sahifa 40 -->", "i) Tafsilotlar")
+kes('5.1', 'yechim', "<!-- sahifa 41 -->", "4. bcc tuzilish uchun")
 
 # 6-masala
 almash(6, 'kirish', "keyingi betda ko'rsatilgan", "quyida ko'rsatilgan")
@@ -53,3 +53,13 @@ qosh('1.3', 'shart', "Variantlar:\n\n| | | |\n|---|---|---|\n| A~6~-B~6~-C~5~ | 
 qosh('2.3', 'shart', "Har bir taklif uchun tanlang. Reaksiyaning tezlik konstantasi:\n\n- Harorat ortishi bilan ortadi\n- Harorat ortishi bilan kamayadi\n- Haroratga bog'liq emas")
 qosh('2.4', 'shart', "- A taklif, tezlik konstantasining haroratga bog'liqligi tufayli\n- B taklif, chunki k~2~ << k~1~ yoki k~-1~\n- A taklif, chunki B taklifda zarur to'qnashuv ehtimoli juda kichik\n- B taklif, tezlik konstantasining haroratga bog'liqligi tufayli")
 qosh('6.3', 'shart', "FeSO~4~ quyidagi vazifani bajaradi: katalizator, oksidlovchi, qaytaruvchi, erituvchi.")
+
+qosh('6.5', 'yechim', "[Tarjimon izohi: «24.71 g Cl − 17.02 g Cl» yozuvida 24.71 g — Cl ning emas, xlorid namunasining massasi.]")
+
+# betlararo sarlavha qoldiqlari
+ochir('1.1', 'yechim', "1-masala yechimi (davomi)")
+ochir('6.4', 'yechim', "6-MASALA YECHIMI (davomi)")
+ochir('6.5', 'yechim', "6-MASALA YECHIMI (davomi)")
+ochir('7.2', 'yechim', "7-MASALA YECHIMI (davomi)")
+ochir('8.2', 'yechim', "8-MASALA YECHIMI (davomi)")
+almash('1.1', 'yechim', "**D** **AA1** ekani", "**D** — **AA1** ekani")

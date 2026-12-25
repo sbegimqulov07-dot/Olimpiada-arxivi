@@ -1,0 +1,5 @@
+for p in PT.values(): p['yechim_md'] = re.sub(r'^\s*\d\\\.\s*', '', p['yechim_md'])
+shart('2.1', "Xrom(III) xloridni ishqoriy eritmada (KOH) brom bilan oksidlash reaksiyasining tenglamasini yozing.")
+shart('2.2', "Kaliy nitritni kislotali eritmada (H~2~SO~4~) kaliy permanganat bilan oksidlash reaksiyasining tenglamasini yozing.")
+shart('2.3', "Sovuq reaksion aralashmada ohakli suvga (Ca(OH)~2~) xlor ta'sir ettirilganda boradigan reaksiya tenglamasini yozing.")
+qosh('1.2', 'yechim', "[Tarjimon izohi: suvli eritma elektrolizida katodda amalda suv qaytariladi: 2 H~2~O + 2 e^−^ → H~2~ + 2 OH^−^. Manbadagi natriy ajralishi orqali yozilgan ikki bosqichli sxema rasmiy javob sifatida saqlangan.]")

@@ -96,10 +96,10 @@ P('6.2', [m("Stereoizomerlar tuzilishi", 1, "Ikkita yassi kvadrat izomer:\n\n‹
   "Pd(II) kompleksining geometriyasini hisobga oling.", "Ikki bir xil ligand kvadratda qo'shni yoki qarama-qarshi burchaklarda turishi mumkin.",
   ("Kompleks geometriyasi qanday?", ["Yassi kvadrat", "Tetraedr", "Oktaedr"]), "koordinatsion kimyo, stereokimyo")
 P('6.3', [t("FeSO~4~ ning vazifasi", 0.5, "katalizator|oksidlovchi|qaytaruvchi|erituvchi", "qaytaruvchi"),
-          m("Tenglashtirilgan reaksiya", 1, r"$\mathrm{HAuCl_4 + 3\,FeSO_4 \rightarrow Au + HCl + FeCl_3 + Fe_2(SO_4)_3}$")],
+          m("Tenglashtirilgan reaksiya", 1, r"HAuCl~4~ + 3 FeSO~4~ → Au + HCl + FeCl~3~ + Fe~2~(SO~4~)~3~")],
   "Sxemada ikkinchi bosqichda qaysi metall cho'kmaga tushadi?", "Fe^2+^ qaysi oksidlanish darajasiga o'tishi va oltin necha elektron olishini yozing.",
   ("Sxemaning bu bosqichida cho'kmaga nima tushadi?", ["Au", "Pt", "Pd"]), "elementlar kimyosi")
-P('6.4', [m("Tenglama", 1, r"$\mathrm{Pd(NH_3)_2Cl_2 + O_2 \rightarrow Pd + N_2 + 2\,H_2O + 2\,HCl}$" + "\n\nManba NO yoki NO~2~ hosil bo'ladigan variantlarni ham keltiradi."),
+P('6.4', [m("Tenglama", 1, "Pd(NH~3~)~2~Cl~2~ + O~2~ → Pd + N~2~ + 2 H~2~O + 2 HCl" + "\n\nManba NO yoki NO~2~ hosil bo'ladigan variantlarni ham keltiradi."),
           m("Nima oksidlanadi?", 0.5, "Ammiak (N^3−^)"), m("Nima qaytariladi?", 1, "Dikislorod va palladiy(II)")],
   "Yakuniy qattiq mahsulot — metall; qolganlari gazsimon.", "Har bir elementning oksidlanish darajasi qanday o'zgarishini tekshiring.",
   ("Pd ning oksidlanish darajasi qanday o'zgaradi?", ["+2 dan 0 ga", "0 dan +2 ga", "+4 dan +2 ga"]), "elementlar kimyosi, stexiometriya")
@@ -107,7 +107,7 @@ P('6.5', m("A elementi", 4, "Oltingugurt, S"),
   "Xlorning hammasi NH~4~Cl ga o'tadi — massalar balansidan foydalaning.", "Xloriddagi A massasini toping, so'ng nitriddagi A va N massalarini ajratib, karrali nisbatlarni tekshiring.",
   ("Birinchi qadam qaysi?", ["NH~4~Cl dagi Cl massasidan xloriddagi A massasini topish", "NH~3~ massasini A massasi deb olish", "Nitrid massasini xlorid massasidan ayirish"]), "stexiometriya, elementlar kimyosi",
   rub=[(0.5, "Cl massasi"), (0.5, "A ning umumiy massasi"), (0.5, "Nitriddagi N massasi"), (0.5, "Karrali nisbatlar qonuni"), (1, "1:1 nisbat tahlili"), (1, "1:2 nisbat tahlili")])
-P('6.6', m("Tenglashtirilgan tenglama", 2, r"$\mathrm{3\,SCl_2 + 8\,NH_3 \rightarrow 6\,NH_4Cl + S + S_2N_2}$" + "\n\nSN zarrachalarining boshqa variantlari ham qabul qilinadi (masalan, S~4~N~4~)."),
+P('6.6', m("Tenglashtirilgan tenglama", 2, "3 SCl~2~ + 8 NH~3~ → 6 NH~4~Cl + S + S~2~N~2~" + "\n\nSN zarrachalarining boshqa variantlari ham qabul qilinadi (masalan, S~4~N~4~)."),
   "Xlorid formulasini massalar nisbatidan aniqlang.", "NH~4~Cl, A va nitridning massalaridan koeffitsientlarni toping; NH~3~ miqdori bilan tekshiring.",
   ("Xlorid formulasi nimadan topiladi?", ["Cl va A mol nisbatidan", "Faqat NH~3~ massasidan", "Nitrid rangidan"]), "stexiometriya, elementlar kimyosi")
 P('6.7', m("Yarim reaksiyalar", 2, "2S^2+^ − 2e → 2S^3+^\n\nS^2+^ + 2e → S^0^"),
@@ -141,3 +141,21 @@ P('8.3', s("Cu monoqavatlari soni", 8, 668, "", foiz=0.5),
   "Epitaksial o'sishda Cu ning sirt atom zichligi Pt(100) nikiga teng.", "fcc kristallning (100) yog'ida a^2^ yuzaga nechta atom to'g'ri kelishini sanang.",
   ("Pt(100) da a^2^ yuzaga nechta atom to'g'ri keladi?", ["2", "1", "4"]), "elektrokimyo, kristallar va qattiq jism",
   rub=[(1, "a^2^ yuza"), (1, "2 atom"), (1, "Pt sirt zichligi"), (1, "Cu sirt zichligi"), (2, "Bir monoqavat zaryadi"), (2, "Monoqavatlar soni")])
+
+# rasmiy baholash mezonidagi taqsimot (3-masala mezonda yo'q)
+TUZ('1.2', rub=[(2, "E (har bir stereomarkaz 0.5 ball, anomer markazdan tashqari)"), (2, "F"), (2, "G")])
+TUZ('1.3', rub=[(1, "To'g'ri ketma-ketlik")])
+TUZ('2.1', rub=[(2, "A taklif tartibi"), (2, "B taklif tartibi")])
+TUZ('2.3', rub=[(1, "A: Arrhenius bog'lanishi"), (1, "A: tezlik konstantasi"), (1, "B: Arrhenius bog'lanishi"), (1, "B: tezlik konstantasi")])
+TUZ('2.4', rub=[(2, "To'g'ri variant")])
+TUZ('4.1', rub=[(1, "pH 1.00 sohasi"), (1, "pH 13.00 sohasi")])
+TUZ('4.2', rub=[(1, "Filtr sohasi")])
+TUZ('4.3', rub=[(1, "To'lqin uzunligi oralig'i")])
+TUZ('6.1', rub=[(0.5, "PtCl~6~^2−^ shakli"), (0.5, "PdCl~4~^2−^ shakli")])
+TUZ('6.2', rub=[(1, "Har bir tuzilish 0.5 ball"), (1, "Har bir stereokimyoviy deskriptor 0.5 ball")])
+TUZ('6.3', rub=[(0.5, "Qaytaruvchi"), (1, "Tenglashtirilgan reaksiya")])
+TUZ('6.4', rub=[(1, "Tenglama"), (0.5, "Oksidlanuvchi"), (1, "Qaytariluvchilar")])
+TUZ('6.6', rub=[(2, "Tenglashtirilgan tenglama")])
+TUZ('6.7', rub=[(2, "Yarim reaksiyalar")])
+TUZ('7.1', rub=[(0.5, "34 ta elektron, 18 ta MO"), (1.5, "MO diagrammasi yoki konfiguratsiya"), (0.5, "Bog' tartibi"), (0.5, "Magnit xossasi (bog' tartibiga mos bo'lishi shart)")])
+TUZ('8.1', rub=[(1, "Anod reaksiyasi"), (2, "Katod reaksiyalari")])
